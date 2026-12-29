@@ -1,0 +1,5 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+nonlinear dynamics	研究不满足线性叠加原理的系统随时间演化的分支，混沌行为仅在此类系统中出现。	科学、逻辑与数学.物理科学哲学	上位：dynamical system；关联：chaotic dynamics；关联：nonlinear models	D1	chaos.md:42	sq3
+pitchfork bifurcation	单参数越过临界值时一个平衡点分裂为三个的局部分岔，分岔前后保持反演对称。	科学、逻辑与数学.物理科学哲学	关联：logistic map；关联：period doubling；关联：chaotic system	D2	chaos.quantum-chaos.md:83	sq3
+weak mixing	遍历层级中的第二级，任一可测集与其前像交叠的测度按时间平均趋于两者之积。	科学、逻辑与数学.物理科学哲学	上位：ergodic hierarchy；关联：strong mixing；关联：ergodic hypothesis	D1	chaos.chaotic-hierarchy.md:9	sq3
+horocyclic flows	负曲率曲面上使单位切向量沿与测地线相接的圆轨推进的单参数流，与测地流互为对偶。	科学、逻辑与数学.物理科学哲学	上位：dynamical system；关联：geodesic；关联：ergodic hypothesis	D2	chaos.md:188	sq3

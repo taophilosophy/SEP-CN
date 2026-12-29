@@ -1,0 +1,20 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor	slice
+intensional isomorphism	两个表达式由意义内容相同的成分以相同方式组合而成时所具有的同义关系，其要求强于 L-等价。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：intension；关联：intensional logic	D1	carnap	sq1
+physicalist language	以时空坐标与可公共检验的述语表述一切科学陈述的人工语言，用以取代现象主义语言充当统一科学的通用语。	科学、逻辑与数学.一般科学哲学	上位：linguistic framework；关联：protocol sentences；关联：physicalism	D1	carnap.reconstruct-sci-theories	sq1
+semantic systems	《意义与必然性》中为形式语言配置指称规则与内涵算子、以刻画表达式外延与内涵的整体框架。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：linguistic framework；关联：intension；关联：object language	D1	carnap	sq1
+statistical probability	以长期相对频率为取值、须由经验统计确定的概率概念，与逻辑概率（确证度）对举，卡尔纳普记作概率₂。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：objective probability；关联：relative frequency；关联：epistemic probability	D1	carnap.inductive-logic	sq1
+nonlinear dynamics	研究不满足线性叠加原理的系统随时间演化的分支，混沌行为仅在此类系统中出现。	科学、逻辑与数学.物理科学哲学	上位：dynamical system；关联：chaotic dynamics；关联：nonlinear models	D1	chaos.md:42	sq3
+pitchfork bifurcation	单参数越过临界值时一个平衡点分裂为三个的局部分岔，分岔前后保持反演对称。	科学、逻辑与数学.物理科学哲学	关联：logistic map；关联：period doubling；关联：chaotic system	D2	chaos.quantum-chaos.md:83	sq3
+weak mixing	遍历层级中的第二级，任一可测集与其前像交叠的测度按时间平均趋于两者之积。	科学、逻辑与数学.物理科学哲学	上位：ergodic hierarchy；关联：strong mixing；关联：ergodic hypothesis	D1	chaos.chaotic-hierarchy.md:9	sq3
+horocyclic flows	负曲率曲面上使单位切向量沿与测地线相接的圆轨推进的单参数流，与测地流互为对偶。	科学、逻辑与数学.物理科学哲学	上位：dynamical system；关联：geodesic；关联：ergodic hypothesis	D2	chaos.md:188	sq3
+co-designating names	所指对象相同而所表达涵义可以不同、在内涵语境中不能保真互换的表达式类。	形而上学与认识论.语言哲学	关联：complex name；关联：denotation；关联：intension	D1	church	sq4
+indirect sense	表达式处于非通行句法位置时所表达、并由之确定该表达式通行涵义的中间涵义层。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：intension；关联：customary senses；关联：sense and reference	D1	church	sq4
+propositional concepts	分层内涵系统中以真值为所指、其自身又居于更高类型层级的涵义实体。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：concept；关联：individual concepts；关联：proposition	D1	church	sq4
+semantical predicate	形式系统内用以表达词项与所指物或真值之间语义关系、并受专门公设约束的谓词符号。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：truth predicate；关联：object language；关联：metalanguage	D1	church	sq4
+computable sequence	能由某台非循环图灵机逐位输出其符号的无限序列。	科学、逻辑与数学.数学哲学	上位：infinite sequence；关联：turing machine；关联：algorithmic randomness；关联：random sequence	D1	chance-randomness:172	sq5
+admissible subsequence	按不借助项值、仅凭序号与前段就能判定的规则自无限序列中抽取的子序列。	科学、逻辑与数学.数学哲学	上位：infinite sequence；关联：admissible place selection；关联：place selection；关联：vm-random sequences	D1	chance-randomness:180	sq5
+statistical test	在给定显著性水平下据样本观测判定接受或拒绝统计假设的规则。	科学、逻辑与数学.数学哲学	关联：statistical significance；关联：universal test；关联：martin-löf randomness	D1	chance-randomness:223	sq5
+pseudorandom sequences	由确定性算法生成、却在有限次检验下近似满足随机统计特征的序列。	科学、逻辑与数学.计算与信息哲学	关联：random sequence；关联：algorithmic randomness	D1	chance-randomness:365	sq5
+time perception	对事件先后、时距与持续长短的知觉。	形而上学与认识论.心灵哲学	上位：temporal experience；关联：specious present；关联：temporal illusions	D1	consciousness-temporal:567	sq5
+temporal spread	内容在时间上铺展开来、其各部分被一同把握而非依次单独给予的分布形态。	形而上学与认识论.心灵哲学	关联：temporal experience；关联：retentional model；关联：extended contents；关联：temporally extended	D2	consciousness-temporal:57	sq5
+weak links	连接相识而非密友、能较快跨越不同群体的社会关系纽带。	科学、逻辑与数学.社会科学哲学	关联：common knowledge；关联：collective action	D2	common-knowledge:660	sq5

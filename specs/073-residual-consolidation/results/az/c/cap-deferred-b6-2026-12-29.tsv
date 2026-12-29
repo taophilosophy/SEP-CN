@@ -1,0 +1,7 @@
+slug	key	translation	why	priority	evidenced_by	source
+carnap	logic of science	科学逻辑	卡尔纳普纲领名（德文 Wissenschaftslogik，1934c 篇题与《语言的逻辑句法》§1）；全篇 11 处 5 文件；库内 logical syntax＝逻辑句法 仅覆盖技术层	high	state/b6/sq2/findings-sq2.md	I-c-b6-sq2
+carnap	inductive method	归纳方法	归纳逻辑核心称名（1952《The Continuum of Inductive Methods》λ 连续统）；全篇 15 处 2 文件；与在册 inductive logic 属不同层级	high	state/b6/sq2/findings-sq2.md	I-c-b6-sq2
+carnap	extensional semantics	外延语义学	库内仅收 intensional semantics＝内涵语义学，缺其对称键，而正文以此对举立论（carnap.md:247）	high	state/b6/sq2/findings-sq2.md	I-c-b6-sq2
+carnap	logical rule	逻辑规则	原文与 physical rules／P-rules 对举（L-rules）；在册 semantic rules 为对称键，缺 L 规则一侧	high	state/b6/sq2/findings-sq2.md	I-c-b6-sq2
+carnap	c-terms	Ｃ 词项	《句法》§47–48 与 d-terms 成对分类；sq2 判 d-terms 为 deferred，须与 c-terms 一并处置	medium	state/b6/sq2/findings-sq2.md; state/b6/sq1	I-c-b6
+carnap	d-terms	Ｄ 词项	同上，成对处置	medium	state/b6/sq2/findings-sq2.md	I-c-b6-sq2

@@ -1,0 +1,6 @@
+slug	queue	adjudicated	new_registered	deferred	missing_concept	status	evidence
+church	75	75	0	0	0	完成	队列 75 行逐条出口（deferred 14／reject_fragment 47／reject_trunc 13／merge_request 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）；本片 75 行为 church 尾段（该件全池 207 行＝sq4 片 132＋本片 75），件级 cap 已于 sq4 用满，本片 0 登记；本片队列已裁尽，件级闭合以 sq4 片台账合计判定
+chance-randomness	156	156	4	0	0	完成	队列 156 行逐条出口（registered 4／deferred 47／reject_fragment 69／reject_trunc 26／merge_request 10）；入册 4；deferred 列＝未入队余量 0（出口层 deferred 见前项）；本片为该件唯一片，队列已裁尽
+consciousness-temporal	26	26	2	0	0	完成	队列 26 行逐条出口（registered 2／deferred 6／reject_fragment 14／reject_trunc 2／merge_request 2）；入册 2；deferred 列＝未入队余量 0（出口层 deferred 见前项）；本片为该件唯一片，队列已裁尽
+common-knowledge	22	22	1	0	0	完成	队列 22 行逐条出口（registered 1／verify 1／deferred 1／reject_fragment 14／reject_trunc 4／merge_request 1）；入册 1；deferred 列＝未入队余量 0（出口层 deferred 见前项）；本片为该件唯一片，队列已裁尽
+counterfactuals	2	2	0	0	0	完成	队列 2 行逐条出口（reject_fragment 1／merge_request 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）；本片为该件唯一片，队列已裁尽

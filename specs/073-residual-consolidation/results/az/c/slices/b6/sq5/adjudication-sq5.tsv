@@ -1,0 +1,282 @@
+slug	key	type	freq	grade	translation	basis	exit
+church	independent concepts church’s	phrase	2	C_deferred	—	键形为“独立概念＋church’s”拼接残片；源文该键零命中（相关句见 church.md:423 “an infinity of primitive and independent concepts”）；凭据类型：键形核	reject_fragment
+church	independent names	phrase	2	C_deferred	—	与在册 individual concepts 对举的描述性组合，仅 church.md:423 一处语境，术语性弱；本件 cap 已由 sq4 占满，本片不登记	deferred
+church	informally stated	phrase	2	C_deferred	—	副词＋分词的行文短语，非术语；首见 church.md:474	reject_fragment
+church	informative nature	phrase	2	C_deferred	—	截断（informative nature of identity statements，缺 of-短语）；首见 church.md:377	reject_trunc
+church	intuitive	italic	2	C_deferred	—	单个形容词、原文斜体标举，非术语；首见 church.md:20	reject_fragment
+church	intuitive computability effective	phrase	2	C_deferred	—	拼接残片，源文该键零命中；凭据类型：键形核（intuitive computability 与 effective 两词错位）	reject_fragment
+church	intuitively computable functions	phrase	2	C_deferred	—	在册 intuitively computable＝直观可计算 的复数名词化形，同指一物；申请并键、不另立；首见 church.md:20（另见 supplementA:60）	merge_request
+church	it’s worth	phrase	2	C_deferred	—	英式行文短语；首见 church.md:445	reject_fragment
+church	it’s worth mentioning	phrase	2	C_deferred	—	行文短语（it’s worth mentioning）；首见 church.md:445	reject_fragment
+church	language containing	phrase	2	C_deferred	—	动名词残片；首见 church.md:157	reject_fragment
+church	language independent	phrase	2	C_deferred	—	形容词短语（mind-and-language independent 截断）；首见 church.md:377	reject_fragment
+church	language like	phrase	2	C_deferred	—	介词短语残片，仅 1 处语境；首见 church.supplementE:21	reject_fragment
+church	last paragraph	phrase	2	C_deferred	—	指代行文短语；首见 church.md:347	reject_fragment
+church	locution intuitive	phrase	2	C_deferred	—	拼接残片，源文该键零命中；凭据类型：键形核	reject_fragment
+church	locution intuitive logic	phrase	2	C_deferred	—	拼接残片，源文该键零命中；凭据类型：键形核	reject_fragment
+church	logical system	phrase	2	C_deferred	—	泛称（形式系统类），由在册 logistic method＝逻辑方法 及其形式化族分担；church.md:247、supplementA:68 两处语境	deferred
+church	logistic theories	phrase	2	C_deferred	—	丘奇 logistic theory（逻辑理论）的复数形，术语性成立；本件 cap 已由 sq4 占满，本片不登记；首见 church.md:634	deferred
+church	lsd requires	phrase	2	C_deferred	—	缩写＋动词拼接残片（LSD 为语言句法系统名）；首见 church.md:423	reject_fragment
+church	mathematical problem	phrase	2	C_deferred	—	泛称（数学问题），非本件术语；首见 church.md:64	deferred
+church	mentioned	italic	2	C_deferred	—	单个过去分词，原文斜体标举；首见 church.md:90	reject_fragment
+church	names corresponding	phrase	2	C_deferred	—	分词短语残片，仅 1 处语境；首见 church.md:401	reject_fragment
+church	names like	phrase	2	C_deferred	—	源文该键零命中（限定语错位）；凭据类型：键形核	reject_fragment
+church	names named	phrase	2	C_deferred	—	重复词形残片；首见 church.md:423	reject_fragment
+church	now accepted	phrase	2	C_deferred	—	时间副词短语；首见 church.md:445	reject_fragment
+church	now turn	phrase	2	C_deferred	—	行文短语（now we turn to …）；首见 church.md:650	reject_fragment
+church	numerical successor	phrase	2	C_deferred	—	截断（numerical successor function），在册 successor function＝后继函数；首见 church.md:405	reject_trunc
+church	objection something	phrase	2	C_deferred	—	拼接残片，源文该键零命中；凭据类型：键形核	reject_fragment
+church	order languages	phrase	2	C_deferred	—	截断（first/second order languages），在册 first-order language＝一阶语言；首见 church.md:139	reject_trunc
+church	outright contradiction	phrase	2	C_deferred	—	行文用语（outright contradiction），泛称；首见 church.md:433	deferred
+church	paragraph church	phrase	2	C_deferred	—	源文该键零命中（段落指代拼接）；凭据类型：键形核	reject_fragment
+church	point church	phrase	2	C_deferred	—	源文该键零命中（at this point Church …）；凭据类型：键形核	reject_fragment
+church	positive form	phrase	2	C_deferred	—	行文用语（positive form），未术语化；首见 church.md:66	deferred
+church	possible languages	phrase	2	C_deferred	—	泛称（可能语言），两处语境；首见 church.md:379	deferred
+church	possible without	phrase	2	C_deferred	—	介词残片；首见 church.supplementC:78	reject_fragment
+church	present purposes	phrase	2	C_deferred	—	行文短语（for present purposes）；首见 church.md:299	reject_fragment
+church	principle concerning	phrase	2	C_deferred	—	截断（principle concerning …，缺宾语）；首见 church.supplementC:68	reject_trunc
+church	quantifier brackets	phrase	2	C_deferred	—	动词短语（a quantifier brackets a proposition），非术语；首见 church.md:137	reject_fragment
+church	quantifier brackets proposition	phrase	2	C_deferred	—	源文该键零命中（词序拼接）；凭据类型：键形核	reject_fragment
+church	ramified theory	phrase	2	C_deferred	—	截断（ramified type theory），在册 ramified type theory＝分支类型论；首见 church.md:474	reject_trunc
+church	reasons discussed	phrase	2	C_deferred	—	行文短语；首见 church.md:662	reject_fragment
+church	relatively brief	phrase	2	C_deferred	—	程度副词短语；首见 church.md:564	reject_fragment
+church	result concerning	phrase	2	C_deferred	—	截断（result concerning …，缺宾语）；首见 church.md:433	reject_trunc
+church	review church	phrase	2	C_deferred	—	源文该键零命中（review＋人名拼接）；凭据类型：键形核	reject_fragment
+church	right hand	phrase	2	C_deferred	—	行文残片（right hand disjunct）；与 chance-randomness 同形键异义，见 findings 撞形节；首见 church.md:241	reject_fragment
+church	russell’s theory	phrase	2	C_deferred	—	截断（Russell’s theory of descriptions），人名所有格＋泛称；首见 church.md:822	reject_trunc
+church	russell’s view	phrase	2	C_deferred	—	人名所有格＋无定语泛称 view；首见 church.md:512	reject_trunc
+church	salva veritate within	phrase	2	C_deferred	—	介词残片；在册 salva veritate＝保持真值；首见 church.md:393	reject_fragment
+church	seem	italic	2	C_deferred	—	单个动词，原文斜体标举；首见 church.md:54	reject_fragment
+church	semantic principles	phrase	2	C_deferred	—	泛称复数（语义原则），两处语境；首见 church.md:512	deferred
+church	semantical predicates	phrase	2	C_deferred	—	塔斯基语义层级用语（semantical predicates），术语性成立；本件 cap 已由 sq4 占满，本片不登记；church.md:500、supplementF:73 两文件语境	deferred
+church	semantical principle	phrase	2	C_deferred	—	泛称单数，与 semantic principles 同族；首见 church.supplementC:68	deferred
+church	semantical principle concerning	phrase	2	C_deferred	—	截断（缺宾语）；首见 church.supplementC:68	reject_trunc
+church	sense assigned	phrase	2	C_deferred	—	分词残片（sense assigned to …）；首见 church.md:381	reject_fragment
+church	sentences denote	phrase	2	C_deferred	—	主谓残片；首见 church.md:283	reject_fragment
+church	similar remarks	phrase	2	C_deferred	—	行文短语；首见 church.supplementE:17	reject_fragment
+church	similarly church	phrase	2	C_deferred	—	源文该键零命中；凭据类型：键形核	reject_fragment
+church	since logical	phrase	2	C_deferred	—	连词残片；首见 church.md:149	reject_fragment
+church	since otherwise	phrase	2	C_deferred	—	连词短语；首见 church.md:329	reject_fragment
+church	speak english	phrase	2	C_deferred	—	行文短语（to speak English）；首见 church.md:319	reject_fragment
+church	statements containing	phrase	2	C_deferred	—	截断（statements containing …，缺宾语）；首见 church.md:377	reject_trunc
+church	statements containing co-designating	phrase	2	C_deferred	—	截断（缺 names）；首见 church.md:377	reject_trunc
+church	structure principle	phrase	2	C_deferred	—	罗素 Structure principle（结构原则），具名原则、术语性成立；本件 cap 已由 sq4 占满，本片不登记；church.md:514 语境	deferred
+church	structured propositions	phrase	2	C_deferred	—	结构化命题，语言哲学核心术语（supplementE:227、supplementF:147 两文件语境）；本件 cap 已由 sq4 占满，本片不登记；下一轮优先	deferred
+church	substituted salva	phrase	2	C_deferred	—	截断（substituted salva veritate）；首见 church.md:393	reject_trunc
+church	substituted salva veritate	phrase	2	C_deferred	—	截断（缺 within 介词短语）；首见 church.md:393	reject_trunc
+church	synonymous since	phrase	2	C_deferred	—	源文该键零命中；凭据类型：键形核	reject_fragment
+church	system church	phrase	2	C_deferred	—	源文该键零命中；凭据类型：键形核	reject_fragment
+church	true since	phrase	2	C_deferred	—	连词残片；首见 church.supplementA:44	reject_fragment
+church	turing computable	phrase	2	C_deferred	—	图灵可计算的（形容词形），术语性成立（church.md:64、113，supplementA:68 两文件语境）；本件 cap 已由 sq4 占满，本片不登记；下一轮优先	deferred
+church	type immediately	phrase	2	C_deferred	—	副词残片；首见 church.md:405	reject_fragment
+church	type restrictions	phrase	2	C_deferred	—	类型限制（type restrictions），术语性成立；本件 cap 已由 sq4 占满，本片不登记；首见 church.md:534	deferred
+church	usual sense	phrase	2	C_deferred	—	行文短语（in the usual sense）；首见 church.md:109	reject_fragment
+church	veritate within	phrase	2	C_deferred	—	介词残片；首见 church.md:393	reject_fragment
+church	via cta	phrase	2	C_deferred	—	路径介词＋缩写（CTA＝Church-Turing Thesis）残片；首见 church.md:329	reject_fragment
+church	way church	phrase	2	C_deferred	—	仅 1 处语境且词序错位；首见 church.md:50	reject_fragment
+chance-randomness	chance principle	person	4	C_deferred	—	截断（Basic Chance Principle）；全形在 b3 留池（汉译待核），本片不重复裁定；首见 chance-randomness.md:42	reject_trunc
+chance-randomness	compressible strings	phrase	4	C_deferred	—	派生描述（可压缩的串），由在册 prefix-free kolmogorov complexity 与压缩族分担；首见 chance-randomness.md:198	deferred
+chance-randomness	computable sequence	phrase	4	B_check	可计算序列	能由某台非循环图灵机逐位输出的无限序列，可计算性理论基本词；陈光还《可计算函数》（高等教育出版社 2013）第三章第 2 节目录作“可计算函数的可计算序列”，杨睿之《可计算性理论》讲义（复旦大学哲学学院 2021）通篇用“可计算／可计算函数”；2026-12-29 检索，未标审定；首见 chance-randomness.md:172（另见 algorithmic-randomness:41、67、69、71）	registered
+chance-randomness	connecting chance	phrase	4	C_deferred	—	动名词短语（connecting chance and frequency），非术语；首见 chance-randomness.md:278	reject_fragment
+chance-randomness	duplicate trials	phrase	4	C_deferred	—	术语性成立（intra-world duplicate trials，同世界重复试验），cap 已满留池；首见 chance-randomness.md:44	deferred
+chance-randomness	initial credence	phrase	4	C_deferred	—	在册 credence function＝信念度函数 的限定语截断形，同指 Lewis 初始信念度函数；申请并键；首见 chance-randomness.md:41（另见 basic-chance:15）	merge_request
+chance-randomness	landing heads	phrase	4	C_deferred	—	掷币示例短语（coin landing heads），非术语；首见 chance-randomness.md:56	reject_fragment
+chance-randomness	lands heads	phrase	4	C_deferred	—	掷币示例短语；与 b5 已裁 counterfactuals／lands heads 同形，本件亦非术语；首见 chance-randomness.md:60	reject_fragment
+chance-randomness	positive measure	phrase	4	C_deferred	—	截断（regions of positive measure），缺 head；在册 measure zero＝零测度；首见 chance-randomness.md:403	reject_trunc
+chance-randomness	possible outcome	phrase	4	C_deferred	—	在册 possible outcomes＝可能后果 的单数变体，同指；申请并键；首见 chance-randomness.md:301	merge_request
+chance-randomness	prefix-free complexity	phrase	4	C_deferred	—	在册 prefix-free kolmogorov complexity＝无前缀柯尔莫哥洛夫复杂度 的简写形，同指；申请并键或作别名；首见 chance-randomness.md:233	merge_request
+chance-randomness	pseudorandom sequences	phrase	4	B_check	伪随机序列	由确定性算法产生、却近似满足随机统计特征的序列；万哲先《代数和编码》（高等教育出版社，第 3 版）第三章“伪随机序列介绍”，杨鸿文主编《通信原理》（第 5 版）10.2 节“伪随机码／伪随机序列”，清华《流密码》讲义 3.1 节“伪随机序列的生成”，三源同用此译形；2026-12-29 检索，未标审定；首见 chance-randomness.md:365（§4.5 标题 Pseudorandom Sequences）	registered
+chance-randomness	randomness properties	phrase	4	C_deferred	—	泛称（随机性诸性质），由在册 product randomness 族分担；首见 chance-randomness.md:307	deferred
+chance-randomness	recursive significance	phrase	4	C_deferred	—	截断（recursive significance test），缺 head；首见 chance-randomness.md:170	reject_trunc
+chance-randomness	right limit	phrase	4	C_deferred	—	截断（right limit relative frequency），缺中心词；首见 chance-randomness.md:128	reject_trunc
+chance-randomness	schnorr random sequences	phrase	4	C_deferred	—	术语性成立（Schnorr 随机序列），在册 schnorr randomness＝Schnorr 随机性 为性质侧；cap 已满留池；首见 chance-randomness.md:266	deferred
+chance-randomness	statistical test	italic	4	B_check	统计检验	在给定显著性水平下据样本观测判定接受或拒绝统计假设的规则；中国科学技术大学《概率论与数理统计》讲义第七章 7.1.1 明言“检查的方法与过程称为（统计）检验”，国家统计局《什么是假设检验》（2023）同用“检验／显著性检验”，贾俊平《统计学》（第 7 版）第 8 章“假设检验”；本键为 Martin-Löf 框架下的技术用语，类型纠偏（原文斜体标举，按 phrase 处置）；首见 chance-randomness.md:223（另见 algorithmic-randomness:19、29、33）	registered
+chance-randomness	supervenience thesis	phrase	4	C_deferred	—	泛称论题（随附性论题），在册 Humean supervenience＝休谟式随附性 为具体形；首见 chance-randomness.md:500	deferred
+chance-randomness	supplement chance-randomness	phrase	4	C_deferred	—	文件名残片（supplement chance-randomness）；凭据类型：键形核	reject_fragment
+chance-randomness	uniformly effective	phrase	4	C_deferred	—	截断（uniformly effective open sets），缺 head；首见 chance-randomness.algorithmic-randomness:87	reject_trunc
+chance-randomness	universal prefix-free	phrase	4	C_deferred	—	截断（universal prefix-free decompression algorithm），缺 head；首见 chance-randomness.md:233	reject_trunc
+chance-randomness	widely accepted	phrase	4	C_deferred	—	副词短语；首见 chance-randomness.md:27	reject_fragment
+chance-randomness	biased subsequence	phrase	3	C_deferred	—	术语性成立（有偏子序列），与在册 admissible place selection 配套；cap 已满留池；首见 chance-randomness.md:128	deferred
+chance-randomness	broadly humean	phrase	3	C_deferred	—	副词＋形容词短语（broadly Humean），非术语；首见 chance-randomness.md:456	reject_fragment
+chance-randomness	chance	italic	3	C_deferred	—	本件主文的通名，在册 objective chance＝客观机遇 与 chance process＝机会过程 已分担；申请并入 objective chance 或作别名；首见 chance-randomness.md:1（全文 213 处）	merge_request
+chance-randomness	chance according	phrase	3	C_deferred	—	介词残片；首见 chance-randomness.basic-chance:71	reject_fragment
+chance-randomness	chance-randomness initial-conditions	phrase	3	C_deferred	—	文件名残片；凭据类型：键形核	reject_fragment
+chance-randomness	complexity equivalent	phrase	3	C_deferred	—	形容词短语残片；首见 chance-randomness.md:200	reject_fragment
+chance-randomness	compressible sequences	phrase	3	C_deferred	—	派生描述（可压缩序列），由在册 prefix-free kolmogorov complexity 分担；首见 chance-randomness.md:371	deferred
+chance-randomness	computable	italic	3	C_deferred	—	形容词形（原文斜体标举），在册 computable function＝可计算函数、effectively computable＝能行可计算；首见 chance-randomness.md:136	deferred
+chance-randomness	decompression function	phrase	3	C_deferred	—	术语性成立（解压函数，柯尔莫哥洛夫复杂度定义项），cap 已满留池；首见 chance-randomness.md:200	deferred
+chance-randomness	digit frequency	phrase	3	C_deferred	—	术语性成立（数字频率，大数性质表述项），cap 已满留池；首见 chance-randomness.md:112	deferred
+chance-randomness	effective open sets	phrase	3	C_deferred	—	术语性成立（有效开集），cap 已满留池；首见 chance-randomness.algorithmic-randomness:87	deferred
+chance-randomness	effective tests	phrase	3	C_deferred	—	术语性成立（有效检验），与本片 statistical test 同族；cap 已满留池；首见 chance-randomness.md:163	deferred
+chance-randomness	effectively determinable	phrase	3	C_deferred	—	形容词短语，非术语；首见 chance-randomness.md:170	reject_fragment
+chance-randomness	every string	phrase	3	C_deferred	—	量化行文短语；首见 chance-randomness.md:196	reject_fragment
+chance-randomness	every time	phrase	3	C_deferred	—	时间量化短语；首见 chance-randomness.md:446	reject_fragment
+chance-randomness	hand side	phrase	3	C_deferred	—	行文残片（right hand side）；首见 chance-randomness.md:295	reject_fragment
+chance-randomness	individual sequence	phrase	3	C_deferred	—	术语性成立（单个序列），与在册 random sequence 对举；cap 已满留池；首见 chance-randomness.md:102	deferred
+chance-randomness	limit relative frequencies	phrase	3	C_deferred	—	术语性成立（极限相对频率），在册 relative frequency＝相对频率 的复合形；cap 已满留池；首见 chance-randomness.md:157	deferred
+chance-randomness	matches ours	phrase	3	C_deferred	—	主谓残片；首见 chance-randomness.md:510	reject_fragment
+chance-randomness	measure less	phrase	3	C_deferred	—	行文残片；首见 chance-randomness.algorithmic-randomness:21	reject_fragment
+chance-randomness	measure theory	phrase	3	C_deferred	—	学科名（测度论），由在册 measure function、effective measure 分担；首见 chance-randomness.md:98	deferred
+chance-randomness	mises randomness	person	3	C_deferred	—	截断（von Mises randomness），缺姓氏首节；在册 vm-random sequences＝冯·米泽斯随机序列；首见 chance-randomness.md:172	reject_trunc
+chance-randomness	newton’s laws	phrase	3	C_deferred	—	人名所有格泛称（牛顿定律），非本件术语；首见 chance-randomness.md:426	reject_fragment
+chance-randomness	past history	phrase	3	C_deferred	—	行文短语；首见 chance-randomness.md:399	reject_fragment
+chance-randomness	physical theory	phrase	3	C_deferred	—	泛称（物理理论）；首见 chance-randomness.md:414	deferred
+chance-randomness	possible outcome sequences	phrase	3	C_deferred	—	术语性成立（可能结果序列），与在册 outcome sequence 同族；cap 已满留池；首见 chance-randomness.md:301	deferred
+chance-randomness	practical purposes	phrase	3	C_deferred	—	行文短语（for all practical purposes）；首见 chance-randomness.md:229	reject_fragment
+chance-randomness	prefix-free decompression	phrase	3	C_deferred	—	截断（prefix-free decompression algorithm），缺 head；首见 chance-randomness.md:233	reject_trunc
+chance-randomness	probabilistic laws	phrase	3	C_deferred	—	术语性成立（概率定律），Lewis 最佳系统分析的组成项；cap 已满留池；首见 chance-randomness.md:74	deferred
+chance-randomness	rational initial	phrase	3	C_deferred	—	截断（reasonable/rational initial credence function），缺 head；首见 chance-randomness.md:41	reject_trunc
+chance-randomness	recursive place	phrase	3	C_deferred	—	截断（recursive place selection）；在册 place selection＝位置选择；首见 chance-randomness.md:157	reject_trunc
+chance-randomness	right hand	phrase	3	C_deferred	—	行文残片（right hand side）；与 church／right hand 同形异义，见 findings 撞形节；首见 chance-randomness.md:295	reject_fragment
+chance-randomness	right hand side	phrase	3	C_deferred	—	行文残片；首见 chance-randomness.md:295	reject_fragment
+chance-randomness	right limit relative	phrase	3	C_deferred	—	截断（right limit relative frequency）；首见 chance-randomness.md:157	reject_trunc
+chance-randomness	schnorr’s theorem	phrase	3	C_deferred	—	具名定理（Schnorr 定理：柯尔莫哥洛夫随机性与 Martin-Löf 随机性重合），中文讲义多保留原形、汉译未定；cap 已满留池；首见 chance-randomness.md:244（§2.3 标题）	deferred
+chance-randomness	sequence consisting	phrase	3	C_deferred	—	分词残片；首见 chance-randomness.md:319	reject_fragment
+chance-randomness	set aside	phrase	3	C_deferred	—	动词短语；首见 chance-randomness.md:295	reject_fragment
+chance-randomness	significance test	phrase	3	C_deferred	—	术语性成立（显著性检验），与在册 statistical significance＝统计显著性 同族、与本片 statistical test 近义；cap 已满留池；首见 chance-randomness.md:170	deferred
+chance-randomness	similar trials	phrase	3	C_deferred	—	行文短语（in similar trials）；首见 chance-randomness.md:44	reject_fragment
+chance-randomness	statistical properties	phrase	3	C_deferred	—	泛称复数；首见 chance-randomness.md:159	reject_fragment
+chance-randomness	thermodynamic asymmetry	phrase	3	C_deferred	—	在册 thermodynamic time asymmetry＝热力学时间非对称性 的简写形，同指；申请并键或作别名；首见 chance-randomness.md:428	merge_request
+chance-randomness	time-reversal invariant	phrase	3	C_deferred	—	术语性成立（时间反演不变的），cap 已满留池；首见 chance-randomness.md:428	deferred
+chance-randomness	treat chance	phrase	3	C_deferred	—	动词短语；首见 chance-randomness.md:41	reject_fragment
+chance-randomness	typical	italic	3	C_deferred	—	形容词（原文斜体标举），非术语；首见 chance-randomness.md:41	deferred
+chance-randomness	uniform measure	phrase	3	C_deferred	—	术语性成立（一致测度），在册 lebesgue measure＝勒贝格测度 为特例；cap 已满留池；首见 chance-randomness.algorithmic-randomness:29	deferred
+chance-randomness	universal function	phrase	3	C_deferred	—	术语性成立（通用函数），cap 已满留池；首见 chance-randomness.md:208	deferred
+chance-randomness	universal turing	phrase	3	C_deferred	—	截断（universal Turing machine），缺 head；在册 Turing machine＝图灵机；首见 chance-randomness.md:235	reject_trunc
+chance-randomness	admissible subsequence	phrase	2	B_check	容许子序列	按不借助项值、仅凭序号与前段就能判定的规则自无限序列中抽取的子序列；与在册 admissible place selection＝容许位置选择 同族（同取“容许”）；张鸿林、葛显良编《英汉数学词汇》第三版（清华大学出版社 2018）admissible sequence 作“容许序列”，subsequence 作“子序列”，二者合成“容许子序列”；2026-12-29 检索，未标审定；首见 chance-randomness.md:180（另见 algorithmic-randomness:27、proofs:9、11）	registered
+chance-randomness	analyse chance	phrase	2	C_deferred	—	动词短语；首见 chance-randomness.basic-chance:77	reject_fragment
+chance-randomness	apparent counterexamples	phrase	2	C_deferred	—	泛称短语；首见 chance-randomness.md:293	reject_fragment
+chance-randomness	apparently required	phrase	2	C_deferred	—	副词短语；首见 chance-randomness.md:295	reject_fragment
+chance-randomness	approximated arbitrarily	phrase	2	C_deferred	—	分词短语；首见 chance-randomness.md:333	reject_fragment
+chance-randomness	arbitrary functions	phrase	2	C_deferred	—	泛称；首见 chance-randomness.md:136	reject_fragment
+chance-randomness	biased admissible	phrase	2	C_deferred	—	截断（biased admissible subsequences），缺 head；首见 chance-randomness.md:180	reject_trunc
+chance-randomness	biased admissible subsequences	phrase	2	C_deferred	—	术语性成立（有偏容许子序列），cap 已满留池；首见 chance-randomness.md:180	deferred
+chance-randomness	chance ascriptions	phrase	2	C_deferred	—	术语性弱（机遇归属语句），泛称；首见 chance-randomness.md:60	deferred
+chance-randomness	chance assuming	phrase	2	C_deferred	—	源文该键零命中；凭据类型：键形核	reject_fragment
+chance-randomness	chance distribution	phrase	2	C_deferred	—	术语性成立（机遇分布），在册 chance function＝机遇函数 为近族；cap 已满留池；首见 chance-randomness.md:440	deferred
+chance-randomness	chance lewis	phrase	2	C_deferred	—	人名拼接残片，源文该键零命中；凭据类型：键形核	reject_fragment
+chance-randomness	chance principle bcp	phrase	2	C_deferred	—	缩写＋词序拼接残片；首见 chance-randomness.md:42	reject_fragment
+chance-randomness	chances without	phrase	2	C_deferred	—	截断（Chances without chance? 类标题语境），缺宾语；首见 chance-randomness.md:456	reject_trunc
+chance-randomness	class problem	phrase	2	C_deferred	—	截断（reference class problem），在册 reference class＝参照类；首见 chance-randomness.md:311	reject_trunc
+chance-randomness	computable randomness	phrase	2	C_deferred	—	术语性成立（可计算随机性，Schnorr 检验刻画的随机性族），在册 schnorr randomness 为近似键；cap 已满留池；首见 chance-randomness.md:270	deferred
+chance-randomness	computable randomness etc	phrase	2	C_deferred	—	etc 拼接残片，源文该键零命中；凭据类型：键形核	reject_fragment
+chance-randomness	computable recursive	phrase	2	C_deferred	—	并列形容词残片，源文该键零命中；凭据类型：键形核	reject_fragment
+chance-randomness	connect chance	phrase	2	C_deferred	—	动词短语；首见 chance-randomness.md:17	reject_fragment
+chance-randomness	countable set	phrase	2	C_deferred	—	通用数学词（可数集），由在册 computably enumerable＝可计算枚举 分担；首见 chance-randomness.md:152	deferred
+chance-randomness	effective statistical	phrase	2	C_deferred	—	截断（effective statistical test），缺 head；首见 chance-randomness.md:331	reject_trunc
+chance-randomness	effectively computable functions	phrase	2	C_deferred	—	在册 effectively computable＝能行可计算 与 computable function＝可计算函数 的复合复数形，同指；申请并键；首见 chance-randomness.md:136	merge_request
+chance-randomness	effectively computable recursive	phrase	2	C_deferred	—	拼接残片，源文该键零命中；凭据类型：键形核	reject_fragment
+chance-randomness	effectively determined	phrase	2	C_deferred	—	术语性弱（能行可判定的），由在册 effectively computable 分担；首见 chance-randomness.md:168	deferred
+chance-randomness	enumerable set	phrase	2	C_deferred	—	术语性成立（可枚举集），在册 computably enumerable＝可计算枚举 为其标准形；首见 chance-randomness.algorithmic-randomness:87	deferred
+chance-randomness	every admissible	phrase	2	C_deferred	—	量化残片；首见 chance-randomness.md:128	reject_fragment
+chance-randomness	every computable	phrase	2	C_deferred	—	量化残片；首见 chance-randomness.md:270	reject_fragment
+chance-randomness	finite binary sequences	phrase	2	C_deferred	—	术语性成立（有限二进制序列），在册 binary sequence＝二进制序列 为上位；cap 已满留池；首见 chance-randomness.md:98	deferred
+chance-randomness	follows quickly	phrase	2	C_deferred	—	行文短语；首见 chance-randomness.md:138	reject_fragment
+chance-randomness	frequency differing	phrase	2	C_deferred	—	分词残片；首见 chance-randomness.md:331	reject_fragment
+chance-randomness	fundamental features	phrase	2	C_deferred	—	泛称；首见 chance-randomness.md:41	reject_fragment
+chance-randomness	humean account	phrase	2	C_deferred	—	学说类泛称（休谟式说明），在册 Humean supervenience 分担；首见 chance-randomness.md:460	deferred
+chance-randomness	hypothesis testing	phrase	2	C_deferred	—	术语性成立（假设检验），与本片 statistical test 近义、为更广的统计学名；cap 已满留池；首见 chance-randomness.algorithmic-randomness:19	deferred
+chance-randomness	immediate corollary	phrase	2	C_deferred	—	行文短语；首见 chance-randomness.md:221	reject_fragment
+chance-randomness	important qualifications	phrase	2	C_deferred	—	泛称短语；首见 chance-randomness.md:41	reject_fragment
+chance-randomness	independent fundamental	phrase	2	C_deferred	—	截断（independent fundamental features），缺 head；首见 chance-randomness.md:41	reject_trunc
+chance-randomness	independent fundamental features	phrase	2	C_deferred	—	术语性成立（独立基本特征，Lewis 休谟式机遇分析项），cap 已满留池；首见 chance-randomness.md:41	deferred
+chance-randomness	independent trials	phrase	2	C_deferred	—	术语性成立（独立试验），cap 已满留池；首见 chance-randomness.md:331	deferred
+chance-randomness	individual infinite	phrase	2	C_deferred	—	截断（individual infinite sequence），缺 head；首见 chance-randomness.md:102	reject_trunc
+chance-randomness	initial credence function	phrase	2	C_deferred	—	在册 credence function＝信念度函数 的限定复合形（初始信念度函数），同指；申请并键；首见 chance-randomness.md:41	merge_request
+chance-randomness	initial substring	phrase	2	C_deferred	—	术语性成立（初始子串），在册 initial subsequence＝初始子序列 为近义键；cap 已满留池；首见 chance-randomness.md:227	deferred
+chance-randomness	interesting features	phrase	2	C_deferred	—	泛称；首见 chance-randomness.md:375	reject_fragment
+chance-randomness	latter case	phrase	2	C_deferred	—	指代短语；首见 chance-randomness.md:329	reject_fragment
+chance-randomness	length initial	phrase	2	C_deferred	—	词序残片；首见 chance-randomness.md:333	reject_fragment
+chance-randomness	length initial subsequence	phrase	2	C_deferred	—	词序残片（initial subsequence of length n）；首见 chance-randomness.md:333	reject_fragment
+chance-randomness	lewis’ best	phrase	2	C_deferred	—	截断（Lewis’s best system analysis），在册 best system＝最佳系统；首见 chance-randomness.basic-chance:77	reject_trunc
+chance-randomness	like ours	phrase	2	C_deferred	—	介词短语；首见 chance-randomness.md:508	reject_fragment
+chance-randomness	mass phenomena’	phrase	2	C_deferred	—	所有格残片；首见 chance-randomness.md:512	reject_fragment
+chance-randomness	mathematically robust	phrase	2	C_deferred	—	形容词短语；首见 chance-randomness.md:144	reject_fragment
+chance-randomness	measure defined	phrase	2	C_deferred	—	分词残片；首见 chance-randomness.md:331	reject_fragment
+chance-randomness	natural classes	phrase	2	C_deferred	—	在册 natural kind＝自然种类（亦作“自然类”）的复数形，同指；申请并键；首见 chance-randomness.algorithmic-randomness:37（另见 basic-chance:87）	merge_request
+chance-randomness	non-random initial	phrase	2	C_deferred	—	截断（non-random initial conditions），缺 head；首见 chance-randomness.md:286	reject_trunc
+chance-randomness	normal sequence	phrase	2	C_deferred	—	术语性成立（正规序列），在册 borel normality＝博莱尔正规性 为性质侧；cap 已满留池；首见 chance-randomness.md:363	deferred
+chance-randomness	objections raised	phrase	2	C_deferred	—	行文短语；首见 chance-randomness.md:495	reject_fragment
+chance-randomness	obvious way	phrase	2	C_deferred	—	行文短语；首见 chance-randomness.md:246	reject_fragment
+chance-randomness	outcome chances	phrase	2	C_deferred	—	术语性弱（结果所带的机遇），由在册 chance function、possible outcomes 分担；首见 chance-randomness.md:331	deferred
+chance-randomness	perfectly legitimate	phrase	2	C_deferred	—	副词短语；首见 chance-randomness.md:76	reject_fragment
+chance-randomness	perfectly precise	phrase	2	C_deferred	—	副词短语；首见 chance-randomness.md:401	reject_fragment
+chance-randomness	possible future	phrase	2	C_deferred	—	截断（possible future states），缺 head；首见 chance-randomness.md:434	reject_trunc
+chance-randomness	prefix free	phrase	2	C_deferred	—	截断（prefix-free …），缺 head；在册 prefix-free kolmogorov complexity；首见 chance-randomness.md:233	reject_trunc
+chance-randomness	principle bcp	phrase	2	C_deferred	—	缩写词序残片，源文该键零命中；凭据类型：键形核	reject_fragment
+chance-randomness	problem arises	phrase	2	C_deferred	—	行文主谓；首见 chance-randomness.md:286	reject_fragment
+chance-randomness	randomness computable	phrase	2	C_deferred	—	词序残片，源文该键零命中；凭据类型：键形核	reject_fragment
+chance-randomness	randomness etc	phrase	2	C_deferred	—	etc 拼接残片，源文该键零命中；凭据类型：键形核	reject_fragment
+chance-randomness	randomness open	phrase	2	C_deferred	—	分词残片；首见 chance-randomness.md:21	reject_fragment
+chance-randomness	reasonable initial	phrase	2	C_deferred	—	截断（reasonable initial credence function），缺 head；首见 chance-randomness.md:41	reject_trunc
+chance-randomness	reasonable initial credence	phrase	2	C_deferred	—	截断（retional initial credence function 之 function），在册 credence function；首见 chance-randomness.md:41	reject_trunc
+chance-randomness	recursive significance tests	phrase	2	C_deferred	—	术语性成立（递归显著性检验），Martin-Löf 框架定义项；cap 已满留池；首见 chance-randomness.md:170	deferred
+chance-randomness	reductionist view	phrase	2	C_deferred	—	立场类泛称（还原论观点），由在册 Humean supervenience 族分担；首见 chance-randomness.md:41	deferred
+chance-randomness	reductive account	phrase	2	C_deferred	—	学说类泛称；首见 chance-randomness.md:549	deferred
+chance-randomness	robust notion	phrase	2	C_deferred	—	泛称短语；首见 chance-randomness.md:351	reject_fragment
+chance-randomness	schnorr randomness computable	phrase	2	C_deferred	—	拼接残片，源文该键零命中；凭据类型：键形核	reject_fragment
+chance-randomness	schnorr’s notion	phrase	2	C_deferred	—	指 Schnorr 随机性概念，在册 schnorr randomness＝Schnorr 随机性 为正面键；申请并键；首见 chance-randomness.md:266	merge_request
+chance-randomness	sequential significance	phrase	2	C_deferred	—	截断（sequential significance test），缺 head；首见 chance-randomness.md:337	reject_trunc
+chance-randomness	sequential test	phrase	2	C_deferred	—	术语性成立（序列检验，Martin-Löf 序列检验），cap 已满留池；首见 chance-randomness.md:252	deferred
+chance-randomness	stable trial principle’	phrase	2	C_deferred	—	所有格残片；首见 chance-randomness.md:44	reject_fragment
+chance-randomness	statistical hypothesis	phrase	2	C_deferred	—	术语性成立（统计假设），与本片 statistical test 配套；cap 已满留池；首见 chance-randomness.algorithmic-randomness:19	deferred
+chance-randomness	statistical hypothesis testing	phrase	2	C_deferred	—	术语性成立（统计假设检验），但与本片 statistical test、hypothesis testing 三重近义，留待并键总体裁量；首见 chance-randomness.algorithmic-randomness:19	deferred
+chance-randomness	sufficiently long	phrase	2	C_deferred	—	程度短语；首见 chance-randomness.md:248	reject_fragment
+chance-randomness	supplement chance-randomness initial-conditions	phrase	2	C_deferred	—	文件名残片；凭据类型：键形核	reject_fragment
+chance-randomness	trial device	phrase	2	C_deferred	—	术语性弱（试验装置），由在册 chance process 族分担；首见 chance-randomness.md:44	deferred
+chance-randomness	trial principle’	phrase	2	C_deferred	—	所有格残片；首见 chance-randomness.md:44	reject_fragment
+chance-randomness	universal prefix-free decompression	phrase	2	C_deferred	—	截断（… decompression algorithm），缺 head；首见 chance-randomness.md:233	reject_trunc
+chance-randomness	ville’s result	phrase	2	C_deferred	—	具名结果（维勒结果：vM-随机序列真包含于 ML-随机序列之外），汉译未定；cap 已满留池；首见 chance-randomness.md:161	deferred
+chance-randomness	von mises randomness	phrase	2	C_deferred	—	在册 vm-random sequences＝冯·米泽斯随机序列 为序列侧主键，本键为性质侧异名；申请并键或分行说明；首见 chance-randomness.md:172	merge_request
+chance-randomness	way sketched	phrase	2	C_deferred	—	分词残片；首见 chance-randomness.md:293	reject_fragment
+chance-randomness	widespread agreement	phrase	2	C_deferred	—	行文短语；首见 chance-randomness.md:37	reject_fragment
+consciousness-temporal	ordinary objective	phrase	2	C_deferred	—	截断（ordinary objective time），缺 head；在册 temporal experience 族；首见 consciousness-temporal.md:371	reject_trunc
+consciousness-temporal	perceive motion	phrase	2	C_deferred	—	动词短语；首见 consciousness-temporal.md:257	reject_fragment
+consciousness-temporal	perceptual systems	phrase	2	C_deferred	—	泛称（知觉系统）；首见 consciousness-temporal.md:323	deferred
+consciousness-temporal	phenomenon known	phrase	2	C_deferred	—	分词残片；首见 consciousness-temporal.specious-present:35	reject_fragment
+consciousness-temporal	phillips points	phrase	2	C_deferred	—	人名＋动词拼接；首见 consciousness-temporal.md:467	reject_fragment
+consciousness-temporal	principles james	phrase	2	C_deferred	—	词序残片（James’s principles）；首见 consciousness-temporal.md:139	reject_fragment
+consciousness-temporal	rapid succession	phrase	2	C_deferred	—	术语性弱（迅速接续），电影模型描述用语；首见 consciousness-temporal.md:225	deferred
+consciousness-temporal	sensory stimuli	phrase	2	C_deferred	—	泛称（感觉刺激）；首见 consciousness-temporal.md:475	deferred
+consciousness-temporal	shooting star	phrase	2	C_deferred	—	示例物名（流星）；首见 consciousness-temporal.md:83	reject_fragment
+consciousness-temporal	short delay	phrase	2	C_deferred	—	量度短语；首见 consciousness-temporal.md:569	reject_fragment
+consciousness-temporal	short duration	phrase	2	C_deferred	—	引文片段（the short duration of which …）；首见 consciousness-temporal.md:133	reject_fragment
+consciousness-temporal	single specious	phrase	2	C_deferred	—	截断（single specious present），缺 head；首见 consciousness-temporal.md:423	reject_trunc
+consciousness-temporal	single specious present	phrase	2	C_deferred	—	在册 specious present＝显似现在 的限定复合形（单一现似现在），同指单个时段；申请并键；首见 consciousness-temporal.md:423（另见 specious-present:18、49）	merge_request
+consciousness-temporal	smoothly back	phrase	2	C_deferred	—	副词残片；首见 consciousness-temporal.md:665	reject_fragment
+consciousness-temporal	stills	italic	2	C_deferred	—	术语性弱（静帧，电影模型类比用语，原文斜体标举）；首见 consciousness-temporal.md:23	deferred
+consciousness-temporal	temporal character	phrase	2	C_deferred	—	术语性弱（时间特征），行文复合语；首见 consciousness-temporal.md:277	deferred
+consciousness-temporal	temporal spread	phrase	2	B_check	时间铺展	一段内容在时间上占据宽度、其各部分被一同把握而非依次单独给予的那种分布形态；Dainton 时间意识模型的枢纽用语（specious-present:49 “a temporal spread of content”）；汉语未见定译，取 spread＝铺展 直译作“时间铺展”，2026-12-29 检索（赵猛〈时间性与触发现象学〉，《哲学研究》2023 年第 10 期以“时间延展”述 Dainton 延展模型，为近族而非本键）；首见 consciousness-temporal.md:57（§1.2；另见 specious-present:49）	registered
+consciousness-temporal	temporally extended experience	phrase	2	C_deferred	—	在册 temporally extended＝时间上延展的 与 temporal experience＝时间经验 的复合形，同指；申请并键或作别名；首见 consciousness-temporal.md:325	merge_request
+consciousness-temporal	time diagram	phrase	2	C_deferred	—	具名图示（胡塞尔时间图，Figure 4.1 标题 Husserl’s time diagram），属图示名而非概念称名；郭世恒〈胡塞尔现象学中的时间客观性问题〉（《哲学评鉴》2021）行文作“完整的时间图”；术语性不足，留池；首见 consciousness-temporal.md:305（另见 figdesc:27）	deferred
+consciousness-temporal	time pass	phrase	2	C_deferred	—	动词短语（time pass）；首见 consciousness-temporal.md:631	reject_fragment
+consciousness-temporal	time perception	phrase	2	B_check	时间知觉	个体对事件先后、时距与持续长短的知觉；陈群志〈詹姆士的时间哲学及其现象学效应〉（《学术月刊》2016 年第 4 期，哲学中国网转载 2017）将《心理学原理》第十五章 the perception of time 作“时间知觉”，何亭〈时间知觉的研究综述〉（《心理学进展》2019 年第 7 期）同，黄希庭 1993 定义亦以“时间知觉”为名；2026-12-29 检索，未标审定；首见 consciousness-temporal.md:567（另见 specious-present:169）	registered
+consciousness-temporal	vertical axes	phrase	2	C_deferred	—	图示部件名；首见 consciousness-temporal.figdesc:27	reject_fragment
+consciousness-temporal	well aware	phrase	2	C_deferred	—	副词短语；首见 consciousness-temporal.md:371	reject_fragment
+consciousness-temporal	white wall	phrase	2	C_deferred	—	示例物名；首见 consciousness-temporal.md:599	reject_fragment
+consciousness-temporal	within single	phrase	2	C_deferred	—	介词残片，源文该键零命中；凭据类型：键形核	reject_fragment
+consciousness-temporal	within single specious	phrase	2	C_deferred	—	词序残片，源文该键零命中；凭据类型：键形核	reject_fragment
+common-knowledge	thead tbody	phrase	5	C_deferred	—	HTML 表格标签残片，源文该键零命中；凭据类型：键形核	reject_fragment
+common-knowledge	weak links	phrase	5	B_check	弱连接	连接相识而非密友、能较快跨越不同群体的社会关系纽带，与强连接相对；Chwe（1999、2000）以之分析集体行动中的共同知识。汉语两形并行：社会学界多作“弱关系／强关系”（格兰诺维特、边燕杰），网络科学与社会化媒体研究多作“弱连接／强连接”（张敏、朱明星《信息资源管理学报》2015 年第 3 期；张胜兵〈弱连接对不同类型在线社交网络信息传播范围的影响研究〉2015）；本条与原文 link（非 Granovetter 的 tie）对形，取“弱连接”，2026-12-29 检索，未标审定；首见 common-knowledge.md:660（全篇 weak link(s) 6 处）	registered
+common-knowledge	game common	phrase	2	C_deferred	—	词序残片，源文该键零命中；凭据类型：键形核	reject_fragment
+common-knowledge	game common knowledge	phrase	2	C_deferred	—	词序残片（common knowledge of the game），在册 common knowledge＝共同知识；首见 common-knowledge.md:93	reject_trunc
+common-knowledge	immediately follows	phrase	2	C_deferred	—	行文短语；首见 common-knowledge.md:611	reject_fragment
+common-knowledge	immediately follows knows	phrase	2	C_deferred	—	行文短语（immediately follows that … knows）；首见 common-knowledge.md:611	reject_fragment
+common-knowledge	joanna’s best	phrase	2	C_deferred	—	截断（Joanna’s best response），在册 best response＝最优反应；首见 common-knowledge.md:696	reject_trunc
+common-knowledge	let denote	phrase	2	C_deferred	—	数学行文短语（let … denote）；首见 common-knowledge.md:580	reject_fragment
+common-knowledge	lizzi sends	phrase	2	C_deferred	—	主谓残片；首见 common-knowledge.md:700	reject_fragment
+common-knowledge	lizzi’s automatic	phrase	2	C_deferred	—	截断（Lizzi’s automatic confirmation），缺 head；首见 common-knowledge.md:700	reject_trunc
+common-knowledge	lizzi’s automatic confirmation	phrase	2	C_deferred	—	实例行文（Lizzi 的信件自动确证），非术语；首见 common-knowledge.md:700	reject_fragment
+common-knowledge	lizzi’s e-mail	phrase	2	C_deferred	—	实例物名；首见 common-knowledge.md:700	reject_fragment
+common-knowledge	objective aumann	phrase	2	C_deferred	—	截断（objective Aumann correlated equilibrium），缺 head；在册 aumann correlated equilibrium＝奥曼相关均衡；首见 common-knowledge.md:578	reject_trunc
+common-knowledge	objective aumann correlated	phrase	2	C_deferred	—	在册 aumann correlated equilibrium＝奥曼相关均衡 的限定语变体（客观奥曼相关均衡，命题 3.11 语境）；申请并键或按 D4 分行；首见 common-knowledge.proof3-11:11	merge_request
+common-knowledge	proof of lemma	topic	2	C_deferred	—	节标题泛称（Proof of Lemma 2.15），非术语；类型纠偏（原标 topic）；首见 common-knowledge.proof2-15:7	reject_fragment
+common-knowledge	proposition assume	phrase	2	C_deferred	—	源文该键零命中；凭据类型：键形核	reject_fragment
+common-knowledge	proposition bicchieri	phrase	2	C_deferred	—	人名拼接残片，源文该键零命中；凭据类型：键形核	reject_fragment
+common-knowledge	rational knows	phrase	2	C_deferred	—	词序残片，源文该键零命中；凭据类型：键形核	reject_fragment
+common-knowledge	reflexive indicator	phrase	2	C_deferred	—	术语性成立：Definition 2.10 界定 reflexive common indicator / common reflexive indicator，为共同信念推导链的技术项；汉语译形未获证（指示词为 indicator 的通行译法，但“自反指示”未见文献配对），待回源核；首见 common-knowledge.md:263（另见 proof2-11:9）	verify
+common-knowledge	since lizzi	phrase	2	C_deferred	—	连词残片；首见 common-knowledge.md:698	reject_fragment
+common-knowledge	since lizzi knows	phrase	2	C_deferred	—	连词残片（since Lizzi knows that …）；首见 common-knowledge.md:698	reject_fragment
+common-knowledge	strictly better	phrase	2	C_deferred	—	比较级用语（严格更优），博弈论偏好关系描述项，非概念称名；术语性不足，留池；首见 common-knowledge.md:51（另见 rubinsteinsproof:15）	deferred
+counterfactuals	uniqueness linearity	phrase	2	C_deferred	—	世界排序的约束名“uniqueness (linearity)”（§5.1 加粗条款，即无并列最近世界）；与在册 Uniqueness＝唯一性（限定摹状语境的唯一性）同形异义，按同形不同义分行原则申请另起一行（counterfactuals 相似性排序义），不并键；首见 counterfactuals.md:416（另见 debates:110、112）	merge_request
+counterfactuals	we’ll return	phrase	2	C_deferred	—	行文短语（We’ll return to …）；首见 counterfactuals.md:401（另见 debates:74）	reject_fragment

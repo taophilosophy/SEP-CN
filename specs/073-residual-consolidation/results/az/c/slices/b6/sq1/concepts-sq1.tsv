@@ -1,0 +1,5 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+intensional isomorphism	两个表达式由意义内容相同的成分以相同方式组合而成时所具有的同义关系，其要求强于 L-等价。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：intension；关联：intensional logic	D1	carnap
+physicalist language	以时空坐标与可公共检验的述语表述一切科学陈述的人工语言，用以取代现象主义语言充当统一科学的通用语。	科学、逻辑与数学.一般科学哲学	上位：linguistic framework；关联：protocol sentences；关联：physicalism	D1	carnap.reconstruct-sci-theories
+semantic systems	《意义与必然性》中为形式语言配置指称规则与内涵算子、以刻画表达式外延与内涵的整体框架。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：linguistic framework；关联：intension；关联：object language	D1	carnap
+statistical probability	以长期相对频率为取值、须由经验统计确定的概率概念，与逻辑概率（确证度）对举，卡尔纳普记作概率₂。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：objective probability；关联：relative frequency；关联：epistemic probability	D1	carnap.inductive-logic

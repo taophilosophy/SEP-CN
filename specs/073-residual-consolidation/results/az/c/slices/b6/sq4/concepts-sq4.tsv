@@ -1,0 +1,5 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+co-designating names	所指对象相同而所表达语义可以不同、在内涵语境中不能保真互换的表达式类。	形而上学与认识论.语言哲学	上位：complex name；关联：intension；关联：denotation	D1	church
+indirect sense	表达式处于非通行句法位置时表达、并由之确定其通行所指的中间语义层。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：intension；关联：customary senses；关联：sense and reference	D1	church
+propositional concepts	分层内涵系统中以真值为所指、其自身又居于更高类型层级的语义实体。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：individual concepts；关联：proposition；关联：Type Theory	D1	church
+semantical predicate	形式系统内用以表达词项与所指或真之间语义关系、并受专门公设约束的表达式类。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：predicate logic；关联：metalanguage；关联：object language	D1	church

@@ -1,0 +1,284 @@
+slug	key	type	freq	grade	translation	basis	exit
+carnap	carnapian meaning postulates	phrase	2	C_deferred	卡尔纳普式意义公设	组合形＝Carnapian＋在册 meaning postulates＝意义公设，人名限定语不构成新键，按变体并入、不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.carnap-quine.md:61；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	carnapian tolerance	phrase	2	C_deferred	卡尔纳普式宽容	概念负载由在册 principle of tolerance＝宽容原则 承担，本条为形容词变体，不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:41；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	cast doubt	phrase	2	C_deferred	—	非术语：英文习语（“使人生疑”），检索噪声；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:13；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	categorial concepts	phrase	2	C_deferred	范畴概念	原文引号内指“对一切知识之表述具有根本性的最一般框架”所含概念，属卡尔纳普纲领用语，两文件三处语境（carnap.md:53、carnap.tolerance-metaphysics.md:137、139）；中译形未见可核文献，资质待回源；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:53；凭据类型：键形核（概念称名待回源）	deferred
+carnap	categoricity question	phrase	2	C_deferred	范畴性问题	在册已有 categoricity problem＝范畴性问题，本条为 question 变体，按变体并入、不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:245；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	central role	phrase	2	C_deferred	—	非术语：动词短语（“起核心作用”），无概念界定；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:31；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	certain cases	phrase	2	C_deferred	—	非术语：不定限定语加泛称（“某些情形”）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.methodology.md:73；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	certain confidence	phrase	2	C_deferred	—	截断形：缺中心词 level，完整形见 confidence level 一条；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.inductive-logic.md:97；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	certain confidence level	phrase	2	C_deferred	置信水平	泛称表述（“确证到某一置信水平”），概念负载由在册 confirmation measures＝确证测度 与 confidence interval＝置信区间 分担，不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.inductive-logic.md:97；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	certain constraints	phrase	2	C_deferred	—	非术语：不定限定语加泛称（“某些约束”）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:245；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	certain purposes	phrase	2	C_deferred	—	非术语：不定限定语加泛称（“某些目的”）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:261；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	changed course	phrase	2	C_deferred	—	非术语：动词短语（“改变方向”）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.inductive-logic.md:105；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	characterizes carnap’s	phrase	2	C_deferred	—	非术语：动词加人名所有格残片；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	characterizes carnap’s definition	phrase	2	C_deferred	—	非术语：动宾句片段（“刻画卡尔纳普的定义”），非概念名；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	choice	quoted	2	C_deferred	—	非术语：引号外单词（原文泛指在元层面对构造系统解释方式的取舍），termhood 不足；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:42；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	chosen prior	phrase	2	C_deferred	—	非术语：过去分词短语（“先行选定”），无名词中心词；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:245；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	claim concerning	phrase	2	C_deferred	—	非术语：名词加介词残片（“关于……的主张”）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.reconstruct-sci-theories.md:38；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	class carnap	phrase	2	C_deferred	—	非术语：泛词与人名拼接残片（a class Carnap gave）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:317；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	classes	italic	2	C_deferred	—	非术语：单词片段（原文语境为 quality classes，在册 quality classes＝性质类）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:80；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	conceptual resources	phrase	2	C_deferred	—	非术语：泛称组合（“概念资源”），无独立界定，负载由在册 conceptual system＝概念系统 与 linguistic framework＝语言框架 分担；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:27；凭据类型：在册比对核（terms.tbx 键与译形）	reject_fragment
+carnap	conceptual system	phrase	2	C_deferred	概念系统	在册已有 conceptual system＝概念系统（首见 concepts），本条为同形重复采集，不得重复登记、不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:79；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	conceptual systems	phrase	2	C_deferred	概念系统	单复数变体；在册 conceptual system＝概念系统 已收，按变体并入、不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:79；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	concerned carnap	phrase	2	C_deferred	—	非术语：介词短语与人名拼接残片（as far as … is concerned）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:35；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	confidence level	phrase	2	C_deferred	置信水平	统计学通行词，本条仅作一般量化表述（“确证到某一置信水平”）；在册 confidence interval＝置信区间 为近族，非本条专立术语；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.inductive-logic.md:97；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	confirmation carnap	phrase	2	C_deferred	—	非术语：名词与人名拼接残片（数值确证度表述邻接）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:25；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	connectives uniquely	phrase	2	C_deferred	—	非术语：名词与副词邻接残片（logical connectives *uniquely*）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:245；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	consequence valid	phrase	2	C_deferred	—	非术语：c-terms 枚举拼接残片（consequence, valid）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	consequence valid contravalid	phrase	2	C_deferred	—	非术语：c-terms 枚举拼接残片（consequence, valid, contravalid）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	constitution system carnap	phrase	2	C_deferred	—	非术语：在册术语与段内人名拼接残片；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:171；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	constructed	quoted	2	C_deferred	—	非术语：过去分词（原文作定语，指实际构造出的现象主义系统）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:44；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	constructed linguistic	phrase	2	C_deferred	—	截断形：缺中心词 frameworks；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.carnap-quine.md:75；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	constructed linguistic frameworks	phrase	2	C_deferred	构造的语言框架	复合形＝constructed＋在册 linguistic framework＝语言框架，按复合形并入、不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.carnap-quine.md:75；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	constructed object	phrase	2	C_deferred	—	截断形：原文为 constructed object languages，缺中心词 languages；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:23；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	constructed system	phrase	2	C_deferred	—	截断形：原文出自拜尔 1963 年论文题“Advantages of Constructed Systems over Natural Languages”，属篇题残片，工作行走 work_line 侧；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:593；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	constructions sets	phrase	2	C_deferred	—	非术语：并列枚举残片（constructions (sets, sequences)）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.reconstruct-sci-theories.md:174；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	containing categorial	phrase	2	C_deferred	—	截断形：缺中心词 concepts；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:53；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	contemporary terminology	phrase	2	C_deferred	—	非术语：泛称（“当代术语”），原文用作对照提示；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.semantics.md:9；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	content synonymous	phrase	2	C_deferred	—	非术语：c-terms 枚举拼接残片（content, synonymous）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	contravalid determinate	phrase	2	C_deferred	—	非术语：c-terms 枚举拼接残片；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	contravalid determinate incompatible	phrase	2	C_deferred	—	非术语：c-terms 枚举拼接残片；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	countably infinite	phrase	2	C_deferred	可数无穷	数学通行词（可数无限序集），两文件两处语境，原文见归纳逻辑的可计算假说批评；属普通技术词汇，不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.inductive-logic.md:137；凭据类型：键形核（数学通行词判定）	deferred
+carnap	criticize carnapian	phrase	2	C_deferred	—	非术语：动词加形容词残片；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.carnap-quine.md:77；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	d-terms	quoted	2	C_deferred	d 词项	《语言的逻辑句法》§47–48 成对分类之一（derivable、proof、demonstrable、refutable、decidable），原文引号内命名，属本条核心句法术语；中译形未见可核文献（叶峰中译前言只述“后承”未及该分名），资质待回源；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.syntax.md:61；凭据类型：键形核（概念称名待回源）	deferred
+carnap	dark blue	phrase	2	C_deferred	—	非术语：颜色词例（部分相似性示例）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:52；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	david lewis’s	phrase	2	C_deferred	—	非术语：人名所有格残片（缺中心词 credence functions）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.inductive-logic.md:19；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	decisions concerning	phrase	2	C_deferred	—	非术语：名词加介词残片；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.reconstruct-sci-theories.md:250；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	decisive influence	phrase	2	C_deferred	—	非术语：形容词加泛称（“决定性影响”），非概念名；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:247；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	deductive structure	phrase	2	C_deferred	演绎结构	理论重构语境的可指称概念（“揭示理论的演绎结构与经验内容”），与在册 empirical content＝经验内容 并列出现；中译形未见可核文献，资质待回源；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.reconstruct-sci-theories.md:9；凭据类型：键形核（概念称名待回源）	deferred
+carnap	deductively	italic	2	C_deferred	—	非术语：单字副词（原文作统一科学方式的状语）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:117；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	defining analyticity	phrase	2	C_deferred	—	非术语：动名词短语；概念负载由在册 analyticity＝分析性 与 meaning postulates＝意义公设 承担；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.carnap-quine.md:61；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	defining concepts	phrase	2	C_deferred	—	非术语：动名词短语；负载由在册 explication＝阐释 承担；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:80；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	defining three-dimensional	phrase	2	C_deferred	—	截断形：缺中心词 space；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:116；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	defining three-dimensional space	phrase	2	C_deferred	—	非术语：动名词短语（“从二维视域定义三维空间”），属对《构造》的批评议题名，非概念称名；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:116；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	degree-of-belief functions	phrase	2	C_deferred	置信度函数	组合形＝degree-of-belief＋functions；在册 degree of belief / degrees of belief＝置信度（亦作“信念度”）已收，按复合形并入、不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.inductive-logic.md:13；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	degrees centigrade	phrase	2	C_deferred	—	非术语：计量单位表述（25 degrees centigrade），阐释层级示例，两文件两处语境；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.methodology.md:29；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	demonstrable refutable	phrase	2	C_deferred	—	非术语：d-terms 枚举拼接残片（demonstrable, refutable）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	demonstrable refutable decidable	phrase	2	C_deferred	—	非术语：d-terms 枚举拼接残片；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	der logische	phrase	2	C_deferred	—	截断形：德语书名 *Der logische Aufbau der Welt*（《世界的逻辑构造》）的前半，缺中心词 Aufbau；工作行走 work_line、键为残片故不入术语；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:100；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	der sprache	phrase	2	C_deferred	—	截断形：德语书名 *Logische Syntax der Sprache*（《语言的逻辑句法》）的后半，缺首词 Logische；工作行走 work_line、键为残片故不入术语；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:29；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	derivability	italic	2	C_deferred	可导出性	《语言的逻辑句法》§47 d 词项之一（derivable／derivability），原文斜体单词，属本条核心句法术语；在册 derivability conditions＝可导出性条件 为另一键（哥德尔可导出性条件），本键为其词根形；中译形有“可导出性”可承（与在册同形），资质待回源；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.carnap-quine.md:61；凭据类型：键形核（概念称名待回源）	deferred
+carnap	derivable proof	phrase	2	C_deferred	—	非术语：d-terms 枚举拼接残片（derivable, proof）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	derivable proof demonstrable	phrase	2	C_deferred	—	非术语：d-terms 枚举拼接残片；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	derivation inference	phrase	2	C_deferred	—	非术语：并列枚举残片（derivation, inference），原文用以释 transformation rules；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:245；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	descriptive sentences	phrase	2	C_deferred	描述语句	《语言的逻辑句法》§50 与逻辑语句对举的一类句子（由描述符号构成、可真可假），仅 carnap.carnap-quine.md:59 一处字面命中；中译形未见可核文献（叶峰中译前言未及该对举），资质待回源；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.carnap-quine.md:59；凭据类型：键形核（概念称名待回源）	deferred
+carnap	detailed discussion	phrase	2	C_deferred	—	非术语：形容词加泛称（“更详细的讨论”），非概念名；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:66；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	detailed reconstruction	phrase	2	C_deferred	—	非术语：形容词加泛称（“细致重构”），原文作一般描述；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:74；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	determinate incompatible	phrase	2	C_deferred	—	非术语：c-terms 枚举拼接残片（determinate, incompatible）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	determinate incompatible content	phrase	2	C_deferred	—	非术语：c-terms 枚举拼接残片（determinate, incompatible, content）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	determined confirmation	phrase	2	C_deferred	—	截断形：缺限定语 uniquely 与中心词 measure（uniquely determined confirmation measure）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.inductive-logic.md:23；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	determined confirmation measure	phrase	2	C_deferred	—	截断形：缺限定语 uniquely（uniquely determined confirmation measure＝唯一确定的确认测度）；在册 confirmation measures＝确证测度 已收中心词，本键为残片故不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.inductive-logic.md:23；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	determined prior	phrase	2	C_deferred	—	非术语：被动分词短语（are determined prior to…，“先于……而定”），无名词中心词；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:245；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	determined solely	phrase	2	C_deferred	—	非术语：被动分词短语（“仅由……决定”）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:253；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	disregarded particular	phrase	2	C_deferred	—	非术语：句片段（interpretations be disregarded, a particular…）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	disregarded particular fixed	phrase	2	C_deferred	—	非术语：句片段（同上，接 fixed interpretation）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	distinctive properties	phrase	2	C_deferred	—	非术语：形容词加泛称（“若干独特属性”），无概念界定；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:120；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	divided commentators	phrase	2	C_deferred	—	非术语：动宾片段（what has most divided commentators）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:205；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	dutilh novaes reck	phrase	2	C_deferred	—	非术语：两位作者姓氏并置的引注残片（Dutilh Novaes & Reck 2017）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:19；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	early papers	phrase	2	C_deferred	—	非术语：泛称（“早期论文”）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:113；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	elementarerlebnisse	quoted	2	C_deferred	基本经验	德语原词（Elementarerlebnisse），原文以括号同位语释为 elementary experiences；在册 elementary experiences＝基本经验 已收同一概念，本键为德语形，按变体并入、不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:52；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	elements	italic	2	C_deferred	—	非术语：单词片段（basic elements 的中心词缺席，原文为 basic elements of the system）；负载由在册 elementary experiences＝基本经验 承担；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:52；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	empirical grounds	phrase	2	C_deferred	—	非术语：介词短语（on empirical grounds，“凭经验根据”）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:80；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	empirical observation	phrase	2	C_deferred	—	非术语：形容词加泛称（“经验观察”），全部语境均嵌于 empirical observation sentences；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:67；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	empirical observation sentences	phrase	2	C_deferred	经验观察语句	变体：emprical observation＋sentences；在册 observation sentences＝观察句 已收，按变体并入、不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:67；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	encountered steadfast	phrase	2	C_deferred	—	非术语：动宾片段（encountered steadfast and vocal resistance）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:205；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	english-speaking tradition	phrase	2	C_deferred	—	非术语：形容词加泛称（“英语世界传统”），原文为史述描述；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:181；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	english-speaking world	phrase	2	C_deferred	—	非术语：形容词加泛称（“英语世界”）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:179；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	entire english-speaking	phrase	2	C_deferred	—	截断形：缺中心词 tradition；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:181；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	entire english-speaking tradition	phrase	2	C_deferred	—	非术语：限定语加泛称（“整个英语世界传统”），史述描述；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:181；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	entities properties	phrase	2	C_deferred	—	非术语：并列括号残片（entities (properties or classes…)）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.methodology.md:71；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	enumerates various	phrase	2	C_deferred	—	非术语：动宾残片（enumerates various possible requirements）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:321；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	enumerates various possible	phrase	2	C_deferred	—	非术语：动宾残片（同上）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:321；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	epistemological	italic	2	C_deferred	—	非术语：单词（原文斜体作定语，epistemological purposes）；termhood 不足；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:50；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	essentially equivalent	phrase	2	C_deferred	—	非术语：副词加形容词片段（“本质等价”），无名词中心词；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	evaluates formulas	phrase	2	C_deferred	—	非术语：动宾片段（evaluates formulas at possible worlds）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:247；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	every statement	phrase	2	C_deferred	—	非术语：全称量词加泛称（“每一语句”），检索片段；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.methodology.md:31；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	everyday language	phrase	2	C_deferred	日常语言	变体：与在册 ordinary language＝日常语言 同指（explicandum 可属日常语言或前此探究阶段），按变体并入、不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.methodology.md:25；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	exclusive bases	phrase	2	C_deferred	—	截断形：缺限定语 mutually（mutually exclusive bases）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:321；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	existence questions	phrase	2	C_deferred	存在问句	泛称（“存在问句”），其概念负载由在册 external questions／internal questions＝外部问题／内部问题 承载，不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:277；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	existing scientific	phrase	2	C_deferred	—	截断形：缺中心词 languages（existing scientific languages）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.carnap-quine.md:75；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	explained away	phrase	2	C_deferred	—	非术语：动词短语（reference explained away，“把指称解释掉”），布兰顿纲领用语片段；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:225；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	explosive revolutionary	phrase	2	C_deferred	—	截断形：缺中心词 force；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:205；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	explosive revolutionary force	phrase	2	C_deferred	—	非术语：修辞性描述（“爆炸性的革命力量”），非概念名；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:205；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	expression’s intension	phrase	2	C_deferred	表达式内涵	所有格变体：在册 intension＝内涵 已收，本键为“表达式之……”的组合形，按变体并入、不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:253；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	extended qualities	phrase	2	C_deferred	延展性质	《构造》准分析用语：相似圈所重构、在非正式说法中由基本经验例示的“延展性质”（如色域中的区域），与点状性质对举，仅 carnap.aufbau.md:80 一处；陈启伟译本目录无此条可核，资质待回源；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:80；凭据类型：键形核（概念称名待回源）	deferred
+carnap	extended tarski’s	phrase	2	C_deferred	—	截断形：缺中心词 extensional semantics；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:247；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	extended tarski’s extensional	phrase	2	C_deferred	—	截断形：缺中心词 semantics；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:247；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	extends tarski’s	phrase	2	C_deferred	—	非术语：动词加人名所有格残片（Carnap’s semantics extends Tarski’s by…）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:253；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	extensional semantics	phrase	2	C_deferred	外延语义学	塔斯基式外延语义学的通行称名，两部补充页两处语境（carnap.md:247、carnap.semantics.md:15）；在册只收 intensional semantics＝内涵语义学，缺其对称键；未见审定名词库直接命中，资质待回源；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.semantics.md:15；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	extensionality thesis	phrase	2	C_deferred	外延性论题	原文指“自然语言中无关于同义性的事实的论题”，卡尔纳普明言不主张；在册 extensionality＝外延性 为上位，本键为论题形；中译形未见可核文献，资质待回源；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.semantics.md:82；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	external existence	phrase	2	C_deferred	—	截断形：缺中心词 question（external existence question）；负载由在册 external questions＝外部问题 承担；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.reconstruct-sci-theories.md:354；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	factual content	phrase	2	C_deferred	事实内容	《可检验性与意义》时期用语：每一语句 A 皆配一“代表句”，用以表达 A 的事实内容，与逻辑内容对举；三文件三处语境；中译形未见可核文献，资质待回源；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.carnap-quine.md:61；凭据类型：键形核（概念称名待回源）	deferred
+carnap	famous paradox	phrase	2	C_deferred	—	截断形：缺专名中心词（the famous Paradox of Confirmation）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.methodology.md:31；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	fell swoop	phrase	2	C_deferred	—	非术语：英文习语（in one fell swoop，“一举”）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.carnap-quine.md:33；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	final chapter	phrase	2	C_deferred	—	非术语：章节指称残片（the final chapter of the Aufbau）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:171；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	final step	phrase	2	C_deferred	—	非术语：章节／论证步骤指称（the final step into the “world of physics”）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:120；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	finally appeared	phrase	2	C_deferred	—	非术语：副词加动词片段（the Aufbau finally appeared in English）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:106；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	finitely restricted	phrase	2	C_deferred	有穷受限	原文作 “molecular” language 的界定：只允许有穷受限的量化的语言；属卡尔纳普早期语言观的技术描述；中译形未见可核文献，资质待回源；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:57；凭据类型：键形核（概念称名待回源）	deferred
+carnap	fixed interpretation	phrase	2	C_deferred	固定解释	原文指语法方法所默认的某种固定语义解释（a particular fixed interpretation is implicitly assumed）；逻辑学通行词，与在册 material mode／formal mode 族分担，不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（普通技术词汇判定）	deferred
+carnap	focus specifically	phrase	2	C_deferred	—	非术语：动词加副词残片（to focus specifically on…）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:223；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	follows logically	phrase	2	C_deferred	—	非术语：动词短语（it follows logically from…）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.carnap-quine.md:57；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	formal carnap	phrase	2	C_deferred	—	非术语：形容词与人名拼接残片（a formal… Carnapian framework）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:25；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	formal learning	phrase	2	C_deferred	—	截断形：缺中心词 theory（formal learning theory）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.inductive-logic.md:137；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	formal precision	phrase	2	C_deferred	—	非术语：形容词加泛称（“形式精确性”），原文作程度描述；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:32；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	formal theories	phrase	2	C_deferred	—	非术语：形容词加泛称（“形式理论”），原文用以界定 logic is syntactical；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:209；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	formally constructed system	phrase	2	C_deferred	—	非术语：形容词短语（“严格形式构造的系统”），原文作一般描述；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.semantics.md:9；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	frameworks compare	phrase	2	C_deferred	—	非术语：名词与动词拼接残片（formal frameworks (compare the main entry)）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.carnap-quine.md:37；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	frameworks without	phrase	2	C_deferred	—	非术语：名词加介词残片（frameworks without being an explicatum）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.carnap-quine.md:47；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	frege russell	phrase	2	C_deferred	—	非术语：两位作者姓氏并置的引注残片（Frege、Russell）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:105；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	friedman pointed	phrase	2	C_deferred	—	非术语：人名加动词残片（Friedman pointed out）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:181；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	function symbol	phrase	2	C_deferred	函数符号	原文指色彩配置函项 col（the color assignment function symbol）；逻辑／数学通行技术词，在册 function／symbol 族未见专门键，普通技术词汇不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:128；凭据类型：键形核（普通技术词汇判定）	deferred
+carnap	fundamental change	phrase	2	C_deferred	—	非术语：形容词加泛称（“根本性变化”），原文描述术语变迁；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.inductive-logic.md:27；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	fundamental importance	phrase	2	C_deferred	—	非术语：形容词加泛称（“根本重要性”）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:93；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	general ones	phrase	2	C_deferred	—	非术语：形容词加代词（“较一般的那些”），回指 observation statements；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:239；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	general survey	phrase	2	C_deferred	—	非术语：形容词加泛称（“一般综述”），文献指引用语；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.carnap-quine.md:81；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	good deal	phrase	2	C_deferred	—	非术语：英文量词短语（a good deal of attention）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:19；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	hardly discussed	phrase	2	C_deferred	—	非术语：副词加动词片段（was hardly discussed）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:203；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	higher-order quantification	phrase	2	C_deferred	高阶量化	逻辑学通行词（对属性、关系、函项的量化）；在册 higher-order logic＝高阶逻辑 为上位，本键为运算形，不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.reconstruct-sci-theories.md:196；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	highly influential	phrase	2	C_deferred	—	非术语：副词加形容词片段（has become highly influential）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:101；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	himself understood	phrase	2	C_deferred	—	非术语：反身代词加动词片段（Gödel himself understood that…）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:223；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	historical issues	phrase	2	C_deferred	—	非术语：形容词加泛称（“历史问题”）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	hyperintensional	italic	2	C_deferred	超内涵的	原文引号内形容词（“hyperintensional” semantics），指比内涵更细的意义区分；汉语哲学文献有“超内涵的”用法可承（与在册 intension＝内涵 同族），资质待回源；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:261；凭据类型：键形核（概念称名待回源）	deferred
+carnap	hyperintensional semantics	phrase	2	C_deferred	超内涵语义学	组合形＝hyperintensional＋在册 semantics 族；本键为“形容词＋语义学”，概念负载由在册 intensional semantics＝内涵语义学 与 hyperintensional 一条分担；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:261；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	identity statements	phrase	2	C_deferred	同一性语句	逻辑学通行词（两个单称词项同一的语句），两文件两处语境，原文以之说明常项的“依逻辑”互异约定；属普通技术词汇，不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.inductive-logic.md:27；凭据类型：键形核（普通技术词汇判定）	deferred
+carnap	include similar	phrase	2	C_deferred	—	非术语：动词短语（they might include similar auditory…）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:52；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	include similar auditory	phrase	2	C_deferred	—	非术语：动词短语残片（include similar auditory or tactile sensations）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:52；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	includes atomic	phrase	2	C_deferred	—	截断形：缺中心词 sentences；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:257；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	includes atomic sentences	phrase	2	C_deferred	—	非术语：动宾片段（X only includes atomic sentences or negations）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:257；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	including carnap	phrase	2	C_deferred	—	非术语：介词加人名拼接残片（including Carnap himself）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:233；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	including higher-order	phrase	2	C_deferred	—	截断形：缺中心词 variables（including higher-order variables）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.syntax.md:25；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	incompatible content	phrase	2	C_deferred	—	非术语：c-terms 枚举拼接残片（incompatible, content）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	incompatible content synonymous	phrase	2	C_deferred	—	非术语：c-terms 枚举拼接残片（incompatible, content, synonymous）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	incorrect	quoted	2	C_deferred	—	非术语：引号外形容词（a formally incorrect definition）；termhood 不足；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.carnap-quine.md:49；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	indeed logical	phrase	2	C_deferred	—	非术语：副词加形容词片段（was indeed logical in the… sense）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:303；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	indefinite language	phrase	2	C_deferred	不定语言	《语言的逻辑句法》语言 II 的定性：容纳不可判定公式与无限制量化的“不定”语言（与 definite 语言对举），仅 carnap.tolerance-metaphysics.md:25 一处；在册 indefinite＝不定的 为词根，未见审定译形，资质待回源；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.tolerance-metaphysics.md:25；凭据类型：键形核（概念称名待回源）	deferred
+carnap	individual perception	phrase	2	C_deferred	—	非术语：形容词加泛称（“个体的知觉”），史述描述；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:181；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	individual variables	phrase	2	C_deferred	个体变元	逻辑学通行词；在册 individual constants＝个体常项 为其对称键，本键未见独立条目；同键已由 church 片（queue-4）另列，本片避免重复裁定，按普通技术词汇不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.inductive-logic.md:27；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	inductive method	phrase	2	C_deferred	归纳方法	卡尔纳普归纳逻辑的核心称名（“归纳方法的取舍”、λ 连续统，书名《归纳方法的连续统》即由此），两文件十五处语境；本片联网核过英文原书名与 λ 系统语义（Carnap 1952 原书摘要），中译形未见审定库直接命中；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.inductive-logic.md:103；凭据类型：键形核（概念称名可立，cap 受限）	deferred
+carnap	inexact concept	phrase	2	C_deferred	—	非术语：形容词加泛称（“不精确的概念”），阐释理论的 explicandum 描述；负载由在册 explication＝阐释 承担；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.methodology.md:25；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	informal explanations	phrase	2	C_deferred	非正式说明	原文用以区分构造系统内术语与非正式说明中的术语（§75–81 的 K 记法），属《构造》体例用语；中译形未见可核文献，资质待回源；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:54；凭据类型：键形核（概念称名待回源）	deferred
+carnap	inhaltlicher deutung	foreign	2	C_deferred	—	非术语：德语短语（bei inhaltlicher Deutung，“在实质解释下”），原文方括号内夹注，属 material interpretation 的德语原词；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	intended purposes	phrase	2	C_deferred	—	非术语：形容词加泛称（for its intended purposes），“预期用途”；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.carnap-quine.md:49；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	interpretation bei	phrase	2	C_deferred	—	非术语：名词加德语介词残片；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	interpretation bei inhaltlicher	phrase	2	C_deferred	—	非术语：方括号内夹注残片；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	interpreted languages	phrase	2	C_deferred	解释语言	原文指语言 I、II 实为已解释的语言（并非纯粹形式系统），仅 carnap.md:217 一处字面命中（另处为无 the 的形容词变体），属本条关键论点；中译形未见可核文献，资质待回源；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（概念称名待回源）	deferred
+carnap	intuitive	quoted	2	C_deferred	—	非术语：引号外形容词（carried out for the most part intuitively）；termhood 不足；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:22；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	isomorphisms one-to-one	phrase	2	C_deferred	—	非术语：术语与短语邻接残片（isomorphisms (one-to-one and onto…)）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:74；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	jeffrey carnap	phrase	2	C_deferred	—	非术语：人名与 slug 拼接残片（edited by Richard Jeffrey), Carnap extended…）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.inductive-logic.md:123；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	kant peirce	phrase	2	C_deferred	—	非术语：两位哲学家姓氏并置的引注残片（Aristotle, Leibniz, Kant, Peirce…）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:53；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	know	italic	2	C_deferred	—	非术语：单字动词（含义过泛，检索噪声，原文语境为 “objective knowledge”）；termhood 不足；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:7；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	knowledge despite	phrase	2	C_deferred	—	非术语：名词加介词残片（objective knowledge despite the subjective starting point）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:181；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	kutz mossakowski	phrase	2	C_deferred	—	非术语：三位作者姓氏并置的引注残片（Kutz, Mossakowski, and Lücke 2010）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:205；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	language built	phrase	2	C_deferred	—	非术语：名词加动词残片（Montague’s intensional semantics for natural language built on Carnap’s semantics）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:247；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	language choice	phrase	2	C_deferred	语言选择	原文以之指“对语言框架或阐释的取舍”，与在册 principle of tolerance＝宽容原则 同族但为另一表述（语言选择非目的本身），两文件两处语境；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:47；凭据类型：键形核（概念称名待回源）	deferred
+carnap	language includes	phrase	2	C_deferred	—	非术语：名词加动词残片（the vocabulary of any such language includes individual constants）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.inductive-logic.md:27；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	language remained	phrase	2	C_deferred	—	非术语：名词加动词残片（reconstructing scientific theoretical language remained a distant goal）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:315；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	languages	quoted	2	C_deferred	—	非术语：单词（语词过泛，原文 the syntax of languages is developed…）；termhood 不足；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:32；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	languages developed	phrase	2	C_deferred	—	非术语：名词加动词残片（the precision of constructed languages developed very gradually）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.methodology.md:45；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	languages without	phrase	2	C_deferred	—	非术语：名词加介词残片（languages without reference to the meanings of any terms）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	late work	phrase	2	C_deferred	—	非术语：形容词加泛称（“晚期工作”），原文作时段指称；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.inductive-logic.md:123；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	learning theory	phrase	2	C_deferred	学习理论	原文指形式学习理论（formal learning theory，Schulte 2017 综述），术语性可立惟本键为截断形（缺 formal），且本件 cap 已由 sq1 占满；首见 carnap.inductive-logic.md:137；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	leaving open	phrase	2	C_deferred	—	非术语：动词短语（leaving open what the structure in question is a structure of）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.reconstruct-sci-theories.md:338；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	left behind	phrase	2	C_deferred	—	非术语：动词短语（which he had left behind during the Vienna years）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:235；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	left-middle corner	phrase	2	C_deferred	—	非术语：视域方位词例（the left-middle corner of one’s visual field）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:52；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	left-upper corner	phrase	2	C_deferred	—	非术语：视域方位词例（the left-upper corner of one’s visual field）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:52；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	leibniz kant	phrase	2	C_deferred	—	非术语：两位哲学家姓氏并置的引注残片；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:53；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	leibniz kant peirce	phrase	2	C_deferred	—	非术语：三位哲学家姓氏并置的引注残片；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:53；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	less exact	phrase	2	C_deferred	—	非术语：比较级形容词片段（became more liberal and less exacting）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:53；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	lewis’s method	phrase	2	C_deferred	—	非术语：人名所有格加泛称（Lewis’s method，“刘易斯方法”），原文指拉姆齐—卡尔纳普—刘易斯法；负载由在册 ramsey sentence＝拉姆齐语句 与 canberra plan＝堪培拉计划 分担；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.reconstruct-sci-theories.md:240；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	light blue	phrase	2	C_deferred	—	非术语：颜色词例；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:52；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	linguistic accounts	phrase	2	C_deferred	—	非术语：形容词加泛称（the “linguistic” accounts of the foundations of mathematics）；原文引号内为哥德尔批评对象的泛称；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:223；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	linguistic frameworks without	phrase	2	C_deferred	—	非术语：在册术语加介词残片（linguistic frameworks without being an explicatum）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.carnap-quine.md:47；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	linguistic representations	phrase	2	C_deferred	—	非术语：形容词加泛称（“语言表征”），原文作“事实构型及其语言表征”的对应描述；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:187；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	literal sense	phrase	2	C_deferred	—	非术语：介词短语（in any literal sense，“就字面意义而言”）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:109；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	lively debate	phrase	2	C_deferred	—	非术语：形容词加泛称（“热烈争论”）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:245；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	logic of science	quoted	2	C_deferred	科学逻辑	卡尔纳普核心称名（德文 Wissenschaftslogik），《科学逻辑的任务》篇名与《语言的逻辑句法》§1 均以此为纲领名，五文件十一处语境；本片联网核过德文原词、英文篇题与日文学界“科学論理”对应；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.syntax.md:73；凭据类型：键形核（概念称名可立，cap 受限）	deferred
+carnap	logic textbooks	phrase	2	C_deferred	—	非术语：泛称（“逻辑教科书”）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.carnap-quine.md:59；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	logic without	phrase	2	C_deferred	—	非术语：名词加介词残片（defined in two exemplary languages without reference…）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	logical connectives uniquely	phrase	2	C_deferred	—	非术语：名词加副词邻接残片（standard logical connectives *uniquely*）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:245；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	logical laws	phrase	2	C_deferred	逻辑定律	泛称（“逻辑定律”），由在册 logical truth＝逻辑真理 与 logical constants＝逻辑常项 分担，原文与 mathematical laws 并列为分析语句的举例；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.carnap-quine.md:63；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	logical methods	phrase	2	C_deferred	—	非术语：形容词加泛称（its logical methods were overly restrictive）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.reconstruct-sci-theories.md:246；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	logical rule	phrase	2	C_deferred	逻辑规则	原文指构成语言框架的演绎规则（logical rules，与 physical rules 对举），四文件六处语境；在册 semantic rules＝语义规则 为对称键，本键未见独立条目；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.inductive-logic.md:11；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	logical syntax form	phrase	2	C_deferred	—	非术语：在册术语与泛词邻接残片（in its *Logical Syntax* form）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:223；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	logical syntax including	phrase	2	C_deferred	—	非术语：在册术语与介词邻接残片（the *Logical Syntax* had been that “the logical terms—including…”）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.reconstruct-sci-theories.md:300；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	logical syntax remained	phrase	2	C_deferred	—	非术语：在册术语与动词邻接残片（the principle of tolerance in the *Logical Syntax* remained intact）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:245；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	logical vocabulary	phrase	2	C_deferred	逻辑词汇	泛称（“纯粹逻辑词汇”），原文见“以新词 fund 扩充简单类型论的纯逻辑词汇”；负载由在册 logical constants＝逻辑常项 承担，不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:90；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	logical work	phrase	2	C_deferred	—	非术语：形容词加泛称（the target of his logical work）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.carnap-quine.md:39；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	logically	italic	2	C_deferred	—	非术语：单字副词（which logically reconstruct pointwise phenomenal qualities）；termhood 不足；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:80；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	logically reconstruct	phrase	2	C_deferred	—	非术语：动词短语（which logically reconstruct pointwise phenomenal qualities）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:80；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	logically relate	phrase	2	C_deferred	—	非术语：动词短语（correspondence rules, which logically relate…）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:327；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	logically relate observation	phrase	2	C_deferred	—	非术语：动词短语残片（which logically relate observation terms to theoretical terms）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:327；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	long-run relative	phrase	2	C_deferred	—	截断形：缺中心词 frequency（long-run relative frequency）；在册 relative frequency＝相对频率 为上位；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.inductive-logic.md:9；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	lost none	phrase	2	C_deferred	—	非术语：动词短语（has lost none of its explosive revolutionary force）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:205；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	main parts	phrase	2	C_deferred	—	非术语：形容词加泛称（in the main parts of the *Logical Foundations*）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:100；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	material equivalence	phrase	2	C_deferred	实质等值	逻辑学通行词（material equivalence symbol ≡），两文件两处语境，原文见 Q3 谓词的等价式说明；在册 material implication / material conditional＝实质蕴涵 为同族，普通技术词汇不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.reconstruct-sci-theories.md:114；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	material interpretation bei	phrase	2	C_deferred	—	非术语：方括号内夹注拼接残片；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	mathematical	italic	2	C_deferred	—	非术语：单字形容词（mathematical concepts are meant to be reduced to logical ones）；termhood 不足；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:40；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	mathematical languages	phrase	2	C_deferred	—	非术语：形容词加泛称（“数学语言”），原文指数学语言 I、II 的多种可能形式；由在册 formal language＝形式语言 与 logical syntax 族分担；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.syntax.md:17；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	mathematical laws	phrase	2	C_deferred	数学定律	泛称（“数学定律”），原文与 logical laws 并列；由在册 logical truth＝逻辑真理 分担，不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:40；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	mathematics deriving	phrase	2	C_deferred	—	非术语：名词加动词残片（the foundations of mathematics deriving from Wittgenstein’s *Tractatus*）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:223；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	mathematics especially	phrase	2	C_deferred	—	非术语：名词加副词邻接残片（the foundations of mathematics, especially Hilbert’s metamathematics）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:135；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	mathematics proper	phrase	2	C_deferred	—	非术语：名词加后置限定（mathematics proper，“数学本身”），原文用以与元数学对举；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:213；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	meaning discussed	phrase	2	C_deferred	—	非术语：名词加动词邻接残片（“Testability and Meaning” … discussed in sections 1.5–6）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:235；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	meaning postulate	phrase	2	C_deferred	意义公设	单数形；在册 meaning postulates＝意义公设 已收，按单复数变体并入、不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:259；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	meaningful scientific	phrase	2	C_deferred	—	截断形：缺中心词 sentences；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.tolerance-metaphysics.md:127；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	meaningful scientific sentences	phrase	2	C_deferred	有科学意义语句	原文指与形而上学语句对举的“有意义科学语句”，卡尔纳普终身试图使这一判准精确化而未果（主条 carnap.md:53 呼应），仅 carnap.tolerance-metaphysics.md:127 一处字面命中；中译形未见可核文献，资质待回源；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.tolerance-metaphysics.md:127；凭据类型：键形核（概念称名待回源）	deferred
+carnap	meaningless	italic	2	C_deferred	—	非术语：单词（原文斜体，作定语或谓语；“使一切逻辑原则之陈述成为无意义”）；termhood 不足；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:135；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	meanwhile left	phrase	2	C_deferred	—	非术语：副词加动词片段（Carnap had meanwhile left that view behind）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:223；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	metaphysical concepts	phrase	2	C_deferred	形而上学概念	泛称组合（“先前的形而上学概念”），由在册 Metaphysics＝形而上学 与 ontological deflationism＝本体论紧缩主义 分担（原文以此二者对举）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:29；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	model-theoretic notion	phrase	2	C_deferred	—	非术语：形容词加泛称（“模型论式的概念”），原文以之解释 van Fraassen 的经验适当性；负载由在册 model-theoretic truth＝模型论真理 与 empirical adequacy＝经验适当性 分担；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.reconstruct-sci-theories.md:262；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	modern logic	phrase	2	C_deferred	现代逻辑	学科泛称（“现代逻辑”），原文见魏尔／弗里德曼对《构造》的评价引文；由在册 logical syntax＝逻辑句法 与 higher-order logic＝高阶逻辑 分担，学科名不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:25；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	modern model-theoretic	phrase	2	C_deferred	—	截断形：缺中心词 terminology（in modern model-theoretic terminology）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.semantics.md:36；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	modern reader	phrase	2	C_deferred	—	非术语：形容词加泛称（“现代读者”）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	modern sense	phrase	2	C_deferred	—	非术语：形容词加泛称（“现代意义上”），原文用以对照古今用法；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:140；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	murzi hjortland	phrase	2	C_deferred	—	非术语：两位作者姓氏并置的引注残片（Murzi & Hjortland 2009）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:245；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	mutually exclusive bases	phrase	2	C_deferred	互斥基础	原文引号内用语：“可以有若干甚至互斥的确认基础”（TM1 §16），属卡尔纳普确认理论的关键表述；中译形未见可核文献，资质待回源；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:321；凭据类型：键形核（概念称名待回源）	deferred
+carnap	natural language built	phrase	2	C_deferred	—	非术语：名词加动词残片（intensional semantics for natural language built on Carnap’s semantics）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:247；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	necessity especially	phrase	2	C_deferred	—	非术语：名词加副词邻接残片（in *Meaning and Necessity* (especially §30)）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:265；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	need	italic	2	C_deferred	—	非术语：单字动词（含义过泛，检索噪声）；termhood 不足；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:13；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	negative	italic	2	C_deferred	—	非术语：单词（原文斜体，作 the *negative*，“否决式的回答”）；termhood 不足；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:245；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	newly-invented terminology	phrase	2	C_deferred	—	非术语：形容词加泛称（the (often newly-invented) terminology），原文作一般描述；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	next step	phrase	2	C_deferred	—	非术语：论证步骤指称（So the next step is to replace…）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:74；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	non-primitive terms	phrase	2	C_deferred	非初始词项	《构造》用语：谓一切非原始的、须以定义引入的词项（“为一切非初始词项给出定义”）；在册 primitive (relation)＝原始的（关系）为对称键，本键未见独立条目；中译形未见可核文献，资质待回源；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:128；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	normative question	phrase	2	C_deferred	—	非术语：形容词加泛称（as a normative or practical question）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:197；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	novaes reck	phrase	2	C_deferred	—	非术语：作者姓氏并置的引注残片（Dutilh Novaes & Reck），与 dutilh novaes reck 同源；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:19；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	novel type	phrase	2	C_deferred	—	非术语：形容词加泛称（this novel type of categoricity question）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:245；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	now dropped	phrase	2	C_deferred	—	非术语：副词加动词片段（Carnap now dropped Wittgenstein’s picture theory）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:187；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	now familiar	phrase	2	C_deferred	—	非术语：副词加形容词片段（this is now familiar to us as Tarski’s theorem）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:193；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	now turn	phrase	2	C_deferred	—	非术语：副词加动词片段（We now turn to “analytic” and “synthetic”）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.carnap-quine.md:49；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	numerical confirmation	phrase	2	C_deferred	—	截断形：缺中心词 measure（some other numerical confirmation measure）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.methodology.md:33；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	objective knowledge despite	phrase	2	C_deferred	—	非术语：名词加介词残片（objective knowledge despite the subjective starting point）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:181；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	observational language	phrase	2	C_deferred	观察语言	变体：与在册 observation language＝观察语言 同指（analytical for artificial observational languages）；按变体并入、不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.carnap-quine.md:61；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	obvious desiderata	phrase	2	C_deferred	—	非术语：形容词加泛称（certain fairly obvious desiderata）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:175；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	ones failed	phrase	2	C_deferred	—	非术语：代词加动词残片（all of Carnap’s repeated attempts … failed）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:53；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	onto structure-preserving	phrase	2	C_deferred	—	截断形：缺中心词 mappings；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:74；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	onto structure-preserving mappings	phrase	2	C_deferred	—	非术语：短语加括注残片（one-to-one and onto structure-preserving mappings of the domain）；在册 isomorphism＝同构 已收该概念，本键为释义性短语，不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:74；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	originally intended	phrase	2	C_deferred	—	非术语：副词加动词片段（that was originally intended for the Schilpp volume）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:223；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	overcome	quoted	2	C_deferred	—	非术语：动词（原文为“Überwindung der Metaphysik”的英译 overcome，且全篇另见 carnap.md:19 的一般用法）；termhood 不足；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:110；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	overly restrictive	phrase	2	C_deferred	—	非术语：副词加形容词片段（turned out to be overly restrictive）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:60；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	pairwise isomorphic	phrase	2	C_deferred	—	非术语：副词加形容词片段（the four pairwise isomorphic state-descriptions）；在册 isomorphism＝同构 承担概念负载；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.inductive-logic.md:91；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	paper empiricism	phrase	2	C_deferred	—	截断形：原文为论文名 “Two Dogmas of Empiricism” 的拼接残片，缺首词与介词；工作行走 work_line 侧；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:269；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	paper empiricism semantics	phrase	2	C_deferred	—	截断形：原文为论文名 “Empiricism, Semantics, and Ontology” 的拼接残片；工作行走 work_line 侧；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:277；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	part carnap	phrase	2	C_deferred	—	非术语：名词与人名拼接残片（the architectonic of Carnap’s philosophy）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:113；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	partially interpreted	phrase	2	C_deferred	部分解释的	原文指“部分解释的理论”（a partially interpreted theory），与在册 theoretical language＝理论语言 及 empirical adequacy＝经验适当性 同族；逻辑学通行词，中译形待核；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.reconstruct-sci-theories.md:350；凭据类型：键形核（概念称名待回源）	deferred
+carnap	particular concepts	phrase	2	C_deferred	—	非术语：形容词加泛称（local reconstructions or explications of particular concepts）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:17；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	particular fixed	phrase	2	C_deferred	—	截断形：缺中心词 interpretation；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	particular fixed interpretation	phrase	2	C_deferred	—	非术语：形容词加术语短语（与 fixed interpretation 同源），负载由在册 material mode／formal mode 族分担；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:217；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	particular linguistic	phrase	2	C_deferred	—	截断形：缺中心词 framework（in a particular linguistic framework）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.semantics.md:62；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	particular logical	phrase	2	C_deferred	—	截断形：缺中心词 form（sentences of a very particular logical form）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:283；凭据类型：键形核（截断形判定，缺中心词或限定语）	reject_trunc
+carnap	particular purposes	phrase	2	C_deferred	—	非术语：形容词加泛称（more useful than another for particular purposes）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:195；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	perceptual space	phrase	2	C_deferred	知觉空间	《构造》构造梯级用语：须把其欧氏度量改为非欧度量以进入物理世界的那一层“知觉空间”，两文件两处语境；中译形未见审定名词库直接命中，资质待回源；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:129；凭据类型：键形核（概念称名待回源）	deferred
+carnap	phenomenalist language	phrase	2	C_deferred	现象主义语言	原文指《构造》中的有穷、“分子式”现象主义语言（finitist, “molecular” phenomenalist language），并主张其认识论收益；两文件两处语境；在册 phenomenalist constitution＝现象主义构造 为上位，中译形未见可核文献；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:59；凭据类型：键形核（概念称名待回源）	deferred
+carnap	philosophical context	phrase	2	C_deferred	—	非术语：形容词加泛称（the *Aufbau* and its philosophical context）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:183；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	philosophical discussion	phrase	2	C_deferred	—	非术语：形容词加泛称（in the foreground of philosophical discussion）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:337；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	philosophical metalanguage	phrase	2	C_deferred	哲学元语言	原文指哲学讨论所处的语言层次（the philosophical metalanguage），与在册 metalanguage＝元语言 为上下位，两文件两处语境；本键为“哲学＋元语言”组合形，非新概念，不另立；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:225；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	philosophical program	phrase	2	C_deferred	—	非术语：形容词加泛称（Carnap’s Philosophical Programme，篇题残片）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:693；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	philosophical scene	phrase	2	C_deferred	—	非术语：形容词加泛称（a new idea on the philosophical scene）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:203；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	physical axioms	phrase	2	C_deferred	物理公理	《语言的逻辑句法》用语：P 规则（physical rules）所设、可随系统调整而失效的物理初始句（physical axioms），与 L 规则对举；三文件多处语境；中译形未见可核文献，资质待回源；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.reconstruct-sci-theories.md:54；凭据类型：键形核（概念称名待回源）	deferred
+carnap	physicalist constitution	phrase	2	C_deferred	物理主义构造	原文指“以物理实体结构为对象的物理主义构造系统”（a physicalist constitution system），与现象主义构造对举，仅 carnap.aufbau.md:64 一处；在册 phenomenalist constitution＝现象主义构造、constitution system＝构造系统 为该对举两侧；中译形未见可核文献，资质待回源；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.aufbau.md:64；凭据类型：在册比对核（terms.tbx 键与译形）	deferred
+carnap	physics carnap	phrase	2	C_deferred	—	非术语：泛词与人名拼接残片（frameworks for mathematics (and physics) … Carnap）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:29；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	positive explorations	phrase	2	C_deferred	—	非术语：形容词加泛称（rather than positive explorations of the principle of tolerance）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:205；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	possibilities regarding	phrase	2	C_deferred	—	非术语：名词加介词残片（a “multiplicity of possibilities” regarding the procedure）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.methodology.md:57；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	possible requirements	phrase	2	C_deferred	—	非术语：形容词加泛称（various possible requirements of different kinds and strengths）；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:321；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment
+carnap	possible worlds state-descriptions	phrase	2	C_deferred	—	非术语：两个术语并置残片（possible worlds (“state-descriptions” in Carnap’s terminology)）；负载由在册 possible worlds semantics＝可能世界语义学 与 state descriptions＝状态描述 分别承担；本件 cap 已由 sq1 占满，本片不登记；首见 carnap.md:247；凭据类型：键形核（termhood 判定，非概念称名）	reject_fragment

@@ -853,6 +853,7 @@
 | algorithmic analysis | — | 算法分析 | computational-complexity | “以具体算法的时间与空间增长为对象、评估给定算法效率的分析传统（Knuth、CLRS 语境）；库内无键；首见 :31” | 2026-12-29 |
 | access disunity | — | 取用分离 | consciousness-unity | 指取用意识层面的分裂（与现象统一相对）；取“取用”依库内 access consciousness 之“取用意识”；首见 consciousness-unity，原文见 en/c/consciousness-unity.md | 2026-12-29 |
 | algorithmic randomness | — | 算法随机性 | chance-randomness.algorithmic-randomness:7 | 以可计算性定义单个序列随机性的数理进路；北京大学哲学系逻辑中心方楠报告（2014）称“算法随机性是近十几年比较热门的一个数理逻辑分支领域”，李熙〈从 AIT 看不完全〉设“3 算法随机性”一节，两源同证；本键跨两文件（主文与附录 B）；首见 chance-randomness.algorithmic-randomness:7 | 2026-12-29 |
+| admissible subsequence | — | 容许子序列 | chance-randomness:180 | 按不借助项值、仅凭序号与前段就能判定的规则自无限序列中抽取的子序列；与在册 admissible place selection＝容许位置选择 同族（同取“容许”）；张鸿林、葛显良编《英汉数学词汇》第三版（清华大学出版社 2018）admissible sequence 作“容许序列”，subsequence 作“子序列”，二者合成“容许子序列”；2026-12-29 检索，未标审定；首见 chance-randomness.md:180（另见 algorithmic-randomness:27、proofs:9、11） | 2026-12-29 |
 
 ## B
 
@@ -2313,6 +2314,8 @@
 | complex name | — | 复合名称 | church | “丘奇语义学中与 simple name 对举的指称表达式（限定摹状词与语句皆属之），与库内 complex concepts＝复合概念 平行定名；首见 church.md:401、church.supplementE:41；2026-12-29 检索，未标审定” | 2026-12-29 |
 | church’s type theory | — | 丘奇类型论 | church | “丘奇以涵义与指称分层为特征的类型论系统；库内已有同名词条 zh/t/type-theory-church.md 题名“丘奇类型论 Church's Type Theory”，zh/SUMMARY.md 亦载；首见 church.md:141、church.supplementD:162” | 2026-12-29 |
 | counterfactual account | — | 反事实解释 | computation-physicalsystems | 篇内 2.2 节所界定（要求物理状态转换支撑反事实关系）；核证 2026-12-29（同页 4.1 节“physical analogue of algorithmic computability”族；汉语哲学文献按库内 semantic/syntactic/causal account＝语义论解释／句法论解释／因果论解释 的“×论解释”族定形作“反事实解释”，数据库无配对辞书条目，待主代理回源复核）；en/c/computation-physicalsystems.md:63 语境核；首见 computation-physicalsystems | 2026-12-29 |
+| co-designating names | — | 共指称名称 | church | B_check；所指对象相同、所表达涵义可以不同，因之在内涵语境中不能保真互换的名称；丘奇语义学用以解释同一性陈述的信息性与替换失效，与在册 complex name 相对待；汉语语言哲学文献作“共指称词项／共指称替换”（黄敏〈弗雷格的“涵义”：认知解释与逻辑解释〉，哲学中国网 2014；2026-12-29 检索），未标审定；首见 en/c/church.md:377 | 2026-12-29 |
+| computable sequence | — | 可计算序列 | chance-randomness:172 | 能由某台非循环图灵机逐位输出的无限序列，可计算性理论基本词；陈光还《可计算函数》（高等教育出版社 2013）第三章第 2 节目录作“可计算函数的可计算序列”，杨睿之《可计算性理论》讲义（复旦大学哲学学院 2021）通篇用“可计算／可计算函数”；2026-12-29 检索，未标审定；首见 chance-randomness.md:172（另见 algorithmic-randomness:41、67、69、71） | 2026-12-29 |
 
 ## D
 
@@ -4542,6 +4545,7 @@
 | higher-order theory | — | 高阶理论 | consciousness-higher | 条目题名 “Higher-Order Theories of Consciousness” 的核心词；库内已有 higher-order theories、higher-order thought theory；此处取单数总称；首见 consciousness-higher，原文见 en/c/consciousness-higher.md:1；撞形豁免 2026-12-29：同概念异形（higher-order theories／higher-order theory 单复数异形，同指高阶理论），不合并 | 2026-12-29 |
 | human non-human chimeras | — | 人类与非人类嵌合体 | chimeras | 本词条正题名（Human/Non-Human Chimeras），指把人类多能干细胞或其分化产物引入非人动物而形成的个体；译名与 zh/c/chimeras.md:1 标题及 zh/shu-yu-biao.md:1337 记载的 SUMMARY 定名“人类/非人类嵌合体”一致，键形为归一后的无斜线形；原文 en/c/chimeras.md:1、7、15 语境核；首见 chimeras | 2026-12-29 |
 | hierarchy theorems | — | 谱系定理 | computational-complexity | 篇内 3.2 节 Theorem 3.1 所载；核证 2026-12-29（傅育熙《计算复杂性理论》目录作“时间谱系定理”“电路谱系定理”，雅君《计算复杂性》讲义作“层次定理”；取与库内 polynomial hierarchy＝多项式层级 相呼应的“谱系定理”，并记异形“层次定理”待主代理择一）；候选池误标 person（类型纠偏）；en/c/computational-complexity.md:103 语境核；首见 computational-complexity | 2026-12-29 |
+| horocyclic flows | — | 极限圆流 | chaos.md:188 | 术语性可立：负曲率曲面上与测地流对偶的抛物流，为遍历论与齐性动力学的标准对象；核证 2026-12-29（Exa 检索：关立凡、安金鹏〈齐性动力系统的有界轨道〉《中国科学：数学》2017 作“测地流和极限圆流”；刘飞、王方《双曲流形上的测地流》目录作“测地流和极限圆流”）；本件为 chaos 首片四名之一，入册；译形已核可直用 | 2026-12-29 |
 
 ## I
 
@@ -5125,6 +5129,8 @@
 | integrity systems | — | 廉政体系 | corruption | 原文 “anti-corruption systems (often referred to as integrity systems)”；汉语公共管理文献通行“廉政体系”；首见 corruption，原文见 en/c/corruption.md:7 | 2026-12-29 |
 | interventionist semantics | — | 干预主义语义学 | counterfactuals | 以干预使前件为真后后件是否成立来定义反事实真值的语义学，见原文 6.3 节题与加粗定义；核证 2026-12-29（联网检索未获汉语术语表配对条目，据库内 interventionist account＝干预主义说明与 causal modeling＝因果建模 同族定形，存疑）；原文 en/c/counterfactuals.md:561-573；首见 counterfactuals | 2026-12-29 |
 | informal meta-language | — | 非形式元语言 | church | “丘奇逻辑方法中用以建立形式对象语言的日常语言层次，与库内 metalanguage＝元语言、object language＝对象语言 配套；汉语逻辑文献多作“非形式元语言”；首见 church.md:153、:161；2026-12-29 检索，未标审定” | 2026-12-29 |
+| intensional isomorphism | — | 内涵同构 | carnap | 概念可立且译形已获双证（李大强《分析悖论的分析》，《哲学研究》2006 年第 6 期，明言卡尔纳普“内涵同构”（Intensional Isomorphism）；另见《当代内涵逻辑的理论发展》同译），已登记、见 concepts 行；首见 carnap.md:263；凭据类型：中文文献双证＋原文语境核 | 2026-12-29 |
+| indirect sense | — | 间接涵义 | church | B_check；名称在非通行句法位置表达、并由其确定该名称通行涵义的那一层涵义；汉语弗雷格研究通行作“间接涵义”，与在册 customary senses＝通行涵义对举（张燕京、李颖新〈论弗雷格关于从句的涵义和意谓的理论〉，哲学中国网；黄敏同题文作“间接指称”并述“通常的涵义”），未标审定；首见 en/c/church.md:393 | 2026-12-29 |
 
 ## J
 
@@ -6911,6 +6917,7 @@
 | natural dao | — | 自然之道 | chinese-mind | “与人类社会之道相对、贯通万物生灭的自然路径结构；库内仅有 dao 道、tiandao 天道；本条为 natural dao 组合形，待核；首见 :41” | 2026-12-29 |
 | no-report paradigms | — | 无报告范式 | consciousness-neuroscience | 原文 2.2 节标题 “Access Consciousness and No-Report Paradigms”，指不经被试口头报告而测量意识的实验范式；汉语意识科学文献尚少定译，本片按字面取“无报告范式”；首见 consciousness-neuroscience，原文见 en/c/consciousness-neuroscience.md:387 | 2026-12-29 |
 | negation commutativity | — | 否定交换律 | counterfactuals | 反事实算子与否定可互换而真值不变的原理，¬(A>C) 等价于 (A>¬C)；原文 en/c/counterfactuals.debates.md:114-115（加粗原则名）与 158 语境核；核证 2026-12-29（联网检索未见汉语逻辑文献对该原则的固定译名，按交换律既有词形定形，存疑）；首见 counterfactuals | 2026-12-29 |
+| nonlinear dynamics | — | 非线性动力学 | chaos.md:42 | 术语性可立：本词条 1.1.2 节题即 Nonlinear Dynamics，指线性叠加原理失效系统的动力学分支；核证 2026-12-29（Exa 检索：《物理学名词》1996 年版修订英中对照初稿本（中国物理学会名词委员会 2010，物理学报网站）列 nonlinear dynamics＝非线性动力学；郑健康等〈一类混沌系统中的簇发振荡及其延迟叉形分岔行为〉《力学学报》2019 同用该词；库内尚无该键）；未作“审定”表述——名词委第三版（2019）在线精确匹配本轮未取到；首见 chaos.md:42 | 2026-12-29 |
 
 ## O
 
@@ -8159,6 +8166,10 @@
 | period doubling | — | 倍周期分岔 | chaos | 周期随参数沿 2 的幂次逐级加倍、通向混沌的典型分岔路径；核证 2026-12-29（Exa 检索：王运祥等《频率扫描法研究倍周期分岔与混沌现象》（物理学报）与北师大《离散混沌电路实验》均作“倍周期分岔”）；原文 en/c/chaos.md:241、302 与 chaos.quantum-chaos.md:111 语境核；首见 chaos | 2026-12-29 |
 | premise set | — | 前提集 | counterfactuals | 前提语义学中与前件相容、由语境提供并用以共同蕴含后件的那组命题；原文 en/c/counterfactuals.md:527-531 与 6.3 语境核；核证 2026-12-29（Exa 检索：邓敦民〈假设性思考与解释关系〉（欧美研究 2018）用“前提语意学”译 premise semantics，未见“前提集”的辞书配对条目，按该族定形并存疑）；首见 counterfactuals | 2026-12-29 |
 | physically computable | — | 物理可计算 | computation-physicalsystems | 篇内 4 节标题与 2.1 节“physically computable functions”之用；核证 2026-12-29（库内物理计算＝physical computation、可计算函数＝computable function 同族组合，原文 11、322 行“functions that are physically computable”直译）；en/c/computation-physicalsystems.md:11 语境核；首见 computation-physicalsystems | 2026-12-29 |
+| physicalist language | — | 物理语言 | carnap.reconstruct-sci-theories | 概念可立且译形已获中文文献双证（刘永谋《论纽拉特的技治主义思想》，《人民论坛·学术前沿》2022 年 3 月，通篇作“物理语言／物理主义语言”；吴肃然《论操作化》，《社会》2013 年第 5 期，作“物理语言”），已登记、见 concepts 行；首见 carnap.reconstruct-sci-theories.md:52；凭据类型：中文文献双证＋原文语境核；type 纠正为 phrase | 2026-12-29 |
+| pitchfork bifurcation | — | 叉式分岔 | chaos.quantum-chaos.md:83 | 术语性可立：指平衡点随单参数越过临界值而一分为三、分岔前后保持反演对称的局部分岔；核证 2026-12-29（Exa 检索：《物理学名词》1996 年版修订英中对照初稿本（中国物理学会名词委员会 2010，物理学报网站）列 pitchfork bifurcation＝叉式分岔；汉语期刊另见“叉形分岔”（郑健康等《力学学报》2019）与“音叉分岔”（杨柠玮《四川大学学报（自然科学版）》2020，此为带限定变体）；本键取名词委稿形“叉式分岔”，期刊变体另记 findings）；未作“审定”表述——名词委第三版（2020 版索引）精确匹配本轮未取到；首见 chaos.quantum-chaos.md:83 | 2026-12-29 |
+| propositional concepts | — | 命题概念 | church | B_check；分层内涵系统中确定某一真值、而其自身又居于更高类型层级的涵义实体；丘奇以 o₁ 型为命题、o₂ 型为命题的涵义，与在册 individual concepts＝个体概念平行（SEP Intensional Logic §2.2 同述 propositional concepts）；汉语逻辑文献未见辞书配对条目，属拟译，未标审定；首见 en/c/church.md:401 | 2026-12-29 |
+| pseudorandom sequences | — | 伪随机序列 | chance-randomness:365 | 由确定性算法产生、却近似满足随机统计特征的序列；万哲先《代数和编码》（高等教育出版社，第 3 版）第三章“伪随机序列介绍”，杨鸿文主编《通信原理》（第 5 版）10.2 节“伪随机码／伪随机序列”，清华《流密码》讲义 3.1 节“伪随机序列的生成”，三源同用此译形；2026-12-29 检索，未标审定；首见 chance-randomness.md:365（§4.5 标题 Pseudorandom Sequences） | 2026-12-29 |
 
 ## Q
 
@@ -9982,6 +9993,10 @@
 | status-enhancing research | — | 地位提升研究 | chimeras | 原文自设范畴：把受试者道德地位由较低层级升至正常成年人之位的实验研究；汉语生命伦理学未见解书配对名，按 status enhancement（地位提升）加 research 构成定形，存疑；原文 en/c/chimeras.md:177、189、201 语境核；首见 chimeras | 2026-12-29 |
 | soft interventions | — | 软干预 | causal-models | 篇内 4.9 节界定的干预类型（影响变量取值而不切断指向该变量的箭头）；核证 2026-12-29（胡怀亮《干预的硬度：以伍德沃德和埃伯哈特的理论为范例》2022 年第 6 期摘要作“软干预理论”）；en/c/causal-models.md:628 语境核；首见 causal-models | 2026-12-29 |
 | strict equilibrium | — | 严格均衡 | common-knowledge | 篇内 3.3 节 Definition 3.5 所界定（给定信念系统下恰有一个纯策略组合满足最优反应）；近证 2026-12-29（谢识予《经济博弈论》课件以“严格纳什均衡”对 strict Nash equilibrium；本键无 Nash 限定，取同族“严格”定名，待主代理回源复核）；en/c/common-knowledge.md:93 语境核；首见 common-knowledge | 2026-12-29 |
+| semantic systems | — | 语义系统 | carnap | 概念可立且译形已获中文文献双证（马亮《卡尔纳普意义理论》以“语义系统”译 Meaning and Necessity 之 semantic systems；《论卡尔纳普的意义理论》博士论文同译），已登记、见 concepts 行；首见 carnap.md:243；凭据类型：中文文献双证＋原文语境核 | 2026-12-29 |
+| statistical probability | — | 统计概率 | carnap.inductive-logic | 概念可立且译形已获中文文献佐证（江天骥《二十世纪的归纳逻辑》明言“客观概率、统计概率或物理概率，大致相当于卡尔纳普的概率2”），并见潘沁《鲁道夫·卡尔纳普概率确证理论及其方法论意义》以统计描述对举逻辑概率，已登记、见 concepts 行；首见 carnap.inductive-logic.md:9；凭据类型：中文文献核＋原文语境核 | 2026-12-29 |
+| semantical predicate | — | 语义谓词 | church | B_check；形式系统内用以表达对象语言词项与所指或真之间语义关系、并受专门公设约束的谓词；丘奇以 Val 谓词刻画之，其层级化是拉姆齐化的关键；汉语逻辑学文献作“语义谓词”（高贝贝〈极小主义视域下的真谓词〉，《逻辑学研究》2022 述“特殊的语义谓词”），未标审定；首见 en/c/church.md:433 | 2026-12-29 |
+| statistical test | — | 统计检验 | chance-randomness:223 | 在给定显著性水平下据样本观测判定接受或拒绝统计假设的规则；中国科学技术大学《概率论与数理统计》讲义第七章 7.1.1 明言“检查的方法与过程称为（统计）检验”，国家统计局《什么是假设检验》（2023）同用“检验／显著性检验”，贾俊平《统计学》（第 7 版）第 8 章“假设检验”；本键为 Martin-Löf 框架下的技术用语，类型纠偏（原文斜体标举，按 phrase 处置）；首见 chance-randomness.md:223（另见 algorithmic-randomness:19、29、33） | 2026-12-29 |
 
 ## T
 
@@ -10605,6 +10620,8 @@
 | topological transitivity | — | 拓扑传递性 | chaos | Devaney 混沌定义的第三项：任两非空开集之间终有轨迹互访；核证 2026-12-29（Exa 检索：江、李《Fréchet 空间上连续线性算子的混沌现象》（中国科学：数学 2024）与廖公夫等《映射迭代与混沌动力系统》均作“拓扑传递”，台湾科普文作“拓朴传递性”）；原文 en/c/chaos.md:143-145 定义；首见 chaos | 2026-12-29 |
 | turing’s analysis | — | 图灵分析 | church | “图灵把人类计算者的操作拆为受符号与心智状态约束的基本步骤，为丘奇论题提供独立论证；SEP church-turing §4.3.1 标题即 Turing's analysis，汉语可计算性文献作“图灵的分析”；首见 church.md:46、church-turing.md:125；2026-12-29 检索，未标审定” | 2026-12-29 |
 | trial division | — | 试除法 | computational-complexity | 篇内 1.1 节所刻画的分解算法；核证 2026-12-29（傅育熙《计算复杂性理论》教材体例；袁兰党、高印芝《初等数论教学中的辩证法》（《高等数学研究》2023 年第 1 期）与 Rosen《初等数论及其应用》中译本均作“试除法（Trial Division）”）；en/c/computational-complexity.md:41 语境核；首见 computational-complexity | 2026-12-29 |
+| temporal spread | — | 时间铺展 | consciousness-temporal:57 | 一段内容在时间上占据宽度、其各部分被一同把握而非依次单独给予的那种分布形态；Dainton 时间意识模型的枢纽用语（specious-present:49 “a temporal spread of content”）；汉语未见定译，取 spread＝铺展 直译作“时间铺展”，2026-12-29 检索（赵猛〈时间性与触发现象学〉，《哲学研究》2023 年第 10 期以“时间延展”述 Dainton 延展模型，为近族而非本键）；首见 consciousness-temporal.md:57（§1.2；另见 specious-present:49） | 2026-12-29 |
+| time perception | — | 时间知觉 | consciousness-temporal:567 | 个体对事件先后、时距与持续长短的知觉；陈群志〈詹姆士的时间哲学及其现象学效应〉（《学术月刊》2016 年第 4 期，哲学中国网转载 2017）将《心理学原理》第十五章 the perception of time 作“时间知觉”，何亭〈时间知觉的研究综述〉（《心理学进展》2019 年第 7 期）同，黄希庭 1993 定义亦以“时间知觉”为名；2026-12-29 检索，未标审定；首见 consciousness-temporal.md:567（另见 specious-present:169） | 2026-12-29 |
 
 ## U
 
@@ -11137,6 +11154,8 @@
 | white supremacy | — | 白人至上主义 | capitalism | 种族与政治哲学通行直译，与库内 racism＝种族主义 分列；首见 capitalism:215 | 2026-12-29 |
 | word sense disambiguation | — | 词义消歧 | computational-linguistics | 自然语言处理的经典任务，为多义词在语境中选定义项；汉语计算语言学通作词义消歧；2026-12-29 检索，未标审定；首见 computational-linguistics:772；撞形豁免 2026-12-29：同概念异形（sense disambiguation／word sense disambiguation 简称与全称，同指词义消歧），不合并 | 2026-12-29 |
 | wholesale skeptical hypotheses | — | 全面怀疑论假设 | closure-epistemic | 原文明确区分 wholesale（一揽子、针对几乎所有外部世界知识）与 piecemeal；汉语认识论文献并行“全面怀疑论假设”；首见 closure-epistemic，原文见 en/c/closure-epistemic.md:29 | 2026-12-29 |
+| weak mixing | — | 弱混合 | chaos.chaotic-hierarchy.md:9 | 术语性可立：遍历层级的第二级，指任一可测集与前像的交叠测度仅以时间平均意义趋于两者之积的性质；核证 2026-12-29（Exa 检索：叶向东、黄文、邵松《遍历理论及其应用》（中国科学技术大学出版社，2023 年 5 月版）§2.4 与金成桴《动力系统引论》（高等教育出版社 2013）§4.10 均作“弱混合”；《物理学名词》1996 年版修订英中对照初稿本作“弱混［合］性”；库内已有 strong mixing＝强混合 而无本键）；未作“审定”表述；首见 chaos.chaotic-hierarchy.md:9 | 2026-12-29 |
+| weak links | — | 弱连接 | common-knowledge:660 | 连接相识而非密友、能较快跨越不同群体的社会关系纽带，与强连接相对；Chwe（1999、2000）以之分析集体行动中的共同知识。汉语两形并行：社会学界多作“弱关系／强关系”（格兰诺维特、边燕杰），网络科学与社会化媒体研究多作“弱连接／强连接”（张敏、朱明星《信息资源管理学报》2015 年第 3 期；张胜兵〈弱连接对不同类型在线社交网络信息传播范围的影响研究〉2015）；本条与原文 link（非 Granovetter 的 tie）对形，取“弱连接”，2026-12-29 检索，未标审定；首见 common-knowledge.md:660（全篇 weak link(s) 6 处） | 2026-12-29 |
 
 ## X
 

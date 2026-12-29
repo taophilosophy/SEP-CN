@@ -1,0 +1,10 @@
+name	translation	nationality	life	basis	status
+Raatikainen, Panu	Raatikainen（无通行汉名，保留英文原名）	芬兰	—	persons.tbx 已收（key=Raatikainen, Panu）；原文 carnap.md:245、1225 引其 2008〈On Rules of Inference and the Meanings of Logical Constants〉论范畴性难题；本片队列键 raatikainen murzi 亦因该注文而生	existing
+Murzi, Julien	Murzi（无通行汉名，保留英文原名）	—	—	persons.tbx 已收（key=Murzi, Julien）；原文 carnap.md:245、1105 引 Murzi & Hjortland 2009 对 Raatikainen 的答复	existing
+Hjortland, Ole Thomassen	Hjortland（无通行汉名，保留英文原名）	—	—	persons.tbx 已收（key=Hjortland, Ole）；原文 carnap.md:1105 与 Murzi 合著；汉名无通行译法，沿库内保留原名体例	existing
+Richard Jeffrey	理查德·杰弗里	美国	1926–2002	persons.tbx 已收（key=Richard Jeffrey）；原文 carnap.md:309、carnap.inductive-logic.md:123、125 述其为卡尔纳普门人、编定身后归纳逻辑系统并推进主观概率解释	existing
+Tarski, Alfred / Alfred Tarski	塔尔斯基	波兰／美国	1901–1983	persons.tbx 已收（key=Tarski, Alfred / Alfred Tarski）；原文 carnap.md:245、253 述其语义真概念及外延语义学为卡尔纳普所本	existing
+Quine, W. V.	威拉德·范·奥曼·蒯因	美国	1908–2000	persons.tbx 已收（key=Quine, W. V.）；原文 carnap.md:271、277 与 carnap.carnap-quine.md:24 述其两教条批判与本体论之争	existing
+Goldfarb, Warren	Goldfarb（无通行汉名，保留英文原名）	美国	1944–	persons.tbx 未收（本轮 grep 零命中）；原文 carnap.md:223 引 Goldfarb 1995: 325 论哥德尔对“句法论题”的批评；建议主代理补登，汉名无通行译法	missing（persons.tbx 未收）
+Shepherd, Joshua	Shepherd（无通行汉名，保留英文原名）	—	—	persons.tbx 未收（本轮 grep 零命中）；原文 carnap.md:19、1335 与 Justus 合著〈X-Phi and Carnapian Explication〉；建议主代理补登	missing（persons.tbx 未收）
+Justus, James	Justus（无通行汉名，保留英文原名）	—	—	persons.tbx 未收（本轮 grep 零命中，库内仅有同形他指 Justus Buchler）；原文 carnap.md:19、945 论卡尔纳普式阐释与实验哲学；建议主代理补登并防撞形	missing（persons.tbx 未收）

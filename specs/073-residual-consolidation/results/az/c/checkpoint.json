@@ -1,6 +1,6 @@
 {
   "section": "c",
-  "status": "b5-partial",
+  "status": "b6-slices-done",
   "at": "2026-12-29",
   "baseline": {
     "head": "1ca9f66c9",
@@ -789,5 +789,46 @@
     "merge_ledger": "results/az/c/merge-requests-closeout-2026-12-29.tsv",
     "merge_ledger_rows": 148,
     "merge_nature": "全部为“不另立／自指注销”，from 键均未入库，无 sep termbase merge 可执行"
+  },
+  "b6_sweep": {
+    "slices": 5,
+    "slugs": 7,
+    "adjudicated_rows": 1413,
+    "registered": 19,
+    "concepts": 19,
+    "exits": {
+      "deferred": 391,
+      "reject_fragment": 762,
+      "verify": 11,
+      "reject_trunc": 197,
+      "registered": 19,
+      "person_line": 3,
+      "work_line": 4,
+      "merge_request": 26
+    },
+    "grades": {
+      "C_deferred": 1387,
+      "B_check": 19,
+      "I_person": 3,
+      "W_work": 4
+    },
+    "applied": "results/az/c/write-apply-b6-2026-12-29.txt",
+    "writeplan": "results/az/c/writeplan-b6-2026-12-29.tsv",
+    "merge_requests": "results/az/c/merge-requests-b6-2026-12-29.tsv",
+    "tbx_entries_after": 11210,
+    "collision_groups_after": 285,
+    "d7_expected": 285,
+    "collision_notes_baseline": {
+      "rows": 600,
+      "exempt": 398,
+      "revised": 44,
+      "disposition": 140,
+      "residual_merge": 18,
+      "untraced": 0
+    },
+    "wave_status": {
+      "note": "b3–b6 逐轮切片队列已全部裁尽；c 波 171 件在 slices 口径下均完成"
+    },
+    "next": "c 波余量 triage：池 18,467 条 new 未逐条标记，按 §10.1 补 triage 后方可宣告波闭合"
   }
 }

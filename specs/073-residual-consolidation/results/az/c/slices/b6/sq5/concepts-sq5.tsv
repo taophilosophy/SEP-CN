@@ -1,0 +1,8 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+computable sequence	能由某台非循环图灵机逐位输出其符号的无限序列。	科学、逻辑与数学.数学哲学	上位：infinite sequence；关联：turing machine；关联：algorithmic randomness；关联：random sequence	D1	chance-randomness:172
+admissible subsequence	按不借助项值、仅凭序号与前段就能判定的规则自无限序列中抽取的子序列。	科学、逻辑与数学.数学哲学	上位：random sequence；关联：admissible place selection；关联：place selection；关联：vm-random sequences	D1	chance-randomness:180
+statistical test	在给定显著性水平下据样本观测判定接受或拒绝统计假设的规则。	科学、逻辑与数学.数学哲学	关联：statistical significance；关联：universal test；关联：martin-löf randomness	D1	chance-randomness:223
+pseudorandom sequences	由确定性算法生成、却在有限次检验下近似满足随机统计特征的序列。	科学、逻辑与数学.计算与信息哲学	关联：random sequence；关联：algorithmic randomness	D1	chance-randomness:365
+time perception	对事件先后、时距与持续长短的知觉。	形而上学与认识论.心灵哲学	上位：temporal experience；关联：specious present；关联：temporal illusions	D1	consciousness-temporal:567
+temporal spread	内容在时间上铺展开来、其各部分被一同把握而非依次单独给予的分布形态。	形而上学与认识论.心灵哲学	上位：temporal experience；关联：retentional model；关联：temporally extended	D2	consciousness-temporal:57
+weak links	连接相识而非密友、能较快跨越不同群体的社会关系纽带。	科学、逻辑与数学.社会科学哲学	关联：common knowledge；关联：collective action	D2	common-knowledge:660

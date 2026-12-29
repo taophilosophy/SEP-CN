@@ -1,0 +1,284 @@
+slug	key	type	freq	grade	translation	basis	exit
+carnap	posthumously published	phrase	2	C_deferred	—	截断形：原文作 posthumously published systems of inductive logic（身后刊行的归纳逻辑系统），键缺中心词且为时间副词＋分词，不成术语；type 误标 phrase 实为形容词串；不入册	reject_trunc
+carnap	practical	italic	2	C_deferred	—	非术语：原文斜体单字形容词（实践上的），仅作定语修饰 problems、decisions 等，termhood 不足；原文斜体标记属强调而非术语标记；不入册	reject_fragment
+carnap	practical decisions	phrase	2	C_deferred	实践决策	泛称搭配：原文指卡尔纳普所谓 rational practical decisions（依频率估计所作的理性实践抉择），属行文泛称而非概念称名；语义已由在册 decision theory 族分担；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	practical purposes	phrase	2	C_deferred	实践目的	泛称：原文在 “for practical purposes” 惯用短语中作状语成分，指语言选择的实用旨趣，未凝为术语；与在册 explication 的 purpose 论述重叠；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	practical questions regarding	phrase	2	C_deferred	—	非术语：介词悬垂片段（practical questions regarding “constructed” languages），键尾缺宾语且为行文对比结构（theoretical questions regarding／practical questions regarding），不成术语；不入册	reject_fragment
+carnap	precise enough	phrase	2	C_deferred	—	非术语：形容词＋程度副词的行文片段（precise enough），评价性表述，无概念指称；不入册	reject_fragment
+carnap	preferred mature	phrase	2	C_deferred	—	截断形：原文实为 Carnap’s preferred mature reconstruction（卡尔纳普偏好的成熟期重构说），键缺中心词 reconstruction，仅存定语链，不成术语；不入册	reject_trunc
+carnap	prefers treating	phrase	2	C_deferred	—	非术语：第三人称单数谓语片段（Carnap now prefers treating …），句法成分而非称名；不入册	reject_fragment
+carnap	present belated	phrase	2	C_deferred	—	非术语：键零精确命中；原文作 its present, belated reception（其当下迟来的接受），键为逗号两侧形容词串的拼接残片；记 anchor-none；不入册	reject_fragment
+carnap	present belated reception	phrase	2	C_deferred	—	非术语：键零精确命中；原文为对宽容原则接受史的评价性短语（迟来的接受），非概念称名；记 anchor-none；不入册	reject_fragment
+carnap	primarily interested	phrase	2	C_deferred	—	非术语：副词＋分词的行文片段（was not primarily interested in …），无独立指称；不入册	reject_fragment
+carnap	prime example	phrase	2	C_deferred	—	非术语：修辞性评断（Quine 以《构造》为其“第二教条”的典型例证），属论证修辞而非术语；不入册	reject_fragment
+carnap	primitive recursive arithmetic	phrase	2	C_deferred	原始递归算术	术语性可立：数理逻辑标准概念（Language I 所取的形式系统），汉语文献通行作“原始递归算术”；库内尚无该键，本件 cap 已由 sq1 占满，作候选留池待下轮，本片不入册	deferred
+carnap	priori relative	phrase	2	C_deferred	—	截断形：原文作 relatively a priori（相对先天的），键为词序倒置残片且缺限定中心；不入册	reject_trunc
+carnap	probabilistic terms	phrase	2	C_deferred	概率词项	泛称：原文 in probabilistic terms（以概率语言）为方式状语，非词项类名；与在册 confirmation measures 语境重叠；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	probabilistic work	phrase	2	C_deferred	概率论工作	泛称：原文指卡尔纳普后期关于概率的著述（probabilistic work），属著作泛称而非概念；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	probability carnap	phrase	2	C_deferred	—	非术语：键零精确命中；系 probability 与专名 Carnap 交错提取的残片（原文 “Logical Foundations of Probability, Carnap defines …”），不成术语；记 anchor-none；不入册	reject_fragment
+carnap	proof demonstrable	phrase	2	C_deferred	—	非术语：d-terms 列举串残片（derivable, proof, demonstrable, refutable, decidable），键截取列举中两项且以逗号并置，非概念名；正形另见在册 logical constants 诸键；不入册	reject_fragment
+carnap	proof demonstrable refutable	phrase	2	C_deferred	—	非术语：同一 d-terms 列举串的三项拼接（proof, demonstrable, refutable），属列举残片；不入册	reject_fragment
+carnap	protocol sentence	phrase	2	C_deferred	记录语句	术语性可立：维也纳学派记录语句之争的核心概念；库内已登记复数形 protocol sentences＝记录语句，本键为单数变体，申请并键至 protocol sentences＝记录语句、本片 cap 已满不另立	merge_request
+carnap	purely logical terms	phrase	2	C_deferred	纯逻辑词项	泛称组合：原文指拉姆齐—卡尔纳普—刘易斯框架中仅含逻辑常项的词项类，语义由在册 logical constants＝逻辑常项 与 theoretical terms＝理论术语 分担；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	purely syntactic	phrase	2	C_deferred	—	截断形：形容词组（纯句法的），原文作 purely syntactic terms／in purely syntactic terms，键缺中心词，不成术语；不入册	reject_trunc
+carnap	qualitative phenomenal	phrase	2	C_deferred	—	截断形：正形为 qualitative phenomenal similarity（性质性的现象相似），键缺中心词 similarity；不入册	reject_trunc
+carnap	qualitative phenomenal similarity	phrase	2	C_deferred	性质现象相似	术语性可立：准分析所赖的基本关系 Er 的现象学刻画（只保留质的相似、舍去强度与顺序）；与在册 similarity＝相似性、similarity circles＝相似圈 为同一构造梯级，尚未单立；本片 cap 已满，留池；本件 cap 已由 sq1 占满，作候选留池待下轮，本片不入册	deferred
+carnap	quantified statement	phrase	2	C_deferred	量化语句	泛称：原文泛指带量词的语句（universally quantified statement），语义由在册 universal quantifier＝全称量词 与 logical form 族覆盖，未成专名；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	quasianalysis	quoted	2	C_deferred	准分析	术语性可立：《构造》用以由相似性关系重构性质类的特有方法（原文引号内 quasianalysis），汉语研究通行作“准分析”；库内尚无该键，本件 cap 已由 sq1 占满，作候选留池待下轮，本片不入册	deferred
+carnap	quine himself	phrase	2	C_deferred	—	非术语：专名＋反身代词的行文片段（Quine himself echoes …），无概念指称；人名另按 person_line 侧处理；不入册	reject_fragment
+carnap	quine rightly	phrase	2	C_deferred	—	非术语：专名＋副词片段（Quine rightly criticized …），句法成分；不入册	reject_fragment
+carnap	raatikainen murzi	phrase	2	C_deferred	—	非术语：键零精确命中；系注文作者串（Raatikainen 2008、Murzi & Hjortland 2009）的姓氏拼接，非术语亦非单一人名；记 anchor-none；不入册	reject_fragment
+carnap	raatikainen murzi hjortland	phrase	2	C_deferred	—	非术语：同一注文作者串的三姓拼接（Raatikainen、Murzi、Hjortland），提取残片；记 anchor-none；不入册	reject_fragment
+carnap	radical program	phrase	2	C_deferred	—	非术语：评价性泛称（a radical program for philosophy），指宽容原则的纲领性，未凝为概念名；不入册	reject_fragment
+carnap	ramsification	quoted	2	C_deferred	拉姆齐化	术语性可立：以拉姆齐语句消去理论词项的技术程序，汉语文献作“拉姆齐化”；库内 ramsey sentence＝拉姆齐语句 在册而本键未立；本件 cap 已由 sq1 占满，作候选留池待下轮，本片不入册	deferred
+carnap	rational argument	phrase	2	C_deferred	理性论证	泛称：原文 there is no rational argument for … 属论证泛称，非术语构形；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	rationally reconstruct	phrase	2	C_deferred	—	非术语：动词不定式（rationally reconstruct），与在册 rational reconstruction＝合理重构 重叠而为其动词形；不入册	reject_fragment
+carnap	rationally reconstructing	phrase	2	C_deferred	—	非术语：动名词片段，语义由在册 rational reconstruction＝合理重构 覆盖；不入册	reject_fragment
+carnap	real number	phrase	2	C_deferred	实数	已在册：库内 real number＝实数（数学通用），本键不另立；原文出现处为行文举例而非术语引入；按在册比对判并入；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	recent commentary	phrase	2	C_deferred	晚近评论	泛称：原文 recent commentary has focused on … 指文献状况，非概念；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	reconstruct scientific	phrase	2	C_deferred	—	截断形：正形为 reconstruct scientific concepts／the reconstruction of scientific theories，键为动词＋形容词残片；不入册	reject_trunc
+carnap	reconstructing scientific concepts	phrase	2	C_deferred	—	非术语：动名词短语（重构科学概念），指活动而非概念；与在册 constitution system 语境重叠；不入册	reject_fragment
+carnap	recursive arithmetic	phrase	2	C_deferred	递归算术	截断形：正形为 primitive recursive arithmetic，键略去限定语；虽为逻辑术语的简称，仍按截断不另立，留池并记待并（并入候选 primitive recursive arithmetic）；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	reductionist dogma	phrase	2	C_deferred	还原论教条	泛称：奎因“经验论两个教条”语境下的论战标签，原文以引号标示，汉语作“还原论教条”；非本库独立概念，且库内 confirmation holism＝确证整体论 已分担其对立面；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	refutable decidable	phrase	2	C_deferred	—	非术语：d-terms 列举串残片（refutable, decidable），与 proof、demonstrable 同属一列举；键零精确命中，记 anchor-none	reject_fragment
+carnap	regards carnap’s	phrase	2	C_deferred	—	非术语：谓语＋专名所有格片段（Quine regards Carnap’s “reductionism” …），句法成分；不入册	reject_fragment
+carnap	rejected carnap’s	phrase	2	C_deferred	—	非术语：谓语＋专名所有格片段；不入册	reject_fragment
+carnap	relate observation	phrase	2	C_deferred	—	截断形：正形为 relate observation terms（把观察词项关联起来），键缺中心词；不入册	reject_trunc
+carnap	relate observation terms	phrase	2	C_deferred	—	非术语：动词短语（relate observation terms），语义由在册 observation terms＝观察词项 覆盖；不入册	reject_fragment
+carnap	relative positions	phrase	2	C_deferred	相对位置	泛称搭配：原文指物理主义构造系统取亚原子粒子为基本对象时所用的空间与时间关系（relative positions），属行文描述而非概念称名；不入册；首见 carnap.aufbau.md:58；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	relevant context	phrase	2	C_deferred	相关语境	泛称：原文 the relevant context crystallized out in the clarification step 指阐释前给定概念的使用语境，属方法论行文泛称；不入册；首见 carnap.methodology.md:29；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	relevant literature	phrase	2	C_deferred	相关文献	泛称：原文 the relevant literature seem(ed) to presuppose … 指文献状况，非概念；不入册；首见 carnap.carnap-quine.md:31；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	remained defensive	phrase	2	C_deferred	—	非术语：谓语片段（the appreciative minority has mostly remained defensive），评价性表述；不入册；首见 carnap.md:205；凭据类型：键形核	reject_fragment
+carnap	remained intact	phrase	2	C_deferred	—	非术语：谓语片段（the principle of tolerance … remained intact），句法成分；不入册；首见 carnap.md:245；凭据类型：键形核	reject_fragment
+carnap	replace carnap’s	phrase	2	C_deferred	—	非术语：谓语＋专名所有格片段（replace predicates for relations by …），句法成分；不入册；首见 carnap.aufbau.md:74；凭据类型：键形核	reject_fragment
+carnap	require distillation	phrase	2	C_deferred	—	非术语：谓语片段（require distillation of the actual argument from …），动词短语；不入册；首见 carnap.md:217；凭据类型：键形核	reject_fragment
+carnap	research topic	phrase	2	C_deferred	研究课题	泛称：原文 the underlying methodology of explication has itself become a major research topic，指学术议题而非概念；不入册；首见 carnap.methodology.md:43；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	restrict ourselves	phrase	2	C_deferred	—	非术语：谓语片段（we restrict ourselves to …），句法成分；不入册；首见 carnap.md:187；凭据类型：键形核	reject_fragment
+carnap	revaluation set	phrase	2	C_deferred	—	非术语：原文 a revaluation set in（重新评估开始），键把动词短语误切为名词组，语义倒错；不入册；首见 carnap.md:181；凭据类型：键形核	reject_fragment
+carnap	revolutionary force	phrase	2	C_deferred	革命力量	泛称：原文 lost none of its explosive revolutionary force as a radical program，属修辞评价而非概念；不入册；首见 carnap.md:205；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	revolutionary ideas	phrase	2	C_deferred	革命性观念	泛称：原文 Like most revolutionary ideas, it has encountered …，行文修辞；不入册；首见 carnap.md:205；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	richard jeffrey carnap	phrase	2	C_deferred	—	非术语：人名与专名交错提取的残片（Richard Jeffrey 系卡尔纳普学生，见 carnap.md:69、309），非单一称名；人名分流走 person_line 侧；不入册；凭据类型：键形核	reject_fragment
+carnap	richard montague’s	phrase	2	C_deferred	—	非术语：人名所有格残片（Richard Montague 之后缺中心词），原文实为函项式解读例证的行文；不入册；首见 carnap.md:247；凭据类型：键形核	reject_fragment
+carnap	rightly associated	phrase	2	C_deferred	—	非术语：副词＋分词片段（which is rightly associated with Saul Kripke’s work），句法成分；不入册；首见 carnap.md:247；凭据类型：键形核	reject_fragment
+carnap	rules alone	phrase	2	C_deferred	—	截断形：原文 true in virtue of semantic rules alone without reference to empirical facts，键取 semantic rules alone 半截而略中心词语义规则；不入册；首见 carnap.md:259；凭据类型：键形核（截断形判定）	reject_trunc
+carnap	rules alone without	phrase	2	C_deferred	—	非术语：介词悬垂片段（rules alone without reference to empirical facts），句法成分；不入册；首见 carnap.md:259；凭据类型：键形核	reject_fragment
+carnap	scientific	italic	2	C_deferred	—	非术语：原文斜体单字形容词（科学的），仅作定语，termhood 不足；斜体为强调标记而非术语标记；不入册；首见 carnap.md:13；凭据类型：键形核	reject_fragment
+carnap	scientific claims	phrase	2	C_deferred	科学断言	泛称：原文指科学陈述的真伪评价对象，语义由在册 empirical sentence 族与科学语句类名分担，未成专名；不入册；首见 carnap.reconstruct-sci-theories.md:52；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	scientific confirmation	phrase	2	C_deferred	科学确证	术语性可立：指经验证据对科学假说的确证关系，与在册 confirmation measures＝确证测度 同一梯级；本件 cap 已由 sq1 占满（general syntax、sense class、canberra plan、quality classes），留池待下轮；首见 carnap.md:61	deferred
+carnap	scientific purposes	phrase	2	C_deferred	科学目的	泛称：原文 for scientific purposes 惯用短语，指研究旨趣；不入册；首见 carnap.reconstruct-sci-theories.md:348；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	scientific sentence	phrase	2	C_deferred	科学语句	术语性可立：维也纳学派意义判准的适用单位（与形而上学伪语句对举）；本件 cap 已由 sq1 占满，留池待下轮；首见 carnap.md:27	deferred
+carnap	scientific theory itself	phrase	2	C_deferred	—	非术语：名词＋反身代词强调形（the scientific theory itself），非独立称名；不入册；首见 carnap.md:25；凭据类型：键形核	reject_fragment
+carnap	scientifically useful	phrase	2	C_deferred	—	非术语：副词＋形容词评价片段（scientifically useful），无概念指称；不入册；首见 carnap.md:273；凭据类型：键形核	reject_fragment
+carnap	second-order quantifier	phrase	2	C_deferred	二阶量词	术语性可立：拉姆齐—卡尔纳普—刘易斯重构中量化于高阶变元（属性与关系）的量词；本件 cap 已由 sq1 占满，留池待下轮；首见 carnap.reconstruct-sci-theories.md:192	deferred
+carnap	semantic probability	phrase	2	C_deferred	语义概率	术语性可立：原文 probability₂ 指以长期相对频率解释的概率，与 probability₁（认识概率）对举；本件 cap 已由 sq1 占满，留池待下轮；首见 carnap.inductive-logic.md:9	deferred
+carnap	semantic probability measures	phrase	2	C_deferred	语义概率测度	泛称复数：原文以语义规则界定状态描述中语句成立，未把语义概率测度作专名；语义由在册 probability measure＝概率测度 与 semantic probability 候选分担；不入册；首见 carnap.semantics.md:36；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	semantic rules alone	phrase	2	C_deferred	—	截断形：正形为 true in virtue of semantic rules alone，键缺谓语且略去限定；术语本体由在册 semantics 族承载；不入册；首见 carnap.md:259；凭据类型：键形核（截断形判定）	reject_trunc
+carnap	semantic truth	phrase	2	C_deferred	语义真	术语性可立：塔斯基式语义真概念（语句在模型中为真），与在册 logical truth＝逻辑真理 分层；本件 cap 已由 sq1 占满，留池待下轮；首见 carnap.md:245	deferred
+carnap	semantics extends	phrase	2	C_deferred	—	非术语：主谓片段（Carnap’s semantics extends Tarski’s by …），句法成分；不入册；首见 carnap.md:253；凭据类型：键形核	reject_fragment
+carnap	semantics extends tarski’s	phrase	2	C_deferred	—	非术语：同一主谓片段带所有格（Carnap’s semantics extends Tarski’s），句法成分；不入册；首见 carnap.md:253；凭据类型：键形核	reject_fragment
+carnap	semantics raises	phrase	2	C_deferred	—	非术语：主谓片段（semantics raises the question …），句法成分；不入册；首见 carnap.md:217；凭据类型：键形核	reject_fragment
+carnap	sense explained	phrase	2	C_deferred	—	非术语：名词＋分词片段（Fregean “Sinn” (sense) is specifically excluded … 与 “reference explained away” 类比），非称名；不入册；首见 carnap.md:169；凭据类型：键形核	reject_fragment
+carnap	sense modalities	phrase	2	C_deferred	感官模态	术语性可立：指视、听、触等感觉样式；与在册 sense class＝官觉类 同一构造梯级；本件 cap 已由 sq1 占满，留池待下轮；首见 carnap.md:121	deferred
+carnap	sense since	phrase	2	C_deferred	—	非术语：键零精确命中；系 sense 与连词 since 的邻接误切，非术语；记 anchor-none；不入册	reject_fragment
+carnap	sentence debate	phrase	2	C_deferred	—	截断形：正形为 protocol-sentence debate（记录语句之争），键缺限定语；术语本体由库内 protocol sentences＝记录语句 承载；不入册；首见 carnap.md:35；凭据类型：键形核（截断形判定）	reject_trunc
+carnap	sentences accepted	phrase	2	C_deferred	—	非术语：名词＋分词片段（protocol sentences … are reconstructable …），句法成分；不入册；首见 carnap.reconstruct-sci-theories.md:54；凭据类型：键形核	reject_fragment
+carnap	sentences involving	phrase	2	C_deferred	—	非术语：名词＋分词片段（sentences involving …），句法成分；不入册；首见 carnap.aufbau.md:40；凭据类型：键形核	reject_fragment
+carnap	sentences served	phrase	2	C_deferred	—	非术语：主谓片段（reduction sentences served as reconstructions …），句法成分；术语本体走在册 reduction sentence＝还原语句；不入册；首见 carnap.reconstruct-sci-theories.md:168；凭据类型：键形核	reject_fragment
+carnap	sentential operator	phrase	2	C_deferred	语句算子	术语性可立：以一语句为变元生成新语句的一元算子（如必然算子 N）；本件 cap 已由 sq1 占满，留池待下轮；首见 carnap.md:247	deferred
+carnap	sharp distinction	phrase	2	C_deferred	鲜明区分	泛称：原文 tried to fuse … 与前文 distinguishing sharply between … 的评价性表述，非概念名；不入册；首见 carnap.md:231；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	shepherd justus	phrase	2	C_deferred	—	非术语：合著署名串（Shepherd & Justus 2015），二人姓氏拼接，非单一称名；人名分流走 person_line 侧；不入册；首见 carnap.md:19；凭据类型：键形核	reject_fragment
+carnap	significant differences	phrase	2	C_deferred	显著差异	泛称：原文 there are significant differences between modern “Kripke semantics” and …，行文评价；不入册；首见 carnap.md:247；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	similar auditory	phrase	2	C_deferred	—	截断形：正形为 similar auditory or tactile sensations，键缺中心词且与并列项脱钩；不入册；首见 carnap.aufbau.md:52；凭据类型：键形核（截断形判定）	reject_trunc
+carnap	similar color	phrase	2	C_deferred	—	截断形：正形为 the experience of a similar color at a similar place，键缺中心词；不入册；首见 carnap.aufbau.md:52；凭据类型：键形核（截断形判定）	reject_trunc
+carnap	similar emotions	phrase	2	C_deferred	—	截断形：正形为或 similar emotions 的列举尾项，键缺中心词；不入册；首见 carnap.aufbau.md:52；凭据类型：键形核（截断形判定）	reject_trunc
+carnap	single basic	phrase	2	C_deferred	—	截断形：正形为 the single basic binary relation Er，键缺中心词 relation；不入册；首见 carnap.aufbau.md:52；凭据类型：键形核（截断形判定）	reject_trunc
+carnap	six successive	phrase	2	C_deferred	—	截断形：正形为 six successive drafts of it，键缺中心词 drafts；不入册；首见 carnap.md:223；凭据类型：键形核（截断形判定）	reject_trunc
+carnap	six successive drafts	phrase	2	C_deferred	六份连续草稿	泛称：原文指哥德尔批判卡尔纳普的遗稿六份相继草稿，属文献史实描述而非概念；不入册；首见 carnap.md:223；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	sketch template	phrase	2	C_deferred	—	非术语：动词＋名词片段（sketch a template for “general syntax”），键把动宾结构误切为名词组；不入册；首见 carnap.md:217；凭据类型：键形核	reject_fragment
+carnap	so-called elementary	phrase	2	C_deferred	—	截断形：正形为 the so-called elementary experiences，键缺中心词；不入册；首见 carnap.aufbau.md:52；凭据类型：键形核（截断形判定）	reject_trunc
+carnap	so-called elementary experiences	phrase	2	C_deferred	所谓基本经验	变体并入：库内已登记 elementary experiences＝基本经验，本键仅加所谓之限定语，申请并键至 elementary experiences＝基本经验、不另立；原文以引号标注德语原词 Elementarerlebnisse；首见 carnap.aufbau.md:52	merge_request
+carnap	so-called protocol	phrase	2	C_deferred	—	截断形：正形为 so-called protocol-sentence-debate，键缺中心词；不入册；首见 carnap.reconstruct-sci-theories.md:52；凭据类型：键形核（截断形判定）	reject_trunc
+carnap	so-called protocol sentence	phrase	2	C_deferred	所谓记录语句	变体并入：库内已登记 protocol sentences＝记录语句，本键加限定语且为单数形，申请并键至 protocol sentences＝记录语句、不另立；本件 cap 已由 sq1 占满；首见 carnap.md:35	merge_request
+carnap	so-called quasi-syntactical	phrase	2	C_deferred	—	截断形：正形为 so-called quasi-syntactical sentences，键缺中心词 sentences；不入册；首见 carnap.semantics.md:62；凭据类型：键形核（截断形判定）	reject_trunc
+carnap	so-called quasi-syntactical sentences	phrase	2	C_deferred	所谓准句法语句	术语性可立：伪装成对象层描述、实为句法语句的表达式（《语言的逻辑句法》§63–69）；本件 cap 已由 sq1 占满，留池待下轮；首见 carnap.semantics.md:62	deferred
+carnap	soon realized	phrase	2	C_deferred	—	非术语：副词＋谓语片段（Carnap soon realized that …），句法成分；不入册；首见 carnap.md:27；凭据类型：键形核	reject_fragment
+carnap	spacetime points	phrase	2	C_deferred	时空点	术语性可立：物理构造系统中视觉物由邻近时空点的色彩类构成，属构造梯级的对象类名；本件 cap 已由 sq1 占满，留池待下轮；首见 carnap.aufbau.md:120	deferred
+carnap	sparked lively	phrase	2	C_deferred	—	非术语：键零精确命中；原文作 has sparked a lively debate（引发热烈争论），键为逗号两侧拼接残片；记 anchor-none；不入册	reject_fragment
+carnap	sparked lively debate	phrase	2	C_deferred	—	非术语：键零精确命中；原文为 has sparked a lively debate 的动宾片段，非术语；记 anchor-none；不入册	reject_fragment
+carnap	special attention	phrase	2	C_deferred	特别关注	泛称：原文指学界对某论题的关注（special attention），非概念；不入册；首见 carnap.md:63；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	standard features	phrase	2	C_deferred	标准特征	泛称：原文 the standard features of the Bayesian interpretation of probability，指贝叶斯解释的常见特征，非专名；不入册；首见 carnap.md:309；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	standard logical	phrase	2	C_deferred	—	截断形：正形为 standard logical connectives，键缺中心词；不入册；首见 carnap.md:245；凭据类型：键形核（截断形判定）	reject_trunc
+carnap	standard logical connectives	phrase	2	C_deferred	标准逻辑联结词	术语性可立：指 ¬、∧、∨、→ 等命题联结词，与在册 logical constants＝逻辑常项 重叠而更具体；本件 cap 已由 sq1 占满，留池待下轮；首见 carnap.md:245	deferred
+carnap	state-description	quoted	2	C_deferred	状态描述	术语性可立：卡尔纳普语义学中为每个个体常项指派属性的语句集合（L-真以在一切状态描述中成立为定义）；库内已登记复数形 state descriptions＝状态描述，本键为单数引号形，申请并键至 state descriptions＝状态描述，本片不另立；首见 carnap.md:247	merge_request
+carnap	stated aim	phrase	2	C_deferred	既定目标	泛称：原文 The stated aim of the book is to show that …，指著作自述目的，非概念；不入册；首见 carnap.md:209；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	stated explicitly	phrase	2	C_deferred	—	非术语：副词＋分词片段（the syntactic rules are stated explicitly），句法成分；不入册；首见 carnap.aufbau.md:40；凭据类型：键形核	reject_fragment
+carnap	statistical probabilities	phrase	2	C_deferred	统计概率	术语性可立：以长期相对频率解释的概率类（probability₂ 一族），与在册 subjective probability＝主观概率 对举；本件 cap 已由 sq1 占满，留池待下轮；首见 carnap.inductive-logic.md:85	deferred
+carnap	strictly formally	phrase	2	C_deferred	—	非术语：副词短语（strictly formally），方式状语；不入册；首见 carnap.semantics.md:9；凭据类型：键形核	reject_fragment
+carnap	strictly formally constructed	phrase	2	C_deferred	—	截断形：副词链作定语而缺中心词，原文修饰 symbolic language；不入册；首见 carnap.semantics.md:9；凭据类型：键形核（截断形判定）	reject_trunc
+carnap	structural concepts	phrase	2	C_deferred	结构概念	术语性可立：指仅以结构描述（而非指称实质）确定的科学概念，为《构造》结构主义纲领的核心提法；本件 cap 已由 sq1 占满，留池待下轮；首见 carnap.md:77	deferred
+carnap	structure-preserving mappings	phrase	2	C_deferred	保结构映射	术语性可立：指同构意义下保持结构关系的映射（原文以 formal higher-order properties 刻画关系）；本件 cap 已由 sq1 占满，留池待下轮；首见 carnap.aufbau.md:74	deferred
+carnap	subjective probability measure	phrase	2	C_deferred	主观概率测度	变体并入：库内已登记 subjective probability＝主观概率，本键仅加 measure，申请并键至 subjective probability＝主观概率，本片不另立；首见 carnap.inductive-logic.md:13	merge_request
+carnap	subjective probability measures	phrase	2	C_deferred	主观概率测度	变体并入：语义由在册 subjective probability＝主观概率 与 probability measure＝概率测度 分担，复合形申请并键至 subjective probability＝主观概率、不另立；本件 cap 已由 sq1 占满；首见 carnap.inductive-logic.md:125	merge_request
+carnap	subjective starting	phrase	2	C_deferred	—	截断形：正形为 the subjective starting point of individual perception，键缺中心词；不入册；首见 carnap.md:181；凭据类型：键形核（截断形判定）	reject_trunc
+carnap	subjective starting point	phrase	2	C_deferred	主观出发点	泛称：原文 achieving objective knowledge despite the subjective starting point of individual perception，属方法论描述而非概念名；不入册；首见 carnap.md:181；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	subtle interpretative	phrase	2	C_deferred	—	截断形：正形为 subtle interpretative and historical issues，键缺中心词；不入册；首见 carnap.md:217；凭据类型：键形核（截断形判定）	reject_trunc
+carnap	successive drafts	phrase	2	C_deferred	连续草稿	泛称：指哥德尔遗稿的相继草稿（six successive drafts of it），文献史实描述；不入册；首见 carnap.md:223；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	symbolic language	phrase	2	C_deferred	符号语言	术语性可立：指以形式符号系统表达的语言（与日常语言、实在论语言对举）；本件 cap 已由 sq1 占满，留池待下轮；首见 carnap.md:169	deferred
+carnap	symbols arises	phrase	2	C_deferred	—	非术语：键零精确命中；系 symbols 与谓语 arises 的邻接误切，句法成分；记 anchor-none；不入册	reject_fragment
+carnap	syntactic logical	phrase	2	C_deferred	—	非术语：键零精确命中；系 syntactic 与 logical 两个并列形容词的拼接（formal-syntactic account／logical symbols），非称名；记 anchor-none；不入册	reject_fragment
+carnap	syntactic method	phrase	2	C_deferred	句法方法	术语性可立：卡尔纳普早期以句法分析处理哲学问题的进路（the syntactic method）；本件 cap 已由 sq1 占满，留池待下轮；首见 carnap.md:217	deferred
+carnap	syntactic result	phrase	2	C_deferred	句法结果	泛称：原文 the import of some syntactic result or attribute “in material interpretation”，指句法推演的结论，非概念；不入册；首见 carnap.md:217；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	syntactical development	phrase	2	C_deferred	句法展开	泛称：原文 the syntactical development or description of any language whatever，指对语言的句法刻画活动；不入册；首见 carnap.md:217；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	syntactical rules	phrase	2	C_deferred	句法规则	术语性可立：指语言的变形（推导、推理）规则，与形成规则并列为句法两系；本件 cap 已由 sq1 占满，留池待下轮；首见 carnap.md:245	deferred
+carnap	syntactically distinct	phrase	2	C_deferred	—	非术语：副词＋形容词片段（syntactically distinct），句法成分；不入册；首见 carnap.inductive-logic.md:27；凭据类型：键形核	reject_fragment
+carnap	syntax carnap distinguishes	phrase	2	C_deferred	—	非术语：键零精确命中；系 Throughout the *Syntax*, Carnap distinguishes … 的跨词误切；记 anchor-none；不入册	reject_fragment
+carnap	syntax form	phrase	2	C_deferred	—	非术语：键零精确命中；系 “syntax” thesis 与 “form of language” 两处引号词的拼接残片；记 anchor-none；不入册	reject_fragment
+carnap	syntax including	phrase	2	C_deferred	—	非术语：键零精确命中；系 the *Logical Syntax* including … 的跨词误切；记 anchor-none；不入册	reject_fragment
+carnap	syntax remained	phrase	2	C_deferred	—	截断形：正形为 The principle of tolerance in the *Logical Syntax* remained intact，键零精确命中且为跨词残片；记 anchor-none；不入册	reject_trunc
+carnap	syntax remained intact	phrase	2	C_deferred	—	非术语：键零精确命中；系 The principle of tolerance in the *Logical Syntax* remained intact 句中跨词提取，主语被截去；记 anchor-none；不入册	reject_fragment
+carnap	syntax thesis	phrase	2	C_deferred	—	截断形：原文 the “syntax” thesis（句法论题，即逻辑为语言的句法），键零精确命中且引号脱落；记 anchor-none；术语本体走在册 logical syntax＝逻辑句法 侧；不入册	reject_trunc
+carnap	talking past	phrase	2	C_deferred	—	非术语：动名词短语（they were talking past each other，各说各话），行文修辞；不入册；首见 carnap.md:269；凭据类型：键形核	reject_fragment
+carnap	tarski’s extensional	phrase	2	C_deferred	—	截断形：正形为 Tarski’s extensional semantics，键缺中心词；不入册；首见 carnap.md:247；凭据类型：键形核（截断形判定）	reject_trunc
+carnap	tarski’s extensional semantics	phrase	2	C_deferred	塔斯基外延语义学	术语性可立：指塔斯基以指称与外延为基的语义学，卡尔纳普内涵语义学即在其上扩充；本件 cap 已由 sq1 占满，留池待下轮；首见 carnap.md:247	deferred
+carnap	tarski’s semantics	phrase	2	C_deferred	塔斯基语义学	术语性可立：同指塔斯基式真之语义理论；与在册 semantic truth 候选同一梯级；本件 cap 已由 sq1 占满，留池待下轮；首见 carnap.md:253	deferred
+carnap	term carnap	phrase	2	C_deferred	—	非术语：键零精确命中；系专名 Carnap 与普通词 term 交错提取的残片；记 anchor-none；不入册	reject_fragment
+carnap	terms based	phrase	2	C_deferred	—	非术语：名词＋分词片段（theoretical terms based on …），句法成分；不入册；首见 carnap.reconstruct-sci-theories.md:362；凭据类型：键形核	reject_fragment
+carnap	terms carnap	phrase	2	C_deferred	—	非术语：键零精确命中；系专名与普通词交错提取的残片；记 anchor-none；不入册	reject_fragment
+carnap	theoretical linguistics	phrase	2	C_deferred	理论语言学	术语性可立：学科类名；原文以引号标示（Carnap 内涵语义学被视作理论语言学的先声），非本词条专名；不入册；首见 carnap.md:247；本件 cap 已由 sq1 占满，作候选留池待下轮，本片不入册	deferred
+carnap	thought carnap	phrase	2	C_deferred	—	非术语：键零精确命中；系 cross-word 提取残片（Carnap later acknowledged …）；记 anchor-none；不入册	reject_fragment
+carnap	time carnap’s	phrase	2	C_deferred	—	非术语：键零精确命中；系 at the time Carnap’s … 的介词宾语拼接残片；记 anchor-none；不入册	reject_fragment
+carnap	tolerance	quoted	2	C_deferred	宽容原则	术语性可立：指卡尔纳普的宽容原则（每人可自由构造其逻辑）；库内已登记 principle of tolerance＝宽容原则，本键为零限定简形，申请并键至 principle of tolerance＝宽容原则、本片不另立；本件 cap 已由 sq1 占满；首见 carnap.md:33	merge_request
+carnap	topological space	phrase	2	C_deferred	拓扑空间	泛称：原文以 “from the realm of chaotic whim” 等修辞语中出现，本键在 carnap 各篇仅一处且为数学通用词；本件 cap 已由 sq1 占满，留池待下轮；首见 carnap.md:113	deferred
+carnap	tractatus goldfarb	phrase	2	C_deferred	—	非术语：键零精确命中；系书名 *Tractatus* 与作者 Goldfarb 交错的提取残片（Goldfarb 1995: 325）；记 anchor-none；不入册	reject_fragment
+carnap	transformation derivation	phrase	2	C_deferred	—	非术语：键零精确命中；系 syntactical rules of transformation (derivation, inference) 列举串的拼接残片；记 anchor-none；不入册	reject_fragment
+carnap	transformation derivation inference	phrase	2	C_deferred	—	非术语：同一列举串的三项拼接（transformation／derivation／inference），非称名；记 anchor-none；不入册	reject_fragment
+carnap	transitional work	phrase	2	C_deferred	过渡性著作	泛称：原文 This character of the *Logical Syntax* as a transitional work between syntax and semantics，属对著作性质评价；不入册；首见 carnap.md:217；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	true logically	phrase	2	C_deferred	—	非术语：键零精确命中；系 A sentence is *L*-true (logically true) just in case … 的括注残片；术语本体走在册 logical truth＝逻辑真理；记 anchor-none；不入册	reject_fragment
+carnap	true statements	phrase	2	C_deferred	真语句	泛称：原文指有真值的语句类，语义由在册 logical truth＝逻辑真理 与 semantic truth 候选分担；不入册；首见 carnap.md:273；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	truth and confirmation	quoted	2	W_work	《真理与确证》	作品行：原文系卡尔纳普 1935 年论文 Wahrheit und Bewährung 的英译题名 “Truth and Confirmation”（Feigl and Sellars 1949: 119–127），按 BRIEF §2.7 走 work_line、不入术语；汉译题名取直译《真理与确证》，未见整篇中译可核；首见 carnap.md:439	work_line
+carnap	turn now	phrase	2	C_deferred	—	非术语：谓语片段（we will turn now to …），句法成分；不入册；首见 carnap.inductive-logic.md:51；凭据类型：键形核	reject_fragment
+carnap	turning point	phrase	2	C_deferred	转折点	泛称：评价性泛称（a turning point），无概念指称；不入册；首见 carnap.md:35；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	type constitution	phrase	2	C_deferred	—	截断形：正形为 simple type theory 与 constitution system 复合语境（type constitution systems），键缺中心词且为两词拼接；不入册；首见 carnap.semantics.md:52；凭据类型：键形核（截断形判定）	reject_trunc
+carnap	type constitution systems	phrase	2	C_deferred	—	非术语：两概念拼接（简单类型论的构造系统），原文实为 The logical system of Carnap’s *Aufbau* … had been simple type theory 的跨句拼合，非独立称名；不入册；首见 carnap.semantics.md:52；凭据类型：键形核	reject_fragment
+carnap	ultimately carnap	phrase	2	C_deferred	—	非术语：键零精确命中；系 Ultimately, Carnap considers languages … 的跨词残片；记 anchor-none；不入册	reject_fragment
+carnap	underlying set	phrase	2	C_deferred	基础集合	泛称：原文 the class erl of elementary experiences as the field … 相关的集合论描述（underlying set），数学通用词；不入册；首见 carnap.aufbau.md:80；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	uniquely determined confirmation	phrase	2	C_deferred	确证度	术语性可立：指由框架确证度测度（Carnap 在附录中给出纯句法定义）；本件 cap 已由 sq1 占满，留池待下轮；首见 carnap.inductive-logic.md:23	deferred
+carnap	universally quantified statement	phrase	2	C_deferred	全称量化语句	变体并入：库内已登记 universal quantifier＝全称量词，本键为含该量词的语句类名；术语本体属量词族，本件 cap 已由 sq1 占满，不另立	deferred
+carnap	unlimited possibilities	phrase	2	C_deferred	无限可能性	泛称：原文 the *mere possibility* of an extensional language … unlimited possibilities 语境中的模态描述，非概念名；本件 cap 已由 sq1 占满（非候选，不待下轮），本片不入册	deferred
+carnap	unrestricted universal	phrase	2	C_deferred	—	截断形：正形为 unrestricted universal quantifiers，键缺中心词；不入册	reject_trunc
+carnap	unrestricted universal quantifiers	phrase	2	C_deferred	无限制的全称量词	术语性可立：指不限定论域的 ∀ 量词，与在册 universal quantifier＝全称量词 为限定—非限定一对；本件 cap 已由 sq1 占满，留池待下轮	deferred
+carnap	using logical	phrase	2	C_deferred	—	截断形：正形为 using logical and structural descriptions，键缺中心词；不入册	reject_trunc
+carnap	valid contravalid	phrase	2	C_deferred	—	非术语：c-terms 列举串残片（valid, contravalid, determinate），键截取列举中两项以逗号并置；不入册	reject_fragment
+carnap	valid contravalid determinate	phrase	2	C_deferred	—	非术语：同一 c-terms 列举串的三项拼接（valid, contravalid, determinate），非概念名；不入册	reject_fragment
+carnap	various possible requirements	phrase	2	C_deferred	—	非术语：量词＋形容词＋名词的松散短语（各种可能的要求），无固定指称；不入册	reject_fragment
+carnap	versus quine	phrase	2	C_deferred	—	非术语：补页题名残片（[Supplement B: Carnap versus Quine on the Analytic-Synthetic Distinction]），键截取 versus Quine 半段；本体走在册 analytic-synthetic distinction＝分析—综合区分 与 persons 侧；不入册	reject_fragment
+carnap	vocal resistance	phrase	2	C_deferred	—	非术语：修辞泛称（it has encountered steadfast and vocal resistance），评价性表述；不入册	reject_fragment
+carnap	voluntaristic conceptual	phrase	2	C_deferred	—	截断形：正形为 voluntaristic conceptual engineering，键缺中心词 engineering；不入册	reject_trunc
+carnap	voluntaristic conceptual engineering	phrase	2	C_deferred	唯意志论的概念工程	术语性可立：指卡尔纳普以自愿选取语言框架为哲学校准的工程观（原文与 Jeffrey 1992 的 voluntarism 相承）；库内 conceptual engineering＝概念工程 在册，本键加限定语属专门化变体，本片 cap 已满不另立；本件 cap 已由 sq1 占满，作候选留池待下轮，本片不入册	deferred
+carnap	way around	phrase	2	C_deferred	—	非术语：惯用短语（find a way around …），句法成分；不入册	reject_fragment
+carnap	way carnap	phrase	2	C_deferred	—	非术语：名词＋专名的跨词残片（the way Carnap required …），无概念指称；不入册	reject_fragment
+carnap	well aware	phrase	2	C_deferred	—	非术语：副词短语（Carnap was well aware that …），句法成分；不入册	reject_fragment
+carnap	well-known paper	phrase	2	C_deferred	—	非术语：评价性泛称（his well-known paper “Empiricism, Semantics, and Ontology”），指称已由书名承担；工作行走 work_line 侧；不入册	reject_fragment
+carnap	whereas carnap	phrase	2	C_deferred	—	非术语：连词＋专名的跨词残片（whereas Carnap …），句法成分；不入册	reject_fragment
+carnap	widely applicable	phrase	2	C_deferred	—	非术语：副词＋形容词评价片段（widely applicable），无概念指称；不入册	reject_fragment
+carnap	without affecting	phrase	2	C_deferred	—	非术语：介词＋动名词片段（without affecting …），句法成分；不入册	reject_fragment
+carnap	wittgenstein’s tractatus goldfarb	phrase	2	C_deferred	—	非术语：键零精确命中；系 Wittgenstein’s *Tractatus* 与作者 Goldfarb 交错的提取残片；记 anchor-none；不入册	reject_fragment
+carnap	work appeared	phrase	2	C_deferred	—	非术语：主谓片段（In his later work … appeared），句法成分；不入册	reject_fragment
+carnap	work carnap	phrase	2	C_deferred	—	非术语：键零精确命中；系 In his later work, Carnap extended … 的跨词残片；记 anchor-none；不入册	reject_fragment
+carnap	work since	phrase	2	C_deferred	—	非术语：键零精确命中；系 his work … since … 的跨词残片；记 anchor-none；不入册	reject_fragment
+carnap	worlds state-descriptions	phrase	2	C_deferred	—	非术语：键零精确命中；系 possible worlds semantics 与 state-descriptions 两处术语的跨词拼接；记 anchor-none；不入册	reject_fragment
+carnap	zermelo-frankel set	phrase	2	C_deferred	—	截断形：正形为 Zermelo-Fraenkel set theory，键缺中心词 theory；不入册	reject_trunc
+carnap	zermelo-frankel set theory	phrase	2	C_deferred	策梅洛—弗兰克尔集合论	术语性可立：标准集合论公理系统（原文以之示例奎因对卡尔纳普本体论的批评）；数学通用，库内尚无该键；本件 cap 已由 sq1 占满，留池待下轮	deferred
+chaos	classical chaotic dynamics	phrase	5	C_deferred	经典混沌动力学	术语性可立：指经典（非量子）系统中混沌行为的动力学类；与在册 classical chaos＝经典混沌、chaotic dynamics＝混沌动力学 重叠而成复合形，本件 cap 已由 sq3 占满（本片已用满 4 名），留池待下轮	deferred
+chaos	driving force	phrase	5	C_deferred	驱动力	泛称：原文 the magnitude and frequency of driving force 指受迫振动的外加激励，属物理行文泛称而非专名；与在册 Hamiltonian 语境重叠；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	future states	phrase	5	C_deferred	未来状态	泛称：原文 all past states are perfectly correlated with any future states，属状态泛称；语义由在册 state space＝状态空间 与 dynamical system＝动力系统 族覆盖；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	horocyclic flows	phrase	5	B_check	极限圆流	术语性可立：负曲率曲面上与测地流对偶的抛物流，为遍历论与齐性动力学的标准对象；核证 2026-12-29（Exa 检索：关立凡、安金鹏〈齐性动力系统的有界轨道〉《中国科学：数学》2017 作“测地流和极限圆流”；刘飞、王方《双曲流形上的测地流》目录作“测地流和极限圆流”）；本件为 chaos 首片四名之一，入册；译形已核可直用	registered
+chaos	implies chaos	phrase	5	W_work	《周期三蕴涵混沌》	作品行：原文系 Li 与 Yorke 1975 年论文题 Period Three Implies Chaos 的后半截，按 BRIEF §2.7 走 work_line、不入术语；全题汉译通行作《周期三蕴涵混沌》（李继彬等译介用“周期三则混沌”变体，未核证书名）；首见 chaos.md:86	work_line
+chaos	infinite time limit	phrase	5	C_deferred	无限时间极限	泛称：原文 in the infinite time limit 为时间状语，指取极限的语境而非概念；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	infinitesimal uncertainties	phrase	5	C_deferred	无穷小不确定度	术语性可立：指大于零但趋于零的初值误差量，全局李雅普诺夫指数之定义域即以此为限；本件 cap 已由 sq3 占满（本片四名已满），留池待下轮	deferred
+chaos	kam-type systems	phrase	5	C_deferred	KAM 型系统	术语性可立：指近可积、在扰动下保有大批不变环面的哈密顿系统类；核证 2026-12-29（Exa 检索：从福仲《KAM 方法和系统的 KAM 稳定性》（科学出版社 2013）与程崇庆〈近可积 Hamilton 系统动力学的多样性〉《中国科学：数学》2020 均以 KAM 冠名该类系统，汉文作“KAM 型”未成固定辞条）；本件 cap 已由 sq3 占满，留池待下轮	deferred
+chaos	length scales	phrase	5	C_deferred	长度尺度	泛称：原文 at multiple length and time scales 中与时间尺度并列的物理量类名，属通用科学用语；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	nonlinear dynamics	phrase	5	B_check	非线性动力学	术语性可立：本词条 1.1.2 节题即 Nonlinear Dynamics，指线性叠加原理失效系统的动力学分支；核证 2026-12-29（Exa 检索：《物理学名词》1996 年版修订英中对照初稿本（中国物理学会名词委员会 2010，物理学报网站）列 nonlinear dynamics＝非线性动力学；郑健康等〈一类混沌系统中的簇发振荡及其延迟叉形分岔行为〉《力学学报》2019 同用该词；库内尚无该键）；未作“审定”表述——名词委第三版（2019）在线精确匹配本轮未取到；首见 chaos.md:42	registered
+chaos	on-average exponential	phrase	5	C_deferred	—	截断形：正形为 on-average exponential growth（平均指数增长），键缺中心词 growth；不入册	reject_trunc
+chaos	on-average exponential growth	phrase	5	C_deferred	平均指数增长	术语性可立：指不确定性按轨迹平均而言呈指数增长，为实际数据判定混沌的可用判据；本件 cap 已由 sq3 占满，留池待下轮	deferred
+chaos	quantum models	phrase	5	C_deferred	量子模型	泛称：原文 corresponding quantum models，指与经典模型对应的量子系统模型类，非专名；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	system exhibits	phrase	5	C_deferred	—	非术语：主谓片段（This system exhibits WSD but …），句法成分；不入册	reject_fragment
+chaos	system’s behavior	phrase	5	C_deferred	—	非术语：所有格＋泛称（that system’s behavior），句法成分；与在册 chaotic behavior＝混沌行为 重叠；不入册	reject_fragment
+chaos	trajectories issuing	phrase	5	C_deferred	—	截断形：正形为 trajectories issuing from various points …，键缺介词短语；不入册	reject_trunc
+chaos	chaos quantum-chaos	phrase	5	C_deferred	—	非术语：键零精确命中；系补充页文件名 chaos.quantum-chaos.md 的路径残片；记 anchor-none；不入册	reject_fragment
+chaos	classical chaotic system	phrase	5	C_deferred	经典混沌系统	术语性可立：指具经典混沌行为的系统，与同片复数形同指；本件 cap 已由 sq3 占满，留池待下轮（与复数形一并）	deferred
+chaos	classical chaotic systems	phrase	5	C_deferred	经典混沌系统	术语性可立：与单数形同指，谓半经典量子模型所对应的经典混沌系统族；本件 cap 已由 sq3 占满，留池待下轮	deferred
+chaos	classically chaotic	phrase	5	C_deferred	—	截断形：副词＋形容词（classically chaotic systems），键缺中心词；不入册	reject_trunc
+chaos	hypotheses connecting	phrase	5	C_deferred	—	截断形：正形为 hypotheses connecting chaos models to actual-world systems，键缺宾语；不入册	reject_trunc
+chaos	macroscopic world	phrase	5	C_deferred	宏观世界	泛称：原文 the relationship between QM and the macroscopic world，属物理行文泛称；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	pitchfork bifurcation	phrase	5	B_check	叉式分岔	术语性可立：指平衡点随单参数越过临界值而一分为三、分岔前后保持反演对称的局部分岔；核证 2026-12-29（Exa 检索：《物理学名词》1996 年版修订英中对照初稿本（中国物理学会名词委员会 2010，物理学报网站）列 pitchfork bifurcation＝叉式分岔；汉语期刊另见“叉形分岔”（郑健康等《力学学报》2019）与“音叉分岔”（杨柠玮《四川大学学报（自然科学版）》2020，此为带限定变体）；本键取名词委稿形“叉式分岔”，期刊变体另记 findings）；未作“审定”表述——名词委第三版（2020 版索引）精确匹配本轮未取到；首见 chaos.quantum-chaos.md:83	registered
+chaos	quantum model	phrase	5	C_deferred	量子模型	泛称：原文 an interesting physical model … generalizes the quantized Arnold cat map 的量子对应物泛称；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	regions corresponding	phrase	5	C_deferred	—	截断形：正形为 regions of phase space … corresponding to …，键缺中心词；不入册	reject_trunc
+chaos	self-similar structure	phrase	5	C_deferred	自相似结构	术语性可立：指奇怪吸引子在任一尺度上重复同一几何结构的特征（scale invariance）；本件 cap 已由 sq3 占满，留池待下轮	deferred
+chaos	target system behaviors	phrase	5	C_deferred	目标系统行为	泛称：原文 convergence between model and target system behaviors，属模型—目标系统对比的行文泛称；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	wave packets	phrase	5	C_deferred	波包	术语性可立：量子力学中由多平面波叠加而成的局域波团，为半经典对比的基本对象；本件 cap 已由 sq3 占满，留池待下轮	deferred
+chaos	weak mixing	phrase	5	B_check	弱混合	术语性可立：遍历层级的第二级，指任一可测集与前像的交叠测度仅以时间平均意义趋于两者之积的性质；核证 2026-12-29（Exa 检索：叶向东、黄文、邵松《遍历理论及其应用》（中国科学技术大学出版社，2023 年 5 月版）§2.4 与金成桴《动力系统引论》（高等教育出版社 2013）§4.10 均作“弱混合”；《物理学名词》1996 年版修订英中对照初稿本作“弱混［合］性”；库内已有 strong mixing＝强混合 而无本键）；未作“审定”表述；首见 chaos.chaotic-hierarchy.md:9	registered
+chaos	behavior exhibited	phrase	4	C_deferred	—	非术语：截取被动式片段（chaos is a behavior exhibited by nonlinear systems），句法成分；不入册；凭据类型：键形核	reject_fragment
+chaos	chaos chaotic-hierarchy	phrase	4	C_deferred	—	非术语：键零精确命中；系补充页文件名 chaos.chaotic-hierarchy.md 的路径残片；记 anchor-none；不入册	reject_fragment
+chaos	chaos definition	person	4	C_deferred	混沌定义	泛称：原文 All the definitions discussed suffer counterexamples，指对混沌的诸般定义（复数语境），非单一概念名；type 误标 person；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	chaotic hierarchy chaos	phrase	4	C_deferred	—	非术语：键零精确命中；系 hence a “chaotic hierarchy.” 引号内术语与前文 chaos 的跨行拼接；记 anchor-none；不入册	reject_fragment
+chaos	chaotic trajectories	phrase	4	C_deferred	混沌轨道	泛称：原文 future state given the chaotic trajectories，指混沌系统的轨道类，语义由在册 periodic orbit＝周期轨道 与 chaotic dynamics 族分担；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	classical position	phrase	4	C_deferred	经典位置	泛称：原文 trajectories with classical position and momentum observables 中与动量并列的经典量，属物理泛称；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	compact surface	phrase	4	C_deferred	紧致曲面	泛称：原文 a compact surface of negative curvature 中的几何类名，属微分几何通用词；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	corresponding quantum	phrase	4	C_deferred	—	截断形：正形为 corresponding quantum models／quantum billiards，键缺中心词；不入册	reject_trunc
+chaos	defining chaos	phrase	4	C_deferred	—	非术语：动名词片段，兼作 1 节标题 Defining Chaos 的截取；标题不构成术语；不入册	reject_fragment
+chaos	dense periodic	phrase	4	C_deferred	—	截断形：正形为 dense periodic orbits，键缺中心词；不入册	reject_trunc
+chaos	equations describing	phrase	4	C_deferred	—	截断形：正形为 the equations describing the target system，键缺宾语；不入册	reject_trunc
+chaos	exhibit chaotic	phrase	4	C_deferred	—	截断形：动词＋形容词，正形 exhibit chaotic behavior，键缺中心词；不入册	reject_trunc
+chaos	exhibiting sdic	phrase	4	C_deferred	—	非术语：分词＋缩写（systems exhibiting SDIC），谓词片段；不入册	reject_fragment
+chaos	finite time	phrase	4	C_deferred	有限时间	泛称：原文 target systems run for only finite time，为时间状语成分；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	forecasting model	phrase	4	C_deferred	预报模型	泛称：原文 the initial conditions for the forecasting model，指具体气象预报模型，非本库术语；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	growth rate	phrase	4	C_deferred	增长率	泛称：原文 the average growth rate of any uncertainty，属量率类名词，为在册 lyapunov exponent＝李雅普诺夫指数 的界定用语；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	hierarchy chaos	phrase	4	C_deferred	—	非术语：键零精确命中；系 chaotic hierarchy 语序倒置残片；记 anchor-none；不入册	reject_fragment
+chaos	hierarchy chaos chaotic-hierarchy	phrase	4	C_deferred	—	非术语：键零精确命中；系 ergodic hierarchy 与 chaotic hierarchy 及补充页文件名的三重拼接残片；记 anchor-none；不入册	reject_fragment
+chaos	integrable systems	phrase	4	C_deferred	可积系统	术语性可立：指具足量相互对合首次积分的系统（KAM 型系统即其小扰动）；数学物理通行，库内无该键；本件 cap 已由 sq3 占满，留池待下轮	deferred
+chaos	it’s possible	phrase	4	C_deferred	—	非术语：形式主语从句片段（it’s possible in principle to reduce …），句法成分；不入册	reject_fragment
+chaos	linear systems	phrase	4	C_deferred	线性系统	术语性可立：指满足线性叠加原理的系统类，与非线性体系对举；库内 nonlinear models＝非线性模型 在册而本键未立；本件 cap 已由 sq3 占满，留池待下轮	deferred
+chaos	negative curvature	phrase	4	C_deferred	负曲率	泛称：原文 a compact surface of negative curvature，指曲率符号属性，属几何通用词；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	particular parameter	phrase	4	C_deferred	—	截断形：正形为 particular parameter values，键缺中心词；不入册	reject_trunc
+chaos	small neighborhood	phrase	4	C_deferred	小邻域	泛称：原文 in some small neighborhood of state space，为几何描述用语；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	systems exhibiting sdic	phrase	4	C_deferred	—	非术语：名词＋分词短语（systems exhibiting SDIC），谓词性片段；不入册	reject_fragment
+chaos	uncertainty grows	phrase	4	C_deferred	—	非术语：主谓片段（the uncertainty grows to twice …），句法成分；不入册	reject_fragment
+chaos	universal features	phrase	4	C_deferred	普遍特征	泛称：原文 various robust or universal patterns … universal features 语境，属行文泛称；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	average lyapunov	phrase	3	C_deferred	平均李雅普诺夫指数	变体并入：库内 lyapunov exponent＝李雅普诺夫指数 与 global lyapunov exponent＝全局李雅普诺夫指数 在册，本键为 average 修饰的截断形（正形 average global Lyapunov exponent）；不另立；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	bishop silberstein	phrase	3	C_deferred	—	非术语：键零精确命中；系合著署名串（Bishop, Silberstein, and Pexton 2022）的姓氏拼接；人名分流走 person_line 侧；记 anchor-none；不入册	reject_fragment
+chaos	chaos hierarchy	phrase	3	C_deferred	混沌层级	术语性可立：指按遍历层级对混沌强弱所作的层级化；与已登记 chaotic hierarchy＝混沌层级（b4 入册，chaos.chaotic-hierarchy 专名）同指争形，申请并键至 chaotic hierarchy＝混沌层级、本片不另立	merge_request
+chaos	classical macroscopic	phrase	3	C_deferred	—	截断形：正形为 classical macroscopic systems，键缺中心词；不入册	reject_trunc
+chaos	classical observables	phrase	3	C_deferred	经典可观察量	术语性可立：指量子力学中对应经典物理量的算符族，为玻姆力学与量子—经典过渡讨论的核心提法；本件 cap 已由 sq3 占满，留池待下轮	deferred
+chaos	classical phenomena	phrase	3	C_deferred	经典现象	泛称：原文 chaos exhibited in classical models … classical phenomena，指经典域现象，与在册 classical chaos＝经典混沌 族重叠；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	continuous energy	phrase	3	C_deferred	—	截断形：正形为 continuous energy spectra（连续能谱），键缺中心词；不入册	reject_trunc
+chaos	define chaos	phrase	3	C_deferred	—	非术语：动词＋宾语（define chaos in the motion of complex systems），系注文题名片段；不入册	reject_fragment
+chaos	diverging away	phrase	3	C_deferred	—	非术语：现在分词短语（diverging away from …），句法成分；不入册	reject_fragment
+chaos	dynamical system’s	phrase	3	C_deferred	—	非术语：所有格残片（a dynamical system’s trajectory），句法成分；术语本体走在册 dynamical system＝动力系统；不入册	reject_fragment
+chaos	equation system	phrase	3	C_deferred	方程组	泛称：原文 a differential equation system，指微分方程组，属数学通用词；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	evolution equations	phrase	3	C_deferred	演化方程	术语性可立：指描述状态随时间演化的方程（原文 the state space and its related evolution equations）；本件 cap 已由 sq3 占满，留池待下轮	deferred
+chaos	exhibiting chaos	phrase	3	C_deferred	—	非术语：分词短语（nonlinear systems exhibiting chaos），谓词片段；不如在册 chaotic behavior＝混沌行为 成称名；不入册	reject_fragment
+chaos	exhibiting regular	phrase	3	C_deferred	—	截断形：正形为 exhibiting regular behavior，键缺中心词；不入册	reject_trunc
+chaos	exhibits chaotic	phrase	3	C_deferred	—	截断形：正形为 exhibits chaotic behavior，键缺中心词；不入册	reject_trunc
+chaos	finite number	phrase	3	C_deferred	有限数目	泛称：原文 there’s no infinitely repeating self-similar structure … a finite number of scales，为数量描述成分；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	finite-time exponents	phrase	3	C_deferred	有限时间指数	术语性可立：指按有限时间窗逐步估计的李雅普诺夫指数（与平均全局指数相对）；本件 cap 已由 sq3 占满，留池待下轮	deferred
+chaos	grows exponentially	phrase	3	C_deferred	—	非术语：主谓＋副词片段（the uncertainty grows exponentially），句法成分；不入册	reject_fragment
+chaos	hamiltonian chaos	phrase	3	C_deferred	哈密顿混沌	术语性可立：指哈密顿（保守）系统中所现的混沌，与耗散系统混沌对举；库内 Hamiltonian＝哈密顿量 在册而无本键；本件 cap 已由 sq3 占满，留池待下轮	deferred
+chaos	irregular behavior	phrase	3	C_deferred	不规则行为	泛称：原文 can no longer exhibit regular behavior 与之对举的不规则行为，属行文泛称；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	issuing forth	phrase	3	C_deferred	—	非术语：分词短语（trajectories issuing forth from …），句法成分；不入册	reject_fragment
+chaos	macroscopic system	phrase	3	C_deferred	宏观系统	泛称：原文 affecting the behavior of a macroscopic system，指宏观尺度系统类名；与在册 chaotic system＝混沌系统 不同层级；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	momentum variables	phrase	3	C_deferred	动量变量	泛称：原文 position and momentum variables，指相空间的坐标类，属物理通用词；与在册 phase space＝相空间 语境重叠；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	nearby trajectories	phrase	3	C_deferred	邻近轨道	术语性可立：指初值相近的轨道对，为李雅普诺夫指数定义所本；本件 cap 已由 sq3 占满，留池待下轮	deferred
+chaos	on-average exponentially	phrase	3	C_deferred	—	非术语：副词短语（diverge on-average exponentially fast），方式状语；不入册	reject_fragment
+chaos	overly simple	phrase	3	C_deferred	—	非术语：副词＋形容词评价片段（overly simple “tests” for chaos），行文评价；不入册；凭据类型：键形核	reject_fragment
+chaos	philosophical issues	person	3	C_deferred	哲学问题	泛称：原文 philosophical issues in quantum measurement theory，指学科议题类名，非概念；type 误标 person；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	quantum chaotic	phrase	3	C_deferred	—	截断形：正形为 quantum chaotic behavior，键缺中心词；不入册	reject_trunc
+chaos	quantum operators	phrase	3	C_deferred	量子算符	术语性可立：指量子力学中以算符表示的可观察量（原文 the replacement of classical observables by quantum operators）；本件 cap 已由 sq3 占满，留池待下轮	deferred
+chaos	regular behavior	phrase	3	C_deferred	规则行为	泛称：原文 can no longer exhibit regular behavior，与 irregular behavior 对举的行文泛称；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred
+chaos	semi-classical mechanics	phrase	3	C_deferred	半经典力学	术语性可立：指以经典轨道加量子修正描述系统的中间层次理论，为量子混沌讨论的框架；本件 cap 已由 sq3 占满，留池待下轮	deferred
+chaos	simple mathematical	phrase	3	C_deferred	—	截断形：正形为 simple mathematical systems，键缺中心词；不入册	reject_trunc
+chaos	stability condition	phrase	3	C_deferred	稳定性条件	术语性可立：指为使某类对象（如经典位置与动量可观察量）得以稳定存在而须满足的条件，原文为解释涌现的核心提法；本件 cap 已由 sq3 占满，留池待下轮	deferred
+chaos	topologically transitive	phrase	3	C_deferred	拓扑传递的	非术语：副词＋形容词谓词形（$f$ is topologically transitive on $K$），术语本体由 b5 已登记的 topological transitivity＝拓扑传递性 承载，本键为形容词形，申请并键至该键、本片不另立	merge_request
+chaos	trajectories issuing forth	phrase	3	C_deferred	—	截断形：正形为 trajectories issuing forth from some small neighborhood，键缺介词短语；不入册	reject_trunc
+chaos	tunneling rates	phrase	3	C_deferred	隧穿率	术语性可立：指量子粒子穿越经典禁阻势垒的概率率量，为混沌对量子行为影响的具体测度；本件 cap 已由 sq3 占满，留池待下轮	deferred
+chaos	unit square	phrase	3	C_deferred	单位正方形	泛称：原文 Start with the unit square（Smale 马蹄构造的初始图形），几何通用词；不入册；本件 cap 已由 sq3 占满（非候选，不待下轮）	deferred

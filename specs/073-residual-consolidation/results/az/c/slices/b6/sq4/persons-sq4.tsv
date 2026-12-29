@@ -1,0 +1,4 @@
+name	translation	nationality	life	basis	status
+Neumann, John von / John von Neumann	约翰·冯·诺伊曼	匈牙利／美国	1903–1957	persons.tbx 已收录该键（zh/ren-ming-biao.md 同条）；本片 `von neumann` 行为人名且池标 type=phrase 系误标，b3 已在 cellular-automata、computing-history 判 person_line，本片不重复登记；en/c/chaos.md:294	existing
+Church, Alonzo / Alonzo Church	阿隆佐·丘奇	美国	1903–1995	persons.tbx 已收录该键（GND 119430223 凭证）；b5 就 church 件已判 person_line，本片不重复；en/c/church.md:1	existing
+Myhill, John	Myhill（保留英文，无通行汉名）	美国	1928–	persons.tbx 已收录该键（ADR-0022 口径）；本片 `myhill paradox` 行池标 type=person 系误标（实指悖论名），不另开人名行；en/c/church.md:425	existing（池侧误标，未开行）

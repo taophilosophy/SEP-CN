@@ -1,0 +1,284 @@
+slug	key	type	freq	grade	translation	basis	exit
+chaos	von neumann	phrase	3	C_deferred		人名，池标 phrase 系误标；persons.tbx 已收录 Neumann, John von / John von Neumann（约翰·冯·诺伊曼，匈牙利/美国，1903–1957），b3 已在 cellular-automata、computing-history 判 person_line，本片 chaos 名额已尽、不重复登记；首见 en/c/chaos.md:294；凭据类型：在册人名核	deferred
+chaos	accuracy limitations	phrase	2	C_deferred		形容词+名词片段（all measurements have accuracy limitations），系例句成分而非可立键名；首见 en/c/chaos.md:215	reject_fragment
+chaos	accuracy limitations introducing	phrase	2	C_deferred		分词引导片段（accuracy limitations introducing some uncertainties），以从句成分入池；首见 en/c/chaos.md:215	reject_fragment
+chaos	actual-world forecasting	phrase	2	C_deferred		气象预报领域用语（现实世界预报），术语性成立然为普通名词组，本件 cap 已由 sq3 占满；首见 en/c/chaos.md:215	deferred
+chaos	actual-world forecasting scientists	phrase	2	C_deferred		跨成分拼接（actual world forecasting, scientists deal…），源文无此连续串，属池侧切词噪声；首见 en/c/chaos.md:215	reject_fragment
+chaos	aperiodic horocyclic	phrase	2	C_deferred		截断形容词组（正形 aperiodic horocyclic flows）；首见 en/c/chaos.md:188	reject_trunc
+chaos	aperiodic horocyclic flows	phrase	2	C_deferred		负曲率紧曲面上的无周期抛物流，遍历论实例类名，本件 cap 已由 sq3 占满；首见 en/c/chaos.md:188	deferred
+chaos	appropriate classical	phrase	2	C_deferred		截断（appropriate classical observables／state spaces 的残形）；首见 en/c/chaos.md:398	reject_trunc
+chaos	assimilation processes	phrase	2	C_deferred		截短形，正形 data assimilation processes；首见 en/c/chaos.md:215	reject_trunc
+chaos	authors use	phrase	2	C_deferred		主谓片段（authors use…），非术语；首见 en/c/chaos.md:56	reject_fragment
+chaos	behave chaotically	phrase	2	C_deferred		谓语片段（exhibit chaos 的变序形），非术语；首见 en/c/chaos.md:304	reject_fragment
+chaos	best candidates	phrase	2	C_deferred		指示性词组（best candidates for a definition），非术语；首见 en/c/chaos.md:219	reject_fragment
+chaos	born-oppenheimer procedure	phrase	2	C_deferred		量子化学中的玻恩—奥本海默近似程序，属物理化学实类；本件 cap 已由 sq3 占满；首见 en/c/chaos.md:398	deferred
+chaos	bridge laws	phrase	2	C_deferred		科学哲学实术语（桥接定律，与随附性／还原对举），本件 cap 已由 sq3 占满；首见 en/c/chaos.md:410	deferred
+chaos	capture chaotic	phrase	2	C_deferred		截断（capture chaotic dynamics 的残形）；首见 en/c/chaos.md:203	reject_trunc
+chaos	capture chaotic dynamics	phrase	2	C_deferred		动宾片段（too weak to capture chaotic dynamics）；首见 en/c/chaos.md:203	reject_fragment
+chaos	chaos definition-trouble	phrase	2	C_deferred		补充页文件名残片（chaos.definition-trouble.md），源文该串仅见于链接目标；首见 en/c/chaos.md:181	reject_fragment
+chaos	chaotic processes	phrase	2	C_deferred		泛称名词组（chaotic processes），语义由在册 classical chaos／quantum chaos 族覆盖；本件 cap 已由 sq3 占满；首见 en/c/chaos.md:430	deferred
+chaos	chaotic properties	phrase	2	C_deferred		泛称名词组（chaotic properties），非独立术语；首见 en/c/chaos.md:352	deferred
+chaos	classical dynamical	phrase	2	C_deferred		截断（classical dynamical systems 的残形）；首见 en/c/chaos.md:406	reject_trunc
+chaos	classical dynamical systems	phrase	2	C_deferred		与在册 dynamical system＝动力学系统 同族，本键为形容词限定复形；本件 cap 已由 sq3 占满；首见 en/c/chaos.md:406	deferred
+chaos	classical macroscopic systems	phrase	2	C_deferred		宏观经典系统，指 §1.4 讨论对象，本键为限定名词组；本件 cap 已由 sq3 占满；首见 en/c/chaos.md:225	deferred
+chaos	close together	phrase	2	C_deferred		程度状语片段（no matter how close together…）；首见 en/c/chaos.md:125	reject_fragment
+chaos	coaxing good	phrase	2	C_deferred		截断（coaxing good, useful forecasting 的残形）；首见 en/c/chaos.md:217	reject_trunc
+chaos	coaxing good useful	phrase	2	C_deferred		分词片段（coaxing good, useful forecasting），以动名词短语入池；首见 en/c/chaos.md:217	reject_fragment
+chaos	complex behavior	phrase	2	C_deferred		泛称（complex behavior），非独立术语；首见 en/c/chaos.md:442	deferred
+chaos	complex systems	phrase	2	C_deferred		复杂系统，跨学科实类名（complex systems），本件 cap 已由 sq3 占满；首见 en/c/chaos.md:386	deferred
+chaos	condensed matter	phrase	2	C_deferred		截断（condensed matter physics 的残形）；首见 en/c/chaos.md:376	reject_trunc
+chaos	condensed matter physics	phrase	2	C_deferred		凝聚态物理，学科名；本件 cap 已由 sq3 占满；首见 en/c/chaos.md:376	deferred
+chaos	considerations lead	phrase	2	C_deferred		主谓片段（These considerations lead to…）；首见 en/c/chaos.chaotic-hierarchy.md:38	reject_fragment
+chaos	corresponding classical chaotic	phrase	2	C_deferred		截断（corresponding classical chaotic system 的残形）；首见 en/c/chaos.md:428	reject_trunc
+chaos	corresponding classical state	phrase	2	C_deferred		与量子态对应的经典态，属量子—经典对应讨论的限定词组；本件 cap 已由 sq3 占满；首见 en/c/chaos.md:400	deferred
+chaos	cosine functions	phrase	2	C_deferred		初等三角函数通用名（sine and cosine functions），数学基础词汇，术语性不足；首见 en/c/chaos.definition-trouble.md:29	deferred
+chaos	counterexamples chaos	phrase	2	C_deferred		跨成分拼接（counterexamples … chaos definition），源文无此串；首见 en/c/chaos.md:181	reject_fragment
+chaos	counterexamples chaos definition-trouble	phrase	2	C_deferred		补充页名拼接残片；首见 en/c/chaos.md:181	reject_fragment
+chaos	data assimilation	phrase	2	C_deferred		在册（b4 climate-science 已登 data assimilation，terms.tbx 键实存），本条目沿用、不另立；首见 en/c/chaos.md:215	deferred
+chaos	data assimilation processes	phrase	2	C_deferred		同族复形（data assimilation processes），与在册 data assimilation 同指，本件 cap 已由 sq3 占满；首见 en/c/chaos.md:215	deferred
+chaos	definition counterexamples	phrase	2	C_deferred		补充页标题截短（Chaos Definition Counterexamples），非术语；首见 en/c/chaos.md:181	reject_fragment
+chaos	definition counterexamples chaos	phrase	2	C_deferred		跨成分拼接（definition counterexamples … chaos），非术语；首见 en/c/chaos.md:181	reject_fragment
+chaos	definitions discussed	phrase	2	C_deferred		被动分词片段（all the definitions discussed）；首见 en/c/chaos.md:181	reject_fragment
+chaos	dense periodic orbits	phrase	2	C_deferred		动力系统实术语（稠密周期轨道），Devaney 定义第三条件；本件 cap 已由 sq3 占满；首见 en/c/chaos.md:187	deferred
+chaos	deterministic mathematical	phrase	2	C_deferred		截断（deterministic mathematical model 的残形）；首见 en/c/chaos.md:19	reject_trunc
+chaos	differential equation system	phrase	2	C_deferred		偏正词组（system of differential equations），数学通用名，术语性不足；首见 en/c/chaos.md:48	deferred
+chaos	distinguish chaos	phrase	2	C_deferred		动宾片段（distinguish chaos from…）；首见 en/c/chaos.md:107	reject_fragment
+chaos	distinguishing marks	phrase	2	C_deferred		泛称（distinguishing marks for chaos），Kellert 语境用语，非独立术语；首见 en/c/chaos.md:374	deferred
+chaos	doubling route	phrase	2	C_deferred		截短（period doubling route 的残形）；首见 en/c/chaos.md:354	reject_trunc
+chaos	doubling sequence	phrase	2	C_deferred		截短（period doubling sequence 的残形）；首见 en/c/chaos.md:374	reject_trunc
+chaos	doubling time	phrase	2	C_deferred		误差倍增时间，可预测性量化指标（doubling time），本件 cap 已由 sq3 占满；首见 en/c/chaos.md:177	deferred
+chaos	enough correspondence	phrase	2	C_deferred		偏正片段（enough correspondence between model and target）；首见 en/c/chaos.md:255	reject_fragment
+chaos	ensemble forecast	phrase	2	C_deferred		集合预报，数值天气预报实术语（ensemble forecast）；本件 cap 已由 sq3 占满；首见 en/c/chaos.md:215	deferred
+chaos	ensembles rain	phrase	2	C_deferred		例句片段（on 30% of the model runs … rain is predicted）；首见 en/c/chaos.md:215	reject_fragment
+chaos	equation describing	phrase	2	C_deferred		截断（equations describing the system 的残形）；首见 en/c/chaos.md:23	reject_trunc
+chaos	evening weather	phrase	2	C_deferred		截短（evening weather forecast 的残形）；首见 en/c/chaos.md:217	reject_trunc
+chaos	evening weather forecast	phrase	2	C_deferred		情景化名词组（evening weather forecast），系修辞例句成分；首见 en/c/chaos.md:217	reject_fragment
+chaos	eventually lead	phrase	2	C_deferred		谓语片段（can result in … eventually lead…）；首见 en/c/chaos.md:211	reject_fragment
+chaos	everyday experience	phrase	2	C_deferred		泛称词组（everyday experience），非术语；首见 en/c/chaos.md:312	reject_fragment
+chaos	except set	phrase	2	C_deferred		介宾片段（except a set of measure zero）；首见 anchor-none	reject_fragment
+chaos	exhibit chaos	phrase	2	C_deferred		谓宾片段（Trajectories exhibit Chaos-λ）；首见 en/c/chaos.global-lyapunov-exponents.md:47	reject_fragment
+chaos	exhibit regular	phrase	2	C_deferred		截断（exhibit regular behavior 的残形）；首见 en/c/chaos.md:432	reject_trunc
+chaos	exhibits marks	phrase	2	C_deferred		谓宾片段（exhibits marks of…）；首见 en/c/chaos.md:396	reject_fragment
+chaos	explosive growth	phrase	2	C_deferred		与在册 exponential growth＝指数增长 同族（不确定性的爆发式增长），本件 cap 已由 sq3 占满；首见 en/c/chaos.md:115	deferred
+chaos	folding dynamics	phrase	2	C_deferred		拉伸—折叠机制的侧写形（fold dynamics），与在册 chaotic hierarchy 语境近；本件 cap 已由 sq3 占满；首见 en/c/chaos.md:117	deferred
+chaos	folding process	phrase	2	C_deferred		泛称（stretching and folding process），语义由 folding mechanism 族覆盖；首见 en/c/chaos.md:109	deferred
+chaos	forecasting scenario	phrase	2	C_deferred		泛称（forecasting scenario），气象预报情景用语，非独立术语；首见 en/c/chaos.md:215	deferred
+chaos	forecasting scientists	phrase	2	C_deferred		主语片段（scientists deal with…）；首见 en/c/chaos.md:215	reject_fragment
+chaos	forecasting scientists deal	phrase	2	C_deferred		主谓片段（forecasting scientists deal with…）；首见 en/c/chaos.md:215	reject_fragment
+chaos	forms model	phrase	2	C_deferred		跨成分拼接（forms a model of the initial conditions），源文无此串；首见 anchor-none	reject_fragment
+chaos	fractal structure	phrase	2	C_deferred		分形结构，数学实术语（fractal structure），本件 cap 已由 sq3 占满；首见 en/c/chaos.md:320	deferred
+chaos	future behavior	phrase	2	C_deferred		泛称（system’s future behavior），非独立术语；首见 en/c/chaos.md:7	deferred
+chaos	generate dense	phrase	2	C_deferred		截断（generate dense periodic orbits 的残形）；首见 en/c/chaos.md:187	reject_trunc
+chaos	generate dense periodic	phrase	2	C_deferred		截断（generate dense periodic orbits 的残形）；首见 en/c/chaos.md:187	reject_trunc
+chaos	good useful	phrase	2	C_deferred		截断片段（coaxing good, useful 的残形）；首见 en/c/chaos.md:217	reject_fragment
+chaos	good useful forecasting	phrase	2	C_deferred		分词片段（coaxing good, useful forecasting）；首见 en/c/chaos.md:217	reject_fragment
+chaos	hamiltonians describing	phrase	2	C_deferred		截断（the Hamiltonians describing such systems 的残形）；首见 en/c/chaos.md:227	reject_trunc
+chaos	humidity etc	phrase	2	C_deferred		列举残片（temperature, pressure, humidity, etc.）；首见 en/c/chaos.md:215	reject_fragment
+chaos	kolmogorov entropy	phrase	2	C_deferred		柯尔莫哥洛夫熵，遍历论实术语（Kolmogorov entropy，亦称 K-S 熵）；本件 cap 已由 sq3 占满；首见 en/c/chaos.chaotic-hierarchy.md:17	deferred
+chaos	large time	phrase	2	C_deferred		时间尺度词组（large time limit），与在册 time scales 族近，术语性不足；首见 en/c/chaos.md:328	deferred
+chaos	larger set	phrase	2	C_deferred		比较级片段（the larger set…）；首见 en/c/chaos.md:175	reject_fragment
+chaos	like chaos	phrase	2	C_deferred		介词片段（something like chaos）；首见 en/c/chaos.md:219	reject_fragment
+chaos	limitations introducing	phrase	2	C_deferred		截断（accuracy limitations introducing… 的残形）；首见 en/c/chaos.md:215	reject_trunc
+chaos	linear dynamics	phrase	2	C_deferred		与在册 nonlinear dynamics／linear systems 同族（线性动力学），本件 cap 已由 sq3 占满；首见 en/c/chaos.md:203	deferred
+chaos	long enough	phrase	2	C_deferred		程度状语片段（long enough…）；首见 en/c/chaos.md:247	reject_fragment
+chaos	long time	phrase	2	C_deferred		与在册 infinite time limit＝无限时间极限 同族（长时间极限），本件 cap 已由 sq3 占满；首见 en/c/chaos.md:177	deferred
+chaos	macroscopic classical	phrase	2	C_deferred		截断（macroscopic classical systems 的残形）；首见 en/c/chaos.md:396	reject_trunc
+chaos	matter physics	phrase	2	C_deferred		截断（condensed matter physics 的残形）；首见 en/c/chaos.md:376	reject_trunc
+chaos	measure preserving	phrase	2	C_deferred		保测变换，遍历论实术语（measure preserving transformation）；本件 cap 已由 sq3 占满；首见 en/c/chaos.chaotic-hierarchy.md:13	deferred
+chaos	medium-range future	phrase	2	C_deferred		偏正片段（over the near and medium-range future）；首见 en/c/chaos.md:217	reject_fragment
+chaos	model it’s	phrase	2	C_deferred		插入语拼接（as a mathematical model it’s perfect）；首见 en/c/chaos.md:271	reject_fragment
+chaos	model runs	phrase	2	C_deferred		集合成员运行，数值预报用语（model runs）；本件 cap 已由 sq3 占满；首见 en/c/chaos.md:215	deferred
+chaos	model runs using	phrase	2	C_deferred		分词片段（model runs using the ensembles）；首见 en/c/chaos.md:215	reject_fragment
+chaos	observed values	phrase	2	C_deferred		观测值，测量语境通用名（observed values），术语性不足；首见 en/c/chaos.md:215	deferred
+chaos	one-dimensional dynamical	phrase	2	C_deferred		截断（one-dimensional dynamical system 的残形）；首见 en/c/chaos.md:19	reject_trunc
+chaos	parameter settings	phrase	2	C_deferred		与在册 parameter values＝参数值 同族（parameter settings），本件 cap 已由 sq3 占满；首见 en/c/chaos.md:207	deferred
+chaos	perfectly correlated	phrase	2	C_deferred		程度副词片段（perfectly correlated）；首见 en/c/chaos.md:184	reject_fragment
+chaos	period doubling route	phrase	2	C_deferred		与在册 period doubling＝倍周期分岔 同族（路线形），本件 cap 已由 sq3 占满；首见 en/c/chaos.md:354	deferred
+chaos	period doubling sequence	phrase	2	C_deferred		倍周期序列，倍周期分岔路径上的实术语（period doubling sequence）；本件 cap 已由 sq3 占满；首见 en/c/chaos.md:374	deferred
+chaos	periodic horocyclic	phrase	2	C_deferred		截断（periodic horocyclic flows 的残形）；首见 en/c/chaos.md:189	reject_trunc
+chaos	periodic horocyclic flows	phrase	2	C_deferred		周期抛物流，遍历论实例类名（periodic horocyclic flows）；本件 cap 已由 sq3 占满；首见 en/c/chaos.md:189	deferred
+chaos	physical significance	phrase	2	C_deferred		泛称（physical significance），系评价性词组；首见 en/c/chaos.md:221	deferred
+chaos	pioneering work	phrase	2	C_deferred		指示性词组（a famous paper … pioneering work）；首见 en/c/chaos.md:74	reject_fragment
+chaos	positive kolmogorov	phrase	2	C_deferred		截断（positive Kolmogorov entropy 的残形）；首见 en/c/chaos.chaotic-hierarchy.md:17	reject_trunc
+chaos	positive kolmogorov entropy	phrase	2	C_deferred		正柯尔莫哥洛夫熵，K 系统判据用语（positive Kolmogorov entropy）；本件 cap 已由 sq3 占满；首见 en/c/chaos.chaotic-hierarchy.md:17	deferred
+chaos	practical matter	phrase	2	C_deferred		介词短语（as a practical matter）；首见 en/c/chaos.md:231	reject_fragment
+chaos	pressure humidity	phrase	2	C_deferred		列举残片（pressure, humidity）；首见 en/c/chaos.md:215	reject_fragment
+chaos	pressure humidity etc	phrase	2	C_deferred		列举残片（pressure, humidity, etc.）；首见 en/c/chaos.md:215	reject_fragment
+chaos	problems arise	phrase	2	C_deferred		主谓片段（Problems arise from…）；首见 en/c/chaos.md:245	reject_fragment
+chaos	quantum chaotic behavior	phrase	2	C_deferred		与在册 quantum chaos＝量子混沌 同族（quantum chaotic behavior），本件 cap 已由 sq3 占满；首见 en/c/chaos.md:229	deferred
+chaos	quantum fluctuations	phrase	2	C_deferred		量子涨落，量子力学实术语（quantum fluctuations）；本件 cap 已由 sq3 占满；首见 en/c/chaos.md:436	deferred
+chaos	quantum mechanical	phrase	2	C_deferred		形容词截断（quantum mechanical…）；首见 en/c/chaos.md:440	reject_trunc
+chaos	quantum phenomena	phrase	2	C_deferred		泛称类术语（quantum phenomena），语义宽泛；首见 en/c/chaos.md:420	deferred
+chaos	quantum state spaces	phrase	2	C_deferred		与在册 state space＝状态空间、quantum state＝量子态 同族（quantum state spaces）；本件 cap 已由 sq3 占满；首见 en/c/chaos.md:322	deferred
+chaos	region yielding	phrase	2	C_deferred		跨成分拼接（in some region yielding ensembles）；首见 en/c/chaos.md:215	reject_fragment
+chaos	region yielding ensembles	phrase	2	C_deferred		跨成分拼接（region yielding ensembles of initial conditions）；首见 en/c/chaos.md:215	reject_fragment
+chaos	runs using	phrase	2	C_deferred		分词片段（model runs using the ensembles）；首见 en/c/chaos.md:215	reject_fragment
+chaos	scientists deal	phrase	2	C_deferred		主谓片段（scientists deal with…）；首见 en/c/chaos.md:215	reject_fragment
+chaos	scientists typically	phrase	2	C_deferred		主谓片段（scientists typically prefer…）；首见 en/c/chaos.md:219	reject_fragment
+chaos	serious questions	phrase	2	C_deferred		泛称词组（serious questions）；首见 en/c/chaos.md:306	reject_fragment
+chaos	shift map	phrase	2	C_deferred		移位映射，动力系统标准示例（shift map）；本件 cap 已由 sq3 占满；首见 en/c/chaos.md:271	deferred
+chaos	similar behavior	phrase	2	C_deferred		泛称片段（similar behavior）；首见 en/c/chaos.md:376	reject_fragment
+chaos	small perturbations	phrase	2	C_deferred		微小扰动，混沌定义讨论实术语（small perturbations）；本件 cap 已由 sq3 占满；首见 en/c/chaos.md:221	deferred
+chaos	something like chaos	phrase	2	C_deferred		介词片段（something like chaos）；首见 en/c/chaos.md:219	reject_fragment
+chaos	space average	phrase	2	C_deferred		空间平均，遍历定理对照时间平均的实术语（space average）；本件 cap 已由 sq3 占满；首见 en/c/chaos.chaotic-hierarchy.md:11	deferred
+chaos	space remember	phrase	2	C_deferred		插入语拼接（model state space; remember…）；首见 en/c/chaos.md:215	reject_fragment
+chaos	spatial scales	phrase	2	C_deferred		空间尺度，与在册 length scales／time scales 同族（spatial scales）；本件 cap 已由 sq3 占满；首见 en/c/chaos.md:316	deferred
+chaos	standard approaches	phrase	2	C_deferred		泛称方法论词组（standard approaches），非独立术语；首见 en/c/chaos.md:348	deferred
+chaos	standard example	phrase	2	C_deferred		指示性词组（a standard example of the conjecture）；首见 en/c/chaos.md:354	reject_fragment
+chaos	state represented	phrase	2	C_deferred		被动分词片段（the state represented…）；首见 en/c/chaos.md:62	reject_fragment
+chaos	state space remember	phrase	2	C_deferred		插入语拼接（model state space; remember…）；首见 en/c/chaos.md:215	reject_fragment
+chaos	system dynamics	phrase	2	C_deferred		系统动力学，与在册 dynamical system 同族（system dynamics）；本件 cap 已由 sq3 占满；首见 en/c/chaos.md:424	deferred
+chaos	system predictability	phrase	2	C_deferred		可预测性，与在册 predictability＝可预测性 同族（system predictability）；本件 cap 已由 sq3 占满；首见 en/c/chaos.md:177	deferred
+chaos	system temperature	phrase	2	C_deferred		拼接残片（system, temperature…）；首见 anchor-none	reject_fragment
+chaos	system temperature pressure	phrase	2	C_deferred		拼接残片（system, temperature, pressure…）；首见 anchor-none	reject_fragment
+chaos	system via	phrase	2	C_deferred		介词片段（system via an appropriate limit）；首见 en/c/chaos.md:352	reject_fragment
+chaos	systems run	phrase	2	C_deferred		主谓片段（systems run…）；首见 en/c/chaos.md:221	reject_fragment
+chaos	temperature pressure	phrase	2	C_deferred		列举残片（temperature, pressure）；首见 en/c/chaos.md:215	reject_fragment
+chaos	temperature pressure humidity	phrase	2	C_deferred		列举残片（temperature, pressure, humidity）；首见 en/c/chaos.md:215	reject_fragment
+chaos	there’s another	phrase	2	C_deferred		句型片段（there’s another limit…）；首见 en/c/chaos.md:279	reject_fragment
+chaos	third problem	phrase	2	C_deferred		序数词组（a third problem）；首见 en/c/chaos.chaotic-hierarchy.md:40	reject_fragment
+chaos	trajectories diverge	phrase	2	C_deferred		谓宾片段，语义由在册 exponential divergence 族覆盖；首见 en/c/chaos.definition-trouble.md:17	reject_fragment
+chaos	typical weather	phrase	2	C_deferred		截短（typical weather forecasting 的残形）；首见 en/c/chaos.md:215	reject_trunc
+chaos	typical weather forecasting	phrase	2	C_deferred		情景化名词组（typical weather forecasting scenario）；首见 en/c/chaos.md:215	reject_fragment
+chaos	understanding chaos	phrase	2	C_deferred		动名词片段（understanding chaos），b4 已以同理由判 characterizing chaos 为片段；首见 en/c/chaos.md:13	reject_fragment
+chaos	use data	phrase	2	C_deferred		动宾片段（use data assimilation processes）；首见 en/c/chaos.md:215	reject_fragment
+chaos	use data assimilation	phrase	2	C_deferred		动宾片段（use data assimilation processes）；首见 en/c/chaos.md:215	reject_fragment
+chaos	useful forecasting	phrase	2	C_deferred		分词片段（coaxing good, useful forecasting）；首见 en/c/chaos.md:217	reject_fragment
+chaos	usually characterized	phrase	2	C_deferred		被动片段（chaos is usually characterized by…）；首见 en/c/chaos.md:127	reject_fragment
+chaos	weather forecast	phrase	2	C_deferred		天气预报，领域通用名（weather forecast）；本件 cap 已由 sq3 占满；首见 en/c/chaos.md:217	deferred
+chaos	weather forecasting	phrase	2	C_deferred		气象预报，领域通用名（weather forecasting）；本件 cap 已由 sq3 占满；首见 en/c/chaos.md:215	deferred
+chaos	weather forecasting scenario	phrase	2	C_deferred		天气预报情景（weather forecasting scenario），组合名词组；首见 en/c/chaos.md:215	deferred
+chaos	yielding ensembles	phrase	2	C_deferred		分词片段（yielding ensembles of initial conditions）；首见 en/c/chaos.md:215	reject_fragment
+chaos	zero meaning	phrase	2	C_deferred		跨成分拼接（goes to zero … meaning），源文无此串；首见 en/c/chaos.global-lyapunov-exponents.md:63	reject_fragment
+church	ontological commitment	phrase	5	C_deferred	本体论承诺	在册同名键（terms.tbx 键 `ontological commitment / ontological commitments`＝本体论承诺（亦作“存在论承诺”）），本键不作新登记、不占名额；丘奇以此界说抽象实体的理论承诺；首见 en/c/church.md:614；凭据类型：在册键名核	deferred
+church	recursively enumerable	phrase	5	C_deferred	递归可枚举	库内已有 computably enumerable＝可计算枚举（亦作“递归可枚举”），本键为同指异名形，按变体并入、不另立；b5 已就 chance-randomness 同键提交并键申请，本片复核一致、不重复提交；首见 en/c/church.md:66；凭据类型：在册比对核（terms.tbx 键与亦作形）	merge_request
+church	since church	person	5	C_deferred		从属连词+人名片段（since Church has shown…），非术语；首见 en/c/church.md:299	reject_fragment
+church	supplement church supplementf	phrase	5	C_deferred		池侧由补充页文件名 church.supplementF.md 与链接文字拼接而成，源文无此串；首见 anchor-none	reject_fragment
+church	possible thoughts	italic	5	C_deferred	可能思想	斜体短语（莱布尼茨“可能的思想”），库里无对应键；本件 cap 已由本片占满（4/4：co-designating names／indirect sense／propositional concepts／semantical predicate），留池下轮再判；首见 en/c/church.md:660	deferred
+church	within formula	phrase	5	C_deferred		介词性片段（within formula…），源文无独立名词性用法；首见 anchor-none	reject_fragment
+church	axiomatic theory	phrase	4	C_deferred	公理理论	公理化方法所成理论之通称，与在册 axiomatic system／axiomatic method 同族，非本件专名；本件 cap 已由本片占满；首见 en/c/church.md:64	deferred
+church	church concludes	phrase	4	C_deferred		主谓片段（Church concludes that…），非术语；首见 en/c/church.supplementC.md:66	reject_fragment
+church	church notes	phrase	4	C_deferred		主谓片段（Church notes first that…），非术语；首见 en/c/church.supplementC.md:208	reject_fragment
+church	church suggests	phrase	4	C_deferred		主谓片段（Church suggests that…），非术语；首见 en/c/church.md:534	reject_fragment
+church	church’s paper	phrase	4	C_deferred		所有格+普通名词（指 Church 1936a 一文），构不成篇名键，归 person/work 侧处理；首见 en/c/church.md:22	reject_fragment
+church	co-designating names	phrase	4	B_check	共指称名称	B_check；所指对象相同、所表达涵义可以不同，因之在内涵语境中不能保真互换的名称；丘奇语义学用以解释同一性陈述的信息性与替换失效，与在册 complex name 相对待；汉语语言哲学文献作“共指称词项／共指称替换”（黄敏〈弗雷格的“涵义”：认知解释与逻辑解释〉，哲学中国网 2014；2026-12-29 检索），未标审定；首见 en/c/church.md:377	registered
+church	hammurabi believes	phrase	4	C_deferred		例句片段（Hammurabi believes that…），系示义例句而非术语；首见 en/c/church.md:391	reject_fragment
+church	higher order logic	phrase	4	C_deferred	高阶逻辑	库内已有 higher-order logic＝高阶逻辑（terms.tbx 键，连字符形），本键为拆写变体，折叠后同键同指、不另立；首见 en/c/church.md:139；凭据类型：在册键名核	deferred
+church	indirect contexts	phrase	4	C_deferred	间接语境	名称在其中指称通行涵义而非通行所指的语境（弗雷格间接引语式语境），与在册 opaque context＝晦暗语境近而不同；本件 cap 已由本片占满；首见 en/c/church.md:387	deferred
+church	indirect sense	phrase	4	B_check	间接涵义	B_check；名称在非通行句法位置表达、并由其确定该名称通行涵义的那一层涵义；汉语弗雷格研究通行作“间接涵义”，与在册 customary senses＝通行涵义对举（张燕京、李颖新〈论弗雷格关于从句的涵义和意谓的理论〉，哲学中国网；黄敏同题文作“间接指称”并述“通常的涵义”），未标审定；首见 en/c/church.md:393	registered
+church	intensional contexts	phrase	4	C_deferred	内涵语境	b5 已就 carnap 同键裁定（C_deferred，cap 满、不另立），本片不重复入册；本键为语言哲学与逻辑学通行词（中译形见王健平、荣立武文），留池待专片定名；首见 en/c/church.md:377；凭据类型：b5 裁记核	deferred
+church	kripke’s argument	phrase	4	C_deferred	克里普克论证	人名所有格构形（Kripke’s argument is reminiscent of…），非独立术语，语义由 persons.tbx 人名条承载；首见 en/c/church.md:107	deferred
+church	logistic theory	phrase	4	C_deferred	逻辑斯蒂理论	丘奇“逻辑斯蒂方法”所成的形式化理论，与在册 logistic method 同族；本件 cap 已由本片占满；首见 en/c/church.md:634	deferred
+church	now known	phrase	4	C_deferred		被动片段（now known as “Church’s theorem”），非术语；首见 en/c/church.md:64	reject_fragment
+church	propositional concepts	phrase	4	B_check	命题概念	B_check；分层内涵系统中确定某一真值、而其自身又居于更高类型层级的涵义实体；丘奇以 o₁ 型为命题、o₂ 型为命题的涵义，与在册 individual concepts＝个体概念平行（SEP Intensional Logic §2.2 同述 propositional concepts）；汉语逻辑文献未见辞书配对条目，属拟译，未标审定；首见 en/c/church.md:401	registered
+church	representing functions	phrase	4	C_deferred		分词片段（a calculus representing functions），非术语；首见 en/c/church.supplementA.md:25	reject_fragment
+church	russell’s resolution	phrase	4	C_deferred	罗素的解决	人名所有格构形（Russell’s Resolution of the Semantical Antinomies 系篇名内短语），非独立术语；首见 en/c/church.md:451	deferred
+church	semantical predicate	phrase	4	B_check	语义谓词	B_check；形式系统内用以表达对象语言词项与所指或真之间语义关系、并受专门公设约束的谓词；丘奇以 Val 谓词刻画之，其层级化是拉姆齐化的关键；汉语逻辑学文献作“语义谓词”（高贝贝〈极小主义视域下的真谓词〉，《逻辑学研究》2022 述“特殊的语义谓词”），未标审定；首见 en/c/church.md:433	registered
+church	theory type-theory-church	phrase	4	C_deferred		池侧由文件名 type-theory-church 与 theory 拼接的噪声串，源文无此串；首见 anchor-none	reject_fragment
+church	type theory type-theory-church	phrase	4	C_deferred		池侧由文件名 type-theory-church 拼接的噪声串，源文无此串；首见 anchor-none	reject_fragment
+church	unsolvable problem	person	4	C_deferred		丘奇 1936a 篇名 An Unsolvable Problem of Elementary Number Theory 的中段截短形（池侧误标 type=person），不成独立工作行；该篇全名及中译（c2j《图灵奖演讲集》中译项目作《初等数论的一个不可解问题》，2026-12-29 检索、未标审定）见 findings；首见 en/c/church.md:22	reject_trunc
+church	alphabetic changes	phrase	3	C_deferred	字母换名	λ 演算 α-转换的界说语（alphabetic changes of bound variables），与 α-conversion 同指，汉语作“字母换名／换名”；本件 cap 已由本片占满，留池待与 λ 演算术语族一并定名；首见 en/c/church.supplementD.md:77	deferred
+church	arithmetical operations	phrase	3	C_deferred	算术运算	算术基本运算之通称，非本件专名；本件 cap 已由本片占满；首见 en/c/church.supplementD.md:116	deferred
+church	brackets proposition	phrase	3	C_deferred		池侧切词噪声（brackets／proposition 跨成分），源文无此串；首见 anchor-none	reject_fragment
+church	church remarked	phrase	3	C_deferred		主谓片段（Church remarked that…），非术语；首见 en/c/church.md:64	reject_fragment
+church	church’s discussion	phrase	3	C_deferred		所有格+普通名词片段，非术语；首见 en/c/church.md:357	reject_fragment
+church	church’s mature	phrase	3	C_deferred		所有格+形容词截断（Church’s mature philosophy），非术语；首见 en/c/church.md:169	reject_fragment
+church	citations therein	phrase	3	C_deferred		介词性片段（and the citations therein），非术语；首见 en/c/church.md:139	reject_fragment
+church	correct use	phrase	3	C_deferred		形容词+名词泛称（norms of correct use），非术语；首见 en/c/church.supplementC.md:86	reject_fragment
+church	corresponding sentence	phrase	3	C_deferred		分词性词组（studying the corresponding sentence），非术语；首见 en/c/church.md:155	reject_fragment
+church	designata	italic	3	C_deferred	所指	库内已有 designatum（terms.tbx 键，未定汉译），本键为其复数形，折叠后同指、不另立；首见 en/c/church.md:147；凭据类型：在册键名核	deferred
+church	elementary arithmetic	phrase	3	C_deferred	初等算术	数学分支名，与在册 Peano arithmetic＝皮亚诺算术 同族而非本件专名；本件 cap 已由本片占满；首见 en/c/church.md:574	deferred
+church	free occurrence	phrase	3	C_deferred	自由出现	变元在公式中不受量词约束的那种出现，数理逻辑实术语；本件 cap 已由本片占满，与 free occurrences 并行留池；首见 en/c/church.supplementD.md:101	deferred
+church	free occurrences	phrase	3	C_deferred	自由出现	同 free occurrence，复数形；本件 cap 已由本片占满；首见 en/c/church.md:147	deferred
+church	free variable	phrase	3	C_deferred	自由变元	库内已有 free variables＝自由变元（terms.tbx 键），本键为单数变体，折叠后同指、不另立；首见 en/c/church.supplementE.md:67；凭据类型：在册键名核	deferred
+church	german speaker	phrase	3	C_deferred		限定名词组（a German speaker who…），非术语；首见 en/c/church.md:319	reject_fragment
+church	impredicative definition	phrase	3	C_deferred	非直谓定义	库内已有 impredicative definitions（terms.tbx 键，未定汉译；b4 曾以“非直谓定义”入册 church 条），本键为单数变体、折叠后同指，不另立；首见 en/c/church.md:486；凭据类型：在册键名核	deferred
+church	independent abstract entities	phrase	3	C_deferred		形容词并列片段（objective—mind-and-language independent—abstract entity 的拆形），非独立术语；首见 en/c/church.supplementC.md:182	reject_fragment
+church	information conveyed	phrase	3	C_deferred		被动片段（The information conveyed by…），非术语；首见 en/c/church.md:333	reject_fragment
+church	level indicators	phrase	3	C_deferred	层级指示符	拉姆齐化分支类型论中标注谓词层级的记号成分，丘奇用 het²、het³ 系列表述；本件 cap 已由本片占满；首见 en/c/church.md:490	deferred
+church	mates’ problem	phrase	3	C_deferred	梅茨问题	Mates 1950 提出的同义表达式替换难题，属具名问题；本件 cap 已由本片占满，留池待定是否入册；首见 en/c/church.md:373	deferred
+church	mind-and-language independent	phrase	3	C_deferred		形容词性截断（原文以破折号插入 objective 与 abstract entity 之间），不成术语；首见 en/c/church.md:377	reject_trunc
+church	mind-and-language independent abstract	phrase	3	C_deferred		形容词叠加截断，中心词 entity 被切去；首见 en/c/church.md:377	reject_trunc
+church	myhill paradox	person	3	C_deferred		池侧误标 type=person；实指 “Russell-Myhill paradox (RM)” 省去前缀的截短形，库内已有 russell-myhill paradox（terms.tbx 键，未定汉译），不另立；首见 en/c/church.md:425；凭据类型：在册键名核	reject_trunc
+church	notational conventions	phrase	3	C_deferred	记法约定	丘奇沿《数学原理》采用的记法约定（点号前置等），丘奇语义学语境用语；本件 cap 已由本片占满；首见 en/c/church.md:14	deferred
+church	number theoretic	phrase	3	C_deferred		形容词截断（number theoretic functions 被切去中心词）；首见 en/c/church.md:50	reject_trunc
+church	objective mind-and-language	phrase	3	C_deferred		形容词并列截断（objective—i.e., mind-and-language independent—），中心词被切去；首见 en/c/church.md:674	reject_trunc
+church	objective mind-and-language independent	phrase	3	C_deferred		形容词并列截断，中心词 abstract entity 被切去；首见 en/c/church.md:674	reject_trunc
+church	paradox discussed	phrase	3	C_deferred		分词片段（Quine’s paradox discussed in supplement C），非术语；首见 en/c/church.md:433	reject_fragment
+church	paradox within	phrase	3	C_deferred		介词性片段（the derivation of the Berry paradox within STT），非术语；首见 en/c/church.md:508	reject_fragment
+church	paradox within stt	phrase	3	C_deferred		介词性片段（同上），STT 已由在册 simple type theory 承载；首见 en/c/church.md:508	reject_fragment
+church	problem arises	phrase	3	C_deferred		主谓片段（The problem arises with the question…），非术语；首见 en/c/church.md:437	reject_fragment
+church	proposition expressed	phrase	3	C_deferred		被动分词片段（the proposition expressed by (2)），非术语；首见 en/c/church.md:367	reject_fragment
+church	propositional identity	phrase	3	C_deferred	命题同一性	丘奇为命题同一性所设联结词（加粗等号）所表达的关系，与在册 Identity＝同一性 同族；本件 cap 已由本片占满；首见 en/c/church.supplementE.md:225	deferred
+church	semantical antinomies	phrase	3	C_deferred		库内已有 semantical paradoxes（terms.tbx 键，未定汉译），本键为同族异称（丘奇 1976 篇名用语）；本件 cap 已由本片占满，汉译留待与悖论族一并定名；首见 en/c/church.md:451	deferred
+church	sufficiently strong	phrase	3	C_deferred		程度副词+形容词片段（sufficiently strong formalized language），非术语；首见 en/c/church.md:592	reject_fragment
+church	truth values truth-values	phrase	3	C_deferred		池侧同形异拼（truth values／truth-values）并置的噪声串，源文无此串；真值键见下方 values truth-values 行；首见 anchor-none	reject_fragment
+church	used	italic	3	C_deferred		斜体单词（used），系强调而非术语；首见 en/c/church.md:165	reject_fragment
+church	values truth-values	phrase	3	C_deferred		池侧拼形噪声（values／truth-values），库内已有 truth values＝真值；首见 anchor-none	reject_fragment
+church	well-formed expressions	phrase	3	C_deferred	合式表达式	库内已有 well-formed＝合式的、wellformed formula＝合式公式（terms.tbx 键），本键为二者组合形，按在册成分回指、不另立；首见 en/c/church.md:147；凭据类型：在册比对核	deferred
+church	aforementioned function	phrase	2	C_deferred		指示性词组（the aforementioned function），非术语；首见 en/c/church.supplementD.md:190	reject_fragment
+church	argument appeals	phrase	2	C_deferred		主谓片段（The argument appeals to the principle…），非术语；首见 en/c/church.md:243	reject_fragment
+church	argument cta	phrase	2	C_deferred		池侧缩写噪声（CTA 系篇内缩写），源文无此串；首见 anchor-none	reject_fragment
+church	argument relies	phrase	2	C_deferred		主谓片段（This argument relies not only on…），非术语；首见 en/c/church.supplementC.md:28	reject_fragment
+church	assign them	phrase	2	C_deferred		动宾片段（assign them to expressions），非术语；首见 en/c/church.md:377	reject_fragment
+church	automated reasoning	phrase	2	C_deferred	自动推理	计算机科学实术语（丘奇 STT 成为自动推理与证明验证的工具）；本件 cap 已由本片占满；首见 en/c/church.md:554	deferred
+church	brief description	phrase	2	C_deferred		形容词+名词片段（The following is a brief description of…），非术语；首见 en/c/church.supplementA.md:14	reject_fragment
+church	brief remarks	phrase	2	C_deferred		形容词+名词片段（Church’s brief remarks on…），非术语；首见 en/c/church.md:351	reject_fragment
+church	calculable since	phrase	2	C_deferred		池侧切词噪声（effectively calculable … since），源文无此串；首见 anchor-none	reject_fragment
+church	calculus within	phrase	2	C_deferred		介词性片段（developed the λ-calculus within…），非术语；首见 en/c/church.md:20	reject_fragment
+church	carnap’s proposal	phrase	2	C_deferred		人名所有格+普通名词（Carnap’s proposal），非术语；首见 en/c/church.md:347	reject_fragment
+church	church adds	phrase	2	C_deferred		主谓片段（Church adds that…），非术语；首见 en/c/church.md:207	reject_fragment
+church	church appeals	phrase	2	C_deferred		主谓片段（Church appeals to (5)），非术语；首见 en/c/church.md:500	reject_fragment
+church	church begins	phrase	2	C_deferred		主谓片段（Church begins his review with…），非术语；首见 en/c/church.supplementC.md:186	reject_fragment
+church	church considers	phrase	2	C_deferred		主谓片段（Church considers a “symbolic logic”…），非术语；首见 en/c/church.supplementA.md:52	reject_fragment
+church	church himself notes	phrase	2	C_deferred		主谓片段（as Church himself notes），非术语；首见 en/c/church.md:195	reject_fragment
+church	church now	phrase	2	C_deferred		主语+时间副词片段（Church now gives…），非术语；首见 en/c/church.md:490	reject_fragment
+church	church observes	phrase	2	C_deferred		主谓片段（as Church observes），非术语；首见 en/c/church.supplementC.md:82	reject_fragment
+church	church recognizes	phrase	2	C_deferred		主谓片段（Church recognizes the threat），非术语；首见 en/c/church.md:341	reject_fragment
+church	church responded	phrase	2	C_deferred		主谓片段（Church responded by claiming…），非术语；首见 en/c/church.md:640	reject_fragment
+church	church uses	phrase	2	C_deferred		主谓片段（Church uses the term “Entscheidungsproblem”…），非术语；首见 en/c/church.supplementA.md:31	reject_fragment
+church	church’s aim	phrase	2	C_deferred		所有格+普通名词片段，非术语；首见 en/c/church.md:512	reject_fragment
+church	church’s basic	phrase	2	C_deferred		所有格+形容词截断（Church’s basic point of view），非术语；首见 en/c/church.supplementC.md:82	reject_fragment
+church	church’s formulation	phrase	2	C_deferred		所有格+普通名词片段（stick to Church’s formulation），非术语；首见 en/c/church.md:363	reject_fragment
+church	church’s notational	phrase	2	C_deferred		所有格+形容词截断（Church’s notational convention），中心词被切去；首见 en/c/church.md:137	reject_trunc
+church	church’s terminology	phrase	2	C_deferred		所有格+普通名词片段（in Church’s terminology），非术语；首见 en/c/church.md:20	reject_fragment
+church	class concepts	phrase	2	C_deferred	类概念	丘奇语义学与 individual concepts、propositional concepts 并行的一类概念（被等同属性），supplementE 述“class concept may be identified with a property”；本件 cap 已由本片占满；首见 en/c/church.md:363	deferred
+church	closely resembles	phrase	2	C_deferred		副词+动词片段（closely resembles one given by Copi），非术语；首见 en/c/church.md:484	reject_fragment
+church	co-denoting names	phrase	2	C_deferred	共指称名称	与已登记键 co-designating names 同指异形（原文 (A) Co-denoting names or definite descriptions…），按变体并入、不另立；首见 en/c/church.md:277；凭据类型：本片在册比对核	deferred
+church	computability effective	phrase	2	C_deferred		池侧切词噪声（computability／effective calculability），源文无此串；首见 anchor-none	reject_fragment
+church	computability effective calculability	phrase	2	C_deferred		池侧切词噪声，可计算性与能行可计算性二词并列被拼接；首见 anchor-none	reject_fragment
+church	concepts church’s	phrase	2	C_deferred		池侧倒序噪声（Church’s concepts 的切形），源文无此串；首见 anchor-none	reject_fragment
+church	concepts church’s proposal	phrase	2	C_deferred		池侧倒序噪声，源文无此串；首见 anchor-none	reject_fragment
+church	concepts themselves	phrase	2	C_deferred		代词回指片段（the relationships among the concepts themselves），非术语；首见 en/c/church.md:405	reject_fragment
+church	containing co-designating	phrase	2	C_deferred		介词性截断（identity statements containing co-designating names），中心短语被切去；首见 en/c/church.md:377	reject_trunc
+church	containing co-designating names	phrase	2	C_deferred		介词性截断，中心词 identity statements 在前，本键不成词项；首见 en/c/church.md:377	reject_trunc
+church	correct	italic	2	C_deferred		斜体单词（correct），系强调而非术语；首见 en/c/church.md:10	reject_fragment
+church	corresponding ones	phrase	2	C_deferred		指示代词回指（the corresponding ones in LSD），非术语；首见 en/c/church.md:423	reject_fragment
+church	customary contexts	phrase	2	C_deferred	通行语境	名称依语言惯例指称通行所指的语境，与在册 customary senses＝通行涵义 配套；本件 cap 已由本片占满；首见 en/c/church.md:381	deferred
+church	customary designatum	phrase	2	C_deferred	通行所指	名称在通行语境中照惯例所确定的对象，与在册 designatum、customary senses 同族；本件 cap 已由本片占满；首见 en/c/church.md:393	deferred
+church	definability result	phrase	2	C_deferred	可定义性结果	带还原公理的分支类型论所证的可定义性与可命名性定理族（丘奇 1976）；本件 cap 已由本片占满；首见 en/c/church.md:433	deferred
+church	denotation predicate	phrase	2	C_deferred	指称谓词	丘奇以 D(v, F) 表示的二元谓词，读作“v 指称 F”，简化版中替代 Val；本件 cap 已由本片占满；首见 en/c/church.md:464	deferred
+church	denote	italic	2	C_deferred		斜体单词（denote），系对丘奇用语的强调引述，非术语；首见 en/c/church.md:247	reject_fragment
+church	denotes	italic	2	C_deferred		斜体单词（denotes），同上；首见 en/c/church.md:283	reject_fragment
+church	direct attempt	phrase	2	C_deferred		形容词+名词片段（constitutes a direct attempt to…），非术语；首见 en/c/church.md:88	reject_fragment
+church	early step	phrase	2	C_deferred		形容词+名词片段（an important early step in…），非术语；首见 en/c/church.md:377	reject_fragment
+church	effectively calculable since	phrase	2	C_deferred		池侧切词噪声（effectively calculable … since），源文无此串；首见 anchor-none	reject_fragment
+church	empty names like	phrase	2	C_deferred		介词性片段（empty names like “Pegasus”），库内已有 empty names＝空名，本键为示例引导形；首见 en/c/church.md:157	reject_fragment
+church	example function	phrase	2	C_deferred		指示性词组（To give a simple example: … function），非术语；首见 anchor-none	reject_fragment
+church	express them	phrase	2	C_deferred		动宾片段（sentences that express them），非术语；首见 en/c/church.md:143	reject_fragment
+church	fifteen axioms	phrase	2	C_deferred		数量词组（governed by fifteen axioms），系计数而非术语；首见 en/c/church.supplementE.md:225	reject_fragment
+church	finite automata	phrase	2	C_deferred	有限自动机	库内已有 finite automaton＝有限自动机（terms.tbx 键），本键为复数变体，折叠后同指、不另立；首见 en/c/church.md:554；凭据类型：在册键名核	deferred
+church	following notational	phrase	2	C_deferred		形容词截断（the following notational conventions），中心词被切去；首见 en/c/church.md:474	reject_trunc
+church	following notational conventions	phrase	2	C_deferred		截断形，正形为 notational conventions（另行列 deferred）；首见 en/c/church.md:474	reject_trunc
+church	foregoing argument	phrase	2	C_deferred		指示性词组（the foregoing argument），非术语；首见 en/c/church.md:243	reject_fragment
+church	framework like	phrase	2	C_deferred		介词性片段（within a Fregean framework like Church’s），非术语；首见 en/c/church.supplementD.md:150	reject_fragment
+church	function designated	phrase	2	C_deferred		被动分词片段（another function designated by…），非术语；首见 en/c/church.supplementD.md:51	reject_fragment
+church	himself notes	phrase	2	C_deferred		主谓片段（as Church himself notes 的切形），非术语；首见 en/c/church.md:195	reject_fragment
+church	human computor	phrase	2	C_deferred	人类计算者	图灵分析中以纸笔执行演算的人，用以界定“能行可计算”的直观范围；图灵 1936 中译与汉语可计算性文献作“人类计算者／计算者”，已见 zh/shu-yu-biao.md 图灵分析条（2026-12-29）；本件 cap 已由本片占满；首见 en/c/church.md:88	deferred
+church	identity statements	phrase	2	C_deferred	同一性陈述	形如 a=b 的陈述，其信息性与替换失效是丘奇涵义论的出发点，语言哲学实术语；本件 cap 已由本片占满；首见 en/c/church.md:377	deferred
+church	identity statements containing	phrase	2	C_deferred		分词性截断（identity statements containing co-designating names），中心短语被切去；首见 en/c/church.md:377	reject_trunc
+church	important early	phrase	2	C_deferred		形容词并列截断（an important early step），非术语；首见 en/c/church.md:377	reject_fragment
+church	important early step	phrase	2	C_deferred		形容词+名词片段，非术语；首见 en/c/church.md:377	reject_fragment
+church	important role	phrase	2	C_deferred		形容词+名词片段（plays an important role in…），非术语；首见 en/c/church.md:36	reject_fragment
+church	including propositions	phrase	2	C_deferred		介词片段（including propositions and propositional functions），非术语；首见 en/c/church.supplementB.md:39	reject_fragment
+church	independent concepts	phrase	2	C_deferred		形容词+名词片段（primitive and independent concepts），非术语；首见 en/c/church.md:423	reject_fragment

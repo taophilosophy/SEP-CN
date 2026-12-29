@@ -1,0 +1,2 @@
+slug	queue	adjudicated	new_registered	deferred	missing_concept	status	evidence
+carnap	283	283	4	0	0	完成	队列 283 行逐行给出出口、无遗漏（行序与 queue-1.tsv 严格一致，已脚本核）：出口层 registered 4／verify 10／deferred 65／reject_fragment 163／reject_trunc 35／person_line 3／work_line 2／merge_request 1；入册 4（本件全波共享 cap=4 已由本片占满，见 findings §1）；出口层 deferred 65 条均系 cap 已满或概念负载由在册键分担者，非未判；deferred 列＝未入队余量 max(0,283−283)=0
