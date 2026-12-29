@@ -1,0 +1,183 @@
+// 073-I-c 切片合并与写库计划生成（入库版；本地草稿在 script/ 不入库）
+//
+// 用法：node specs/073-residual-consolidation/bin/i_c_writeplan.js <round> <sq1> ...
+//   例：node specs/073-residual-consolidation/bin/i_c_writeplan.js b7 sq1 ... sq7
+//
+// 职责：
+//   1) 合并各片 adjudication → results/az/c/adjudication-<round>-<date>.tsv（8 列＋slice 附列）
+//   2) 合并 concepts → concepts-<round>-<date>.tsv（6 列＋slice 附列）
+//   3) 由 registered 行生成 writeplan（12 列），按当前 TBX 去重
+//   4) 输出 merge_request／person_line／work_line 分项台账
+//
+// 硬校验（2026-12-29 b7 返工教训，任何一项不过即拒绝生成）：
+//   H1 跨片 cap —— 按 slug 汇总 registered 数 > CAP(4) 即拦（原只校验单片，漏跨片超限）
+//   H2 译法同形 —— 新键译法与既有键同形即拦（中文不辨单复数，同译法必撞）
+//   H3 单复数孪生 —— 新键的单数/复数形已在库即拦（即使译法不同也须显式判定）
+//
+// 只读；不写 baseline，不调 sep 写命令。
+const fs = require('fs');
+const path = require('path');
+
+// 仓库根：从本文件向上找含 .git 的目录（兼容 script/ 与 specs/<NNN>/bin/ 两种位置）
+function findRoot(start) {
+  let p = start;
+  for (let i = 0; i < 8; i++) {
+    if (fs.existsSync(path.join(p, '.git')) || fs.existsSync(path.join(p, 'baseline'))) return p;
+    const up = path.resolve(p, '..');
+    if (up === p) break;
+    p = up;
+  }
+  return path.resolve(start, '..');
+}
+const ROOT = findRoot(__dirname);
+const ADIR = path.join(ROOT, 'specs', '073-residual-consolidation', 'results', 'az', 'c');
+const TBX = path.join(ROOT, 'baseline', 'termbase', 'terms.tbx');
+const DATE = '2026-12-29';
+const CAP = 4;
+
+const fold = (s) => s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
+
+function readTsv(p) {
+  const text = fs.readFileSync(p, 'utf8');
+  const lines = text.split('\n').filter((x) => x.length > 0);
+  return { head: lines[0].split('\t'), rows: lines.slice(1).map((l) => l.split('\t')) };
+}
+
+function main(round, slices) {
+  const adj = [];
+  const con = [];
+  const per = [];
+  const problems = [];
+  for (const sq of slices) {
+    const d = path.join(ROOT, 'state', round, sq);
+    const a = path.join(d, `adjudication-${sq}.tsv`);
+    if (!fs.existsSync(a)) { problems.push(`缺 ${a}`); continue; }
+    for (const r of readTsv(a).rows) adj.push(r.slice(0, 8).concat([sq]));
+    const c = path.join(d, `concepts-${sq}.tsv`);
+    if (fs.existsSync(c)) for (const r of readTsv(c).rows) con.push(r.slice(0, 6).concat([sq]));
+    const p = path.join(d, `persons-${sq}.tsv`);
+    if (fs.existsSync(p)) for (const r of readTsv(p).rows) per.push(r.concat([sq]));
+  }
+  if (problems.length) { problems.forEach((x) => console.error(x)); process.exit(1); }
+
+  // ── 硬校验 ─────────────────────────────────────────────────────
+  const tbx = fs.readFileSync(TBX, 'utf8');
+  const tbxKeys = new Set([...tbx.matchAll(/<descrip type="key">([^<]+)<\/descrip>/g)].map((m) => fold(m[1])));
+  const ents = [...tbx.matchAll(/<conceptEntry[^>]*>([\s\S]*?)<\/conceptEntry>/g)].map((m) => ({
+    key: (m[1].match(/<descrip type="key">([^<]+)</) || [])[1],
+    zh: (m[1].match(/<langSec xml:lang="zh-Hans">[\s\S]*?<term>([^<]+)</) || [])[1],
+    status: (m[1].match(/<descrip type="status">([^<]+)</) || [])[1],
+  })).filter((e) => e.key && e.zh && e.status !== 'deprecated');
+
+  const byZh = new Map();
+  for (const e of ents) {
+    const z = e.zh.trim();
+    const arr = byZh.get(z) || [];
+    arr.push(e.key);
+    byZh.set(z, arr);
+  }
+
+  const perSlug = new Map();
+  for (const r of adj) if (r[7] === 'registered') perSlug.set(r[0], (perSlug.get(r[0]) || 0) + 1);
+  const capViolations = [...perSlug].filter(([, n]) => n > CAP).map(([s, n]) => `${s}: ${n}`);
+
+  const sameZh = [];
+  const pluralTwin = [];
+  for (const r of adj) {
+    if (r[7] !== 'registered') continue;
+    const key = r[1];
+    const trans = (r[5] || '').trim();
+    const existing = byZh.get(trans) || [];
+    if (existing.length && !existing.some((k) => fold(k) === fold(key))) {
+      sameZh.push(`${key} → ${trans}（既有：${existing.join(' / ')}）`);
+    }
+    const fk = fold(key);
+    if (fk.endsWith('s') && tbxKeys.has(fk.slice(0, -1))) pluralTwin.push(`${key}（单数形在库）`);
+    if (tbxKeys.has(fk + 's')) pluralTwin.push(`${key}（复数形在库）`);
+  }
+
+  if (capViolations.length || sameZh.length || pluralTwin.length) {
+    console.error(JSON.stringify({
+      BLOCKED: true,
+      H1_cap_violations: capViolations,
+      H2_same_translation: sameZh.slice(0, 30),
+      H3_plural_twin: pluralTwin.slice(0, 30),
+    }, null, 1));
+    console.error('writeplan 拒绝生成：先处置上述三项（并键／撤回／改判）');
+    process.exit(1);
+  }
+
+  // ── 1) 合并 adjudication ───────────────────────────────────────
+  const adjOut = ['slug', 'key', 'type', 'freq', 'grade', 'translation', 'basis', 'exit', 'slice'];
+  const adjFile = path.join(ADIR, `adjudication-${round}-${DATE}.tsv`);
+  fs.writeFileSync(adjFile, [adjOut.join('\t')].concat(adj.map((r) => r.join('\t'))).join('\n') + '\n', 'utf8');
+
+  // ── 2) 合并 concepts ───────────────────────────────────────────
+  const conOut = ['key', 'definition', 'subjectField', 'relatedConcept', 'D_grade', 'anchor', 'slice'];
+  const conFile = path.join(ADIR, `concepts-${round}-${DATE}.tsv`);
+  fs.writeFileSync(conFile, [conOut.join('\t')].concat(con.map((r) => r.join('\t'))).join('\n') + '\n', 'utf8');
+
+  // ── 3) writeplan ───────────────────────────────────────────────
+  const conByKey = new Map();
+  for (const r of con) conByKey.set(fold(r[0]), r);
+  const wp = ['key', 'source', 'target', 'source_ref', 'date', 'owner', 'section', 'first', 'definition', 'subject_field', 'relation', 'slug'];
+  const wpRows = [];
+  const rejects = [];
+  for (const r of adj) {
+    const [slug, key, , , , trans, basis, ex] = r;
+    if (ex !== 'registered') continue;
+    if (tbxKeys.has(fold(key))) { rejects.push([key, 'already_in_tbx', slug]); continue; }
+    const c = conByKey.get(fold(key));
+    if (!c) { rejects.push([key, 'missing_concept', slug]); continue; }
+    wpRows.push([key, '—', trans, basis, DATE, '术语员', key.trim().charAt(0).toUpperCase(), c[5], c[1], c[2], c[3], slug]);
+  }
+  const wpFile = path.join(ADIR, `writeplan-${round}-${DATE}.tsv`);
+  fs.writeFileSync(wpFile, [wp.join('\t')].concat(wpRows.map((r) => r.join('\t'))).join('\n') + '\n', 'utf8');
+  const rejFile = path.join(ADIR, `writeplan-rejects-${round}-${DATE}.tsv`);
+  fs.writeFileSync(rejFile, ['key', 'reason', 'slug'].concat(rejects.map((r) => r.join('\t'))).join('\n') + '\n', 'utf8');
+
+  // ── 4) 分项台账 ────────────────────────────────────────────────
+  const merges = adj.filter((r) => r[7] === 'merge_request');
+  const persons = adj.filter((r) => r[7] === 'person_line');
+  const works = adj.filter((r) => r[7] === 'work_line');
+  const pick = (r) => [r[0], r[1], r[2], r[3], r[6], r[8]];
+  const writes = [
+    [`merge-requests-${round}-${DATE}.tsv`, ['slug', 'key', 'type', 'freq', 'basis', 'slice'], merges],
+    [`person-line-${round}-${DATE}.tsv`, ['slug', 'key', 'type', 'freq', 'basis', 'slice'], persons],
+    [`work-line-${round}-${DATE}.tsv`, ['slug', 'key', 'type', 'freq', 'basis', 'slice'], works],
+  ];
+  for (const [name, head, rows] of writes) {
+    fs.writeFileSync(path.join(ADIR, name), [head.join('\t')].concat(rows.map(pick)).join('\n') + '\n', 'utf8');
+  }
+  if (per.length) {
+    fs.writeFileSync(path.join(ADIR, `persons-${round}-${DATE}.tsv`),
+      [['name', 'translation', 'nationality', 'life', 'basis', 'status', 'slice'].join('\t')]
+        .concat(per.map((r) => r.join('\t'))).join('\n') + '\n', 'utf8');
+  }
+
+  const exits = {};
+  for (const r of adj) exits[r[7]] = (exits[r[7]] || 0) + 1;
+  console.log(JSON.stringify({
+    round, date: DATE,
+    adjudicated: adj.length,
+    registered: exits.registered || 0,
+    writeplan_rows: wpRows.length,
+    rejects: rejects.length,
+    concepts: con.length,
+    persons_rows: per.length,
+    exits,
+    files: {
+      adjudication: path.relative(ROOT, adjFile),
+      concepts: path.relative(ROOT, conFile),
+      writeplan: path.relative(ROOT, wpFile),
+      rejects: path.relative(ROOT, rejFile),
+    },
+  }, null, 1));
+}
+
+const [round, ...slices] = process.argv.slice(2);
+if (!round || !slices.length) {
+  console.error('usage: node specs/073-residual-consolidation/bin/i_c_writeplan.js <round> <sq1> ...');
+  process.exit(2);
+}
+main(round, slices);
