@@ -1,0 +1,162 @@
+qrow	slug	key	type	freq	firstline	occ
+40	camus	human thought	phrase	118	65	1
+41	callicles-thrasymachus	properly speaking	phrase	117	42	2
+42	cloning	disabled people	phrase	115	151	1
+43	carnap	broad range	phrase	114	269	1
+44	causation-mani	modal claims	phrase	114	224	1
+45	chinese-mind	essential part	phrase	113	247	1
+46	carnap	true sentences	phrase	113	183	2
+47	chinese-mind	human psychology	phrase	112	87	1
+48	concept-religion	religious faith	phrase	111	80	1
+49	callicles-thrasymachus	philosophical position	phrase	110	7	2
+50	capitalism	Pace	italic	109	13	2
+51	consciousness	multiple realization	phrase	109	373	1
+52	chimeras	emphasis added	phrase	108	51	2
+53	chinese-epistemology	something	italic	108	13	7
+54	chinese-painting-calligraphy	present day	phrase	107	27	1
+55	capitalism	psychological state	phrase	106	197	1
+56	causation-medieval	causal connections	phrase	104	89	1
+57	chinese-logic-language	acted upon	phrase	103	95	1
+58	communitarianism	intrinsically valuable	phrase	103	None	0
+59	carnap	basic laws	phrase	102	189	1
+60	chimeras	social practice	phrase	102	69	1
+61	cancer	little attention	phrase	101	9	1
+62	chinese-epistemology	central problem	phrase	100	125	1
+63	clarke	necessarily existing	phrase	100	111	1
+64	christiantheology-philosophy	Christian faith	phrase	99	75	5
+65	cancer	interesting question	phrase	99	43	2
+66	callicles-thrasymachus	treating them	phrase	99	7	1
+67	causal-explanation-science	dynamical systems	phrase	98	27	1
+68	cassirer	manifests itself	phrase	98	53	1
+69	categories	ten categories	phrase	98	30	1
+70	chinese-logic-language	explain away	phrase	97	267	1
+71	cambridge-platonists	aphorisms	ism	96	13	1
+72	certainty	pay attention	phrase	96	95	1
+73	chinese-phil-science	ancient Greece	phrase	95	41	2
+74	continuity	real existence	quoted	95	233	1
+75	ceteris-paribus	deductively valid	phrase	94	446	1
+76	campanella	natural facts	phrase	94	17	1
+77	carnap	least partially	phrase	93	269	1
+78	camus	central issue	phrase	92	151	1
+79	consciousness-representational	metaphysical possibility	phrase	92	339	1
+80	conway	Women Philosophers	phrase	91	53	7
+81	cardano	following year	phrase	91	99	1
+82	cellular-automata	von Neumann’s	phrase	91	85	2
+83	chimeras	legal right	phrase	90	69	1
+84	cloning	important aspects	phrase	89	111	1
+85	conscience-medieval	John Duns Scotus	phrase	88	68	3
+86	common-knowledge	main argument	phrase	88	417	1
+87	causation-regularity	set forth	phrase	88	329	1
+88	capitalism	economic theory	phrase	87	11	4
+89	chinese-logic-language	particular objects	phrase	87	155	1
+90	cassirer	years old	phrase	87	11	1
+91	certainty	general claim	phrase	86	29	1
+92	causation-metaphysics	philosophically interesting	phrase	86	89	1
+93	citizenship	empirical question	phrase	85	87	1
+94	causation-physics	modal properties	phrase	85	15	2
+95	collective-intentionality	similar lines	phrase	85	46	1
+96	common-knowledge	agent believes	phrase	84	423	1
+97	christiantheology-philosophy	medieval period	phrase	84	13	2
+98	chinese-room	related issues	phrase	84	95	1
+99	citizenship	allows them	phrase	83	89	1
+100	consciousness-intentionality	golden mountain	phrase	83	93	1
+101	connectives-logic	normal modal	phrase	83	197	2
+102	capability-approach	social relationships	phrase	83	31	2
+103	chinese-logic-language	evidence suggests	phrase	82	267	1
+104	connectives-logic	intimately connected	phrase	82	271	1
+105	chance-randomness	random sequences	phrase	82	86	57
+106	chance-randomness	standard way	phrase	82	66	1
+107	causal-explanation-science	another issue	phrase	81	27	1
+108	campanella	created beings	phrase	81	93	1
+109	christiantheology-philosophy	ousia	italic	81	109	1
+110	causation-counterfactual	without appealing	phrase	81	284	1
+111	cambridge-platonists	created world	phrase	80	45	2
+112	causation-law	mean something	phrase	80	102	1
+113	consciousness-intentionality	phenomenal concepts	phrase	80	211	1
+114	clarke	simple Ideas	phrase	80	57	1
+115	capability-approach	contemporary political	phrase	79	149	2
+116	chinese-metaphysics	inclusive care	phrase	79	198	1
+117	chimeras	people think	phrase	79	65	1
+118	category-theory	set	italic	79	7	73
+119	cancer	central concern	phrase	78	77	1
+120	capitalism	growing interest	phrase	78	243	2
+121	christiantheology-philosophy	parts	italic	78	81	5
+122	consciousness-intentionality	Morning Star	phrase	77	131	1
+123	causation-probabilistic	extended discussion	phrase	77	166	2
+124	causation-metaphysics	paradigm cases	phrase	77	141	1
+125	concepts	type token	phrase	77	None	0
+126	causation-physics	cause principle	phrase	76	220	5
+127	callicles-thrasymachus	high level	phrase	76	96	1
+128	causation-physics	logically independent	phrase	76	127	2
+129	computation-physicalsystems	physical entities	phrase	76	244	1
+130	causation-counterfactual	standard interpretation	phrase	76	54	1
+131	campanella	center stage	phrase	75	81	1
+132	category-theory	following definition	phrase	75	15	2
+133	category-theory	main difference	phrase	75	202	1
+134	closure-epistemic	something wrong	phrase	75	303	1
+135	chinese-logic-language	Aristotle’s Logic	phrase	74	131	1
+136	capability-approach	constitutive	italic	74	51	3
+137	cancer	fundamental questions	phrase	74	39	1
+138	cancer	particular set	phrase	74	95	1
+139	cambridge-platonists	short treatise	phrase	74	35	1
+140	cognition-animal	Darwin’s theory	phrase	73	25	1
+141	color	crucial question	phrase	73	373	1
+142	computational-philosophy	exact location	phrase	73	63	1
+143	cyrenaics	ontologically dependent	phrase	73	43	1
+144	camus	revolves around	phrase	73	105	1
+145	campanella	direct experience	phrase	72	15	1
+146	causation-regularity	following sense	phrase	72	201	2
+147	clinical-research	moral claim	phrase	72	53	1
+148	closure-epistemic	seeing	quoted	72	85	5
+149	cassirer	Newtonian physics	phrase	71	33	1
+150	comparphil-chiwes	deductive argument	phrase	71	41	1
+151	certainty	highest degree	phrase	71	19	2
+152	causation-mani	present state	phrase	71	45	1
+153	consciousness-temporal	views concerning	phrase	71	77	2
+154	cognition-animal	believes	italic	70	200	1
+155	capability-approach	economic growth	phrase	70	105	1
+156	contract-law	legal rule	phrase	70	55	6
+157	clinical-research	research participants	phrase	70	9	38
+158	computational-linguistics	without recourse	phrase	70	379	1
+159	causation-law	act	italic	69	7	127
+160	color	empirical findings	phrase	69	134	3
+161	ceteris-paribus	independent	italic	69	50	21
+162	capitalism	normative standards	phrase	69	143	1
+163	cellular-automata	universal set	phrase	69	311	1
+164	citizenship	LA	italic	68	7	138
+165	compositionality	conversational implicatures	phrase	68	89	1
+166	chance-randomness	intuitively plausible	phrase	68	23	2
+167	computational-complexity	modal language	phrase	68	706	1
+168	chinese-epistemology	structurally similar	phrase	68	111	1
+169	clinical-research	belief states	phrase	67	85	1
+170	cosmological-argument	divine action	phrase	67	506	1
+171	chinese-phil-medicine	important issues	phrase	67	179	1
+172	categories	lower levels	phrase	67	134	1
+173	chinese-logic-language	primary focus	phrase	67	125	1
+174	causation-physics	Another response	phrase	66	288	1
+175	causation-metaphysics	closer inspection	phrase	66	141	1
+176	cancer	falls within	phrase	66	103	1
+177	cassirer	limiting case	phrase	66	29	1
+178	common-good	morality requires	phrase	66	49	4
+179	causation-probabilistic	properties	italic	66	43	7
+180	chaos	universally accepted	phrase	66	316	1
+181	chinese-logic-language	direct evidence	phrase	65	181	1
+182	clarke	material substances	phrase	65	95	1
+183	carneades	philosophical activity	phrase	65	15	2
+184	cudworth	German Idealists	phrase	64	93	1
+185	conscience	common way	phrase	64	47	1
+186	callicles-thrasymachus	general agreement	phrase	64	38	1
+187	cambridge-platonists	main philosophical	phrase	64	25	1
+188	citizenship	subject	quoted	64	7	13
+189	crathorn	Quaestiones super	phrase	63	13	2
+190	ceteris-paribus	dispositional properties	phrase	63	66	2
+191	childhood	influential work	phrase	63	19	1
+192	consequentialism-rule	overall good	phrase	63	119	1
+193	chemistry	relatively recent	phrase	63	7	1
+194	causation-metaphysics	using them	phrase	63	114	1
+195	collective-responsibility	debates concerning	phrase	62	361	1
+196	computational-linguistics	explain	italic	62	460	2
+197	chinese-epistemology	human reasoning	phrase	62	53	1
+198	clarke	modal status	phrase	62	75	1
+199	civil-disobedience	political activity	phrase	62	183	1
+200	consciousness-intentionality	stance towards	phrase	62	249	1

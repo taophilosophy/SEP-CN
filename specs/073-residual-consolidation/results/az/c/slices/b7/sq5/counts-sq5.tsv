@@ -1,0 +1,90 @@
+slug	queue	adjudicated	new_registered	deferred	missing_concept	status	evidence
+callicles-thrasymachus	5	5	0	0	0	完成	原文 en/c/callicles-thrasymachus.md；逐行见 adjudication-sq5.tsv 本件 3–189 行；出口层：deferred 1／merge_request 1／reject_fragment 3；无入册
+cambridge-platonists	1	1	0	0	0	完成	原文 en/c/cambridge-platonists.md；逐行见 adjudication-sq5.tsv 本件 132–132 行；出口层：deferred 1；无入册
+campanella	4	4	1	0	0	完成	原文 en/c/campanella.md；逐行见 adjudication-sq5.tsv 本件 42–144 行；出口层：deferred 1／registered 1／reject_fragment 2；入册 1 条：celestial bodies（第 44 行）；概念行见 concepts-sq5.tsv
+camus	7	7	0	0	0	完成	原文 en/c/camus.md；逐行见 adjudication-sq5.tsv 本件 5–163 行；出口层：deferred 3／reject_fragment 4；无入册
+cancer	8	8	0	0	0	完成	原文 en/c/cancer.md；逐行见 adjudication-sq5.tsv 本件 7–151 行；出口层：deferred 5／reject_fragment 2／reject_trunc 1；无入册
+capability-approach	4	4	0	0	0	完成	原文 en/c/capability-approach.md；逐行见 adjudication-sq5.tsv 本件 25–170 行；出口层：deferred 1／reject_fragment 3；无入册
+capitalism	4	4	0	0	0	完成	原文 en/c/capitalism.md；逐行见 adjudication-sq5.tsv 本件 10–74 行；出口层：deferred 2／reject_fragment 2；无入册
+cardano	4	4	0	0	0	完成	原文 en/c/cardano.md；逐行见 adjudication-sq5.tsv 本件 13–71 行；出口层：deferred 2／merge_request 1／reject_fragment 1；无入册
+carnap	9	9	0	0	0	完成	原文 en/c/carnap.md；逐行见 adjudication-sq5.tsv 本件 4–178 行；出口层：deferred 1／merge_request 1／reject_fragment 7；无入册
+carneades	3	3	0	0	0	完成	原文 en/c/carneades.md；逐行见 adjudication-sq5.tsv 本件 47–63 行；出口层：deferred 3；无入册
+cassirer	6	6	0	0	0	完成	原文 en/c/cassirer.md；逐行见 adjudication-sq5.tsv 本件 12–177 行；出口层：deferred 1／reject_fragment 3／reject_trunc 2；无入册
+categories	7	7	2	0	0	完成	原文 en/c/categories.md；逐行见 adjudication-sq5.tsv 本件 2–196 行；出口层：merge_request 1／registered 2／reject_fragment 3／work_line 1；入册 2 条：individual substances（第 147 行）、mental concepts（第 183 行）；概念行见 concepts-sq5.tsv
+category-mistakes	4	4	0	0	0	完成	原文 en/c/category-mistakes.md；逐行见 adjudication-sq5.tsv 本件 52–174 行；出口层：deferred 2／reject_fragment 2；无入册
+category-theory	3	3	0	0	0	完成	原文 en/c/category-theory.md；逐行见 adjudication-sq5.tsv 本件 43–143 行；出口层：merge_request 2／reject_trunc 1；无入册
+catharine-macaulay	2	2	1	0	0	完成	原文 en/c/catharine-macaulay.md；逐行见 adjudication-sq5.tsv 本件 55–106 行；出口层：deferred 1／registered 1；入册 1 条：sexual difference（第 55 行）；概念行见 concepts-sq5.tsv
+causal-explanation-science	4	4	0	0	0	完成	原文 en/c/causal-explanation-science.md；逐行见 adjudication-sq5.tsv 本件 21–141 行；出口层：deferred 1／merge_request 1／reject_fragment 1／reject_trunc 1；无入册
+causal-models	7	7	0	0	0	完成	原文 en/c/causal-models.md；逐行见 adjudication-sq5.tsv 本件 22–201 行；出口层：merge_request 1／reject_fragment 5／reject_trunc 1；无入册
+causation-backwards	1	1	0	0	0	完成	原文 en/c/causation-backwards.md；逐行见 adjudication-sq5.tsv 本件 19–19 行；出口层：deferred 1；无入册
+causation-counterfactual	2	2	0	0	0	完成	原文 en/c/causation-counterfactual.md；逐行见 adjudication-sq5.tsv 本件 38–134 行；出口层：deferred 1／merge_request 1；无入册
+causation-law	1	1	0	0	0	完成	原文 en/c/causation-law.md；逐行见 adjudication-sq5.tsv 本件 78–78 行；出口层：reject_fragment 1；无入册
+causation-mani	4	4	0	0	0	完成	原文 en/c/causation-mani.md；逐行见 adjudication-sq5.tsv 本件 56–162 行；出口层：deferred 2／reject_fragment 2；无入册
+causation-medieval	1	1	0	0	0	完成	原文 en/c/causation-medieval.md；逐行见 adjudication-sq5.tsv 本件 68–68 行；出口层：merge_request 1；无入册
+causation-metaphysics	1	1	0	0	0	完成	原文 en/c/causation-metaphysics.md；逐行见 adjudication-sq5.tsv 本件 62–62 行；出口层：reject_fragment 1；无入册
+causation-physics	3	3	0	0	0	完成	原文 en/c/causation-physics.md；逐行见 adjudication-sq5.tsv 本件 90–193 行；出口层：deferred 3；无入册
+causation-probabilistic	1	1	0	0	0	完成	原文 en/c/causation-probabilistic.md；逐行见 adjudication-sq5.tsv 本件 123–123 行；出口层：merge_request 1；无入册
+causation-regularity	4	4	0	0	0	完成	原文 en/c/causation-regularity.md；逐行见 adjudication-sq5.tsv 本件 97–181 行；出口层：reject_fragment 3／reject_trunc 1；无入册
+cell-biology	2	2	0	0	0	完成	原文 en/c/cell-biology.md；逐行见 adjudication-sq5.tsv 本件 27–40 行；出口层：reject_trunc 2；无入册
+cellular-automata	5	5	0	0	0	完成	原文 en/c/cellular-automata.md；逐行见 adjudication-sq5.tsv 本件 89–149 行；出口层：deferred 2／merge_request 1／reject_fragment 2；无入册
+ceteris-paribus	2	2	0	0	0	完成	原文 en/c/ceteris-paribus.md；逐行见 adjudication-sq5.tsv 本件 6–36 行；出口层：deferred 1／merge_request 1；无入册
+chance-randomness	3	3	0	0	0	完成	原文 en/c/chance-randomness.md；逐行见 adjudication-sq5.tsv 本件 88–118 行；出口层：deferred 1／reject_fragment 2；无入册
+change	2	2	0	0	0	完成	原文 en/c/change.md；逐行见 adjudication-sq5.tsv 本件 28–81 行；出口层：deferred 2；无入册
+chaos	1	1	0	0	0	完成	原文 en/c/chaos.md；逐行见 adjudication-sq5.tsv 本件 92–92 行；出口层：reject_fragment 1；无入册
+chemistry	3	3	0	0	0	完成	原文 en/c/chemistry.md；逐行见 adjudication-sq5.tsv 本件 18–168 行；出口层：deferred 1／merge_request 1／reject_fragment 1；无入册
+childhood	4	4	0	0	0	完成	原文 en/c/childhood.md；逐行见 adjudication-sq5.tsv 本件 69–116 行；出口层：deferred 1／reject_fragment 3；无入册
+children	1	1	0	0	0	完成	原文 en/c/children.md；逐行见 adjudication-sq5.tsv 本件 153–153 行；出口层：reject_trunc 1；无入册
+chimeras	2	2	0	0	0	完成	原文 en/c/chimeras.md；逐行见 adjudication-sq5.tsv 本件 64–200 行；出口层：deferred 2；无入册
+chinese-change	1	1	0	0	0	完成	原文 en/c/chinese-change.md；逐行见 adjudication-sq5.tsv 本件 182–182 行；出口层：deferred 1；无入册
+chinese-epistemology	3	3	0	0	0	完成	原文 en/c/chinese-epistemology.md；逐行见 adjudication-sq5.tsv 本件 157–187 行；出口层：deferred 1／merge_request 1／reject_fragment 1；无入册
+chinese-logic-language	7	7	3	0	0	完成	原文 en/c/chinese-logic-language.md；逐行见 adjudication-sq5.tsv 本件 35–188 行；出口层：deferred 1／registered 3／reject_fragment 2／work_line 1；入册 3 条：moral discourse（第 95 行）、valid inference（第 164 行）、noun phrases（第 188 行）；概念行见 concepts-sq5.tsv
+chinese-metaphysics	3	3	0	0	0	完成	原文 en/c/chinese-metaphysics.md；逐行见 adjudication-sq5.tsv 本件 16–122 行；出口层：deferred 2／merge_request 1；无入册
+chinese-mind	3	3	0	0	0	完成	原文 en/c/chinese-mind.md；逐行见 adjudication-sq5.tsv 本件 31–82 行；出口层：deferred 1／merge_request 1／reject_trunc 1；无入册
+chinese-painting-calligraphy	1	1	0	0	0	完成	原文 en/c/chinese-painting-calligraphy.md；逐行见 adjudication-sq5.tsv 本件 99–99 行；出口层：reject_fragment 1；无入册
+chinese-phil-medicine	1	1	0	0	0	完成	原文 en/c/chinese-phil-medicine.md；逐行见 adjudication-sq5.tsv 本件 72–72 行；出口层：deferred 1；无入册
+chinese-room	1	1	0	0	0	完成	原文 en/c/chinese-room.md；逐行见 adjudication-sq5.tsv 本件 11–11 行；出口层：reject_fragment 1；无入册
+chinese-social-political	2	2	0	0	0	完成	原文 en/c/chinese-social-political.md；逐行见 adjudication-sq5.tsv 本件 125–152 行；出口层：deferred 2；无入册
+chinese-translate-interpret	1	1	1	0	0	完成	原文 en/c/chinese-translate-interpret.md；逐行见 adjudication-sq5.tsv 本件 165–165 行；出口层：registered 1；入册 1 条：abstract ideas（第 165 行）；概念行见 concepts-sq5.tsv
+christiantheology-philosophy	1	1	0	0	0	完成	原文 en/c/christiantheology-philosophy.md；逐行见 adjudication-sq5.tsv 本件 8–8 行；出口层：reject_fragment 1；无入册
+church	1	1	0	0	0	完成	原文 en/c/church.md；逐行见 adjudication-sq5.tsv 本件 109–109 行；出口层：merge_request 1；无入册
+citizenship	2	2	0	0	0	完成	原文 en/c/citizenship.md；逐行见 adjudication-sq5.tsv 本件 131–198 行；出口层：merge_request 1／reject_trunc 1；无入册
+civil-disobedience	1	1	0	0	0	完成	原文 en/c/civil-disobedience.md；逐行见 adjudication-sq5.tsv 本件 127–127 行；出口层：reject_trunc 1；无入册
+clarke	2	2	0	0	0	完成	原文 en/c/clarke.md；逐行见 adjudication-sq5.tsv 本件 15–197 行；出口层：deferred 1／merge_request 1；无入册
+clauberg	2	2	0	0	0	完成	原文 en/c/clauberg.md；逐行见 adjudication-sq5.tsv 本件 120–185 行；出口层：deferred 1／merge_request 1；无入册
+climate-science	1	1	0	0	0	完成	原文 en/c/climate-science.md；逐行见 adjudication-sq5.tsv 本件 156–156 行；出口层：deferred 1；无入册
+clinical-research	1	1	1	0	0	完成	原文 en/c/clinical-research.md；逐行见 adjudication-sq5.tsv 本件 113–113 行；出口层：registered 1；入册 1 条：mere means（第 113 行）；概念行见 concepts-sq5.tsv
+cloning	1	1	0	0	0	完成	原文 en/c/cloning.md；逐行见 adjudication-sq5.tsv 本件 108–108 行；出口层：reject_fragment 1；无入册
+closure-epistemic	3	3	0	0	0	完成	原文 en/c/closure-epistemic.md；逐行见 adjudication-sq5.tsv 本件 65–137 行；出口层：reject_fragment 1／reject_trunc 2；无入册
+coercion	1	1	0	0	0	完成	原文 en/c/coercion.md；逐行见 adjudication-sq5.tsv 本件 169–169 行；出口层：reject_fragment 1；无入册
+cognition-animal	2	2	0	0	0	完成	原文 en/c/cognition-animal.md；逐行见 adjudication-sq5.tsv 本件 93–119 行；出口层：deferred 2；无入册
+collective-intentionality	1	1	0	0	0	完成	原文 en/c/collective-intentionality.md；逐行见 adjudication-sq5.tsv 本件 133–133 行；出口层：deferred 1；无入册
+collective-responsibility	2	2	0	0	0	完成	原文 en/c/collective-responsibility.md；逐行见 adjudication-sq5.tsv 本件 33–172 行；出口层：deferred 2；无入册
+collingwood	1	1	0	0	0	完成	原文 en/c/collingwood.md；逐行见 adjudication-sq5.tsv 本件 140–140 行；出口层：deferred 1；无入册
+collingwood-aesthetics	1	1	0	0	0	完成	原文 en/c/collingwood-aesthetics.md；逐行见 adjudication-sq5.tsv 本件 186–186 行；出口层：deferred 1；无入册
+color	1	1	0	0	0	完成	原文 en/c/color.md；逐行见 adjudication-sq5.tsv 本件 50–50 行；出口层：merge_request 1；无入册
+common-good	1	1	0	0	0	完成	原文 en/c/common-good.md；逐行见 adjudication-sq5.tsv 本件 86–86 行；出口层：work_line 1；无入册
+compatibilism	1	1	0	0	0	完成	原文 en/c/compatibilism.md；逐行见 adjudication-sq5.tsv 本件 138–138 行；出口层：reject_fragment 1；无入册
+computational-complexity	1	1	1	0	0	完成	原文 en/c/computational-complexity.md；逐行见 adjudication-sq5.tsv 本件 41–41 行；出口层：registered 1；入册 1 条：infinite sets（第 41 行）；概念行见 concepts-sq5.tsv
+computational-linguistics	1	1	0	0	0	完成	原文 en/c/computational-linguistics.md；逐行见 adjudication-sq5.tsv 本件 100–100 行；出口层：reject_fragment 1；无入册
+computer-science	1	1	0	0	0	完成	原文 en/c/computer-science.md；逐行见 adjudication-sq5.tsv 本件 101–101 行；出口层：merge_request 1；无入册
+computing-history	1	1	0	0	0	完成	原文 en/c/computing-history.md；逐行见 adjudication-sq5.tsv 本件 192–192 行；出口层：reject_fragment 1；无入册
+concept-emotion-india	1	1	0	0	0	完成	原文 en/c/concept-emotion-india.md；逐行见 adjudication-sq5.tsv 本件 171–171 行；出口层：reject_fragment 1；无入册
+concept-evil	2	2	1	0	0	完成	原文 en/c/concept-evil.md；逐行见 adjudication-sq5.tsv 本件 102–117 行；出口层：deferred 1／registered 1；入册 1 条：normative concepts（第 102 行）；概念行见 concepts-sq5.tsv
+confucian-gender	1	1	0	0	0	完成	原文 en/c/confucian-gender.md；逐行见 adjudication-sq5.tsv 本件 150–150 行；出口层：deferred 1；无入册
+connectionism	1	1	0	0	0	完成	原文 en/c/connectionism.md；逐行见 adjudication-sq5.tsv 本件 61–61 行；出口层：deferred 1；无入册
+conscience	1	1	0	0	0	完成	原文 en/c/conscience.md；逐行见 adjudication-sq5.tsv 本件 191–191 行；出口层：deferred 1；无入册
+consciousness-17th	1	1	0	0	0	完成	原文 en/c/consciousness-17th.md；逐行见 adjudication-sq5.tsv 本件 184–184 行；出口层：deferred 1；无入册
+consciousness-animal	1	1	0	0	0	完成	原文 en/c/consciousness-animal.md；逐行见 adjudication-sq5.tsv 本件 79–79 行；出口层：merge_request 1；无入册
+consciousness-intentionality	1	1	0	0	0	完成	原文 en/c/consciousness-intentionality.md；逐行见 adjudication-sq5.tsv 本件 179–179 行；出口层：merge_request 1；无入册
+consciousness-representational	2	2	1	0	0	完成	原文 en/c/consciousness-representational.md；逐行见 adjudication-sq5.tsv 本件 84–96 行；出口层：deferred 1／registered 1；入册 1 条：singular proposition（第 96 行）；概念行见 concepts-sq5.tsv
+conservation-biology	1	1	0	0	0	完成	原文 en/c/conservation-biology.md；逐行见 adjudication-sq5.tsv 本件 161–161 行；出口层：deferred 1；无入册
+constructive-empiricism	1	1	0	0	0	完成	原文 en/c/constructive-empiricism.md；逐行见 adjudication-sq5.tsv 本件 175–175 行；出口层：deferred 1；无入册
+contractarianism-contemporary	1	1	0	0	0	完成	原文 en/c/contractarianism-contemporary.md；逐行见 adjudication-sq5.tsv 本件 39–39 行；出口层：merge_request 1；无入册
+contractualism	1	1	0	0	0	完成	原文 en/c/contractualism.md；逐行见 adjudication-sq5.tsv 本件 194–194 行；出口层：reject_fragment 1；无入册
+convention	1	1	0	0	0	完成	原文 en/c/convention.md；逐行见 adjudication-sq5.tsv 本件 176–176 行；出口层：merge_request 1；无入册
+corruption	1	1	0	0	0	完成	原文 en/c/corruption.md；逐行见 adjudication-sq5.tsv 本件 85–85 行；出口层：merge_request 1；无入册
+counterfactuals	1	1	1	0	0	完成	原文 en/c/counterfactuals.md；逐行见 adjudication-sq5.tsv 本件 98–98 行；出口层：registered 1；入册 1 条：modal knowledge（第 98 行）；概念行见 concepts-sq5.tsv
+creation-conservation	1	1	0	0	0	完成	原文 en/c/creation-conservation.md；逐行见 adjudication-sq5.tsv 本件 190–190 行；出口层：reject_fragment 1；无入册
+creationism	1	1	0	0	0	完成	原文 en/c/creationism.md；逐行见 adjudication-sq5.tsv 本件 126–126 行；出口层：work_line 1；无入册
+crescas	1	1	0	0	0	完成	原文 en/c/crescas.md；逐行见 adjudication-sq5.tsv 本件 195–195 行；出口层：reject_trunc 1；无入册
+culture-cogsci	1	1	0	0	0	完成	原文 en/c/culture-cogsci.md；逐行见 adjudication-sq5.tsv 本件 199–199 行；出口层：deferred 1；无入册

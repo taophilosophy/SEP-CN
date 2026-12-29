@@ -1,0 +1,201 @@
+slug	key	type	freq	grade	translation	basis	exit
+categories	certain kind	phrase	422	C_deferred	—	检索残片：原文作 sentences of certain kinds（“某类句子”），certain kind 为定语片段、无独立术语义；首见 categories.md:235；凭据类型：键形核（termhood 判定）	reject_fragment
+callicles-thrasymachus	ancient Greek	phrase	363	C_deferred	—	非术语：形容词性民族语称谓（“古希腊的”），修饰 ethics／truism 等泛称，不构成概念名；首见 callicles-thrasymachus.md:11；凭据类型：键形核（termhood 判定）	reject_fragment
+carnap	various forms	phrase	344	C_deferred	—	泛称组合（various forms of realism／reducibility），缺中心词限定、非术语；首见 carnap.md:175；凭据类型：键形核（termhood 判定）	reject_fragment
+camus	philosophical questions	phrase	325	C_deferred	哲学问题	泛称：指某哲学家所处理的哲学问题集合，非专名术语；原文并于同段 philosophical question 单数形（见本片另一行）；首见 camus.md:7；凭据类型：键形核（termhood 判定）	deferred
+ceteris-paribus	moral obligations	phrase	265	C_deferred	道德义务	复数变体：库内已登记 moral obligation＝道德义务（亦作 moral duties），本键为复数形，申请并键至 moral obligation＝道德义务、不另立；原文语境为 cp-reading of moral obligations；首见 ceteris-paribus.md:463；凭据类型：在册比对核	merge_request
+cancer	one’s life	phrase	248	C_deferred	—	检索残片：反身所有格＋泛称（原文 risk to one’s life），无术语地位；首见 cancer.md:143；凭据类型：键形核（termhood 判定）	reject_fragment
+christiantheology-philosophy	God knows	phrase	236	C_deferred	—	主谓残片：原文作 what God knows 等从句骨架，非概念名；首见 christiantheology-philosophy.md:181；凭据类型：键形核（termhood 判定）	reject_fragment
+callicles-thrasymachus	moral norms	phrase	226	C_deferred	道德规范	复数变体：库内已登记 moral norm＝道德规范，本键仅复数化，申请并键至 moral norm＝道德规范、不另立；首见 callicles-thrasymachus.md:90；凭据类型：在册比对核	merge_request
+capitalism	dependent upon	phrase	214	C_deferred	—	检索残片：分词短语（dependent upon…），无中心名词、非术语；首见 capitalism.md:113；凭据类型：键形核（termhood 判定）	reject_fragment
+chinese-room	exist without	phrase	206	C_deferred	—	检索残片：动词短语（exist without…），缺宾语、非术语；首见 chinese-room.md:205；凭据类型：键形核（termhood 判定）	reject_fragment
+cassirer	early twentieth	phrase	197	C_deferred	—	检索残片：时间状语（“二十世纪初”），缺中心词；首见 cassirer.md:31；凭据类型：键形核（截断形判定）	reject_trunc
+cardano	substantial forms	phrase	187	C_deferred	实体形式	复数变体：库内已登记 substantial form＝实体形式（拉丁 forma substantialis），本键为复数形，申请并键至 substantial form＝实体形式、不另立；首见 cardano.md:19；凭据类型：在册比对核	merge_request
+categories	Aristotle’s Categories	phrase	179	W_work	《范畴篇》	作品名：亚里士多德《范畴篇》（Categories），按作品行分流；库内 ren-ming-biao／shu-yu-biao 已用“范畴篇”（5 处），译形一致；首见 categories.md:313；凭据类型：作品名核＋库内译形核	work_line
+clarke	God’s knowledge	phrase	173	C_deferred	神的知识	所有格变体：库内已登记 divine knowledge＝神的知识（术语库同），本键为 God’s 所有格形，同指一物，申请并键至 divine knowledge＝神的知识、不另立；首见 clarke.md:71；凭据类型：在册比对核	merge_request
+chinese-metaphysics	dharmas	italic	169	C_deferred	法（佛教语境）	复数变体：库内已登记 dharma / dharmas＝法（佛教语境；亦作“达摩”），本键为已在册键的组成形，申请并键至 dharma / dharmas、不另立；首见 chinese-metaphysics.md:150；凭据类型：在册比对核	merge_request
+cancer	shed light	phrase	166	C_deferred	—	检索残片：习语（shed light on…），非术语；首见 cancer.md:127；凭据类型：键形核（termhood 判定）	reject_fragment
+chemistry	primary qualities	phrase	162	C_deferred	第一性质	复数变体：库内已登记 primary quality＝第一性质（与 secondary qualities 第二性质对举），本键为复数形，申请并键至 primary quality＝第一性质、不另立；首见 chemistry.md:28；凭据类型：在册比对核	merge_request
+causation-backwards	logically possible	phrase	160	C_deferred	逻辑上可能的	模态谓词组合（metaphysically and logically possible），非独立概念名；本体由在册 modality 族与 possibility 分担，不另立；首见 causation-backwards.md:128；凭据类型：键形核	deferred
+cassirer	historical development	phrase	157	C_deferred	历史发展	泛称（“历史发展”），修饰具体对象时作定语；非术语；首见 cassirer.md:27；凭据类型：键形核（termhood 判定）	reject_fragment
+causal-explanation-science	Examples include	phrase	155	C_deferred	—	检索残片：列举套语（examples include…），原文作 Examples include 于 :29、:151，非术语；首见 causal-explanation-science.md:29；凭据类型：键形核（termhood 判定）	reject_fragment
+causal-models	important difference	phrase	153	C_deferred	—	泛称组合（an important difference between…），比较套语，非术语；首见 causal-models.md:31；凭据类型：键形核（termhood 判定）	reject_fragment
+camus	without knowing	phrase	150	C_deferred	—	检索残片：介词＋动名词（without knowing…），无术语地位；首见 camus.md:171；凭据类型：键形核（termhood 判定）	reject_fragment
+cardano	philosophical traditions	phrase	146	C_deferred	哲学传统	泛称：哲学史分区通名，非专名概念；与本件论题（文艺复兴哲学与诸传统）相关但无独立键位；首见 cardano.md:15；凭据类型：键形核（termhood 判定）	deferred
+capability-approach	detailed account	phrase	142	C_deferred	—	检索残片：形容词＋名词（a detailed account of…），文献描述套语；首见 capability-approach.md:41；凭据类型：键形核（termhood 判定）	reject_fragment
+cardano	use them	phrase	140	C_deferred	—	检索残片：动词＋代词宾语，无术语地位；首见 cardano.md:85；凭据类型：键形核（termhood 判定）	reject_fragment
+cell-biology	various types	phrase	139	C_deferred	—	检索残片：量词组合（various types of…），缺中心词；首见 cell-biology.md:35；凭据类型：键形核（截断形判定）	reject_trunc
+change	red	italic	137	C_deferred	红	色彩词（斜体标目），原文属举例性颜色词而非概念名；首见 change.md:7；凭据类型：键形核（termhood 判定）	deferred
+capitalism	integral part	phrase	135	C_deferred	—	检索残片：形容词＋名词（an integral part of…），非术语；首见 capitalism.md:209；凭据类型：键形核（termhood 判定）	reject_fragment
+categories	objects	italic	134	C_deferred	对象	复数变体：库内已登记 object＝对象，本键为 categories 语境下 objects (individual substances) 的泛形，申请并键至 object＝对象、不另立；首见 categories.md:7；凭据类型：在册比对核	merge_request
+chinese-mind	socially constructed	quoted	132	C_deferred	社会建构的	形容词形：本体由在册 social construction＝社会建构 承载，本键为过去分词定语，不另立；首见 chinese-mind.md:127；凭据类型：在册比对核	deferred
+camus	human history	phrase	130	C_deferred	人类历史	泛称组合，非术语；原文以 human history 与 individual life 对举，属行文对比而非概念命名；首见 camus.md:139；凭据类型：键形核	deferred
+collective-responsibility	moral philosophers	phrase	129	C_deferred	道德哲学家	群体称名（队列 type 为 phrase，非 person），指伦理学从业群体，不属人名线；非概念名；首见 collective-responsibility.md:255；凭据类型：键形核（termhood 判定）	deferred
+chinese-mind	certain forms	phrase	127	C_deferred	—	检索残片：原文作 certain forms of…（缺中心词），字面独立命中 0（大小写不敏感仅 :269 一处），非术语；首见 chinese-mind.md:269；凭据类型：键形核（截断形判定）	reject_trunc
+chinese-logic-language	language use	phrase	126	C_deferred	语言使用	泛称（the use of language），属行文用语；概念负载由在册 language 族与 use 分担，不另立；首见 chinese-logic-language.md:59；凭据类型：键形核	deferred
+ceteris-paribus	case studies	phrase	124	C_deferred	案例研究	研究法泛称（case studies），非本篇术语；首见 ceteris-paribus.md:482；凭据类型：键形核（termhood 判定）	deferred
+causal-models	every member	phrase	122	C_deferred	—	检索残片：全称量词短语（every member of…），非术语；首见 causal-models.md:41；凭据类型：键形核（termhood 判定）	reject_fragment
+causation-counterfactual	possible world semantics	phrase	121	C_deferred	可能世界语义学	单复数变体：库内已登记 possible worlds semantics＝可能世界语义学，本键为单数形，申请并键至 possible worlds semantics＝可能世界语义学、不另立；首见 causation-counterfactual.md:7；凭据类型：在册比对核	merge_request
+contractarianism-contemporary	utility functions	phrase	120	C_deferred	效用函数	复数变体：库内已登记 utility function＝效用函数，本键为复数形，申请并键至 utility function＝效用函数、不另立；首见 contractarianism-contemporary.md:129；凭据类型：在册比对核	merge_request
+cell-biology	lower level	phrase	119	C_deferred	—	检索残片：层级描述语（a lower level），原文属分解层级论述的行文用语；首见 cell-biology.md:195；凭据类型：键形核（截断形判定）	reject_trunc
+computational-complexity	infinite sets	phrase	118	A_direct	无限集	概念可立且译形有库内既有用例：计算复杂性理论以问题为有限组合对象之无限集（infinite sets of finite combinatorial objects）；译“无限集”，zh/a/axiom-choice.md“无限集都有一个可数子集”、zh/l/logic-preference.md“无限集”同用；首见 computational-complexity.md:69；凭据类型：原文语境核＋库内译形核	registered
+campanella	special cases	phrase	117	C_deferred	—	泛称组合（special cases of…），属行文列举语；首见 campanella.md:83；凭据类型：键形核（termhood 判定）	deferred
+category-theory	every object	phrase	115	C_deferred	—	截断形：全称量词短语（every object of…），缺中心语；首见 category-theory.md:49；凭据类型：键形核（截断形判定）	reject_trunc
+campanella	celestial bodies	phrase	114	A_direct	天体	概念可立且译形有库内既有用例：文艺复兴自然哲学以天体为有感知的宇宙构件（原文 some entities such as celestial bodies and light possess a sense）；译“天体”，“天体”在库内 zh/e/environmental-aesthetics.md、zh/n/newton-principia.md 等篇同用；首见 campanella.md:31；凭据类型：原文语境核＋库内译形核	registered
+cassirer	ordinary sense	phrase	114	C_deferred	—	泛称（in an ordinary sense，“日常意义”），非概念名；首见 cassirer.md:45；凭据类型：键形核	deferred
+cassirer	main point	phrase	113	C_deferred	—	检索残片：the main point is…，论述提示语；首见 cassirer.md:59；凭据类型：键形核	reject_fragment
+carneades	wise person	phrase	113	C_deferred	智者	术语性可立（希腊化伦理学 ho sophos 的固定称法），但中译“智者”与智者学派 sophist 同形、库内“智者”已用于 african-sage 语境，撞形待裁，本片不立；首见 carneades.md:59；凭据类型：键形核＋撞形核（见 findings）	deferred
+cancer	several philosophers	phrase	112	C_deferred	—	泛称群体指称（several philosophers argue…），非术语；首见 cancer.md:85；凭据类型：键形核	deferred
+carnap	twenty years	phrase	111	C_deferred	—	时间跨度残片（in twenty years），非术语；首见 carnap.md:233；凭据类型：键形核	reject_fragment
+color	physical property	phrase	110	C_deferred	物理属性	单数变体：库内已登记 physical properties＝物理属性（术语库键 physical properties），本键为单数形，申请并键、不另立；首见 color.md:29；凭据类型：在册比对核	merge_request
+cancer	case study	phrase	109	C_deferred	案例研究	研究法泛称（case study of…），非本篇术语；首见 cancer.md:17；凭据类型：键形核	deferred
+category-mistakes	serious problem	phrase	109	C_deferred	—	泛称（a serious problem for…），论述套语；首见 category-mistakes.md:281；凭据类型：键形核	deferred
+carneades	fundamental principle	phrase	108	C_deferred	—	泛称（a fundamental principle of…），属行文评述；首见 carneades.md:87；凭据类型：键形核	deferred
+carnap	widely read	phrase	108	C_deferred	—	检索残片：被动评述语（was widely read），非术语；首见 carnap.md:307；凭据类型：键形核	reject_fragment
+catharine-macaulay	sexual difference	phrase	107	B_check	性别差异	概念可立且译形经核证：伊利格瑞《性差异的伦理学》（张念译，南京大学出版社 2022）立“性差异／性别差异”二形，聂康妮、马林刚《伊利格瑞性差异理论对身体的阐述、拆解与重构》（青岛大学学报 2025）通篇作“性别差异”；2026-12-29 联网检索（Exa），未标审定；首见 catharine-macaulay.md:199；凭据类型：联网检索核证（Exa，2026-12-29）	registered
+causation-mani	questions arise	phrase	106	C_deferred	—	检索残片：主谓套语（questions arise…），非术语；首见 causation-mani.md:164；凭据类型：键形核	reject_fragment
+category-mistakes	general problem	phrase	104	C_deferred	—	泛称（the general problem of…），非概念名；首见 category-mistakes.md:163；凭据类型：键形核	deferred
+capitalism	alternative view	phrase	103	C_deferred	—	泛称（an alternative view），论述套语；首见 capitalism.md:179；凭据类型：键形核	deferred
+category-theory	mathematical structures	phrase	103	C_deferred	数学结构	复数变体：库内已登记 mathematical structure＝数学结构，本键为复数形，申请并键、不另立；首见 category-theory.md:104；凭据类型：在册比对核	merge_request
+cancer	common view	phrase	102	C_deferred	—	泛称（the common view that…），非术语；首见 cancer.md:45；凭据类型：键形核	deferred
+connectionism	standard theory	phrase	102	C_deferred	—	泛称（the standard theory，指经典计算主义），概念负载由 connectionism 与经典计算主义族分担，库内无对口键；首见 connectionism.md:117；凭据类型：键形核	deferred
+causation-metaphysics	question concerns	phrase	101	C_deferred	—	检索残片：the question concerns…，论述提示语；首见 causation-metaphysics.md:248；凭据类型：键形核	reject_fragment
+carneades	certain knowledge	phrase	100	C_deferred	确定知识	泛称组合（与 well-founded opinion 对举），概念负载由 certainty＝确定性 与 knowledge 分担，不另立；首见 carneades.md:43；凭据类型：在册比对核	deferred
+chimeras	nervous system	phrase	100	C_deferred	—	生物学术语（nervous system），非本词条哲学论旨，库内无对口键、不另立；首见 chimeras.md:11；凭据类型：键形核	deferred
+closure-epistemic	bad	quoted	99	C_deferred	—	非术语：引号内评价词（“bad” case），检索残片；首见 closure-epistemic.md:259；凭据类型：键形核	reject_fragment
+camus	means	italic	99	C_deferred	—	非术语：斜体强调的动词（what life *means*），非概念名；首见 camus.md:37；凭据类型：键形核	reject_fragment
+camus	understand them	phrase	99	C_deferred	—	检索残片：动词＋代词宾语（understand them），无术语地位；首见 camus.md:65；凭据类型：键形核	reject_fragment
+causation-medieval	efficient causes	phrase	98	C_deferred	动力因	复数变体：库内已登记 efficient cause＝动力因（术语库键 efficient cause），本键为复数形，申请并键、不另立；首见 causation-medieval.md:115；凭据类型：在册比对核	merge_request
+childhood	philosophers argue	phrase	98	C_deferred	—	检索残片：群体＋动词（philosophers argue…），非术语；首见 childhood.md:86；凭据类型：键形核	reject_fragment
+campanella	ten years	phrase	98	C_deferred	—	时间跨度残片（ten years later），非术语；首见 campanella.md:47；凭据类型：键形核	reject_fragment
+cardano	nature itself	phrase	97	C_deferred	—	强调形（nature itself，“自然本身”），属行文用语、非概念名；首见 cardano.md:107；凭据类型：键形核	deferred
+chinese-phil-medicine	essential nature	phrase	96	C_deferred	—	泛称（one’s essential nature，与 person／self 并列），概念负载由 essential property＝本质属性 与 nature 族分担；首见 chinese-phil-medicine.md:57；凭据类型：在册比对核	deferred
+cancer	recent philosophical	phrase	96	C_deferred	—	截断形：缺中心词 work（原文 recent philosophical work，大小写不敏感命中 :49），非术语；首见 cancer.md:49；凭据类型：键形核（截断形判定）	reject_trunc
+capitalism	contemporary debates	phrase	95	C_deferred	—	泛称（contemporary debates about…），非概念名；首见 capitalism.md:13；凭据类型：键形核	deferred
+camus	several years	phrase	95	C_deferred	—	时间跨度残片（several years later），非术语；首见 camus.md:159；凭据类型：键形核	reject_fragment
+causal-models	following form	phrase	94	C_deferred	—	截断形：of the following form（引出公式），缺中心语；首见 causal-models.md:475；凭据类型：键形核（截断形判定）	reject_trunc
+cassirer	particular type	phrase	94	C_deferred	—	截断形：a particular type of…，缺中心词；首见 cassirer.md:43；凭据类型：键形核（截断形判定）	reject_trunc
+causation-law	major role	phrase	93	C_deferred	—	检索残片：play a major role in…，非术语；首见 causation-law.md:31；凭据类型：键形核	reject_fragment
+consciousness-animal	conscious experiences	phrase	92	C_deferred	意识经验	复数变体：库内已登记 conscious experience＝意识经验，本键为复数形，申请并键、不另立；首见 consciousness-animal.md:27；凭据类型：在册比对核	merge_request
+causal-models	normal	quoted	92	C_deferred	—	非术语：引号内常态词（“normal” case），与 abnormal 对举的行文用语；首见 causal-models.md:156；凭据类型：键形核	reject_fragment
+change	across time	phrase	91	C_deferred	跨时；历时	泛称（change across time），概念负载由 change 与 time 分担，不另立；首见 change.md:51；凭据类型：键形核	deferred
+chinese-mind	moral standards	phrase	91	C_deferred	道德标准	复数变体：库内已登记 moral standard＝道德标准，本键为复数形，申请并键、不另立；首见 chinese-mind.md:69；凭据类型：在册比对核	merge_request
+causal-explanation-science	wider range	phrase	91	C_deferred	—	截断形：a wider range of…，缺中心语；首见 causal-explanation-science.md:109；凭据类型：键形核（截断形判定）	reject_trunc
+consciousness-representational	metaphysically necessary	phrase	90	C_deferred	形而上学必然的	形容词形：本体由在册 metaphysical necessity＝形而上学必然性 承载，不另立；首见 consciousness-representational.md:203；凭据类型：在册比对核	deferred
+corruption	intellectual virtues	phrase	89	C_deferred	理智德性	复数变体：库内已登记 intellectual virtue＝理智德性，本键为复数形，申请并键、不另立；首见 corruption.md:7；凭据类型：在册比对核	merge_request
+common-good	NE	italic	88	W_work	《尼各马可伦理学》	作品缩写：NE 即亚里士多德《尼各马可伦理学》（NE 1166a1–33），按作品行分流；库内 ren-ming-biao／shu-yu-biao 已用“尼各马可伦理学”（5 处）；首见 common-good.md:81；凭据类型：作品缩写核＋库内译形核	work_line
+chinese-metaphysics	middle ground	phrase	88	C_deferred	—	泛称（a middle ground between…），论述套语；首见 chinese-metaphysics.md:150；凭据类型：键形核	deferred
+chance-randomness	technical term	phrase	88	C_deferred	—	泛称（a technical term），元语言提示语、非术语；首见 chance-randomness.md:37；凭据类型：键形核	deferred
+cellular-automata	know them	phrase	87	C_deferred	—	检索残片：动词＋代词宾语（know them），无术语地位；首见 cellular-automata.md:561；凭据类型：键形核	reject_fragment
+causation-physics	philosophical account	phrase	87	C_deferred	—	泛称（a philosophical account of…），文献评述套语；首见 causation-physics.md:13；凭据类型：键形核	deferred
+childhood	Aristotle’s account	phrase	86	C_deferred	—	人名所有格＋泛称（“亚里士多德的观点”），非术语；首见 childhood.md:52；凭据类型：键形核	reject_fragment
+chaos	left open	phrase	86	C_deferred	—	检索残片：被动短语（left open），非术语；首见 chaos.md:100；凭据类型：键形核	reject_fragment
+cognition-animal	scientific investigation	phrase	86	C_deferred	—	泛称（scientific investigation of…），研究活动通名；首见 cognition-animal.md:19；凭据类型：键形核	deferred
+chance-randomness	exactly like	phrase	85	C_deferred	—	检索残片：比较短语（exactly like…），非术语；首见 chance-randomness.md:399；凭据类型：键形核	reject_fragment
+chinese-logic-language	moral discourse	phrase	85	A_direct	道德话语	概念可立且译形有库内既有用例：指以道德评价与规范主张为内容的言语实践；译“道德话语”，zh/h/habermas.md 全篇 4 处用“道德话语”；首见 chinese-logic-language.md:333；凭据类型：库内译形核＋原文语境核	registered
+consciousness-representational	singular proposition	phrase	85	A_direct	单称命题	概念可立且译形有库内既有用例：奎因式“以特定对象为成分的命题”在库内 zh/p/propositions-singular.md 篇题即作“单称命题”（4 处）；首见 consciousness-representational.md:79；凭据类型：库内译形核＋原文语境核	registered
+causation-regularity	broadly construed	phrase	84	C_deferred	—	检索残片：副词性评注（broadly construed，“宽泛理解”），非概念名；首见 causation-regularity.md:273；凭据类型：键形核	reject_fragment
+counterfactuals	modal knowledge	phrase	84	B_check	模态知识	概念可立且译形经核证：王文方《对 Williamson 模态知识方法论的质疑》（《哲学与文化》第 47 卷第 8 期，2020）题名与关键词作“模態知識”；段玲玲、翟玉章《威廉姆森的模态认识论：一种温和的模态怀疑论》（《河南师范大学学报》2022 年第 6 期）作“形而上学模态知识”；2026-12-29 联网检索（Exa），未标审定；首见 counterfactuals.md:112；凭据类型：联网检索核证（Exa，2026-12-29）	registered
+chinese-painting-calligraphy	specific way	phrase	84	C_deferred	—	检索残片：介词短语（in a specific way），非术语；首见 chinese-painting-calligraphy.md:289；凭据类型：键形核	reject_fragment
+computational-linguistics	another form	phrase	83	C_deferred	—	检索残片：量词组合（another form of…），缺中心语；首见 computational-linguistics.md:575；凭据类型：键形核	reject_fragment
+computer-science	intentional actions	phrase	83	C_deferred	意向行动	复数变体：库内已登记 intentional action＝意向行动，本键为复数形，申请并键、不另立；首见 computer-science.md:56；凭据类型：在册比对核	merge_request
+concept-evil	normative concepts	phrase	83	B_check	规范性概念	概念可立且译形经核证：陈康《道德实在论能否回答规范性问题？——科斯嘉与帕菲特之争》（《中国社会科学院大学学报》2025 年第 3 期）明言“帕菲特坚持认为，规范性概念自成一体”；江畅《对“元伦理学难题”的一种尝试性回答》（《山东社会科学》2013 年第 9 期）用“规范性”与“道德概念”对举；2026-12-29 联网检索（Exa），未标审定；首见 concept-evil.md:51；凭据类型：联网检索核证（Exa，2026-12-29）	registered
+chemistry	special role	phrase	83	C_deferred	—	泛称（play a special role in…），论述套语；首见 chemistry.md:310；凭据类型：键形核	deferred
+causal-models	far away	phrase	82	C_deferred	—	检索残片：方位短语（far away from…），非术语；首见 causal-models.md:369；凭据类型：键形核	reject_fragment
+causation-mani	intuitive idea	phrase	82	C_deferred	—	泛称（an intuitive idea），评述用语；首见 causation-mani.md:39；凭据类型：键形核	deferred
+catharine-macaulay	rational principles	phrase	82	C_deferred	—	泛称（rational principles of…），概念负载由 reason 与 principle 族分担；首见 catharine-macaulay.md:221；凭据类型：键形核	deferred
+causal-models	strong evidence	phrase	82	C_deferred	—	泛称（strong evidence for…），非术语；首见 causal-models.md:600；凭据类型：键形核	reject_fragment
+cloning	another option	phrase	81	C_deferred	—	检索残片：量词组合（another option），非术语；首见 cloning.md:61；凭据类型：键形核	reject_fragment
+church	declarative sentences	phrase	81	C_deferred	陈述句	复数变体：库内已登记 declarative sentence＝陈述句（审定语言学名词 04.155），本键为复数形，申请并键、不另立；首见 church.md:247；凭据类型：在册比对核	merge_request
+causation-physics	plausible account	phrase	81	C_deferred	—	泛称（a plausible account of…），评述套语；首见 causation-physics.md:286；凭据类型：键形核	deferred
+childhood	without qualification	phrase	81	C_deferred	—	检索残片：习语（without qualification，“无条件地”），非概念名；首见 childhood.md:92；凭据类型：键形核	reject_fragment
+carnap	detailed analysis	phrase	80	C_deferred	—	检索残片：形容词＋名词（a detailed analysis of…），文献评述套语；首见 carnap.md:107；凭据类型：键形核	reject_fragment
+clinical-research	mere means	phrase	80	B_check	单纯手段	概念可立且译形经核证：康德人性公式“绝不仅仅当作手段”（niemals bloss als Mittel，李秋零译《康德著作全集》第 4 卷，中国人民大学出版社 2005，第 437 页），俞吾金《如何理解康德关于“人是目的”的观念？》（《哲学动态》2011 年第 5 期）专论该公式；研究伦理语境下 participants as mere means 同指；2026-12-29 联网检索（Exa），未标审定；首见 clinical-research.md:29；凭据类型：联网检索核证（Exa，2026-12-29）	registered
+callicles-thrasymachus	philosophical argument	phrase	80	C_deferred	哲学论证	泛称（philosophical argument，与 anti-intellectualism 对举的行文用语），非概念名；首见 callicles-thrasymachus.md:92；凭据类型：键形核	deferred
+cellular-automata	stronger claim	phrase	80	C_deferred	—	泛称（a stronger claim that…），论证评述套语；首见 cellular-automata.md:495；凭据类型：键形核	deferred
+childhood	critical reflection	phrase	79	C_deferred	批判性反思	教育哲学与伦理学通行组合语，指对信念与理由的自觉审视；非本篇特立术语，库内无键；首见 childhood.md:82；凭据类型：键形核	deferred
+concept-evil	innocent people	phrase	79	C_deferred	—	泛称（innocent people），伦理讨论中的描述性指称，非概念名；首见 concept-evil.md:147；凭据类型：键形核	deferred
+chance-randomness	presents itself	phrase	79	C_deferred	—	检索残片：反身动词短语（presents itself），非术语；首见 chance-randomness.md:286；凭据类型：键形核	reject_fragment
+cognition-animal	social factors	phrase	79	C_deferred	—	泛称（social factors），概念负载由 social 族分担；首见 cognition-animal.md:65；凭据类型：键形核	deferred
+clauberg	created substances	phrase	78	C_deferred	被造实体	复数变体：库内已登记 created substance＝被造实体，本键为复数形，申请并键、不另立；首见 clauberg.md:188；凭据类型：在册比对核	merge_request
+capability-approach	human needs	phrase	78	C_deferred	—	泛称（the diversity of human needs），概念负载由 capability＝可行能力 与 functioning＝功能 族分担；首见 capability-approach.md:25；凭据类型：键形核	deferred
+chinese-metaphysics	specific form	phrase	78	C_deferred	特定形态	泛称（a specific form of…），属行文限定语、非概念名；首见 chinese-metaphysics.md:200；凭据类型：键形核	deferred
+causation-probabilistic	Simpson’s paradox	phrase	77	C_deferred	辛普森悖论	已在册：库内键形为 Simpson’s Paradox＝辛普森悖论（术语库 114968 行；词汇表 2026-11-23 亦收），本键仅大小写与小写化不同，按在册比对、不另立；首见 causation-probabilistic.md:190；凭据类型：在册比对核	merge_request
+closure-epistemic	following principle	phrase	77	C_deferred	—	截断形：the following principle is violated（引出原则正文），缺原则名；首见 closure-epistemic.md:197；凭据类型：键形核（截断形判定）	reject_trunc
+chinese-social-political	political theorists	phrase	77	C_deferred	政治理论家	群体称名（当代政治理论研究者），非概念名、亦不属人名线；首见 chinese-social-political.md:243；凭据类型：键形核	deferred
+creationism	Gifford lectures	phrase	76	W_work	《吉福德讲座》	讲座系列名（Gifford Lectures，普兰丁格 2005 年于圣安德鲁斯开讲），按作品行分流；先例见 clarke 件 boyle lectures 判 work_line；首见 creationism.md:173；凭据类型：作品名核	work_line
+civil-disobedience	certain actions	phrase	76	C_deferred	—	截断形：certain actions are…（不定指限定＋名词，无中心界定）；首见 civil-disobedience.md:55；凭据类型：键形核（截断形判定）	reject_trunc
+causal-explanation-science	important features	phrase	76	C_deferred	—	泛称（important features of…），评述套语；首见 causal-explanation-science.md:49；凭据类型：键形核	deferred
+carnap	main focus	phrase	76	C_deferred	—	泛称（the main focus of…），论述提示语；首见 carnap.md:235；凭据类型：键形核	reject_fragment
+callicles-thrasymachus	purely descriptive	phrase	76	C_deferred	—	副词＋形容词（purely descriptive，“纯描述性的”），属评注用语；首见 callicles-thrasymachus.md:72；凭据类型：键形核	reject_fragment
+citizenship	states like	phrase	76	C_deferred	—	截断形：states like…（举例引出），缺中心语；首见 citizenship.md:173；凭据类型：键形核（截断形判定）	reject_trunc
+cambridge-platonists	component parts	phrase	75	C_deferred	组成部分	泛称（the order and relationship of its component parts），属分体论日常用语，概念负载由在册 part-whole relation 族分担；首见 cambridge-platonists.md:51；凭据类型：键形核	deferred
+collective-intentionality	game theoretic	phrase	75	C_deferred	博弈论的	形容词形：本体由在册 game theory＝博弈论 承载，本键为定语形（game theoretic account），不另立；首见 collective-intentionality.md:241；凭据类型：在册比对核	deferred
+causation-counterfactual	metaphysical issues	phrase	75	C_deferred	—	泛称（deep metaphysical issues at stake），评述套语；首见 causation-counterfactual.md:286；凭据类型：键形核	deferred
+causation-mani	special status	phrase	75	C_deferred	—	泛称（given a special status），论证用语；首见 causation-mani.md:25；凭据类型：键形核	deferred
+chinese-logic-language	Euclid’s Elements	phrase	74	W_work	《几何原本》	作品名：欧几里得《几何原本》（利玛窦、徐光启 1607 年合译），按作品行分流；库内 zh/n/newton-principia.md、zh/shu-yu-biao.md 已用“几何原本”（3 处）；首见 chinese-logic-language.md:71（原文 Euclid’s *Elements*）；凭据类型：作品名核＋库内译形核	work_line
+closure-epistemic	debate concerning	phrase	74	C_deferred	—	截断形：the debate concerning…，缺论题中心语；首见 closure-epistemic.md:337；凭据类型：键形核（截断形判定）	reject_trunc
+compatibilism	itself	italic	74	C_deferred	—	非术语：反身代词斜体强调（compatibilism itself），检索残片；首见 compatibilism.md:232；凭据类型：键形核	reject_fragment
+cellular-automata	philosophical implications	phrase	74	C_deferred	—	泛称（philosophical implications of…），评述套语；首见 cellular-automata.md:75；凭据类型：键形核	deferred
+collingwood	subject matters	phrase	74	C_deferred	题材	复数形泛称（the subject matters of different forms of knowledge）；库内已登记 distinctive subject matter＝独特题材（首见 collingwood:143），本键为去限定复数形，概念负载由该键分担、不另立；首见 collingwood.md:131；凭据类型：在册比对核	deferred
+causal-explanation-science	Mechanistic explanations	phrase	73	C_deferred	机械论解释	复数变体：库内已登记 mechanistic explanation＝机械论解释（亦作“机制说明”），本键为复数形，申请并键、不另立；首见 causal-explanation-science.md:9；凭据类型：在册比对核	merge_request
+cellular-automata	differential equations	phrase	73	C_deferred	微分方程	复数变体：库内已登记 differential equation＝微分方程，本键为复数形，申请并键、不另立；首见 cellular-automata.md:527；凭据类型：在册比对核	merge_request
+category-theory	existential quantifiers	phrase	73	C_deferred	存在量词	复数变体：库内已登记 existential quantifier＝存在量词，本键为复数形，申请并键、不另立；首见 category-theory.md:155；凭据类型：在册比对核	merge_request
+campanella	particular attention	phrase	73	C_deferred	—	检索残片：pay particular attention to…，评述套语；首见 campanella.md:25；凭据类型：键形核	reject_fragment
+chinese-logic-language	third century	phrase	73	C_deferred	—	时间状语残片（in the third century BCE），非术语；首见 chinese-logic-language.md:37；凭据类型：键形核	reject_fragment
+cancer	early stages	phrase	72	C_deferred	—	泛称（at early stages of…），属医学描述语、非哲学概念；首见 cancer.md:137；凭据类型：键形核	deferred
+categories	individual substances	phrase	72	B_check	个体实体	概念可立且译形经核证：田书峰《陈康论亚里士多德的分离问题》（《世界哲学》2018 年第 2 期）把 Cat. 2 的 τὰ ὄντα 分为“个体实体、普遍实体、个别属性与普遍属性”；吕纯山《亚里士多德的实体理论：〈形而上学〉ZHΛ卷研究》（中国社会科学出版社 2016）以“个体实体”释形式；2026-12-29 联网检索（Exa），未标审定；首见 categories.md:183；凭据类型：联网检索核证（Exa，2026-12-29）	registered
+chinese-logic-language	philosophers working	phrase	72	C_deferred	—	检索残片：philosophers working in…，群体＋分词，非术语；首见 chinese-logic-language.md:67；凭据类型：键形核	reject_fragment
+cellular-automata	simple	italic	72	C_deferred	—	非术语：斜体强调形容词（simple units），无术语地位；首见 cellular-automata.md:7；凭据类型：键形核	reject_fragment
+confucian-gender	Prime Minister	phrase	71	C_deferred	—	普通官职名（宰相／执政），属史事指称而非哲学术语；首见 confucian-gender.md:85；凭据类型：键形核	deferred
+cancer	evolutionary process	phrase	71	C_deferred	演化过程	泛称组合：概念负载由在册 evolution＝进化 与 natural selection＝自然选择 分担，本键为“过程”泛称、不另立；首见 cancer.md:127；凭据类型：在册比对核	deferred
+chinese-social-political	human conduct	phrase	71	C_deferred	人的行为	泛称（rules that govern human conduct），属行文用语；首见 chinese-social-political.md:225；凭据类型：键形核	deferred
+children	questions like	phrase	71	C_deferred	—	检索残片：questions like…（举例引出），缺中心语；首见 children.md:49；凭据类型：键形核（截断形判定）	reject_trunc
+category-mistakes	widely recognized	phrase	71	C_deferred	—	检索残片：副词＋分词（widely recognized as…），评述语；首见 category-mistakes.md:295；凭据类型：键形核	reject_fragment
+carnap	broadest sense	phrase	70	C_deferred	—	截断形：in the broadest sense（限定语），非概念名；首见 carnap.md:109；凭据类型：键形核	reject_fragment
+climate-science	empirical support	phrase	70	C_deferred	经验支持	泛称（empirical support for…），科学哲学通用评述语，概念负载由在册 empirical＝经验的 与 evidence＝证据 分担；首见 climate-science.md:119；凭据类型：在册比对核	deferred
+chinese-epistemology	particular situation	phrase	70	C_deferred	—	泛称（in a particular situation），情境描述语；首见 chinese-epistemology.md:227；凭据类型：键形核	deferred
+causation-regularity	set containing	phrase	70	C_deferred	—	截断形：a set containing…，属集合描述残片；首见 causation-regularity.md:235；凭据类型：键形核（截断形判定）	reject_trunc
+causation-regularity	without using	phrase	70	C_deferred	—	检索残片：介词＋动名词（without using…），非术语；首见 causation-regularity.md:473；凭据类型：键形核	reject_fragment
+carnap	better	quoted	69	C_deferred	—	非术语：引号内比较级（“better”），属行文评断；首见 carnap.md:19；凭据类型：键形核	reject_fragment
+conservation-biology	evolutionary processes	phrase	69	C_deferred	—	泛称组合（evolutionary processes 泛指演化过程），无中心词限定，非术语；首见 conservation-biology.md:37；凭据类型：键形核（termhood 判定）	deferred
+causation-mani	intuitive appeal	phrase	69	C_deferred	—	句段残留（have intuitive appeal），谓语结构，非术语；首见 causation-mani.md:7；凭据类型：键形核（termhood 判定）	reject_fragment
+camus	philosophical question	phrase	69	C_deferred	—	泛称（可指任一哲学问题），无专名性；首见 camus.md:7（另 :15、:51）；凭据类型：键形核（termhood 判定）	deferred
+chinese-logic-language	valid inference	phrase	69	B_check	有效推理	概念可立且译形经核证：《逻辑学（第二版）》（高等教育出版社，2018，ISBN 978-7-04-050089-9）第四章第四节列“有效公式与有效推理”；陈波《逻辑哲学研究》以“有效的推理／无效的推理”论推理有效性；2026-12-29 联网检索（Exa），未标审定；首见 chinese-logic-language.md:131（另 :135、:139、:289、:361）；凭据类型：原文语境核＋联网译形核（2026-12-29）	registered
+chinese-translate-interpret	abstract ideas	phrase	68	B_check	抽象观念	概念可立且译形经核证：洛克《人类理解论》关文运译（商务印书馆，1983）作“抽象观念”；贾克防《重新解释洛克的抽象学说》（《山西大学学报（哲学社会科学版）》2015 年第 38 卷第 2 期，7–12 页）关键词作“抽象观念”；原文 Locke’s abstract ideas 正指洛克抽象学说；2026-12-29 联网检索（Exa），未标审定；首见 chinese-translate-interpret.md:53；凭据类型：原文语境核＋联网译形核（2026-12-29）	registered
+categories	distinguishes them	phrase	68	C_deferred	—	句段残留（谓语＋代词），非术语；首见 categories.md:40；凭据类型：键形核（termhood 判定）	reject_fragment
+capability-approach	issues related	phrase	68	C_deferred	—	句段残留（issues related to 截断），非术语；首见 capability-approach.md:225；凭据类型：键形核（截断形判定）	reject_fragment
+chemistry	now know	phrase	68	C_deferred	—	句段残留（谓语短语），非术语；首见 chemistry.md:66；凭据类型：键形核（termhood 判定）	reject_fragment
+coercion	various reasons	phrase	68	C_deferred	—	泛称组合（for various reasons），非术语；首见 coercion.md:291；凭据类型：键形核（termhood 判定）	reject_fragment
+capability-approach	better able	phrase	67	C_deferred	—	句段残留（比较级谓语），非术语；首见 capability-approach.md:87；凭据类型：键形核（termhood 判定）	reject_fragment
+concept-emotion-india	draws distinction	phrase	67	C_deferred	—	句段残留（谓语＋宾语），非术语；首见 ：字面命中 0，最近形 concept-emotion-india.md:95（另 :45、:111、:123）；凭据类型：键形核（字面零命中判定）	reject_fragment
+collective-responsibility	individual persons	phrase	67	C_deferred	—	泛称组合（individual persons 同义反复），非术语；首见 collective-responsibility.md:57；凭据类型：键形核（termhood 判定）	deferred
+carnap	mental images	phrase	67	C_deferred	心理意象	复数变体：库内已登记 mental imagery＝心理意象（术语库键 mental imagery；词汇表 2026-11-25 收），本键为复数形、同指一物，申请并键至 mental imagery＝心理意象、不另立；首见 carnap.md:153（另 :163、:169）；凭据类型：在册比对核	merge_request
+category-mistakes	principles governing	phrase	67	C_deferred	—	句段残留（principles governing 后接宾语，截断），非术语；首见 category-mistakes.md:215；凭据类型：键形核（截断形判定）	reject_fragment
+constructive-empiricism	Newton’s theory	phrase	66	C_deferred	牛顿的引力理论	所有格＋理论名（Newton’s theory of gravitation），非书名，不按 work_line 分流；术语层与在册 Newtonian mechanics＝牛顿力学 分工未定，不另立；首见 constructive-empiricism.md:196；凭据类型：键形核＋在册比对核	deferred
+convention	constitutive rules	phrase	66	C_deferred	构成性规则	复数变体：库内已登记 constitutive rule＝构成性规则（术语库键 constitutive rule；zh/shu-yu-biao.md:1753，与 regulative rule＝调节性规则对举），本键为复数形，申请并键、不另立；首见 convention.md:231（另 :423）；凭据类型：在册比对核	merge_request
+cassirer	famous passage	phrase	66	C_deferred	—	句段残留（famous passage 指某段引文），非术语；首见 cassirer.md:63；凭据类型：键形核（termhood 判定）	reject_fragment
+carnap	linguistic theory	phrase	66	C_deferred	—	泛称组合（linguistic theory 泛指语言学理论），非术语；首见 carnap.md:235；凭据类型：键形核（termhood 判定）	deferred
+consciousness-intentionality	non-existent objects	phrase	66	C_deferred	不存在对象	复数＋连字符变体：库内已登记 nonexistent object＝不存在对象（术语库键 nonexistent object；zh/shu-yu-biao.md:6798），本键为复数形（原文作 non-existent objects），申请并键、不另立；首见 consciousness-intentionality.md:139；凭据类型：在册比对核	merge_request
+chinese-epistemology	significant contributions	phrase	66	C_deferred	—	句段残留（made significant contributions），非术语；首见 chinese-epistemology.md:153；凭据类型：键形核（termhood 判定）	reject_fragment
+causation-regularity	within certain	phrase	66	C_deferred	—	句段残留（within certain limits 截断），非术语；首见 ：字面命中 0，最近形 causation-regularity.md:493（within a certain interval）；凭据类型：键形核（字面零命中判定）	reject_fragment
+chinese-change	empirical world	phrase	65	C_deferred	—	泛称组合（empirical world 普通义），非术语；首见 chinese-change.md:89（另 :95）；凭据类型：键形核（termhood 判定）	deferred
+categories	mental concepts	phrase	65	B_check	心理概念	概念可立且译形经核证：赵东阁《从形而上学实体到语言分析：赖尔对身心二元论的哲学重估》（《哲学进展》2026 年第 15 卷第 5 期，218–223 页）通篇作“心理概念”；刘建荣译赖尔《心的概念》（上海译文出版社，1988）；原文 mental concepts 指赖尔所析 believing／knowing 等概念；2026-12-29 联网检索（Exa），未标审定；首见 categories.md:243；凭据类型：原文语境核＋联网译形核（2026-12-29）	registered
+consciousness-17th	power	italic	65	C_deferred	—	单词泛词（power 多义且为常用词），无术语性；首见 consciousness-17th.md:57（另 :262、:264、:266、:268）；凭据类型：键形核（termhood 判定）	deferred
+clauberg	God’s creation	phrase	64	C_deferred	—	所有格结构（神学常用语，非术语）；首见 clauberg.md:160；凭据类型：键形核（termhood 判定）	deferred
+collingwood-aesthetics	correct interpretation	phrase	64	C_deferred	—	泛称组合（correct interpretation 普通义），非术语；首见 ：字面命中 0，最近形 collingwood-aesthetics.md:65（the (correct) interpretation）；凭据类型：键形核（字面零命中判定）	deferred
+chinese-epistemology	genuine knowledge	phrase	64	C_deferred	真知	在册比对：库内已登记 zhenzhi＝真知（genuine knowledge）（术语库键 zhenzhi；zh/shu-yu-biao.md:11324），原文正以“genuine knowledge”（*zhen* *zhi*）括注王阳明用语，本键即该在册键的英文形，申请并键至 zhenzhi、不另立；首见 chinese-epistemology.md:61（另 :83、:169、:225）；凭据类型：在册比对核	merge_request
+chinese-logic-language	noun phrases	phrase	64	B_check	名词短语	概念可立且译形经核证：人民教育出版社中学语文室《中学教学语法系统提要（试用）》（1984）3.1 节立“名词短语”为短语类型之一（“名词短语以名词为主体”）；原文 noun phrases 指动词所带的名词性论元；2026-12-29 联网检索（Exa），未标审定；首见 chinese-logic-language.md:243；凭据类型：原文语境核＋联网译形核（2026-12-29）	registered
+callicles-thrasymachus	third argument	phrase	64	C_deferred	—	句段残留（序数＋argument 指某段论证），非术语；首见 callicles-thrasymachus.md:56；凭据类型：键形核（termhood 判定）	reject_fragment
+creation-conservation	Similar arguments	phrase	63	C_deferred	—	句段残留（句首谓语），非术语；首见 creation-conservation.md:94（原文小写 similar arguments，大小写不敏感命中）；凭据类型：键形核（termhood 判定）	reject_fragment
+conscience	epistemic role	phrase	63	C_deferred	认知作用	概念可立（良心在知识获得与辩护中的功能），但译形未核：库内 zh 语料“认知作用／认知角色”零命中，2026-12-29 联网检索（Exa）亦未见可引定译，按 BRIEF §2.3 未核证不登记，留池待译形核定；首见 conscience.md:63（另 :69、:95）；凭据类型：键形核＋联网译形查无（2026-12-29）	deferred
+computing-history	large scale	phrase	63	C_deferred	—	泛称组合（on a large scale 固定语），非术语；首见 computing-history.md:55（另 :31、:43、:53、:69 作 large-scale）；凭据类型：键形核（termhood 判定）	reject_fragment
+causation-physics	philosophical analyses	phrase	63	C_deferred	—	泛称组合（philosophical analysis 复数普通义），非术语；首见 causation-physics.md:61；凭据类型：键形核（termhood 判定）	deferred
+contractualism	right reasons	phrase	63	C_deferred	—	句段残留（for the right reasons），非术语；首见 contractualism.md:208；凭据类型：键形核（termhood 判定）	reject_fragment
+crescas	Abraham Ibn	arabic	62	C_deferred	—	截断形：原文作 Abraham Ibn-Dahoud（:21）、Abraham Ibn Ezra（:224），键以首名截断，非完整人名、无可定译，交 I29 人名线回源定指；首见 crescas.md:21（另 :224）；凭据类型：键形核（截断形判定）	reject_trunc
+categories	draw upon	phrase	62	C_deferred	—	句段残留（动词短语 draw upon），非术语；首见 categories.md:229；凭据类型：键形核（termhood 判定）	reject_fragment
+clarke	finite minds	phrase	62	C_deferred	—	泛称组合（finite mind 神学／笛卡尔语境常用语），非术语；首见 clarke.md:87；凭据类型：键形核（termhood 判定）	deferred
+citizenship	human right	phrase	62	C_deferred	人权	单数变体：库内已登记 human rights＝人权（术语库键 human rights），原文作 a fundamental human right（:133）、the universal human right（:137），与复数键同指一物，申请并键、不另立；首见 citizenship.md:133（另 :137、:103、:153、:167、:187）；凭据类型：在册比对核	merge_request
+culture-cogsci	moral skeptics	phrase	62	C_deferred	道德怀疑论者	群体称名（evolutionarily-inspired moral skeptics and anti-realists），指持道德怀疑论者群体，非个人、不属人名线（本片 collective-responsibility 件 moral philosophers 同例判 deferred）；首见 culture-cogsci.md:175；凭据类型：键形核（termhood 判定）	deferred
+chimeras	pregnant women	phrase	62	C_deferred	—	泛称组合（pregnant women 普通义），非术语；首见 chimeras.md:11；凭据类型：键形核（termhood 判定）	deferred
+causal-models	structural equations	phrase	62	C_deferred	结构方程	复数变体：库内已登记 structural equation＝结构方程（术语库键 structural equation；zh/shu-yu-biao.md:9567 据审定名词库，2026-11-19），本键为复数形，申请并键、不另立；首见 causal-models.md:636；凭据类型：在册比对核	merge_request

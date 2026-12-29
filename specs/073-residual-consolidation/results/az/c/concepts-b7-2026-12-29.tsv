@@ -1,0 +1,186 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor	slice
+moral principles	为道德判断与行为提供基本规范的一般性命题	价值理论.规范伦理学		D1	cambridge-platonists	sq1
+proper names	直接指称特定个体而不依赖描述内容的表达式	形而上学与认识论.语言哲学	关联：definite description	D1	categories	sq1
+propositional attitudes	主体对命题所持的相信、欲求等心理状态	形而上学与认识论.心灵哲学		D1	chinese-room	sq1
+natural languages	在语言社群中自然形成并世代传承的语言系统	形而上学与认识论.语言哲学		D1	carnap	sq1
+proper parts	整体中区别于整体自身、构成该整体的部分	形而上学与认识论.形而上学	关联：mereology	D1	computational-linguistics	sq1
+fixed point	在某种变换下映射到自身而不变的元素	科学、逻辑与数学.逻辑学与逻辑哲学		D1	common-knowledge	sq1
+consequence relations	逻辑学中刻画前提集与结论之间推演有效性的结构	科学、逻辑与数学.逻辑学与逻辑哲学		D1	connectives-logic	sq1
+causal efficacy	原因产生或带来其效果的能力	形而上学与认识论.形而上学		D1	cancer	sq1
+moral virtues	使持有者倾向作出道德上正当行为的内在品质	价值理论.规范伦理学	关联：moral principles	D1	chinese-epistemology	sq1
+fine arts	以审美价值为主要目的、区别于实用技艺的艺术门类	价值理论.美学		D1	creativity	sq1
+stem cells	具有自我更新与分化为多种细胞类型能力的未特化细胞	科学、逻辑与数学.生物哲学		D1	cancer	sq1
+moral progress	道德信念与实践随时间朝向更善状态的变化	价值理论.元伦理学		D1	catharine-macaulay	sq1
+computational models	以算法或计算过程表征目标系统行为的模型	科学、逻辑与数学.认知科学哲学		D1	causal-explanation-science	sq1
+normative reasons	为行动或态度提供规范性支持的理由	价值理论.规范伦理学	关联：practical reasons	D1	capitalism	sq1
+gravitational field	描述质量在空间各点所产生的引力作用的场	科学、逻辑与数学.物理科学哲学		D1	causation-physics	sq1
+practical reasons	为行动提供动因或辩护的理由	价值理论.规范伦理学	关联：normative reasons	D1	catharine-macaulay	sq1
+logical connectives	把简单命题组合为复合命题的逻辑常项	科学、逻辑与数学.逻辑学与逻辑哲学		D1	carnap	sq1
+species concepts	界定生物物种边界与判定标准的理论构念	科学、逻辑与数学.生物哲学		D1	chemistry	sq1
+probability distributions	把概率指派给随机变量各取值或取值集合的函数	科学、逻辑与数学.逻辑学与逻辑哲学		D1	causal-models	sq1
+probability calculus	规定概率公理与运算规则的形式系统	科学、逻辑与数学.逻辑学与逻辑哲学		D1	carnap	sq1
+philosophical logic	以哲学分析为目的研究逻辑形式与模态的学科	科学、逻辑与数学.逻辑学与逻辑哲学		D1	clauberg	sq1
+pure mathematics	不以经验应用为目的、研究抽象结构与关系的数学分支	科学、逻辑与数学.数学哲学		D1	cassirer	sq1
+primary substance	亚里士多德范畴论中承载属性而不述说其他事物的个别存在	西方哲学史.古代哲学		D1	campanella	sq1
+natural kind terms	指称自然界中真实类别的语词，如“水”“虎”	形而上学与认识论.语言哲学		D1	ceteris-paribus	sq1
+circular motion	物体沿圆周轨迹运行的运动形式	科学、逻辑与数学.物理科学哲学		D1	copernicus	sq1
+individual substance	承载属性并独立自存的个别存在者	形而上学与认识论.形而上学	关联：primary substance	D1	condillac	sq1
+normative judgments	对行为或事态作出应当与否评价的判断	价值理论.元伦理学		D1	collective-intentionality	sq1
+field equations	描述场在时空中如何随物质分布而变化的方程	科学、逻辑与数学.物理科学哲学		D1	causation-mani	sq1
+sensory experiences	经由感官获得的知觉性经验内容	形而上学与认识论.认识论		D1	closure-epistemic	sq1
+kinetic theory	以分子运动解释物质热力学性质的理论	科学、逻辑与数学.物理科学哲学		D1	chemistry	sq1
+relative frequencies	事件在重复试验序列中出现的次数比例	科学、逻辑与数学.逻辑学与逻辑哲学		D1	chance-randomness	sq1
+Bell’s Theorem	证明定域隐变量理论与量子力学预言不可同时成立的定理	科学、逻辑与数学.物理科学哲学		D1	chance-randomness	sq1
+ontological questions	关于何物存在及其存在方式的问题	形而上学与认识论.形而上学		D1	carnap	sq1
+aesthetic qualities	使对象成为审美对象的性质，如美与崇高	价值理论.美学		D1	condillac	sq1
+measurement outcomes	量子测量中仪器所记录的确定结果	科学、逻辑与数学.物理科学哲学		D1	causal-models	sq1
+decision problems	判定某对象是否属于给定集合的可计算性问题	科学、逻辑与数学.逻辑学与逻辑哲学		D1	church	sq1
+cultural appropriation	一个文化群体采纳另一文化群体文化要素的现象	价值理论.政治与社会哲学		D1	culture	sq1
+historical knowledge	关于过去事件与过程的认知及其辩护	形而上学与认识论.认识论		D1	collingwood	sq1
+material substance	由物质构成、具有广延的实体	形而上学与认识论.形而上学	关联：individual substance	D1	clauberg	sq1
+evaluative judgments	表达价值评价而非单纯描述的判断	价值理论.元伦理学	关联：normative judgments	D1	contextualism-epistemology	sq1
+logical properties	命题或推理形式所具有的必然性等逻辑特征	科学、逻辑与数学.逻辑学与逻辑哲学		D1	connectives-logic	sq1
+emotional state	主体的情绪性心理状态，如恐惧与愤怒	形而上学与认识论.心灵哲学		D1	cognition-animal	sq1
+macroscopic objects	在人类感知尺度上可观测的物体	科学、逻辑与数学.物理科学哲学		D1	constructive-empiricism	sq1
+phenomenal world	作为经验显现之总体的现象界	西方哲学史.近代哲学		D1	cassirer	sq1
+relational property	仅当某对象与其他对象处于特定关系时才具有的性质	形而上学与认识论.形而上学		D1	cognitive-disability	sq1
+epistemic virtues	使认知者倾向于获得真知的品质，如开放与审慎	形而上学与认识论.认识论		D1	cognition-animal	sq1
+physical objects	占据时空位置、可由物理科学描述的实在物	形而上学与认识论.形而上学		D1	carnap	sq2
+Intrinsic properties	不依赖对象与他物关系即具有的性质	形而上学与认识论.形而上学		D1	cancer	sq2
+initial conditions	动力系统中演化开始时所处的状态取值	科学、逻辑与数学.物理科学哲学		D1	causal-explanation-science	sq2
+logical truths	仅凭逻辑形式而为真的命题	科学、逻辑与数学.逻辑学与逻辑哲学		D1	ceteris-paribus	sq2
+Kripke models	用以刻画可能世界间可及关系与命题真值的语义结构	科学、逻辑与数学.逻辑学与逻辑哲学		D1	computational-complexity	sq2
+semantic value	语言表达式对句子真值真值条件所作贡献的语义对象	形而上学与认识论.语言哲学		D1	conditionals	sq2
+normative facts	关于应当与理由的、可作为规范性判断依据的事实	价值理论.元伦理学		D1	coercion	sq2
+counterpart theory	以跨世界对应体而非同一对象来解释模态的形而上学理论	形而上学与认识论.形而上学		D1	change	sq2
+political rights	个人在政治共同体中参与与受保障的权利	价值理论.政治与社会哲学		D1	citizenship	sq2
+ordered pairs	由两个元素按次序构成、次序不同即为不同对象的集合论构型	科学、逻辑与数学.数学哲学		D1	causal-models	sq2
+formal languages	由明确句法与语义规则定义的人工语言系统	科学、逻辑与数学.逻辑学与逻辑哲学		D1	carnap	sq2
+intentional objects	心理活动所指向、未必现实存在的对象	形而上学与认识论.心灵哲学		D1	chisholm	sq2
+Leibniz’s law	不可分辨者同一原理：若两对象一切性质相同则为同一对象	科学、逻辑与数学.逻辑学与逻辑哲学		D1	chisholm	sq2
+morphisms	范畴论中保持结构、连接对象的结构保持映射	科学、逻辑与数学.数学哲学		D1	category-theory	sq2
+basic rights	作为其他权利前提、不可让渡的核心权利	价值理论.政治与社会哲学		D1	capitalism	sq2
+received view	某一时期科学共同体普遍接受的理论框架	科学、逻辑与数学.一般科学哲学		D1	church	sq2
+brute luck	非由当事人选择而降临的运气结果	价值理论.政治与社会哲学		D1	contract-law	sq2
+mathematical knowledge	关于数学对象与定理的、具必然性的知识	科学、逻辑与数学.数学哲学		D1	certainty	sq2
+sentence meaning	句子依其构成成分与规则而具有的字面意义	形而上学与认识论.语言哲学		D1	compositionality	sq2
+metaphysical commitments	一个理论在存在论上所必须承认的实体或范畴	科学、逻辑与数学.一般科学哲学		D1	capability-approach	sq2
+cognitive state	主体的信念、欲望等具有表征内容的心理状态	形而上学与认识论.心灵哲学		D1	change	sq2
+dependence relations	一事物的存在或性质以另一事物为条件的本体论关系	形而上学与认识论.形而上学		D1	categories	sq2
+divine grace	神无偿赐予受造者的救恩助力	形而上学与认识论.宗教哲学		D1	campanella	sq2
+compositional semantics	主张复合表达式意义由其成分意义与组合规则决定的语义理论	形而上学与认识论.语言哲学		D1	compositionality	sq2
+relevant logic	要求前提与结论之间有内容相干性的非经典逻辑	科学、逻辑与数学.逻辑学与逻辑哲学		D1	connectives-logic	sq2
+universal concepts	可为多个个别事物共同分有的普遍性概念	形而上学与认识论.形而上学		D1	croce	sq2
+round square	既圆又方、在逻辑上不可能存在的对象	形而上学与认识论.形而上学		D1	categories	sq3
+contingent beings	存在但本性上可以不存在的受造存在者	西方哲学史.中世纪哲学		D1	cosmological-argument	sq3
+human person	具有自我意识与道德地位的人类个体	价值理论.规范伦理学		D1	chinese-mind	sq3
+four elements	古希腊自然哲学中构成万物的土、水、气、火四种基本物	西方哲学史.古代哲学		D1	campanella	sq3
+per accidens	依偶性而成立而非依本质成立的存在方式	西方哲学史.中世纪哲学		D1	cosmological-argument	sq3
+causal power	对象据其本性而可产生特定效果的实在能力	形而上学与认识论.形而上学		D1	causal-models	sq3
+bodily sensations	起源于身体部位的感觉内容，如痛感与触感	形而上学与认识论.心灵哲学		D1	consciousness-representational	sq3
+computable functions	存在有效算法在有限步内求得其值的函数	科学、逻辑与数学.逻辑学与逻辑哲学		D1	chance-randomness	sq3
+speaker meaning	说话者在特定语境中借话语所意图传达的意义	形而上学与认识论.语言哲学		D1	chinese-translate-interpret	sq3
+ontological category	划分存在者类型的最一般范畴	形而上学与认识论.形而上学		D1	computer-science	sq3
+evil demon	笛卡尔怀疑论证中可能系统欺骗感官的欺骗者	西方哲学史.近代哲学	关联：certainty	D1	certainty	sq3
+moral propositions	表达道德判断、可真可假的命题	价值理论.元伦理学		D1	constructivism-metaethics	sq3
+deductive reasoning	由前提必然推出结论的推理	科学、逻辑与数学.逻辑学与逻辑哲学		D1	chinese-logic-language	sq3
+mental disorders	影响认知、情绪或行为的、按诊断标准界定的病理状态	科学、逻辑与数学.认知科学哲学		D1	cognitive-science	sq3
+ZFC	由策梅洛—弗兰克尔公理与选择公理构成的集合论公理系统	科学、逻辑与数学.数学哲学		D1	continuum-hypothesis	sq3
+functional roles	一个状态在系统整体因果组织中所居的位置	形而上学与认识论.心灵哲学		D1	cellular-automata	sq3
+social goods	可在社会分配中分配、用以实现人的能力的资源	价值理论.政治与社会哲学		D1	capability-approach	sq3
+bridge principles	连接物理层面与意识层面的心理物理规律	形而上学与认识论.心灵哲学		D1	consciousness	sq3
+fundamental properties	不由更深层性质构成、构成万物之基的物理性质	科学、逻辑与数学.物理科学哲学		D1	causation-physics	sq3
+normative power	改变他人规范性地位或义务关系的能力	价值理论.法哲学		D1	coercion	sq3
+minimal state	仅承担保护与契约执行职能、不涉再分配的国家	价值理论.政治与社会哲学		D1	capitalism	sq3
+Lyapunov exponents	衡量动力系统中邻近轨道分离速率的指数	科学、逻辑与数学.物理科学哲学		D1	chaos	sq3
+divine power	神按其意志施行作为的能力	西方哲学史.中世纪哲学		D1	causation-medieval	sq3
+Zermelo-Fraenkel set theory	以分层公理避免悖论、构成现代集合论基础的公理系统	科学、逻辑与数学.数学哲学	关联：ZFC	D1	continuum-hypothesis	sq3
+divine omnipotence	神能施行一切逻辑上可能之事的能力	形而上学与认识论.宗教哲学	关联：divine power	D1	cardano	sq3
+mixed strategy	博弈者以概率分布随机选取多个纯策略的策略	科学、逻辑与数学.逻辑学与逻辑哲学		D1	collective-intentionality	sq3
+basic income	无条件定期发放给全体成员以满足基本生活的收入	价值理论.政治与社会哲学		D1	capitalism	sq3
+central fire	毕达哥拉斯派宇宙论中位于中心、地球绕其运转的火	西方哲学史.古代哲学		D1	copernicus	sq3
+omnipotent agent	作为一切可能事态之最终决定根据、按意志施行作为的行动者	形而上学与认识论.宗教哲学		D1	cosmology-theology	sq3
+logical notions	逻辑常项所指称的概念，如否定、合取与全称量化	科学、逻辑与数学.逻辑学与逻辑哲学		D1	category-theory	sq3
+rational capacities	主体据以识别与回应理由的能力	形而上学与认识论.行动哲学		D1	compatibilism	sq3
+greatest happiness	功利主义原理中作为道德标准的幸福总量最大化	价值理论.规范伦理学		D1	consequentialism	sq3
+spacetime structure	时空的几何与拓扑结构及其与物质的关联	科学、逻辑与数学.物理科学哲学		D1	cosmology	sq3
+morally permissible	不为任何道德理由所禁止的行为属性	价值理论.规范伦理学		D1	camus	sq4
+water	由 H₂O 分子构成、在标准条件下为液体的自然种类物	科学、逻辑与数学.物理科学哲学		D1	chemistry	sq4
+empirical knowledge	由经验观察与实验所支撑的知识	形而上学与认识论.认识论		D1	carnap	sq4
+religious faith	不依赖充分证据而对神圣者所持的信受态度	形而上学与认识论.宗教哲学		D1	concept-religion	sq4
+multiple realization	同一心理状态可由多种不同物理基础实现的性质	形而上学与认识论.心灵哲学		D1	consciousness	sq4
+basic laws	作为理论体系公理基础、不待他律推出的定律	科学、逻辑与数学.一般科学哲学		D1	carnap	sq4
+dynamical systems	由状态空间与演化规则刻画、状态随时间变化的系统	科学、逻辑与数学.物理科学哲学		D1	causal-explanation-science	sq4
+ten categories	亚里士多德所分实体、性质、关系等十类存在范畴	西方哲学史.古代哲学		D1	categories	sq4
+metaphysical possibility	在形而上学上不自相矛盾而可能成立的事态	形而上学与认识论.形而上学		D1	consciousness-representational	sq4
+modal properties	对象所具有的必然性或可能性特征	形而上学与认识论.形而上学		D1	causation-physics	sq4
+golden mountain	作为不存在对象范例、由金与山复合而成的虚构物	形而上学与认识论.语言哲学		D1	consciousness-intentionality	sq4
+created beings	由神从无中创造而获得存在的存在者	西方哲学史.中世纪哲学		D1	campanella	sq4
+ousia	希腊语中指实体或本质，亚里士多德第一哲学的核心范畴	西方哲学史.古代哲学		D1	christiantheology-philosophy	sq4
+phenomenal concepts	主体用以把握自身经验现象特征的概念	形而上学与认识论.心灵哲学		D1	consciousness-intentionality	sq4
+inclusive care	墨家主张无差别地爱一切人的伦理原则	哲学传统.中国哲学		D1	chinese-metaphysics	sq4
+Morning Star	作为同一对象不同指称范例、与暮星同指金星的名称	形而上学与认识论.语言哲学		D1	consciousness-intentionality	sq4
+type token	区分普遍性的类与其个别实例这一形而上学区分的术语	形而上学与认识论.形而上学		D1	concepts	sq4
+Newtonian physics	以绝对时空与万有引力为基石的经典物理学体系	科学、逻辑与数学.物理科学哲学		D1	cassirer	sq4
+conversational implicatures	说话者借违反会话准则而隐含传达的意义	形而上学与认识论.语言哲学		D1	compositionality	sq4
+belief states	主体对命题持相信态度时所处的心理状态	形而上学与认识论.心灵哲学		D1	clinical-research	sq4
+divine action	神在世间施行作为的方式与因果地位	形而上学与认识论.宗教哲学		D1	cosmological-argument	sq4
+dispositional properties	对象在特定条件下倾向于显现某效果的属性	形而上学与认识论.形而上学		D1	ceteris-paribus	sq4
+modal status	一个命题或事态在模态上所处的地位	形而上学与认识论.形而上学		D1	clarke	sq4
+infinite sets	元素个数不能与任何自然数一一对应、因而不能按序枚举的集合	科学、逻辑与数学.逻辑学与逻辑哲学	上位：Set Theory；关联：cardinality	D1	computational-complexity	sq5
+celestial bodies	位于地球大气层之外、按力学规律运行的自然物体，如恒星与行星	科学、逻辑与数学.物理科学哲学	上位：natural philosophy；关联：celestial spheres；关联：celestial mechanics	D1	campanella	sq5
+sexual difference	两性在身体形态与社会角色上的差别，女性主义理论用以批判性别中立假定的核心范畴	价值理论.性别、种族与性哲学	关联：feminist philosophy；关联：gender identity	D2	catharine-macaulay	sq5
+moral discourse	围绕道德评价与规范主张展开的言语实践，商谈伦理与元伦理学的分析单位	价值理论.元伦理学	关联：discourse ethics；关联：moral judgment	D1	chinese-logic-language	sq5
+singular proposition	以某一特定个体为构成成分、关于该对象而非整类对象的命题	形而上学与认识论.语言哲学	上位：proposition；关联：singular term	D1	consciousness-representational	sq5
+modal knowledge	关于何者可能、何者必然的认知，区别于对现实情形的经验观察	形而上学与认识论.认识论	关联：modal logic；关联：modal realism	D2	counterfactuals	sq5
+normative concepts	表达应当、理由与评价的范畴，与描述性范畴相对而自成一体	价值理论.元伦理学	上位：concept；关联：normativity；关联：normative reason	D2	concept-evil	sq5
+mere means	仅被当作实现他人目的的工具、未同时被尊重为目的本身的对待方式	价值理论.规范伦理学	关联：categorical imperative；关联：normative ethics	D2	clinical-research	sq5
+individual substances	在数目上单一、可承载属性而不述谓他物的存在者	形而上学与认识论.形而上学	上位：primary substances；关联：category	D2	categories	sq5
+valid inference	前提真时结论必真的推理形式，其有效性由形式而非内容决定	科学、逻辑与数学.逻辑学与逻辑哲学	上位：validity；关联：logical form	D2	chinese-logic-language	sq5
+abstract ideas	洛克用以说明普遍概念来源的心灵操作产物：个别观念经分离特殊成分后留下的普遍代表	西方哲学史.近代哲学	关联：idea	D2	chinese-translate-interpret	sq5
+mental concepts	用以归属信念、知道、意愿等状态与能力的语汇，其逻辑地位属行为倾向而非内在实体	形而上学与认识论.心灵哲学	上位：concept；关联：mind	D2	categories	sq5
+noun phrases	以名词为中心语、带限定或修饰成分、在句中充当论元的句法单位	形而上学与认识论.语言哲学	上位：phrase structure；关联：common noun	D2	chinese-logic-language	sq5
+simpliciter	不附加任何限定条件、无条件地成立的方式	西方哲学史.中世纪哲学		D1	cardano	sq6
+public good	社会成员共同享有、通常由政府提供的公共福祉	价值理论.政治与社会哲学		D1	chinese-social-political	sq6
+cognitive process	由感知、记忆、推理等构成的信息加工过程	科学、逻辑与数学.认知科学哲学		D1	chinese-epistemology	sq6
+cognitive states	主体所处于的具有表征内容的心理状态	形而上学与认识论.心灵哲学		D1	comparative-cognition	sq6
+subject term	直言命题中所述说的对象所在的词项	科学、逻辑与数学.逻辑学与逻辑哲学		D1	category-mistakes	sq6
+welfare state	以保障公民基本福利为职责、介入再分配的国家形态	价值理论.政治与社会哲学		D1	capitalism	sq6
+white horse	公孙龙用以论证“马”之名不能兼指特定形色之马的那个范畴	哲学传统.中国哲学		D1	chinese-epistemology	sq6
+coordinate system	用以标定空间中位置与方向的参照框架	科学、逻辑与数学.物理科学哲学		D1	chinese-translate-interpret	sq6
+unmoved mover	自身不动而使万物运动的终极原因，亚里士多德的第一推动者	西方哲学史.古代哲学		D1	cosmological-argument	sq6
+equivalence classes	在等价关系下彼此等价的所有元素构成的集合	科学、逻辑与数学.数学哲学		D1	carnap	sq6
+legal norms	由国家强制力保障、规定权利义务的规范	价值理论.法哲学		D1	capitalism	sq6
+simple substances	不能再分解为更基本成分、仅由一种元素构成的物质	科学、逻辑与数学.物理科学哲学		D1	chemistry	sq6
+epistemic access	认知者得以接近、获取并检验某信息的通道与条件	形而上学与认识论.认识论		D1	causation-physics	sq6
+perceptual knowledge	以知觉经验为基础而获得并得到辩护的知识	形而上学与认识论.认识论		D1	common-knowledge	sq6
+reductio ad absurdum	由假定命题推出矛盾以证明其假的论证形式	科学、逻辑与数学.逻辑学与逻辑哲学		D1	chinese-logic-language	sq6
+fair equality	在机会分配上要求实质平等而非仅形式开放的原则	价值理论.政治与社会哲学		D1	capitalism	sq6
+modal notions	必然、可能等刻画事态模态地位的概念族	科学、逻辑与数学.逻辑学与逻辑哲学		D1	causation-regularity	sq6
+prime number	只能被 1 与其自身整除的自然数	科学、逻辑与数学.数学哲学		D1	cellular-automata	sq6
+distinct perception	笛卡尔认识论中清晰可辨、不可与他物相混的知觉	西方哲学史.近代哲学		D1	certainty	sq6
+qualitative properties	以感受质或其他非量化的方式呈现的性质	科学、逻辑与数学.一般科学哲学		D1	ceteris-paribus	sq6
+descriptive psychology	胡塞尔所倡的以描述本质结构而非因果解释为方法的心理学	西方哲学史.现代哲学		D1	consciousness-intentionality	sq6
+theoretical entities	理论为解释观察现象而设定了的不可直接观察的实体	科学、逻辑与数学.一般科学哲学		D1	cosmology-30s	sq6
+electromagnetic field	由电场与磁场统一描述、在空间传播的物理场	科学、逻辑与数学.物理科学哲学		D1	causation-backwards	sq6
+finite sets	元素个数为某个自然数的集合	科学、逻辑与数学.数学哲学		D1	church-turing	sq6
+communicative intentions	说话者借话语使听者识别其意图的意图	形而上学与认识论.语言哲学		D1	chinese-logic-language	sq6
+phenomenal states	具有特有主观感受性质的心理状态	形而上学与认识论.心灵哲学		D1	chisholm	sq6
+efficient causation	由原因作用于质料而带来变化的那种因果性	西方哲学史.中世纪哲学		D1	clauberg	sq6
+universal instantiation	由全称命题推出其任一实例的推理规则	科学、逻辑与数学.逻辑学与逻辑哲学		D1	church	sq6
+situation semantics	以情境与信息关系为基本语义单位的语义理论	形而上学与认识论.语言哲学		D1	computational-linguistics	sq6
+black hole	引力极强、连光也无法逃逸的时空区域	科学、逻辑与数学.物理科学哲学		D1	causation-physics	sq7
+essential properties	对象若失去即不再是其自身的那些性质	形而上学与认识论.形而上学		D1	cancer	sq7
+morally relevant	在道德评价中应予考虑、能改变道德判断的特征	价值理论.规范伦理学		D1	capability-approach	sq7
+rational agent	能依据理由进行推理并据此行动的能动者	形而上学与认识论.行动哲学		D1	causation-probabilistic	sq7
+thick concepts	同时含描述内容与评价意涵的概念，如“残忍”	价值理论.元伦理学		D1	critical-theory	sq7
+final causes	事物为之而存在或生成的目的性因由	西方哲学史.中世纪哲学		D1	causation-medieval	sq7
+divine command	神所颁布、构成道德义务之根据的命令	形而上学与认识论.宗教哲学		D1	clarke	sq7
+mental event	在时间中发生、具有心理内容的事件	形而上学与认识论.心灵哲学		D1	consciousness-higher	sq7
+lower bound	集合中不大于其余所有元素的那个元素	科学、逻辑与数学.数学哲学		D1	church-turing	sq7
+null hypothesis	统计检验中假定不存在效应的待检验命题	科学、逻辑与数学.一般科学哲学		D1	cognition-animal	sq7
+entailment relation	前提真时结论必真这一逻辑关系	科学、逻辑与数学.逻辑学与逻辑哲学		D1	certainty	sq7
+primitive recursive functions	由初始函数经复合与原始递归生成的函数类	科学、逻辑与数学.逻辑学与逻辑哲学		D1	church-turing	sq7
+complex numbers	由实部与虚部构成、含虚数单位的数	科学、逻辑与数学.数学哲学		D1	computational-linguistics	sq7
+linguistic community	共享同一语言及其使用规范的人群	形而上学与认识论.语言哲学		D1	compositionality	sq7
+syntactic structure	表达式各成分按语法规则组成层级结构的组织方式	形而上学与认识论.语言哲学		D1	category-mistakes	sq7

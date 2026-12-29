@@ -1,0 +1,16 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+black hole	引力极强、连光也无法逃逸的时空区域	科学、逻辑与数学.物理科学哲学		D1	causation-physics
+essential properties	对象若失去即不再是其自身的那些性质	形而上学与认识论.形而上学		D1	cancer
+morally relevant	在道德评价中应予考虑、能改变道德判断的特征	价值理论.规范伦理学		D1	capability-approach
+rational agent	能依据理由进行推理并据此行动的能动者	形而上学与认识论.行动哲学		D1	causation-probabilistic
+thick concepts	同时含描述内容与评价意涵的概念，如“残忍”	价值理论.元伦理学		D1	critical-theory
+final causes	事物为之而存在或生成的目的性因由	西方哲学史.中世纪哲学		D1	causation-medieval
+divine command	神所颁布、构成道德义务之根据的命令	形而上学与认识论.宗教哲学		D1	clarke
+mental event	在时间中发生、具有心理内容的事件	形而上学与认识论.心灵哲学		D1	consciousness-higher
+lower bound	集合中不大于其余所有元素的那个元素	科学、逻辑与数学.数学哲学		D1	church-turing
+null hypothesis	统计检验中假定不存在效应的待检验命题	科学、逻辑与数学.一般科学哲学		D1	cognition-animal
+entailment relation	前提真时结论必真这一逻辑关系	科学、逻辑与数学.逻辑学与逻辑哲学		D1	certainty
+primitive recursive functions	由初始函数经复合与原始递归生成的函数类	科学、逻辑与数学.逻辑学与逻辑哲学		D1	church-turing
+complex numbers	由实部与虚部构成、含虚数单位的数	科学、逻辑与数学.数学哲学		D1	computational-linguistics
+linguistic community	共享同一语言及其使用规范的人群	形而上学与认识论.语言哲学		D1	compositionality
+syntactic structure	表达式各成分按语法规则组成层级结构的组织方式	形而上学与认识论.语言哲学		D1	category-mistakes

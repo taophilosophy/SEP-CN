@@ -1,0 +1,78 @@
+slug	queue	adjudicated	new_registered	deferred	missing_concept	status	evidence
+causation-backwards	4	4	0	0	0	完成	出口层：reject_fragment 4
+callicles-thrasymachus	3	3	0	0	0	完成	出口层：reject_fragment 2／merge_request 1
+campanella	5	5	0	0	0	完成	出口层：reject_fragment 3／person_line 1／work_line 1
+causation-law	2	2	0	0	0	完成	出口层：reject_fragment 2
+causal-models	2	2	0	0	0	完成	出口层：reject_trunc 1／reject_fragment 1
+causation-physics	5	5	1	0	0	完成	出口层：registered 1／merge_request 1／reject_trunc 1／reject_fragment 2
+cancer	11	11	1	0	0	完成	出口层：reject_fragment 10／registered 1
+causation-metaphysics	2	2	0	0	0	完成	出口层：reject_fragment 2
+capability-approach	9	9	1	0	0	完成	出口层：registered 1／reject_fragment 8
+change	2	2	0	0	0	完成	出口层：work_line 1／reject_fragment 1
+cambridge-platonists	7	7	0	0	0	完成	出口层：reject_fragment 7
+causation-probabilistic	6	6	1	0	0	完成	出口层：reject_fragment 5／registered 1
+cloning	1	1	0	0	0	完成	出口层：reject_fragment 1
+causation-medieval	4	4	1	0	0	完成	出口层：reject_fragment 3／registered 1
+citizenship	2	2	0	0	0	完成	出口层：reject_fragment 2
+cell-biology	3	3	0	0	0	完成	出口层：reject_fragment 3
+camus	6	6	0	0	0	完成	出口层：reject_fragment 5／person_line 1
+coercion	3	3	0	0	0	完成	出口层：reject_fragment 3
+children	1	1	0	0	0	完成	出口层：reject_fragment 1
+critical-theory	1	1	1	0	0	完成	出口层：registered 1
+categories	6	6	0	0	0	完成	出口层：reject_fragment 6
+chinese-logic-language	1	1	0	0	0	完成	出口层：reject_fragment 1
+certainty	2	2	1	0	0	完成	出口层：reject_fragment 1／registered 1
+computational-linguistics	4	4	1	0	0	完成	出口层：reject_fragment 3／registered 1
+christiantheology-philosophy	1	1	0	0	0	完成	出口层：reject_fragment 1
+cardano	6	6	0	0	0	完成	出口层：reject_fragment 6
+chinese-room	6	6	0	0	0	完成	出口层：reject_fragment 5／reject_trunc 1
+clarke	2	2	1	0	0	完成	出口层：reject_fragment 1／registered 1
+causation-mani	3	3	0	0	0	完成	出口层：reject_fragment 3
+capitalism	6	6	0	0	0	完成	出口层：reject_fragment 6
+causal-explanation-science	6	6	0	0	0	完成	出口层：reject_fragment 6
+ceteris-paribus	3	3	0	0	0	完成	出口层：reject_fragment 3
+carnap	2	2	0	0	0	完成	出口层：reject_fragment 2
+constructivism-metaethics	1	1	0	0	0	完成	出口层：reject_fragment 1
+chinese-epistemology	4	4	0	0	0	完成	出口层：reject_fragment 4
+chisholm	5	5	0	0	0	完成	出口层：reject_fragment 5
+colonialism	1	1	0	0	0	完成	出口层：reject_fragment 1
+cosmopolitanism	1	1	0	0	0	完成	出口层：reject_fragment 1
+consciousness-higher	1	1	1	0	0	完成	出口层：registered 1
+concept-emotion-india	1	1	0	0	0	完成	出口层：reject_fragment 1
+color	2	2	0	0	0	完成	出口层：reject_fragment 2
+chimeras	1	1	0	0	0	完成	出口层：reject_fragment 1
+church	2	2	0	0	0	完成	出口层：reject_fragment 1／reject_trunc 1
+comparphil-chiwes	3	3	0	0	0	完成	出口层：reject_fragment 3
+common-ground-pragmatics	1	1	0	0	0	完成	出口层：reject_fragment 1
+causation-counterfactual	3	3	0	0	0	完成	出口层：reject_fragment 3
+consequentialism	1	1	0	0	0	完成	出口层：reject_fragment 1
+condillac	1	1	0	0	0	完成	出口层：reject_fragment 1
+chance-randomness	2	2	0	0	0	完成	出口层：reject_fragment 2
+civil-disobedience	2	2	0	0	0	完成	出口层：person_line 1／reject_fragment 1
+computational-mind	2	2	0	0	0	完成	出口层：reject_fragment 2
+collins	1	1	0	0	0	完成	出口层：work_line 1
+church-turing	3	3	2	0	0	完成	出口层：registered 2／reject_fragment 1
+collective-intentionality	1	1	0	0	0	完成	出口层：reject_fragment 1
+climate-science	1	1	0	0	0	完成	出口层：reject_fragment 1
+carneades	2	2	0	0	0	完成	出口层：reject_fragment 2
+chinese-change	1	1	0	0	0	完成	出口层：person_line 1
+chemistry	1	1	0	0	0	完成	出口层：reject_fragment 1
+creationism	1	1	0	0	0	完成	出口层：reject_fragment 1
+category-mistakes	4	4	1	0	0	完成	出口层：reject_fragment 3／registered 1
+chinese-mind	3	3	0	0	0	完成	出口层：reject_fragment 3
+closure-epistemic	3	3	0	0	0	完成	出口层：reject_fragment 3
+computing-responsibility	1	1	0	0	0	完成	出口层：reject_fragment 1
+clauberg	1	1	0	0	0	完成	出口层：person_line 1
+cognition-animal	1	1	1	0	0	完成	出口层：registered 1
+chinese-phil-medicine	1	1	0	0	0	完成	出口层：reject_fragment 1
+computer-science	1	1	0	0	0	完成	出口层：reject_fragment 1
+collingwood	3	3	0	0	0	完成	出口层：reject_fragment 2／person_line 1
+common-knowledge	1	1	0	0	0	完成	出口层：reject_trunc 1
+cassirer	1	1	0	0	0	完成	出口层：reject_fragment 1
+civic-education	2	2	0	0	0	完成	出口层：reject_fragment 2
+compositionality	1	1	1	0	0	完成	出口层：registered 1
+consequentializing	1	1	0	0	0	完成	出口层：reject_fragment 1
+cognitive-disability	1	1	0	0	0	完成	出口层：reject_fragment 1
+concepts	1	1	0	0	0	完成	出口层：reject_fragment 1
+cicero	1	1	0	0	0	完成	出口层：reject_fragment 1
+causation-regularity	1	1	0	0	0	完成	出口层：reject_fragment 1

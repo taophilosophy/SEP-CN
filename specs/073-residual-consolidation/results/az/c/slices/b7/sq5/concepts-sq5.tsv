@@ -1,0 +1,14 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+infinite sets	元素个数不能与任何自然数一一对应、因而不能按序枚举的集合	科学、逻辑与数学.逻辑学与逻辑哲学	上位：Set Theory；关联：cardinality	D1	computational-complexity
+celestial bodies	位于地球大气层之外、按力学规律运行的自然物体，如恒星与行星	科学、逻辑与数学.物理科学哲学	上位：natural philosophy；关联：celestial spheres；关联：celestial mechanics	D1	campanella
+sexual difference	两性在身体形态与社会角色上的差别，女性主义理论用以批判性别中立假定的核心范畴	价值理论.性别、种族与性哲学	关联：feminist philosophy；关联：gender identity	D2	catharine-macaulay
+moral discourse	围绕道德评价与规范主张展开的言语实践，商谈伦理与元伦理学的分析单位	价值理论.元伦理学	关联：discourse ethics；关联：moral judgment	D1	chinese-logic-language
+singular proposition	以某一特定个体为构成成分、关于该对象而非整类对象的命题	形而上学与认识论.语言哲学	上位：proposition；关联：singular term	D1	consciousness-representational
+modal knowledge	关于何者可能、何者必然的认知，区别于对现实情形的经验观察	形而上学与认识论.认识论	关联：modal logic；关联：modal realism	D2	counterfactuals
+normative concepts	表达应当、理由与评价的范畴，与描述性范畴相对而自成一体	价值理论.元伦理学	上位：concept；关联：normativity；关联：normative reason	D2	concept-evil
+mere means	仅被当作实现他人目的的工具、未同时被尊重为目的本身的对待方式	价值理论.规范伦理学	关联：categorical imperative；关联：normative ethics	D2	clinical-research
+individual substances	在数目上单一、可承载属性而不述谓他物的存在者	形而上学与认识论.形而上学	上位：primary substances；关联：category	D2	categories
+valid inference	前提真时结论必真的推理形式，其有效性由形式而非内容决定	科学、逻辑与数学.逻辑学与逻辑哲学	上位：validity；关联：logical form	D2	chinese-logic-language
+abstract ideas	洛克用以说明普遍概念来源的心灵操作产物：个别观念经分离特殊成分后留下的普遍代表	西方哲学史.近代哲学	关联：idea	D2	chinese-translate-interpret
+mental concepts	用以归属信念、知道、意愿等状态与能力的语汇，其逻辑地位属行为倾向而非内在实体	形而上学与认识论.心灵哲学	上位：concept；关联：mind	D2	categories
+noun phrases	以名词为中心语、带限定或修饰成分、在句中充当论元的句法单位	形而上学与认识论.语言哲学	上位：phrase structure；关联：common noun	D2	chinese-logic-language

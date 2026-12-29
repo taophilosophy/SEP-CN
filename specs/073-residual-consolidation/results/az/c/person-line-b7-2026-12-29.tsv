@@ -1,0 +1,35 @@
+slug	key	type	freq	basis	slice
+capability-approach,political philosophers,phrase,145,人物群称，非术语；首见 capability-approach,sq1
+cell-biology,social scientists,phrase,127,人物群称，非术语；首见 cell-biology,sq1
+consequence-medieval,Aristotle himself,phrase,109,人名＋反身代词，非术语；首见 consequence-medieval,sq1
+categories,logical positivists,phrase,104,人物群称（学派成员），归 person_line；首见 categories,sq1
+campanella,modern philosophers,phrase,96,人物群称，非术语；首见 campanella,sq1
+cassirer,American philosophers,phrase,83,人物群称，非术语；首见 cassirer,sq1
+childhood,young children,phrase,122,人物群称，非术语；首见 childhood；凭据类型：键形核,sq2
+chinese-logic-language,van Benthem,phrase,334,人名：原文为合著者引证（Liu, Seligman, and van Benthem 2011）；persons.tbx 已收 van Benthem, Johan（荷兰，1949–），中文名约翰·范本特姆；首见 chinese-logic-language:141；凭据类型：人名库比对核,sq3
+chinese-epistemology,Van Norden,phrase,174,人名：原文合引 Van Norden 2000；persons.tbx 已收 van Norden, B.W.（美国，汉名万百安）；首见 chinese-epistemology:127；凭据类型：人名库比对核,sq3
+cassirer,logical empiricists,phrase,100,学派成员群称，归 person_line；首见 cassirer；凭据类型：键形核,sq3
+cambridge-platonists,Ancient philosophers,phrase,74,人物群称，非术语；首见 cambridge-platonists；凭据类型：键形核,sq3
+cognitive-science,ancient Greeks,phrase,70,人物群称，非术语；首见 cognitive-science；凭据类型：键形核,sq3
+chinese-room,identity theorist,phrase,67,人物群称（同一论者），归 person_line；首见 chinese-room；凭据类型：键形核,sq3
+causation-regularity,computer scientists,phrase,63,人物群称，非术语；首见 causation-regularity；凭据类型：键形核,sq3
+cloning,disabled people,phrase,115,人物群称，非术语；首见 cloning；凭据类型：键形核,sq4
+cellular-automata,von Neumann’s,phrase,91,人名所有格片段（截断），非术语；首见 cellular-automata；凭据类型：键形核,sq4
+conscience-medieval,John Duns Scotus,phrase,88,人名（邓斯·司各脱），归 person_line 交 I29 核（本库或已收）；首见 conscience-medieval；凭据类型：人名库比对核,sq4
+clinical-research,research participants,phrase,70,人物群称，非术语；首见 clinical-research；凭据类型：键形核,sq4
+cudworth,German Idealists,phrase,64,学派成员群称，归 person_line；首见 cudworth；凭据类型：键形核,sq4
+capability-approach,feminist philosophers,phrase,224,学派成员群称，归 person_line；首见 capability-approach；凭据类型：键形核,sq6
+ceteris-paribus,Stuart Mill,phrase,165,人名（约翰·斯图亚特·密尔），归 person_line 交 I29 核；首见 ceteris-paribus；凭据类型：人名库比对核,sq6
+consciousness-temporal,direct realist,phrase,102,学派成员单数（直接实在论者），归 person_line；首见 consciousness-temporal；凭据类型：键形核,sq6
+collins,Plato Aristotle,phrase,90,人名并列无连接词（键形异常），归 person_line；首见 collins；凭据类型：人名库比对核,sq6
+cassirer,Kant himself,phrase,86,人名＋反身代词，非术语；首见 cassirer；凭据类型：键形核,sq6
+continuity,van Dalen,phrase,80,人名（Dirk van Dalen，数学史家），归 person_line 交 I29 核；首见 continuity；凭据类型：人名库比对核,sq6
+chinese-legalism,modern scholars,phrase,75,人物群称，非术语；首见 chinese-legalism；凭据类型：键形核,sq6
+culture-cogsci,moral realists,phrase,67,学派成员群称，归 person_line；首见 culture-cogsci；凭据类型：键形核,sq6
+categories,ordinary speakers,phrase,64,人物群称，非术语；首见 categories；凭据类型：键形核,sq6
+campanella,natural philosophers,phrase,113,人物群称，归 person_line；首见 campanella；凭据类型：键形核,sq7
+camus,fictional characters,phrase,98,人物群称，非术语；首见 camus；凭据类型：键形核,sq7
+civil-disobedience,young man,phrase,84,人物泛称，非术语；首见 civil-disobedience；凭据类型：键形核,sq7
+chinese-change,Zhu Xi’s,phrase,79,人名所有格片段（朱熹的），非术语；首见 chinese-change；凭据类型：键形核,sq7
+clauberg,natural philosopher,phrase,76,人物泛称（自然哲学家），归 person_line；首见 clauberg；凭据类型：键形核,sq7
+collingwood,Cook Wilson’s,phrase,67,人名所有格片段（库克·威尔逊的），非术语；首见 collingwood；凭据类型：键形核,sq7

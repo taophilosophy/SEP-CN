@@ -1,0 +1,25 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+round square	同时具有圆的形状与方的形状、因而不可能在任何世界中实例化的对象。	形而上学与认识论.形而上学	上位：object；关联：vagueness	D1	categories
+human person	兼具生物躯体与自我意识、并具道德地位的位格性存在者。	价值理论.规范伦理学	上位：moral personhood；关联：personal identity	D1	chinese-mind
+four elements	古希腊自然哲学中构成月下世界万物的土、水、气、火四种本原物。	西方哲学史.古代哲学	上位：aristotelian science；关联：fifth element / aether	D1	campanella
+per accidens	依附带情况而非依事物本质成立的存在或述谓方式。	西方哲学史.中世纪哲学	上位：per se；关联：unum per accidens	D1	cosmological-argument
+evil demon	笛卡尔第一沉思中可能系统欺骗感官、动摇一切知识的虚构欺骗者。	西方哲学史.近代哲学	关联：evil genius；关联：certainty；关联：skepticism	D1	certainty
+moral propositions	表达道德判断、可依真值加以评价的命题。	价值理论.元伦理学	上位：proposition；关联：moral realism	D1	constructivism-metaethics
+ZFC	由策梅洛—弗兰克尔集合论公理并加入选择公理所构成的公理系统。	科学、逻辑与数学.数学哲学	上位：Set Theory；关联：Axiom of Choice；关联：Continuum Hypothesis	D1	continuum-hypothesis
+social goods	社会中可供分配、用以实现个人可行能力的资源与机会。	价值理论.政治与社会哲学	上位：capability approach；关联：primary social goods	D2	capability-approach
+bridge principles	把关于意识的陈述与不涉及意识的物理或神经陈述连接起来的推理前提。	形而上学与认识论.心灵哲学	上位：phenomenal consciousness；关联：explanatory gap；关联：physicalism	D1	consciousness
+fundamental properties	不由更深层性质构成、在解释链条上居于底层的物理性质。	科学、逻辑与数学.物理科学哲学	关联：laws of nature；关联：causal powers	D1	causation-physics
+normative power	依规范规则改变他人权利、义务或地位的能力。	价值理论.法哲学	上位：normative positions；关联：coercion	D1	coercion
+minimal state	职能限于保护人身财产与执行契约、不承担再分配的国家。	价值理论.政治与社会哲学	关联：libertarianism；关联：property rights	D1	capitalism
+Lyapunov exponents	刻画动力系统中相邻轨道随时间分离之平均指数速率的量。	科学、逻辑与数学.物理科学哲学	上位：dynamical system；关联：chaos theory	D1	chaos
+divine power	神依其意志施行作为、并受其智慧与善所规定的能动力。	西方哲学史.中世纪哲学	上位：divine attributes；关联：absolute power (of God)	D1	causation-medieval
+Zermelo-Fraenkel set theory	策梅洛与弗兰克尔所立分层公理构成、尚不含选择公理的集合论系统。	科学、逻辑与数学.数学哲学	上位：Set Theory；关联：Axiom of Choice	D1	continuum-hypothesis
+divine omnipotence	神能施行一切逻辑上可能之事而无不逮的属性。	形而上学与认识论.宗教哲学	上位：omnipotence；关联：divine attributes	D1	cardano
+mixed strategy	博弈者为在各纯策略间随机选取而设定的概率分布。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：game theory；关联：pure strategy；关联：strategy profile	D1	collective-intentionality
+basic income	无条件、定期、以同等数额发给全体成员的现金给付。	价值理论.政治与社会哲学	关联：distributive justice；关联：welfare rights	D1	capitalism
+central fire	毕达哥拉斯派宇宙论中居宇宙中央、地球绕之运转的火团。	西方哲学史.古代哲学	上位：Pythagoreanism	D1	copernicus
+omnipotent agent	能施行一切逻辑上可能之事、并据意志创造或维持世界的行动者。	形而上学与认识论.宗教哲学	上位：omnipotence；关联：divine attributes	D1	cosmology-theology
+logical notions	对论域的一切一一变换均保持不变的概念，如否定、合取与全称量化。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：logical constants；关联：quantifier	D1	category-theory
+rational capacities	主体据以识别、权衡并回应理由的能力。	形而上学与认识论.行动哲学	上位：agency；关联：rationality	D1	compatibilism
+greatest happiness	功利主义以全体相关者幸福总量的最大化为行为对错判准的原则。	价值理论.规范伦理学	上位：utilitarianism；关联：Happiness；关联：consequentialism	D2	consequentialism
+spacetime structure	时空的几何与拓扑结构及其与物质分布之间的关联。	科学、逻辑与数学.物理科学哲学	上位：spacetime geometry；关联：general relativity；关联：singular spacetimes	D1	cosmology

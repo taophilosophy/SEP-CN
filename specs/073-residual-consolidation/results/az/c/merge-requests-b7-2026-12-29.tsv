@@ -1,0 +1,45 @@
+slug	key	type	freq	basis	slice
+chaos,target systems,phrase,65,科学哲学与建模通行译“目标系统”（target system，与 model 对举）；检索 2026-12-29 确认（本库已收 target system 单数，此处复数同义）,sq2
+certainty,true belief,phrase,448,认知论核心组合；核查 2026-12-29 台湾师范大学 Tim Lane 英汉哲学术语对照表以“真信念”对译 true belief，库内 true beliefs＝真信念、justified true belief＝被证成的真信念 同族；单数形与库内复数形同指，按变体并键不另立；首见 certainty.md:45；凭据类型：联网词表核（不认“审定”）,sq4
+capability-approach,social relations,phrase,237,能力进路的转换因素之一，指人与人之间相互依存、塑造可行能力的制度与文化纽带；核查 2026-12-29 库内 social relation＝社会关系 与 social relationship 同族；本条为复数变体，按并键处理不另立；首见 capability-approach.md:93；凭据类型：在册比对核,sq4
+contract-law,Economic Analysis,phrase,124,法哲学通行分支名，指以效率与激励等经济范畴分析法律规则的方法；库内另有 legal philosophy: economic analysis of law＝法哲学：法律的经济分析 为整键；本条为截头形，不另立；首见 contract-law.md:99；凭据类型：在册比对核,sq4
+clarke,material substances,phrase,65,形而上学通行（material substance 复数形，本库已收单数 material substance；同义不另立）,sq4
+ceteris-paribus,moral obligations,phrase,265,复数变体：库内已登记 moral obligation＝道德义务（亦作 moral duties），本键为复数形，申请并键至 moral obligation＝道德义务、不另立；原文语境为 cp-reading of moral obligations；首见 ceteris-paribus.md:463；凭据类型：在册比对核,sq5
+callicles-thrasymachus,moral norms,phrase,226,复数变体：库内已登记 moral norm＝道德规范，本键仅复数化，申请并键至 moral norm＝道德规范、不另立；首见 callicles-thrasymachus.md:90；凭据类型：在册比对核,sq5
+cardano,substantial forms,phrase,187,复数变体：库内已登记 substantial form＝实体形式（拉丁 forma substantialis），本键为复数形，申请并键至 substantial form＝实体形式、不另立；首见 cardano.md:19；凭据类型：在册比对核,sq5
+clarke,God’s knowledge,phrase,173,所有格变体：库内已登记 divine knowledge＝神的知识（术语库同），本键为 God’s 所有格形，同指一物，申请并键至 divine knowledge＝神的知识、不另立；首见 clarke.md:71；凭据类型：在册比对核,sq5
+chinese-metaphysics,dharmas,italic,169,复数变体：库内已登记 dharma / dharmas＝法（佛教语境；亦作“达摩”），本键为已在册键的组成形，申请并键至 dharma / dharmas、不另立；首见 chinese-metaphysics.md:150；凭据类型：在册比对核,sq5
+chemistry,primary qualities,phrase,162,复数变体：库内已登记 primary quality＝第一性质（与 secondary qualities 第二性质对举），本键为复数形，申请并键至 primary quality＝第一性质、不另立；首见 chemistry.md:28；凭据类型：在册比对核,sq5
+categories,objects,italic,134,复数变体：库内已登记 object＝对象，本键为 categories 语境下 objects (individual substances) 的泛形，申请并键至 object＝对象、不另立；首见 categories.md:7；凭据类型：在册比对核,sq5
+causation-counterfactual,possible world semantics,phrase,121,单复数变体：库内已登记 possible worlds semantics＝可能世界语义学，本键为单数形，申请并键至 possible worlds semantics＝可能世界语义学、不另立；首见 causation-counterfactual.md:7；凭据类型：在册比对核,sq5
+contractarianism-contemporary,utility functions,phrase,120,复数变体：库内已登记 utility function＝效用函数，本键为复数形，申请并键至 utility function＝效用函数、不另立；首见 contractarianism-contemporary.md:129；凭据类型：在册比对核,sq5
+color,physical property,phrase,110,单数变体：库内已登记 physical properties＝物理属性（术语库键 physical properties），本键为单数形，申请并键、不另立；首见 color.md:29；凭据类型：在册比对核,sq5
+category-theory,mathematical structures,phrase,103,复数变体：库内已登记 mathematical structure＝数学结构，本键为复数形，申请并键、不另立；首见 category-theory.md:104；凭据类型：在册比对核,sq5
+causation-medieval,efficient causes,phrase,98,复数变体：库内已登记 efficient cause＝动力因（术语库键 efficient cause），本键为复数形，申请并键、不另立；首见 causation-medieval.md:115；凭据类型：在册比对核,sq5
+consciousness-animal,conscious experiences,phrase,92,复数变体：库内已登记 conscious experience＝意识经验，本键为复数形，申请并键、不另立；首见 consciousness-animal.md:27；凭据类型：在册比对核,sq5
+chinese-mind,moral standards,phrase,91,复数变体：库内已登记 moral standard＝道德标准，本键为复数形，申请并键、不另立；首见 chinese-mind.md:69；凭据类型：在册比对核,sq5
+corruption,intellectual virtues,phrase,89,复数变体：库内已登记 intellectual virtue＝理智德性，本键为复数形，申请并键、不另立；首见 corruption.md:7；凭据类型：在册比对核,sq5
+computer-science,intentional actions,phrase,83,复数变体：库内已登记 intentional action＝意向行动，本键为复数形，申请并键、不另立；首见 computer-science.md:56；凭据类型：在册比对核,sq5
+church,declarative sentences,phrase,81,复数变体：库内已登记 declarative sentence＝陈述句（审定语言学名词 04.155），本键为复数形，申请并键、不另立；首见 church.md:247；凭据类型：在册比对核,sq5
+clauberg,created substances,phrase,78,复数变体：库内已登记 created substance＝被造实体，本键为复数形，申请并键、不另立；首见 clauberg.md:188；凭据类型：在册比对核,sq5
+causation-probabilistic,Simpson’s paradox,phrase,77,已在册：库内键形为 Simpson’s Paradox＝辛普森悖论（术语库 114968 行；词汇表 2026-11-23 亦收），本键仅大小写与小写化不同，按在册比对、不另立；首见 causation-probabilistic.md:190；凭据类型：在册比对核,sq5
+causal-explanation-science,Mechanistic explanations,phrase,73,复数变体：库内已登记 mechanistic explanation＝机械论解释（亦作“机制说明”），本键为复数形，申请并键、不另立；首见 causal-explanation-science.md:9；凭据类型：在册比对核,sq5
+cellular-automata,differential equations,phrase,73,复数变体：库内已登记 differential equation＝微分方程，本键为复数形，申请并键、不另立；首见 cellular-automata.md:527；凭据类型：在册比对核,sq5
+category-theory,existential quantifiers,phrase,73,复数变体：库内已登记 existential quantifier＝存在量词，本键为复数形，申请并键、不另立；首见 category-theory.md:155；凭据类型：在册比对核,sq5
+carnap,mental images,phrase,67,复数变体：库内已登记 mental imagery＝心理意象（术语库键 mental imagery；词汇表 2026-11-25 收），本键为复数形、同指一物，申请并键至 mental imagery＝心理意象、不另立；首见 carnap.md:153（另 :163、:169）；凭据类型：在册比对核,sq5
+convention,constitutive rules,phrase,66,复数变体：库内已登记 constitutive rule＝构成性规则（术语库键 constitutive rule；zh/shu-yu-biao.md:1753，与 regulative rule＝调节性规则对举），本键为复数形，申请并键、不另立；首见 convention.md:231（另 :423）；凭据类型：在册比对核,sq5
+consciousness-intentionality,non-existent objects,phrase,66,复数＋连字符变体：库内已登记 nonexistent object＝不存在对象（术语库键 nonexistent object；zh/shu-yu-biao.md:6798），本键为复数形（原文作 non-existent objects），申请并键、不另立；首见 consciousness-intentionality.md:139；凭据类型：在册比对核,sq5
+chinese-epistemology,genuine knowledge,phrase,64,在册比对：库内已登记 zhenzhi＝真知（genuine knowledge）（术语库键 zhenzhi；zh/shu-yu-biao.md:11324），原文正以“genuine knowledge”（*zhen* *zhi*）括注王阳明用语，本键即该在册键的英文形，申请并键至 zhenzhi、不另立；首见 chinese-epistemology.md:61（另 :83、:169、:225）；凭据类型：在册比对核,sq5
+citizenship,human right,phrase,62,单数变体：库内已登记 human rights＝人权（术语库键 human rights），原文作 a fundamental human right（:133）、the universal human right（:137），与复数键同指一物，申请并键、不另立；首见 citizenship.md:133（另 :137、:103、:153、:167、:187）；凭据类型：在册比对核,sq5
+causal-models,structural equations,phrase,62,复数变体：库内已登记 structural equation＝结构方程（术语库键 structural equation；zh/shu-yu-biao.md:9567 据审定名词库，2026-11-19），本键为复数形，申请并键、不另立；首见 causal-models.md:636；凭据类型：在册比对核,sq5
+confucianism-modern,moral facts,phrase,420,复数变体：本库已收单数 moral fact＝道德事实，同义无别，不另立；首见 confucianism-modern；凭据类型：在册比对核,sq6
+computational-linguistics,modal logics,phrase,262,复数变体：本库已收单数 modal logic＝模态逻辑，同义无别，不另立；首见 computational-linguistics；凭据类型：在册比对核,sq6
+closure-epistemic,perceptual experiences,phrase,235,复数变体：本库已收单数 perceptual experience＝知觉经验，同义无别，不另立；首见 closure-epistemic；凭据类型：在册比对核,sq6
+church,propositional functions,phrase,206,复数变体：本库已收单数 propositional function＝命题函项，同义无别，不另立；首见 church；凭据类型：在册比对核,sq6
+chinese-mind,moral intuitions,phrase,124,复数变体：本库已收单数 moral intuition＝道德直觉，同义无别，不另立；首见 chinese-mind；凭据类型：在册比对核,sq6
+clarke,human persons,phrase,94,复数变体，与 human person 同指（本库已收单数），不另立；首见 clarke；凭据类型：在册比对核,sq6
+cellular-automata,prime numbers,phrase,79,复数变体：本片同概念已登记 prime number＝素数，同义无别，不另立；首见 cellular-automata；凭据类型：同片比对核,sq6
+causation-counterfactual,counterfactual conditionals,phrase,66,复数变体：本库已收单数 counterfactual conditional＝反事实条件句，同义无别，不另立；首见 causation-counterfactual；凭据类型：在册比对核,sq6
+computational-complexity,truth tables,phrase,62,复数变体：本库已收单数 truth table＝真值表，同义无别，不另立；首见 computational-complexity；凭据类型：在册比对核,sq6
+callicles-thrasymachus,proper part,phrase,196,与在册 proper parts＝固有部分 同义（单数形），不另立；首见 callicles-thrasymachus；凭据类型：在册／同片比对核,sq7
+causation-physics,infinite set,phrase,131,跨片同键降级：sq5 已判 infinite sets＝无限集（registered），本片同概念单数形不另立；首见 causation-physics；凭据类型：跨片比对核,sq7

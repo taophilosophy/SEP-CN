@@ -1,0 +1,47 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+moral principles	为道德判断与行为提供基本规范的一般性命题	价值理论.规范伦理学		D1	cambridge-platonists
+proper names	直接指称特定个体而不依赖描述内容的表达式	形而上学与认识论.语言哲学	关联：definite descriptions	D1	categories
+propositional attitudes	主体对命题所持的相信、欲求等心理状态	形而上学与认识论.心灵哲学		D1	chinese-room
+natural languages	在语言社群中自然形成并世代传承的语言系统	形而上学与认识论.语言哲学		D1	carnap
+proper parts	整体中区别于整体自身、构成该整体的部分	形而上学与认识论.形而上学	关联：mereology	D1	computational-linguistics
+fixed point	在某种变换下映射到自身而不变的元素	科学、逻辑与数学.逻辑学与逻辑哲学		D1	common-knowledge
+consequence relations	刻画前提集与结论之间后承关系的结构	科学、逻辑与数学.逻辑学与逻辑哲学		D1	connectives-logic
+causal efficacy	原因产生或带来其效果的能力	形而上学与认识论.形而上学		D1	cancer
+moral virtues	使持有者倾向作出道德上正当行为的内在品质	价值理论.规范伦理学	关联：moral principles	D1	chinese-epistemology
+fine arts	以审美价值为主要目的、区别于实用技艺的艺术门类	价值理论.美学		D1	creativity
+stem cells	具有自我更新与分化为多种细胞类型能力的未特化细胞	科学、逻辑与数学.生物哲学		D1	cancer
+moral progress	道德信念与实践随时间朝向更善状态的变化	价值理论.元伦理学		D1	catharine-macaulay
+computational models	以算法或计算过程表征目标系统行为的模型	科学、逻辑与数学.认知科学哲学		D1	causal-explanation-science
+normative reasons	为行动或态度提供规范性支持的理由	价值理论.规范伦理学	关联：practical reasons	D1	capitalism
+gravitational field	描述质量在空间各点所产生的引力作用的场	科学、逻辑与数学.物理科学哲学		D1	causation-physics
+practical reasons	为行动提供动因或辩护的理由	价值理论.规范伦理学	关联：normative reasons	D1	catharine-macaulay
+logical connectives	把简单命题组合为复合命题的逻辑常项	科学、逻辑与数学.逻辑学与逻辑哲学		D1	carnap
+species concepts	界定生物物种边界与判定标准的理论构念	科学、逻辑与数学.生物哲学		D1	chemistry
+probability distributions	把概率指派给随机变量各取值或取值集合的函数	科学、逻辑与数学.逻辑学与逻辑哲学		D1	causal-models
+probability calculus	规定概率公理与运算规则的形式系统	科学、逻辑与数学.逻辑学与逻辑哲学		D1	carnap
+philosophical logic	以哲学分析为目的研究逻辑形式与模态的学科	科学、逻辑与数学.逻辑学与逻辑哲学		D1	clauberg
+pure mathematics	不以经验应用为目的、研究抽象结构与关系的数学分支	科学、逻辑与数学.数学哲学		D1	cassirer
+primary substance	亚里士多德范畴论中承载属性而不述说其他事物的个别存在	西方哲学史.古代哲学	关联：individual substances	D1	campanella
+natural kind terms	指称自然界中真实类别的语词，如“水”“虎”	形而上学与认识论.语言哲学		D1	ceteris-paribus
+circular motion	物体沿圆周轨迹运行的运动形式	科学、逻辑与数学.物理科学哲学		D1	copernicus
+individual substance	承载属性并独立自存的个别存在者	形而上学与认识论.形而上学	关联：primary substance	D1	condillac
+normative judgments	对行为或事态作出应当与否评价的判断	价值理论.元伦理学		D1	collective-intentionality
+field equations	描述场在时空中如何随物质分布而变化的方程	科学、逻辑与数学.物理科学哲学		D1	causation-mani
+sensory experiences	经由感官获得的知觉性经验内容	形而上学与认识论.认识论		D1	closure-epistemic
+kinetic theory	以分子运动解释物质热力学性质的理论	科学、逻辑与数学.物理科学哲学		D1	chemistry
+relative frequencies	事件在重复试验序列中出现的次数比例	科学、逻辑与数学.逻辑学与逻辑哲学		D1	chance-randomness
+Bell’s Theorem	证明定域隐变量理论与量子力学预言不可同时成立的定理	科学、逻辑与数学.物理科学哲学		D1	chance-randomness
+ontological questions	关于何物存在及其存在方式的问题	形而上学与认识论.形而上学		D1	carnap
+aesthetic qualities	使对象成为审美对象的性质，如美与崇高	价值理论.美学		D1	condillac
+measurement outcomes	量子测量中仪器所记录的确定结果	科学、逻辑与数学.物理科学哲学		D1	causal-models
+decision problems	判定某对象是否属于给定集合的可计算性问题	科学、逻辑与数学.逻辑学与逻辑哲学		D1	church
+cultural appropriation	一个文化群体采纳另一文化群体文化要素的现象	价值理论.政治与社会哲学		D1	culture
+historical knowledge	关于过去事件与过程的认知及其辩护	形而上学与认识论.认识论		D1	collingwood
+material substance	由物质构成、具有广延的实体	形而上学与认识论.形而上学	关联：individual substance	D1	clauberg
+evaluative judgments	表达价值评价而非单纯描述的判断	价值理论.元伦理学	关联：normative judgments	D1	contextualism-epistemology
+logical properties	命题或推理形式所具有的必然性等逻辑特征	科学、逻辑与数学.逻辑学与逻辑哲学		D1	connectives-logic
+emotional state	主体的情绪性心理状态，如恐惧与愤怒	形而上学与认识论.心灵哲学		D1	cognition-animal
+macroscopic objects	在人类感知尺度上可观测的物体	科学、逻辑与数学.物理科学哲学		D1	constructive-empiricism
+phenomenal world	作为经验显现之总体的现象界	西方哲学史.近代哲学		D1	cassirer
+relational property	仅当某对象与其他对象处于特定关系时才具有的性质	形而上学与认识论.形而上学		D1	cognitive-disability
+epistemic virtues	使认知者倾向于获得真知的品质，如开放与审慎	形而上学与认识论.认识论		D1	cognition-animal

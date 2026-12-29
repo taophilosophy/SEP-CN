@@ -1,0 +1,80 @@
+slug	queue	adjudicated	new_registered	deferred	missing_concept	status	evidence
+cambridge-platonists	3	3	0	0	0	完成	出口层：reject_fragment 2／merge_request 1；入册 0；未入队余量 0
+categories	5	5	0	0	0	完成	出口层：reject_fragment 4／merge_request 1；入册 0；未入队余量 0；本件 b7 全波 cap 已由 sq3–sq5 占满（4/4），本片不新增入册
+chinese-room	1	1	0	0	0	完成	出口层：merge_request 1；入册 0；未入队余量 0
+carnap	10	10	1	0	0	完成	出口层：reject_fragment 5／merge_request 3／registered 1／work_line 1；入册 1；未入队余量 0
+category-mistakes	3	3	0	0	0	完成	出口层：reject_fragment 3；入册 0；未入队余量 0
+computational-linguistics	1	1	1	0	0	完成	出口层：registered 1；入册 1；未入队余量 0
+causation-medieval	3	3	0	0	0	完成	出口层：reject_fragment 3；入册 0；未入队余量 0
+capability-approach	5	5	0	0	0	完成	出口层：reject_fragment 5；入册 0；未入队余量 0
+causal-models	5	5	0	0	0	完成	出口层：reject_fragment 3／deferred 1／merge_request 1；入册 0；未入队余量 0
+common-knowledge	3	3	0	0	0	完成	出口层：reject_fragment 2／merge_request 1；入册 0；未入队余量 0
+capitalism	9	9	0	0	0	完成	出口层：reject_fragment 8／merge_request 1；入册 0；未入队余量 0
+cancer	9	9	1	0	0	完成	出口层：reject_fragment 7／merge_request 1／registered 1；入册 1；未入队余量 0
+causation-backwards	5	5	0	0	0	完成	出口层：reject_fragment 5；入册 0；未入队余量 0
+connectives-logic	2	2	0	0	0	完成	出口层：deferred 1／merge_request 1；入册 0；未入队余量 0
+cardano	3	3	0	0	0	完成	出口层：reject_fragment 2／deferred 1；入册 0；未入队余量 0
+cassirer	6	6	2	0	0	完成	出口层：reject_fragment 4／registered 2；入册 2；未入队余量 0
+chinese-epistemology	3	3	0	0	0	完成	出口层：deferred 1／merge_request 1／reject_fragment 1；入册 0；未入队余量 0
+creativity	1	1	0	0	0	完成	出口层：merge_request 1；入册 0；未入队余量 0
+causation-physics	4	4	1	0	0	完成	出口层：reject_fragment 3／registered 1；入册 1；未入队余量 0
+causation-mani	4	4	1	0	0	完成	出口层：reject_fragment 3／registered 1；入册 1；未入队余量 0
+causation-probabilistic	1	1	0	0	0	完成	出口层：reject_fragment 1；入册 0；未入队余量 0
+church-turing	4	4	0	0	0	完成	出口层：reject_fragment 3／deferred 1；入册 0；未入队余量 0
+chemistry	5	5	1	0	0	完成	出口层：reject_fragment 3／merge_request 1／registered 1；入册 1；未入队余量 0
+church	3	3	0	0	0	完成	出口层：reject_fragment 2／merge_request 1；入册 0；未入队余量 0
+clauberg	4	4	2	0	0	完成	出口层：registered 2／reject_fragment 1／reject_trunc 1；入册 2；未入队余量 0
+cell-biology	3	3	0	0	0	完成	出口层：reject_fragment 3；入册 0；未入队余量 0
+chisholm	2	2	0	0	0	完成	出口层：reject_fragment 2；入册 0；未入队余量 0
+causation-counterfactual	2	2	0	0	0	完成	出口层：merge_request 1／reject_fragment 1；入册 0；未入队余量 0
+campanella	4	4	0	0	0	完成	出口层：deferred 2／reject_fragment 2；入册 0；未入队余量 0
+catharine-macaulay	3	3	1	0	0	完成	出口层：deferred 1／registered 1／reject_fragment 1；入册 1；未入队余量 0
+change	1	1	0	0	0	完成	出口层：reject_fragment 1；入册 0；未入队余量 0
+chinese-translate-interpret	1	1	0	0	0	完成	出口层：reject_fragment 1；入册 0；未入队余量 0
+clarke	3	3	0	0	0	完成	出口层：reject_fragment 3；入册 0；未入队余量 0
+consequence-medieval	2	2	0	0	0	完成	出口层：person_line 1／reject_fragment 1；入册 0；未入队余量 0
+causal-explanation-science	3	3	0	0	0	完成	出口层：reject_fragment 2／merge_request 1；入册 0；未入队余量 0
+causation-regularity	1	1	0	0	0	完成	出口层：reject_fragment 1；入册 0；未入队余量 0
+copernicus	3	3	0	0	0	完成	出口层：reject_fragment 2／deferred 1；入册 0；未入队余量 0
+collective-intentionality	2	2	1	0	0	完成	出口层：registered 1／reject_fragment 1；入册 1；未入队余量 0
+chinese-logic-language	4	4	0	0	0	完成	出口层：reject_fragment 4；入册 0；未入队余量 0；本件 b7 全波 cap 已由 sq3–sq5 占满（4/4），本片不新增入册
+camus	4	4	0	0	0	完成	出口层：reject_fragment 4；入册 0；未入队余量 0
+cohen	1	1	0	0	0	完成	出口层：reject_fragment 1；入册 0；未入队余量 0
+christiantheology-philosophy	2	2	0	0	0	完成	出口层：reject_fragment 2；入册 0；未入队余量 0
+contradiction	1	1	0	0	0	完成	出口层：reject_fragment 1；入册 0；未入队余量 0
+conscience-medieval	2	2	0	0	0	完成	出口层：reject_fragment 2；入册 0；未入队余量 0
+condillac	3	3	1	0	0	完成	出口层：deferred 1／registered 1／reject_fragment 1；入册 1；未入队余量 0
+civil-disobedience	2	2	0	0	0	完成	出口层：merge_request 1／reject_fragment 1；入册 0；未入队余量 0
+ceteris-paribus	3	3	1	0	0	完成	出口层：reject_fragment 2／registered 1；入册 1；未入队余量 0
+certainty	1	1	1	0	0	完成	出口层：registered 1；入册 1；未入队余量 0
+chinese-change	3	3	0	0	0	完成	出口层：reject_fragment 3；入册 0；未入队余量 0
+continuity	1	1	0	0	0	完成	出口层：reject_fragment 1；入册 0；未入队余量 0
+civic-education	2	2	0	0	0	完成	出口层：reject_fragment 2；入册 0；未入队余量 0
+computational-mind	2	2	0	0	0	完成	出口层：reject_fragment 2；入册 0；未入队余量 0
+color	2	2	0	0	0	完成	出口层：reject_fragment 2；入册 0；未入队余量 0
+compositionality	2	2	0	0	0	完成	出口层：reject_fragment 2；入册 0；未入队余量 0
+closure-epistemic	1	1	0	0	0	完成	出口层：merge_request 1；入册 0；未入队余量 0
+consciousness-representational	1	1	0	0	0	完成	出口层：reject_fragment 1；入册 0；未入队余量 0
+chance-randomness	4	4	0	0	0	完成	出口层：merge_request 2／reject_fragment 2；入册 0；未入队余量 0
+climate-science	1	1	0	0	0	完成	出口层：reject_fragment 1；入册 0；未入队余量 0
+computational-philosophy	1	1	0	0	0	完成	出口层：reject_fragment 1；入册 0；未入队余量 0
+collingwood-aesthetics	1	1	0	0	0	完成	出口层：reject_fragment 1；入册 0；未入队余量 0
+colonialism	1	1	0	0	0	完成	出口层：reject_fragment 1；入册 0；未入队余量 0
+chinese-legalism	3	3	0	0	0	完成	出口层：reject_fragment 3；入册 0；未入队余量 0
+cellular-automata	3	3	0	0	0	完成	出口层：reject_fragment 3；入册 0；未入队余量 0
+culture	1	1	1	0	0	完成	出口层：registered 1；入册 1；未入队余量 0
+collingwood	1	1	1	0	0	完成	出口层：registered 1；入册 1；未入队余量 0
+contextualism-epistemology	1	1	1	0	0	完成	出口层：registered 1；入册 1；未入队余量 0
+cloning	1	1	0	0	0	完成	出口层：reject_fragment 1；入册 0；未入队余量 0
+cicero	1	1	0	0	0	完成	出口层：reject_fragment 1；入册 0；未入队余量 0
+cognition-animal	2	2	0	0	0	完成	出口层：deferred 1／merge_request 1；入册 0；未入队余量 0
+constructive-empiricism	1	1	0	0	0	完成	出口层：deferred 1；入册 0；未入队余量 0
+common-ground-pragmatics	1	1	0	0	0	完成	出口层：reject_fragment 1；入册 0；未入队余量 0
+conceptual-art	1	1	0	0	0	完成	出口层：reject_fragment 1；入册 0；未入队余量 0
+collective-responsibility	1	1	0	0	0	完成	出口层：reject_fragment 1；入册 0；未入队余量 0
+causation-metaphysics	1	1	0	0	0	完成	出口层：reject_fragment 1；入册 0；未入队余量 0
+civil-rights	1	1	0	0	0	完成	出口层：reject_fragment 1；入册 0；未入队余量 0
+cognitive-disability	1	1	0	0	0	完成	出口层：merge_request 1；入册 0；未入队余量 0
+chaos	1	1	0	0	0	完成	出口层：reject_fragment 1；入册 0；未入队余量 0
+causation-law	1	1	0	0	0	完成	出口层：reject_fragment 1；入册 0；未入队余量 0
+carneades	1	1	0	0	0	完成	出口层：reject_fragment 1；入册 0；未入队余量 0

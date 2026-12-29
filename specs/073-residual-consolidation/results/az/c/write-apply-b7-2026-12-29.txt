@@ -1,0 +1,3146 @@
+seq	slug	key	x	result
+1	cambridge-platonists	moral principles	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "moral principles",
+    "id": "t-3ff52025d8f51d90",
+    "check": {
+      "entries": 11211,
+      "counts_match": true
+    }
+  }
+}
+2	categories	proper names	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "proper names",
+    "id": "t-526b38b8a91f4103",
+    "check": {
+      "entries": 11212,
+      "counts_match": true
+    }
+  }
+}
+3	chinese-room	propositional attitudes	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "propositional attitudes",
+    "id": "t-25b7c3fcff90e348",
+    "check": {
+      "entries": 11213,
+      "counts_match": true
+    }
+  }
+}
+4	carnap	natural languages	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "natural languages",
+    "id": "t-81d2ddab8921f9b1",
+    "check": {
+      "entries": 11214,
+      "counts_match": true
+    }
+  }
+}
+5	computational-linguistics	proper parts	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "proper parts",
+    "id": "t-ecef83a05b8bd58d",
+    "check": {
+      "entries": 11215,
+      "counts_match": true
+    }
+  }
+}
+6	common-knowledge	fixed point	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "fixed point",
+    "id": "t-0fe102e7bdd79bf4",
+    "check": {
+      "entries": 11216,
+      "counts_match": true
+    }
+  }
+}
+7	connectives-logic	consequence relations	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "consequence relations",
+    "id": "t-5cef3301f774e216",
+    "check": {
+      "entries": 11217,
+      "counts_match": true
+    }
+  }
+}
+8	cancer	causal efficacy	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "causal efficacy",
+    "id": "t-e7c5f7957c866fa1",
+    "check": {
+      "entries": 11218,
+      "counts_match": true
+    }
+  }
+}
+9	chinese-epistemology	moral virtues	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "moral virtues",
+    "id": "t-82ba4fdb0d678138",
+    "check": {
+      "entries": 11219,
+      "counts_match": true
+    }
+  }
+}
+10	creativity	fine arts	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "fine arts",
+    "id": "t-cd8a5f41f1609177",
+    "check": {
+      "entries": 11220,
+      "counts_match": true
+    }
+  }
+}
+11	cancer	stem cells	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "stem cells",
+    "id": "t-1d60d1b3d1f57c39",
+    "check": {
+      "entries": 11221,
+      "counts_match": true
+    }
+  }
+}
+12	catharine-macaulay	moral progress	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "moral progress",
+    "id": "t-7a315f432de0f74d",
+    "check": {
+      "entries": 11222,
+      "counts_match": true
+    }
+  }
+}
+13	causal-explanation-science	computational models	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "computational models",
+    "id": "t-ea7537e3c8360bfe",
+    "check": {
+      "entries": 11223,
+      "counts_match": true
+    }
+  }
+}
+14	capitalism	normative reasons	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "normative reasons",
+    "id": "t-1f5fab4ac2b64b21",
+    "check": {
+      "entries": 11224,
+      "counts_match": true
+    }
+  }
+}
+15	causation-physics	gravitational field	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "gravitational field",
+    "id": "t-ab76a27dc1c851bc",
+    "check": {
+      "entries": 11225,
+      "counts_match": true
+    }
+  }
+}
+16	catharine-macaulay	practical reasons	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "practical reasons",
+    "id": "t-9569790e8e4eab16",
+    "check": {
+      "entries": 11226,
+      "counts_match": true
+    }
+  }
+}
+17	carnap	logical connectives	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "logical connectives",
+    "id": "t-d8e6b52a54c45c99",
+    "check": {
+      "entries": 11227,
+      "counts_match": true
+    }
+  }
+}
+18	chemistry	species concepts	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "species concepts",
+    "id": "t-a2c45c20524117b1",
+    "check": {
+      "entries": 11228,
+      "counts_match": true
+    }
+  }
+}
+19	causal-models	probability distributions	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "probability distributions",
+    "id": "t-240296c29d856304",
+    "check": {
+      "entries": 11229,
+      "counts_match": true
+    }
+  }
+}
+20	carnap	probability calculus	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "probability calculus",
+    "id": "t-5ed4fc0459a81a44",
+    "check": {
+      "entries": 11230,
+      "counts_match": true
+    }
+  }
+}
+21	clauberg	philosophical logic	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "philosophical logic",
+    "id": "t-fdce71047c92a353",
+    "check": {
+      "entries": 11231,
+      "counts_match": true
+    }
+  }
+}
+22	cassirer	pure mathematics	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "pure mathematics",
+    "id": "t-849339f9c3aef800",
+    "check": {
+      "entries": 11232,
+      "counts_match": true
+    }
+  }
+}
+23	campanella	primary substance	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "primary substance",
+    "id": "t-a11af2eae512cd05",
+    "check": {
+      "entries": 11233,
+      "counts_match": true
+    }
+  }
+}
+24	ceteris-paribus	natural kind terms	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "natural kind terms",
+    "id": "t-fc524bda651988ad",
+    "check": {
+      "entries": 11234,
+      "counts_match": true
+    }
+  }
+}
+25	copernicus	circular motion	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "circular motion",
+    "id": "t-e16b24f891cfd97c",
+    "check": {
+      "entries": 11235,
+      "counts_match": true
+    }
+  }
+}
+26	condillac	individual substance	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "individual substance",
+    "id": "t-9b52ba793baef506",
+    "check": {
+      "entries": 11236,
+      "counts_match": true
+    }
+  }
+}
+27	collective-intentionality	normative judgments	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "normative judgments",
+    "id": "t-5c2b7c0c13f75b1b",
+    "check": {
+      "entries": 11237,
+      "counts_match": true
+    }
+  }
+}
+28	causation-mani	field equations	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "field equations",
+    "id": "t-a7134f93ad7f0cdd",
+    "check": {
+      "entries": 11238,
+      "counts_match": true
+    }
+  }
+}
+29	closure-epistemic	sensory experiences	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "sensory experiences",
+    "id": "t-9941ab56fba5b1c8",
+    "check": {
+      "entries": 11239,
+      "counts_match": true
+    }
+  }
+}
+30	chemistry	kinetic theory	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "kinetic theory",
+    "id": "t-1484007917ca683d",
+    "check": {
+      "entries": 11240,
+      "counts_match": true
+    }
+  }
+}
+31	chance-randomness	relative frequencies	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "relative frequencies",
+    "id": "t-2c83dc7d7082c0d3",
+    "check": {
+      "entries": 11241,
+      "counts_match": true
+    }
+  }
+}
+32	chance-randomness	Bell’s Theorem	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "Bell’s Theorem",
+    "id": "t-fa02608cb1db5f19",
+    "check": {
+      "entries": 11242,
+      "counts_match": true
+    }
+  }
+}
+33	carnap	ontological questions	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "ontological questions",
+    "id": "t-05740387c0f65376",
+    "check": {
+      "entries": 11243,
+      "counts_match": true
+    }
+  }
+}
+34	condillac	aesthetic qualities	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "aesthetic qualities",
+    "id": "t-35080edefe710ad2",
+    "check": {
+      "entries": 11244,
+      "counts_match": true
+    }
+  }
+}
+35	causal-models	measurement outcomes	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "measurement outcomes",
+    "id": "t-7ae423f5b33b4bbb",
+    "check": {
+      "entries": 11245,
+      "counts_match": true
+    }
+  }
+}
+36	church	decision problems	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "decision problems",
+    "id": "t-0afd47d6913d59f2",
+    "check": {
+      "entries": 11246,
+      "counts_match": true
+    }
+  }
+}
+37	culture	cultural appropriation	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "cultural appropriation",
+    "id": "t-1204644f1a1367fa",
+    "check": {
+      "entries": 11247,
+      "counts_match": true
+    }
+  }
+}
+38	collingwood	historical knowledge	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "historical knowledge",
+    "id": "t-b55d2a7726dbf839",
+    "check": {
+      "entries": 11248,
+      "counts_match": true
+    }
+  }
+}
+39	clauberg	material substance	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "material substance",
+    "id": "t-74b70ca1860d0bb6",
+    "check": {
+      "entries": 11249,
+      "counts_match": true
+    }
+  }
+}
+40	contextualism-epistemology	evaluative judgments	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "evaluative judgments",
+    "id": "t-b09478009701ec74",
+    "check": {
+      "entries": 11250,
+      "counts_match": true
+    }
+  }
+}
+41	connectives-logic	logical properties	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "logical properties",
+    "id": "t-32ad4cddad3ed2c0",
+    "check": {
+      "entries": 11251,
+      "counts_match": true
+    }
+  }
+}
+42	cognition-animal	emotional state	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "emotional state",
+    "id": "t-8e4be9c6ccb30fdf",
+    "check": {
+      "entries": 11252,
+      "counts_match": true
+    }
+  }
+}
+43	constructive-empiricism	macroscopic objects	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "macroscopic objects",
+    "id": "t-473f115edf491dbe",
+    "check": {
+      "entries": 11253,
+      "counts_match": true
+    }
+  }
+}
+44	cassirer	phenomenal world	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "phenomenal world",
+    "id": "t-40e2b25479c5d78c",
+    "check": {
+      "entries": 11254,
+      "counts_match": true
+    }
+  }
+}
+45	cognitive-disability	relational property	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "relational property",
+    "id": "t-8dc467040ab2f4ee",
+    "check": {
+      "entries": 11255,
+      "counts_match": true
+    }
+  }
+}
+46	cognition-animal	epistemic virtues	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "epistemic virtues",
+    "id": "t-f545e641f9f23cf2",
+    "check": {
+      "entries": 11256,
+      "counts_match": true
+    }
+  }
+}
+47	carnap	physical objects	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "physical objects",
+    "id": "t-990e0553aa4afab4",
+    "check": {
+      "entries": 11257,
+      "counts_match": true
+    }
+  }
+}
+48	cancer	Intrinsic properties	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "Intrinsic properties",
+    "id": "t-b43349cc30496a19",
+    "check": {
+      "entries": 11258,
+      "counts_match": true
+    }
+  }
+}
+49	causal-explanation-science	initial conditions	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "initial conditions",
+    "id": "t-557777b684be43f4",
+    "check": {
+      "entries": 11259,
+      "counts_match": true
+    }
+  }
+}
+50	ceteris-paribus	logical truths	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "logical truths",
+    "id": "t-ddf50d946be346e8",
+    "check": {
+      "entries": 11260,
+      "counts_match": true
+    }
+  }
+}
+51	computational-complexity	Kripke models	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "Kripke models",
+    "id": "t-3cb02f2659725a2f",
+    "check": {
+      "entries": 11261,
+      "counts_match": true
+    }
+  }
+}
+52	conditionals	semantic value	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "semantic value",
+    "id": "t-af0ddf5ee8b9edb4",
+    "check": {
+      "entries": 11262,
+      "counts_match": true
+    }
+  }
+}
+53	coercion	normative facts	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "normative facts",
+    "id": "t-f98e24c93d5ad3d4",
+    "check": {
+      "entries": 11263,
+      "counts_match": true
+    }
+  }
+}
+54	change	counterpart theory	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "counterpart theory",
+    "id": "t-e7ecffd1bbec476b",
+    "check": {
+      "entries": 11264,
+      "counts_match": true
+    }
+  }
+}
+55	citizenship	political rights	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "political rights",
+    "id": "t-0c9792e264c81ce6",
+    "check": {
+      "entries": 11265,
+      "counts_match": true
+    }
+  }
+}
+56	causal-models	ordered pairs	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "ordered pairs",
+    "id": "t-f729b259b9627b8e",
+    "check": {
+      "entries": 11266,
+      "counts_match": true
+    }
+  }
+}
+57	carnap	formal languages	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "formal languages",
+    "id": "t-710939c021a802f2",
+    "check": {
+      "entries": 11267,
+      "counts_match": true
+    }
+  }
+}
+58	chisholm	intentional objects	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "intentional objects",
+    "id": "t-0273cec4d4acf67d",
+    "check": {
+      "entries": 11268,
+      "counts_match": true
+    }
+  }
+}
+59	chisholm	Leibniz’s law	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "Leibniz’s law",
+    "id": "t-ef738be2c6896c27",
+    "check": {
+      "entries": 11269,
+      "counts_match": true
+    }
+  }
+}
+60	category-theory	morphisms	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "morphisms",
+    "id": "t-b99e19f53623a16e",
+    "check": {
+      "entries": 11270,
+      "counts_match": true
+    }
+  }
+}
+61	capitalism	basic rights	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "basic rights",
+    "id": "t-7e9c7c7434e1dfb4",
+    "check": {
+      "entries": 11271,
+      "counts_match": true
+    }
+  }
+}
+62	church	received view	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "received view",
+    "id": "t-e311382e9ab44f4b",
+    "check": {
+      "entries": 11272,
+      "counts_match": true
+    }
+  }
+}
+63	contract-law	brute luck	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "brute luck",
+    "id": "t-e12b1898bc4b65dc",
+    "check": {
+      "entries": 11273,
+      "counts_match": true
+    }
+  }
+}
+64	certainty	mathematical knowledge	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "mathematical knowledge",
+    "id": "t-1f56ea5eea9fea3e",
+    "check": {
+      "entries": 11274,
+      "counts_match": true
+    }
+  }
+}
+65	compositionality	sentence meaning	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "sentence meaning",
+    "id": "t-0a746d5ef2d70d51",
+    "check": {
+      "entries": 11275,
+      "counts_match": true
+    }
+  }
+}
+66	capability-approach	metaphysical commitments	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "metaphysical commitments",
+    "id": "t-ca331940f77c67a3",
+    "check": {
+      "entries": 11276,
+      "counts_match": true
+    }
+  }
+}
+67	change	cognitive state	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "cognitive state",
+    "id": "t-825736c20589c963",
+    "check": {
+      "entries": 11277,
+      "counts_match": true
+    }
+  }
+}
+68	categories	dependence relations	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "dependence relations",
+    "id": "t-f6d2be0093cace02",
+    "check": {
+      "entries": 11278,
+      "counts_match": true
+    }
+  }
+}
+69	campanella	divine grace	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "divine grace",
+    "id": "t-310334f5835f6dca",
+    "check": {
+      "entries": 11279,
+      "counts_match": true
+    }
+  }
+}
+70	compositionality	compositional semantics	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "compositional semantics",
+    "id": "t-13b85d062d524d06",
+    "check": {
+      "entries": 11280,
+      "counts_match": true
+    }
+  }
+}
+71	connectives-logic	relevant logic	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "relevant logic",
+    "id": "t-ecc5545a0c7811a1",
+    "check": {
+      "entries": 11281,
+      "counts_match": true
+    }
+  }
+}
+72	croce	universal concepts	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "universal concepts",
+    "id": "t-1e45f372cffa518f",
+    "check": {
+      "entries": 11282,
+      "counts_match": true
+    }
+  }
+}
+73	categories	round square	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "round square",
+    "id": "t-3bae9026bd0cdd8d",
+    "check": {
+      "entries": 11283,
+      "counts_match": true
+    }
+  }
+}
+74	cosmological-argument	contingent beings	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "contingent beings",
+    "id": "t-a172e2c9ad21a199",
+    "check": {
+      "entries": 11284,
+      "counts_match": true
+    }
+  }
+}
+75	chinese-mind	human person	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "human person",
+    "id": "t-f23eeedafe85fa9c",
+    "check": {
+      "entries": 11285,
+      "counts_match": true
+    }
+  }
+}
+76	campanella	four elements	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "four elements",
+    "id": "t-22eeb8e8fb09a2c1",
+    "check": {
+      "entries": 11286,
+      "counts_match": true
+    }
+  }
+}
+77	cosmological-argument	per accidens	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "per accidens",
+    "id": "t-2f97f2fd45fc0354",
+    "check": {
+      "entries": 11287,
+      "counts_match": true
+    }
+  }
+}
+78	causal-models	causal power	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "causal power",
+    "id": "t-d16ebfc9c6675a43",
+    "check": {
+      "entries": 11288,
+      "counts_match": true
+    }
+  }
+}
+79	consciousness-representational	bodily sensations	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "bodily sensations",
+    "id": "t-57158418f19df0f9",
+    "check": {
+      "entries": 11289,
+      "counts_match": true
+    }
+  }
+}
+80	chance-randomness	computable functions	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "computable functions",
+    "id": "t-1faf6dbdcbfbe35c",
+    "check": {
+      "entries": 11290,
+      "counts_match": true
+    }
+  }
+}
+81	chinese-translate-interpret	speaker meaning	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "speaker meaning",
+    "id": "t-ac5a47df4843b1f3",
+    "check": {
+      "entries": 11291,
+      "counts_match": true
+    }
+  }
+}
+82	computer-science	ontological category	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "ontological category",
+    "id": "t-7e6411c6efe39ad2",
+    "check": {
+      "entries": 11292,
+      "counts_match": true
+    }
+  }
+}
+83	certainty	evil demon	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "evil demon",
+    "id": "t-3b4a33c771a44219",
+    "check": {
+      "entries": 11293,
+      "counts_match": true
+    }
+  }
+}
+84	constructivism-metaethics	moral propositions	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "moral propositions",
+    "id": "t-195e1a8cb013ef0a",
+    "check": {
+      "entries": 11294,
+      "counts_match": true
+    }
+  }
+}
+85	chinese-logic-language	deductive reasoning	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "deductive reasoning",
+    "id": "t-58330d35533983fe",
+    "check": {
+      "entries": 11295,
+      "counts_match": true
+    }
+  }
+}
+86	cognitive-science	mental disorders	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "mental disorders",
+    "id": "t-32612f71119a02d8",
+    "check": {
+      "entries": 11296,
+      "counts_match": true
+    }
+  }
+}
+87	continuum-hypothesis	ZFC	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "ZFC",
+    "id": "t-aec5a695c96fe6eb",
+    "check": {
+      "entries": 11297,
+      "counts_match": true
+    }
+  }
+}
+88	cellular-automata	functional roles	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "functional roles",
+    "id": "t-aab35b392fea60fc",
+    "check": {
+      "entries": 11298,
+      "counts_match": true
+    }
+  }
+}
+89	capability-approach	social goods	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "social goods",
+    "id": "t-35ce92861c605558",
+    "check": {
+      "entries": 11299,
+      "counts_match": true
+    }
+  }
+}
+90	consciousness	bridge principles	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "bridge principles",
+    "id": "t-9b06872e9c1993c7",
+    "check": {
+      "entries": 11300,
+      "counts_match": true
+    }
+  }
+}
+91	causation-physics	fundamental properties	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "fundamental properties",
+    "id": "t-ebc47eddea08d8e4",
+    "check": {
+      "entries": 11301,
+      "counts_match": true
+    }
+  }
+}
+92	coercion	normative power	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "normative power",
+    "id": "t-a51040b6e8bb52d7",
+    "check": {
+      "entries": 11302,
+      "counts_match": true
+    }
+  }
+}
+93	capitalism	minimal state	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "minimal state",
+    "id": "t-a62395779d9ef300",
+    "check": {
+      "entries": 11303,
+      "counts_match": true
+    }
+  }
+}
+94	chaos	Lyapunov exponents	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "Lyapunov exponents",
+    "id": "t-19ae2881c7120f5e",
+    "check": {
+      "entries": 11304,
+      "counts_match": true
+    }
+  }
+}
+95	causation-medieval	divine power	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "divine power",
+    "id": "t-0c9a64f5d50fb426",
+    "check": {
+      "entries": 11305,
+      "counts_match": true
+    }
+  }
+}
+96	continuum-hypothesis	Zermelo-Fraenkel set theory	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "Zermelo-Fraenkel set theory",
+    "id": "t-8f8c75bfc0345b71",
+    "check": {
+      "entries": 11306,
+      "counts_match": true
+    }
+  }
+}
+97	cardano	divine omnipotence	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "divine omnipotence",
+    "id": "t-9eaffb24dda4521b",
+    "check": {
+      "entries": 11307,
+      "counts_match": true
+    }
+  }
+}
+98	collective-intentionality	mixed strategy	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "mixed strategy",
+    "id": "t-4cee6e4f14c7ee13",
+    "check": {
+      "entries": 11308,
+      "counts_match": true
+    }
+  }
+}
+99	capitalism	basic income	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "basic income",
+    "id": "t-860b167d01a27168",
+    "check": {
+      "entries": 11309,
+      "counts_match": true
+    }
+  }
+}
+100	copernicus	central fire	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "central fire",
+    "id": "t-6dbecf4a6e560102",
+    "check": {
+      "entries": 11310,
+      "counts_match": true
+    }
+  }
+}
+101	cosmology-theology	omnipotent agent	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "omnipotent agent",
+    "id": "t-e75eda262101f3bc",
+    "check": {
+      "entries": 11311,
+      "counts_match": true
+    }
+  }
+}
+102	category-theory	logical notions	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "logical notions",
+    "id": "t-39d85cb7aabb6313",
+    "check": {
+      "entries": 11312,
+      "counts_match": true
+    }
+  }
+}
+103	compatibilism	rational capacities	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "rational capacities",
+    "id": "t-c0ad68267bba58b7",
+    "check": {
+      "entries": 11313,
+      "counts_match": true
+    }
+  }
+}
+104	consequentialism	greatest happiness	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "greatest happiness",
+    "id": "t-ccf66c0feed87ed7",
+    "check": {
+      "entries": 11314,
+      "counts_match": true
+    }
+  }
+}
+105	cosmology	spacetime structure	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "spacetime structure",
+    "id": "t-a287fcd328ac6153",
+    "check": {
+      "entries": 11315,
+      "counts_match": true
+    }
+  }
+}
+106	camus	morally permissible	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "morally permissible",
+    "id": "t-71eb5768ffddbb4a",
+    "check": {
+      "entries": 11316,
+      "counts_match": true
+    }
+  }
+}
+107	chemistry	water	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "water",
+    "id": "t-0f4168490e38b844",
+    "check": {
+      "entries": 11317,
+      "counts_match": true
+    }
+  }
+}
+108	carnap	empirical knowledge	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "empirical knowledge",
+    "id": "t-017f05fe55405394",
+    "check": {
+      "entries": 11318,
+      "counts_match": true
+    }
+  }
+}
+109	concept-religion	religious faith	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "religious faith",
+    "id": "t-85583d5956bd1f42",
+    "check": {
+      "entries": 11319,
+      "counts_match": true
+    }
+  }
+}
+110	consciousness	multiple realization	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "multiple realization",
+    "id": "t-8b23afb4cf34558d",
+    "check": {
+      "entries": 11320,
+      "counts_match": true
+    }
+  }
+}
+111	carnap	basic laws	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "basic laws",
+    "id": "t-33fd1d72dbb9dd38",
+    "check": {
+      "entries": 11321,
+      "counts_match": true
+    }
+  }
+}
+112	causal-explanation-science	dynamical systems	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "dynamical systems",
+    "id": "t-11646b70d4720ddd",
+    "check": {
+      "entries": 11322,
+      "counts_match": true
+    }
+  }
+}
+113	categories	ten categories	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "ten categories",
+    "id": "t-93138360787e6ada",
+    "check": {
+      "entries": 11323,
+      "counts_match": true
+    }
+  }
+}
+114	consciousness-representational	metaphysical possibility	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "metaphysical possibility",
+    "id": "t-580e4060f6a3376e",
+    "check": {
+      "entries": 11324,
+      "counts_match": true
+    }
+  }
+}
+115	causation-physics	modal properties	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "modal properties",
+    "id": "t-1fd8fb03df94d7c7",
+    "check": {
+      "entries": 11325,
+      "counts_match": true
+    }
+  }
+}
+116	consciousness-intentionality	golden mountain	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "golden mountain",
+    "id": "t-9decf710c5b3cfb4",
+    "check": {
+      "entries": 11326,
+      "counts_match": true
+    }
+  }
+}
+117	campanella	created beings	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "created beings",
+    "id": "t-88b3982828e7de1d",
+    "check": {
+      "entries": 11327,
+      "counts_match": true
+    }
+  }
+}
+118	christiantheology-philosophy	ousia	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "ousia",
+    "id": "t-d785aa05f7147f36",
+    "check": {
+      "entries": 11328,
+      "counts_match": true
+    }
+  }
+}
+119	consciousness-intentionality	phenomenal concepts	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "phenomenal concepts",
+    "id": "t-b476c36c6f86e474",
+    "check": {
+      "entries": 11329,
+      "counts_match": true
+    }
+  }
+}
+120	chinese-metaphysics	inclusive care	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "inclusive care",
+    "id": "t-ed8ddf389db5e357",
+    "check": {
+      "entries": 11330,
+      "counts_match": true
+    }
+  }
+}
+121	consciousness-intentionality	Morning Star	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "Morning Star",
+    "id": "t-ca949ab43e76d70b",
+    "check": {
+      "entries": 11331,
+      "counts_match": true
+    }
+  }
+}
+122	concepts	type token	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "type token",
+    "id": "t-18dbb66fbfbb2679",
+    "check": {
+      "entries": 11332,
+      "counts_match": true
+    }
+  }
+}
+123	cassirer	Newtonian physics	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "Newtonian physics",
+    "id": "t-eac36f05b4dbb99d",
+    "check": {
+      "entries": 11333,
+      "counts_match": true
+    }
+  }
+}
+124	compositionality	conversational implicatures	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "conversational implicatures",
+    "id": "t-fdaff2ac0678b3bd",
+    "check": {
+      "entries": 11334,
+      "counts_match": true
+    }
+  }
+}
+125	clinical-research	belief states	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "belief states",
+    "id": "t-0721cc65a0bb15e9",
+    "check": {
+      "entries": 11335,
+      "counts_match": true
+    }
+  }
+}
+126	cosmological-argument	divine action	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "divine action",
+    "id": "t-4e5b80a886e23f58",
+    "check": {
+      "entries": 11336,
+      "counts_match": true
+    }
+  }
+}
+127	ceteris-paribus	dispositional properties	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "dispositional properties",
+    "id": "t-4082ef4bd108e6a9",
+    "check": {
+      "entries": 11337,
+      "counts_match": true
+    }
+  }
+}
+128	clarke	modal status	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "modal status",
+    "id": "t-7d1db3f137d85e33",
+    "check": {
+      "entries": 11338,
+      "counts_match": true
+    }
+  }
+}
+129	computational-complexity	infinite sets	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "infinite sets",
+    "id": "t-e53e0d1166b41b1a",
+    "check": {
+      "entries": 11339,
+      "counts_match": true
+    }
+  }
+}
+130	campanella	celestial bodies	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "celestial bodies",
+    "id": "t-d3fe65515655cf05",
+    "check": {
+      "entries": 11340,
+      "counts_match": true
+    }
+  }
+}
+131	catharine-macaulay	sexual difference	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "sexual difference",
+    "id": "t-32579ef7d5616ab8",
+    "check": {
+      "entries": 11341,
+      "counts_match": true
+    }
+  }
+}
+132	chinese-logic-language	moral discourse	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "moral discourse",
+    "id": "t-477883f8091616ad",
+    "check": {
+      "entries": 11342,
+      "counts_match": true
+    }
+  }
+}
+133	consciousness-representational	singular proposition	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "singular proposition",
+    "id": "t-3f8006925e094d3c",
+    "check": {
+      "entries": 11343,
+      "counts_match": true
+    }
+  }
+}
+134	counterfactuals	modal knowledge	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "modal knowledge",
+    "id": "t-5b18a021ef962a2f",
+    "check": {
+      "entries": 11344,
+      "counts_match": true
+    }
+  }
+}
+135	concept-evil	normative concepts	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "normative concepts",
+    "id": "t-3ceba5a920dfa386",
+    "check": {
+      "entries": 11345,
+      "counts_match": true
+    }
+  }
+}
+136	clinical-research	mere means	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "mere means",
+    "id": "t-822a59ae4ffe77ed",
+    "check": {
+      "entries": 11346,
+      "counts_match": true
+    }
+  }
+}
+137	categories	individual substances	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "individual substances",
+    "id": "t-fc9e85f3bc8f9bb5",
+    "check": {
+      "entries": 11347,
+      "counts_match": true
+    }
+  }
+}
+138	chinese-logic-language	valid inference	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "valid inference",
+    "id": "t-bb03e1bbe78aac83",
+    "check": {
+      "entries": 11348,
+      "counts_match": true
+    }
+  }
+}
+139	chinese-translate-interpret	abstract ideas	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "abstract ideas",
+    "id": "t-7dc835092106bfdd",
+    "check": {
+      "entries": 11349,
+      "counts_match": true
+    }
+  }
+}
+140	categories	mental concepts	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "mental concepts",
+    "id": "t-ce28cd63acb8f87e",
+    "check": {
+      "entries": 11350,
+      "counts_match": true
+    }
+  }
+}
+141	chinese-logic-language	noun phrases	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "noun phrases",
+    "id": "t-0fcebcd9c0f9dab4",
+    "check": {
+      "entries": 11351,
+      "counts_match": true
+    }
+  }
+}
+142	cardano	simpliciter	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "simpliciter",
+    "id": "t-5c80fd2fc7b34e7d",
+    "check": {
+      "entries": 11352,
+      "counts_match": true
+    }
+  }
+}
+143	chinese-social-political	public good	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "public good",
+    "id": "t-461970ba0aa92665",
+    "check": {
+      "entries": 11353,
+      "counts_match": true
+    }
+  }
+}
+144	chinese-epistemology	cognitive process	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "cognitive process",
+    "id": "t-571be85b53a964f6",
+    "check": {
+      "entries": 11354,
+      "counts_match": true
+    }
+  }
+}
+145	comparative-cognition	cognitive states	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "cognitive states",
+    "id": "t-6e1a3b76f3c97c7e",
+    "check": {
+      "entries": 11355,
+      "counts_match": true
+    }
+  }
+}
+146	category-mistakes	subject term	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "subject term",
+    "id": "t-8e8429252d03453c",
+    "check": {
+      "entries": 11356,
+      "counts_match": true
+    }
+  }
+}
+147	capitalism	welfare state	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "welfare state",
+    "id": "t-dab2aa5c1b1a8703",
+    "check": {
+      "entries": 11357,
+      "counts_match": true
+    }
+  }
+}
+148	chinese-epistemology	white horse	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "white horse",
+    "id": "t-405aea4e7322d1b4",
+    "check": {
+      "entries": 11358,
+      "counts_match": true
+    }
+  }
+}
+149	chinese-translate-interpret	coordinate system	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "coordinate system",
+    "id": "t-4b417ae5c840e05e",
+    "check": {
+      "entries": 11359,
+      "counts_match": true
+    }
+  }
+}
+150	cosmological-argument	unmoved mover	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "unmoved mover",
+    "id": "t-71c93713c375099d",
+    "check": {
+      "entries": 11360,
+      "counts_match": true
+    }
+  }
+}
+151	carnap	equivalence classes	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "equivalence classes",
+    "id": "t-787b6dcef35095b0",
+    "check": {
+      "entries": 11361,
+      "counts_match": true
+    }
+  }
+}
+152	capitalism	legal norms	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "legal norms",
+    "id": "t-68eeb173e1f5b669",
+    "check": {
+      "entries": 11362,
+      "counts_match": true
+    }
+  }
+}
+153	chemistry	simple substances	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "simple substances",
+    "id": "t-a20de29ce09a421c",
+    "check": {
+      "entries": 11363,
+      "counts_match": true
+    }
+  }
+}
+154	causation-physics	epistemic access	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "epistemic access",
+    "id": "t-2f7023785f685a22",
+    "check": {
+      "entries": 11364,
+      "counts_match": true
+    }
+  }
+}
+155	common-knowledge	perceptual knowledge	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "perceptual knowledge",
+    "id": "t-c21d032a8207ce88",
+    "check": {
+      "entries": 11365,
+      "counts_match": true
+    }
+  }
+}
+156	chinese-logic-language	reductio ad absurdum	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "reductio ad absurdum",
+    "id": "t-632802c5f13d43f1",
+    "check": {
+      "entries": 11366,
+      "counts_match": true
+    }
+  }
+}
+157	capitalism	fair equality	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "fair equality",
+    "id": "t-9d816cf2f97f74f4",
+    "check": {
+      "entries": 11367,
+      "counts_match": true
+    }
+  }
+}
+158	causation-regularity	modal notions	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "modal notions",
+    "id": "t-0c0e002123d66d10",
+    "check": {
+      "entries": 11368,
+      "counts_match": true
+    }
+  }
+}
+159	certainty	distinct perception	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "distinct perception",
+    "id": "t-80938c27b9bb209d",
+    "check": {
+      "entries": 11369,
+      "counts_match": true
+    }
+  }
+}
+160	ceteris-paribus	qualitative properties	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "qualitative properties",
+    "id": "t-25f8120cba423cda",
+    "check": {
+      "entries": 11370,
+      "counts_match": true
+    }
+  }
+}
+161	consciousness-intentionality	descriptive psychology	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "descriptive psychology",
+    "id": "t-9b45fc7c4920c0fb",
+    "check": {
+      "entries": 11371,
+      "counts_match": true
+    }
+  }
+}
+162	cosmology-30s	theoretical entities	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "theoretical entities",
+    "id": "t-ae5847a8d0cd3082",
+    "check": {
+      "entries": 11372,
+      "counts_match": true
+    }
+  }
+}
+163	consciousness	prime number	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "prime number",
+    "id": "t-309031fa47e3eee6",
+    "check": {
+      "entries": 11373,
+      "counts_match": true
+    }
+  }
+}
+164	causation-backwards	electromagnetic field	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "electromagnetic field",
+    "id": "t-5b672ccad70c02c9",
+    "check": {
+      "entries": 11374,
+      "counts_match": true
+    }
+  }
+}
+165	church-turing	finite sets	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "finite sets",
+    "id": "t-53f48033d86a475e",
+    "check": {
+      "entries": 11375,
+      "counts_match": true
+    }
+  }
+}
+166	chinese-logic-language	communicative intentions	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "communicative intentions",
+    "id": "t-0af6b3397738ac36",
+    "check": {
+      "entries": 11376,
+      "counts_match": true
+    }
+  }
+}
+167	chisholm	phenomenal states	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "phenomenal states",
+    "id": "t-49a289f9de9bef6a",
+    "check": {
+      "entries": 11377,
+      "counts_match": true
+    }
+  }
+}
+168	clauberg	efficient causation	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "efficient causation",
+    "id": "t-deb78c80c8dee5dc",
+    "check": {
+      "entries": 11378,
+      "counts_match": true
+    }
+  }
+}
+169	church	universal instantiation	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "universal instantiation",
+    "id": "t-7efa223bf3fecaf5",
+    "check": {
+      "entries": 11379,
+      "counts_match": true
+    }
+  }
+}
+170	computational-linguistics	situation semantics	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "situation semantics",
+    "id": "t-53d5bc48e1e0bec8",
+    "check": {
+      "entries": 11380,
+      "counts_match": true
+    }
+  }
+}
+171	causation-physics	black hole	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "black hole",
+    "id": "t-94a28063dcd0030c",
+    "check": {
+      "entries": 11381,
+      "counts_match": true
+    }
+  }
+}
+172	cancer	essential properties	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "essential properties",
+    "id": "t-ad14504f603ff100",
+    "check": {
+      "entries": 11382,
+      "counts_match": true
+    }
+  }
+}
+173	capability-approach	morally relevant	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "morally relevant",
+    "id": "t-c05b5c96e16b31dd",
+    "check": {
+      "entries": 11383,
+      "counts_match": true
+    }
+  }
+}
+174	causation-probabilistic	rational agent	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "rational agent",
+    "id": "t-dce2f40d7c30df60",
+    "check": {
+      "entries": 11384,
+      "counts_match": true
+    }
+  }
+}
+175	critical-theory	thick concepts	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "thick concepts",
+    "id": "t-e308154ef68db932",
+    "check": {
+      "entries": 11385,
+      "counts_match": true
+    }
+  }
+}
+176	causation-medieval	final causes	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "final causes",
+    "id": "t-d64b724790e025e7",
+    "check": {
+      "entries": 11386,
+      "counts_match": true
+    }
+  }
+}
+177	clarke	divine command	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "divine command",
+    "id": "t-a56ea22479b667fb",
+    "check": {
+      "entries": 11387,
+      "counts_match": true
+    }
+  }
+}
+178	consciousness-higher	mental event	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "mental event",
+    "id": "t-4690d168905ff02a",
+    "check": {
+      "entries": 11388,
+      "counts_match": true
+    }
+  }
+}
+179	church-turing	lower bound	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "lower bound",
+    "id": "t-00a5720013f256e8",
+    "check": {
+      "entries": 11389,
+      "counts_match": true
+    }
+  }
+}
+180	cognition-animal	null hypothesis	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "null hypothesis",
+    "id": "t-8e2cdea89c2de84a",
+    "check": {
+      "entries": 11390,
+      "counts_match": true
+    }
+  }
+}
+181	certainty	entailment relation	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "entailment relation",
+    "id": "t-21753aa8dc5d5e4e",
+    "check": {
+      "entries": 11391,
+      "counts_match": true
+    }
+  }
+}
+182	church-turing	primitive recursive functions	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "primitive recursive functions",
+    "id": "t-f4e59f2a18615c73",
+    "check": {
+      "entries": 11392,
+      "counts_match": true
+    }
+  }
+}
+183	computational-linguistics	complex numbers	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "complex numbers",
+    "id": "t-a5ff3ef3600de34b",
+    "check": {
+      "entries": 11393,
+      "counts_match": true
+    }
+  }
+}
+184	compositionality	linguistic community	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "linguistic community",
+    "id": "t-d90b7c5b189cc36c",
+    "check": {
+      "entries": 11394,
+      "counts_match": true
+    }
+  }
+}
+185	category-mistakes	syntactic structure	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "syntactic structure",
+    "id": "t-cc4a9cfdf213d1c6",
+    "check": {
+      "entries": 11395,
+      "counts_match": true
+    }
+  }
+}

@@ -1,0 +1,83 @@
+slug	queue	adjudicated	new_registered	deferred	missing_concept	status	evidence
+certainty	4	4	0	0	0	完成	出口层：merge_request 1／reject_fragment 3
+church	1	1	0	0	0	完成	出口层：deferred 1
+constructivism-metaethics	1	1	0	0	0	完成	出口层：deferred 1
+capability-approach	8	8	0	0	0	完成	出口层：reject_fragment 7／merge_request 1
+camus	5	5	1	0	0	完成	出口层：reject_fragment 4／registered 1
+causation-counterfactual	3	3	0	0	0	完成	出口层：reject_fragment 3
+causal-explanation-science	4	4	1	0	0	完成	出口层：deferred 1／reject_fragment 2／registered 1
+campanella	5	5	1	0	0	完成	出口层：deferred 1／reject_fragment 3／registered 1
+causal-models	3	3	0	0	0	完成	出口层：reject_fragment 3
+cambridge-platonists	5	5	0	0	0	完成	出口层：reject_fragment 5
+carneades	2	2	0	0	0	完成	出口层：reject_fragment 2
+cassirer	5	5	1	0	0	完成	出口层：deferred 1／reject_fragment 3／registered 1
+chemistry	3	3	1	0	0	完成	出口层：reject_fragment 2／registered 1
+clarke	5	5	1	0	0	完成	出口层：reject_fragment 3／merge_request 1／registered 1
+causation-medieval	2	2	0	0	0	完成	出口层：reject_fragment 2
+callicles-thrasymachus	6	6	0	0	0	完成	出口层：reject_fragment 6
+causation-law	3	3	0	0	0	完成	出口层：reject_fragment 3
+carnap	5	5	2	0	0	完成	出口层：registered 2／reject_fragment 3
+cancer	7	7	0	0	0	完成	出口层：reject_fragment 7
+causation-physics	6	6	1	0	0	完成	出口层：deferred 1／reject_fragment 3／registered 1／reject_trunc 1
+chinese-legalism	1	1	0	0	0	完成	出口层：reject_fragment 1
+category-mistakes	1	1	0	0	0	完成	出口层：reject_fragment 1
+capitalism	6	6	0	0	0	完成	出口层：reject_fragment 6
+consciousness-intentionality	5	5	3	0	0	完成	出口层：deferred 1／registered 3／reject_fragment 1
+category-theory	4	4	0	0	0	完成	出口层：reject_fragment 4
+causation-backwards	1	1	0	0	0	完成	出口层：reject_fragment 1
+contract-law	2	2	0	0	0	完成	出口层：merge_request 1／reject_fragment 1
+chinese-logic-language	8	8	0	0	0	完成	出口层：reject_fragment 7／work_line 1
+cellular-automata	3	3	0	0	0	完成	出口层：reject_fragment 2／person_line 1
+contradiction	1	1	0	0	0	完成	出口层：deferred 1
+cloning	2	2	0	0	0	完成	出口层：person_line 1／reject_fragment 1
+causation-mani	2	2	0	0	0	完成	出口层：reject_fragment 2
+chinese-mind	2	2	0	0	0	完成	出口层：reject_fragment 2
+concept-religion	1	1	1	0	0	完成	出口层：registered 1
+consciousness	1	1	1	0	0	完成	出口层：registered 1
+chimeras	4	4	0	0	0	完成	出口层：reject_fragment 4
+chinese-epistemology	4	4	0	0	0	完成	出口层：reject_fragment 4
+chinese-painting-calligraphy	1	1	0	0	0	完成	出口层：reject_fragment 1
+communitarianism	1	1	0	0	0	完成	出口层：reject_fragment 1
+christiantheology-philosophy	4	4	1	0	0	完成	出口层：reject_fragment 3／registered 1
+categories	2	2	1	0	0	完成	出口层：registered 1／reject_fragment 1
+chinese-phil-science	1	1	0	0	0	完成	出口层：reject_fragment 1
+continuity	1	1	0	0	0	完成	出口层：reject_fragment 1
+ceteris-paribus	3	3	1	0	0	完成	出口层：reject_fragment 2／registered 1
+consciousness-representational	1	1	1	0	0	完成	出口层：registered 1
+conway	1	1	0	0	0	完成	出口层：work_line 1
+cardano	1	1	0	0	0	完成	出口层：reject_fragment 1
+conscience-medieval	1	1	0	0	0	完成	出口层：person_line 1
+common-knowledge	2	2	0	0	0	完成	出口层：reject_fragment 2
+causation-regularity	2	2	0	0	0	完成	出口层：reject_fragment 2
+causation-metaphysics	4	4	0	0	0	完成	出口层：reject_fragment 4
+citizenship	4	4	0	0	0	完成	出口层：reject_fragment 4
+collective-intentionality	1	1	0	0	0	完成	出口层：reject_fragment 1
+chinese-room	1	1	0	0	0	完成	出口层：reject_fragment 1
+connectives-logic	2	2	0	0	0	完成	出口层：reject_fragment 2
+chance-randomness	3	3	0	0	0	完成	出口层：reject_fragment 3
+chinese-metaphysics	1	1	1	0	0	完成	出口层：registered 1
+causation-probabilistic	2	2	0	0	0	完成	出口层：reject_fragment 2
+concepts	1	1	1	0	0	完成	出口层：registered 1
+computation-physicalsystems	1	1	0	0	0	完成	出口层：reject_fragment 1
+closure-epistemic	2	2	0	0	0	完成	出口层：reject_fragment 2
+cognition-animal	2	2	0	0	0	完成	出口层：work_line 1／reject_fragment 1
+color	2	2	0	0	0	完成	出口层：reject_fragment 2
+computational-philosophy	1	1	0	0	0	完成	出口层：reject_fragment 1
+cyrenaics	1	1	0	0	0	完成	出口层：reject_fragment 1
+clinical-research	3	3	1	0	0	完成	出口层：reject_fragment 1／person_line 1／registered 1
+comparphil-chiwes	1	1	0	0	0	完成	出口层：reject_fragment 1
+consciousness-temporal	1	1	0	0	0	完成	出口层：reject_fragment 1
+computational-linguistics	2	2	0	0	0	完成	出口层：reject_fragment 2
+compositionality	1	1	1	0	0	完成	出口层：registered 1
+computational-complexity	1	1	0	0	0	完成	出口层：reject_fragment 1
+cosmological-argument	1	1	1	0	0	完成	出口层：registered 1
+chinese-phil-medicine	1	1	0	0	0	完成	出口层：reject_fragment 1
+common-good	1	1	0	0	0	完成	出口层：reject_fragment 1
+chaos	1	1	0	0	0	完成	出口层：reject_fragment 1
+cudworth	1	1	0	0	0	完成	出口层：person_line 1
+conscience	1	1	0	0	0	完成	出口层：reject_fragment 1
+crathorn	1	1	0	0	0	完成	出口层：work_line 1
+childhood	1	1	0	0	0	完成	出口层：reject_fragment 1
+consequentialism-rule	1	1	0	0	0	完成	出口层：reject_fragment 1
+collective-responsibility	1	1	0	0	0	完成	出口层：reject_fragment 1
+civil-disobedience	1	1	0	0	0	完成	出口层：reject_fragment 1

@@ -1385,7 +1385,7 @@
 | animal minds | 非人动物所具有的知觉、情绪与推理等心理生活总体。 | 科学、逻辑与数学.生物哲学 | 关联：comparative cognition；关联：anthropomorphism | I-c b3 裁定（2026-12-29）；首见 comparative-cognition | 2026-12-29 |
 | mathematical ctt | 把直观可计算性等同于递归性或λ可定义性、依据偏于逻辑数学的论题。 | 科学、逻辑与数学.计算与信息哲学 | 上位：Church-Turing thesis；关联：algorithm | I-c b3 裁定（2026-12-29）；首见 computation-physicalsystems | 2026-12-29 |
 | effective procedure | 由有限条明确指令构成、无需洞见即可逐步执行并得出结果的步骤序列。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：algorithm；关联：Church-Turing thesis | I-c b3 裁定（2026-12-29）；首见 computation-physicalsystems | 2026-12-29 |
-| cellular automaton | 由统一规则按邻域状态同步更新的离散格胞阵列所构成的动力学系统。 | 科学、逻辑与数学.计算与信息哲学 | 关联：computation；关联：algorithm | I-c b3 裁定（2026-12-29）；首见 computation-physicalsystems | 2026-12-29 |
+| cellular automata | 由统一规则按邻域状态同步更新的离散格胞阵列所构成的动力学系统。 | 科学、逻辑与数学.计算与信息哲学 | 关联：computation；关联：algorithm | I-c b3 裁定（2026-12-29）；首见 computation-physicalsystems | 2026-12-29 |
 | religio | 罗马宗教语境中的敬拜与虔敬范畴，宗教概念史考察的语言起点。 | 形而上学与认识论.宗教哲学 | 关联：monotheism；关联：definition | I-c b3 裁定（2026-12-29）；首见 concept-religion | 2026-12-29 |
 | supreme deity | 在神性序列中位居最高且被赋予人格与意志的单一存在。 | 形而上学与认识论.宗教哲学 | 关联：monotheism；关联：definition | I-c b3 裁定（2026-12-29）；首见 concept-religion | 2026-12-29 |
 | condemned articles | 一二七七年巴黎谴责所禁止讲授的一批神学与哲学命题。 | 西方哲学史.中世纪哲学 | 关联：censured propositions；关联：arts faculty | I-c b3 裁定（2026-12-29）；首见 condemnation | 2026-12-29 |
@@ -1477,7 +1477,7 @@
 | inferential path | 由原因推及结果所循的推理通路，无需借助因果模型即可刻画。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：causal explanation；关联：regularity theory | I-c b3 裁定（2026-12-29）；首见 causation-regularity:457 | 2026-12-29 |
 | voting rights | 公民依法参与选举、被选举并表达政治意志的资格。 | 价值理论.政治与社会哲学 | 上位：citizenship；关联：social rights | I-c b3 裁定（2026-12-29）；首见 citizenship:171 | 2026-12-29 |
 | clinical benefit | 研究干预对参与者健康或福祉可能带来的正面临床结果。 | 科学、逻辑与数学.医学哲学 | 关联：clinical equipoise；关联：beneficence | I-c b3 裁定（2026-12-29）；首见 clinical-research:27 | 2026-12-29 |
-| correctness criteria | 判定计算系统是否实现其规范所要求功能的标准。 | 科学、逻辑与数学.计算与信息哲学 | 关联：computational problem；关联：abstract machine | I-c b3 裁定（2026-12-29）；首见 computer-science:58 | 2026-12-29 |
+| correctness criterion | 判定计算系统是否实现其规范所要求功能的标准。 | 科学、逻辑与数学.计算与信息哲学 | 关联：computational problem；关联：abstract machine | I-c b3 裁定（2026-12-29）；首见 computer-science:58 | 2026-12-29 |
 | natural advantages | 希腊化伦理学中健康、体力一类合乎自然而值得选取的初始对象。 | 西方哲学史.古代哲学 | 上位：human good；关联：virtue | I-c b3 裁定（2026-12-29）；首见 carneades | 2026-12-29 |
 | genetic conception | 把知识视为思维功能逐步生成对象的历史性构造，而非对既成事实的静态描摹。 | 形而上学与认识论.认识论 | 上位：marburg school；关联：symbolic form | I-c b3 裁定（2026-12-29）；首见 cassirer | 2026-12-29 |
 | modern philosophical idealism | 卡西尔用以概括自文艺复兴至康德、以观念形式结构为枢纽的哲学传统。 | 西方哲学史.近代哲学 | 上位：idealism；关联：transcendental idealism | I-c b3 裁定（2026-12-29）；首见 cassirer | 2026-12-29 |
@@ -1680,7 +1680,7 @@
 | counterfactual agreement | 未必实际发生、仅作为证成装置被设想的契约各方一致同意。 | 价值理论.政治与社会哲学 | 上位：social contract；关联：justificatory problem | I-c b3 裁定（2026-12-29）；首见 contractarianism-contemporary | 2026-12-29 |
 | created nature | 康威三层存在论中低于中间本性、由心灵与身体构成的被造层次。 | 西方哲学史.近代哲学 | 关联：middle nature；关联：third species | I-c b3 裁定（2026-12-29）；首见 conway | 2026-12-29 |
 | criminal proceedings | 刑事司法中由国家机关对被告提起追诉、要求其在法庭上作答的程序。 | 价值理论.法哲学 | 关联：mens rea；关联：actus reus | I-c b3 裁定（2026-12-29）；首见 criminal-law | 2026-12-29 |
-| criminal liability | 行为人因实施符合构成要件的违法行为而应承担刑法上的不利后果。 | 价值理论.法哲学 | 关联：mens rea；关联：retributivism | I-c b3 裁定（2026-12-29）；首见 criminal-law | 2026-12-29 |
+| criminal responsibility | 行为人因实施符合构成要件的违法行为而应承担刑法上的不利后果。 | 价值理论.法哲学 | 关联：mens rea；关联：retributivism | I-c b3 裁定（2026-12-29）；首见 criminal-law | 2026-12-29 |
 | curial view | 主张刑法的独特功能在于把疑犯传唤到法庭、令其对自身行为作出交代的说明。 | 价值理论.法哲学 | 关联：culpability；关联：retributivism | I-c b3 裁定（2026-12-29）；首见 criminal-law | 2026-12-29 |
 | curry-paradox lemma | 在特定理论中，若条件句同时满足同一律与收缩，则任一语句皆可导出的引理。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：Curry's paradox；关联：contraction | I-c b3 裁定（2026-12-29）；首见 curry-paradox | 2026-12-29 |
 | troubling claim | 对每一理论，只要存在柯里语句即可导出矛盾结论的定理陈述。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：Curry's paradox；关联：modus ponens | I-c b3 裁定（2026-12-29）；首见 curry-paradox | 2026-12-29 |
@@ -1984,3 +1984,184 @@
 | time perception | 对事件先后、时距与持续长短的知觉。 | 形而上学与认识论.心灵哲学 | 上位：temporal experience；关联：specious present；关联：temporal illusions | I-c b6 裁定（2026-12-29）；首见 consciousness-temporal:567 | 2026-12-29 |
 | temporal spread | 内容在时间上铺展开来、其各部分被一同把握而非依次单独给予的分布形态。 | 形而上学与认识论.心灵哲学 | 关联：temporal experience；关联：retentional model；关联：extended contents；关联：temporally extended | I-c b6 裁定（2026-12-29）；首见 consciousness-temporal:57 | 2026-12-29 |
 | weak links | 连接相识而非密友、能较快跨越不同群体的社会关系纽带。 | 科学、逻辑与数学.社会科学哲学 | 关联：common knowledge；关联：collective action | I-c b6 裁定（2026-12-29）；首见 common-knowledge:660 | 2026-12-29 |
+| aesthetic qualities | 使对象成为审美对象的性质，如美与崇高 | 价值理论.美学 |  | D1 | condillac |
+| abstract ideas | 洛克用以说明普遍概念来源的心灵操作产物：个别观念经分离特殊成分后留下的普遍代表 | 西方哲学史.近代哲学 | 关联：idea | D2 | chinese-translate-interpret |
+| Bell theorem | 证明定域隐变量理论与量子力学预言不可同时成立的定理 | 科学、逻辑与数学.物理科学哲学 |  | D1 | chance-randomness |
+| Black Holes | 引力极强、连光也无法逃逸的时空区域 | 科学、逻辑与数学.物理科学哲学 |  | D1 | causation-physics |
+| bodily sensation | 起源于身体部位的感觉内容，如痛感与触感 | 形而上学与认识论.心灵哲学 |  | D1 | consciousness-representational |
+| basic rights | 作为其他权利前提、不可让渡的核心权利 | 价值理论.政治与社会哲学 |  | D1 | capitalism |
+| brute luck | 非由当事人选择而降临的运气结果 | 价值理论.政治与社会哲学 |  | D1 | contract-law |
+| bridge principles | 连接物理层面与意识层面的心理物理规律 | 形而上学与认识论.心灵哲学 |  | D1 | consciousness |
+| basic income | 无条件定期发放给全体成员以满足基本生活的收入 | 价值理论.政治与社会哲学 |  | D1 | capitalism |
+| basic laws | 作为理论体系公理基础、不待他律推出的定律 | 科学、逻辑与数学.一般科学哲学 |  | D1 | carnap |
+| causal powers | 对象据其本性而可产生特定效果的实在能力 | 形而上学与认识论.形而上学 |  | D1 | causal-models |
+| clear and distinct perception | 笛卡尔认识论中清晰可辨、不可与他物相混的知觉 | 西方哲学史.近代哲学 |  | D1 | certainty |
+| cognitive processes | 由感知、记忆、推理等构成的信息加工过程 | 科学、逻辑与数学.认知科学哲学 |  | D1 | chinese-epistemology |
+| computable function | 存在有效算法在有限步内求得其值的函数 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | chance-randomness |
+| consequence relation | 逻辑学中刻画前提集与结论之间推演有效性的结构 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | connectives-logic |
+| causal efficacy | 原因产生或带来其效果的能力 | 形而上学与认识论.形而上学 |  | D1 | cancer |
+| circular motion | 物体沿圆周轨迹运行的运动形式 | 科学、逻辑与数学.物理科学哲学 |  | D1 | copernicus |
+| cultural appropriation | 一个文化群体采纳另一文化群体文化要素的现象 | 价值理论.政治与社会哲学 |  | D1 | culture |
+| counterpart theory | 以跨世界对应体而非同一对象来解释模态的形而上学理论 | 形而上学与认识论.形而上学 |  | D1 | change |
+| compositional semantics | 主张复合表达式意义由其成分意义与组合规则决定的语义理论 | 形而上学与认识论.语言哲学 |  | D1 | compositionality |
+| contingent beings | 存在但本性上可以不存在的受造存在者 | 西方哲学史.中世纪哲学 |  | D1 | cosmological-argument |
+| central fire | 毕达哥拉斯派宇宙论中位于中心、地球绕其运转的火 | 西方哲学史.古代哲学 |  | D1 | copernicus |
+| created beings | 由神从无中创造而获得存在的存在者 | 西方哲学史.中世纪哲学 |  | D1 | campanella |
+| conversational implicatures | 说话者借违反会话准则而隐含传达的意义 | 形而上学与认识论.语言哲学 |  | D1 | compositionality |
+| celestial bodies | 位于地球大气层之外、按力学规律运行的自然物体，如恒星与行星 | 科学、逻辑与数学.物理科学哲学 | 上位：natural philosophy；关联：celestial spheres；关联：celestial mechanics | D1 | campanella |
+| coordinate system | 用以标定空间中位置与方向的参照框架 | 科学、逻辑与数学.物理科学哲学 |  | D1 | chinese-translate-interpret |
+| communicative intentions | 说话者借话语使听者识别其意图的意图 | 形而上学与认识论.语言哲学 |  | D1 | chinese-logic-language |
+| complex numbers | 由实部与虚部构成、含虚数单位的数 | 科学、逻辑与数学.数学哲学 |  | D1 | computational-linguistics |
+| deductive inference | 由前提必然推出结论的推理 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | chinese-logic-language |
+| doxastic states | 主体对命题持相信态度时所处的心理状态 | 形而上学与认识论.心灵哲学 |  | D1 | clinical-research |
+| dependence relations | 一事物的存在或性质以另一事物为条件的本体论关系 | 形而上学与认识论.形而上学 |  | D1 | categories |
+| divine grace | 神无偿赐予受造者的救恩助力 | 形而上学与认识论.宗教哲学 |  | D1 | campanella |
+| divine power | 神按其意志施行作为的能力 | 西方哲学史.中世纪哲学 |  | D1 | causation-medieval |
+| divine omnipotence | 神能施行一切逻辑上可能之事的能力 | 形而上学与认识论.宗教哲学 | 关联：divine power | D1 | cardano |
+| divine action | 神在世间施行作为的方式与因果地位 | 形而上学与认识论.宗教哲学 |  | D1 | cosmological-argument |
+| dispositional properties | 对象在特定条件下倾向于显现某效果的属性 | 形而上学与认识论.形而上学 |  | D1 | ceteris-paribus |
+| descriptive psychology | 胡塞尔所倡的以描述本质结构而非因果解释为方法的心理学 | 西方哲学史.现代哲学 |  | D1 | consciousness-intentionality |
+| divine command | 神所颁布、构成道德义务之根据的命令 | 形而上学与认识论.宗教哲学 |  | D1 | clarke |
+| epistemic virtue | 使认知者倾向于获得真知的品质，如开放与审慎 | 形而上学与认识论.认识论 |  | D1 | cognition-animal |
+| equivalence class | 在等价关系下彼此等价的所有元素构成的集合 | 科学、逻辑与数学.数学哲学 |  | D1 | carnap |
+| essential property | 对象若失去即不再是其自身的那些性质 | 形而上学与认识论.形而上学 |  | D1 | cancer |
+| evaluative judgments | 表达价值评价而非单纯描述的判断 | 价值理论.元伦理学 | 关联：normative judgments | D1 | contextualism-epistemology |
+| emotional state | 主体的情绪性心理状态，如恐惧与愤怒 | 形而上学与认识论.心灵哲学 |  | D1 | cognition-animal |
+| evil demon | 笛卡尔怀疑论证中可能系统欺骗感官的欺骗者 | 西方哲学史.近代哲学 | 关联：certainty | D1 | certainty |
+| empirical knowledge | 由经验观察与实验所支撑的知识 | 形而上学与认识论.认识论 |  | D1 | carnap |
+| epistemic access | 认知者得以接近、获取并检验某信息的通道与条件 | 形而上学与认识论.认识论 |  | D1 | causation-physics |
+| electromagnetic field | 由电场与磁场统一描述、在空间传播的物理场 | 科学、逻辑与数学.物理科学哲学 |  | D1 | causation-backwards |
+| efficient causation | 由原因作用于质料而带来变化的那种因果性 | 西方哲学史.中世纪哲学 |  | D1 | clauberg |
+| entailment relation | 前提真时结论必真这一逻辑关系 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | certainty |
+| final cause | 事物为之而存在或生成的目的性因由 | 西方哲学史.中世纪哲学 |  | D1 | causation-medieval |
+| fixed-point | 在某种变换下映射到自身而不变的元素 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | common-knowledge |
+| formal language | 由明确句法与语义规则定义的人工语言系统 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | carnap |
+| functional role | 一个状态在系统整体因果组织中所居的位置 | 形而上学与认识论.心灵哲学 |  | D1 | cellular-automata |
+| fine arts | 以审美价值为主要目的、区别于实用技艺的艺术门类 | 价值理论.美学 |  | D1 | creativity |
+| field equations | 描述场在时空中如何随物质分布而变化的方程 | 科学、逻辑与数学.物理科学哲学 |  | D1 | causation-mani |
+| four elements | 古希腊自然哲学中构成万物的土、水、气、火四种基本物 | 西方哲学史.古代哲学 |  | D1 | campanella |
+| fundamental properties | 不由更深层性质构成、构成万物之基的物理性质 | 科学、逻辑与数学.物理科学哲学 |  | D1 | causation-physics |
+| fair equality | 在机会分配上要求实质平等而非仅形式开放的原则 | 价值理论.政治与社会哲学 |  | D1 | capitalism |
+| finite sets | 元素个数为某个自然数的集合 | 科学、逻辑与数学.数学哲学 |  | D1 | church-turing |
+| gravitational field | 描述质量在空间各点所产生的引力作用的场 | 科学、逻辑与数学.物理科学哲学 |  | D1 | causation-physics |
+| greatest happiness | 功利主义原理中作为道德标准的幸福总量最大化 | 价值理论.规范伦理学 |  | D1 | consequentialism |
+| golden mountain | 作为不存在对象范例、由金与山复合而成的虚构物 | 形而上学与认识论.语言哲学 |  | D1 | consciousness-intentionality |
+| historical knowledge | 关于过去事件与过程的认知及其辩护 | 形而上学与认识论.认识论 |  | D1 | collingwood |
+| human person | 具有自我意识与道德地位的人类个体 | 价值理论.规范伦理学 |  | D1 | chinese-mind |
+| initial condition | 动力系统中演化开始时所处的状态取值 | 科学、逻辑与数学.物理科学哲学 |  | D1 | causal-explanation-science |
+| individual substance | 承载属性并独立自存的个别存在者 | 形而上学与认识论.形而上学 | 关联：primary substance | D1 | condillac |
+| Intrinsic properties | 不依赖对象与他物关系即具有的性质 | 形而上学与认识论.形而上学 |  | D1 | cancer |
+| infinite sets | 元素个数不能与任何自然数一一对应、因而不能按序枚举的集合 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：Set Theory；关联：cardinality | D1 | computational-complexity |
+| Kripke model | 用以刻画可能世界间可及关系与命题真值的语义结构 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | computational-complexity |
+| kinetic theory | 以分子运动解释物质热力学性质的理论 | 科学、逻辑与数学.物理科学哲学 |  | D1 | chemistry |
+| logical connective | 把简单命题组合为复合命题的逻辑常项 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | carnap |
+| logical truth | 仅凭逻辑形式而为真的命题 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | ceteris-paribus |
+| logical properties | 命题或推理形式所具有的必然性等逻辑特征 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | connectives-logic |
+| Leibniz’s law | 不可分辨者同一原理：若两对象一切性质相同则为同一对象 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | chisholm |
+| logical notions | 逻辑常项所指称的概念，如否定、合取与全称量化 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | category-theory |
+| legal norms | 由国家强制力保障、规定权利义务的规范 | 价值理论.法哲学 |  | D1 | capitalism |
+| lower bound | 集合中不大于其余所有元素的那个元素 | 科学、逻辑与数学.数学哲学 |  | D1 | church-turing |
+| linguistic community | 共享同一语言及其使用规范的人群 | 形而上学与认识论.语言哲学 |  | D1 | compositionality |
+| measurement result | 量子测量中仪器所记录的确定结果 | 科学、逻辑与数学.物理科学哲学 |  | D1 | causal-models |
+| mental disorder | 影响认知、情绪或行为的、按诊断标准界定的病理状态 | 科学、逻辑与数学.认知科学哲学 |  | D1 | cognitive-science |
+| moral principle | 为道德判断与行为提供基本规范的一般性命题 | 价值理论.规范伦理学 |  | D1 | cambridge-platonists |
+| moral virtue | 使持有者倾向作出道德上正当行为的内在品质 | 价值理论.规范伦理学 | 关联：moral principles | D1 | chinese-epistemology |
+| morphism | 范畴论中保持结构、连接对象的结构保持映射 | 科学、逻辑与数学.数学哲学 |  | D1 | category-theory |
+| moral progress | 道德信念与实践随时间朝向更善状态的变化 | 价值理论.元伦理学 |  | D1 | catharine-macaulay |
+| material substance | 由物质构成、具有广延的实体 | 形而上学与认识论.形而上学 | 关联：individual substance | D1 | clauberg |
+| macroscopic objects | 在人类感知尺度上可观测的物体 | 科学、逻辑与数学.物理科学哲学 |  | D1 | constructive-empiricism |
+| mathematical knowledge | 关于数学对象与定理的、具必然性的知识 | 科学、逻辑与数学.数学哲学 |  | D1 | certainty |
+| metaphysical commitments | 一个理论在存在论上所必须承认的实体或范畴 | 科学、逻辑与数学.一般科学哲学 |  | D1 | capability-approach |
+| moral propositions | 表达道德判断、可真可假的命题 | 价值理论.元伦理学 |  | D1 | constructivism-metaethics |
+| minimal state | 仅承担保护与契约执行职能、不涉再分配的国家 | 价值理论.政治与社会哲学 |  | D1 | capitalism |
+| mixed strategy | 博弈者以概率分布随机选取多个纯策略的策略 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | collective-intentionality |
+| morally permissible | 不为任何道德理由所禁止的行为属性 | 价值理论.规范伦理学 |  | D1 | camus |
+| multiple realization | 同一心理状态可由多种不同物理基础实现的性质 | 形而上学与认识论.心灵哲学 |  | D1 | consciousness |
+| metaphysical possibility | 在形而上学上不自相矛盾而可能成立的事态 | 形而上学与认识论.形而上学 |  | D1 | consciousness-representational |
+| modal properties | 对象所具有的必然性或可能性特征 | 形而上学与认识论.形而上学 |  | D1 | causation-physics |
+| Morning Star | 作为同一对象不同指称范例、与暮星同指金星的名称 | 形而上学与认识论.语言哲学 |  | D1 | consciousness-intentionality |
+| modal status | 一个命题或事态在模态上所处的地位 | 形而上学与认识论.形而上学 |  | D1 | clarke |
+| moral discourse | 围绕道德评价与规范主张展开的言语实践，商谈伦理与元伦理学的分析单位 | 价值理论.元伦理学 | 关联：discourse ethics；关联：moral judgment | D1 | chinese-logic-language |
+| modal knowledge | 关于何者可能、何者必然的认知，区别于对现实情形的经验观察 | 形而上学与认识论.认识论 | 关联：modal logic；关联：modal realism | D2 | counterfactuals |
+| mere means | 仅被当作实现他人目的的工具、未同时被尊重为目的本身的对待方式 | 价值理论.规范伦理学 | 关联：categorical imperative；关联：normative ethics | D2 | clinical-research |
+| mental concepts | 用以归属信念、知道、意愿等状态与能力的语汇，其逻辑地位属行为倾向而非内在实体 | 形而上学与认识论.心灵哲学 | 上位：concept；关联：mind | D2 | categories |
+| modal notions | 必然、可能等刻画事态模态地位的概念族 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | causation-regularity |
+| morally relevant | 在道德评价中应予考虑、能改变道德判断的特征 | 价值理论.规范伦理学 |  | D1 | capability-approach |
+| mental event | 在时间中发生、具有心理内容的事件 | 形而上学与认识论.心灵哲学 |  | D1 | consciousness-higher |
+| natural language | 在语言社群中自然形成并世代传承的语言系统 | 形而上学与认识论.语言哲学 |  | D1 | carnap |
+| null hypotheses | 统计检验中假定不存在效应的待检验命题 | 科学、逻辑与数学.一般科学哲学 |  | D1 | cognition-animal |
+| normative reasons | 为行动或态度提供规范性支持的理由 | 价值理论.规范伦理学 | 关联：practical reasons | D1 | capitalism |
+| natural kind terms | 指称自然界中真实类别的语词，如“水”“虎” | 形而上学与认识论.语言哲学 |  | D1 | ceteris-paribus |
+| normative judgments | 对行为或事态作出应当与否评价的判断 | 价值理论.元伦理学 |  | D1 | collective-intentionality |
+| normative facts | 关于应当与理由的、可作为规范性判断依据的事实 | 价值理论.元伦理学 |  | D1 | coercion |
+| normative power | 改变他人规范性地位或义务关系的能力 | 价值理论.法哲学 |  | D1 | coercion |
+| Newtonian physics | 以绝对时空与万有引力为基石的经典物理学体系 | 科学、逻辑与数学.物理科学哲学 |  | D1 | cassirer |
+| normative concepts | 表达应当、理由与评价的范畴，与描述性范畴相对而自成一体 | 价值理论.元伦理学 | 上位：concept；关联：normativity；关联：normative reason | D2 | concept-evil |
+| noun phrases | 以名词为中心语、带限定或修饰成分、在句中充当论元的句法单位 | 形而上学与认识论.语言哲学 | 上位：phrase structure；关联：common noun | D2 | chinese-logic-language |
+| ontological categories | 划分存在者类型的最一般范畴 | 形而上学与认识论.形而上学 |  | D1 | computer-science |
+| ontological question | 关于何物存在及其存在方式的问题 | 形而上学与认识论.形而上学 |  | D1 | carnap |
+| ordered pairs | 由两个元素按次序构成、次序不同即为不同对象的集合论构型 | 科学、逻辑与数学.数学哲学 |  | D1 | causal-models |
+| omnipotent agent | 作为一切可能事态之最终决定根据、按意志施行作为的行动者 | 形而上学与认识论.宗教哲学 |  | D1 | cosmology-theology |
+| ousia | 希腊语中指实体或本质，亚里士多德第一哲学的核心范畴 | 西方哲学史.古代哲学 |  | D1 | christiantheology-philosophy |
+| phenomenal concept | 主体用以把握自身经验现象特征的概念 | 形而上学与认识论.心灵哲学 |  | D1 | consciousness-intentionality |
+| physical object | 占据时空位置、可由物理科学描述的实在物 | 形而上学与认识论.形而上学 |  | D1 | carnap |
+| primitive recursive function | 由初始函数经复合与原始递归生成的函数类 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | church-turing |
+| probability distribution | 把概率指派给随机变量各取值或取值集合的函数 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | causal-models |
+| proper name | 直接指称特定个体而不依赖描述内容的表达式 | 形而上学与认识论.语言哲学 | 关联：definite description | D1 | categories |
+| propositional attitude | 主体对命题所持的相信、欲求等心理状态 | 形而上学与认识论.心灵哲学 |  | D1 | chinese-room |
+| proper parts | 整体中区别于整体自身、构成该整体的部分 | 形而上学与认识论.形而上学 | 关联：mereology | D1 | computational-linguistics |
+| practical reasons | 为行动提供动因或辩护的理由 | 价值理论.规范伦理学 | 关联：normative reasons | D1 | catharine-macaulay |
+| probability calculus | 规定概率公理与运算规则的形式系统 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | carnap |
+| philosophical logic | 以哲学分析为目的研究逻辑形式与模态的学科 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | clauberg |
+| pure mathematics | 不以经验应用为目的、研究抽象结构与关系的数学分支 | 科学、逻辑与数学.数学哲学 |  | D1 | cassirer |
+| phenomenal world | 作为经验显现之总体的现象界 | 西方哲学史.近代哲学 |  | D1 | cassirer |
+| political rights | 个人在政治共同体中参与与受保障的权利 | 价值理论.政治与社会哲学 |  | D1 | citizenship |
+| per accidens | 依偶性而成立而非依本质成立的存在方式 | 西方哲学史.中世纪哲学 |  | D1 | cosmological-argument |
+| public good | 社会成员共同享有、通常由政府提供的公共福祉 | 价值理论.政治与社会哲学 |  | D1 | chinese-social-political |
+| perceptual knowledge | 以知觉经验为基础而获得并得到辩护的知识 | 形而上学与认识论.认识论 |  | D1 | common-knowledge |
+| prime number | 只能被 1 与其自身整除的自然数 | 科学、逻辑与数学.数学哲学 |  | D1 | cellular-automata |
+| phenomenal states | 具有特有主观感受性质的心理状态 | 形而上学与认识论.心灵哲学 |  | D1 | chisholm |
+| qualitative properties | 以感受质或其他非量化的方式呈现的性质 | 科学、逻辑与数学.一般科学哲学 |  | D1 | ceteris-paribus |
+| rational agents | 能依据理由进行推理并据此行动的能动者 | 形而上学与认识论.行动哲学 |  | D1 | causation-probabilistic |
+| reductio / reductio ad absurdum | 由假定命题推出矛盾以证明其假的论证形式 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | chinese-logic-language |
+| relative frequency | 事件在重复试验序列中出现的次数比例 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | chance-randomness |
+| relevance logic | 要求前提与结论之间有内容相干性的非经典逻辑 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | connectives-logic |
+| received view | 某一时期科学共同体普遍接受的理论框架 | 科学、逻辑与数学.一般科学哲学 |  | D1 | church |
+| round square | 既圆又方、在逻辑上不可能存在的对象 | 形而上学与认识论.形而上学 |  | D1 | categories |
+| rational capacities | 主体据以识别与回应理由的能力 | 形而上学与认识论.行动哲学 |  | D1 | compatibilism |
+| religious faith | 不依赖充分证据而对神圣者所持的信受态度 | 形而上学与认识论.宗教哲学 |  | D1 | concept-religion |
+| semantic values | 语言表达式对句子真值真值条件所作贡献的语义对象 | 形而上学与认识论.语言哲学 |  | D1 | conditionals |
+| speaker's meaning | 说话者在特定语境中借话语所意图传达的意义 | 形而上学与认识论.语言哲学 |  | D1 | chinese-translate-interpret |
+| species concept | 界定生物物种边界与判定标准的理论构念 | 科学、逻辑与数学.生物哲学 |  | D1 | chemistry |
+| stem cell | 具有自我更新与分化为多种细胞类型能力的未特化细胞 | 科学、逻辑与数学.生物哲学 |  | D1 | cancer |
+| sentence meaning | 句子依其构成成分与规则而具有的字面意义 | 形而上学与认识论.语言哲学 |  | D1 | compositionality |
+| social goods | 可在社会分配中分配、用以实现人的能力的资源 | 价值理论.政治与社会哲学 |  | D1 | capability-approach |
+| spacetime structure | 时空的几何与拓扑结构及其与物质的关联 | 科学、逻辑与数学.物理科学哲学 |  | D1 | cosmology |
+| sexual difference | 两性在身体形态与社会角色上的差别，女性主义理论用以批判性别中立假定的核心范畴 | 价值理论.性别、种族与性哲学 | 关联：feminist philosophy；关联：gender identity | D2 | catharine-macaulay |
+| singular proposition | 以某一特定个体为构成成分、关于该对象而非整类对象的命题 | 形而上学与认识论.语言哲学 | 上位：proposition；关联：singular term | D1 | consciousness-representational |
+| simpliciter | 不附加任何限定条件、无条件地成立的方式 | 西方哲学史.中世纪哲学 |  | D1 | cardano |
+| subject term | 直言命题中所述说的对象所在的词项 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | category-mistakes |
+| simple substances | 不能再分解为更基本成分、仅由一种元素构成的物质 | 科学、逻辑与数学.物理科学哲学 |  | D1 | chemistry |
+| situation semantics | 以情境与信息关系为基本语义单位的语义理论 | 形而上学与认识论.语言哲学 |  | D1 | computational-linguistics |
+| syntactic structure | 表达式各成分按语法规则组成层级结构的组织方式 | 形而上学与认识论.语言哲学 |  | D1 | category-mistakes |
+| thick concept | 同时含描述内容与评价意涵的概念，如“残忍” | 价值理论.元伦理学 |  | D1 | critical-theory |
+| ten categories | 亚里士多德所分实体、性质、关系等十类存在范畴 | 西方哲学史.古代哲学 |  | D1 | categories |
+| type token | 区分普遍性的类与其个别实例这一形而上学区分的术语 | 形而上学与认识论.形而上学 |  | D1 | concepts |
+| theoretical entities | 理论为解释观察现象而设定了的不可直接观察的实体 | 科学、逻辑与数学.一般科学哲学 |  | D1 | cosmology-30s |
+| universal concepts | 可为多个个别事物共同分有的普遍性概念 | 形而上学与认识论.形而上学 |  | D1 | croce |
+| unmoved mover | 自身不动而使万物运动的终极原因，亚里士多德的第一推动者 | 西方哲学史.古代哲学 |  | D1 | cosmological-argument |
+| universal instantiation | 由全称命题推出其任一实例的推理规则 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | church |
+| valid inference | 前提真时结论必真的推理形式，其有效性由形式而非内容决定 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：validity；关联：logical form | D2 | chinese-logic-language |
+| water | 由 H₂O 分子构成、在标准条件下为液体的自然种类物 | 科学、逻辑与数学.物理科学哲学 |  | D1 | chemistry |
+| welfare state | 以保障公民基本福利为职责、介入再分配的国家形态 | 价值理论.政治与社会哲学 |  | D1 | capitalism |
+| white horse | 公孙龙用以论证“马”之名不能兼指特定形色之马的那个范畴 | 哲学传统.中国哲学 |  | D1 | chinese-epistemology |
+| ZFC | 由策梅洛—弗兰克尔公理与选择公理构成的集合论公理系统 | 科学、逻辑与数学.数学哲学 |  | D1 | continuum-hypothesis |
+| Zermelo-Fraenkel set theory | 以分层公理避免悖论、构成现代集合论基础的公理系统 | 科学、逻辑与数学.数学哲学 | 关联：ZFC | D1 | continuum-hypothesis |
+| moral sense | 主体据以直接辨别道德善恶的内在知觉能力 | 价值理论.元伦理学 |  | D1 | moral-responsibility-empirical |
+| prima facie duty | 在其他条件不变时成立、可被更强的相反义务推翻的义务 | 价值理论.规范伦理学 |  | D1 | intuitionism-ethics |
+| real numbers | 可与数轴上的点一一对应、含无理数的完备有序域 | 科学、逻辑与数学.数学哲学 |  | D1 | spacetime-convensimul |
+| sufficient condition | 一旦成立即保证另一事态必然成立的条件 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | computational-complexity |
+| suffrage | 公民依法参与选举并投票的权利 | 价值理论.政治与社会哲学 |  | D1 | schlegel |
+| temporal reflection | 把时间方向反转而保持其余物理量不变的操作 | 科学、逻辑与数学.物理科学哲学 |  | D1 | spacetime-convensimul |
+| decision problem | 判定某对象是否属于给定集合的可计算性问题 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | logic-dynamic |
+| epistemic state | 认知者关于世界的信念与置信度的状态描述 | 形而上学与认识论.认识论 |  | D1 | quantum-bayesian |

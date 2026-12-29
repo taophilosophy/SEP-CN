@@ -1,0 +1,28 @@
+slug	key	type	freq	basis	slice
+cassirer,Space Time,phrase,161,术语性不足：德语 Raum und Zeit 的英文转写，属著作名片段；首见 cassirer,sq1
+carnap,collected works,phrase,129,出版语（Collected Works），属书目，非术语；首见 carnap,sq1
+cohen,Kant’s Account,phrase,97,所有格结构（指康德某论述），属论述名不入术语库；首见 cohen,sq1
+cassirer,Einstein’s theory,phrase,71,所有格结构（指爱因斯坦理论），属理论名归 work_line 口径待统；首见 cassirer,sq1
+campanella,Aristotle’s works,phrase,109,所有格著作集合，属书目归 work_line；首见 campanella；凭据类型：键形核,sq2
+common-good,Aristotle’s view,phrase,84,所有格结构（亚里士多德的观点），非术语；首见 common-good；凭据类型：键形核,sq2
+clarke,Kant’s Views,phrase,83,所有格结构（首字母大写疑为标题），属论述名归 work_line；首见 clarke；凭据类型：键形核,sq2
+cassirer,Kant’s conception,phrase,71,所有格结构（康德的构想），属论述名归 work_line；首见 cassirer；凭据类型：键形核,sq2
+carneades,PH,italic,239,书名缩写：Sextus Empiricus 的 Pyrrhoneae hypotyposes（原文括注 henceforward *PH*）；工作行、不入术语；首见 carneades:49；凭据类型：书名还原核,sq3
+consequence-medieval,summa,phrase,99,书名通称（summa 指《神学大全》类著作），属书目归 work_line；首见 consequence-medieval；凭据类型：键形核,sq3
+cudworth,Plato’s Timaeus,phrase,83,所有格著作名（《蒂迈欧篇》），属书目归 work_line；首见 cudworth；凭据类型：键形核,sq3
+catharine-macaulay,Women’s Rights,phrase,81,著作／运动名（首字母大写），属专名不入术语库；首见 catharine-macaulay；凭据类型：键形核,sq3
+conway,Women Philosophers,phrase,91,书名／群体名（首字母大写），属专名不入术语库；首见 conway；凭据类型：键形核,sq4
+chinese-logic-language,Aristotle’s Logic,phrase,74,所有格著作／学说名，属专名归 work_line；首见 chinese-logic-language；凭据类型：键形核,sq4
+cognition-animal,Darwin’s theory,phrase,73,所有格结构（达尔文理论），属理论名归 work_line；首见 cognition-animal；凭据类型：键形核,sq4
+crathorn,Quaestiones super,phrase,63,拉丁著作名片段（Quaestiones super… 截断），属书目归 work_line；首见 crathorn；凭据类型：键形核,sq4
+categories,Aristotle’s Categories,phrase,179,作品名：亚里士多德《范畴篇》（Categories），按作品行分流；库内 ren-ming-biao／shu-yu-biao 已用“范畴篇”（5 处），译形一致；首见 categories.md:313；凭据类型：作品名核＋库内译形核,sq5
+common-good,NE,italic,88,作品缩写：NE 即亚里士多德《尼各马可伦理学》（NE 1166a1–33），按作品行分流；库内 ren-ming-biao／shu-yu-biao 已用“尼各马可伦理学”（5 处）；首见 common-good.md:81；凭据类型：作品缩写核＋库内译形核,sq5
+creationism,Gifford lectures,phrase,76,讲座系列名（Gifford Lectures，普兰丁格 2005 年于圣安德鲁斯开讲），按作品行分流；先例见 clarke 件 boyle lectures 判 work_line；首见 creationism.md:173；凭据类型：作品名核,sq5
+chinese-logic-language,Euclid’s Elements,phrase,74,作品名：欧几里得《几何原本》（利玛窦、徐光启 1607 年合译），按作品行分流；库内 zh/n/newton-principia.md、zh/shu-yu-biao.md 已用“几何原本”（3 处）；首见 chinese-logic-language.md:71（原文 Euclid’s *Elements*）；凭据类型：作品名核＋库内译形核,sq5
+cohen,Kant’s View,phrase,173,所有格结构（首字母大写疑为标题），属论述名归 work_line；首见 cohen；凭据类型：键形核,sq6
+capitalism,Political Regime,phrase,145,著作名（首字母大写），属书目归 work_line；首见 capitalism；凭据类型：键形核,sq6
+cicero,Plato’s Republic,phrase,88,所有格著作名（《理想国》），属书目归 work_line；首见 cicero；凭据类型：键形核,sq6
+consequence-medieval,Porphyry’s Isagoge,phrase,66,所有格著作名（《波菲利导论》），属书目归 work_line；首见 consequence-medieval；凭据类型：键形核,sq6
+change,Aristotle’s Metaphysics,phrase,172,所有格著作名（《形而上学》），属书目归 work_line；首见 change；凭据类型：键形核,sq7
+campanella,Political Writings,phrase,85,著作名（首字母大写），属书目归 work_line；首见 campanella；凭据类型：键形核,sq7
+collins,Enquiry concerning,phrase,82,著作名片段（Enquiry concerning… 截断），属书目归 work_line；首见 collins；凭据类型：键形核,sq7

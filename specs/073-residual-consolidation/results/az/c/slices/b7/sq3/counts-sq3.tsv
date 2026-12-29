@@ -1,0 +1,88 @@
+slug	queue	adjudicated	new_registered	deferred	missing_concept	status	evidence
+chinese-epistemology	8	8	0	0	0	完成	队列 8 行逐条出口（reject_fragment 7／person_line 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）；人名行 1 条（见 persons-sq3.tsv）
+callicles-thrasymachus	7	7	0	0	0	完成	队列 7 行逐条出口（deferred 1／reject_fragment 6）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+camus	6	6	0	0	0	完成	队列 6 行逐条出口（deferred 2／reject_fragment 3／reject_trunc 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+capability-approach	6	6	1	0	0	完成	队列 6 行逐条出口（registered 1／deferred 1／reject_fragment 4）；入册 1（social goods＝社会善品）；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+cardano	6	6	1	0	0	完成	队列 6 行逐条出口（registered 1／reject_fragment 4／reject_trunc 1）；入册 1（divine omnipotence＝神的全能）；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+carnap	6	6	0	0	0	完成	队列 6 行逐条出口（reject_fragment 6）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+chinese-translate-interpret	6	6	0	0	0	完成	队列 6 行逐条出口（merge_request 1／reject_fragment 4／reject_trunc 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）；并键申请 1 项（见 findings 第 2 节）
+causal-models	5	5	0	0	0	完成	队列 5 行逐条出口（merge_request 1／reject_fragment 4）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）；并键申请 1 项（见 findings 第 2 节）
+causation-regularity	5	5	0	0	0	完成	队列 5 行逐条出口（deferred 1／reject_fragment 4）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+cancer	4	4	0	0	0	完成	队列 4 行逐条出口（reject_fragment 4）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+cassirer	4	4	0	0	0	完成	队列 4 行逐条出口（deferred 1／reject_fragment 3）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+categories	4	4	1	0	0	完成	队列 4 行逐条出口（registered 1／reject_fragment 3）；入册 1（round square＝圆的方）；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+category-mistakes	4	4	0	0	0	完成	队列 4 行逐条出口（reject_fragment 4）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+causation-backwards	4	4	0	0	0	完成	队列 4 行逐条出口（deferred 1／reject_fragment 3）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+causation-law	4	4	0	0	0	完成	队列 4 行逐条出口（reject_fragment 4）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+causation-physics	4	4	1	0	0	完成	队列 4 行逐条出口（registered 1／deferred 1／reject_fragment 2）；入册 1（fundamental properties＝基本性质）；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+certainty	4	4	1	0	0	完成	队列 4 行逐条出口（registered 1／deferred 1／reject_fragment 2）；入册 1（evil demon＝恶魔（恶灵））；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+chinese-logic-language	4	4	0	0	0	完成	队列 4 行逐条出口（merge_request 1／reject_fragment 2／person_line 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）；并键申请 1 项（见 findings 第 2 节）；人名行 1 条（见 persons-sq3.tsv）
+chinese-social-political	4	4	0	0	0	完成	队列 4 行逐条出口（reject_fragment 4）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+cambridge-platonists	3	3	0	0	0	完成	队列 3 行逐条出口（deferred 1／reject_fragment 1／reject_trunc 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+campanella	3	3	1	0	0	完成	队列 3 行逐条出口（registered 1／reject_fragment 2）；入册 1（four elements＝四元素）；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+capitalism	3	3	2	0	0	完成	队列 3 行逐条出口（registered 2／reject_fragment 1）；入册 2（minimal state＝最小国家、basic income＝基本收入）；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+causal-explanation-science	3	3	0	0	0	完成	队列 3 行逐条出口（deferred 1／reject_fragment 2）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+causation-metaphysics	3	3	0	0	0	完成	队列 3 行逐条出口（reject_fragment 3）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+chance-randomness	3	3	0	0	0	完成	队列 3 行逐条出口（merge_request 1／reject_fragment 2）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）；并键申请 1 项（见 findings 第 2 节）
+chimeras	3	3	0	0	0	完成	队列 3 行逐条出口（reject_fragment 3）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+cognitive-science	3	3	0	0	0	完成	队列 3 行逐条出口（deferred 1／merge_request 1／reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）；并键申请 1 项（见 findings 第 2 节）
+communitarianism	3	3	0	0	0	完成	队列 3 行逐条出口（reject_fragment 3）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+carneades	2	2	0	0	0	完成	队列 2 行逐条出口（reject_fragment 1／work_line 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）；作品行 1 条（见 findings 第 4 节）
+catharine-macaulay	2	2	0	0	0	完成	队列 2 行逐条出口（reject_fragment 2）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+causation-medieval	2	2	1	0	0	完成	队列 2 行逐条出口（registered 1／reject_fragment 1）；入册 1（divine power＝神圣能力）；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+cell-biology	2	2	0	0	0	完成	队列 2 行逐条出口（reject_fragment 2）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+cellular-automata	2	2	0	0	0	完成	队列 2 行逐条出口（merge_request 1／reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）；并键申请 1 项（见 findings 第 2 节）
+chinese-metaphysics	2	2	0	0	0	完成	队列 2 行逐条出口（reject_fragment 2）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+chinese-mind	2	2	1	0	0	完成	队列 2 行逐条出口（registered 1／reject_fragment 1）；入册 1（human person＝人（人格意义上的人））；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+chinese-room	2	2	0	0	0	完成	队列 2 行逐条出口（deferred 1／reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+christiantheology-philosophy	2	2	0	0	0	完成	队列 2 行逐条出口（verify 1／reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）；待回源 1 条（见 findings 第 3 节）
+church-turing	2	2	0	0	0	完成	队列 2 行逐条出口（reject_fragment 2）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+civil-rights	2	2	0	0	0	完成	队列 2 行逐条出口（reject_fragment 2）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+cloning	2	2	0	0	0	完成	队列 2 行逐条出口（reject_fragment 2）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+cognition-animal	2	2	0	0	0	完成	队列 2 行逐条出口（reject_fragment 2）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+compatibilism	2	2	1	0	0	完成	队列 2 行逐条出口（registered 1／reject_fragment 1）；入册 1（rational capacities＝理性能力）；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+compositionality	2	2	0	0	0	完成	队列 2 行逐条出口（reject_fragment 2）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+computational-linguistics	2	2	0	0	0	完成	队列 2 行逐条出口（deferred 1／reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+continuum-hypothesis	2	2	2	0	0	完成	队列 2 行逐条出口（registered 2）；入册 2（ZFC＝ZFC、Zermelo-Fraenkel set theory＝策梅洛—弗兰克尔集合论）；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+cosmological-argument	2	2	1	0	0	完成	队列 2 行逐条出口（registered 1／merge_request 1）；入册 1（per accidens＝偶性（per accidens））；deferred 列＝未入队余量 0（出口层 deferred 见前项）；并键申请 1 项（见 findings 第 2 节）
+cosmopolitanism	2	2	0	0	0	完成	队列 2 行逐条出口（reject_fragment 2）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+category-theory	1	1	1	0	0	完成	队列 1 行逐条出口（registered 1）；入册 1（logical notions＝逻辑概念）；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+causation-counterfactual	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+causation-mani	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+ceteris-paribus	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+change	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+chaos	1	1	1	0	0	完成	队列 1 行逐条出口（registered 1）；入册 1（Lyapunov exponents＝李雅普诺夫指数）；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+chemistry	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+childhood	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+chinese-legalism	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+chinese-phil-medicine	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+chinese-phil-science	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+church	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+cicero	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+civic-education	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+clauberg	1	1	0	0	0	完成	队列 1 行逐条出口（deferred 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+closure-epistemic	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+coercion	1	1	1	0	0	完成	队列 1 行逐条出口（registered 1）；入册 1（normative power＝规范性权力）；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+cohen	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+collective-intentionality	1	1	1	0	0	完成	队列 1 行逐条出口（registered 1）；入册 1（mixed strategy＝混合策略）；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+collingwood	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+collingwood-aesthetics	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+collins	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+common-ground-pragmatics	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+computation-physicalsystems	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+computational-philosophy	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+computer-science	1	1	0	0	0	完成	队列 1 行逐条出口（merge_request 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）；并键申请 1 项（见 findings 第 2 节）
+concepts	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+consciousness	1	1	1	0	0	完成	队列 1 行逐条出口（registered 1）；入册 1（bridge principles＝桥接原则）；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+consciousness-17th	1	1	0	0	0	完成	队列 1 行逐条出口（deferred 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+consciousness-representational	1	1	0	0	0	完成	队列 1 行逐条出口（merge_request 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）；并键申请 1 项（见 findings 第 2 节）
+consequence-medieval	1	1	0	0	0	完成	队列 1 行逐条出口（reject_trunc 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+consequentialism	1	1	1	0	0	完成	队列 1 行逐条出口（registered 1）；入册 1（greatest happiness＝最大幸福）；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+constructivism-metaethics	1	1	1	0	0	完成	队列 1 行逐条出口（registered 1）；入册 1（moral propositions＝道德命题）；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+contextualism-epistemology	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+copernicus	1	1	1	0	0	完成	队列 1 行逐条出口（registered 1）；入册 1（central fire＝中心火）；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+cosmology	1	1	1	0	0	完成	队列 1 行逐条出口（registered 1）；入册 1（spacetime structure＝时空结构）；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+cosmology-theology	1	1	1	0	0	完成	队列 1 行逐条出口（registered 1）；入册 1（omnipotent agent＝全能行动者）；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+crescas	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）
+cudworth	1	1	0	0	0	完成	队列 1 行逐条出口（work_line 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）；作品行 1 条（见 findings 第 4 节）
+cyrenaics	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）

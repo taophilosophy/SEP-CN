@@ -1,7 +1,7 @@
 //! D7 W3 收口双向核对——由 `specs/073-residual-consolidation/bin/d7_check.py` 迁移。
 //!
 //! 校验：
-//! 1. `results/d3-cases.md` 判例表 285 行 ↔ `results/d3-collisions.tsv` 285 行
+//! 1. `results/d3-cases.md` 判例表 342 行 ↔ `results/d3-collisions.tsv` 342 行
 //!    （中文译名主形口径 2026-12-28 重建；编号／撞形／出口逐行一致，两边撞形形态集合相等）；
 //! 2. 当前 `sep termbase relations --all --tsv` 的 ① 重名撞形组全部落在判例表形态集合内；
 //! 3. `pool-d1.tsv` 49 行、`d5-variants.tsv` 289 行、`d6-judgments.tsv` 334 行，
@@ -15,7 +15,7 @@ use std::process::Command;
 use std::sync::atomic::{AtomicU64, Ordering};
 use std::time::{SystemTime, UNIX_EPOCH};
 
-const D3_EXPECTED: usize = 285;
+const D3_EXPECTED: usize = 342;
 const D1_EXPECTED: usize = 49;
 const D5_EXPECTED: usize = 289;
 const D6_EXPECTED: usize = 334;
@@ -398,13 +398,13 @@ fn real_repo_d7_closure() {
         "D7 核对 FAIL：\n- {}",
         rep.problems.join("\n- ")
     );
-    assert_eq!(rep.tab_rows, 285, "判例表应 285 行");
-    assert_eq!(rep.d3_rows, 285, "D3 清单应 285 行");
+    assert_eq!(rep.tab_rows, 342, "判例表应 342 行");
+    assert_eq!(rep.d3_rows, 342, "D3 清单应 342 行");
     assert_eq!(rep.d1_rows, 49, "D1 应 49 行");
     assert_eq!(rep.d5_rows, 289, "D5 应 289 行");
     assert_eq!(rep.d6_rows, 334, "D6 应 334 行");
-    // 2026-12-28 重建 265 组＋2026-12-29 I-c b3 新增 10 组＋b4 回扫新增 10 组：判例表 285 行与当前 285 组一一对应。
-    assert_eq!(rep.cur_forms.len(), 285, "当前 relations 撞形组应为 285 组");
+    // 2026-12-28 重建 265 组＋2026-12-29 I-c b3 新增 10 组＋b4 回扫新增 10 组＋b7 写库并键后新增 57 组：判例表 342 行与当前 342 组一一对应。
+    assert_eq!(rep.cur_forms.len(), 342, "当前 relations 撞形组应为 342 组");
 }
 
 #[test]

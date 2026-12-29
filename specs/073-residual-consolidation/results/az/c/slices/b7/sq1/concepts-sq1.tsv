@@ -1,0 +1,19 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+proper parts	整体中排除整体自身之后仍构成该整体的那部分，在分体论中与整体构成严格偏序。	形而上学与认识论.形而上学	上位：mereology；关联：improper part	D1	computational-linguistics
+causal efficacy	某一性质或事件借以实际产生或改变另一事件的那种作用力，是因果排除论证争夺的标的。	形而上学与认识论.形而上学	上位：causal relation；关联：causal process	D2	cancer
+moral progress	道德观念、规范或实践随时间朝向更善状态的变化，其判准与可测性均有争议。	价值理论.规范伦理学	上位：value；关联：moral virtue	D1	catharine-macaulay
+gravitational field	有质量物体在周围空间中形成的、由场方程刻画其强度与分布的物理场。	科学、逻辑与数学.物理科学哲学	上位：field theory；关联：general relativity	D1	causation-physics
+probability calculus	由公理化概率函数与推演规则构成，用于计算事件或假说概率的形式系统。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：probability function；关联：relative frequency	D1	carnap
+philosophical logic	以形式系统刻画模态、时态、认知等哲学概念，并研究经典逻辑扩展与替代分支的学科。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：philosophy of logic；关联：logical form	D1	clauberg
+pure mathematics	不以实际应用为目的、仅依公理与证明研究抽象结构与量之关系的数学分支，与应用数学相对。	科学、逻辑与数学.数学哲学	上位：philosophy of mathematics；关联：mathematical object	D1	cassirer
+natural kind terms	指称黄金、水一类由内在结构决定本质的自然物类的语词，与专名同为严格指示词。	形而上学与认识论.语言哲学	关联：natural kind；关联：proper name	D1	ceteris-paribus
+mathematical truths	关于数学对象与数学命题的真理，其确定性来源为自明、约定抑或结构长期争论不下。	科学、逻辑与数学.数学哲学	上位：philosophy of mathematics；关联：logical truth	D1	certainty
+individual substance	自身不再是其他主词之宾词、其完整概念蕴含全部谓词的单一实体，见于莱布尼茨《形而上学谈》第八节。	形而上学与认识论.形而上学	关联：monad；关联：substance	D1	condillac
+normative judgments	表达应当、允许或禁止等约束性评价内容的判断，与单纯描述事实的判断相对。	价值理论.元伦理学	上位：value；关联：normative reason	D1	collective-intentionality
+field equations	把时空曲率与物质能量动量联系起来的二阶张量微分方程，为广义相对论的基本方程。	科学、逻辑与数学.物理科学哲学	上位：field theory；关联：general relativity	D1	causation-mani
+kinetic theory	以分子无规则运动与碰撞解释气体压强、温度等宏观性质的微观物理理论。	科学、逻辑与数学.物理科学哲学	关联：statistical mechanics；关联：atom	D1	chemistry
+cultural appropriation	非成员把另一文化的符号、实践或作品移用于自身语境的行为，常引发伦理与权利争议。	价值理论.政治与社会哲学	上位：cultural rights；关联：appropriation	D2	culture
+historical knowledge	关于不可直接观察的过去、须经证据确证方能成立的知识。	科学、逻辑与数学.社会科学哲学	上位：philosophy of history	D1	collingwood
+material substance	以广延为本质属性、在笛卡尔本体论中与心灵实体并列的实体。	形而上学与认识论.形而上学	关联：res extensa；关联：immaterial substance	D1	clauberg
+evaluative judgments	依据善恶、美丑等价值词对对象作出褒贬裁定的判断，与指引行动的判断相对。	价值理论.元伦理学	上位：value；关联：aesthetic experience	D1	contextualism-epistemology
+phenomenal world	在康德与新康德语境中经感性直观与知性范畴构造而成、可被经验认识的对象总体。	西方哲学史.现代哲学	关联：transcendental；关联：external world	D2	cassirer
