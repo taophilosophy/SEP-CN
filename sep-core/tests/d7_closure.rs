@@ -403,8 +403,8 @@ fn real_repo_d7_closure() {
     assert_eq!(rep.d1_rows, 49, "D1 应 49 行");
     assert_eq!(rep.d5_rows, 289, "D5 应 289 行");
     assert_eq!(rep.d6_rows, 334, "D6 应 334 行");
-    // 2026-12-28 重建 265 组＋2026-12-29 I-c b3 新增 10 组＋b4 回扫新增 10 组＋b7 写库并键后新增 57 组：判例表 342 行与当前 342 组一一对应。
-    assert_eq!(rep.cur_forms.len(), 342, "当前 relations 撞形组应为 342 组");
+    // 判例表 342 行覆盖历史全部撞形组；当前现存 268 组（b7 撤回 8 条超 cap 条目、并键 7 对单复数孪生、撤销 1 处误并后，若干历史组已无成员，组数下降但判例行保留以备追溯）。
+    assert_eq!(rep.cur_forms.len(), 268, "当前 relations 撞形组应为 268 组");
 }
 
 #[test]
