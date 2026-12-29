@@ -12,7 +12,10 @@
 // 硬校验（2026-12-29 b7 返工教训，任何一项不过即拒绝生成）：
 //   H1 跨片 cap —— 按 slug 汇总 registered 数 > CAP(4) 即拦（原只校验单片，漏跨片超限）
 //   H2 译法同形 —— 新键译法与既有键同形即拦（中文不辨单复数，同译法必撞）
-//   H3 单复数孪生 —— 新键的单数/复数形已在库即拦（即使译法不同也须显式判定）
+//   H3 单复数孪生 —— 新键的单数/复数形已在库即拦（即使译法不同也须显式判定）；
+//      若孪生键与新键**首见 slug 不同**，另标 H4 待人工（b7 教训：primary substance
+//      与 primary substances 译法同为「第一实体」，但前者是坎帕内拉的空间义、首见 campanella，
+//      后者是亚里士多德义、首见 categories——只看键形与译法都会误判）
 //
 // 只读；不写 baseline，不调 sep 写命令。
 const fs = require('fs');
@@ -67,6 +70,7 @@ function main(round, slices) {
     key: (m[1].match(/<descrip type="key">([^<]+)</) || [])[1],
     zh: (m[1].match(/<langSec xml:lang="zh-Hans">[\s\S]*?<term>([^<]+)</) || [])[1],
     status: (m[1].match(/<descrip type="status">([^<]+)</) || [])[1],
+    first: (m[1].match(/<descrip type="firstOccurrence">([^<]+)</) || [])[1],
   })).filter((e) => e.key && e.zh && e.status !== 'deprecated');
 
   const byZh = new Map();
@@ -83,6 +87,8 @@ function main(round, slices) {
 
   const sameZh = [];
   const pluralTwin = [];
+  const diffFirst = [];
+  const firstOf = new Map(ents.map((e) => [fold(e.key), (e.first || '').trim()]));
   for (const r of adj) {
     if (r[7] !== 'registered') continue;
     const key = r[1];
@@ -92,18 +98,29 @@ function main(round, slices) {
       sameZh.push(`${key} → ${trans}（既有：${existing.join(' / ')}）`);
     }
     const fk = fold(key);
-    if (fk.endsWith('s') && tbxKeys.has(fk.slice(0, -1))) pluralTwin.push(`${key}（单数形在库）`);
-    if (tbxKeys.has(fk + 's')) pluralTwin.push(`${key}（复数形在库）`);
+    if (fk.endsWith('s') && tbxKeys.has(fk.slice(0, -1))) {
+      pluralTwin.push(`${key}（单数形在库）`);
+      const mine = r[0].trim();
+      const theirs = firstOf.get(fk.slice(0, -1)) || '';
+      if (theirs && theirs !== mine) diffFirst.push(`${key}（本片首见 ${mine}）↔ ${fk.slice(0, -1)}（库内首见 ${theirs}）`);
+    }
+    if (tbxKeys.has(fk + 's')) {
+      pluralTwin.push(`${key}（复数形在库）`);
+      const mine = r[0].trim();
+      const theirs = firstOf.get(fk + 's') || '';
+      if (theirs && theirs !== mine) diffFirst.push(`${key}（本片首见 ${mine}）↔ ${fk + 's'}（库内首见 ${theirs}）`);
+    }
   }
 
-  if (capViolations.length || sameZh.length || pluralTwin.length) {
+  if (capViolations.length || sameZh.length || pluralTwin.length || diffFirst.length) {
     console.error(JSON.stringify({
       BLOCKED: true,
       H1_cap_violations: capViolations,
       H2_same_translation: sameZh.slice(0, 30),
       H3_plural_twin: pluralTwin.slice(0, 30),
+      H4_plural_with_different_first: diffFirst.slice(0, 30),
     }, null, 1));
-    console.error('writeplan 拒绝生成：先处置上述三项（并键／撤回／改判）');
+    console.error('writeplan 拒绝生成：先处置上述四项（并键／撤回／改判；H4 须回源看语义，不可按形态直接并）');
     process.exit(1);
   }
 
