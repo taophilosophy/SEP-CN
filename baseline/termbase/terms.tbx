@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=11311; keys_unique=11311; owner_missing=0; basis_missing=0; und_lang=39</p></encodingDesc>
+    <encodingDesc><p>entries=11310; keys_unique=11310; owner_missing=0; basis_missing=0; und_lang=39</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -80606,14 +80606,16 @@
       </conceptEntry>
       <conceptEntry id="t-cd8cf9509e971eb1">
         <descrip type="key">multiple realizability</descrip>
+        <descrip type="formerId">t-8b23afb4cf34558d</descrip>
         <descrip type="source">学界通行译名（生物学哲学文献）；凭证 2026-11-07；2026-11-15 补亦作（审定形）</descrip>
         <descrip type="status">current</descrip>
-        <descrip type="date">2026-11-15</descrip>
+        <descrip type="date">2026-12-29</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
         <descrip type="section">M</descrip>
         <descrip type="order">5263</descrip>
         <descrip type="firstOccurrence">biology-philosophy 首译</descrip>
+        <descrip type="alias">multiple realization</descrip>
         <langSec xml:lang="zh-Hans"><termSec><term>多重可实现性（亦作“多重实现性”）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-befbc07a32ff1576">
@@ -82982,21 +82984,6 @@
         <descrip type="firstOccurrence">camus</descrip>
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>道德上可允许</term></termSec></langSec>
-      </conceptEntry>
-      <conceptEntry id="t-8b23afb4cf34558d">
-        <descrip type="key">multiple realization</descrip>
-        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
-        <descrip type="definition">同一心理状态可由多种不同物理基础实现的性质</descrip>
-        <descrip type="source">心灵哲学通行译“多重可实现性”（multiple realization）；检索 2026-12-29 确认；首见 consciousness；凭据类型：学界惯例＋联网核</descrip>
-        <descrip type="status">current</descrip>
-        <descrip type="date">2026-12-29</descrip>
-        <descrip type="owner">术语员</descrip>
-        <descrip type="view">shu-yu</descrip>
-        <descrip type="section">M</descrip>
-        <descrip type="order">11325</descrip>
-        <descrip type="firstOccurrence">consciousness</descrip>
-        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>多重可实现性</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-580e4060f6a3376e">
         <descrip type="key">metaphysical possibility</descrip>
@@ -103633,7 +103620,7 @@
         <descrip type="key">public good</descrip>
         <descrip type="subjectField">价值理论.政治与社会哲学</descrip>
         <descrip type="definition">社会成员共同享有、通常由政府提供的公共福祉</descrip>
-        <descrip type="source">政治哲学通行译“公共善”（public good）；检索 2026-12-29 确认；首见 chinese-social-political；凭据类型：学界惯例＋联网核</descrip>
+        <descrip type="source">政治哲学通行译“公共善”（public good）；检索 2026-12-29 确认；首见 chinese-social-political；凭据类型：学界惯例＋联网核；撞形处置 2026-12-29：同形异义（public good 政治哲学公共善义／common good 古典共同善义），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-29</descrip>
         <descrip type="owner">术语员</descrip>
@@ -103641,7 +103628,7 @@
         <descrip type="section">P</descrip>
         <descrip type="order">11358</descrip>
         <descrip type="firstOccurrence">chinese-social-political</descrip>
-        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hant"><termSec><term>测试</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>公共善</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-c21d032a8207ce88">

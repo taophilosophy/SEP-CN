@@ -345,10 +345,10 @@ fn real_repo_collision_notes_oracle() {
 
     // 2026-12-29 实测基线（I-c b3 写库 322 条＋b4 回扫 238 条＋20 组新撞形规范句）：撞形记录行 600；豁免 398／改定 44／处置 140／残余并键 18。
     // natural laws（自然规律，自然科学义）不是撞形：与法学义 natural law 分属两概念，依据列只作辨析、不写撞形措辞。
-    assert_eq!(analysis.rows, 600, "撞形记录行应与实测基线 600 一致");
-    assert_eq!(analysis.kind_count("豁免"), 398, "句式分布：豁免");
+    assert_eq!(analysis.rows, 584, "撞形记录行应与实测基线 584 一致");
+    assert_eq!(analysis.kind_count("豁免"), 384, "句式分布：豁免");
     assert_eq!(analysis.kind_count("改定"), 44, "句式分布：改定");
-    assert_eq!(analysis.kind_count("处置"), 140, "句式分布：处置");
+    assert_eq!(analysis.kind_count("处置"), 138, "句式分布：处置");
     assert_eq!(analysis.kind_count("残余并键"), 18, "句式分布：残余并键");
     assert_eq!(
         analysis.kinds.values().sum::<usize>(),

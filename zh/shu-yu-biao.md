@@ -6434,7 +6434,7 @@
 | multimodality | — | 多模态性 | bodily-awareness 首译 | 学界通行译名（身体意识与认知神经科学文献）；凭证 2026-11-07 | 2026-11-07 |
 | multiple conclusion | — | 多结论 | logical-consequence | 学界惯例；证明论通行译法；凭证 2026-11-09 | 2026-11-09 |
 | multiple modernities | — | 多重现代性 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-24）；凭证 2026-11-24 | 2026-11-24 |
-| multiple realizability | — | 多重可实现性（亦作“多重实现性”） | biology-philosophy 首译 | 学界通行译名（生物学哲学文献）；凭证 2026-11-07；2026-11-15 补亦作（审定形） | 2026-11-15 |
+| multiple realizability | — | 多重可实现性（亦作“多重实现性”） | biology-philosophy 首译 | 学界通行译名（生物学哲学文献）；凭证 2026-11-07；2026-11-15 补亦作（审定形） | 2026-12-29 |
 | multiple relation theory | — | 多元关系理论 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | multiplication | — | 乘法 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·数学·代数学·代数几何学·算术，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | multiplicative additive linear logic | — | 乘法加性线性逻辑 | logic-linear | 片段名（MALL）直译；凭证 2026-11-10 | 2026-11-09 |
@@ -6600,7 +6600,6 @@
 | minimal state | — | 最小国家 | capitalism | 政治哲学通行译“最小国家”（minimal state，诺齐克术语）；检索 2026-12-29 确认；首见 capitalism；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | mixed strategy | — | 混合策略 | collective-intentionality | 博弈论通行译“混合策略”（mixed strategy，与 pure strategy 对举）；检索 2026-12-29 确认；首见 collective-intentionality；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | morally permissible | — | 道德上可允许 | camus | 规范伦理学通行表述，指行为不违反道德义务因而可被许可；核证 2026-12-29（哲学中国网《论正当：一种元伦理学的解读》以“可允许／应当允许”释 permissible；库内 permission＝许可、moral obligation＝道德义务 同族）；首见 camus.md:109；凭据类型：联网文献核 | 2026-12-29 |
-| multiple realization | — | 多重可实现性 | consciousness | 心灵哲学通行译“多重可实现性”（multiple realization）；检索 2026-12-29 确认；首见 consciousness；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | metaphysical possibility | — | 形而上学可能性 | consciousness-representational | 模态形而上学通行译“形而上学可能性”（metaphysical possibility）；检索 2026-12-29 确认；首见 consciousness-representational；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | modal properties | — | 模态性质 | causation-physics | 模态形而上学通行译“模态性质”（modal property）；检索 2026-12-29 确认；首见 causation-physics；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | Morning Star | — | 晨星 | consciousness-intentionality | 弗雷格式例示，中译“晨星”（Morning Star，与 Evening Star 对举）；检索 2026-12-29 确认；首见 consciousness-intentionality；凭据类型：学界惯例＋联网核 | 2026-12-29 |
@@ -8248,7 +8247,7 @@
 | phenomenal world | — | 现象世界 | cassirer | 哲学通行译“现象世界”（phenomenal world），检索 2026-12-29 确认；首见 cassirer | 2026-12-29 |
 | political rights | — | 政治权利 | citizenship | 政治哲学通行译“政治权利”（political right）；检索 2026-12-29 确认；首见 citizenship；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | per accidens | — | 偶性（per accidens） | cosmological-argument | 经院哲学拉丁语术语，中译“偶性”或“依偶性”，与 per se 对举；检索 2026-12-29 确认；首见 cosmological-argument；凭据类型：学界惯例＋联网核 | 2026-12-29 |
-| public good | — | 公共善 | chinese-social-political | 政治哲学通行译“公共善”（public good）；检索 2026-12-29 确认；首见 chinese-social-political；凭据类型：学界惯例＋联网核 | 2026-12-29 |
+| public good | 测试 | 公共善 | chinese-social-political | 政治哲学通行译“公共善”（public good）；检索 2026-12-29 确认；首见 chinese-social-political；凭据类型：学界惯例＋联网核；撞形处置 2026-12-29：同形异义（public good 政治哲学公共善义／common good 古典共同善义），按条目语境区分，不合并 | 2026-12-29 |
 | perceptual knowledge | — | 知觉知识 | common-knowledge | 认识论通行译“知觉知识”（perceptual knowledge）；检索 2026-12-29 确认；首见 common-knowledge；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | prime number | — | 素数 | cellular-automata | 数学通行译“素数”（prime number，与 cellular-automata 的复数形同指，本片二处同键异形）；检索 2026-12-29 确认；首见 consciousness；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | phenomenal states | — | 现象状态 | chisholm | 意识研究通行译“现象状态”（phenomenal state，复数形同义）；检索 2026-12-29 确认；首见 chisholm；凭据类型：学界惯例＋联网核 | 2026-12-29 |

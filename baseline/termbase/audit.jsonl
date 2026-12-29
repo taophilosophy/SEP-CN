@@ -96,3 +96,4 @@
 {"at":1798552131,"action":"withdraw","kind":"terms","key":"fair equality","status":"deprecated","date":"2026-12-29","reason":"b7 cap 复核：每件每轮 registered 上限 4，跨片合计超限，按先落片优先撤回过额条目，保留原行待后续轮次再评","actor":"ykla"}
 {"at":1798552131,"action":"withdraw","kind":"terms","key":"celestial bodies","status":"deprecated","date":"2026-12-29","reason":"b7 cap 复核：每件每轮 registered 上限 4，跨片合计超限，按先落片优先撤回过额条目，保留原行待后续轮次再评","actor":"ykla"}
 {"at":1798552131,"action":"withdraw","kind":"terms","key":"communicative intentions","status":"deprecated","date":"2026-12-29","reason":"b7 cap 复核：每件每轮 registered 上限 4，跨片合计超限，按先落片优先撤回过额条目，保留原行待后续轮次再评","actor":"ykla"}
+{"at":1798555637,"action":"merge","kind":"terms","from":"multiple realization","to":"multiple realizability","formerId":"t-8b23afb4cf34558d","aliasAdded":["multiple realization"],"skippedAliases":[],"date":"2026-12-29","reason":"同义异拼：multiple realization 与 multiple realizability 同指多重可实现性，按073-D并键不另立","actor":"ykla"}

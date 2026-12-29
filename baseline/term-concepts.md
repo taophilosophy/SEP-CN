@@ -2172,3 +2172,4 @@
 | mental events | 在时间中发生、具有心理内容的事件 | 形而上学与认识论.心灵哲学 |  | D1 | consciousness-higher |
 | normative reason | 为行动或态度提供规范性支持的理由 | 价值理论.规范伦理学 | 关联：practical reasons | D1 | capitalism |
 | ordered pair | 由两个元素按次序构成、次序不同即为不同对象的集合论构型 | 科学、逻辑与数学.数学哲学 |  | D1 | causal-models |
+| multiple realizability | 同一心理状态可由多种不同物理基础实现的性质 | 形而上学与认识论.心灵哲学 |  | D1 | consciousness |
