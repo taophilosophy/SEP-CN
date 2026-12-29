@@ -1,0 +1,494 @@
+seq	slug	key	x	result
+1	carneades	Stoic theory	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "Stoic theory",
+    "id": "t-f0911a05775bc6a3",
+    "check": {
+      "entries": 11311,
+      "counts_match": true
+    }
+  }
+}
+2	civil-disobedience	civil liberties	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "civil liberties",
+    "id": "t-8e4f748e19c6c14f",
+    "check": {
+      "entries": 11312,
+      "counts_match": true
+    }
+  }
+}
+3	constructivism-metaethics	hypothetical imperatives	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "hypothetical imperatives",
+    "id": "t-3b36a7fea77ceb38",
+    "check": {
+      "entries": 11313,
+      "counts_match": true
+    }
+  }
+}
+4	chinese-epistemology	semantic structure	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "semantic structure",
+    "id": "t-0a2b6d7705eb6d76",
+    "check": {
+      "entries": 11314,
+      "counts_match": true
+    }
+  }
+}
+5	causation-backwards	proper time	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "proper time",
+    "id": "t-8cd88c0e1fb6de38",
+    "check": {
+      "entries": 11315,
+      "counts_match": true
+    }
+  }
+}
+6	cosmology	Cauchy surface	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "Cauchy surface",
+    "id": "t-f233b39d4d22d8e0",
+    "check": {
+      "entries": 11316,
+      "counts_match": true
+    }
+  }
+}
+7	corruption	institutional structure	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "institutional structure",
+    "id": "t-bf83e85700b9b2a4",
+    "check": {
+      "entries": 11317,
+      "counts_match": true
+    }
+  }
+}
+8	constructivism-metaethics	rational insight	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "rational insight",
+    "id": "t-864ba9abb0ee7b9a",
+    "check": {
+      "entries": 11318,
+      "counts_match": true
+    }
+  }
+}
+9	computability	complexity classes	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "complexity classes",
+    "id": "t-61c2f47614599052",
+    "check": {
+      "entries": 11319,
+      "counts_match": true
+    }
+  }
+}
+10	causation-medieval	natural motion	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "natural motion",
+    "id": "t-490e1de93ac8a31e",
+    "check": {
+      "entries": 11320,
+      "counts_match": true
+    }
+  }
+}
+11	constructivism-political	political autonomy	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "political autonomy",
+    "id": "t-5afd826add25eb7a",
+    "check": {
+      "entries": 11321,
+      "counts_match": true
+    }
+  }
+}
+12	computation-physicalsystems	spacetime manifold	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "spacetime manifold",
+    "id": "t-b925d66e86f15ed3",
+    "check": {
+      "entries": 11322,
+      "counts_match": true
+    }
+  }
+}
+13	causation-metaphysics	two-place relation	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "two-place relation",
+    "id": "t-7224c3e6a72a4410",
+    "check": {
+      "entries": 11323,
+      "counts_match": true
+    }
+  }
+}
+14	consequence-medieval	Stoic logic	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "Stoic logic",
+    "id": "t-ae83c747c496a959",
+    "check": {
+      "entries": 11324,
+      "counts_match": true
+    }
+  }
+}
+15	categories	grammatical structure	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "grammatical structure",
+    "id": "t-7cde91b170540516",
+    "check": {
+      "entries": 11325,
+      "counts_match": true
+    }
+  }
+}
+16	causation-law	ordinary usage	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "ordinary usage",
+    "id": "t-fb8b915561a00a3a",
+    "check": {
+      "entries": 11326,
+      "counts_match": true
+    }
+  }
+}
+17	critical-phil-race	racial categories	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "racial categories",
+    "id": "t-b620f5ef8ee19ece",
+    "check": {
+      "entries": 11327,
+      "counts_match": true
+    }
+  }
+}
+18	cognitive-science	visual representation	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "visual representation",
+    "id": "t-31a90714ac10ffea",
+    "check": {
+      "entries": 11328,
+      "counts_match": true
+    }
+  }
+}
+19	chinese-logic-language	satisfaction conditions	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "satisfaction conditions",
+    "id": "t-6cd9f676a528822b",
+    "check": {
+      "entries": 11329,
+      "counts_match": true
+    }
+  }
+}
+20	contractarianism	exclusion problem	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "exclusion problem",
+    "id": "t-9c53f0626de4f6c7",
+    "check": {
+      "entries": 11330,
+      "counts_match": true
+    }
+  }
+}
+21	chaos	unit interval	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "unit interval",
+    "id": "t-5b099dfc8818aa64",
+    "check": {
+      "entries": 11331,
+      "counts_match": true
+    }
+  }
+}
+22	civic-education	amour propre	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "amour propre",
+    "id": "t-2a92e5a5a5176db8",
+    "check": {
+      "entries": 11332,
+      "counts_match": true
+    }
+  }
+}
+23	counterfactuals	model-theoretic semantics	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "model-theoretic semantics",
+    "id": "t-13fe86ea1741cee8",
+    "check": {
+      "entries": 11333,
+      "counts_match": true
+    }
+  }
+}
+24	citizenship	collective identity	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "collective identity",
+    "id": "t-0199e502ee13087a",
+    "check": {
+      "entries": 11334,
+      "counts_match": true
+    }
+  }
+}
+25	chinese-translate-interpret	target language	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "target language",
+    "id": "t-7156bf958df692d1",
+    "check": {
+      "entries": 11335,
+      "counts_match": true
+    }
+  }
+}
+26	clauberg	Cartesian physics	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "Cartesian physics",
+    "id": "t-4f8d4492d715cf37",
+    "check": {
+      "entries": 11336,
+      "counts_match": true
+    }
+  }
+}
+27	computational-complexity	comprehension schema	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "comprehension schema",
+    "id": "t-30d764e15262843f",
+    "check": {
+      "entries": 11337,
+      "counts_match": true
+    }
+  }
+}
+28	chisholm	organic unities	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "organic unities",
+    "id": "t-28b3155f42a5bcb0",
+    "check": {
+      "entries": 11338,
+      "counts_match": true
+    }
+  }
+}
+29	chance-randomness	universal machine	0	{
+  "tool": "sep",
+  "command": "termbase add",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "key": "universal machine",
+    "id": "t-141e600a5d87c9cd",
+    "check": {
+      "entries": 11339,
+      "counts_match": true
+    }
+  }
+}

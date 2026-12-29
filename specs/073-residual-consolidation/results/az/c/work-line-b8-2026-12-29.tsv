@@ -1,0 +1,9 @@
+slug	key	type	freq	basis	slice
+causation-medieval,Aristotle’s texts,phrase,40,所有格著作集合，属书目归 work_line；首见 causation-medieval,sq1
+consequence-medieval,Aristotle’s syllogistic,phrase,39,所有格＋形容词，指亚里士多德三段论学，属学说名；首见 consequence-medieval,sq1
+consequence-medieval,Aristotle’s Topics,phrase,35,所有格著作名（《论题篇》），属书目归 work_line；首见 consequence-medieval,sq1
+collective-intentionality,third Critique,phrase,42,著作名片段（《第三批判》，指《判断力批判》），属书目归 work_line；首见 collective-intentionality,sq2
+crathorn,super librum,phrase,41,拉丁书目片段（super librum 意为“论某书”），非术语；首见 crathorn,sq2
+causal-models,Newcomb’s problem,phrase,40,专名问题（纽科姆问题），术语性存在但属谜题名；首见 causal-models,sq2
+category-mistakes,Propositional Attitude Reports,phrase,39,书名／论文题片段（首字母大写），属书目归 work_line；首见 category-mistakes,sq2
+causation-backwards,Maxwell’s theory,phrase,36,所有格结构（麦克斯韦理论），属理论名归 work_line；首见 causation-backwards,sq2

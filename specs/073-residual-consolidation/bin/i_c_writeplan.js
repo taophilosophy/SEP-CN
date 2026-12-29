@@ -89,12 +89,21 @@ function main(round, slices) {
   const pluralTwin = [];
   const diffFirst = [];
   const firstOf = new Map(ents.map((e) => [fold(e.key), (e.first || '').trim()]));
+  // 已带撞形留痕者豁免（073-D 允许同形异义并存，前提是依据列写明处置说明）。
+  // 判据与 term_collision_notes 同源：依据列含「撞形豁免/改定/处置/残余并键」之一。
+  const noted = new Set();
+  for (const m of tbx.matchAll(/<conceptEntry[^>]*>([\s\S]*?)<\/conceptEntry>/g)) {
+    const key = (m[1].match(/<descrip type="key">([^<]+)</) || [])[1];
+    const src = (m[1].match(/<descrip type="source">([^<]+)</) || [])[1] || '';
+    if (key && /撞形(?:豁免|改定|处置|残余并键)/.test(src)) noted.add(fold(key));
+  }
   for (const r of adj) {
     if (r[7] !== 'registered') continue;
     const key = r[1];
     const trans = (r[5] || '').trim();
+    const hasNote = /撞形(?:豁免|改定|处置|残余并键)/.test(r[6] || '');
     const existing = byZh.get(trans) || [];
-    if (existing.length && !existing.some((k) => fold(k) === fold(key))) {
+    if (!hasNote && !noted.has(fold(key)) && existing.length && !existing.some((k) => fold(k) === fold(key))) {
       sameZh.push(`${key} → ${trans}（既有：${existing.join(' / ')}）`);
     }
     const fk = fold(key);

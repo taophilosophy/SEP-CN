@@ -2173,3 +2173,32 @@
 | normative reason | 为行动或态度提供规范性支持的理由 | 价值理论.规范伦理学 | 关联：practical reasons | D1 | capitalism |
 | ordered pair | 由两个元素按次序构成、次序不同即为不同对象的集合论构型 | 科学、逻辑与数学.数学哲学 |  | D1 | causal-models |
 | multiple realizability | 同一心理状态可由多种不同物理基础实现的性质 | 形而上学与认识论.心灵哲学 |  | D1 | consciousness |
+| amour propre | 卢梭用以指称依赖他人评价的自爱或自尊 | 西方哲学史.近代哲学 |  | D1 | civic-education |
+| civil liberties | 公民免受国家干预、可自主行动的基本自由 | 价值理论.政治与社会哲学 |  | D1 | civil-disobedience |
+| Cauchy surface | 时空中使每条因果曲线恰好相交一次的类空超曲面 | 科学、逻辑与数学.物理科学哲学 |  | D1 | cosmology |
+| complexity classes | 按计算资源需求划分可判定问题的等价类 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | computability |
+| collective identity | 若干个体共享的、构成群体“我们”感的认同 | 价值理论.政治与社会哲学 |  | D1 | citizenship |
+| Cartesian physics | 笛卡尔以广延与运动解释自然现象的物理学体系 | 西方哲学史.近代哲学 |  | D1 | clauberg |
+| comprehension schema | 保证满足某种条件的对象类存在的那类公理图式 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | computational-complexity |
+| exclusion problem | 契约论中关于谁能被纳入契约共同体的划界难题 | 价值理论.政治与社会哲学 |  | D1 | contractarianism |
+| grammatical structure | 语句各成分按语法规则组成层级结构的组织方式 | 形而上学与认识论.语言哲学 |  | D1 | categories |
+| hypothetical imperatives | 以欲求某目的为条件而规定应当采取手段的命令 | 价值理论.规范伦理学 |  | D1 | constructivism-metaethics |
+| institutional structure | 规范职位、权利与义务分配的制度性安排 | 价值理论.政治与社会哲学 |  | D1 | corruption |
+| model-theoretic semantics | 以模型与赋值解释语言表达式意义的语义理论 | 形而上学与认识论.语言哲学 |  | D1 | counterfactuals |
+| natural motion | 亚里士多德物理学中物体依其本性朝向其自然位置的位移 | 西方哲学史.古代哲学 |  | D1 | causation-medieval |
+| ordinary usage | 日常语言共同体中通行的语词实际用法 | 形而上学与认识论.语言哲学 |  | D1 | causation-law |
+| organic unities | 各部分脱离整体即失去原有价值的价值整体 | 价值理论.价值论 |  | D1 | chisholm |
+| proper time | 沿世界线运动的时钟所测量的、依赖观测者轨迹的时间间隔 | 科学、逻辑与数学.物理科学哲学 |  | D1 | causation-backwards |
+| political autonomy | 政治共同体或个体在政治领域自我立法、不受外部强制的地位 | 价值理论.政治与社会哲学 |  | D1 | constructivism-political |
+| rational insight | 理性对必然真理或规范性原则的直接把握 | 形而上学与认识论.认识论 |  | D1 | constructivism-metaethics |
+| racial categories | 按社会建构的种族归属划分人群的分类范畴 | 价值理论.性别、种族与性哲学 |  | D1 | critical-phil-race |
+| Stoic theory | 斯多亚学派关于逻辑、自然与伦理的整全学说体系 | 西方哲学史.古代哲学 |  | D1 | carneades |
+| semantic structure | 语言表达式各成分按语义规则组合而成的层级结构 | 形而上学与认识论.语言哲学 |  | D1 | chinese-epistemology |
+| spacetime manifold | 由事件点构成的四维连续体，承载度规与物质场 | 科学、逻辑与数学.物理科学哲学 |  | D1 | computation-physicalsystems |
+| Stoic logic | 斯多亚学派以命题逻辑为核心的推理学说 | 西方哲学史.古代哲学 | 关联：Stoic theory | D1 | consequence-medieval |
+| satisfaction conditions | 使真值条件得以成立的赋值所需满足的条件 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | chinese-logic-language |
+| two-place relation | 以两个对象为一个实例、需两个主目才成立的逻辑关系 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | causation-metaphysics |
+| target language | 翻译中被译入的语言，与原文语言相对 | 形而上学与认识论.语言哲学 |  | D1 | chinese-translate-interpret |
+| unit interval | 从 0 到 1 的实数闭区间 | 科学、逻辑与数学.数学哲学 |  | D1 | chaos |
+| universal machine | 能模拟任何其他图灵机运算的通用图灵机 | 科学、逻辑与数学.计算与信息哲学 |  | D1 | chance-randomness |
+| visual representation | 以视觉形式再现对象或场景的表征内容 | 科学、逻辑与数学.认知科学哲学 |  | D1 | cognitive-science |
