@@ -1,7 +1,7 @@
 # en 渲染残留清理交接（壳仓 → 073）
 
 - 日期：2026-12-30
-- 来源：`taophilosophy.github.io` 部署工作流（`deploy.yml`）在 `7514869` 把 en 渲染残留扫描并入硬门后，部署 run `52758869696` 的 build 作业在“渲染残留扫描（zh 与 en 硬门）”步骤失败（zh 目录 0 命中，en 目录 89 页命中）。随后壳仓 `757943e` 按用户裁定“统一降级并写明理由”恢复为：zh 硬门；en 明确为“报告，不阻断部署”并写明理由与升级条件（en 清零后删 `continue-on-error` 与“报告”后缀）。
+- 来源：`taophilosophy.github.io` 部署工作流（`deploy.yml`）在 `7514869` 把 en 渲染残留扫描并入硬门后，部署 run `52758869696` 的 build 作业在“渲染残留扫描（zh 与 en 硬门）”步骤失败（zh 目录 0 命中，en 目录 89 页命中）。随后壳仓 `757943e` 按用户裁定“统一降级并写明理由”恢复为：zh 硬门；en 明确为“报告，不阻断部署”并写明理由与升级条件（en 清零后删 `continue-on-error` 与“报告”后缀）；随后用户 22:11 指令“必须阻断”，壳仓 `7763bee` 将 en 一并改为硬门（保留显式 warning＋step summary），L1 清零前部署保持阻断。
 - 交付对象：SEP-CN 073（L 组 L1，关联任务，不计入 124 单元）；本文件为全量清单、复算口径与验收。
 - 基线：壳仓 `7514869`；主题 `8e04ec7`；`docs` 子模块（SEP-CN）`1258da7a7588a8733b87ceef90fb2ec1a669b5a6`（线上 `build-info.json` 的 `docs` 同为该提交）。
 - 扫描命令（壳仓 build 作业，工作目录 `docs`）：`cargo run --locked -q -p sep-core -- check render-artifacts --dir public/en`。
@@ -143,6 +143,6 @@
 - 验收：
   1. 修复后新部署产物 `public/en` 跑上述扫描命令退出 0，输出 `pages_with_artifacts = 0`（`kinds` 为空）。
   2. 复核不引入新残留（`literal**`／`raw[^`／`md-link](`／`sentinel@@M` 均为 0），并记录修复提交与重生成范围。
-  3. 通知壳仓维护方按 `deploy.yml` 注释升级：删除 en 步骤的 `continue-on-error: true` 与“报告”后缀，使 en 与 zh 同为硬门；升级后部署 run success。
-- 告警要求（2026-12-30 用户指令）：以后 en、zh 渲染残留等类似错误必须显式告警——壳仓 `deploy.yml` 已改为命中残留或扫描器异常时均输出 GitHub Actions `warning`（标题含语言与命中信息）并写入 step summary（命中页数、分类合计）；不再使用 `continue-on-error` 静默通过。en 维持不阻断，但每次命中都必须可见；zh 仍硬门。
+  3. 壳仓已把 en 设为硬门（`7763bee`）；L1 清零并新部署扫描退出 0 后，部署恢复成功（无需再改门禁口径）。
+- 告警与阻断要求（2026-12-30 用户指令“以后 en、zh 类似错误必须显式告警”“必须阻断”）：壳仓 `deploy.yml`（提交 `7763bee`）已将 zh、en 同时设为硬门——任一目录命中残留或扫描器异常时均输出 GitHub Actions `warning`（标题含语言与命中信息）并写入 step summary（命中页数、分类合计），随后以非零退出阻断部署；不再使用 `continue-on-error` 静默通过。因此 L1 清零前壳仓部署保持失败，清零并新部署扫描退出 0 后恢复。
 - 证据落盘：修复报告与复算结果放 `specs/073-residual-consolidation/results/`（命名沿用 073 约定），并在 `execution-log` 登记。

@@ -742,5 +742,5 @@ I 组不是“拿到就能跑”；前置分四层，**硬门是 A0，A0 的硬�
 - 定义：修 SEP-CN `en/` 源文及其转换／补丁／勘误链，使部署产物 `public/en` 的 `sep-core check render-artifacts` 清零；不改 `html/`（ADR-0062），不改壳仓门禁口径。
 - 基线（证据采集时）：壳仓 `7514869`、主题 `8e04ec7`、`docs`（SEP-CN）`1258da7a`；全量清单 `results/en-render-artifacts-handover-2026-12-30.md`（2,452 页中 89 页命中：`literal**` 72 页／216 处、`raw[^` 13 页／93 处、`md-link](` 5 页／30 处、`sentinel@@M` 0；`kant-transcendental-idealism` 同时命中两类）。
 - 任务（L1）：逐页修复上述 89 页的渲染残留并重生成／校验关联合规；保留 0 信任与转换链约束（`en/` 行使 ADR-0045／0062／0120 等；批量写回另行遵守写前门与记录）。
-- 验收：新部署的 `public/en` 上 `cargo run --locked -q -p sep-core -- check render-artifacts --dir public/en` 退出 0（`pages_with_artifacts = 0`）；证据落 `results/`；壳仓按 `deploy.yml` 注释把 en 升级为硬门（删 `continue-on-error` 与“报告”后缀）后部署成功。
+- 验收：新部署的 `public/en` 上 `cargo run --locked -q -p sep-core -- check render-artifacts --dir public/en` 退出 0（`pages_with_artifacts = 0`）；证据落 `results/`；壳仓已把 en 设为硬门（`7763bee`），L1 清零前部署保持阻断，清零后部署恢复成功。
 - 计数：L 组为关联任务，不计入 073 的 124 单元（同 J 组口径）；状态词按 §0.1。
