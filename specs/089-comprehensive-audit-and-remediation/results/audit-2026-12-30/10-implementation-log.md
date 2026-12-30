@@ -169,4 +169,10 @@
   自动链接标签；重建 46 件 en 镜像与 `baseline/entries.json`，更新 `check_math` 黄金基准。
 - **验证**：官方扫描器对本地重建 `public/en` 输出 `pages=2452, pages_with_artifacts=0, kinds={}`；
   B3.1 往返判官 5/5 通过；`sep-core` 转换器 234、扫描器 10、`en_lint` 30 测试通过；
-  `sep check --all` 31/32（`golden/fetch_audit` 并发负载下超时，单跑通过）。壳仓指针待同步后重部署。
+  `sep check --all` 31/32（`golden/fetch_audit` 并发负载下超时，单跑通过）。
+- **最终部署与 CI（2026-12-31）**：壳仓 `8234d1c`（`docs=109927d6`、`themes/zola-sep=7382f6e`）
+  部署 run `52825255184` success（`quality_gate`/`build`/`deploy` 全过）；线上
+  `build-info.json` = `sha=8234d1c… / docs=109927d6… / theme=7382f6e…`，
+  `/.well-known/security.txt` 200，`/a/action/` 正常；演示站 `build-info.json` = `7382f6e`。
+  三仓最新 main CI 全绿：主题 `7382f6e`（build/CodeQL/Pages）、壳仓 `8234d1c`（部署/CodeQL）、
+  SEP-CN `109927d6`（Rust 内核/一致性/CodeQL/Scorecard/sonar/Markdown）。

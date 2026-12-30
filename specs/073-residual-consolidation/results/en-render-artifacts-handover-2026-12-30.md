@@ -146,3 +146,11 @@
   3. 壳仓已把 en 设为硬门（`7763bee`）；L1 清零并新部署扫描退出 0 后，部署恢复成功（无需再改门禁口径）。
 - 告警与阻断要求（2026-12-30 用户指令“以后 en、zh 类似错误必须显式告警”“必须阻断”）：壳仓 `deploy.yml`（提交 `7763bee`）已将 zh、en 同时设为硬门——任一目录命中残留或扫描器异常时均输出 GitHub Actions `warning`（标题含语言与命中信息）并写入 step summary（命中页数、分类合计），随后以非零退出阻断部署；不再使用 `continue-on-error` 静默通过。因此 L1 清零前壳仓部署保持失败，清零并新部署扫描退出 0 后恢复。
 - 证据落盘：修复报告与复算结果放 `specs/073-residual-consolidation/results/`（命名沿用 073 约定），并在 `execution-log` 登记。
+
+## 4 清零完成（2026-12-31）
+
+- SEP-CN `0e2de2f0` 修复转换器/扫描器根因并重建 46 件 en 镜像；主题 `8235855`、`7382f6e`
+  修复 `wrap_math` 跨段吞正文与脚注可达性裁剪；官方扫描器复算
+  `pages=2452, pages_with_artifacts=0, kinds={}`。
+- 壳仓 `8234d1c`（`docs=109927d6`、`themes/zola-sep=7382f6e`）部署 run `52825255184`
+  success，线上 `build-info.json` 三提交一致；en 硬门保持开启，未放宽口径。
