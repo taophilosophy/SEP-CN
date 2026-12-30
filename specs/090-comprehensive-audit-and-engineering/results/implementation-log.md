@@ -23,16 +23,16 @@
 
 - `cargo fmt --all -- --check`：通过。
 - `cargo clippy --all-targets --locked -- -D warnings -D unsafe_code`：通过（exit 0）。
-- `cargo test --locked`：全部通过——lib 1,648 passed／0 failed；集成测试（a_group_evidence、d7_closure、e1_l1～e5_pool、golden、i31_alias、i33_l2、p02_collision_parity、proptest_merkle、proptest_termbase、term_collision_notes）逐套件 0 failed（合计详见终端日志）。
+- `cargo test --locked`：全部通过——lib 1,649 passed／0 failed；集成测试（a_group_evidence、d7_closure、e1_l1～e5_pool、golden、i31_alias、i33_l2、p02_collision_parity、proptest_merkle、proptest_termbase、term_collision_notes）逐套件 0 failed（合计详见终端日志）。
 - 首轮测试暴露的 11 项失败均为夹具与新增 fail-closed 判据的冲突（空注册表夹具、缺 quotations.tbx 夹具、空台账语义），已补有效数据行/空 quotations.tbx 或修正断言；拆分后一轮 `repo_pipeline_is_green` 因 `rules/pipeline.json` 仍指旧路径 `checks/terms.rs` 而红，已更新为 `checks/terms/mod.rs` 后通过。
 
 ### 3.2 发布构建与体积
 
-- `cargo build --release --locked`：成功（增量 9m45s）；`sep-core/target/release/sep.exe`＝15,768,064 B（约 15.04 MiB），仍超 10 MiB 预算约 50%。CI 已增体积报告与 `::warning::`；`cargo bloat` 裁剪方案与预算裁定列入后续（台账 D06）。
+- 推送前变基到最新 `origin/main`＝`109927d6`（并发会话 en 渲染残留修复），无冲突；随后在最终树重跑：`cargo test --locked` lib 1,649 passed／0 failed、集成套件全过；`cargo build --release --locked` 成功（增量 8m54s）；`sep-core/target/release/sep.exe`＝15,778,816 B（约 15.05 MiB），仍超 10 MiB 预算约 50%。CI 已增体积报告与 `::warning::`；`cargo bloat` 裁剪方案与预算裁定列入后续（台账 D06）。
 
 ### 3.3 门禁与清理实测
 
-- `sep check --all --json`：`ok=true`、`exit_code=0`、`total=31`、`passed=31`、`failed=0`。
+- `sep check --all --json`（最终树）：`ok=true`、`exit_code=0`、`total=31`、`passed=31`、`failed=0`。
 - `sep golden --all --json`：`cases=53`、`active=49`、`passed=49`、`failed=0`。
 - `sep clean --cache --json`（干跑）：exit 0；`targets=2`（`sep-core/target`：4,808,349,345 B，超 4 GiB 预算，`over_budget=true`，`reason=flag-required`；`state`：flag-required）；`outside=[{name: cargo-registry, exists: true, bytes: 2,455,748,492, budget_bytes: 5,368,709,120, over_budget: false}]`；`envelope.warnings` 收到 `W_CACHE_OVER_BUDGET`。
 - `sep clean --check --strict --json`：exit 0、`ok=true`、`targets=[]`、`issues=[]`。
