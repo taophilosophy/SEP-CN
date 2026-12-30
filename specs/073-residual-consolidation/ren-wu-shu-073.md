@@ -735,3 +735,12 @@ I 组不是“拿到就能跑”；前置分四层，**硬门是 A0，A0 的硬�
 - **回退**：新增测试与修复按单批提交回退；覆盖率门只升不降，升门后连续两次红按 `specs/080` §4 回退一级并登记。
 - **完成记录（2026-12-27）**：K2 已完成并勾选——本地行覆盖 80.67%（71,202 行／未覆盖 13,760）、CI 80.48%（`08affbda` run `52114625350`、`e0feee24` run `52118648580`，两次连续绿），`--fail-under-lines` 由 70 上调为 80；证据 `results/k2-coverage.md`。
 - **完成记录（2026-12-28）**：K1 已完成并勾选——全量审计 findings 219 条（high 19／medium 116／low 84；CONFIRMED_DEFECT 206／ACCEPTED_RISK 8／FALSE_POSITIVE 5），覆盖 `sep-core/src/**`、CI 工作流与供应链／规则配置，逐条 file:line；证据 `results/k1-findings.tsv`、`results/k1-report.md`。K3 已完成于 2026-12-28：三批修复 206／206 条（high 19 全清／medium 115／low 72；新增 291 个回归测试；`results/k3-fixes.md`、`results/k3-b2/`、`results/k3-b3/`）；C-18 按用户裁定“改义重建 D3/D7”，relations ① 改中文译名主形口径、265 组判例重建并落 TBX、D7 门禁同步（`results/d3-rebuild-2026-12-28.md`）；K 组 3／3，合计 124 单元／82 完成／42 剩余。
+
+## 15 L 组：en 渲染残留清理（2026-12-30 用户指令交付；关联任务，不计入 124 单元）
+
+- 来源：2026-12-30 用户指令“把所有 en 文本错误交付给 SEP CN 的 073 任务执行”。交付方为壳仓部署链修正：`757943e` 明确 zh 硬门、en 为不阻断报告并写明上游残留依据；此前 `7514869` 实测 en 目录 89 页残留（部署 run `52758869696` 失败）。
+- 定义：修 SEP-CN `en/` 源文及其转换／补丁／勘误链，使部署产物 `public/en` 的 `sep-core check render-artifacts` 清零；不改 `html/`（ADR-0062），不改壳仓门禁口径。
+- 基线（证据采集时）：壳仓 `7514869`、主题 `8e04ec7`、`docs`（SEP-CN）`1258da7a`；全量清单 `results/en-render-artifacts-handover-2026-12-30.md`（2,452 页中 89 页命中：`literal**` 72 页／216 处、`raw[^` 13 页／93 处、`md-link](` 5 页／30 处、`sentinel@@M` 0；`kant-transcendental-idealism` 同时命中两类）。
+- 任务（L1）：逐页修复上述 89 页的渲染残留并重生成／校验关联合规；保留 0 信任与转换链约束（`en/` 行使 ADR-0045／0062／0120 等；批量写回另行遵守写前门与记录）。
+- 验收：新部署的 `public/en` 上 `cargo run --locked -q -p sep-core -- check render-artifacts --dir public/en` 退出 0（`pages_with_artifacts = 0`）；证据落 `results/`；壳仓按 `deploy.yml` 注释把 en 升级为硬门（删 `continue-on-error` 与“报告”后缀）后部署成功。
+- 计数：L 组为关联任务，不计入 073 的 124 单元（同 J 组口径）；状态词按 §0.1。

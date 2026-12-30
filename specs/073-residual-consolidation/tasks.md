@@ -1,4 +1,4 @@
-# 073 任务清单（勾选摘要，rev 108）
+# 073 任务清单（勾选摘要，rev 110）
 
 > 本文件只存勾选与计数，不复制任务正文；任务定义、验收与证据以 `ren-wu-shu-073.md` 为准；I 组执行面见 `i-az-sweep.md`；补遗分析见 `specs/076-073-supplement/`。
 > 状态词：待执行／部分／待裁／留项／完成。
@@ -6,6 +6,8 @@
 > **rev 108（2026-12-29 复核补遗）**：全量复核 12 项通过、9 项缺口登记（`results/073-review-2026-12-29.md`）；已执行补遗：`execution-log/2026-12-29.md` 补登 14 提交、`i-az-sweep.md` §12 扩至 b6、`checkpoint.json` 计数口径定义并重算（registered_total 791→**809**、concept_rows 791→**1974**）、`HEADER_WORDS` 静默丢行缺陷修复（整行表头判据＋回归测试，`registry_rows` 应回 11210）、`spec.md` 口径页指针化、083 日文重复行去重（未完成 **190**）＋早批 66 条补列、b3 writeplan 补齐并与 write-apply 逐条对账（322/322 零差错）、BRIEF 跨片降级规则与校验器白名单、b6 报告 concepts 列注记。**计数不变 124／82／42。**
 
 > **rev 109（2026-12-29 I-c b7 首轮）**：b7 七片 1,400 行由主代理直裁（子代理链路本日三次失效：两次宿主 OOM、一次 8.6 分钟零产出）；registered 185，写库后撞形复核发现**系统性裁定缺陷**——把既有键的单复数形与同义异译各自登记，致撞形组 285→342。三轮并键 77 条（TBX 11,395→**11,318**，净增 108），判例表 285→342 并同步 `D3_EXPECTED`，`d7_closure` 六测绿；概念层滚动补写 156＋8 条至 `missing=0`；`sep check --all` **30／30**。计数不变 124／82／42（I-c 仍 1 个未勾单元）。教训：写库前须做**译法同形检查**（不只查键名相同）。证据 `results/az/c/i-c-b7-report-2026-12-29.md`、`results/073-review-2026-12-29.md` §14。
+
+> **rev 110（2026-12-30 用户指令交付 L 组）**：壳仓修正 en 扫描策略（zh 硬门／en 报告不阻断，`757943e`）后，全部 en 文本错误交付 073 执行，立 L 组 L1（关联任务，不计入 124 单元；计数仍 124／82／42）；全量清单与验收 `results/en-render-artifacts-handover-2026-12-30.md`，任务定义任务书 §15。
 
 ## 首个待办：壳站 CI 全绿（2026-12-08）
 
@@ -239,6 +241,12 @@
 - [x] K1 全量审计 findings 清单：`sep-core` 全部源码与 CI 工作流、供应链配置、规则与机器事实源一致性；逐条可回源到 `file:line` 并定性（`CONFIRMED_DEFECT`／`ACCEPTED_RISK`／`FALSE_POSITIVE`／`FIXED`）——**完成（2026-12-28）**：多子代理 5 切片只读初审＋主代理合并校验；219 条（high 19／medium 116／low 84；CONFIRMED_DEFECT 206／ACCEPTED_RISK 8／FALSE_POSITIVE 5）；证据 `results/k1-findings.tsv`、`results/k1-report.md`
 - [x] K2 行覆盖升门：本地与 CI 均 ≥80%，再按 `specs/080` §4 连续两次 CI 绿后上调 `.github/workflows/rust.yml` 的 `--fail-under-lines`（现 70，2026-12-25 由 60 上调）——**完成**（2026-12-27）：本地 80.67%（71,202 行／未覆盖 13,760）、CI 80.48%（run `52114625350`／`52118648580` 两次连续绿），门限 70→80（证据 `results/k2-coverage.md`）
 - [x] K3 剩余缺陷修复：K1 确认的功能、安全与原生工程缺陷逐处“修前红、修后绿”回归测试（含可触达 `panic`／`unwrap`、静默兜底、硬编码、路径穿越、SSRF、非原子写盘、资源无上限）——**完成（2026-12-28）**：三批 206／206 CONFIRMED_DEFECT 全部 FIXED（high 19 全清／medium 115／low 72；新增 291 个回归测试；`cargo test --locked` 1,651 通过）；C-18 按用户裁定“改义重建 D3/D7”：relations ① 改中文译名主形口径、265 组判例重建并落 TBX、D7 门禁同步（`results/d3-rebuild-2026-12-28.md`）；证据 `results/k3-fixes.md`、`results/k3-b2/`、`results/k3-b3/`
+
+## L en 渲染残留清理（关联任务，不计入执行单元）
+
+> 2026-12-30 用户指令交付；任务定义见任务书 §15，全量清单与验收见 `results/en-render-artifacts-handover-2026-12-30.md`。不计入 124 单元（同 J 组口径）。
+
+- [ ] L1 en 渲染残留清零（89 页：`literal**` 72／`raw[^` 13／`md-link](` 5，`kant-transcendental-idealism` 重叠 1）；验收：`public/en` 扫描退出 0（`pages_with_artifacts = 0`）
 
 ## 计数
 
