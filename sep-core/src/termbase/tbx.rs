@@ -7,6 +7,7 @@ use std::path::{Path, PathBuf};
 use std::sync::atomic::{AtomicU64, Ordering};
 
 use regex::Regex;
+use roxmltree::{Document, Node};
 use sha2::{Digest, Sha256};
 
 pub const NS: &str = "urn:iso:std:iso:30042:ed-2";
@@ -407,27 +408,45 @@ pub struct ParsedTbx {
     pub raw: String,
 }
 
-fn attr(line: &str, name: &str) -> Option<String> {
-    let needle = format!("{}=\"", name);
-    let start = line.find(&needle)? + needle.len();
-    let rest = &line[start..];
-    let end = rest.find('"')?;
-    Some(unescape(&rest[..end]))
+const XML_LANG_NS: &str = "http://www.w3.org/XML/1998/namespace";
+
+/// 只匹配无命名空间的普通属性（roxmltree 的 `attribute("id")` 会忽略前缀，
+/// 可能把 `x:id` 也当作 `id`；此处显式要求 `namespace().is_none()`）。
+fn attr_plain<'a>(node: Node<'a, '_>, name: &str) -> Option<&'a str> {
+    node.attributes()
+        .find(|a| a.namespace().is_none() && a.name() == name)
+        .map(|a| a.value())
 }
 
-fn between(line: &str, open: &str, close: &str) -> Option<String> {
-    let start = line.find(open)? + open.len();
-    let rest = &line[start..];
-    let end = rest.find(close)?;
-    Some(rest[..end].to_string())
+/// 元素全部文本内容（含多行与嵌套文本节点，实体已由 XML 解析器解码）。
+fn node_text(node: Node<'_, '_>) -> String {
+    let mut out = String::new();
+    for d in node.descendants() {
+        if d.is_text()
+            && let Some(t) = d.text()
+        {
+            out.push_str(t);
+        }
+    }
+    out
 }
 
-fn parse_counts(line: &str) -> Option<HeaderCounts> {
-    let text = between(line, "<p>", "</p>")?;
+fn in_concept_entry(node: &Node<'_, '_>) -> bool {
+    node.ancestors()
+        .any(|a| a.is_element() && a.tag_name().name() == "conceptEntry")
+}
+
+fn parse_counts(text: &str) -> Option<HeaderCounts> {
     let mut h = HeaderCounts::default();
+    let mut saw_part = false;
     for part in text.split(';') {
-        let (k, v) = part.trim().split_once('=')?;
+        let part = part.trim();
+        if part.is_empty() {
+            continue;
+        }
+        let (k, v) = part.split_once('=')?;
         let n: usize = v.trim().parse().ok()?;
+        saw_part = true;
         match k.trim() {
             "entries" => h.entries = n,
             "keys_unique" => h.keys_unique = n,
@@ -437,118 +456,143 @@ fn parse_counts(line: &str) -> Option<HeaderCounts> {
             _ => {}
         }
     }
+    if !saw_part {
+        return None;
+    }
     Some(h)
 }
 
+/// 真 XML 解析入口：用 `roxmltree` 构建 DOM，截断/未闭合/非良构 XML 一律报错，
+/// 属性按精确名字匹配，文本实体与数字字符引用由解析器解码。
 pub fn parse(path: &Path) -> Result<ParsedTbx, String> {
     let raw = fs::read_to_string(path).map_err(|e| format!("{}: {}", path.display(), e))?;
+    let doc = Document::parse(&raw).map_err(|e| format!("TBX XML 不可解析: {e}"))?;
+    let root = doc.root_element();
+    if root.tag_name().name() != "tbx" {
+        return Err("缺 tbx 根元素".to_string());
+    }
+    if root.tag_name().namespace() != Some(NS)
+        || attr_plain(root, "style") != Some("dct")
+        || attr_plain(root, "type") != Some("TBX-Core")
+    {
+        return Err("根元素缺少命名空间／style／type".to_string());
+    }
+
     let mut kind: Option<Kind> = None;
     let mut version = String::new();
     let mut header: Option<HeaderCounts> = None;
-    let mut records: Vec<Record> = Vec::new();
-    let mut current: Option<Record> = None;
-    let mut saw_root = false;
+    for node in root.descendants().filter(|n| n.is_element()) {
+        match node.tag_name().name() {
+            "encodingDesc" if !in_concept_entry(&node) => {
+                let text = node
+                    .children()
+                    .find(|n| n.is_element() && n.tag_name().name() == "p")
+                    .map(node_text)
+                    .unwrap_or_default();
+                header = parse_counts(&text);
+            }
+            "descrip" if !in_concept_entry(&node) => match attr_plain(node, "type") {
+                Some("profile") => {
+                    let v = node_text(node).trim().to_string();
+                    kind = match v.as_str() {
+                        PROFILE_TERM => Some(Kind::Terms),
+                        PROFILE_PERSON => Some(Kind::Persons),
+                        PROFILE_QUOTATION => Some(Kind::Quotations),
+                        other => return Err(format!("未知 profile: {}", other)),
+                    };
+                }
+                Some("profileVersion") => {
+                    version = node_text(node).trim().to_string();
+                }
+                _ => {}
+            },
+            _ => {}
+        }
+    }
 
-    for line in raw.lines() {
-        let t = line.trim();
-        if t.starts_with("<?xml") {
-            continue;
-        }
-        if t.starts_with("<tbx ") {
-            saw_root = true;
-            if !t.contains(NS) || !t.contains("style=\"dct\"") || !t.contains("type=\"TBX-Core\"") {
-                return Err("根元素缺少命名空间／style／type".to_string());
-            }
-            continue;
-        }
-        if t.starts_with("<encodingDesc>") {
-            header = parse_counts(t);
-            continue;
-        }
-        if t.starts_with("<descrip type=\"profile\">") {
-            let v = between(t, ">", "</descrip>").unwrap_or_default();
-            kind = match v.as_str() {
-                PROFILE_TERM => Some(Kind::Terms),
-                PROFILE_PERSON => Some(Kind::Persons),
-                PROFILE_QUOTATION => Some(Kind::Quotations),
-                other => return Err(format!("未知 profile: {}", other)),
-            };
-            continue;
-        }
-        if t.starts_with("<descrip type=\"profileVersion\">") {
-            version = between(t, ">", "</descrip>").unwrap_or_default();
-            continue;
-        }
-        if let Some(rest) = t.strip_prefix("<conceptEntry ") {
-            if current.is_some() {
-                return Err("conceptEntry 未闭合".to_string());
-            }
-            let id = attr(rest, "id").ok_or_else(|| "conceptEntry 缺 id".to_string())?;
-            current = Some(Record {
-                id,
-                ..Default::default()
-            });
-            continue;
-        }
-        if t == "</conceptEntry>" {
-            let rec = current.take().ok_or_else(|| "多余的 conceptEntry 结束".to_string())?;
-            records.push(rec);
-            continue;
-        }
-        if t.starts_with("<descrip ") {
-            if current.is_none() {
-                // 头部的 profile／profileVersion／sortProfile 声明
-                continue;
-            }
-            let rec = current.as_mut().expect("current");
-            let typ = attr(t, "type").ok_or_else(|| "descrip 缺 type".to_string())?;
-            let value = between(t, ">", "</descrip>").unwrap_or_default();
-            let value = unescape(&value);
-            match typ.as_str() {
-                "key" => rec.key = value,
-                "quotation" => rec.quotation = value,
-                "formerId" => rec.former_id = value,
-                "subjectField" => rec.field = value,
-                "definition" => rec.definition = value,
-                "relatedConcept" => rec.relation = value,
-                "source" => rec.source_ref = value,
-                "context" => rec.context = value,
-                "grammar" => rec.grammar = value,
-                "crossReference" => rec.crossref = value,
-                "status" => rec.status = value,
-                "date" => rec.date = value,
-                "owner" => rec.owner = value,
-                "view" => rec.view = value,
-                "section" => rec.section = value,
-                "order" => rec.order = value.parse().map_err(|_| format!("order 非整数: {}", value))?,
-                "firstOccurrence" => rec.first = value,
-                "alias" => rec.alias = value,
-                "nationality" => rec.nationality = value,
-                "life" => rec.life = value,
-                _ => return Err(format!("未登记 descrip type: {}", typ)),
-            }
-            continue;
-        }
-        if t.starts_with("<langSec ") {
-            let rec = current.as_mut().ok_or_else(|| "langSec 在条目外".to_string())?;
-            let lang = attr(t, "xml:lang").ok_or_else(|| "langSec 缺 xml:lang".to_string())?;
-            let term = between(t, "<term>", "</term>").ok_or_else(|| "langSec 缺 term".to_string())?;
-            let term = unescape(&term);
-            if lang == "zh-Hans" {
-                rec.target = term;
-            } else {
-                rec.source = term;
-                rec.source_lang = lang;
-            }
-            continue;
+    // 条目位于 body 下；兼容旧结构直接挂在 root 下。
+    let mut entries: Vec<Node<'_, '_>> = Vec::new();
+    let mut saw_body = false;
+    for node in root
+        .descendants()
+        .filter(|n| n.is_element() && n.tag_name().name() == "body" && !in_concept_entry(n))
+    {
+        saw_body = true;
+        for ch in node
+            .children()
+            .filter(|n| n.is_element() && n.tag_name().name() == "conceptEntry")
+        {
+            entries.push(ch);
         }
     }
-    if current.is_some() {
-        return Err("文件结束时 conceptEntry 未闭合".to_string());
+    if !saw_body {
+        for ch in root
+            .children()
+            .filter(|n| n.is_element() && n.tag_name().name() == "conceptEntry")
+        {
+            entries.push(ch);
+        }
     }
-    if !saw_root {
-        return Err("缺 tbx 根元素".to_string());
+
+    let mut records: Vec<Record> = Vec::with_capacity(entries.len());
+    for entry in entries {
+        let id = attr_plain(entry, "id").ok_or_else(|| "conceptEntry 缺 id".to_string())?;
+        let mut rec = Record {
+            id: id.to_string(),
+            ..Default::default()
+        };
+        for child in entry.children().filter(|n| n.is_element()) {
+            match child.tag_name().name() {
+                "descrip" => {
+                    let typ = attr_plain(child, "type").ok_or_else(|| "descrip 缺 type".to_string())?;
+                    let value = node_text(child);
+                    match typ {
+                        "key" => rec.key = value,
+                        "quotation" => rec.quotation = value,
+                        "formerId" => rec.former_id = value,
+                        "subjectField" => rec.field = value,
+                        "definition" => rec.definition = value,
+                        "relatedConcept" => rec.relation = value,
+                        "source" => rec.source_ref = value,
+                        "context" => rec.context = value,
+                        "grammar" => rec.grammar = value,
+                        "crossReference" => rec.crossref = value,
+                        "status" => rec.status = value,
+                        "date" => rec.date = value,
+                        "owner" => rec.owner = value,
+                        "view" => rec.view = value,
+                        "section" => rec.section = value,
+                        "order" => rec.order = value.trim().parse().map_err(|_| format!("order 非整数: {}", value))?,
+                        "firstOccurrence" => rec.first = value,
+                        "alias" => rec.alias = value,
+                        "nationality" => rec.nationality = value,
+                        "life" => rec.life = value,
+                        _ => return Err(format!("未登记 descrip type: {}", typ)),
+                    }
+                }
+                "langSec" => {
+                    let lang = child
+                        .attribute((XML_LANG_NS, "lang"))
+                        .ok_or_else(|| "langSec 缺 xml:lang".to_string())?;
+                    let term = child
+                        .descendants()
+                        .find(|n| n.is_element() && n.tag_name().name() == "term")
+                        .ok_or_else(|| "langSec 缺 term".to_string())?;
+                    let term = node_text(term);
+                    if lang == "zh-Hans" {
+                        rec.target = term;
+                    } else {
+                        rec.source = term;
+                        rec.source_lang = lang.to_string();
+                    }
+                }
+                // 对齐旧实现：未知子元素忽略，仅 descrip／langSec 参与字段抽取。
+                _ => {}
+            }
+        }
+        records.push(rec);
     }
+
     let kind = kind.ok_or_else(|| "缺 profile 声明".to_string())?;
     let header = header.ok_or_else(|| "缺 encodingDesc 计数摘要".to_string())?;
     Ok(ParsedTbx {
@@ -940,5 +984,377 @@ mod tests {
             .collect();
         assert!(leftovers.is_empty(), "{leftovers:?}");
         let _ = fs::remove_dir_all(&dir);
+    }
+
+    // ===== GT-16：真 XML 解析（roxmltree）替代逐行刮削 =====
+
+    use std::sync::atomic::AtomicU32;
+
+    static TMP_SEQ: AtomicU32 = AtomicU32::new(0);
+
+    /// 测试用 RAII 临时目录（std::env::temp_dir 下唯一子目录，Drop 清理）。
+    struct TestDir(PathBuf);
+
+    impl Drop for TestDir {
+        fn drop(&mut self) {
+            let _ = fs::remove_dir_all(&self.0);
+        }
+    }
+
+    fn test_dir(tag: &str) -> TestDir {
+        let seq = TMP_SEQ.fetch_add(1, Ordering::Relaxed);
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map(|d| d.as_nanos())
+            .unwrap_or(0);
+        let dir = std::env::temp_dir().join(format!("sep-tbx-{tag}-{}-{seq}-{nanos}", std::process::id()));
+        fs::create_dir_all(&dir).unwrap();
+        TestDir(dir)
+    }
+
+    fn minimal_tbx(profile: &str, version: &str, entries: &str) -> String {
+        format!(
+            "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<tbx xmlns=\"{NS}\" style=\"dct\" type=\"TBX-Core\" xml:lang=\"en\">\n  <tbxHeader>\n    <encodingDesc><p>entries=0; keys_unique=0; owner_missing=0; basis_missing=0; und_lang=0</p></encodingDesc>\n    <descrip type=\"profile\">{profile}</descrip>\n    <descrip type=\"profileVersion\">{version}</descrip>\n  </tbxHeader>\n  <text>\n    <body>\n{entries}\n    </body>\n  </text>\n</tbx>\n"
+        )
+    }
+
+    fn parse_text(dir: &TestDir, tag: &str, text: &str) -> Result<ParsedTbx, String> {
+        let p = dir.0.join(format!("{tag}.tbx"));
+        fs::write(&p, text).unwrap();
+        parse(&p)
+    }
+
+    /// 截断/未闭合的 XML 必须报错（旧实现删掉三行闭合标签仍 exit 0）。
+    #[test]
+    fn parse_rejects_truncated_and_unclosed_xml() {
+        let dir = test_dir("truncated");
+        let entry = "      <conceptEntry id=\"t-1\">\n        <descrip type=\"key\">k</descrip>\n      </conceptEntry>";
+        let good = minimal_tbx(PROFILE_TERM, "1", entry);
+        assert!(parse_text(&dir, "good", &good).is_ok());
+        // 删尾部闭合标签
+        let cut_body: String = good
+            .rsplit_once("    </body>")
+            .map(|(head, _)| format!("{head}</tbx>\n"))
+            .expect("body close");
+        assert!(parse_text(&dir, "cut1", &cut_body).is_err(), "截断 body 尾部必须报错");
+        let cut_tbx = good.strip_suffix("</tbx>\n").unwrap();
+        assert!(parse_text(&dir, "cut2", cut_tbx).is_err(), "缺 </tbx> 必须报错");
+        let cut_all = good.split("    </body>").next().unwrap().to_string();
+        assert!(parse_text(&dir, "cut3", &cut_all).is_err(), "删掉三行闭合标签必须报错");
+        let unclosed_entry = minimal_tbx(
+            PROFILE_TERM,
+            "1",
+            "      <conceptEntry id=\"t-1\"><descrip type=\"key\">k</descrip>",
+        );
+        assert!(
+            parse_text(&dir, "cut4", &unclosed_entry).is_err(),
+            "未闭合 conceptEntry 必须报错"
+        );
+    }
+
+    /// 字段内多行文本必须完整保留，不得截断成首行。
+    #[test]
+    fn parse_preserves_multiline_field_text() {
+        let dir = test_dir("multiline");
+        let entry = "      <conceptEntry id=\"t-1\">\n        <descrip type=\"key\">k</descrip>\n        <descrip type=\"definition\">第一行\n第二行\n第三行</descrip>\n      </conceptEntry>";
+        let p = parse_text(&dir, "ml", &minimal_tbx(PROFILE_TERM, "1", entry)).expect("parse");
+        assert_eq!(p.records.len(), 1);
+        assert_eq!(p.records[0].key, "k");
+        assert_eq!(p.records[0].definition, "第一行\n第二行\n第三行");
+    }
+
+    /// `x-id` 是独立属性名，不得冒充 `id`；带前缀的 `x:id` 同样不得混同。
+    #[test]
+    fn parse_does_not_mix_x_id_with_id() {
+        let dir = test_dir("x-id");
+        let entry = "      <conceptEntry x-id=\"wrong\" id=\"right\">\n        <descrip type=\"key\">k</descrip>\n      </conceptEntry>";
+        let p = parse_text(&dir, "a", &minimal_tbx(PROFILE_TERM, "1", entry)).expect("parse");
+        assert_eq!(p.records[0].id, "right");
+        let entry2 = "      <conceptEntry id=\"right\" x-id=\"wrong\">\n        <descrip type=\"key\">k</descrip>\n      </conceptEntry>";
+        let p2 = parse_text(&dir, "b", &minimal_tbx(PROFILE_TERM, "1", entry2)).expect("parse");
+        assert_eq!(p2.records[0].id, "right");
+        // 只有 x-id 时必须报缺 id
+        let entry3 =
+            "      <conceptEntry x-id=\"wrong\">\n        <descrip type=\"key\">k</descrip>\n      </conceptEntry>";
+        let e3 = parse_text(&dir, "c", &minimal_tbx(PROFILE_TERM, "1", entry3));
+        assert!(e3.is_err(), "{e3:?}");
+        // 带命名空间的 x:id 也不得被当作无命名空间的 id
+        let entry4 = "      <conceptEntry xmlns:x=\"urn:example:x\" x:id=\"wrong\" id=\"right\">\n        <descrip type=\"key\">k</descrip>\n      </conceptEntry>";
+        let p4 = parse_text(&dir, "d", &minimal_tbx(PROFILE_TERM, "1", entry4)).expect("parse");
+        assert_eq!(p4.records[0].id, "right");
+    }
+
+    /// XML 实体与数字字符引用必须正确解码，写回时再转义。
+    #[test]
+    fn parse_decodes_entities_and_char_refs() {
+        let dir = test_dir("entities");
+        let entry = "      <conceptEntry id=\"t-1\">\n        <descrip type=\"key\">A &amp; B</descrip>\n        <descrip type=\"definition\">&lt;tag&gt; &quot;q&quot; &apos;s&apos; &#x4E2D;&#25991; &#38;</descrip>\n        <langSec xml:lang=\"en\"><termSec><term>X &amp; Y &lt;z&gt;</term></termSec></langSec>\n      </conceptEntry>";
+        let p = parse_text(&dir, "e", &minimal_tbx(PROFILE_TERM, "1", entry)).expect("parse");
+        let r = &p.records[0];
+        assert_eq!(r.key, "A & B");
+        assert_eq!(r.definition, "<tag> \"q\" 's' 中文 &");
+        assert_eq!(r.source, "X & Y <z>");
+        assert_eq!(r.source_lang, "en");
+    }
+
+    /// 不同 xml:lang 的 langSec 各自归位：zh-Hans → target，其余 → source/source_lang。
+    #[test]
+    fn parse_routes_lang_secs_by_xml_lang() {
+        let dir = test_dir("langsec");
+        let entry = "      <conceptEntry id=\"t-1\">\n        <descrip type=\"key\">k</descrip>\n        <langSec xml:lang=\"zh-Hans\"><termSec><term>中文译名</term></termSec></langSec>\n        <langSec xml:lang=\"ja\"><termSec><term>日本語</term></termSec></langSec>\n      </conceptEntry>";
+        let p = parse_text(&dir, "l", &minimal_tbx(PROFILE_PERSON, "1", entry)).expect("parse");
+        let r = &p.records[0];
+        assert_eq!(r.source, "日本語");
+        assert_eq!(r.source_lang, "ja");
+        assert_eq!(r.target, "中文译名");
+        assert_eq!(r.id, "t-1");
+        // 缺 xml:lang 与缺 term 都必须报错
+        let no_lang = "      <conceptEntry id=\"t-1\">\n        <langSec><termSec><term>x</term></termSec></langSec>\n      </conceptEntry>";
+        assert!(parse_text(&dir, "nol", &minimal_tbx(PROFILE_TERM, "1", no_lang)).is_err());
+        let no_term = "      <conceptEntry id=\"t-1\">\n        <langSec xml:lang=\"en\"><termSec></termSec></langSec>\n      </conceptEntry>";
+        assert!(parse_text(&dir, "not", &minimal_tbx(PROFILE_TERM, "1", no_term)).is_err());
+    }
+
+    #[test]
+    fn parse_rejects_bad_root_and_unknown_descrip_type() {
+        let dir = test_dir("badroot");
+        let bad_root = format!("<notTbx xmlns=\"{NS}\" style=\"dct\" type=\"TBX-Core\"></notTbx>");
+        assert_eq!(parse_text(&dir, "root", &bad_root).unwrap_err(), "缺 tbx 根元素");
+        let no_style = format!("<tbx xmlns=\"{NS}\" type=\"TBX-Core\"></tbx>");
+        assert!(parse_text(&dir, "style", &no_style).unwrap_err().contains("根元素缺少"));
+        let entry = "      <conceptEntry id=\"t-1\"><descrip type=\"bogus\">x</descrip></conceptEntry>";
+        let e = parse_text(&dir, "typ", &minimal_tbx(PROFILE_TERM, "1", entry)).unwrap_err();
+        assert!(e.contains("未登记 descrip type: bogus"), "{e}");
+        let bad_order = "      <conceptEntry id=\"t-1\"><descrip type=\"order\">abc</descrip></conceptEntry>";
+        let e2 = parse_text(&dir, "ord", &minimal_tbx(PROFILE_TERM, "1", bad_order)).unwrap_err();
+        assert!(e2.contains("order 非整数"), "{e2}");
+    }
+
+    // ----- 旧逐行刮削实现副本（仅测试做真实数据新旧比对） -----
+
+    fn legacy_attr(line: &str, name: &str) -> Option<String> {
+        let needle = format!("{}=\"", name);
+        let start = line.find(&needle)? + needle.len();
+        let rest = &line[start..];
+        let end = rest.find('"')?;
+        Some(unescape(&rest[..end]))
+    }
+
+    fn legacy_between(line: &str, open: &str, close: &str) -> Option<String> {
+        let start = line.find(open)? + open.len();
+        let rest = &line[start..];
+        let end = rest.find(close)?;
+        Some(rest[..end].to_string())
+    }
+
+    fn legacy_parse_counts(line: &str) -> Option<HeaderCounts> {
+        let text = legacy_between(line, "<p>", "</p>")?;
+        let mut h = HeaderCounts::default();
+        for part in text.split(';') {
+            let (k, v) = part.trim().split_once('=')?;
+            let n: usize = v.trim().parse().ok()?;
+            match k.trim() {
+                "entries" => h.entries = n,
+                "keys_unique" => h.keys_unique = n,
+                "owner_missing" => h.owner_missing = n,
+                "basis_missing" => h.basis_missing = n,
+                "und_lang" => h.und_lang = n,
+                _ => {}
+            }
+        }
+        Some(h)
+    }
+
+    #[allow(dead_code)]
+    fn parse_legacy_for_diff(path: &Path) -> Result<ParsedTbx, String> {
+        let raw = fs::read_to_string(path).map_err(|e| format!("{}: {}", path.display(), e))?;
+        let mut kind: Option<Kind> = None;
+        let mut version = String::new();
+        let mut header: Option<HeaderCounts> = None;
+        let mut records: Vec<Record> = Vec::new();
+        let mut current: Option<Record> = None;
+        let mut saw_root = false;
+        for line in raw.lines() {
+            let t = line.trim();
+            if t.starts_with("<?xml") {
+                continue;
+            }
+            if t.starts_with("<tbx ") {
+                saw_root = true;
+                if !t.contains(NS) || !t.contains("style=\"dct\"") || !t.contains("type=\"TBX-Core\"") {
+                    return Err("根元素缺少命名空间／style／type".to_string());
+                }
+                continue;
+            }
+            if t.starts_with("<encodingDesc>") {
+                header = legacy_parse_counts(t);
+                continue;
+            }
+            if t.starts_with("<descrip type=\"profile\">") {
+                let v = legacy_between(t, ">", "</descrip>").unwrap_or_default();
+                kind = match v.as_str() {
+                    PROFILE_TERM => Some(Kind::Terms),
+                    PROFILE_PERSON => Some(Kind::Persons),
+                    PROFILE_QUOTATION => Some(Kind::Quotations),
+                    other => return Err(format!("未知 profile: {}", other)),
+                };
+                continue;
+            }
+            if t.starts_with("<descrip type=\"profileVersion\">") {
+                version = legacy_between(t, ">", "</descrip>").unwrap_or_default();
+                continue;
+            }
+            if let Some(rest) = t.strip_prefix("<conceptEntry ") {
+                if current.is_some() {
+                    return Err("conceptEntry 未闭合".to_string());
+                }
+                let id = legacy_attr(rest, "id").ok_or_else(|| "conceptEntry 缺 id".to_string())?;
+                current = Some(Record {
+                    id,
+                    ..Default::default()
+                });
+                continue;
+            }
+            if t == "</conceptEntry>" {
+                let rec = current.take().ok_or_else(|| "多余的 conceptEntry 结束".to_string())?;
+                records.push(rec);
+                continue;
+            }
+            if t.starts_with("<descrip ") {
+                if current.is_none() {
+                    continue;
+                }
+                let rec = current.as_mut().expect("current");
+                let typ = legacy_attr(t, "type").ok_or_else(|| "descrip 缺 type".to_string())?;
+                let value = legacy_between(t, ">", "</descrip>").unwrap_or_default();
+                let value = unescape(&value);
+                match typ.as_str() {
+                    "key" => rec.key = value,
+                    "quotation" => rec.quotation = value,
+                    "formerId" => rec.former_id = value,
+                    "subjectField" => rec.field = value,
+                    "definition" => rec.definition = value,
+                    "relatedConcept" => rec.relation = value,
+                    "source" => rec.source_ref = value,
+                    "context" => rec.context = value,
+                    "grammar" => rec.grammar = value,
+                    "crossReference" => rec.crossref = value,
+                    "status" => rec.status = value,
+                    "date" => rec.date = value,
+                    "owner" => rec.owner = value,
+                    "view" => rec.view = value,
+                    "section" => rec.section = value,
+                    "order" => rec.order = value.parse().map_err(|_| format!("order 非整数: {}", value))?,
+                    "firstOccurrence" => rec.first = value,
+                    "alias" => rec.alias = value,
+                    "nationality" => rec.nationality = value,
+                    "life" => rec.life = value,
+                    _ => return Err(format!("未登记 descrip type: {}", typ)),
+                }
+                continue;
+            }
+            if t.starts_with("<langSec ") {
+                let rec = current.as_mut().ok_or_else(|| "langSec 在条目外".to_string())?;
+                let lang = legacy_attr(t, "xml:lang").ok_or_else(|| "langSec 缺 xml:lang".to_string())?;
+                let term = legacy_between(t, "<term>", "</term>").ok_or_else(|| "langSec 缺 term".to_string())?;
+                let term = unescape(&term);
+                if lang == "zh-Hans" {
+                    rec.target = term;
+                } else {
+                    rec.source = term;
+                    rec.source_lang = lang;
+                }
+                continue;
+            }
+        }
+        if current.is_some() {
+            return Err("文件结束时 conceptEntry 未闭合".to_string());
+        }
+        if !saw_root {
+            return Err("缺 tbx 根元素".to_string());
+        }
+        let kind = kind.ok_or_else(|| "缺 profile 声明".to_string())?;
+        let header = header.ok_or_else(|| "缺 encodingDesc 计数摘要".to_string())?;
+        Ok(ParsedTbx {
+            kind,
+            version,
+            header,
+            records,
+            raw,
+        })
+    }
+
+    fn record_fields(r: &Record) -> Vec<(&'static str, String)> {
+        vec![
+            ("id", r.id.clone()),
+            ("key", r.key.clone()),
+            ("quotation", r.quotation.clone()),
+            ("former_id", r.former_id.clone()),
+            ("source", r.source.clone()),
+            ("target", r.target.clone()),
+            ("source_lang", r.source_lang.clone()),
+            ("field", r.field.clone()),
+            ("definition", r.definition.clone()),
+            ("relation", r.relation.clone()),
+            ("source_ref", r.source_ref.clone()),
+            ("context", r.context.clone()),
+            ("grammar", r.grammar.clone()),
+            ("crossref", r.crossref.clone()),
+            ("status", r.status.clone()),
+            ("date", r.date.clone()),
+            ("owner", r.owner.clone()),
+            ("view", r.view.clone()),
+            ("section", r.section.clone()),
+            ("order", r.order.to_string()),
+            ("first", r.first.clone()),
+            ("alias", r.alias.clone()),
+            ("nationality", r.nationality.clone()),
+            ("life", r.life.clone()),
+        ]
+    }
+
+    fn baseline_dir() -> PathBuf {
+        Path::new(env!("CARGO_MANIFEST_DIR"))
+            .join("..")
+            .join("baseline")
+            .join("termbase")
+    }
+
+    /// 硬验收：真实 TBX 上新旧解析结果逐字段零漂移，且 parse→serialize 字节回归原文件。
+    #[test]
+    fn baseline_tbx_new_parser_zero_drift_vs_legacy() {
+        for name in ["terms.tbx", "persons.tbx", "quotations.tbx"] {
+            let path = baseline_dir().join(name);
+            if !path.exists() {
+                panic!("缺基线文件：{}", path.display());
+            }
+            let new = parse(&path).unwrap_or_else(|e| panic!("{name} 新解析失败：{e}"));
+            let old = parse_legacy_for_diff(&path).unwrap_or_else(|e| panic!("{name} 旧解析失败：{e}"));
+            assert_eq!(new.kind, old.kind, "{name} kind");
+            assert_eq!(new.version, old.version, "{name} version");
+            assert_eq!(new.header.line(), old.header.line(), "{name} header");
+            assert_eq!(new.records.len(), old.records.len(), "{name} 条目数");
+            let new_keys: BTreeSet<&str> = new.records.iter().map(|r| r.key.as_str()).collect();
+            let old_keys: BTreeSet<&str> = old.records.iter().map(|r| r.key.as_str()).collect();
+            assert_eq!(new_keys, old_keys, "{name} 键集合");
+            let mut diffs: Vec<String> = Vec::new();
+            for (a, b) in new.records.iter().zip(old.records.iter()) {
+                let fa = record_fields(a);
+                let fb = record_fields(b);
+                for ((name_a, va), (_, vb)) in fa.iter().zip(fb.iter()) {
+                    if va != vb {
+                        diffs.push(format!("id={} {name_a}: 新={va:?} 旧={vb:?}", a.id));
+                    }
+                }
+            }
+            assert!(
+                diffs.is_empty(),
+                "{name} 新旧解析差异 {} 处，前 20：{:#?}",
+                diffs.len(),
+                &diffs[..diffs.len().min(20)]
+            );
+            let out = serialize(new.kind, &new.records, &new.header);
+            assert_eq!(out, new.raw, "{name} parse→serialize 应与原文件字节一致");
+        }
     }
 }

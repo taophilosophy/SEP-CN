@@ -1043,6 +1043,24 @@ fn write_reports(root: &Path, report: &Report) -> Result<(), String> {
     Ok(())
 }
 
+/// 显式请求写入那 8 个已入库术语报告的环境变量。
+const WRITE_REPORTS_ENV: &str = "SEP_TERMS_WRITE_REPORTS";
+
+fn write_reports_flag_value(value: Option<&str>) -> bool {
+    value.is_some_and(|v| v.trim() == "1")
+}
+
+/// 默认只读：`sep check terms` 与 `sep check --all` 不得覆写/重生成 specs 下已跟踪的
+/// 8 个入库报告文件（历史门禁每次跑都会重写这 8 件，污染工作区并触发 diff 噪音）。
+/// 仅当 `SEP_TERMS_WRITE_REPORTS=1` 时显式写报告。
+///
+/// 后续接线建议（`cli/check.rs` 当前为 WIP，本提交不动它）：为 `sep check terms` 增加
+/// 显式 `--write` 旗标，由 `cli/check.rs` 在设置该环境变量（或以后给 `Options` 增字段——
+/// 但必须先与 WIP `cli/check.rs` 字面量构造点同步改，否则编译失败）时打开写报告路径。
+pub(crate) fn reports_write_enabled() -> bool {
+    write_reports_flag_value(std::env::var(WRITE_REPORTS_ENV).ok().as_deref())
+}
+
 /// 写齐全部术语清单；任一件落盘失败即返回错误（调用方转 EXIT_DATA_ERROR 并输出诊断）。
 #[allow(clippy::too_many_arguments)]
 fn write_all_reports(
@@ -1208,8 +1226,9 @@ pub fn run_opts(root: &Path, opts: &Options) -> Envelope {
         None => root.join(crate::term_pairing::STD_INDEX_PATH),
     };
     let (pair_lines, lib_lines, std_lines) = audit_pairs(&reg_rows, &mut report, &pair_path, &std_path);
-    // 注入模式与 golden 回放不写清单（Python `injected` 同判；回放只验 stdout 视图）。
-    if !injected && !crate::golden::replaying() {
+    // 注入模式与 golden 回放不写清单（Python `injected` 同判；回放只验 stdout 视图）；
+    // 默认只读：仅 `SEP_TERMS_WRITE_REPORTS=1` 显式开启时才写这 8 个入库报告。
+    if !injected && !crate::golden::replaying() && reports_write_enabled() {
         let person = person_loaded.then_some(person_rows.as_slice());
         if let Err(err) = write_all_reports(
             root,
@@ -2298,7 +2317,7 @@ mod tests {
     }
 
     #[test]
-    fn run_surfaces_report_write_failure_as_data_error() {
+    fn write_reports_failure_surfaces_error() {
         let root = temp_root("report-fail");
         put(
             &root.join("zh/shu-yu-biao.md"),
@@ -2310,11 +2329,68 @@ mod tests {
         );
         // specs 落点是普通文件 → 报告目录无法建立，写盘必须显式报错而非静默成功。
         put(&root.join("specs"), "blocker\n");
+        let report = Report {
+            registry_rows: 0,
+            person_rows: 0,
+            parse_warnings: Vec::new(),
+            hard: Vec::new(),
+            warnings: Vec::new(),
+            orig_missing: Vec::new(),
+            dangling: Vec::new(),
+            exit: 0,
+        };
+        let err = write_all_reports(&root, &report, &[], &[], &[], false, false, None).unwrap_err();
+        assert!(!err.is_empty(), "写报告失败必须返回非空错误");
+        // 默认路径只读：即使 specs 不是目录也照常跑完检查而不写盘。
         let env = run(&root, None, None, &[], None);
-        assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR, "{}", error_text(&env));
-        assert!(env.errors.iter().any(|e| e.code == "E_TERMS_WRITE"), "{:?}", env.errors);
-        assert!(error_text(&env).contains("写术语报告失败"), "{}", error_text(&env));
+        assert_eq!(env.exit_code, EXIT_OK, "{}", error_text(&env));
+        assert_eq!(std::fs::read_to_string(root.join("specs")).unwrap(), "blocker\n");
         fs_cleanup(&root);
+    }
+
+    #[test]
+    fn default_run_is_read_only_and_leaves_tracked_reports_intact() {
+        let root = temp_root("default-ro");
+        put(
+            &root.join("zh/shu-yu-biao.md"),
+            "| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |\n|---|---|---|---|---|---|\n",
+        );
+        put(
+            &root.join("zh/ren-ming-biao.md"),
+            "| 人名 | 原文 | 通行中文 | 首现 | 依据 | 日期 |\n|---|---|---|---|---|---|\n",
+        );
+        let sentinels = [
+            TERM_PATHS.pair_report,
+            TERM_PATHS.std_pair_report,
+            TERM_PATHS.lib_report,
+            TERM_PATHS.orig_report,
+            TERM_PATHS.term_first_report,
+            TERM_PATHS.person_report,
+            TERM_PATHS.person_first_report,
+            TERM_PATHS.person_terminal_index,
+        ];
+        for p in sentinels {
+            put(&root.join(p), "sentinel-keep\n");
+        }
+        let env = run(&root, None, None, &[], None);
+        assert_eq!(env.exit_code, EXIT_OK, "{}", error_text(&env));
+        for p in sentinels {
+            assert_eq!(
+                std::fs::read_to_string(root.join(p)).unwrap(),
+                "sentinel-keep\n",
+                "默认运行不得改写报告 {p}"
+            );
+        }
+        fs_cleanup(&root);
+    }
+
+    #[test]
+    fn write_reports_env_flag_only_accepts_one() {
+        assert!(write_reports_flag_value(Some("1")));
+        assert!(write_reports_flag_value(Some(" 1 ")));
+        assert!(!write_reports_flag_value(Some("true")));
+        assert!(!write_reports_flag_value(Some("0")));
+        assert!(!write_reports_flag_value(None));
     }
 
     #[test]

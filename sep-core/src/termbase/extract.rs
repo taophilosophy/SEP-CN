@@ -737,9 +737,12 @@ mod tests {
         assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
         let path = root.join("baseline/termbase/terms.tbx");
         let raw = fs::read_to_string(&path).expect("tbx");
-        let mutated = format!("{long}<");
-        assert_ne!(long, mutated);
-        let raw2 = raw.replacen(long, &mutated, 1);
+        // GT-16：用 XML 实体 `&lt;` 表示原文差异，避免在已序列化 XML 文本节点中直接
+        // 注入裸 `<` 造成非良构 XML（本测试目的是校验长中文 diff 的字符边界截断）。
+        // GT-16：改标签形态 `<term >` 而非向文本节点注入裸 `<`（那会生成非良构 XML）；
+        // 重序列化输出标准 `<term>` 与原文产生字节差异，差异点紧邻长中文串以测 char 边界切片。
+        let mutated = format!("<term >{long}</term>");
+        let raw2 = raw.replacen(&format!("<term>{long}</term>"), &mutated, 1);
         assert_ne!(raw, raw2, "长译法应出现在 TBX 中");
         fs::write(&path, &raw2).unwrap();
         let check = run_check(&root, "terms", true);
