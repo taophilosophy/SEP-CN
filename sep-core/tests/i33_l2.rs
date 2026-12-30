@@ -80,9 +80,16 @@ fn pool_l2_recomputes_from_current_pool_and_persons() {
         .collect();
     rows.sort_by(|a, b| b.1.cmp(&a.1).then_with(|| a.0.cmp(b.0)));
     // 结构断言：非空（行数随池合法变动而变，不再精确断言 8,325）。
-    assert!(!rows.is_empty(), "池中 new+person 候选为空，疑似 status 判据或池解析退化");
+    assert!(
+        !rows.is_empty(),
+        "池中 new+person 候选为空，疑似 status 判据或池解析退化"
+    );
     // 派生视图须与重算集合同长（逐行比对前先对齐长度，避免越界 panic 掩盖真实差异）。
-    assert_eq!(lines.len(), 1 + rows.len(), "pool-l2.tsv 行数与当前池重算不一致（派生视图陈旧，须重跑 i33_l2_regen.js）");
+    assert_eq!(
+        lines.len(),
+        1 + rows.len(),
+        "pool-l2.tsv 行数与当前池重算不一致（派生视图陈旧，须重跑 i33_l2_regen.js）"
+    );
 
     let mut recorded = 0usize;
     for (i, (key, freq, first)) in rows.iter().enumerate() {
@@ -94,10 +101,7 @@ fn pool_l2_recomputes_from_current_pool_and_persons() {
         assert_eq!(lines[i + 1], expected, "第 {} 行不一致", i + 2);
     }
     // 结构断言：命中数由重算得出，与文件里 yes 的行数一致（即派生视图未脱钩）。
-    let file_yes = lines
-        .iter()
-        .filter(|l| l.ends_with("\tyes"))
-        .count();
+    let file_yes = lines.iter().filter(|l| l.ends_with("\tyes")).count();
     assert_eq!(recorded, file_yes, "重算命中数与文件 yes 行数不一致");
     assert!(recorded > 0, "差集命中为 0，疑似折叠键口径退化");
     // 关键词锚点：Henry VIII 为人名线已知在册条目，用作折叠命中链路的固定探针。

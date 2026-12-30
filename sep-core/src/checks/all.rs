@@ -57,6 +57,7 @@ fn jobs() -> Vec<Job> {
             crate::checks::term_concepts::run(root, None, None, "2026-12-01", true)
         }),
         ("term-anchor", |root| crate::checks::term_anchor::run(root, 2.0)),
+        ("collision-parity", crate::checks::collision_parity::run),
         ("citation-overlap", |root| crate::checks::citation_overlap::run(root)),
         ("python-zero", |root| crate::checks::python_zero::run(root)),
         ("toc-titles", |root| crate::checks::toc_titles::run(root)),
@@ -127,6 +128,11 @@ pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
             "term-anchor",
             "锚点零命中率（073-A1.9）",
             "state/sep check term-anchor --threshold 2.0",
+        ),
+        (
+            "collision-parity",
+            "撞形留痕两源一致（P0-2；ADR-0144）",
+            "state/sep check collision-parity",
         ),
         (
             "citation-overlap",
@@ -232,11 +238,18 @@ mod tests {
     #[test]
     fn jobs_match_gates_exactly() {
         // 073-A2.6 验收：`--all` 作业表与 `--list-gates` 键集合一致。
+        //
+        // 2026-12-30：删除「30 门方案」两处精确断言。门数随门禁增删而变
+        // （本轮新增 collision-parity 即 30→31），断言具体数字等于要求
+        // 「门禁集不得扩充」；要检的是两表**同集同序**，不是门数固定。
         let job_keys = sorted_keys(jobs().iter().map(|(name, _)| *name));
         let gate_keys = sorted_keys(gates().iter().map(|(key, _, _)| *key));
-        assert_eq!(job_keys.len(), 30, "30 门方案");
-        assert_eq!(gate_keys.len(), 30, "30 门方案");
-        assert_eq!(job_keys, gate_keys);
+        assert!(!job_keys.is_empty(), "作业表为空");
+        assert!(!gate_keys.is_empty(), "门禁表为空");
+        assert_eq!(job_keys, gate_keys, "作业表与门禁表键集不一致");
+        // 键非重复（同集同序前提下重复会被上面的等长比较放过，故单列一检）。
+        let unique: std::collections::BTreeSet<&&str> = job_keys.iter().collect();
+        assert_eq!(unique.len(), job_keys.len(), "作业表存在重复键");
     }
 
     #[test]
