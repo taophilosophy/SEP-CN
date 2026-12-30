@@ -57,16 +57,17 @@ jobs:
           Expand-Archive -LiteralPath $zip -DestinationPath $env:RUNNER_TEMP -Force
           Add-Content -Path $env:GITHUB_PATH -Value (Join-Path $env:RUNNER_TEMP "llvm-mingw-$ver-ucrt-x86_64\bin")
 
-      - name: 读取 Rust 版本
+      - name: 读取 Rust 版本与缓存指纹
         id: rustver
         shell: bash
         run: |
           host=$(rustc -vV | sed -n 's/^host: //p')
           echo "version=$(rustc -V | cut -d' ' -f2)-${host}" >> "$GITHUB_OUTPUT"
+          echo "flags=$(cat .cargo/config.toml Cargo.toml sep-core/Cargo.toml | sha256sum | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
 
-      # T053：只缓存 cargo registry 与指纹/构建脚本子目录；禁止缓存整仓 sep-core/target。
-      # T066：键含 OS＋rustc 版本＋Cargo.lock＋profile（release）。
-      - name: 缓存 cargo registry 与必要 target 子目录
+      # ADR-0147／R5.2：只缓存 cargo registry（不缓存 target 子目录，杜绝 debug/release 混装与陈旧构建脚本）；
+      # 键含 OS＋rustc(版本+host)＋Cargo.lock 哈希＋Cargo/config 指纹（含 RUSTFLAGS/linker/CC）。
+      - name: 缓存 cargo registry
         id: cargo-cache
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
         with:
@@ -74,28 +75,32 @@ jobs:
             ~/.cargo/registry/index
             ~/.cargo/registry/cache
             ~/.cargo/git/db
-            sep-core/target/debug/.fingerprint
-            sep-core/target/debug/build
-            sep-core/target/release/.fingerprint
-            sep-core/target/release/build
-          key: ${{ runner.os }}-cargo-release-${{ steps.rustver.outputs.version }}-${{ hashFiles('Cargo.lock') }}
+          key: ${{ runner.os }}-cargo-registry-${{ steps.rustver.outputs.version }}-${{ hashFiles('Cargo.lock') }}-${{ steps.rustver.outputs.flags }}
           restore-keys: |
-            ${{ runner.os }}-cargo-release-${{ steps.rustver.outputs.version }}-
-
-      - name: 缓存摘要
-        shell: bash
-        run: |
-          {
-            echo "### Cargo cache"
-            echo "- cache-hit: ${{ steps.cargo-cache.outputs.cache-hit }}"
-            echo "- rustc: $(rustc -V)"
-            echo "- lock: $(sha256sum Cargo.lock | cut -d' ' -f1)"
-            echo "- target: $(du -sh sep-core/target | cut -f1)"
-          } >> "$GITHUB_STEP_SUMMARY"
+            ${{ runner.os }}-cargo-registry-${{ steps.rustver.outputs.version }}-
 
       - name: 构建（release）
         working-directory: sep-core
         run: cargo build --release --locked
+
+      - name: 缓存与发布件体积报告
+        shell: bash
+        run: |
+          bin=sep-core/target/release/sep
+          [ -f "$bin" ] || bin=sep-core/target/release/sep.exe
+          bytes=$(stat -c %s "$bin" 2>/dev/null || wc -c < "$bin")
+          {
+            echo "### Cargo cache 与发布件体积"
+            echo "- cache-hit: ${{ steps.cargo-cache.outputs.cache-hit }}"
+            echo "- rustc: $(rustc -V)"
+            echo "- lock: $(sha256sum Cargo.lock | cut -d' ' -f1)"
+            echo "- target: $(du -sh sep-core/target | cut -f1)"
+            echo "- release-binary-bytes: $bytes"
+          } >> "$GITHUB_STEP_SUMMARY"
+          limit=10485760
+          if [ "$bytes" -gt "$limit" ]; then
+            echo "::warning::release 二进制 $bytes 字节超过 10 MiB 预算（R4.4／ADR-0111；告警期，裁剪见 ADR-0147）"
+          fi
 
       - name: 测试
         working-directory: sep-core
@@ -121,7 +126,7 @@ jobs:
         working-directory: sep-core
         env:
           RUSTDOCFLAGS: -D warnings
-        run: cargo doc --no-deps
+        run: cargo doc --no-deps --locked
 
       - name: 归档二进制
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7
@@ -130,7 +135,7 @@ jobs:
           path: |
             sep-core/target/release/sep
             sep-core/target/release/sep.exe
-          if-no-files-found: ignore
+          if-no-files-found: error
           retention-days: 14
 
   # 085（2026-12-25）：格式检查拆为独立 job。原置于 build 步首，fmt 一红即中断
@@ -169,7 +174,7 @@ jobs:
 
       - name: cargo deny（直跑）
         working-directory: sep-core
-        run: cargo deny --config ../deny.toml check
+        run: cargo deny --locked --config ../deny.toml check
 
   # 测试覆盖率：报告（lcov 产物）＋行覆盖最低门 80%（073-K2，2026-12-27；
   # CI 连续两次实测 ≥80.48%〔08affbda run 52114625350、e0feee24 run 52118648580〕，
@@ -236,8 +241,8 @@ jobs:
           if [ -f baseline/termbase/terms.tbx ] && [ -f baseline/termbase/persons.tbx ]; then
             echo "present=true" >> "$GITHUB_OUTPUT"
           else
-            echo "present=false" >> "$GITHUB_OUTPUT"
-            echo "显式 skip：baseline/termbase/terms.tbx 或 persons.tbx 未入库（069 T047）"
+            echo "::error::baseline/termbase/terms.tbx 或 persons.tbx 缺失：TBX 是术语事实源，拒绝 skip 假绿"
+            exit 1
           fi
 
       - name: TBX 结构与幂等

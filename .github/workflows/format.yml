@@ -121,6 +121,8 @@ jobs:
             ':(exclude).zcode/**' ':(exclude).specify/**' \
             ':(exclude)node_modules/**' \
             ':(exclude)tools/tests/fixtures/**' ':(exclude).github/sep-sync-report/**' \
+            ':(exclude)tools/golden/fixtures/**' ':(exclude)baseline/en-patches/**' ':(exclude)baseline/en-errata/**' \
+            ':(exclude)translations/**' ':(exclude)html/**' ':(exclude)zh/mu-lu-s.md' \
             ':(exclude)zh/SUMMARY.md' ':(exclude)zh/shu-yu-biao.md' ':(exclude)zh/ren-ming-biao.md' \
             ':(exclude)SUMMARY.md' ':(exclude)shu-yu-biao.md' ':(exclude)ren-ming-biao.md' \
             | tr '\0' '\n' > "$RUNNER_TEMP/files.txt"
@@ -139,8 +141,8 @@ jobs:
         if: matrix.tool == 'autocorrect'
         run: |
           bun install --no-save --ignore-scripts autocorrect-node@2.14.0
-          bun run autocorrect --config .autocorrectrc --lint --no-diff-bg-color $(cat "$RUNNER_TEMP/files.txt") || true
-          bun run autocorrect --config .autocorrectrc --fix $(cat "$RUNNER_TEMP/files.txt")
+          xargs -r -d '\n' bun run autocorrect --config .autocorrectrc --lint --no-diff-bg-color < "$RUNNER_TEMP/files.txt" || true
+          xargs -r -d '\n' bun run autocorrect --config .autocorrectrc --fix < "$RUNNER_TEMP/files.txt"
 
       # ---- md-padding：从 stdin 读文件清单，保留既有 ignore-words 口径 ----
       # 2026-12-06 用户裁定：CJK/拉丁补空格前先绕过已确认的假阳性——
@@ -172,7 +174,7 @@ jobs:
         run: |
           changed="$( { git diff --name-only; git ls-files --others --exclude-standard; } | sort -u )"
           forbidden="$(printf '%s\n' "$changed" \
-            | grep -E '^(en|yuanwen|script|state|\.zcode|\.specify|node_modules|tools/tests/fixtures|\.github/sep-sync-report)/|^(zh/)?(SUMMARY|shu-yu-biao|ren-ming-biao)\.md$' || true)"
+            | grep -E '^(en|yuanwen|script|state|\.zcode|\.specify|node_modules|tools/tests/fixtures|\.github/sep-sync-report|tools/golden/fixtures|baseline/en-patches|baseline/en-errata|translations|html)/|^(zh/)?(SUMMARY|shu-yu-biao|ren-ming-biao|mu-lu-s)\.md$' || true)"
           if [ -n "$forbidden" ]; then
             echo "禁改区被修改，拒绝开 PR：" >&2
             printf '%s\n' "$forbidden" >&2

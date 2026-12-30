@@ -165,10 +165,19 @@ fn zh_path(root: &Path, slug: &str) -> Result<PathBuf, String> {
     if let Ok(tp) = task_path(root, slug)
         && let Ok(text) = fs::read_to_string(tp)
         && let Ok(v) = serde_json::from_str::<Value>(&text)
-        && let Some(p) = v.get("zh_doc").and_then(|x| x.as_str())
-        && !p.trim().is_empty()
     {
-        return resolve_under(root, "zh", p);
+        // zh_docs 为唯一正式字段（主文在首）；兼容旧单数字段 zh_doc，并剥离 zh/ 前缀防双拼 write。
+        let raw = v
+            .get("zh_docs")
+            .and_then(|x| x.as_array())
+            .and_then(|a| a.first())
+            .and_then(|x| x.as_str())
+            .or_else(|| v.get("zh_doc").and_then(|x| x.as_str()));
+        if let Some(p) = raw.map(str::trim).filter(|p| !p.is_empty()) {
+            let rel = p.replace('\\', "/");
+            let rel = rel.strip_prefix("zh/").unwrap_or(rel.as_str());
+            return resolve_under(root, "zh", rel);
+        }
     }
     let first = slug.chars().next().map(|c| c.to_string()).unwrap_or_default();
     resolve_under(root, "zh", &format!("{first}/{slug}.md"))

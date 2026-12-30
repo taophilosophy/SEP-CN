@@ -7,7 +7,7 @@ use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use std::fs;
 use std::io::{BufRead, BufReader};
-use std::path::{Path, PathBuf};
+use std::path::Path;
 use std::sync::LazyLock;
 
 const HEADER: &str = "# 规格目录索引\n\n\
@@ -15,6 +15,8 @@ const HEADER: &str = "# 规格目录索引\n\n\
 容器 schema 见 `rules/layout.json` 的 `specs_container`：必需 `spec.md`；\
 禁止 `tmp/`、`__pycache__/`；规格根不得放 JSON（`results/` 承载）；\
 `execution-log.md` 与 `execution-log/` 二选一。\n\n\
+历史档案说明：部分早期规格与执行记录保留当时的 Python 命令（Python 工具面已于 2026-12-17 清零，ADR-0126），\
+现行命令以 `rules/05/tools.md` 与 `sep check --list-gates` 为准。\n\n\
 | 编号 | 标题 | 状态 | bin | results | 执行记录 |\n\
 | --- | --- | --- | --- | --- | --- |\n";
 
@@ -123,10 +125,8 @@ fn build(root: &Path) -> (String, usize) {
 }
 
 fn write_atomic(path: &Path, text: &str) -> Result<(), String> {
-    let dir = path.parent().ok_or_else(|| "索引路径无父目录".to_string())?;
-    let tmp: PathBuf = dir.join(".README.md.tmp");
-    fs::write(&tmp, text).map_err(|e| format!("写临时文件失败: {e}"))?;
-    fs::rename(&tmp, path).map_err(|e| format!("替换索引失败: {e}"))?;
+    // 统一委托 atomic_file（唯一临时名＋sync_all＋拒绝链接目标）；不再使用固定 .README.md.tmp。
+    crate::atomic_file::write_atomic_str(path, text).map_err(|e| format!("替换索引失败: {e}"))?;
     let readback = fs::read_to_string(path).map_err(|e| format!("读回索引失败: {e}"))?;
     if readback.trim() != text.trim() {
         return Err("写入后读回不一致（A14 可追溯写失败）".to_string());
@@ -166,6 +166,7 @@ pub fn index(root: &Path, check: bool) -> Envelope {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use std::path::PathBuf;
 
     fn temp_root(tag: &str) -> PathBuf {
         let nanos = std::time::SystemTime::now()

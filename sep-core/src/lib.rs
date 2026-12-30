@@ -17,6 +17,7 @@ mod campaign;
 mod catalog_bundle;
 mod catalog_snapshot;
 mod checks;
+mod clean_policy;
 mod cli;
 mod compare;
 mod convert_extract;

@@ -7,12 +7,11 @@ on:
     types: [opened, reopened]
   pull_request:
     types: [opened, ready_for_review, reopened, synchronize]
-  workflow_dispatch:
 
 jobs:
   assign-issue:
     runs-on: ubuntu-latest
-    if: github.event_name == 'issues' || github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'issues'
     permissions:
       issues: write
     steps:
@@ -24,8 +23,9 @@ jobs:
 
   assign-pr:
     runs-on: ubuntu-latest
-    if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'pull_request'
     permissions:
+      contents: read
       pull-requests: write
     steps:
       - name: Auto Assign PR

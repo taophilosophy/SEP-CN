@@ -207,7 +207,7 @@ pub fn extract(root: &Path, slugs: &[String], to: Option<&str>) -> Envelope {
             Some(p) => p.clone(),
             None => root.join("html").join(format!("{slug}.txt")),
         };
-        if let Err(err) = fs::write(&out, &text) {
+        if let Err(err) = crate::atomic_file::write_atomic_str(&out, &text) {
             failed = true;
             results.push(json!({"slug": slug, "error": format!("写输出失败: {err}")}));
             continue;

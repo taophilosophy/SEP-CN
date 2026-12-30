@@ -2,7 +2,7 @@
 
 use std::collections::{BTreeMap, BTreeSet};
 use std::fs;
-use std::io::{self, Write};
+use std::io;
 use std::path::{Path, PathBuf};
 use std::sync::atomic::{AtomicU64, Ordering};
 
@@ -185,6 +185,12 @@ pub fn source_lang(source: &str, first: &str) -> String {
 
 pub fn escape(text: &str) -> String {
     text.replace('&', "&amp;").replace('<', "&lt;").replace('>', "&gt;")
+}
+
+/// XML 1.0 合法字符集（第五版 §2.2）：允许 #x9/#xA/#xD、#x20–#xD7FF、#xE000–#xFFFD、#x10000–#x10FFFF。
+/// 控制字符与 U+FFFE／U+FFFF 非字符会令 TBX 不可解析，必须在写盘前拦截。
+pub fn xml_char_ok(c: char) -> bool {
+    matches!(c as u32, 0x9 | 0xA | 0xD | 0x20..=0xD7FF | 0xE000..=0xFFFD | 0x10000..=0x10FFFF)
 }
 
 /// C-04：XML 属性值转义（含换行/制表符字符引用，与 tbx_export 同口径）。
@@ -663,6 +669,25 @@ pub fn validate(records: &[Record], kind: Kind) -> Vec<String> {
                 errors.push(format!("{} persons 缺 definition（应为「人名条目」）", rec.id));
             }
         }
+        for (name, value) in [
+            ("key", rec.key.as_str()),
+            ("source", rec.source.as_str()),
+            ("target", rec.target.as_str()),
+            ("source_ref", rec.source_ref.as_str()),
+            ("definition", rec.definition.as_str()),
+            ("field", rec.field.as_str()),
+            ("context", rec.context.as_str()),
+            ("owner", rec.owner.as_str()),
+            ("quotation", rec.quotation.as_str()),
+            ("alias", rec.alias.as_str()),
+            ("nationality", rec.nationality.as_str()),
+            ("life", rec.life.as_str()),
+            ("first", rec.first.as_str()),
+        ] {
+            if let Some(bad) = value.chars().find(|c| !xml_char_ok(*c)) {
+                errors.push(format!("{} {} 含 XML 1.0 非法字符 U+{:04X}", rec.id, name, bad as u32));
+            }
+        }
         let expect = id_for(kind, &rec.key);
         if rec.id != expect {
             errors.push(format!("{} id 与 key 不匹配（应为 {}）", rec.id, expect));
@@ -704,8 +729,10 @@ pub fn by_section(records: &[Record]) -> BTreeMap<String, usize> {
     m
 }
 
+#[allow(dead_code)] // 测试用失败回滚夹具（write_atomic 已委托 atomic_file）
 static TEMP_SEQ: AtomicU64 = AtomicU64::new(0);
 
+#[allow(dead_code)] // 测试用失败回滚夹具（write_atomic 已委托 atomic_file）
 fn temp_sibling(path: &Path, tag: &str) -> PathBuf {
     let file = path.file_name().and_then(|s| s.to_str()).unwrap_or("termbase.tbx");
     let seq = TEMP_SEQ.fetch_add(1, Ordering::Relaxed);
@@ -713,11 +740,13 @@ fn temp_sibling(path: &Path, tag: &str) -> PathBuf {
     path.with_file_name(format!(".{file}.{tag}-{pid}-{seq}"))
 }
 
+#[allow(dead_code)] // 测试用失败回滚夹具（write_atomic 已委托 atomic_file）
 fn fs_rename(from: &Path, to: &Path) -> io::Result<()> {
     fs::rename(from, to)
 }
 
 /// C-05：替换前保留原文件备份；二次 rename 失败必须恢复原文件，不得先删正本。
+#[allow(dead_code)] // 测试用失败回滚夹具（write_atomic 已委托 atomic_file）
 fn replace_file<R>(path: &Path, tmp: &Path, rename: &R) -> io::Result<()>
 where
     R: Fn(&Path, &Path) -> io::Result<()>,
@@ -751,27 +780,8 @@ pub fn write_atomic(path: &Path, content: &str) -> io::Result<()> {
             format!("目标路径是目录，拒绝覆盖：{}", path.display()),
         ));
     }
-    if let Some(parent) = path.parent() {
-        fs::create_dir_all(parent)?;
-    }
-    let tmp = temp_sibling(path, "tmp");
-    {
-        let mut f = fs::File::create(&tmp)?;
-        f.write_all(content.as_bytes())?;
-        f.sync_all()?;
-    }
-    let back = fs::read(&tmp)?;
-    if back != content.as_bytes() {
-        let _ = fs::remove_file(&tmp);
-        return Err(io::Error::new(
-            io::ErrorKind::InvalidData,
-            "写入自校验失败：临时文件内容不符",
-        ));
-    }
-    if let Err(e) = replace_file(path, &tmp, &fs_rename) {
-        let _ = fs::remove_file(&tmp);
-        return Err(e);
-    }
+    // 统一委托 crate::atomic_file：唯一临时名 create_new＋sync_all＋拒绝符号链接/重解析点目标。
+    crate::atomic_file::write_atomic_str(path, content)?;
     let back = fs::read(path)?;
     if back != content.as_bytes() {
         return Err(io::Error::new(

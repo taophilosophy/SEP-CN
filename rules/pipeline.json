@@ -870,7 +870,7 @@
   },
   "check_terms": {
    "kind": "rust",
-   "path": "sep-core/src/checks/terms.rs",
+   "path": "sep-core/src/checks/terms/mod.rs",
    "level": "hard"
   },
   "check_style": {

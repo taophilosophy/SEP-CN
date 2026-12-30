@@ -284,7 +284,6 @@ fn render_tables(html: &str, ledger: &Value) -> String {
             return block.to_string();
         }
         let spec = &tbls[*idx];
-        *idx += 1;
         let attrs_end = cap.get(0).map(|m| m.end()).unwrap_or(0);
         let (mut inner, tstore) = stash_nested(&block[attrs_end..]);
         inner = TABLE_CLOSE_TAIL_RE.replace(&inner, "").to_string();
@@ -330,6 +329,7 @@ fn render_tables(html: &str, ledger: &Value) -> String {
             if pool.len() != n_nonx {
                 return block.to_string();
             }
+            *idx += 1;
             let mut pi = 0usize;
             let mut cs: Vec<String> = Vec::new();
             for cell in &cells {

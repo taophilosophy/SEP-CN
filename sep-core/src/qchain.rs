@@ -21,7 +21,7 @@ fn run_check(root: &Path, node: &str, paths: &[String], gate: bool) -> Envelope 
     let paths = Some(paths);
     match node {
         "rv-03" => checks::cite::run(root, paths, false, gate, false, None),
-        "rv-04" => checks::logic::run(root, paths, false, gate, 0, None),
+        "rv-04" => checks::logic::run(root, paths, false, gate, 30, None),
         "rv-05" => checks::grammar::run(root, paths, false, gate, None),
         "rv-06" => checks::register::run(root, paths, false, gate, None),
         "rv-07" => checks::measure::run(root, paths, false, gate, None),
@@ -77,7 +77,8 @@ pub fn run(root: &Path, paths: &[String], all: bool, gate: bool, out: Option<&st
     for (node, tool) in ORDER {
         let env = run_check(root, node, &targets, gate);
         let rc = env.exit_code;
-        if rc == EXIT_VIOLATION {
+        // 任何非 0（违例／缺输入／数据错误）都算节点失败，不能只看 EXIT_VIOLATION。
+        if rc != EXIT_OK {
             fails += 1;
         }
         let problems: Vec<Value> = env.data["problems"]
@@ -115,12 +116,9 @@ pub fn run(root: &Path, paths: &[String], all: bool, gate: bool, out: Option<&st
         }
         None => root.join("state").join("axis").join("qchain-latest.json"),
     };
-    if let Some(dir) = dst.parent() {
-        let _ = std::fs::create_dir_all(dir);
-    }
     match to_indent1(&doc) {
         Ok(text) => {
-            if let Err(e) = std::fs::write(&dst, text) {
+            if let Err(e) = crate::atomic_file::write_atomic(&dst, text.as_bytes()) {
                 return Envelope::new("qchain", EXIT_DATA_ERROR)
                     .with_errors(vec![Diagnostic::error("E_WRITE", e.to_string())]);
             }

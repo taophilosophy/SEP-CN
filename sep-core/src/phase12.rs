@@ -255,7 +255,9 @@ fn review_patches(root: &Path) -> Result<Vec<ReviewRow>, String> {
                 String::new()
             };
             let hits = html.matches(&patch.find).count();
-            let verdict = verdict_for(hits, patch.expect, html.contains(&patch.replace));
+            // 空 replace 时 contains("") 恒真，会把未命中误判为“已修复”；必须非空才认。
+            let replace_present = !patch.replace.is_empty() && html.contains(&patch.replace);
+            let verdict = verdict_for(hits, patch.expect, replace_present);
             rows.push(ReviewRow {
                 id: patch.id.clone(),
                 slug: patch.slug.clone(),
@@ -390,7 +392,7 @@ fn write_pretty_json(path: &Path, value: &Value) -> Result<(), String> {
         return Err(format!("建 {} 失败：{e}", parent.display()));
     }
     let text = format!("{}\n", json_dumps_pretty(value));
-    fs::write(path, text).map_err(|e| format!("写 {} 失败：{e}", path.display()))
+    crate::atomic_file::write_atomic_str(path, &text).map_err(|e| format!("写 {} 失败：{e}", path.display()))
 }
 
 fn json_string(s: &str) -> String {
@@ -801,7 +803,7 @@ pub fn run(root: &Path, args: Phase12Args) -> Envelope {
                     format!("建 {} 失败：{e}", res_dir.display()),
                 );
             }
-            if let Err(e) = fs::write(&before_path, &baseline_bytes) {
+            if let Err(e) = crate::atomic_file::write_atomic(&before_path, &baseline_bytes) {
                 return error_env(
                     EXIT_DATA_ERROR,
                     "E_WRITE",
@@ -964,7 +966,7 @@ pub fn run(root: &Path, args: Phase12Args) -> Envelope {
             return error_env(EXIT_DATA_ERROR, "E_WRITE", e);
         }
         let md_path = res_dir.join("phase12-report.md");
-        if let Err(e) = fs::write(&md_path, render_report_md(&report)) {
+        if let Err(e) = crate::atomic_file::write_atomic_str(&md_path, &render_report_md(&report)) {
             return error_env(
                 EXIT_DATA_ERROR,
                 "E_WRITE",

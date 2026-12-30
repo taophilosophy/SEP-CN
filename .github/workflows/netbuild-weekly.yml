@@ -1,0 +1,91 @@
+name: 周净构复验（无缓存）
+
+# ADR-0111 §6／ADR-0146 §7／R5.3：每周一次不恢复任何缓存、使用全新 CARGO_TARGET_DIR 的净构复验，
+# 防止"CI 缓存假绿"；连续 4 周通过才可宣称缓存治理稳定。手动可随时触发。
+on:
+  schedule:
+    - cron: '17 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  netbuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      CARGO_TARGET_DIR: ${{ github.workspace }}/target-netbuild
+      SOURCE_DATE_EPOCH: "1767225600"
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          persist-credentials: false
+
+      - name: 安装 Rust stable（无缓存）
+        run: rustup toolchain install stable --profile minimal --component rustfmt,clippy
+
+      - name: 格式检查
+        run: cargo fmt --all -- --check
+
+      - name: Clippy（含禁 unsafe）
+        working-directory: sep-core
+        run: cargo clippy --all-targets --locked -- -D warnings -D unsafe_code
+
+      - name: 净构（release，第一次）
+        working-directory: sep-core
+        run: cargo build --release --locked
+
+      - name: 记录第一次净构字节
+        shell: bash
+        run: sha256sum target-netbuild/release/sep > "$RUNNER_TEMP/first.sha256" && cat "$RUNNER_TEMP/first.sha256"
+
+      - name: 测试（全量）
+        working-directory: sep-core
+        run: cargo test --locked
+
+      - name: 黄金回放（--all）
+        working-directory: sep-core
+        run: cargo run --release --locked -- --root .. golden --all --json
+
+      - name: Rustdoc（严格）
+        working-directory: sep-core
+        env:
+          RUSTDOCFLAGS: -D warnings
+        run: cargo doc --no-deps --locked
+
+      - name: 安装 cargo-deny
+        uses: taiki-e/install-action@4fead11d320dd82fe0017341561c0da863a5896b  # v2.91.7
+        with:
+          tool: cargo-deny@0.22.2
+
+      - name: cargo deny（--locked 硬门）
+        working-directory: sep-core
+        run: cargo deny --locked --config ../deny.toml check
+
+      - name: 第二次净构并复算可复现口径（同 rustc 版本内字节一致）
+        shell: bash
+        run: |
+          rm -rf target-netbuild
+          cd sep-core
+          cargo build --release --locked
+          sha256sum target-netbuild/release/sep > "$RUNNER_TEMP/second.sha256"
+          cat "$RUNNER_TEMP/second.sha256"
+          if ! cmp -s "$RUNNER_TEMP/first.sha256" "$RUNNER_TEMP/second.sha256"; then
+            echo "::warning::两次净构 SHA-256 不一致（跨次构建可能有未固定输入；R2.3 为'宜'，记录待查）"
+          else
+            echo "两次净构 SHA-256 一致" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: 净构报告入 step summary
+        if: always()
+        shell: bash
+        run: |
+          {
+            echo "### 周净构复验"
+            echo "- run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            echo "- rustc: $(rustc -V)"
+            echo "- lock: $(sha256sum Cargo.lock | cut -d' ' -f1)"
+            echo "- commit: ${{ github.sha }}"
+          } >> "$GITHUB_STEP_SUMMARY"

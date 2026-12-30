@@ -72,7 +72,11 @@ fn load_ledger(path: &Path) -> Result<Value, String> {
         return Ok(json!({"version": 1, "batches": {}}));
     }
     let text = std::fs::read_to_string(path).map_err(|e| format!("{}: {e}", path.display()))?;
-    serde_json::from_str(&text).map_err(|e| format!("{}: {e}", path.display()))
+    let v: Value = serde_json::from_str(&text).map_err(|e| format!("{}: {e}", path.display()))?;
+    if !v.is_object() {
+        return Err(format!("{}: ledger 顶层须为 JSON 对象", path.display()));
+    }
+    Ok(v)
 }
 
 fn to_indent1<T: Serialize>(v: &T) -> String {
@@ -90,6 +94,9 @@ fn write_atomic(path: &Path, text: &str) -> Result<(), String> {
 }
 
 fn save_ledger(path: &Path, d: &mut Value) -> Result<(), String> {
+    if !d.is_object() {
+        return Err(format!("{}: ledger 顶层须为 JSON 对象，拒绝写入", path.display()));
+    }
     d["updated_at"] = Value::String(crate::task::now_iso());
     let text = format!("{}\n", to_indent1(d));
     write_atomic(path, &text)

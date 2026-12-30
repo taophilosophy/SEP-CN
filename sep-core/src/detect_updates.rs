@@ -583,7 +583,7 @@ pub fn run(root: &Path, args: RunArgs<'_>) -> Envelope {
             let _ = std::fs::create_dir_all(parent);
         }
         let text = serde_json::to_string_pretty(&doc).unwrap_or_default() + "\n";
-        if let Err(e) = std::fs::write(&dst, text) {
+        if let Err(e) = crate::atomic_file::write_atomic_str(&dst, &text) {
             return Envelope::new("detect-updates", EXIT_DATA_ERROR)
                 .with_errors(vec![Diagnostic::error("E_WRITE", e.to_string())]);
         }
@@ -595,7 +595,10 @@ pub fn run(root: &Path, args: RunArgs<'_>) -> Envelope {
         } else {
             root.join(md)
         };
-        let _ = std::fs::write(dst, render_queue_md(&doc) + "\n");
+        if let Err(e) = crate::atomic_file::write_atomic_str(&dst, &(render_queue_md(&doc) + "\n")) {
+            return Envelope::new("detect-updates", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_WRITE", format!("写队列 Markdown 失败：{e}"))]);
+        }
     }
     // 1.3 门（073-A2.5b）：队列中本地有 en 件的复检；默认只报告，
     // `--en-lint-gate` 时超限退出码 1（队列自身不改变退出码）。

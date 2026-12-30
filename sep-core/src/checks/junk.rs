@@ -8,10 +8,14 @@ use std::fs;
 use std::path::Path;
 use std::process::Command;
 
-const PATTERNS: [(&str, &str); 21] = [
+const PATTERNS: [(&str, &str); 22] = [
     (r"(^|/)__pycache__/", "Python 字节码缓存"),
     (r"\.(pyc|pyo)$", "Python 字节码"),
     (r"\.log$", "日志"),
+    (
+        r"(^|/)\.screenshots/",
+        "本地截图缓存（会话运行态；ADR-0147 与 clean-policy 同源）",
+    ),
     (r"\.tmp$", "临时文件"),
     (r"\.bak$", "备份文件"),
     (r"\.swp$", "编辑器交换文件"),
@@ -61,7 +65,7 @@ struct Report {
     ok: bool,
 }
 
-fn root_allow(root: &Path) -> Result<HashSet<String>, String> {
+fn root_allow(root: &Path) -> Result<(HashSet<String>, String), String> {
     let path = root.join("rules").join("layout.json");
     let text = fs::read_to_string(&path).map_err(|e| format!("rules/layout.json 缺失或不可读（ADR-0067）：{e}"))?;
     let layout: serde_json::Value = serde_json::from_str(&text).map_err(|e| format!("layout.json 解析失败：{e}"))?;
@@ -73,16 +77,14 @@ fn root_allow(root: &Path) -> Result<HashSet<String>, String> {
             }
         }
     }
-    if let Some(letters) = layout
+    // letter_dirs.match 只授权"单字符目录"（zh/<letter>），不得把单字符散件放进根白名单（089 SEP-040）。
+    let letters = layout
         .get("letter_dirs")
         .and_then(|v| v.get("match"))
         .and_then(|v| v.as_str())
-    {
-        for ch in letters.chars() {
-            allow.insert(ch.to_string());
-        }
-    }
-    Ok(allow)
+        .unwrap_or("")
+        .to_string();
+    Ok((allow, letters))
 }
 
 fn git_tracked(root: &Path) -> Result<Vec<String>, String> {
@@ -102,7 +104,7 @@ fn git_tracked(root: &Path) -> Result<Vec<String>, String> {
         .collect())
 }
 
-fn root_hits(root: &Path, tracked: &[String], allow: &HashSet<String>) -> Vec<RootHit> {
+fn root_hits(root: &Path, tracked: &[String], allow: &HashSet<String>, letters: &str) -> Vec<RootHit> {
     let mut root_hits = Vec::new();
     let tracked_tops: HashSet<String> = tracked
         .iter()
@@ -133,6 +135,9 @@ fn root_hits(root: &Path, tracked: &[String], allow: &HashSet<String>) -> Vec<Ro
                 continue;
             }
             let is_dir = root.join(&name).is_dir();
+            if is_dir && name.chars().count() == 1 && name.chars().next().is_some_and(|c| letters.contains(c)) {
+                continue;
+            }
             root_hits.push(RootHit {
                 name,
                 why: if is_dir {
@@ -154,7 +159,7 @@ fn is_az_gates_log(path: &str) -> bool {
 }
 
 pub fn run(root: &Path) -> Envelope {
-    let allow = match root_allow(root) {
+    let (allow, letters) = match root_allow(root) {
         Ok(a) => a,
         Err(err) => {
             return Envelope::new("check.junk", 3).with_errors(vec![Diagnostic::error("E_LAYOUT", err)]);
@@ -188,7 +193,7 @@ pub fn run(root: &Path) -> Envelope {
         })
         .collect();
     let hits: Vec<Hit> = per_path.into_iter().flatten().collect();
-    let root_hits = root_hits(root, &tracked, &allow);
+    let root_hits = root_hits(root, &tracked, &allow, &letters);
     let ok = hits.is_empty() && root_hits.is_empty();
     let report = Report {
         tracked: tracked.len(),
@@ -236,8 +241,8 @@ mod tests {
     }
 
     fn hits_of(root: &Path, tracked: &[String]) -> HashMap<String, String> {
-        let allow = root_allow(&repo_root()).expect("读 layout.json 失败");
-        root_hits(root, tracked, &allow)
+        let (allow, letters) = root_allow(&repo_root()).expect("读 layout.json 失败");
+        root_hits(root, tracked, &allow, &letters)
             .into_iter()
             .map(|h| (h.name, h.why))
             .collect()
@@ -311,7 +316,7 @@ mod tests {
         let root = repo_root();
         let text = fs::read_to_string(root.join("rules/layout.json")).expect("读 layout.json 失败");
         let layout: serde_json::Value = serde_json::from_str(&text).expect("解析 layout.json 失败");
-        let mut declared: HashSet<String> = layout
+        let declared: HashSet<String> = layout
             .get("entries")
             .and_then(|v| v.as_array())
             .map(|entries| {
@@ -322,14 +327,53 @@ mod tests {
                     .collect()
             })
             .unwrap_or_default();
-        if let Some(m) = layout
+        let letters = layout
             .get("letter_dirs")
             .and_then(|v| v.get("match"))
             .and_then(|v| v.as_str())
-        {
-            declared.extend(m.chars().map(|c| c.to_string()));
+            .unwrap_or("")
+            .to_string();
+        let (allow, got_letters) = root_allow(&root).expect("读 layout.json 失败");
+        assert_eq!(declared, allow);
+        assert_eq!(letters, got_letters);
+        assert!(!allow.contains("a"), "letter_dirs 不得混入根白名单");
+    }
+
+    #[test]
+    fn single_letter_files_are_not_allowlisted() {
+        let root = tmp_root("letter-file");
+        fs::write(root.join("a"), "").expect("write stray letter file");
+        let hits = hits_of(&root, &[]);
+        assert!(hits.contains_key("a"), "单字符根散件必须报越界：{hits:?}");
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn clean_policy_junk_lists_are_covered_by_patterns() {
+        let p = crate::clean_policy::policy();
+        let patterns: Vec<(Regex, &str)> = PATTERNS
+            .iter()
+            .filter_map(|(pat, why)| Regex::new(pat).ok().map(|re| (re, *why)))
+            .collect();
+        let hits = |sample: &str| patterns.iter().any(|(re, _)| re.is_match(sample));
+        for d in &p.junk.dirs {
+            assert!(
+                hits(&format!("{d}/a")) || hits(&format!("x/{d}/a")),
+                "clean-policy 垃圾目录未被 check junk PATTERNS 覆盖：{d}"
+            );
         }
-        assert_eq!(declared, root_allow(&root).expect("读 layout.json 失败"));
+        for f in &p.junk.files {
+            assert!(
+                hits(f) || hits(&format!("x/{f}")),
+                "clean-policy 垃圾文件未被 check junk PATTERNS 覆盖：{f}"
+            );
+        }
+        for suffix in &p.junk.suffixes {
+            assert!(
+                hits(&format!("a{suffix}")) || hits(&format!("x/a{suffix}")),
+                "clean-policy 垃圾后缀未被 check junk PATTERNS 覆盖：{suffix}"
+            );
+        }
     }
 
     #[test]

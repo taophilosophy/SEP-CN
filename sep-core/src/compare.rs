@@ -451,7 +451,8 @@ fn write_change_file(root: &Path, slug: &str, result: &mut Value) -> Result<(), 
     std::fs::create_dir_all(&outdir).map_err(|e| format!("建 {} 失败：{e}", outdir.display()))?;
     let out_path = outdir.join(format!("{slug}.json"));
     let text = serde_json::to_string_pretty(result).map_err(|e| format!("序列化变更文件失败：{e}"))? + "\n";
-    std::fs::write(&out_path, text).map_err(|e| format!("写 {} 失败：{e}", out_path.display()))?;
+    crate::atomic_file::write_atomic_str(&out_path, &text)
+        .map_err(|e| format!("写 {} 失败：{e}", out_path.display()))?;
     result["changes_file"] = json!(relpath(root, &out_path));
     Ok(())
 }

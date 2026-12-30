@@ -525,6 +525,9 @@ fn check_structure(raw: &str, ids: &HashSet<String>, warn: &mut Vec<Value>, coun
     }
 }
 
+/// 外链状态缓存 TTL（天）：过期条目重新探测（ADR-0111 失效条件；089 SEP-008）。
+const LINK_CACHE_TTL_DAYS: i64 = 7;
+
 fn load_link_cache(path: &Path) -> serde_json::Map<String, Value> {
     fs::read_to_string(path)
         .ok()
@@ -533,13 +536,49 @@ fn load_link_cache(path: &Path) -> serde_json::Map<String, Value> {
         .unwrap_or_default()
 }
 
-fn save_link_cache(path: &Path, cache: &serde_json::Map<String, Value>) {
+fn save_link_cache(path: &Path, cache: &serde_json::Map<String, Value>) -> Result<(), String> {
     if let Some(dir) = path.parent() {
-        let _ = fs::create_dir_all(dir);
+        fs::create_dir_all(dir).map_err(|e| format!("建缓存目录失败：{e}"))?;
     }
-    if let Ok(text) = serde_json::to_string_pretty(&Value::Object(cache.clone())) {
-        let _ = fs::write(path, format!("{text}\n"));
+    let text = serde_json::to_string_pretty(&Value::Object(cache.clone())).map_err(|e| e.to_string())?;
+    crate::atomic_file::write_atomic_str(path, &format!("{text}\n")).map_err(|e| e.to_string())
+}
+
+fn days_from_civil(y: i64, m: u32, d: u32) -> i64 {
+    let y = if m <= 2 { y - 1 } else { y };
+    let era = if y >= 0 { y } else { y - 399 } / 400;
+    let yoe = y - era * 400;
+    let mp = (i64::from(m) + 9) % 12;
+    let doy = (153 * mp + 2) / 5 + i64::from(d) - 1;
+    let doe = yoe * 365 + yoe / 4 - yoe / 100 + doy;
+    era * 146_097 + doe - 719_468
+}
+
+fn parse_iso_secs(s: &str) -> Option<i64> {
+    let b = s.as_bytes();
+    if b.len() < 20 || b[4] != b'-' || b[7] != b'-' || b[10] != b'T' || b[13] != b':' || b[16] != b':' || b[19] != b'Z'
+    {
+        return None;
     }
+    let num = |a: usize, z: usize| s.get(a..z)?.parse::<i64>().ok();
+    let (y, m, d) = (num(0, 4)?, num(5, 7)? as u32, num(8, 10)? as u32);
+    if !(1..=12).contains(&m) || !(1..=31).contains(&d) {
+        return None;
+    }
+    let (hh, mm, ss) = (num(11, 13)?, num(14, 16)?, num(17, 19)?);
+    Some(days_from_civil(y, m, d) * 86_400 + hh * 3600 + mm * 60 + ss)
+}
+
+fn cache_entry_fresh(entry: &Value, now_secs: i64) -> bool {
+    // net_error 不入缓存（临时断网不得永久冒充死链）；其余按 checked_at 判 TTL。
+    if entry.get("status").and_then(Value::as_str) == Some("net_error") {
+        return false;
+    }
+    let Some(checked) = entry.get("checked_at").and_then(Value::as_str).and_then(parse_iso_secs) else {
+        return false;
+    };
+    let age = now_secs.saturating_sub(checked);
+    (0..=LINK_CACHE_TTL_DAYS * 86_400).contains(&age)
 }
 
 enum LinkProbe {
@@ -580,6 +619,11 @@ fn net_check(
 ) {
     let cache_path = root.join("state").join("link_cache.json");
     let mut cache = load_link_cache(&cache_path);
+    let now_secs = SystemTime::now()
+        .duration_since(UNIX_EPOCH)
+        .map(|d| d.as_secs() as i64)
+        .unwrap_or(0);
+    let mut dirty = false;
     let mut urls: Vec<&str> = external.iter().map(|s| s.as_str()).collect();
     urls.sort_unstable();
     urls.dedup();
@@ -598,7 +642,10 @@ fn net_check(
         let cached = if refresh {
             None
         } else {
-            cache.get(url).map(|r| r.get("status").cloned().unwrap_or(Value::Null))
+            cache
+                .get(url)
+                .filter(|r| cache_entry_fresh(r, now_secs))
+                .map(|r| r.get("status").cloned().unwrap_or(Value::Null))
         };
         let status = match cached {
             Some(s) => s,
@@ -606,7 +653,7 @@ fn net_check(
                 LinkProbe::Status(code) => {
                     let v = json!(code);
                     cache.insert(url.to_string(), json!({"status": v, "checked_at": utc_now_iso()}));
-                    save_link_cache(&cache_path, &cache);
+                    dirty = true;
                     checked += 1;
                     v
                 }
@@ -615,17 +662,18 @@ fn net_check(
                     continue;
                 }
                 LinkProbe::Dead => {
-                    let v = json!("net_error");
-                    cache.insert(url.to_string(), json!({"status": v, "checked_at": utc_now_iso()}));
-                    save_link_cache(&cache_path, &cache);
+                    // 三次退避仍网络失败：不计入永久缓存（下次照常重试），只记本次告警。
                     checked += 1;
-                    v
+                    json!("net_error")
                 }
             },
         };
         if !status_alive(&status) {
             dead.push(json!({"url": url, "status": status}));
         }
+    }
+    if dirty && let Err(err) = save_link_cache(&cache_path, &cache) {
+        warn.push(json!({"cls": "link_cache_write_failed", "msg": "外链缓存写入失败", "error": err}));
     }
     counts.insert("net_checked".to_string(), checked);
     for d in dead {
@@ -983,9 +1031,16 @@ mod tests {
         assert!(hard.iter().any(|h| h["class"] == "img_no_src"));
         let cache_path = root.join("state/link_cache.json");
         let mut cache = serde_json::Map::new();
-        cache.insert("https://example.org/dead".into(), json!({"status": 404}));
-        cache.insert("https://example.org/alive".into(), json!({"status": 200}));
-        save_link_cache(&cache_path, &cache);
+        let now = utc_now_iso();
+        cache.insert(
+            "https://example.org/dead".into(),
+            json!({"status": 404, "checked_at": now}),
+        );
+        cache.insert(
+            "https://example.org/alive".into(),
+            json!({"status": 200, "checked_at": now}),
+        );
+        save_link_cache(&cache_path, &cache).expect("save cache");
         let loaded = load_link_cache(&cache_path);
         assert_eq!(loaded.len(), 2);
         let mut warn = Vec::new();

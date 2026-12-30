@@ -6,12 +6,13 @@
 
 ### Added
 
-- `sep check golden`（ADR-0135，2026-12-27）：黄金回放入门禁矩阵（`--list-gates` 30 项），本地 `sep check --all` 与 CI 同源；回放标志改线程局部（`--all` 并行时不影响其他门的报表写盘），案例回调 `check golden`／`check --all` 显式失败。
+- `sep check golden`（ADR-0135，2026-12-27）：黄金回放入门禁矩阵（门数动态以 `sep check --list-gates` 为准），本地 `sep check --all` 与 CI 同源；回放标志改线程局部（`--all` 并行时不影响其他门的报表写盘），案例回调 `check golden`／`check --all` 显式失败。
 - 规程（ADR-0135）：开工查 main 最近 CI 结论、红则先修红；新增根级目录、迁移冻结面或改检查器后推送前必跑 `sep check --all`（`AGENTS.md` 开工与收工、`rules/05/ci-workflows.md`、`rules/05/rust-engineering.md` R4.3）。
 - `rules/adr/0136-I组并行只读裁定常设授权.md`：073-I 组只读裁定切片常设并行授权（修订 ADR-0034 适用边界；写库仍由主代理单线程并逐条核对，073 关闭即失效）。
-- 070 W6：根 workspace、`sep-core` lib＋bin 结构、统一 profiles／lints／dependencies（ADR-0108）。
+- 070 W6：根 workspace、`sep-core` lib＋bin 结构、统一 profiles／lints／dependencies（ADR-0108）。2026-12-31（ADR-0147）：补 `[profile.dev] debug = 1`、`proptest` 上移 `[workspace.dependencies]`。
 - 070 W6：标准登记册新增软件工程与供应链安全域；登记 SPDX 3.0.1 与 ISO/IEC 5962:2021（C68／C69）。
 - 070 W6：结构、工具链、依赖与供应链、缓存与产物治理 4 份 ADR（0108–0111）。
+- 2026-12-31 全量审计整改（二）（ADR-0147）：清理策略单一事实源 `rules/clean-policy.json`（clean/junk 共用、预算 MiB、仓外缓存只报不删、`--force` 清 debug/incremental 保留 release）；CI 缓存收敛为只缓存 cargo registry 并补全指纹；新增周净构 `netbuild-weekly.yml`；`release.yml` SemVer tag 校验、`format.yml` 冻结面排除、Auto-Assign 权限修正；一批门禁与写入 fail-closed（terms 空册、citation-overlap、divergence、doc-shape、term-concepts、collision-parity、task advance/clear/create、link_cache TTL、qchain gate、TBX XML 字符校验与审计事件、原子写统一）；发布件体积进 CI 告警。
 - 开源治理文件：GOVERNANCE、CODEOWNERS、issue／PR 模板、CITATION、LICENSES、NOTICE、DEPENDENCIES。
 - CI 覆盖率作业：`cargo llvm-cov` 生成 lcov 报告并上传产物；行覆盖最低门按 `specs/080` 逐级上调：46%（2026-12-14 初值；CI Linux 实测 46.13%）→52%（2026-12-15 实测 61.70% 后上调）→56%→60%（2026-12-16，各级连续两次 CI 绿后上调）。
 - `specs/080` 覆盖率补测第一波：新增约 130 例单测（覆盖 checks、termbase、assembly、merkle、patch_pool、summary_sync、campaign、catalog_snapshot 等模块），本地行覆盖 51.75%→73.60%。

@@ -250,6 +250,15 @@ fn save(root: &Path, kind: Kind, records: &mut [Record], snapshot_raw: &str) -> 
     }
     let counts = tbx::counts(records);
     let text = tbx::serialize(kind, records, &counts);
+    // 写盘前先做 XML 良构预检：序列化结果不可解析时立即报错，事实源保持原样。
+    if let Err(e) = roxmltree::Document::parse(&text) {
+        return Err(
+            Envelope::new("termbase", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_XML",
+                format!("序列化结果不是良构 XML，拒绝写入 {}：{e}", path.display()),
+            )]),
+        );
+    }
     tbx::write_atomic(&path, &text).map_err(|e| {
         Envelope::new("termbase", EXIT_DATA_ERROR)
             .with_errors(vec![Diagnostic::error("E_WRITE", format!("{}: {e}", path.display()))])
@@ -577,13 +586,37 @@ pub fn set(root: &Path, a: &SetArgs<'_>) -> Envelope {
     }
     let snapshot = parsed.raw.clone();
     match save(root, kind, &mut parsed.records, &snapshot) {
-        Ok(_) => match check_after(root, kind) {
-            Ok(chk) => ok(
-                "termbase set",
-                json!({"kind": a.kind, "key": a.key, "field": a.field, "check": chk}),
-            ),
-            Err(e) => e,
-        },
+        Ok(_) => {
+            // 改 status 属裁定动作：写审计日志（与 withdraw／merge 同构），失败显式报 E_AUDIT。
+            if a.field == "status" {
+                let entry = json!({
+                    "at": now_unix(),
+                    "action": "set",
+                    "kind": a.kind,
+                    "key": a.key,
+                    "field": "status",
+                    "from": was_status,
+                    "status": a.value,
+                    "date": a.date,
+                    "reason": a.reason,
+                    "actor": actor(),
+                });
+                if let Err(e) = audit_append(root, &entry) {
+                    return audit_failure(
+                        "termbase set",
+                        &e,
+                        json!({"kind": a.kind, "key": a.key, "field": a.field, "tbx_written": true}),
+                    );
+                }
+            }
+            match check_after(root, kind) {
+                Ok(chk) => ok(
+                    "termbase set",
+                    json!({"kind": a.kind, "key": a.key, "field": a.field, "check": chk}),
+                ),
+                Err(e) => e,
+            }
+        }
         Err(e) => e,
     }
 }
@@ -612,13 +645,31 @@ pub fn deprecate(root: &Path, kind_name: &str, key: &str, date: &str) -> Envelop
     parsed.records[idx].date = date.to_string();
     let snapshot = parsed.raw.clone();
     match save(root, kind, &mut parsed.records, &snapshot) {
-        Ok(_) => match check_after(root, kind) {
-            Ok(chk) => ok(
-                "termbase deprecate",
-                json!({"kind": kind_name, "key": key, "check": chk}),
-            ),
-            Err(e) => e,
-        },
+        Ok(_) => {
+            let entry = json!({
+                "at": now_unix(),
+                "action": "deprecate",
+                "kind": kind_name,
+                "key": key,
+                "status": "deprecated",
+                "date": date,
+                "actor": actor(),
+            });
+            if let Err(e) = audit_append(root, &entry) {
+                return audit_failure(
+                    "termbase deprecate",
+                    &e,
+                    json!({"kind": kind_name, "key": key, "tbx_written": true}),
+                );
+            }
+            match check_after(root, kind) {
+                Ok(chk) => ok(
+                    "termbase deprecate",
+                    json!({"kind": kind_name, "key": key, "check": chk}),
+                ),
+                Err(e) => e,
+            }
+        }
         Err(e) => e,
     }
 }
@@ -663,13 +714,32 @@ pub fn rename(root: &Path, kind_name: &str, old_key: &str, new_key: &str, date: 
     parsed.records[idx].date = date.to_string();
     let snapshot = parsed.raw.clone();
     match save(root, kind, &mut parsed.records, &snapshot) {
-        Ok(_) => match check_after(root, kind) {
-            Ok(chk) => ok(
-                "termbase rename",
-                json!({"kind": kind_name, "old": old_key, "new": new_key, "old_id": old_id, "check": chk}),
-            ),
-            Err(e) => e,
-        },
+        Ok(_) => {
+            let entry = json!({
+                "at": now_unix(),
+                "action": "rename",
+                "kind": kind_name,
+                "old": old_key,
+                "new": new_key,
+                "old_id": old_id,
+                "date": date,
+                "actor": actor(),
+            });
+            if let Err(e) = audit_append(root, &entry) {
+                return audit_failure(
+                    "termbase rename",
+                    &e,
+                    json!({"kind": kind_name, "old": old_key, "new": new_key, "tbx_written": true}),
+                );
+            }
+            match check_after(root, kind) {
+                Ok(chk) => ok(
+                    "termbase rename",
+                    json!({"kind": kind_name, "old": old_key, "new": new_key, "old_id": old_id, "check": chk}),
+                ),
+                Err(e) => e,
+            }
+        }
         Err(e) => e,
     }
 }

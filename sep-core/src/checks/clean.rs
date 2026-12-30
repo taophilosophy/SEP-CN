@@ -1,4 +1,5 @@
 use crate::atomic_file::is_link_or_reparse;
+use crate::clean_policy::{self, policy};
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
 use rayon::prelude::*;
 use serde::Serialize;
@@ -9,50 +10,33 @@ use std::path::{Component, Path, PathBuf};
 use std::process::Command;
 use std::time::SystemTime;
 
-const SKIP_DIRS: [&str; 9] = [
-    ".git",
-    "node_modules",
-    "en",
-    "html",
-    "baseline",
-    "script",
-    ".specify",
-    ".zcode",
-    // 工具缓存（约 90 万文件）只由 run_cache 白名单处理，clean 垃圾扫描不进入。
-    ".mimosa",
-];
-const PROTECTED_PATHS: [&str; 5] = ["en", "html", "zh", "baseline", "zh/SUMMARY.md"];
-/// 非 cache 垃圾目录扫描不含 `target`：构建目录只允许经 `--cache --include-target` 显式清理。
-const JUNK_DIRS: [&str; 5] = [
-    "__pycache__",
-    ".pytest_cache",
-    ".mypy_cache",
-    ".ruff_cache",
-    ".screenshots",
-];
-const JUNK_FILES: [&str; 3] = [".DS_Store", "Thumbs.db", "desktop.ini"];
-const JUNK_SUFFIXES: [&str; 6] = [".pyc", ".pyo", ".tmp", ".bak", ".swp", ".log"];
-const NEVER_DELETE: [&str; 2] = [".secrets", ".env"];
-/// 事实源与治理根目录（按首段路径组件保护）。
-const PROTECTED_ROOT_DIRS: [&str; 6] = ["en", "html", "zh", "baseline", "rules", "tasks"];
+// 缓存／产物／垃圾清理（`sep clean`）。
+// 策略（分类、预算、保留期、保护名单、垃圾后缀）的单一机器事实源是
+// `rules/clean-policy.json`（ADR-0147），编译期经 `crate::clean_policy` 嵌入；
+// 本文件不再保留第二份常量表。
+
+fn protected_root_dirs() -> Vec<&'static str> {
+    policy().protected_root_dirs.iter().map(String::as_str).collect()
+}
+
+fn protected_paths() -> Vec<&'static str> {
+    policy().protected_paths.iter().map(String::as_str).collect()
+}
+
+fn never_delete() -> Vec<&'static str> {
+    policy().never_delete.iter().map(String::as_str).collect()
+}
+
+fn skip_dirs() -> Vec<&'static str> {
+    policy().skip_dirs.iter().map(String::as_str).collect()
+}
 
 fn budget_for(kind: &str) -> u64 {
-    match kind {
-        "rust-build" => 4 * 1024 * 1024 * 1024,
-        "build-accel" => 2 * 1024 * 1024 * 1024,
-        "tool-cache" | "site-cache" | "site-build" | "node-cache" | "session-draft" | "run-report" => {
-            1024 * 1024 * 1024
-        }
-        "python-cache" => 100 * 1024 * 1024,
-        _ => 1024 * 1024 * 1024,
-    }
+    clean_policy::budget_bytes(kind)
 }
 
 fn retention_days_for(kind: &str) -> u32 {
-    match kind {
-        "run-report" => 30,
-        _ => 7,
-    }
+    clean_policy::retention_days(kind)
 }
 
 #[derive(Debug, Serialize, Clone)]
@@ -110,7 +94,7 @@ fn is_protected_rel(rel: &str) -> bool {
     let Some(first) = parts.first().map(String::as_str) else {
         return true;
     };
-    if PROTECTED_ROOT_DIRS.contains(&first) {
+    if policy().protected_root_dirs.iter().any(|d| d == first) {
         return true;
     }
     parts.iter().any(|p| matches!(p.as_str(), ".git" | ".secrets" | ".env"))
@@ -121,11 +105,16 @@ fn has_tracked_under(rel: &str, tracked: &HashSet<String>) -> bool {
 }
 
 fn is_junk_dir(_rel: &str, name: &str) -> bool {
-    JUNK_DIRS.contains(&name)
+    policy().junk.dirs.iter().any(|d| d == name)
 }
 
 fn is_junk_file(_rel: &str, name: &str) -> bool {
-    JUNK_FILES.contains(&name) || JUNK_SUFFIXES.iter().any(|suffix| name.ends_with(suffix))
+    policy().junk.files.iter().any(|f| f == name)
+        || policy()
+            .junk
+            .suffixes
+            .iter()
+            .any(|suffix| name.ends_with(suffix.as_str()))
 }
 
 fn tracked_dirs(tracked: &HashSet<String>) -> HashSet<String> {
@@ -143,7 +132,7 @@ fn tracked_dirs(tracked: &HashSet<String>) -> HashSet<String> {
 fn handle_dir(root: &Path, path: &Path, tracked: &HashSet<String>, dirs: &HashSet<String>, out: &mut Vec<Target>) {
     let name = path.file_name().unwrap_or_default().to_string_lossy().to_string();
     let rel = posix(path.strip_prefix(root).unwrap_or(path));
-    if SKIP_DIRS.contains(&name.as_str()) || NEVER_DELETE.contains(&name.as_str()) {
+    if skip_dirs().contains(&name.as_str()) || never_delete().contains(&name.as_str()) {
         return;
     }
     if is_junk_dir(&rel, &name) {
@@ -202,13 +191,13 @@ fn scan_children(root: &Path, dir: &Path, tracked: &HashSet<String>, dirs: &Hash
 
 fn protected_issues(root: &Path, targets: &[Target]) -> Vec<String> {
     let mut issues = Vec::new();
-    for p in PROTECTED_PATHS {
+    for p in protected_paths() {
         if !root.join(p).exists() {
             issues.push(format!("保护件缺失：{p}"));
         }
     }
     for target in targets {
-        if under(&target.path, &PROTECTED_PATHS) {
+        if under(&target.path, &protected_paths()) {
             issues.push(format!("越界目标：{}", target.path));
         }
     }
@@ -218,7 +207,7 @@ fn protected_issues(root: &Path, targets: &[Target]) -> Vec<String> {
 /// 删除前四重防线：保护路径拒删、目标非链接/reparse、父目录 canonical 在根内、真实路径不落入受保护目录。
 fn delete(root: &Path, target: &Target) -> Result<(), String> {
     let rel = target.path.as_str();
-    if is_protected_rel(rel) || under(rel, &NEVER_DELETE) {
+    if is_protected_rel(rel) || under(rel, &never_delete()) {
         return Err(format!("受保护路径拒绝删除：{rel}"));
     }
     let path = root.join(rel);
@@ -239,7 +228,7 @@ fn delete(root: &Path, target: &Target) -> Result<(), String> {
         return Err(format!("经解析路径越出允许根：{}", target.path));
     }
     if let Ok(canon_target) = fs::canonicalize(&path) {
-        for pd in PROTECTED_ROOT_DIRS.iter().copied().chain(NEVER_DELETE) {
+        for pd in protected_root_dirs().into_iter().chain(never_delete()) {
             let p_abs = root.join(pd);
             if p_abs.exists()
                 && let Ok(p_canon) = fs::canonicalize(&p_abs)
@@ -282,10 +271,23 @@ struct CacheTarget {
 }
 
 #[derive(Debug, Serialize)]
+struct OutsideReport {
+    name: String,
+    path: String,
+    exists: bool,
+    bytes: u64,
+    budget_bytes: u64,
+    over_budget: bool,
+    note: String,
+}
+
+#[derive(Debug, Serialize)]
 struct CacheReport {
     schema: &'static str,
     dry_run: bool,
     targets: Vec<CacheTarget>,
+    /// 仓外缓存（如 Cargo registry）：只报告大小与超预算状态，永不删除（ADR-0111）。
+    outside: Vec<OutsideReport>,
     total_bytes: u64,
     budget_bytes: u64,
     budget: u64,
@@ -341,6 +343,40 @@ fn dir_usage(path: &Path) -> (usize, u64, Option<SystemTime>, usize) {
         newest = fs::metadata(path).ok().and_then(|m| m.modified().ok());
     }
     (files, bytes, newest, errors)
+}
+
+fn home_dir() -> Option<PathBuf> {
+    std::env::var_os("USERPROFILE")
+        .or_else(|| std::env::var_os("HOME"))
+        .map(PathBuf::from)
+}
+
+/// 测量仓外缓存（如 `~/.cargo/registry`）大小；只报告，永不删除。
+fn scan_outside(home: Option<&Path>) -> Vec<OutsideReport> {
+    policy()
+        .outside
+        .iter()
+        .map(|o| {
+            let path = home.map(|h| h.join(&o.home_subpath));
+            let (exists, bytes) = match path.as_ref() {
+                Some(p) if p.exists() => {
+                    let (_, bytes, _, _) = dir_usage(p);
+                    (true, bytes)
+                }
+                _ => (false, 0),
+            };
+            let budget_bytes = o.budget_mib.saturating_mul(1024 * 1024);
+            OutsideReport {
+                name: o.name.clone(),
+                path: format!("~/{}", o.home_subpath),
+                exists,
+                bytes,
+                budget_bytes,
+                over_budget: exists && bytes > budget_bytes,
+                note: o.note.clone(),
+            }
+        })
+        .collect()
 }
 
 fn age_days(newest: Option<SystemTime>) -> u32 {
@@ -488,6 +524,7 @@ pub fn run_cache(
         include_site,
         false,
         false,
+        false,
     )
 }
 
@@ -502,27 +539,23 @@ pub(crate) fn run_cache_checked(
     include_site: bool,
     check: bool,
     strict: bool,
+    force: bool,
 ) -> Envelope {
-    let mut candidates: Vec<(String, &'static str, bool)> = vec![
-        (".mimosa".to_string(), "tool-cache", include_mimosa),
-        ("sep-core/.mimosa".to_string(), "tool-cache", include_mimosa),
-        ("sep-core/target".to_string(), "rust-build", include_target),
-        ("target".to_string(), "rust-build", include_target),
-        (".sccache".to_string(), "build-accel", include_target),
-        ("node_modules/.cache".to_string(), "node-cache", true),
-        (".vitepress/cache".to_string(), "site-cache", true),
-        (".vitepress/cache-build".to_string(), "site-cache", include_site),
-        (".vitepress/dist".to_string(), "site-build", include_site),
-        ("public/mathjax".to_string(), "site-build", include_site),
-        (".pytest_cache".to_string(), "python-cache", true),
-        (".mypy_cache".to_string(), "python-cache", true),
-        (".ruff_cache".to_string(), "python-cache", true),
-        ("__pycache__".to_string(), "python-cache", true),
-        ("tools/__pycache__".to_string(), "python-cache", true),
-        ("script/__pycache__".to_string(), "python-cache", true),
-        ("state".to_string(), "run-report", include_state),
-        ("script".to_string(), "session-draft", include_script),
-    ];
+    let mut candidates: Vec<(String, &'static str, bool)> = Vec::new();
+    for class in &policy().classes {
+        let eligible_by_flag = match class.flag.as_str() {
+            "" => true,
+            "include-target" => include_target,
+            "include-mimosa" => include_mimosa,
+            "include-state" => include_state,
+            "include-script" => include_script,
+            "include-site" => include_site,
+            _ => false,
+        };
+        for path in &class.paths {
+            candidates.push((path.clone(), class.kind.as_str(), eligible_by_flag));
+        }
+    }
     if let Ok(entries) = fs::read_dir(root.join(".vitepress")) {
         for entry in entries.flatten() {
             let name = entry.file_name().to_string_lossy().to_string();
@@ -542,7 +575,13 @@ pub(crate) fn run_cache_checked(
     candidates.sort_by(|a, b| a.0.cmp(&b.0));
     candidates.dedup_by(|a, b| a.0 == b.0);
 
-    let tracked = tracked_set(root).unwrap_or_default();
+    // git 不可用即 fail-closed：tracked 保护不可失效（R6.2）。
+    let tracked = match tracked_set(root) {
+        Ok(t) => t,
+        Err(err) => {
+            return Envelope::new("clean.cache", 3).with_errors(vec![Diagnostic::error("E_GIT", err)]);
+        }
+    };
     let root_canon = fs::canonicalize(root).unwrap_or_else(|_| root.to_path_buf());
     let scanned: Vec<Option<CacheTarget>> = candidates
         .par_iter()
@@ -583,12 +622,13 @@ pub(crate) fn run_cache_checked(
             if !canon.starts_with(&root_canon) {
                 return excluded("outside-root");
             }
-            if under(rel.as_str(), &NEVER_DELETE) || is_protected_rel(rel) {
+            if under(rel.as_str(), &never_delete()) || is_protected_rel(rel) {
                 return excluded("protected");
             }
 
-            let per_file = matches!(*kind, "run-report" | "session-draft");
-            let is_rust_target = *kind == "rust-build" && path.file_name().is_some_and(|n| n == "target");
+            let class_mode = clean_policy::class(kind).map(|c| c.mode.as_str()).unwrap_or("dir");
+            let per_file = class_mode == "per-file";
+            let is_rust_target = class_mode == "rust-target" && path.file_name().is_some_and(|n| n == "target");
             let (files, bytes, newest, scan_errors) = dir_usage(&path);
             let mut eligible_files = 0usize;
             let mut eligible_bytes = 0u64;
@@ -604,7 +644,9 @@ pub(crate) fn run_cache_checked(
                         continue;
                     }
                     let (sf, sb, s_newest, _) = dir_usage(&sub_path);
-                    if age_days(s_newest) >= retention {
+                    // --force 仅对 rust-build 的 debug／incremental 子目录生效：无视保留期立即清理，
+                    // 仍绝不触碰 release／（R6.1：release 可执行二进制始终保留）。
+                    if force || age_days(s_newest) >= retention {
                         cleanup_subdirs.push(sub.to_string());
                         eligible_files += sf;
                         eligible_bytes += sb;
@@ -675,30 +717,46 @@ pub(crate) fn run_cache_checked(
         .map(|t| t.path.clone())
         .collect();
     let mut warnings: Vec<String> = Vec::new();
+    let mut diag_warnings: Vec<Diagnostic> = Vec::new();
     for t in &targets {
         if t.over_budget {
-            warnings.push(format!(
-                "超预算：{}（{} 字节 > 预算 {} 字节）",
-                t.path, t.bytes, t.budget_bytes
-            ));
+            let msg = format!("超预算：{}（{} 字节 > 预算 {} 字节）", t.path, t.bytes, t.budget_bytes);
+            diag_warnings.push(Diagnostic::warn("W_CACHE_OVER_BUDGET", msg.clone()));
+            warnings.push(msg);
         }
         if t.scan_errors > 0 {
-            warnings.push(format!(
-                "扫描存在 {} 处 IO 错误，{} 体积可能被低估",
-                t.scan_errors, t.path
-            ));
+            let msg = format!("扫描存在 {} 处 IO 错误，{} 体积可能被低估", t.scan_errors, t.path);
+            diag_warnings.push(Diagnostic::warn("W_CACHE_SCAN_ERRORS", msg.clone()));
+            warnings.push(msg);
         }
     }
-    let never_deleted: Vec<String> = NEVER_DELETE
-        .iter()
+    // 仓外缓存（只报告，不删除）：按策略表测量大小并给出超预算状态。
+    // 单测进程跳过（`~/.cargo/registry` 体积大，夹具不需要）；scan_outside 另有单元测试。
+    let outside: Vec<OutsideReport> = if cfg!(test) {
+        Vec::new()
+    } else {
+        scan_outside(home_dir().as_deref())
+    };
+    for o in &outside {
+        if o.over_budget {
+            let msg = format!(
+                "仓外缓存超预算：{}（{} 字节 > 预算 {} 字节；不自动删除）",
+                o.name, o.bytes, o.budget_bytes
+            );
+            diag_warnings.push(Diagnostic::warn("W_CACHE_OUTSIDE_OVER_BUDGET", msg.clone()));
+            warnings.push(msg);
+        }
+    }
+    let never_deleted: Vec<String> = never_delete()
+        .into_iter()
         .filter(|p| root.join(p).exists())
-        .map(|p| (*p).to_string())
+        .map(str::to_string)
         .collect();
     let mut deleted = Vec::new();
     let mut failures = Vec::new();
     if go {
         for target in &targets {
-            if !target.eligible || under(&target.path, &NEVER_DELETE) || is_protected_rel(&target.path) {
+            if !target.eligible || under(&target.path, &never_delete()) || is_protected_rel(&target.path) {
                 continue;
             }
             if target.kind == "rust-build" && target.path.split('/').next_back() == Some("target") {
@@ -718,7 +776,7 @@ pub(crate) fn run_cache_checked(
                 }
                 continue;
             }
-            let per_file = matches!(target.kind, "run-report" | "session-draft");
+            let per_file = clean_policy::class(target.kind).is_some_and(|c| c.mode == "per-file");
             if per_file {
                 let (n, errs, _paths) = prune_expired(root, &target.path, target.retention_days, &tracked);
                 if n > 0 {
@@ -748,6 +806,7 @@ pub(crate) fn run_cache_checked(
         schema: "sep-cn-cache-report/1",
         dry_run: !go,
         targets,
+        outside,
         total_bytes,
         budget_bytes,
         budget: budget_bytes,
@@ -759,7 +818,9 @@ pub(crate) fn run_cache_checked(
         failures: failures.clone(),
     };
     let exit = if failed { EXIT_VIOLATION } else { EXIT_OK };
-    let mut envelope = Envelope::new("clean.cache", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut envelope = Envelope::new("clean.cache", exit)
+        .with_data(serde_json::to_value(&report).unwrap_or(json!({})))
+        .with_warnings(diag_warnings);
     if !failures.is_empty() {
         envelope = envelope.with_errors(vec![Diagnostic::error("E_CACHE", "缓存清理部分或全部失败")]);
     } else if check_failed {
@@ -819,7 +880,7 @@ pub fn run(root: &Path, _check: bool, strict: bool, go: bool) -> Envelope {
     if go {
         for target in &targets {
             // 保护路径一律拒删（组件级保护，不仅字符串前缀）：非 strict 也静默保护跳过。
-            if is_protected_rel(&target.path) || under(&target.path, &PROTECTED_PATHS) {
+            if is_protected_rel(&target.path) || under(&target.path, &protected_paths()) {
                 continue;
             }
             match delete(root, target) {
@@ -870,9 +931,9 @@ mod tests {
 
     #[test]
     fn protected_prefixes_are_not_deleted() {
-        assert!(under("zh/a.md", &PROTECTED_PATHS));
-        assert!(under("baseline/entries.json", &PROTECTED_PATHS));
-        assert!(!under("specs/x.md", &PROTECTED_PATHS));
+        assert!(under("zh/a.md", &protected_paths()));
+        assert!(under("baseline/entries.json", &protected_paths()));
+        assert!(!under("specs/x.md", &protected_paths()));
         assert!(is_protected_rel("zh/a.md"));
         assert!(is_protected_rel("baseline/a/.tmp"));
         assert!(is_protected_rel("x/.secrets/k"));
@@ -1089,6 +1150,7 @@ mod tests {
         fs::write(root.join(".mimosa/cache.bin"), b"12345").expect("fixture cache");
         backdate(&root.join("tools/__pycache__/a.pyc"), 40);
         backdate(&root.join(".mimosa/cache.bin"), 40);
+        git_init(&root);
         root
     }
 
@@ -1306,7 +1368,7 @@ mod tests {
         // 纯干跑 exit 0 且不删；--cache --check --strict 应报非零。
         let plain = run_cache(&root, false, false, false, false, false, false);
         assert_eq!(plain.exit_code, EXIT_OK);
-        let checked = run_cache_checked(&root, false, false, false, false, false, false, true, true);
+        let checked = run_cache_checked(&root, false, false, false, false, false, false, true, true, false);
         assert_eq!(checked.exit_code, EXIT_VIOLATION, "{checked:?}");
         assert!(!checked.ok);
         assert!(root.join("tools/__pycache__").exists());
@@ -1387,6 +1449,7 @@ mod tests {
         fs::write(root.join("script/old/draft.md"), b"draft").expect("draft");
         fs::write(root.join("script/new/keep.md"), b"keep").expect("keep");
         backdate(&root.join("script/old/draft.md"), 10);
+        git_init(&root);
 
         let dry = run_cache(&root, false, false, false, true, true, false);
         let targets = dry.data["targets"].as_array().expect("targets");
@@ -1415,5 +1478,49 @@ mod tests {
                 .any(|v| v.as_str().is_some_and(|s| s.starts_with("state（2 个过期文件）")))
         );
         fs::remove_dir_all(root).expect("cleanup");
+    }
+
+    #[test]
+    fn cache_force_cleans_fresh_debug_but_keeps_release() {
+        let root = cache_fixture("force");
+        fs::create_dir_all(root.join("sep-core/target/release")).expect("release");
+        fs::create_dir_all(root.join("sep-core/target/debug")).expect("debug");
+        fs::write(root.join("sep-core/target/release/sep.exe"), b"release-binary").expect("rel");
+        fs::write(root.join("sep-core/target/debug/obj.o"), b"obj").expect("dbg");
+        let dry = run_cache_checked(&root, false, true, false, false, false, false, false, false, true);
+        let target = dry.data["targets"]
+            .as_array()
+            .expect("targets")
+            .iter()
+            .find(|t| t["path"] == "sep-core/target")
+            .expect("target entry");
+        assert_eq!(target["eligible"], true, "--force 须无视保留期：{target}");
+        let go = run_cache_checked(&root, true, true, false, false, false, false, false, false, true);
+        assert_eq!(go.exit_code, EXIT_OK, "{:?}", go.errors);
+        assert!(!root.join("sep-core/target/debug").exists());
+        assert!(
+            root.join("sep-core/target/release/sep.exe").exists(),
+            "release 二进制必须保留"
+        );
+        fs::remove_dir_all(root).expect("cleanup");
+    }
+
+    #[test]
+    fn outside_report_measures_without_deleting() {
+        let nanos = SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let home = std::env::temp_dir().join(format!("sep-clean-home-{}-{nanos}", std::process::id()));
+        fs::create_dir_all(home.join(".cargo/registry")).expect("registry");
+        fs::write(home.join(".cargo/registry/blob"), b"0123456789").expect("blob");
+        let report = scan_outside(Some(&home));
+        let cargo = report.iter().find(|r| r.name == "cargo-registry").expect("cargo entry");
+        assert!(cargo.exists);
+        assert_eq!(cargo.bytes, 10);
+        assert!(!cargo.over_budget);
+        assert!(home.join(".cargo/registry/blob").exists(), "仓外缓存不得被删除");
+        assert!(scan_outside(None).iter().all(|r| !r.exists));
+        fs::remove_dir_all(home).expect("cleanup");
     }
 }

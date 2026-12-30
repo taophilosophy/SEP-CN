@@ -83,7 +83,7 @@ fn table_paths(root: &Path) -> Result<BTreeSet<String>, String> {
 
 fn check_l1(root: &Path, declared: &BTreeSet<String>) -> Vec<String> {
     let Ok(rd) = std::fs::read_dir(root) else {
-        return Vec::new();
+        return vec!["<read_dir 仓库根失败>".to_string()];
     };
     let mut out: Vec<String> = rd
         .filter_map(|e| e.ok())
@@ -156,6 +156,7 @@ fn check_l4(root: &Path, layout: &Value) -> (Vec<Value>, Vec<Value>) {
     let mut hard: Vec<Value> = Vec::new();
     let mut warn: Vec<Value> = Vec::new();
     let Ok(rd) = std::fs::read_dir(&base) else {
+        hard.push(json!(["specs/", "目录不可读"]));
         return (hard, warn);
     };
     let mut names: Vec<String> = rd

@@ -4,6 +4,8 @@
 
 容器 schema 见 `rules/layout.json` 的 `specs_container`：必需 `spec.md`；禁止 `tmp/`、`__pycache__/`；规格根不得放 JSON（`results/` 承载）；`execution-log.md` 与 `execution-log/` 二选一。
 
+历史档案说明：部分早期规格与执行记录保留当时的 Python 命令（Python 工具面已于 2026-12-17 清零，ADR-0126），现行命令以 `rules/05/tools.md` 与 `sep check --list-gates` 为准。
+
 | 编号 | 标题 | 状态 | bin | results | 执行记录 |
 | --- | --- | --- | --- | --- | --- |
 | [001-sep-sync-pipeline](001-sep-sync-pipeline/spec.md) | Feature Specification: SEP 同步管线（抓取 · 更新 · 比较 · 翻译） | — | ✓ | ✓ | 单文件 |
@@ -92,5 +94,6 @@
 | [087-llm-translation-research](087-llm-translation-research/spec.md) | 087 — 开源 LLM 翻译与相关能力项目调研、源码精读与建议书目 | — | — | ✓ | — |
 | [088-methodology-deeuropeanization-landing](088-methodology-deeuropeanization-landing/spec.md) | 088 — 去欧化汉语与方法论落地工程（SEP-CN＋魔法书） | — | — | — | — |
 | [089-comprehensive-audit-and-remediation](089-comprehensive-audit-and-remediation/spec.md) | 089 全量审计与整改：五对象、Zola 生态与 Rust 工程治理 | 已完成（2026-12-30；22 册审计分册与实施记录落盘，SEP-CN／Thorndike／zola-sep／壳仓整改已推送并回归，主题 `v3.2.0` 发布、`v3` 快进；证据见 `results/audit-2026-12-30/10-implementation-log.md`） | — | ✓ | — |
+| [090-comprehensive-audit-and-engineering](090-comprehensive-audit-and-engineering/spec.md) | 090 SEP-CN 全量审计与 Rust 工程治理（二） | — | — | ✓ | — |
 
-共 86 个规格目录。
+共 87 个规格目录。

@@ -267,11 +267,11 @@ pub fn run(root: &Path, slugs: &[String], since: &str, marker: &str, out: Option
     let body = match to_indent1(&Value::Array(spots.clone())) {
         Ok(s) => s + "\n",
         Err(e) => {
-            return Envelope::new("mech-audit", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error("E_JSON", e)]);
+            return Envelope::new("mech-audit", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_JSON", e)]);
         }
     };
-    if let Err(e) = std::fs::write(&dst, body) {
-        return Envelope::new("mech-audit", EXIT_INPUT_MISSING)
+    if let Err(e) = crate::atomic_file::write_atomic_str(&dst, &body) {
+        return Envelope::new("mech-audit", EXIT_DATA_ERROR)
             .with_errors(vec![Diagnostic::error("E_WRITE", e.to_string())]);
     }
     let count = |cat: &str| spots.iter().filter(|s| s["cat"].as_str() == Some(cat)).count();

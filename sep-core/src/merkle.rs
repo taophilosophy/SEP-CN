@@ -284,7 +284,10 @@ pub fn verify(root: &Path, manifest_path: &str) -> Envelope {
                 .with_errors(vec![Diagnostic::error("E_FORM", "manifest 缺少 form 字段")]);
         }
     };
-    let files = v["files"].as_array().cloned().unwrap_or_default();
+    let mut files = v["files"].as_array().cloned().unwrap_or_default();
+    // 与 build 同口径：按路径字节序排序后再算根，乱序 manifest 不得误报或漏报。
+    files.sort_by_key(|f| f["path"].as_str().unwrap_or("").to_string());
+    let count_ok = v["count"].as_u64().is_none_or(|c| c == files.len() as u64);
     let mut rows: Vec<(String, String, u64)> = Vec::new();
     let mut first_diff: Option<String> = None;
     for f in &files {
@@ -323,7 +326,7 @@ pub fn verify(root: &Path, manifest_path: &str) -> Envelope {
         _ => (set_root(&rows), Vec::new()),
     };
     let root_ok = v["root"].as_str() == Some(root_hash.as_str());
-    let ok = root_ok && first_diff.is_none();
+    let ok = root_ok && count_ok && first_diff.is_none();
     let exit = if ok { EXIT_OK } else { EXIT_VIOLATION };
     let mut env = Envelope::new("merkle verify", exit).with_data(json!({
         "root_ok": root_ok,

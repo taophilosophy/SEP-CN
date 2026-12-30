@@ -296,26 +296,7 @@ fn render_drift_md(rep: &Value) -> String {
 
 /// 写报告文件：先建父目录，同目录临时文件＋重命名；失败显式返回（D-20）。
 fn write_report_file(path: &str, text: &str) -> Result<(), String> {
-    let path = Path::new(path);
-    let dir = path
-        .parent()
-        .filter(|p| !p.as_os_str().is_empty())
-        .unwrap_or_else(|| Path::new("."));
-    fs::create_dir_all(dir).map_err(|e| format!("建报告目录 {} 失败：{e}", dir.display()))?;
-    let name = path
-        .file_name()
-        .map(|n| n.to_string_lossy().to_string())
-        .unwrap_or_default();
-    let tmp = dir.join(format!(".{name}.{}.tmp", std::process::id()));
-    if let Err(e) = fs::write(&tmp, text) {
-        let _ = fs::remove_file(&tmp);
-        return Err(format!("写报告临时文件 {} 失败：{e}", tmp.display()));
-    }
-    if let Err(e) = fs::rename(&tmp, path) {
-        let _ = fs::remove_file(&tmp);
-        return Err(format!("替换报告 {} 失败：{e}", path.display()));
-    }
-    Ok(())
+    crate::atomic_file::write_atomic_str(Path::new(path), text).map_err(|e| format!("写报告 {path} 失败：{e}"))
 }
 
 pub fn catalog_drift(

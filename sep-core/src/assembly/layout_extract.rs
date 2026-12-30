@@ -159,18 +159,19 @@ pub fn build(root: &Path) -> Result<(usize, usize, usize), String> {
     for (kind, map) in &eras {
         for (id, text) in map {
             let f = skel_dir.join(format!("{kind}-{id}.html"));
-            std::fs::write(&f, text.as_bytes()).map_err(|e| format!("写 {} 失败：{e}", f.display()))?;
+            crate::atomic_file::write_atomic(&f, text.as_bytes())
+                .map_err(|e| format!("写 {} 失败：{e}", f.display()))?;
             skel_count += 1;
         }
     }
     for (id, text) in &head_a {
         let f = skel_dir.join(format!("headA-{id}.html"));
-        std::fs::write(&f, text.as_bytes()).map_err(|e| format!("写 {} 失败：{e}", f.display()))?;
+        crate::atomic_file::write_atomic(&f, text.as_bytes()).map_err(|e| format!("写 {} 失败：{e}", f.display()))?;
         skel_count += 1;
     }
     let out = root.join(LAYOUT_PATH);
     let body = to_indent1(&payload)?;
-    std::fs::write(&out, body.as_bytes()).map_err(|e| format!("写 {} 失败：{e}", out.display()))?;
+    crate::atomic_file::write_atomic(&out, body.as_bytes()).map_err(|e| format!("写 {} 失败：{e}", out.display()))?;
     Ok((entries.len(), skel_count, head_a.len()))
 }
 

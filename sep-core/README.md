@@ -1,13 +1,13 @@
 # sep-core：Rust 稳态判据内核
 
-064 R2（T040–T043）。二进制名 `sep`；迁移期间与 Python 工具链并存，未迁移命令显式返回 exit 3。T064 C1 起 `sep-core` 是根 workspace 成员。
+064 R2（T040–T043）。二进制名 `sep`；Python 工具链已清零（ADR-0126），未迁移／数据缺失命令显式返回非零退出码。T064 C1 起 `sep-core` 是根 workspace 成员。
 
 ## 构建
 
 ```bash
-cargo build --release      # 产物在 sep-core/target/release/sep（Windows: sep.exe）
-cargo test
-cargo deny check
+cargo build --release --locked   # 产物在 sep-core/target/release/sep（Windows: sep.exe）
+cargo test --locked
+cargo deny --locked --config ../deny.toml check
 ```
 
 工具链由根 `rust-toolchain.toml` 声明为滚动 stable（Q5 裁 C；不承诺 MSRV，release 记录 `rustc -V`）；锁文件在根 `Cargo.lock`；**禁止 unsafe**：crate 级 `#![forbid(unsafe_code)]`＋根 `Cargo.toml [workspace.lints.rust] unsafe_code = "forbid"`＋CI `cargo clippy -- -D warnings -D unsafe_code`，任何 unsafe 即编译／CI 失败。

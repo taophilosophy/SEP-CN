@@ -40,7 +40,8 @@ fn ledger_index(root: &Path) -> Option<Vec<(String, Rec)>> {
                 f.get("path").and_then(|x| x.as_str()),
                 f.get("sha256").and_then(|x| x.as_str()),
             ) else {
-                continue;
+                // 畸形 files[] 记录不得被静默丢弃（否则删字段即可逃过钉校验）。
+                return None;
             };
             let rec = Rec {
                 slug: slug.to_string(),
@@ -110,7 +111,12 @@ fn check_consistency(
     let mut divergent = 0usize;
     let empty: &[(String, Rec)] = &[];
     let list = match idx {
-        Some(x) => x,
+        Some(x) => {
+            if x.is_empty() {
+                failures.push(json!({"path": "baseline/entries.json", "reason": "台账条目为空（拒绝空集假绿）"}));
+            }
+            x
+        }
         None => {
             failures.push(json!({"path": "baseline/entries.json", "reason": "台账缺失（先 fetch_entry）"}));
             empty
@@ -289,7 +295,7 @@ fn ledger_records(root: &Path) -> Option<LedgerRecords> {
             out.insert(path.to_string(), (slug.clone(), sha.to_string(), f["bytes"].as_u64()));
         }
     }
-    Some(out)
+    if out.is_empty() { None } else { Some(out) }
 }
 
 /// `divergence list`：概览。
@@ -307,8 +313,10 @@ pub fn list(root: &Path) -> Envelope {
 /// `divergence register <path>...`：登记批准分歧。
 pub fn register(root: &Path, paths: &[String], commit: Option<&str>, reason: Option<&str>) -> Envelope {
     let Some(records) = ledger_records(root) else {
-        return Envelope::new("check.divergence.register", EXIT_INPUT_MISSING)
-            .with_errors(vec![Diagnostic::error("E_LEDGER", "baseline/entries.json 缺失")]);
+        return Envelope::new("check.divergence.register", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+            "E_LEDGER",
+            "baseline/entries.json 缺失或为空台账",
+        )]);
     };
     let mut doc = load_divergences_doc(root);
     let mut known: std::collections::HashSet<String> = doc["divergences"]
@@ -1063,7 +1071,7 @@ mod tests {
         std::fs::write(root.join("baseline/entries.json"), r#"{"entries":[]}"#).unwrap();
         let env = register(&root, &["en/x/index.html".to_string()], None, None);
         assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
-        assert!(env.errors[0].message.contains("不在台账"));
+        assert!(env.errors[0].message.contains("台账"), "{}", env.errors[0].message);
         std::fs::remove_dir_all(&root).ok();
     }
 

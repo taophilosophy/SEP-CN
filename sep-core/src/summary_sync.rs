@@ -57,38 +57,13 @@ fn guarded_zh_path(root: &Path, zh: &str) -> Result<std::path::PathBuf, String> 
     Ok(full)
 }
 
-static TMP_SEQ: std::sync::atomic::AtomicUsize = std::sync::atomic::AtomicUsize::new(0);
-
-/// 同目录临时文件 + rename 原子写，写临时文件与落盘后双回复核。
+/// 统一委托 `sep_core::atomic_file`（唯一临时名＋sync_all＋拒绝链接目标＋rename），
+/// 落盘后再读回复核，保持旧调用方的写后自检语义。
 fn write_atomic(path: &Path, text: &str) -> Result<(), String> {
     if let Some(parent) = path.parent() {
         std::fs::create_dir_all(parent).map_err(|e| format!("建 {} 失败: {e}", parent.display()))?;
     }
-    let name = path
-        .file_name()
-        .and_then(|n| n.to_str())
-        .ok_or_else(|| format!("路径缺文件名：{}", path.display()))?;
-    let seq = TMP_SEQ.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
-    let tmp = path.with_file_name(format!(".{name}.{}-{seq}.tmp", std::process::id()));
-    if let Err(e) = std::fs::write(&tmp, text.as_bytes()) {
-        let _ = std::fs::remove_file(&tmp);
-        return Err(format!("写 {} 失败: {e}", tmp.display()));
-    }
-    let back = match std::fs::read_to_string(&tmp) {
-        Ok(b) => b,
-        Err(e) => {
-            let _ = std::fs::remove_file(&tmp);
-            return Err(format!("回读 {} 失败: {e}", tmp.display()));
-        }
-    };
-    if back != text {
-        let _ = std::fs::remove_file(&tmp);
-        return Err(format!("临时文件回读不一致：{}", tmp.display()));
-    }
-    if let Err(e) = std::fs::rename(&tmp, path) {
-        let _ = std::fs::remove_file(&tmp);
-        return Err(format!("替换 {} 失败: {e}", path.display()));
-    }
+    crate::atomic_file::write_atomic_str(path, text).map_err(|e| format!("写 {} 失败: {e}", path.display()))?;
     let landed = std::fs::read_to_string(path).map_err(|e| format!("读回 {} 失败: {e}", path.display()))?;
     if landed != text {
         return Err(format!("写后复核不一致：{}", path.display()));
@@ -461,11 +436,18 @@ fn walk_md(root: &Path, out: &mut Vec<std::path::PathBuf>) {
         for e in rd.filter_map(|x| x.ok()) {
             let p = e.path();
             let name = e.file_name().to_string_lossy().to_string();
-            if p.is_dir() {
+            // 不复用会跟随链接的 p.is_dir()：symlink／reparse 一律跳过（089 SEP-001 同类防线）。
+            let Ok(meta) = std::fs::symlink_metadata(&p) else {
+                continue;
+            };
+            if crate::atomic_file::is_link_or_reparse(&meta) {
+                continue;
+            }
+            if meta.is_dir() {
                 if !skip.contains(&name.as_str()) {
                     stack.push(p);
                 }
-            } else if name.ends_with(".md") {
+            } else if meta.is_file() && name.ends_with(".md") {
                 out.push(p);
             }
         }

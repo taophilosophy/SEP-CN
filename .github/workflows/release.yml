@@ -16,8 +16,23 @@ permissions:
 
 jobs:
   release:
+    # ADR-0147：只允许 SemVer tag（vX.Y.Z）；手动触发须选定已存在的版本 tag，分支名不得建 Release。
+    if: github.ref_type == 'tag' && startsWith(github.ref_name, 'v')
     runs-on: ubuntu-latest
     steps:
+      - name: 校验发布 ref（SemVer tag 且已存在）
+        shell: bash
+        run: |
+          tag="${GITHUB_REF_NAME}"
+          if ! [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error::发布 ref 必须是 SemVer tag（vX.Y.Z），实际：$tag"
+            exit 1
+          fi
+          if ! git ls-remote --exit-code --tags origin "refs/tags/$tag" >/dev/null 2>&1; then
+            echo "::error::远端不存在 tag $tag，拒绝在分支/临时 ref 上创建 Release"
+            exit 1
+          fi
+          echo "release tag ok: $tag"
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
         with:
@@ -40,7 +55,8 @@ jobs:
           syft version
           # syft ≥ v1.46.0 才支持 SPDX 3（格式版本标识为 spdx-json@3.0），
           # 其编码器（tools-golang v3_0）输出 SPDX 3.0.1（specVersion 3.0.1）。
-          syft scan dir:. -o spdx-json@3.0 > sep-core.spdx.json
+          # SBOM 范围限定 crate 清单（Cargo.lock 解析），不再扫整仓 html/en/zh 语料
+          syft scan file:Cargo.lock -o spdx-json@3.0 > sep-core.spdx.json
           test -s sep-core.spdx.json
           jq -e '."@context" | contains("3.0.1")' sep-core.spdx.json >/dev/null
           jq -e '[."@graph"[] | select(.type == "CreationInfo") | .specVersion] | index("3.0.1") != null' sep-core.spdx.json >/dev/null
@@ -65,8 +81,11 @@ jobs:
           {
             echo "rustc: $(rustc -V)"
             echo "cargo: $(cargo -V)"
+            echo "host: $(rustc -vV | sed -n 's/^host: //p')"
+            echo "target: $(rustc -vV | sed -n 's/^host: //p')"
             echo "lock: $(sha256sum Cargo.lock | cut -d' ' -f1)"
-            echo "SBOM: sep-core.spdx.json（SPDX 3.0.1）"
+            echo "build: cargo build --release --locked"
+            echo "SBOM: sep-core.spdx.json（SPDX 3.0.1，范围 Cargo.lock）"
           } > release-notes.txt
           gh release create "${GITHUB_REF_NAME}" \
             sep-core/target/release/sep \

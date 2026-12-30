@@ -25,25 +25,26 @@ jobs:
       - name: 安装 Rust stable
         run: rustup toolchain install stable --profile minimal
 
-      - name: 读取 Rust 版本
+      - name: 读取 Rust 版本与缓存指纹
         id: rustver
         shell: bash
-        run: echo "version=$(rustc -V | cut -d' ' -f2)" >> "$GITHUB_OUTPUT"
+        run: |
+          host=$(rustc -vV | sed -n 's/^host: //p')
+          echo "version=$(rustc -V | cut -d' ' -f2)-${host}" >> "$GITHUB_OUTPUT"
+          echo "flags=$(cat .cargo/config.toml Cargo.toml sep-core/Cargo.toml | sha256sum | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
 
-      # T066／T069：矩阵的 plan 每次都要构建 sep；缓存 registry 与 release 指纹/构建脚本，
-      # 键含 OS＋rustc＋Cargo.lock（禁止整仓 target；与 rust.yml 同策略、不同键前缀）。
-      - name: 缓存 cargo registry 与 release 构建子目录
+      # ADR-0147／R5.2：只缓存 cargo registry（不缓存 target 子目录）；键含 OS＋rustc(版本+host)＋
+      # Cargo.lock 哈希＋Cargo/config 指纹（含 RUSTFLAGS/linker/CC）。restore-keys 只到同工具链前缀。
+      - name: 缓存 cargo registry
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
         with:
           path: |
             ~/.cargo/registry/index
             ~/.cargo/registry/cache
             ~/.cargo/git/db
-            sep-core/target/release/.fingerprint
-            sep-core/target/release/build
-          key: ${{ runner.os }}-cargo-checks-release-${{ steps.rustver.outputs.version }}-${{ hashFiles('Cargo.lock') }}
+          key: ${{ runner.os }}-cargo-registry-${{ steps.rustver.outputs.version }}-${{ hashFiles('Cargo.lock') }}-${{ steps.rustver.outputs.flags }}
           restore-keys: |
-            ${{ runner.os }}-cargo-checks-release-${{ steps.rustver.outputs.version }}-
+            ${{ runner.os }}-cargo-registry-${{ steps.rustver.outputs.version }}-
 
       - name: 构建 sep（矩阵清单与 Rust 门执行器）
         working-directory: sep-core

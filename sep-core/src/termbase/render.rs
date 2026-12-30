@@ -59,29 +59,34 @@ fn dash(v: &str) -> &str {
     if v.is_empty() { "—" } else { v }
 }
 
+/// 表格单元格转义：与 extract.rs 同口径，竖线转 `\|`、换行折为空格，避免破坏 Markdown 表格列。
+fn cell(v: &str) -> String {
+    dash(v).replace('|', "\\|").replace(['\r', '\n'], " ")
+}
+
 fn term_row(r: &Record) -> String {
     format!(
         "| {} | {} | {} | {} | {} | {} |",
-        dash(&r.key),
-        dash(&r.source),
-        dash(&r.target),
-        dash(&r.first),
-        dash(&r.source_ref),
-        dash(&r.date)
+        cell(&r.key),
+        cell(&r.source),
+        cell(&r.target),
+        cell(&r.first),
+        cell(&r.source_ref),
+        cell(&r.date)
     )
 }
 
 fn person_row(r: &Record) -> String {
     format!(
         "| {} | {} | {} | {} | {} | {} | {} | {} |",
-        dash(&r.key),
-        dash(&r.alias),
-        dash(&r.target),
-        dash(&r.nationality),
-        dash(&r.life),
-        dash(&r.first),
-        dash(&r.source_ref),
-        dash(&r.date)
+        cell(&r.key),
+        cell(&r.alias),
+        cell(&r.target),
+        cell(&r.nationality),
+        cell(&r.life),
+        cell(&r.first),
+        cell(&r.source_ref),
+        cell(&r.date)
     )
 }
 

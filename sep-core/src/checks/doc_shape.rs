@@ -30,6 +30,7 @@ fn check_specs(root: &Path) -> Vec<Value> {
     let mut issues = Vec::new();
     let specs = root.join("specs");
     if !specs.is_dir() {
+        issues.push(json!({"path": specs.to_string_lossy(), "rule": "specs-dir", "detail": "specs/ 缺失或不可读"}));
         return issues;
     }
     for name in sorted_names(&specs) {
@@ -151,6 +152,7 @@ fn check_rule_scope(root: &Path) -> Vec<Value> {
         }
         let p = rules.join(&name);
         let Ok(text) = std::fs::read_to_string(&p) else {
+            issues.push(json!({"path": p.to_string_lossy(), "rule": "rule-unreadable", "detail": "规则文件不可读"}));
             continue;
         };
         let head: String = text.lines().take(20).collect::<Vec<_>>().join("\n");

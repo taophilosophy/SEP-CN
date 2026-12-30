@@ -178,6 +178,9 @@ pub enum Command {
         /// 允许删除站点产物（.vitepress/dist、public/mathjax）
         #[arg(long)]
         include_site: bool,
+        /// 缓存模式下无视保留期，立即清理 rust-build 的 debug／incremental（仍保留 release）
+        #[arg(long)]
+        force: bool,
     },
     /// 六轴审计（R7 迁移）
     Audit {

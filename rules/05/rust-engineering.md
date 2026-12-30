@@ -19,8 +19,8 @@
 **R2.1** 工具链应滚动 latest stable；不应钉具体版本，不应承诺 MSRV。`rust-version` 不应作为兼容承诺。
 **R2.2** release note、SBOM 与 provenance 应记录 `rustc -V`、`cargo -V`、host triple。
 **R2.3** 可复现口径应限定为同一 `rustc` 版本内两次净构字节一致；跨版本不承诺。Windows LLVM 原生（gnullvm）应使用 `-Wl,/Brepro` 去掉 PE 头时间戳；构建宜使用 `--remap-path-prefix` 与 `SOURCE_DATE_EPOCH`。
-**R2.4** stable 升级导致构建失败时，应按“工具链漂移”事件登记：升级前后 `rustc -V`、失败命令、最小复现、处置；不应静默回退。
-**R2.5** Windows 构建一律使用 **LLVM 原生工具链**：目标 `x86_64-pc-windows-gnullvm`，rustup host `stable-x86_64-pc-windows-gnullvm`，链接器与 C／C++ 编译器用 llvm-mingw 的 `x86_64-w64-mingw32-clang`（clang 驱动 + lld）。**不应使用 MSVC 工具链**（不装／不依赖 MSVC BuildTools，不用 `x86_64-pc-windows-msvc` 目标）；**不应引入 GNU 工具**（不装 gcc／binutils／MSYS2；llvm-mingw 的 gcc／ar 等名字是 LLVM 工具别名）。本机 rustup 默认 host 应为 `x86_64-pc-windows-gnullvm`，仅保留滚动 `stable` 工具链（旧版与 msvc 工具链应卸载）；`llvm-mingw\bin` 应在 PATH 中。
+**R2.4** stable 升级导致构建失败时，应按“工具链漂移”事件登记：升级前后 `rustc -V`、失败命令、最小复现、处置；不应静默回退。事件存续期间可按登记临时安装一个回退工具链，事件关闭（修复并升级）后应卸载，不留常驻旧版。
+**R2.5** Windows 构建一律使用 **LLVM 原生工具链**：目标 `x86_64-pc-windows-gnullvm`，rustup host `stable-x86_64-pc-windows-gnullvm`，链接器与 C／C++ 编译器用 llvm-mingw 的 `x86_64-w64-mingw32-clang`（clang 驱动 + lld）。**不应使用 MSVC 工具链**（不装／不依赖 MSVC BuildTools，不用 `x86_64-pc-windows-msvc` 目标）；**不应引入 GNU 工具**（不装 gcc／binutils／MSYS2；llvm-mingw 的 gcc／ar 等名字是 LLVM 工具别名）。本机 rustup 默认 host 应为 `x86_64-pc-windows-gnullvm`；除 R2.4 登记存续期的回退工具链外，仅保留滚动 `stable` 工具链（旧版与 msvc 工具链应卸载）；`llvm-mingw\bin` 应在 PATH 中。
 **R2.6** `.cargo/config.toml` 应固定 `[target.x86_64-pc-windows-gnullvm]` 的 `linker = "x86_64-w64-mingw32-clang"` 与 `-C link-arg=-Wl,/Brepro`，并在 `[env]` 固定 `CC_x86_64_pc_windows_gnullvm`／`CXX_...`／`AR_...`；`deny.toml` 的 targets 应列 `x86_64-pc-windows-gnullvm` 而非 msvc；CI 的 Windows 腿应先 `rustup set default-host x86_64-pc-windows-gnullvm` 再安装 stable，并安装钉版（含 SHA-256）的 llvm-mingw。本铁律经 ADR-0134 立，违反即红。
 - owner：§2；判定器：`rustc -V`（宿主三元组）、两次净构 SHA-256、`results/t065-reproducibility.md`、`rustup show`、`where cl` 为空、链接器解析到 `x86_64-w64-mingw32-clang`（`where link` 必命中 Git coreutils 的 `link.exe`，不作判定依据，见 ADR-0146 背景核查）、`.cargo/config.toml` 与 `deny.toml` 的 gnullvm 配置；偏离出口：漂移事件记录或 ADR。
 
@@ -39,29 +39,29 @@
 **R4.1** CI 应跑 `cargo fmt --all -- --check`、`cargo build --release --locked`、`cargo test --locked`、`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code`、`cargo doc --no-deps --locked`（`RUSTDOCFLAGS=-D warnings`）。
 **R4.2** `unsafe` 应一律禁止；crate 级 `#![forbid(unsafe_code)]`、`[workspace.lints.rust] unsafe_code = "forbid"` 与 CI 的 `-D unsafe_code` 应同时存在。
 **R4.3** 行为变更应先有黄金／差分／性质测试；`sep golden --all` 应全绿（活档全过，退役逐项登记 `retire_reason`），自 2026-12-27 起并入门禁 `sep check golden`（门禁项与顺序以 `--list-gates` 实时输出为准，不在条文写死序号，ADR-0135）；回放只读隔离，不得经回放命令写入工作树；新增根级目录或迁移冻结面时，应逐个核对检查器的遍历排除表。
-**R4.4** release 二进制预算 ≤10 MB；超出应以 `cargo bloat` 报告并给出裁剪方案，不应静默放宽预算（超标过渡期内 CI 先输出实测字节与告警报告并跟踪裁剪，未达标或未立 ADR 前不伪造达标结论，ADR-0146）。
+**R4.4** release 二进制预算 ≤10 MB（10 MiB＝10,485,760 字节）；超出应以 `cargo bloat` 报告并给出裁剪方案，不应静默放宽预算（超标过渡期内 CI 先输出实测字节与告警报告并跟踪裁剪，未达标或未立 ADR 前不伪造达标结论，ADR-0146／0147）。当前过渡态：`rust.yml` 已增体积报告并在超标时输出 `::warning::`（不阻断），裁剪或调预算的裁定待落（见 `specs/090` 台账）。
 - owner：§4；判定器：Rust CI、`sep golden --all`、`results/t065-bloat.md`；偏离出口：ADR。
 
 ## 5 缓存
 
 **R5.1** 缓存应按 ADR-0111 表 1 分类；每类应有路径、所有者、默认动作、预算、保留期、保护级、失效条件。
-**R5.2** CI 缓存键应含 OS＋`rustc -V`＋`Cargo.lock` 哈希＋profile／target triple＋`RUSTFLAGS`／`.cargo/config.toml` 配置哈希，不同 profile 不混装同一键；不应缓存整仓 `target`；`restore-keys` 不应跨工具链或跨 profile 误命中。
+**R5.2** CI 缓存只缓存 cargo registry（`~/.cargo/registry/index|cache`、`~/.cargo/git/db`），不应缓存 `target` 子目录或整仓 `target`（ADR-0147）；缓存键应含 OS＋`rustc -V`（版本＋host triple）＋`Cargo.lock` 哈希＋`Cargo.toml`／`sep-core/Cargo.toml`／`.cargo/config.toml` 指纹（覆盖 `RUSTFLAGS`／linker／CC）；`restore-keys` 不应跨工具链误命中。
 **R5.3** 应每周做一次净构复验（在 CI `schedule` 作业中不恢复缓存全新构建并跑测试，登记于 `rules/05/ci-workflows.md`）；连续 4 周无“缓存假绿”才可宣称稳定。
-**R5.4** 超预算应只告警并写报告（`over_budget: true` 且 `warnings` 非空）；不应自动删除；`--go` 应显式。
+**R5.4** 超预算应只告警并写报告（`over_budget: true`，`data.warnings` 与 `envelope.warnings` 均非空，告警码 `W_CACHE_OVER_BUDGET`）；不应自动删除；`--go` 应显式。仓外缓存（如 `~/.cargo/registry`）只在报告 `outside[]` 中测量并告警（`W_CACHE_OUTSIDE_OVER_BUDGET`），不纳入删除。
 - owner：§5；判定器：`sep clean --cache --json`、CI job summary、`results/cache-policy.md`；偏离出口：ADR-0111／ADR-0146。
 
 ## 6 清理
 
-**R6.1** `sep clean`（含 `--cache`）默认干跑，显式 `--go` 才删除；覆盖构建产物、测试与运行报告、会话草稿、本地工具与站点缓存、登记的工作区状态缓存；已退役的 Python／VitePress 缓存仅作兼容探测（不存在不报错、不占预算告警名额）。仓外缓存（如 Cargo registry）只报告大小与状态，不纳入自动删除。构建目录 `target` 仅在显式 `--include-target` 时纳入，且始终保留 `release/` 下可执行二进制（只清 debug／incremental／过期中间产物）。
+**R6.1** 清理／垃圾类别、预算（MiB）、保留期、保护名单与垃圾后缀的唯一机器事实源是 `rules/clean-policy.json`（ADR-0147）；`sep clean` 与 `sep check junk` 共用之，不应在代码或文档另立第二份常量表。`sep clean`（含 `--cache`）默认干跑，显式 `--go` 才删除；覆盖构建产物、测试与运行报告、会话草稿、本地工具与站点缓存、术语提取与站点缓存；已退役的 Python／VitePress 缓存仅作兼容探测（不存在不报错、不占预算告警名额）。仓外缓存（如 Cargo registry）只报告大小与状态，不纳入自动删除。构建目录 `target` 仅在显式 `--include-target` 时纳入，且始终保留 `release/` 下可执行二进制（只清 debug／incremental；`--force` 可无视保留期立即清理这两子树，仍不触碰 release）。
 **R6.2** `.secrets/`、`.env`、`en/`、`zh/`、`baseline/`、`rules/`、`tasks/` 及布局中存在的 `html/` 应受保护（存在的受保护目录禁止删除；仓库布局本就不存在的目录不报“保护件缺失”假红）；保护判定按路径组件匹配，不做裸字符串前缀匹配；git 跟踪文件一律保护不删；符号链接与 Windows junction／reparse point 目录子树一律跳过不穿透（报告注明跳过原因），仓外路径与未登记目录拒绝删除；删除前校验父目录 `canonicalize` 在允许根内。
-**R6.3** 删除前报告输出 path／files／bytes／budget／over_budget／retention／eligible／reason（JSON 同时输出历史兼容键 `budget_bytes`／`retention_days`，不删旧键）；逐项捕获删除结果并继续尝试后续项，`deleted` 只列实际已删除项、失败项进错误列表，有删除失败时返回非零退出码，不应静默跳过或首错早退漏报；`--cache` 模式下 `--check`／`--strict` 参数同样生效。
+**R6.3** 删除前报告输出 path／files／bytes／budget／over_budget／retention／eligible／reason（JSON 同时输出历史兼容键 `budget_bytes`／`retention_days`，不删旧键）；cache 模式 `tracked_set`（git ls-files）失败即 `E_GIT`／exit 3，不得以空集继续（R6.2 保护不可失效）；逐项捕获删除结果并继续尝试后续项，`deleted` 只列实际已删除项、失败项进错误列表，有删除失败时返回非零退出码，不应静默跳过或首错早退漏报；`--cache` 模式下 `--check`／`--strict` 参数同样生效。
 **R6.4** `check junk` 与 `sep clean --check --strict` 在干净合规仓库应双绿；根目录白名单变更应同提交更新 `rules/layout.json` 与 `rules/01` 表（`letter_dirs` 的字母规则属内容子目录规则，不得混入根白名单）。
 **R6.5** 事实源、台账与清理状态写入统一经 `sep_core::atomic_file`：同目录 `create_new` 唯一临时名（pid＋原子计数＋时间戳）→ 写入并 `sync_all` → `fs::rename` 直接原子替换（禁止先删目标再 rename）→ 失败清理临时文件并返回错误；目标已是符号链接／reparse 时拒绝跟随写入；并发写同一目标不得产生混拼文件。
 - owner：§6；判定器：`sep clean --cache --json`、`sep clean --check --strict`、`sep check junk`、`cargo test --locked -p sep-core clean`、`results/cleanup-policy.md`；偏离出口：ADR-0111／ADR-0146。
 
 ## 7 CI 第三方白名单
 
-**R7.1** 白名单只允许三类：格式（markdownlint-cli2／autocorrect／md-padding）、分析（lychee／CodeQL／Sonar／Scorecard）、PDF（weasyprint／mdconv）。每项应在 `rules/05/ci-workflows.md` 注明理由与替代方案。
+**R7.1** 白名单允许以下类别：格式（markdownlint-cli2／autocorrect／md-padding）、分析（lychee／CodeQL／Sonar／Scorecard）、PDF（weasyprint／mdconv）、工具安装器与运行时设置（taiki-e/install-action、dtolnay/rust-toolchain、oven-sh/setup-bun）、发布与 PR 自动化（peter-evans/create-pull-request、peter-evans/create-issue-from-file、tj-actions/changed-files、Auto-Assign 两件）、SBOM 与 provenance（anchore/sbom-action/download-syft、actions/attest-build-provenance）与平台标准 action（actions/checkout、cache、upload-artifact、upload-sarif、github/codeql-action）。每项应在 `rules/05/ci-workflows.md` 注明理由与替代方案；全部应钉 40 位 SHA，工具安装器不应承载门禁判据。
 **R7.2** 白名单外不应出现 `setup-python`、以 `python` 直接调用 `tools/` 下脚本或内联 Python；`create-pdf.yml` 按 2026-12-03 裁定豁免。
 **R7.3** `Auto-Assign` 与 GitHub 平台 action 不占白名单名额，但不应承载门禁判据；`cargo-deny-action` 应改直跑 `cargo deny` 或显式钉版并说明。
 **R7.4** 新增第三方 action 应钉 SHA；分析类只产报告，不阻断，除非另立 ADR。

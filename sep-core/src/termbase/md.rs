@@ -100,8 +100,33 @@ pub fn parse(path: &Path, default_header: &[&str]) -> Result<Table, String> {
             continue;
         }
         pipe_lines += 1;
-        let inner = line.trim_matches('|');
-        let cells: Vec<String> = inner.split('|').map(|c| c.trim().to_string()).collect();
+        // 按未转义竖线切列，并把 `\|` 还原为字面竖线（与 render::cell 的转义成对）。
+        let trimmed = line.trim();
+        let inner = trimmed.strip_prefix('|').unwrap_or(trimmed);
+        let inner = inner.strip_suffix('|').unwrap_or(inner);
+        let mut cells: Vec<String> = Vec::new();
+        let mut cur = String::new();
+        let mut escaped = false;
+        for ch in inner.chars() {
+            if escaped {
+                if ch != '|' {
+                    cur.push('\\');
+                }
+                cur.push(ch);
+                escaped = false;
+            } else if ch == '\\' {
+                escaped = true;
+            } else if ch == '|' {
+                cells.push(cur.trim().to_string());
+                cur.clear();
+            } else {
+                cur.push(ch);
+            }
+        }
+        if escaped {
+            cur.push('\\');
+        }
+        cells.push(cur.trim().to_string());
         if header.is_none() {
             header = Some(cells.clone());
         }

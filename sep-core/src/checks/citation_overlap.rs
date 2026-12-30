@@ -47,32 +47,51 @@ pub fn run(root: &Path) -> Envelope {
             )]);
         }
     };
-    let entries = doc["citations"].as_array().cloned().unwrap_or_default();
-    let q_layer: Vec<(String, String, String, String)> = entries
-        .iter()
-        .filter(|e| e["q_layer"].as_bool().unwrap_or(false))
-        .map(|e| {
-            let id = e["id"].as_str().unwrap_or("").to_string();
-            let raw = e["quote"].as_str().unwrap_or("");
-            let f1_hash = e["hash"]
-                .as_str()
-                .filter(|s| !s.is_empty())
-                .map(str::to_string)
-                .unwrap_or_else(|| sha16(raw));
-            let normalized = norm(raw);
-            let norm_hash = sha16(&normalized);
-            (id, normalized, f1_hash, norm_hash)
-        })
-        .collect();
+    let Some(entries) = doc["citations"].as_array().cloned() else {
+        return Envelope::new("check.citation-overlap", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            "citation-overlap",
+            "Q 台账 citations 字段缺失或不是数组（拒绝空集假绿）",
+        )]);
+    };
+    let mut q_layer: Vec<(String, String, String, String)> = Vec::new();
+    for e in &entries {
+        let is_q = match e.get("q_layer") {
+            None => false,
+            Some(v) => match v.as_bool() {
+                Some(b) => b,
+                None => {
+                    return Envelope::new("check.citation-overlap", EXIT_DATA_ERROR).with_errors(vec![
+                        Diagnostic::error("citation-overlap", "Q 台账条目的 q_layer 必须是布尔值"),
+                    ]);
+                }
+            },
+        };
+        if !is_q {
+            continue;
+        }
+        let id = e["id"].as_str().unwrap_or("").to_string();
+        let raw = e["quote"].as_str().unwrap_or("");
+        if raw.trim().is_empty() {
+            return Envelope::new("check.citation-overlap", EXIT_VIOLATION).with_errors(vec![Diagnostic::error(
+                "citation-overlap",
+                format!("Q 条目 {id} 的 quote 为空（q_layer=true 须有引文）"),
+            )]);
+        }
+        let f1_hash = e["hash"]
+            .as_str()
+            .filter(|s| !s.is_empty())
+            .map(str::to_string)
+            .unwrap_or_else(|| sha16(raw));
+        let normalized = norm(raw);
+        let norm_hash = sha16(&normalized);
+        q_layer.push((id, normalized, f1_hash, norm_hash));
+    }
 
     let mut tbx_items: Vec<(String, String, String)> = Vec::new();
     let mut tbx_entries = 0usize;
     for kind in [tbx::Kind::Terms, tbx::Kind::Persons, tbx::Kind::Quotations] {
         let path = root.join("baseline/termbase").join(kind.file_name());
         if !path.exists() {
-            if kind == tbx::Kind::Quotations {
-                continue;
-            }
             return Envelope::new("check.citation-overlap", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
                 "citation-overlap",
                 format!("TBX 缺失: {}", path.display()),
@@ -186,6 +205,12 @@ mod tests {
             root,
             "baseline/termbase/persons.tbx",
             &tbx::serialize(Kind::Persons, &precs, &pc),
+        );
+        // quotations.tbx 现为必需输入（缺失即数据错误）；空表也要显式建出。
+        write(
+            root,
+            "baseline/termbase/quotations.tbx",
+            &tbx::serialize(Kind::Quotations, &[], &tbx::counts(&[])),
         );
     }
 

@@ -128,12 +128,14 @@ pub fn run(root: &Path) -> Envelope {
     let mut members = 0usize;
     let mut absent: Vec<String> = Vec::new();
     let mut missing: Vec<String> = Vec::new();
-    for line in lines {
+    let mut malformed: Vec<String> = Vec::new();
+    for (line_no, line) in lines.enumerate() {
         if line.trim().is_empty() {
             continue;
         }
         let cells: Vec<&str> = line.split('\t').collect();
         if cells.len() <= i_g.max(i_m) {
+            malformed.push(format!("第 {} 行列数不足", line_no + 1));
             continue;
         }
         groups += 1;
@@ -153,6 +155,9 @@ pub fn run(root: &Path) -> Envelope {
                 missing.push(format!("组 {group}：{host}"));
             }
         }
+    }
+    if !malformed.is_empty() {
+        return fail(format!("判例表存在截断／错位行：{}", malformed.join("；")));
     }
     if groups == 0 {
         return fail("判例表无数据行".to_string());

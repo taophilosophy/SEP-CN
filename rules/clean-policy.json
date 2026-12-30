@@ -1,0 +1,154 @@
+{
+  "schema": "sep-cn-clean-policy/1",
+  "adr": "ADR-0147",
+  "updated": "2026-12-31",
+  "units": "budget_mib 以 MiB 计，bytes = budget_mib * 1048576；retention_days 以天计",
+  "protected_root_dirs": ["en", "html", "zh", "baseline", "rules", "tasks"],
+  "protected_paths": ["en", "html", "zh", "baseline", "zh/SUMMARY.md"],
+  "never_delete": [".secrets", ".env"],
+  "skip_dirs": [".git", "node_modules", "en", "html", "baseline", "script", ".specify", ".zcode", ".mimosa"],
+  "junk": {
+    "dirs": ["__pycache__", ".pytest_cache", ".mypy_cache", ".ruff_cache", ".screenshots"],
+    "files": [".DS_Store", "Thumbs.db", "desktop.ini"],
+    "suffixes": [".pyc", ".pyo", ".tmp", ".bak", ".swp", ".log"]
+  },
+  "classes": [
+    {
+      "kind": "rust-build",
+      "paths": ["sep-core/target", "target"],
+      "budget_mib": 4096,
+      "retention_days": 7,
+      "mode": "rust-target",
+      "flag": "include-target",
+      "owner": "Rust 构建",
+      "default_action": "仅清理 debug／incremental；release 可执行二进制始终保留",
+      "invalidation": "Cargo.lock 哈希、rustc 版本、profile／RUSTFLAGS 变化"
+    },
+    {
+      "kind": "build-accel",
+      "paths": [".sccache"],
+      "budget_mib": 2048,
+      "retention_days": 7,
+      "mode": "dir",
+      "flag": "include-target",
+      "owner": "构建加速",
+      "default_action": "整目录（显式开关）",
+      "invalidation": "编译器版本或 RUSTFLAGS 变化"
+    },
+    {
+      "kind": "tool-cache",
+      "paths": [".mimosa", "sep-core/.mimosa"],
+      "budget_mib": 1024,
+      "retention_days": 7,
+      "mode": "dir",
+      "flag": "include-mimosa",
+      "owner": "本地安全扫描工具",
+      "default_action": "整目录（显式开关）",
+      "invalidation": "工具升级或扫描规则变化"
+    },
+    {
+      "kind": "tool-cache",
+      "paths": ["specs/008-terminology-campaign/results/harvest-cache"],
+      "budget_mib": 1024,
+      "retention_days": 7,
+      "mode": "dir",
+      "flag": "",
+      "owner": "术语提取缓存",
+      "default_action": "按保留期整目录",
+      "invalidation": "en 语料或提取器版本变化"
+    },
+    {
+      "kind": "site-cache",
+      "paths": [".vitepress/cache"],
+      "budget_mib": 1024,
+      "retention_days": 7,
+      "mode": "dir",
+      "flag": "",
+      "owner": "站点构建缓存",
+      "default_action": "按保留期整目录",
+      "invalidation": "站点配置或主题变化"
+    },
+    {
+      "kind": "site-cache",
+      "paths": [".vitepress/cache-build"],
+      "budget_mib": 1024,
+      "retention_days": 7,
+      "mode": "dir",
+      "flag": "include-site",
+      "owner": "站点构建缓存",
+      "default_action": "整目录（显式开关）",
+      "invalidation": "站点配置或主题变化"
+    },
+    {
+      "kind": "site-build",
+      "paths": [".vitepress/dist", "public/mathjax"],
+      "budget_mib": 1024,
+      "retention_days": 7,
+      "mode": "dir",
+      "flag": "include-site",
+      "owner": "站点产物",
+      "default_action": "整目录（显式开关）",
+      "invalidation": "每次重建"
+    },
+    {
+      "kind": "node-cache",
+      "paths": ["node_modules/.cache"],
+      "budget_mib": 1024,
+      "retention_days": 7,
+      "mode": "dir",
+      "flag": "",
+      "owner": "Node 工具链",
+      "default_action": "按保留期整目录",
+      "invalidation": "依赖或构建配置变化"
+    },
+    {
+      "kind": "python-cache",
+      "paths": [
+        ".pytest_cache",
+        ".mypy_cache",
+        ".ruff_cache",
+        "__pycache__",
+        "tools/__pycache__",
+        "script/__pycache__"
+      ],
+      "budget_mib": 100,
+      "retention_days": 7,
+      "mode": "dir",
+      "flag": "",
+      "owner": "已退役 Python 工具链（兼容探测）",
+      "default_action": "不存在不报错；存在时按保留期清理",
+      "invalidation": "Python 面已清零（ADR-0126）"
+    },
+    {
+      "kind": "run-report",
+      "paths": ["state"],
+      "budget_mib": 1024,
+      "retention_days": 30,
+      "mode": "per-file",
+      "flag": "include-state",
+      "owner": "运行报告",
+      "default_action": "按文件 mtime 超过保留期清理",
+      "invalidation": "运行态可重生"
+    },
+    {
+      "kind": "session-draft",
+      "paths": ["script"],
+      "budget_mib": 1024,
+      "retention_days": 7,
+      "mode": "per-file",
+      "flag": "include-script",
+      "owner": "会话草稿",
+      "default_action": "按文件 mtime 超过保留期清理",
+      "invalidation": "本地草稿不入库"
+    }
+  ],
+  "outside": [
+    {
+      "name": "cargo-registry",
+      "home_subpath": ".cargo/registry",
+      "budget_mib": 5120,
+      "note": "仓外缓存（Cargo registry）：只报告大小与超预算状态，不纳入自动删除（ADR-0111 表 1）"
+    }
+  ],
+  "structured_json_guard_note": "结构化产物（JSON/JSONL/TOML）不得裸放 *.log；规则沿用 check junk 的 PATTERNS"
+}
