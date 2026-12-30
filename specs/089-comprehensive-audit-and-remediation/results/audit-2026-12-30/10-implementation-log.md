@@ -114,3 +114,25 @@
 - 主题词典从 `static/sep-i18n/` 迁入 `theme.toml`：站点层覆盖路径（`i18n/`、旧 `sep-i18n/`、
   `[extra.sep.i18n]`）保持兼容；直接引用主题词典 URL 的站点需自备文件（已写入 `MIGRATION-3.2.md` §1.5）。
 - 演示站不再发布 `security.txt`（源站级入口由根域壳仓负责，RFC 9116 归属源站）。
+
+## 5 补记（2026-12-30 晚，按批准建议落实与 3.2.1 补丁发布）
+
+- **建议 1（账目收尾）**：`6a7d209c` 的 CI 六项（Rust 内核、仓库一致性、Markdown、CodeQL、
+  OpenSSF Scorecard、sonar）全部 success，T01–T11 闭环。
+- **建议 2（发布前置护栏）**：`zola-sep` 的 `.github/workflows/ci.yml` 新增 `release-guard`
+  作业，把 3.2.0 发版当场踩到的 7 条 `release.yml` 硬约束钉成字符串断言（必须装 Rust 工具链；
+  只按三段 SemVer 触发；排除 SonarCloud 与 windows 腿 browser 占位；浮动标签用
+  `--force-with-lease` 推进；作业需 `contents: write`；资产带 `SHA256SUMS`），随每次 push/PR 运行。
+- **建议 3（`POST /releases` 403 观察）**：`v3.2.1` 发布一次通过（Release run `52739047571`
+  9m58s success，`POST /releases` 403 未复现）；触发条件仍未定位，后续发版继续观察。
+- **建议 4/5（迁移提示）**：`CHANGELOG.md` 3.2.1 段顶部加「3.2.0 起迁移提示」（词典迁入
+  `theme.toml`、主题不再随 `static/` 发布 `security.txt`）；`MIGRATION-3.2.md` §1.6 补
+  `security.txt` 不再随主题发布条目。
+- **新增缺陷修复（用户报告）**：贴顶态（半透明顶栏叠 hero）下鼠标悬停语言切换按钮「简体中文」时
+  整块变白、四字不可见——根因是 `.sep-lang-trigger:hover`／`.sep-lang[open] .sep-lang-trigger`
+  用不透明浅纸底 `--sep-bg-soft`，而贴顶规则的 `color:#ffffff` 特异性更高，浅色主题合成浅底白字。
+  修法：`static/css/layout.css` 贴顶规则组补半透明白底 `rgba(255,255,255,0.26)` ＋白字的同口径覆盖
+  （含 `[open]`）；`sepctl weights --update-docs` 重生成 `content/docs/reference.md` 开关体积表
+  （CSS 字节变化触发 E17）。`zola-sep` `6b4f621`，发布 **`v3.2.1`**（`v3.2.1` 与 `v3` 均指向
+  `6b4f621`，资产 `zola-sep-3.2.1.tar.gz`／`SHA256SUMS`）；CI 全绿、Pages 已部署，线上
+  `build-info.json` `sha=6b4f621` 且 `css/layout.css` 已含覆盖规则。
