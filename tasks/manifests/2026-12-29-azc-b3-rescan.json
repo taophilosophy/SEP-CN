@@ -1,0 +1,3880 @@
+{
+  "wave": "I-c",
+  "batch": "b3",
+  "date": "2026-12-29",
+  "owner": "术语员",
+  "kind": "073-I-c AZ 遍历 b3 轮回扫裁定 → TBX 写库（rescan）",
+  "regenerated": "2026-12-30",
+  "regenerated_by": "specs/073-residual-consolidation/bin/p16_gen_manifests.js",
+  "note": "本 manifest 由裁定台账重放生成（P1-6 补登），非写库当时原件；出口分布见 exits。",
+  "adjudicated": 1450,
+  "exits": {
+    "registered": 322,
+    "merge_request": 41,
+    "work_line": 25,
+    "reject_fragment": 265,
+    "deferred": 643,
+    "verify": 13,
+    "person_line": 60,
+    "reject_trunc": 81
+  },
+  "new_terms": [
+    {
+      "key": "formation rules",
+      "source": "—",
+      "source_lang": "",
+      "target": "形成规则",
+      "basis": "逻辑句法用语：规定合式公式如何由词汇生成，与变形规则对举；en/c/carnap.aufbau.md:40 与 carnap.md:25 语境核；首见 carnap.aufbau",
+      "first": "carnap",
+      "grade": "A_direct",
+      "pool_key": "formation rules"
+    },
+    {
+      "key": "simple type theory",
+      "source": "—",
+      "source_lang": "",
+      "target": "简单类型论",
+      "basis": "个体与属性关系分层、不再对层内性质分阶的逻辑系统；库内 Type Theory＝类型论 为上位；en/c/carnap.aufbau.md:40、carnap.semantics.md:52 语境核；首见 carnap.aufbau",
+      "first": "carnap",
+      "grade": "A_direct",
+      "pool_key": "simple type theory"
+    },
+    {
+      "key": "structural content",
+      "source": "—",
+      "source_lang": "",
+      "target": "结构内容",
+      "basis": "科学陈述中仅由形式结构确定、不由个别对象或经验素材确定的那部分；en/c/carnap.aufbau.md:13、carnap.reconstruct-sci-theories.md:298 语境核；首见 carnap.aufbau",
+      "first": "carnap",
+      "grade": "A_direct",
+      "pool_key": "structural content"
+    },
+    {
+      "key": "conceptual engineering",
+      "source": "—",
+      "source_lang": "",
+      "target": "概念工程",
+      "basis": "以设计、改良或替换概念与语言框架为哲学任务；原文引号内用语见 carnap.md:15、carnap.methodology.md:9、carnap.tolerance-metaphysics.md:81；首见 carnap",
+      "first": "carnap",
+      "grade": "A_direct",
+      "pool_key": "conceptual engineering"
+    },
+    {
+      "key": "slingshot argument",
+      "source": "—",
+      "source_lang": "",
+      "target": "弹弓论证",
+      "basis": "丘奇证明句子所指只能是真值而非命题的一组论证统称；核证 2026-12-29（张鑫毅《弗雷格坍塌、弹弓论证与共指替换》，哲学分析 2015；SEP truth-values 附录）；en/c/church.md:245 语境核；首见 church",
+      "first": "church",
+      "grade": "B_check",
+      "pool_key": "slingshot argument"
+    },
+    {
+      "key": "translation argument",
+      "source": "—",
+      "source_lang": "",
+      "target": "翻译论证",
+      "basis": "以译文与原文不可同义替换，反驳把言语行为对象限于句式或记号；en/c/church.md:285、church.supplementC.md:10 语境核；首见 church",
+      "first": "church",
+      "grade": "A_direct",
+      "pool_key": "translation argument"
+    },
+    {
+      "key": "individual concepts",
+      "source": "—",
+      "source_lang": "",
+      "target": "个体概念",
+      "basis": "确定个体的内涵实体，与确定真值的命题同属分层类型；en/c/church.md:401、church.supplementE.md:39 语境核；首见 church",
+      "first": "church",
+      "grade": "A_direct",
+      "pool_key": "individual concepts"
+    },
+    {
+      "key": "ramified type theory",
+      "source": "—",
+      "source_lang": "",
+      "target": "分支类型论",
+      "basis": "在每一类型内再按定义所涉总体分阶、以阻止语义悖论；核证 2026-12-29（杨睿之《分枝类型论与可构成集》北京大学逻辑学讲义；刘力恺《罗素的分支类型论》2021）；en/c/church.md:433 语境核；首见 church",
+      "first": "church",
+      "grade": "B_check",
+      "pool_key": "ramified type theory"
+    },
+    {
+      "key": "intentional attitudes",
+      "source": "—",
+      "source_lang": "",
+      "target": "意向性态度",
+      "basis": "以命题或对象为内容、可为他者共有的心理状态总称；en/c/collective-intentionality.md:7 语境核；首见 collective-intentionality",
+      "first": "collective-intentionality",
+      "grade": "A_direct",
+      "pool_key": "intentional attitudes"
+    },
+    {
+      "key": "individual ownership",
+      "source": "—",
+      "source_lang": "",
+      "target": "个体所有论题",
+      "basis": "关于意向性只归属于参与个体、每人只拥有自身意向性的主张；原文 Individual Ownership Claim 见 collective-intentionality.md:12；首见 collective-intentionality",
+      "first": "collective-intentionality",
+      "grade": "A_direct",
+      "pool_key": "individual ownership"
+    },
+    {
+      "key": "group agency",
+      "source": "—",
+      "source_lang": "",
+      "target": "群体能动性",
+      "basis": "群体作为单一能动者持有判断与意图并可承担责任的地位；核证 2026-12-29（List 与 Pettit, Group Agency, OUP 2011 原书；汉语文献另见“集体能动性”一系，取 group agency 直译“群体能动性”以与 collective agency 分列）；en/c/collective-intentionality.md:197 语境核；首见 collective-intentionality",
+      "first": "collective-intentionality",
+      "grade": "B_check",
+      "pool_key": "group agency"
+    },
+    {
+      "key": "joint activity",
+      "source": "—",
+      "source_lang": "",
+      "target": "联合活动",
+      "basis": "两个以上主体共同参与、彼此意向相互嵌套的协作过程；TBX 已有 joint action＝联合行动，本键强调活动而非单次行动；en/c/collective-intentionality.md:98 语境核；首见 collective-intentionality",
+      "first": "collective-intentionality",
+      "grade": "A_direct",
+      "pool_key": "joint activity"
+    },
+    {
+      "key": "composition principle",
+      "source": "—",
+      "source_lang": "",
+      "target": "构成原则",
+      "basis": "整体的一切属性均为部分属性的合成、凡不合此式者非实在属性；原文 Clarke 的 Composition Principle 见 collins.md:101；首见 collins",
+      "first": "collins",
+      "grade": "A_direct",
+      "pool_key": "composition principle"
+    },
+    {
+      "key": "generical powers",
+      "source": "—",
+      "source_lang": "",
+      "target": "属类能力",
+      "basis": "按种类归属而非按个体归属计量的能力，与个体能力相对；核证 2026-12-29（SEP collins 篇 Collins 对 Clarke 的反驳；汉语哲学术语无定型，取类属对举直译）；collins.md:155 语境核；首见 collins",
+      "first": "collins",
+      "grade": "B_check",
+      "pool_key": "generical powers"
+    },
+    {
+      "key": "free thinking",
+      "source": "—",
+      "source_lang": "",
+      "target": "自由思想",
+      "basis": "主张理性运用不受教会或世俗权威约束地考察宗教意见；原文 A Discourse of Free-Thinking 见 collins.md:27、323；首见 collins",
+      "first": "collins",
+      "grade": "A_direct",
+      "pool_key": "free thinking"
+    },
+    {
+      "key": "causal reasoning",
+      "source": "—",
+      "source_lang": "",
+      "target": "因果推理",
+      "basis": "依据事件间因果联系而非仅凭联想做出推断的认知能力；en/c/comparative-cognition.md:27、7 语境核；首见 comparative-cognition",
+      "first": "comparative-cognition",
+      "grade": "A_direct",
+      "pool_key": "causal reasoning"
+    },
+    {
+      "key": "selection pressures",
+      "source": "—",
+      "source_lang": "",
+      "target": "选择压力",
+      "basis": "环境中使某些性状更易留存繁殖、从而塑造演化方向的条件；en/c/comparative-cognition.md:19、21 语境核；首见 comparative-cognition",
+      "first": "comparative-cognition",
+      "grade": "A_direct",
+      "pool_key": "selection pressures"
+    },
+    {
+      "key": "complex cognition",
+      "source": "—",
+      "source_lang": "",
+      "target": "复杂认知",
+      "basis": "涵盖情节记忆、未来规划与想象等较高阶整合能力的类别；原文引号内用语见 comparative-cognition.md:27；首见 comparative-cognition",
+      "first": "comparative-cognition",
+      "grade": "A_direct",
+      "pool_key": "complex cognition"
+    },
+    {
+      "key": "animal minds",
+      "source": "—",
+      "source_lang": "",
+      "target": "动物心智",
+      "basis": "非人动物所具有的知觉、情绪与推理等心理生活总体；en/c/comparative-cognition.md:51 语境核；首见 comparative-cognition",
+      "first": "comparative-cognition",
+      "grade": "A_direct",
+      "pool_key": "animal minds"
+    },
+    {
+      "key": "mathematical ctt",
+      "source": "—",
+      "source_lang": "",
+      "target": "数学丘奇-图灵论题",
+      "basis": "把直观可计算性等同于递归性或λ可定义性、依据偏于逻辑与数学的论题；库内 modest physical ctt 与 bold physical ctt 为同族；en/c/computation-physicalsystems.md:252 语境核；首见 computation-physicalsystems",
+      "first": "computation-physicalsystems",
+      "grade": "A_direct",
+      "pool_key": "mathematical ctt"
+    },
+    {
+      "key": "effective procedure",
+      "source": "—",
+      "source_lang": "",
+      "target": "能行程序",
+      "basis": "由有限条明确指令构成、无需洞见即可逐步执行并得出结果的步骤序列；核证 2026-12-29（台湾数学名词对照表 effective calculability＝能行可计算性、effectiveness＝能行性）；en/c/computation-physicalsystems.md:252 语境核；首见 computation-physicalsystems",
+      "first": "computation-physicalsystems",
+      "grade": "B_check",
+      "pool_key": "effective procedure"
+    },
+    {
+      "key": "cellular automaton",
+      "source": "—",
+      "source_lang": "",
+      "target": "元胞自动机",
+      "basis": "由规则统一更新的离散格胞阵列，每格胞按邻域状态取有限值之一；核证 2026-12-29（《自动化科学技术名词》第二版 04.0464 元胞自动机 cellular automata）；en/c/computation-physicalsystems.md:232 语境核；首见 computation-physicalsystems",
+      "first": "computation-physicalsystems",
+      "grade": "B_check",
+      "pool_key": "cellular automaton"
+    },
+    {
+      "key": "religio",
+      "source": "—",
+      "source_lang": "",
+      "target": "religio",
+      "basis": "西塞罗式拉丁文宗教名，本文用作还原宗教概念的语言史起点；核证 2026-12-29（西塞罗 De natura deorum 通行校译本 religio 不译；汉语学界作音义并示“虔诚／敬拜”）；en/c/concept-religion.md:1 语境核；首见 concept-religion",
+      "first": "concept-religion",
+      "grade": "B_check",
+      "pool_key": "religio"
+    },
+    {
+      "key": "supreme deity",
+      "source": "—",
+      "source_lang": "",
+      "target": "至上神",
+      "basis": "单一且居最高位的拟人神性，作为有神论宗教的必要标志之一；en/c/concept-religion.md:21 语境核；首见 concept-religion",
+      "first": "concept-religion",
+      "grade": "A_direct",
+      "pool_key": "supreme deity"
+    },
+    {
+      "key": "condemned articles",
+      "source": "—",
+      "source_lang": "",
+      "target": "被谴责命题",
+      "basis": "1277 年巴黎谴责所禁的 219 条神学与哲学命题；en/c/condemnation.md:17、27 语境核；TBX 已有 censured propositions＝被谴责命题，本键指条目集合；首见 condemnation",
+      "first": "condemnation",
+      "grade": "A_direct",
+      "pool_key": "condemned articles"
+    },
+    {
+      "key": "equilibrium model",
+      "source": "—",
+      "source_lang": "",
+      "target": "平衡模型",
+      "basis": "麦克阿瑟与威尔逊的岛屿生物地理学平衡说，物种数与迁入率、绝灭率共同达稳定；核证 2026-12-29（《自动化科学技术名词》第二版 03.0208 均衡模型 equilibrium model 为他域同一英文形，此处取生态学通行“平衡模型”）；en/c/conservation-biology.md:161 语境核；首见 conservation-biology",
+      "first": "conservation-biology",
+      "grade": "B_check",
+      "pool_key": "equilibrium model"
+    },
+    {
+      "key": "true surrogate",
+      "source": "—",
+      "source_lang": "",
+      "target": "真正代用指标",
+      "basis": "能可靠代表某地生物多样性内容、用于选址规划的可测特征；TBX 已有 surrogate＝替代物 为上位；en/c/conservation-biology.md:25、83 语境核；首见 conservation-biology",
+      "first": "conservation-biology",
+      "grade": "A_direct",
+      "pool_key": "true surrogate"
+    },
+    {
+      "key": "multi-criteria analysis",
+      "source": "—",
+      "source_lang": "",
+      "target": "多准则分析",
+      "basis": "把多项评价标准合并为选址决策的常规决策方法；en/c/conservation-biology.md:231 语境核；首见 conservation-biology",
+      "first": "conservation-biology",
+      "grade": "A_direct",
+      "pool_key": "multi-criteria analysis"
+    },
+    {
+      "key": "generic multiverse",
+      "source": "—",
+      "source_lang": "",
+      "target": "通用多宇宙",
+      "basis": "由集合论宇宙及其力迫扩张构成的全体，用于表述集合论真理的多元观；核证 2026-12-29（Koellner SEP 原文术语；汉语集合论以“多宇宙观”译 multiverse conception、“力迫”译 forcing、“类力迫”译 class forcing；generic multiverse 取直译“通用多宇宙”）；en/c/continuum-hypothesis.md:21、384 语境核；首见 continuum-hypothesis",
+      "first": "continuum-hypothesis",
+      "grade": "B_check",
+      "pool_key": "generic multiverse"
+    },
+    {
+      "key": "set forcing",
+      "source": "—",
+      "source_lang": "",
+      "target": "集合力迫",
+      "basis": "以集合大小的偏序集为条件的力迫扩张，与类力迫相对；核证 2026-12-29（汉语集合论文献通行“力迫”；set forcing 取“集合力迫”与 class forcing 对举）；en/c/continuum-hypothesis.md:178 语境核；首见 continuum-hypothesis",
+      "first": "continuum-hypothesis",
+      "grade": "B_check",
+      "pool_key": "set forcing"
+    },
+    {
+      "key": "definability constraint",
+      "source": "—",
+      "source_lang": "",
+      "target": "可定义性约束",
+      "basis": "要求集合论真理观不得诉诸不可定义的量词全域的限制条件；en/c/continuum-hypothesis.md:109、384 语境核；首见 continuum-hypothesis",
+      "first": "continuum-hypothesis",
+      "grade": "A_direct",
+      "pool_key": "definability constraint"
+    },
+    {
+      "key": "war slavery",
+      "source": "—",
+      "source_lang": "",
+      "target": "战俘奴役制",
+      "basis": "以战争捕获为正当化理由的奴役制度，库格诺反驳的主要靶标；核证 2026-12-29（大西洋史与非洲裔哲学文献通行 war slavery 作战俘奴役；汉语无单一审定名，取描述性定名并存疑）；en/c/cugoano.md:17 语境核；首见 cugoano",
+      "first": "cugoano",
+      "grade": "B_check",
+      "pool_key": "war slavery"
+    },
+    {
+      "key": "mosaic bondage",
+      "source": "—",
+      "source_lang": "",
+      "target": "摩西律法下的奴役",
+      "basis": "《摩西律法》所容许、与美洲种族奴役性质不同的古代服侍制度；en/c/cugoano.md:111 语境核；首见 cugoano",
+      "first": "cugoano",
+      "grade": "A_direct",
+      "pool_key": "mosaic bondage"
+    },
+    {
+      "key": "rights forfeiture",
+      "source": "—",
+      "source_lang": "",
+      "target": "权利丧失论",
+      "basis": "以犯罪或战败致丧失自然权利来为奴役辩护的论证；en/c/cugoano.md:77 语境核；首见 cugoano",
+      "first": "cugoano",
+      "grade": "A_direct",
+      "pool_key": "rights forfeiture"
+    },
+    {
+      "key": "cyrenaic sects",
+      "source": "—",
+      "source_lang": "",
+      "target": "昔勒尼诸派",
+      "basis": "海勒尼期由塞奥多罗斯、赫格西亚斯与安尼刻里斯分领的三个支派；en/c/cyrenaics.md:7 语境核；首见 cyrenaics",
+      "first": "cyrenaics",
+      "grade": "A_direct",
+      "pool_key": "cyrenaic sects"
+    },
+    {
+      "key": "orthodox cyrenaics",
+      "source": "—",
+      "source_lang": "",
+      "target": "正统昔勒尼派",
+      "basis": "承阿里斯提波原义、以当下快乐为善的一系；en/c/cyrenaics.md:11 语境核；首见 cyrenaics",
+      "first": "cyrenaics",
+      "grade": "A_direct",
+      "pool_key": "orthodox cyrenaics"
+    },
+    {
+      "key": "higher-order representation",
+      "source": "—",
+      "source_lang": "",
+      "target": "高阶表征",
+      "basis": "关于一阶心理状态本身的再表征，为高阶理论的核心机制；en/c/consciousness-higher.md:7、19 语境核；首见 consciousness-higher",
+      "first": "consciousness-higher",
+      "grade": "A_direct",
+      "pool_key": "higher-order representation"
+    },
+    {
+      "key": "analog content",
+      "source": "—",
+      "source_lang": "",
+      "target": "类比内容",
+      "basis": "不按概念切分、以连续量值呈现的知觉内容；核证 2026-12-29（Carruthers 高阶理论文献与汉语心灵哲学译作通行“类比内容”，与 digital content 对举）；en/c/consciousness-higher.md:27 语境核；首见 consciousness-higher",
+      "first": "consciousness-higher",
+      "grade": "B_check",
+      "pool_key": "analog content"
+    },
+    {
+      "key": "recognitional concepts",
+      "source": "—",
+      "source_lang": "",
+      "target": "识别性概念",
+      "basis": "仅凭再认经验现象即可运用的经验概念，无需理论中介；en/c/consciousness-higher.md:73 语境核；首见 consciousness-higher",
+      "first": "consciousness-higher",
+      "grade": "A_direct",
+      "pool_key": "recognitional concepts"
+    },
+    {
+      "key": "scenario content",
+      "source": "—",
+      "source_lang": "",
+      "target": "情境内容",
+      "basis": "皮考克用以刻画知觉经验非概念内容、按空间位置组织的情境式内容；核证 2026-12-29（Peacocke, A Study of Concepts 1992 原术语；汉语心灵哲学译作通行“情境内容”，与 protopropositional content 对举）；en/c/content-nonconceptual.md:15 语境核；首见 content-nonconceptual",
+      "first": "content-nonconceptual",
+      "grade": "B_check",
+      "pool_key": "scenario content"
+    },
+    {
+      "key": "conceptual capacities",
+      "source": "—",
+      "source_lang": "",
+      "target": "概念能力",
+      "basis": "主体借以把握概念、判断内容的概念性辨认与运用能力；en/c/content-nonconceptual.md:7 语境核；首见 content-nonconceptual",
+      "first": "content-nonconceptual",
+      "grade": "A_direct",
+      "pool_key": "conceptual capacities"
+    },
+    {
+      "key": "grain argument",
+      "source": "—",
+      "source_lang": "",
+      "target": "细粒度论证",
+      "basis": "以知觉内容的精细分辨力超出主体所握概念，论证内容非概念；核证 2026-12-29（Evans／Dretske 文献中的 fineness of grain argument，汉语译作通行“细粒度论证”）；en/c/content-nonconceptual.md:15 语境核；首见 content-nonconceptual",
+      "first": "content-nonconceptual",
+      "grade": "B_check",
+      "pool_key": "grain argument"
+    },
+    {
+      "key": "metaethical constructivism",
+      "source": "—",
+      "source_lang": "",
+      "target": "元伦理学建构主义",
+      "basis": "主张规范性真理由理性主体在特定选择条件下的立场构成而非由独立事实确定；库内已有 constructivism 与 kantian／humean constructivism；en/c/constructivism-metaethics.md:7 语境核；首见 constructivism-metaethics",
+      "first": "constructivism-metaethics",
+      "grade": "A_direct",
+      "pool_key": "metaethical constructivism"
+    },
+    {
+      "key": "rational agency",
+      "source": "—",
+      "source_lang": "",
+      "target": "理性能动性",
+      "basis": "主体依理性约束自行设定目的并为之负责的实践地位；en/c/constructivism-metaethics.md:27 语境核；首见 constructivism-metaethics",
+      "first": "constructivism-metaethics",
+      "grade": "A_direct",
+      "pool_key": "rational agency"
+    },
+    {
+      "key": "normative truths",
+      "source": "—",
+      "source_lang": "",
+      "target": "规范性真理",
+      "basis": "关于应当如何的命题之真，为建构主义与实在论争点所在；en/c/constructivism-metaethics.md:7 语境核；首见 constructivism-metaethics",
+      "first": "constructivism-metaethics",
+      "grade": "A_direct",
+      "pool_key": "normative truths"
+    },
+    {
+      "key": "natural attitude",
+      "source": "—",
+      "source_lang": "",
+      "target": "自然态度",
+      "basis": "胡塞尔现象学用语，指未经反思、视为当然的日常世界信念；核证 2026-12-29（胡塞尔《观念 I》汉语译本通行“自然态度”；本篇借以批判种族化常识）；en/c/critical-phil-race.md:57 语境核；首见 critical-phil-race",
+      "first": "critical-phil-race",
+      "grade": "B_check",
+      "pool_key": "natural attitude"
+    },
+    {
+      "key": "capability theory",
+      "source": "—",
+      "source_lang": "",
+      "target": "可行能力理论",
+      "basis": "学界通行直译（与已登记 capability approach＝可行能力进路 对举，源文 §1.2 专节讨论）；首见 capability-approach:27",
+      "first": "capability-approach",
+      "grade": "A_direct",
+      "pool_key": "capability theory"
+    },
+    {
+      "key": "well-being freedom",
+      "source": "—",
+      "source_lang": "",
+      "target": "福祉自由",
+      "basis": "多译法择一；WebSearch 核证 2026-12-29（秦子忠〈以可行能力看待不正义〉作“良态自由”、葛四友译《能力与福利》作“福利自由”；本库 well-being 主形＝福祉，组合取“福祉自由”）；首见 capability-approach:115",
+      "first": "capability-approach",
+      "grade": "B_check",
+      "pool_key": "well-being freedom"
+    },
+    {
+      "key": "human development",
+      "source": "—",
+      "source_lang": "",
+      "target": "人类发展",
+      "basis": "联合国开发计划署《人类发展报告》通行汉译；候选池误标 person，按术语登记；首见 capability-approach:41",
+      "first": "capability-approach",
+      "grade": "A_direct",
+      "pool_key": "human development"
+    },
+    {
+      "key": "environmental justice",
+      "source": "—",
+      "source_lang": "",
+      "target": "环境正义",
+      "basis": "学界通行（环境伦理学与政治哲学）；首见 capability-approach:137",
+      "first": "capability-approach",
+      "grade": "A_direct",
+      "pool_key": "environmental justice"
+    },
+    {
+      "key": "forgetful functor",
+      "source": "—",
+      "source_lang": "",
+      "target": "遗忘函子",
+      "basis": "范畴论通行直译（U: Grp→Set 丢弃群结构的函子）；首见 category-theory:120",
+      "first": "category-theory",
+      "grade": "A_direct",
+      "pool_key": "forgetful functor"
+    },
+    {
+      "key": "algebraic topology",
+      "source": "—",
+      "source_lang": "",
+      "target": "代数拓扑",
+      "basis": "数学分支通行译名；首见 category-theory:43",
+      "first": "category-theory",
+      "grade": "A_direct",
+      "pool_key": "algebraic topology"
+    },
+    {
+      "key": "homological algebra",
+      "source": "—",
+      "source_lang": "",
+      "target": "同调代数",
+      "basis": "数学分支通行译名；首见 category-theory:43",
+      "first": "category-theory",
+      "grade": "A_direct",
+      "pool_key": "homological algebra"
+    },
+    {
+      "key": "higher-dimensional categories",
+      "source": "—",
+      "source_lang": "",
+      "target": "高阶范畴",
+      "basis": "多译法择一；WebSearch 核证 2026-12-29（中文维基“高阶范畴”条、返朴〈等价、不变性与高阶范畴〉、simpopedia“高阶范畴论”均作“高阶范畴”，亦见“高维范畴”）；首见 category-theory:15",
+      "first": "category-theory",
+      "grade": "B_check",
+      "pool_key": "higher-dimensional categories"
+    },
+    {
+      "key": "legal cause",
+      "source": "—",
+      "source_lang": "",
+      "target": "法律原因",
+      "basis": "中文学界通行（于雪锋〈侵权法中可预见性标准的基本功能及其比较〉以“法律原因”与“近因”并称）；首见 causation-law:47",
+      "first": "causation-law",
+      "grade": "A_direct",
+      "pool_key": "legal cause"
+    },
+    {
+      "key": "legal causation",
+      "source": "—",
+      "source_lang": "",
+      "target": "法律因果关系",
+      "basis": "中文学界通行（法律上的因果关系，与事实因果关系对举）；首见 causation-law:59",
+      "first": "causation-law",
+      "grade": "A_direct",
+      "pool_key": "legal causation"
+    },
+    {
+      "key": "foreseeability test",
+      "source": "—",
+      "source_lang": "",
+      "target": "可预见性检验",
+      "basis": "中文侵权法文献通行（可预见性标准）；首见 causation-law:220",
+      "first": "causation-law",
+      "grade": "A_direct",
+      "pool_key": "foreseeability test"
+    },
+    {
+      "key": "harm-within-the-risk test",
+      "source": "—",
+      "source_lang": "",
+      "target": "风险范围内的损害检验",
+      "basis": "多译法择一；WebSearch 核证 2026-12-29（《侵权法重述（第三次）》风险标准译作“风险范围内的损害”，克默雷尔文徐建刚译作“在其风险之内”；取检验名“风险范围内的损害检验”）；首见 causation-law:218、226",
+      "first": "causation-law",
+      "grade": "B_check",
+      "pool_key": "harm-within-the-risk test"
+    },
+    {
+      "key": "inference relation",
+      "source": "—",
+      "source_lang": "",
+      "target": "推理关系",
+      "basis": "逻辑学通行（前提句集到结论句集的保真映射）；首见 causation-regularity:9、267",
+      "first": "causation-regularity",
+      "grade": "A_direct",
+      "pool_key": "inference relation"
+    },
+    {
+      "key": "inferential theories",
+      "source": "—",
+      "source_lang": "",
+      "target": "推理理论",
+      "basis": "学界通行（与规律性理论对举，见题名 Regularity and Inferential Theories of Causation）；首见 causation-regularity:9",
+      "first": "causation-regularity",
+      "grade": "A_direct",
+      "pool_key": "inferential theories"
+    },
+    {
+      "key": "inferential path",
+      "source": "—",
+      "source_lang": "",
+      "target": "推理路径",
+      "basis": "推理理论用语（由原因推出结果的推理通路，与 causal path 对举）；首见 causation-regularity:457、459",
+      "first": "causation-regularity",
+      "grade": "A_direct",
+      "pool_key": "inferential path"
+    },
+    {
+      "key": "minimally sufficient",
+      "source": "—",
+      "source_lang": "",
+      "target": "极小充分",
+      "basis": "麦凯 INUS 分析通行译法（极小充分条件）；首见 causation-regularity:137",
+      "first": "causation-regularity",
+      "grade": "A_direct",
+      "pool_key": "minimally sufficient"
+    },
+    {
+      "key": "non-zero speed",
+      "source": "—",
+      "source_lang": "",
+      "target": "非零速度",
+      "basis": "运动学通行表述（罗素以非零速度定义运动）；首见 change:41",
+      "first": "change",
+      "grade": "A_direct",
+      "pool_key": "non-zero speed"
+    },
+    {
+      "key": "exponential growth",
+      "source": "—",
+      "source_lang": "",
+      "target": "指数增长",
+      "basis": "数学与混沌文献通行（指数不确定性增长为混沌动力学标志）；首见 chaos:78",
+      "first": "chaos",
+      "grade": "A_direct",
+      "pool_key": "exponential growth"
+    },
+    {
+      "key": "nonlinear models",
+      "source": "—",
+      "source_lang": "",
+      "target": "非线性模型",
+      "basis": "科学哲学通行（与线性模型对举）；首见 chaos:66",
+      "first": "chaos",
+      "grade": "A_direct",
+      "pool_key": "nonlinear models"
+    },
+    {
+      "key": "model assumption",
+      "source": "—",
+      "source_lang": "",
+      "target": "模型假设",
+      "basis": "科学哲学通行（忠实模型假设一族）；首见 chaos",
+      "first": "chaos",
+      "grade": "A_direct",
+      "pool_key": "model assumption"
+    },
+    {
+      "key": "parameter values",
+      "source": "—",
+      "source_lang": "",
+      "target": "参数值",
+      "basis": "直译组合（参数取值），模型族群刻画用语；首见 chaos:175、207",
+      "first": "chaos",
+      "grade": "A_direct",
+      "pool_key": "parameter values"
+    },
+    {
+      "key": "classical chinese",
+      "source": "—",
+      "source_lang": "",
+      "target": "古汉语",
+      "basis": "学界通行（汉语史与汉学文献）；候选池误标 person，按术语登记；首见 chinese-translate-interpret:13",
+      "first": "chinese-translate-interpret",
+      "grade": "A_direct",
+      "pool_key": "classical chinese"
+    },
+    {
+      "key": "legal status",
+      "source": "—",
+      "source_lang": "",
+      "target": "法律地位",
+      "basis": "政治哲学通行（公民身份第一维度：由公民、政治与社会权利界定的法律地位）；首见 citizenship:17",
+      "first": "citizenship",
+      "grade": "A_direct",
+      "pool_key": "legal status"
+    },
+    {
+      "key": "political agency",
+      "source": "—",
+      "source_lang": "",
+      "target": "政治能动性",
+      "basis": "政治哲学通行（共和主义模型第二维度）；首见 citizenship:29",
+      "first": "citizenship",
+      "grade": "A_direct",
+      "pool_key": "political agency"
+    },
+    {
+      "key": "political culture",
+      "source": "—",
+      "source_lang": "",
+      "target": "政治文化",
+      "basis": "学界通行（阿尔蒙德—维巴《公民文化》中译固定作“政治文化”）；首见 citizenship:85",
+      "first": "citizenship",
+      "grade": "A_direct",
+      "pool_key": "political culture"
+    },
+    {
+      "key": "voting rights",
+      "source": "—",
+      "source_lang": "",
+      "target": "选举权",
+      "basis": "政治哲学与宪法学通行（公民参与选举的权利，属政治权利）；首见 citizenship:171",
+      "first": "citizenship",
+      "grade": "A_direct",
+      "pool_key": "voting rights"
+    },
+    {
+      "key": "ethical truths",
+      "source": "—",
+      "source_lang": "",
+      "target": "伦理真理",
+      "basis": "学界通行（克拉克“理性之真理”，与必然永恒关系相应）；首见 clarke:51",
+      "first": "clarke",
+      "grade": "A_direct",
+      "pool_key": "ethical truths"
+    },
+    {
+      "key": "net risks",
+      "source": "—",
+      "source_lang": "",
+      "target": "净风险",
+      "basis": "多译法择一；WebSearch 核证 2026-12-29（《涉及人的健康相关研究国际伦理准则》中文本作“净风险测试”，陆麒文作“净风险评估法”）；首见 clinical-research:27",
+      "first": "clinical-research",
+      "grade": "B_check",
+      "pool_key": "net risks"
+    },
+    {
+      "key": "clinical care",
+      "source": "—",
+      "source_lang": "",
+      "target": "临床照护",
+      "basis": "医学伦理文献通行（与临床研究对举；CIOMS 中文本用“临床照护”）；首见 clinical-research:75",
+      "first": "clinical-research",
+      "grade": "A_direct",
+      "pool_key": "clinical care"
+    },
+    {
+      "key": "clinical benefit",
+      "source": "—",
+      "source_lang": "",
+      "target": "临床受益",
+      "basis": "医学伦理学通行（研究干预对参与者的潜在临床惠益，与净风险对举）；首见 clinical-research:27",
+      "first": "clinical-research",
+      "grade": "A_direct",
+      "pool_key": "clinical benefit"
+    },
+    {
+      "key": "historical past",
+      "source": "—",
+      "source_lang": "",
+      "target": "历史性的过去",
+      "basis": "科林武德史学哲学通行（与“过去本身”对举的专节名）；首见 collingwood:187",
+      "first": "collingwood",
+      "grade": "A_direct",
+      "pool_key": "historical past"
+    },
+    {
+      "key": "past agents",
+      "source": "—",
+      "source_lang": "",
+      "target": "过去的行为者",
+      "basis": "史学哲学通行（重演论核心：理解过去行为者的思想语境）；首见 collingwood:199",
+      "first": "collingwood",
+      "grade": "A_direct",
+      "pool_key": "past agents"
+    },
+    {
+      "key": "philosophical method",
+      "source": "—",
+      "source_lang": "",
+      "target": "哲学方法",
+      "basis": "学界通行（Collingwood《哲学方法论》题名）；候选池误标 person，按术语登记；首见 collingwood:9",
+      "first": "collingwood",
+      "grade": "A_direct",
+      "pool_key": "philosophical method"
+    },
+    {
+      "key": "realist primitivism",
+      "source": "—",
+      "source_lang": "",
+      "target": "实在论原始主义",
+      "basis": "颜色哲学通行（颜色原始主义之实在论分支，与取消论原始主义对举）；候选池误标 person；首见 color:145",
+      "first": "color",
+      "grade": "A_direct",
+      "pool_key": "realist primitivism"
+    },
+    {
+      "key": "naive realist",
+      "source": "—",
+      "source_lang": "",
+      "target": "朴素实在论者",
+      "basis": "据本库已登记 naïve realism / naive realism＝朴素实在论，-ist 指人组合为“朴素实在论者”；首见 color:98",
+      "first": "color",
+      "grade": "A_direct",
+      "pool_key": "naive realist"
+    },
+    {
+      "key": "ordinary color",
+      "source": "—",
+      "source_lang": "",
+      "target": "日常颜色",
+      "basis": "颜色哲学通行（日常颜色语句／概念，与科学颜色对举）；首见 color:41",
+      "first": "color",
+      "grade": "A_direct",
+      "pool_key": "ordinary color"
+    },
+    {
+      "key": "canary yellow",
+      "source": "—",
+      "source_lang": "",
+      "target": "金丝雀黄",
+      "basis": "颜色哲学通行例证色名（黄鸟色样，用于范式信念讨论）；首见 color:104",
+      "first": "color",
+      "grade": "A_direct",
+      "pool_key": "canary yellow"
+    },
+    {
+      "key": "eventually halts",
+      "source": "—",
+      "source_lang": "",
+      "target": "最终停机",
+      "basis": "可计算性理论通行（图灵机在有限步内停机）；首见 computability:60",
+      "first": "computability",
+      "grade": "A_direct",
+      "pool_key": "eventually halts"
+    },
+    {
+      "key": "invariance thesis",
+      "source": "—",
+      "source_lang": "",
+      "target": "不变性论题",
+      "basis": "多译法择一（不变性论题／不变性原理）；据本库 -thesis 族译名（Church-Turing thesis＝丘奇—图灵论题）取“论题”，2026-12-29 复核；候选池误标 person；首见 computational-complexity:111",
+      "first": "computational-complexity",
+      "grade": "B_check",
+      "pool_key": "invariance thesis"
+    },
+    {
+      "key": "feasibly decidable",
+      "source": "—",
+      "source_lang": "",
+      "target": "可行判定",
+      "basis": "直译（feasibly＝可行、decidable＝判定），源文以多项式时间算法界说；首见 computational-complexity:9",
+      "first": "computational-complexity",
+      "grade": "A_direct",
+      "pool_key": "feasibly decidable"
+    },
+    {
+      "key": "technical artifacts",
+      "source": "—",
+      "source_lang": "",
+      "target": "技术人工物",
+      "basis": "多译法择一；WebSearch 核证 2026-12-29（潘恩荣〈技术哲学的两种经验转向及其问题〉（《哲学研究》2012 年第 1 期）引 Kroes 作“技术人工物”，与“技术人工物双重属性”配套；本库另有 technological artifacts＝技术人工物，键形不同不并）；首见 computer-science:72",
+      "first": "computer-science",
+      "grade": "B_check",
+      "pool_key": "technical artifacts"
+    },
+    {
+      "key": "computational system",
+      "source": "—",
+      "source_lang": "",
+      "target": "计算系统",
+      "basis": "计算机科学哲学通行（本词条专节题名，与硬件／软件分层本体对应）；首见 computer-science:7、9",
+      "first": "computer-science",
+      "grade": "A_direct",
+      "pool_key": "computational system"
+    },
+    {
+      "key": "programming language",
+      "source": "—",
+      "source_lang": "",
+      "target": "编程语言",
+      "basis": "计算机科学通行；首见 computer-science:25",
+      "first": "computer-science",
+      "grade": "A_direct",
+      "pool_key": "programming language"
+    },
+    {
+      "key": "correctness criteria",
+      "source": "—",
+      "source_lang": "",
+      "target": "正确性判据",
+      "basis": "计算机科学哲学通行（规范对计算系统提出的正确性标准）；首见 computer-science:58、66",
+      "first": "computer-science",
+      "grade": "A_direct",
+      "pool_key": "correctness criteria"
+    },
+    {
+      "key": "conceptual artworks",
+      "source": "—",
+      "source_lang": "",
+      "target": "观念艺术作品",
+      "basis": "艺术哲学通行（观念艺术的具体作品，与“观念艺术”学科名分立）；首见 conceptual-art:25",
+      "first": "conceptual-art",
+      "grade": "A_direct",
+      "pool_key": "conceptual artworks"
+    },
+    {
+      "key": "statue",
+      "source": "—",
+      "source_lang": "",
+      "target": "雕像",
+      "basis": "直译（statue＝雕像），源文用以设想逐步获得感官之人；首见 condillac:17",
+      "first": "condillac",
+      "grade": "A_direct",
+      "pool_key": "statue"
+    },
+    {
+      "key": "colour sensations",
+      "source": "—",
+      "source_lang": "",
+      "target": "颜色感觉",
+      "basis": "经验论知觉哲学通行（英式拼写，库内 color 系主形为美式，按原文照录键形）；首见 condillac:53",
+      "first": "condillac",
+      "grade": "A_direct",
+      "pool_key": "colour sensations"
+    },
+    {
+      "key": "affective connection",
+      "source": "—",
+      "source_lang": "",
+      "target": "感通",
+      "basis": "源文自释（gantong 感通，Tang 君毅核心概念）；库内已有 gantong＝感通 键，该英文键为其通行英译；首见 confucianism-modern:95、103",
+      "first": "confucianism-modern",
+      "grade": "A_direct",
+      "pool_key": "affective connection"
+    },
+    {
+      "key": "true self",
+      "source": "—",
+      "source_lang": "",
+      "target": "真我",
+      "basis": "当代新儒学研究通行（true self 与“本心”“真常心”族并用，汉译取“真我”，异形“本真自我”）；首见 confucianism-modern:133",
+      "first": "confucianism-modern",
+      "grade": "A_direct",
+      "pool_key": "true self"
+    },
+    {
+      "key": "modern confucianism",
+      "source": "—",
+      "source_lang": "",
+      "target": "现代儒学",
+      "basis": "学界通行（本词条题名；与“当代新儒学”区分）；候选池误标 person；首见 confucianism-modern:1",
+      "first": "confucianism-modern",
+      "grade": "A_direct",
+      "pool_key": "modern confucianism"
+    },
+    {
+      "key": "primitive connectives",
+      "source": "—",
+      "source_lang": "",
+      "target": "初始联结词",
+      "basis": "逻辑哲学通行（形式语言的基本运算，与导出联结词对举）；首见 connectives-logic:11、17",
+      "first": "connectives-logic",
+      "grade": "A_direct",
+      "pool_key": "primitive connectives"
+    },
+    {
+      "key": "ary connective",
+      "source": "—",
+      "source_lang": "",
+      "target": "元联结词",
+      "basis": "逻辑学通行（n-ary connective 之截短，指论元数固定的联结词）；首见 connectives-logic:13",
+      "first": "connectives-logic",
+      "grade": "A_direct",
+      "pool_key": "ary connective"
+    },
+    {
+      "key": "boolean valuations",
+      "source": "—",
+      "source_lang": "",
+      "target": "布尔赋值",
+      "basis": "逻辑学通行（真值函数赋值族，与一般赋值对举）；首见 connectives-logic:47",
+      "first": "connectives-logic",
+      "grade": "A_direct",
+      "pool_key": "boolean valuations"
+    },
+    {
+      "key": "dynamism",
+      "source": "—",
+      "source_lang": "",
+      "target": "动态论",
+      "basis": "多译法择一；据 SEP《Time》§8“The Dynamic and the Static Theory”（2026-12-29 取读），取“动态论”与“静态论”对举；首见 consciousness-temporal:77",
+      "first": "consciousness-temporal",
+      "grade": "B_check",
+      "pool_key": "dynamism"
+    },
+    {
+      "key": "temporally extended",
+      "source": "—",
+      "source_lang": "",
+      "target": "时间上延展的",
+      "basis": "直译（本库已有 temporal extension＝时间延展，形容词形取“时间上延展的”，与瞬时相对）；首见 consciousness-temporal:17",
+      "first": "consciousness-temporal",
+      "grade": "A_direct",
+      "pool_key": "temporally extended"
+    },
+    {
+      "key": "theory acceptance",
+      "source": "—",
+      "source_lang": "",
+      "target": "理论接受",
+      "basis": "科学哲学通行（范弗拉森“接受一个理论即信其经验适当”）；首见 constructive-empiricism:25",
+      "first": "constructive-empiricism",
+      "grade": "A_direct",
+      "pool_key": "theory acceptance"
+    },
+    {
+      "key": "inflationary metaphysics",
+      "source": "—",
+      "source_lang": "",
+      "target": "膨胀的形而上学",
+      "basis": "范弗拉森用语（“没有膨胀的形而上学”）；直译，取“膨胀的形而上学”；首见 constructive-empiricism:214",
+      "first": "constructive-empiricism",
+      "grade": "A_direct",
+      "pool_key": "inflationary metaphysics"
+    },
+    {
+      "key": "unaided veridical perception",
+      "source": "—",
+      "source_lang": "",
+      "target": "无辅助的真实知觉",
+      "basis": "多译法择一；WebSearch 核证 2026-12-29（veridical perception 中译通行“真实知觉”，北师大讲座报道作“真实知觉”；unaided 取“无辅助的”）；首见 constructive-empiricism:283",
+      "first": "constructive-empiricism",
+      "grade": "B_check",
+      "pool_key": "unaided veridical perception"
+    },
+    {
+      "key": "non-content-determining causes",
+      "source": "—",
+      "source_lang": "",
+      "target": "非内容决定原因",
+      "basis": "内容因果理论通行（偶然介入、不赋予内容的致因）；首见 content-causal:46",
+      "first": "content-causal",
+      "grade": "A_direct",
+      "pool_key": "non-content-determining causes"
+    },
+    {
+      "key": "sufficiency conditions",
+      "source": "—",
+      "source_lang": "",
+      "target": "充分条件",
+      "basis": "逻辑学通行；本词条专指“提供意义的充分条件”，按术语登记；首见 content-causal:144",
+      "first": "content-causal",
+      "grade": "A_direct",
+      "pool_key": "sufficiency conditions"
+    },
+    {
+      "key": "limit concept",
+      "source": "—",
+      "source_lang": "",
+      "target": "极限概念",
+      "basis": "微积分基础通行（十九世纪以极限概念取代无穷小）；首见 continuity:11",
+      "first": "continuity",
+      "grade": "A_direct",
+      "pool_key": "limit concept"
+    },
+    {
+      "key": "creative subject",
+      "source": "—",
+      "source_lang": "",
+      "target": "创造主体",
+      "basis": "多译法择一；WebSearch 核证 2026-12-29（布劳威尔直觉主义语境，浙大讲座报道作“创造性主体”，学界亦作“创造主体”；取“创造主体”作术语名）；首见 continuity:445",
+      "first": "continuity",
+      "grade": "B_check",
+      "pool_key": "creative subject"
+    },
+    {
+      "key": "real number",
+      "source": "—",
+      "source_lang": "",
+      "target": "实数",
+      "basis": "数学通行（实数系，与有理数、整数对举）；首见 continuity:39",
+      "first": "continuity",
+      "grade": "A_direct",
+      "pool_key": "real number"
+    },
+    {
+      "key": "noble cause corruption",
+      "source": "—",
+      "source_lang": "",
+      "target": "正当目的腐败",
+      "basis": "多译法择一；WebSearch 核证 2026-12-29（徐婧硕士论文（西南政法大学，2015）作“正当目的引发的腐败”“崇高目标的腐败”，CUP 文章作“崇高志向的腐败”；取“正当目的腐败”为术语主形并注异形）；首见 corruption:206",
+      "first": "corruption",
+      "grade": "B_check",
+      "pool_key": "noble cause corruption"
+    },
+    {
+      "key": "personal corruption",
+      "source": "—",
+      "source_lang": "",
+      "target": "个人腐败",
+      "basis": "米勒用语（与制度性腐败对举的个人德性腐化）；首见 corruption:45",
+      "first": "corruption",
+      "grade": "A_direct",
+      "pool_key": "personal corruption"
+    },
+    {
+      "key": "corrupt action",
+      "source": "—",
+      "source_lang": "",
+      "target": "腐败行为",
+      "basis": "米勒用语（腐化道德品质的习惯性行为）；首见 corruption:31、41",
+      "first": "corruption",
+      "grade": "A_direct",
+      "pool_key": "corrupt action"
+    },
+    {
+      "key": "institutional role",
+      "source": "—",
+      "source_lang": "",
+      "target": "制度角色",
+      "basis": "米勒用语（qua institutional actors 之角色）；首见 corruption:41",
+      "first": "corruption",
+      "grade": "A_direct",
+      "pool_key": "institutional role"
+    },
+    {
+      "key": "frankfurt school theorists",
+      "source": "—",
+      "source_lang": "",
+      "target": "法兰克福学派理论家",
+      "basis": "学界通行（与已登记 critical theorists＝批判理论家 并行，指该学派成员）；首见 critical-theory:31",
+      "first": "critical-theory",
+      "grade": "A_direct",
+      "pool_key": "frankfurt school theorists"
+    },
+    {
+      "key": "natural advantages",
+      "source": "—",
+      "source_lang": "",
+      "target": "自然优势",
+      "basis": "学界通行构词直译（希腊化伦理 τὰ κατὰ φύσιν 健康与体力一类）；多译并存（自然之利／自然优点），暂取本形，未标审定；首见 carneades:65",
+      "first": "carneades",
+      "grade": "B_check",
+      "pool_key": "natural advantages"
+    },
+    {
+      "key": "genetic conception",
+      "source": "—",
+      "source_lang": "",
+      "target": "发生学概念",
+      "basis": "汉语学界以“发生学”对译 genetic（苏畅《从先验逻辑到符号形式》吉首大学学报 2020，2026-12-29 检索）；原文 genetic conception of knowledge 见 cassirer:29",
+      "first": "cassirer",
+      "grade": "B_check",
+      "pool_key": "genetic conception"
+    },
+    {
+      "key": "modern philosophical idealism",
+      "source": "—",
+      "source_lang": "",
+      "target": "近代哲学唯心论",
+      "basis": "卡西尔自用语，按库内 idealism＝唯心论体例取字面直译；原文见 cassirer:19 引号内专名",
+      "first": "cassirer",
+      "grade": "A_direct",
+      "pool_key": "modern philosophical idealism"
+    },
+    {
+      "key": "symbolic meaning",
+      "source": "—",
+      "source_lang": "",
+      "target": "符号意义",
+      "basis": "符号形式哲学基本用语直译，与库内 symbolic form＝符号形式 分列；原文见 cassirer:41",
+      "first": "cassirer",
+      "grade": "A_direct",
+      "pool_key": "symbolic meaning"
+    },
+    {
+      "key": "philosophical empiricism",
+      "source": "—",
+      "source_lang": "",
+      "target": "哲学经验主义",
+      "basis": "学界通行直译，与 abstractionism 对举；原文见 cassirer:29",
+      "first": "cassirer",
+      "grade": "A_direct",
+      "pool_key": "philosophical empiricism"
+    },
+    {
+      "key": "category systems",
+      "source": "—",
+      "source_lang": "",
+      "target": "范畴系统",
+      "basis": "学界通行直译（与 category differences 对举的范畴分类纲领）；首见 categories:7",
+      "first": "categories",
+      "grade": "A_direct",
+      "pool_key": "category systems"
+    },
+    {
+      "key": "category distinctions",
+      "source": "—",
+      "source_lang": "",
+      "target": "范畴区分",
+      "basis": "学界通行直译（自然语言范畴区分为题）；原文见 categories:225",
+      "first": "categories",
+      "grade": "A_direct",
+      "pool_key": "category distinctions"
+    },
+    {
+      "key": "identity conditions",
+      "source": "—",
+      "source_lang": "",
+      "target": "同一性条件",
+      "basis": "Lowe 范畴个体化标准的通行译法；原文见 categories:183",
+      "first": "categories",
+      "grade": "A_direct",
+      "pool_key": "identity conditions"
+    },
+    {
+      "key": "fundamental categories",
+      "source": "—",
+      "source_lang": "",
+      "target": "基本范畴",
+      "basis": "Lowe 用以指存有与同一性不能由他范畴穷尽说明者；原文见 categories:183",
+      "first": "categories",
+      "grade": "A_direct",
+      "pool_key": "fundamental categories"
+    },
+    {
+      "key": "error variables",
+      "source": "—",
+      "source_lang": "",
+      "target": "误差变量",
+      "basis": "因果模型文献通行直译（结构方程未观测扰动项）；原文见 causal-models:328",
+      "first": "causal-models",
+      "grade": "A_direct",
+      "pool_key": "error variables"
+    },
+    {
+      "key": "directed path",
+      "source": "—",
+      "source_lang": "",
+      "target": "有向路径",
+      "basis": "图论与因果推断通行直译；原文见 causal-models:85 定义句",
+      "first": "causal-models",
+      "grade": "A_direct",
+      "pool_key": "directed path"
+    },
+    {
+      "key": "probabilistic theories",
+      "source": "—",
+      "source_lang": "",
+      "target": "概率理论",
+      "basis": "篇内固定搭配 probabilistic theories of causation 的中心词，按字面直译；原文见 causation-probabilistic:25",
+      "first": "causation-probabilistic",
+      "grade": "A_direct",
+      "pool_key": "probabilistic theories"
+    },
+    {
+      "key": "double-headed arrows",
+      "source": "—",
+      "source_lang": "",
+      "target": "双头箭头",
+      "basis": "因果图文献通行直译（ADMG 记号，表示潜在共同原因）；原文见 causation-probabilistic:280",
+      "first": "causation-probabilistic",
+      "grade": "A_direct",
+      "pool_key": "double-headed arrows"
+    },
+    {
+      "key": "cell biology",
+      "source": "—",
+      "source_lang": "",
+      "target": "细胞生物学",
+      "basis": "学科通行译名，与库内 molecular biology＝分子生物学、systems biology＝系统生物学 同族；首见 cell-biology:1",
+      "first": "cell-biology",
+      "grade": "A_direct",
+      "pool_key": "cell biology"
+    },
+    {
+      "key": "electron microscopy",
+      "source": "—",
+      "source_lang": "",
+      "target": "电子显微术",
+      "basis": "科学史与生物学通行译名；原文见 cell-biology:19",
+      "first": "cell-biology",
+      "grade": "A_direct",
+      "pool_key": "electron microscopy"
+    },
+    {
+      "key": "cell components",
+      "source": "—",
+      "source_lang": "",
+      "target": "细胞组分",
+      "basis": "细胞生物学通行直译（分馏所得细胞器与结构单元）；原文见 cell-biology:83",
+      "first": "cell-biology",
+      "grade": "A_direct",
+      "pool_key": "cell components"
+    },
+    {
+      "key": "duan",
+      "source": "—",
+      "source_lang": "",
+      "target": "端",
+      "basis": "原文以 *duan* 与汉字“端”配对（chinese-mind:155），按单字键加义界体例；首见 chinese-mind",
+      "first": "chinese-mind",
+      "grade": "A_direct",
+      "pool_key": "duan"
+    },
+    {
+      "key": "tian dao",
+      "source": "—",
+      "source_lang": "",
+      "target": "天道",
+      "basis": "原文 *tian dao* 与“天道”结构对应，中国哲学通行译名；原文见 chinese-mind:121",
+      "first": "chinese-mind",
+      "grade": "A_direct",
+      "pool_key": "tian dao"
+    },
+    {
+      "key": "correct naming",
+      "source": "—",
+      "source_lang": "",
+      "target": "正名",
+      "basis": "原文以 Correct Naming 对译 *Zheng Ming* 正名；原文见 chinese-mind:283",
+      "first": "chinese-mind",
+      "grade": "A_direct",
+      "pool_key": "correct naming"
+    },
+    {
+      "key": "deliberate effort",
+      "source": "—",
+      "source_lang": "",
+      "target": "人为",
+      "basis": "原文以 deliberate effort 对译偽 *wei*，荀学通行作“人为”；原文见 chinese-mind:283",
+      "first": "chinese-mind",
+      "grade": "A_direct",
+      "pool_key": "deliberate effort"
+    },
+    {
+      "key": "epistemic principles",
+      "source": "—",
+      "source_lang": "",
+      "target": "认知原则",
+      "basis": "齐硕姆知识论核心用语，学界通行直译；原文见 chisholm:41 专节",
+      "first": "chisholm",
+      "grade": "A_direct",
+      "pool_key": "epistemic principles"
+    },
+    {
+      "key": "sufficient causal condition",
+      "source": "—",
+      "source_lang": "",
+      "target": "充分因果条件",
+      "basis": "原文 sufficient antecedent causal condition 的固定搭配，按逻辑学通例直译；原文见 chisholm:153",
+      "first": "chisholm",
+      "grade": "A_direct",
+      "pool_key": "sufficient causal condition"
+    },
+    {
+      "key": "democratic character",
+      "source": "—",
+      "source_lang": "",
+      "target": "民主品格",
+      "basis": "Galston 与 Gutmann 论辩中的固定用语，按品性义直译；原文见 civic-education:160",
+      "first": "civic-education",
+      "grade": "A_direct",
+      "pool_key": "democratic character"
+    },
+    {
+      "key": "representative government",
+      "source": "—",
+      "source_lang": "",
+      "target": "代议制政府",
+      "basis": "政治思想史通行译名（Mill 书名同形）；原文见 civic-education:86",
+      "first": "civic-education",
+      "grade": "A_direct",
+      "pool_key": "representative government"
+    },
+    {
+      "key": "conscious social reproduction",
+      "source": "—",
+      "source_lang": "",
+      "target": "自觉的社会再生产",
+      "basis": "Gutmann 核心术语的自洽直译，与库内 social reproduction＝社会再生产 分列；原文见 civic-education:136",
+      "first": "civic-education",
+      "grade": "A_direct",
+      "pool_key": "conscious social reproduction"
+    },
+    {
+      "key": "aliquid",
+      "source": "—",
+      "source_lang": "",
+      "target": "某物",
+      "basis": "经院拉丁术语，原文自释为“思之不见矛盾者”，按字面通行译法；原文见 clauberg:92",
+      "first": "clauberg",
+      "grade": "A_direct",
+      "pool_key": "aliquid"
+    },
+    {
+      "key": "secondary matter",
+      "source": "—",
+      "source_lang": "",
+      "target": "次生质料",
+      "basis": "原文与 materia prima 对举，按质料义直译，与库内 matter＝质料 体例一致；原文见 clauberg:124",
+      "first": "clauberg",
+      "grade": "A_direct",
+      "pool_key": "secondary matter"
+    },
+    {
+      "key": "nearby world",
+      "source": "—",
+      "source_lang": "",
+      "target": "邻近世界",
+      "basis": "安全性条件通行译法（nearby worlds 与 nearest world 对举）；原文见 closure-epistemic:153",
+      "first": "closure-epistemic",
+      "grade": "A_direct",
+      "pool_key": "nearby world"
+    },
+    {
+      "key": "nearest world",
+      "source": "—",
+      "source_lang": "",
+      "target": "最近世界",
+      "basis": "敏感性条件通行译法；原文见 closure-epistemic:65",
+      "first": "closure-epistemic",
+      "grade": "A_direct",
+      "pool_key": "nearest world"
+    },
+    {
+      "key": "transmissivism",
+      "source": "—",
+      "source_lang": "",
+      "target": "传递主义",
+      "basis": "依 Wright 2022“Closure and Transmission Again”闭合与传递之二分，汉语综述（章晟《哲学动态》2015）作“传递”；2026-12-29 检索；原文见 closure-epistemic:209",
+      "first": "closure-epistemic",
+      "grade": "B_check",
+      "pool_key": "transmissivism"
+    },
+    {
+      "key": "closure failure",
+      "source": "—",
+      "source_lang": "",
+      "target": "闭合失效",
+      "basis": "闭合争论通行术语，按 failure 字面直译；原文见 closure-epistemic:13",
+      "first": "closure-epistemic",
+      "grade": "A_direct",
+      "pool_key": "closure failure"
+    },
+    {
+      "key": "ethical laws",
+      "source": "—",
+      "source_lang": "",
+      "target": "伦理法则",
+      "basis": "原文 universal ethical laws 的中心词，按法则义直译；原文见 cohen:9",
+      "first": "cohen",
+      "grade": "A_direct",
+      "pool_key": "ethical laws"
+    },
+    {
+      "key": "infinitesimal method",
+      "source": "—",
+      "source_lang": "",
+      "target": "无穷小方法",
+      "basis": "科恩 1883 书名 Prinzip der Infinitesimalmethode 的通行译法；原文见 cohen:57",
+      "first": "cohen",
+      "grade": "A_direct",
+      "pool_key": "infinitesimal method"
+    },
+    {
+      "key": "mathematical natural science",
+      "source": "—",
+      "source_lang": "",
+      "target": "数学自然科学",
+      "basis": "科恩与卡西尔共用固定短语，按字面直译；原文见 cohen:45",
+      "first": "cohen",
+      "grade": "A_direct",
+      "pool_key": "mathematical natural science"
+    },
+    {
+      "key": "pure will",
+      "source": "—",
+      "source_lang": "",
+      "target": "纯粹意志",
+      "basis": "科恩《纯粹意志伦理学》书名成分，与库内 pure reason＝纯粹理性 同族；原文见 cohen:15",
+      "first": "cohen",
+      "grade": "A_direct",
+      "pool_key": "pure will"
+    },
+    {
+      "key": "mutual commitment",
+      "source": "—",
+      "source_lang": "",
+      "target": "相互承诺",
+      "basis": "语用学规范观核心用语，按字面直译；原文见 common-ground-pragmatics:378",
+      "first": "common-ground-pragmatics",
+      "grade": "A_direct",
+      "pool_key": "mutual commitment"
+    },
+    {
+      "key": "container view",
+      "source": "—",
+      "source_lang": "",
+      "target": "容器观",
+      "basis": "Geurts 综述三观之一，按字面直译，与库内 common ground＝共同基础 配套；原文见 common-ground-pragmatics:19",
+      "first": "common-ground-pragmatics",
+      "grade": "A_direct",
+      "pool_key": "container view"
+    },
+    {
+      "key": "unbounded common ground",
+      "source": "—",
+      "source_lang": "",
+      "target": "无界共同基础",
+      "basis": "小节标题固定用语，与 bounded 对举，按字面直译；原文见 common-ground-pragmatics:154",
+      "first": "common-ground-pragmatics",
+      "grade": "A_direct",
+      "pool_key": "unbounded common ground"
+    },
+    {
+      "key": "mentalist view",
+      "source": "—",
+      "source_lang": "",
+      "target": "心智主义观",
+      "basis": "同上三观之一，mentalist 按心智主义直译；原文见 common-ground-pragmatics:19",
+      "first": "common-ground-pragmatics",
+      "grade": "A_direct",
+      "pool_key": "mentalist view"
+    },
+    {
+      "key": "biologically plausible",
+      "source": "—",
+      "source_lang": "",
+      "target": "生物学上合理的",
+      "basis": "联结主义比较中的通行评语，按合理义直译；原文见 computational-mind:156",
+      "first": "computational-mind",
+      "grade": "A_direct",
+      "pool_key": "biologically plausible"
+    },
+    {
+      "key": "internal neurophysiology",
+      "source": "—",
+      "source_lang": "",
+      "target": "内部神经生理学",
+      "basis": "Burge 窄内容论证的关键短语，按内部义直译；原文见 computational-mind:257",
+      "first": "computational-mind",
+      "grade": "A_direct",
+      "pool_key": "internal neurophysiology"
+    },
+    {
+      "key": "suppositional theory",
+      "source": "—",
+      "source_lang": "",
+      "target": "假设论",
+      "basis": "Edgington 对条件句的假设式说明，汉语文献多作“假设论／假设理论”；多译择一，2026-12-29 检索未得权威对口中译，暂取短式；原文见 conditionals:17",
+      "first": "conditionals",
+      "grade": "B_check",
+      "pool_key": "suppositional theory"
+    },
+    {
+      "key": "conditional judgements",
+      "source": "—",
+      "source_lang": "",
+      "target": "条件判断",
+      "basis": "Edgington 篇内核心短语，按判断义直译；原文见 conditionals:7",
+      "first": "conditionals",
+      "grade": "A_direct",
+      "pool_key": "conditional judgements"
+    },
+    {
+      "key": "bare conditional",
+      "source": "—",
+      "source_lang": "",
+      "target": "裸条件句",
+      "basis": "Kratzer 术语通行直译；原文见 conditionals:332",
+      "first": "conditionals",
+      "grade": "A_direct",
+      "pool_key": "bare conditional"
+    },
+    {
+      "key": "conditional proof",
+      "source": "—",
+      "source_lang": "",
+      "target": "条件证明",
+      "basis": "自然演绎规则通行译名（CP）；原文见 conditionals:53",
+      "first": "conditionals",
+      "grade": "A_direct",
+      "pool_key": "conditional proof"
+    },
+    {
+      "key": "phenomenological question",
+      "source": "—",
+      "source_lang": "",
+      "target": "现象学问题",
+      "basis": "Birch 等动物意识研究三分问题之一，按字面直译；原文见 consciousness-animal:123",
+      "first": "consciousness-animal",
+      "grade": "A_direct",
+      "pool_key": "phenomenological question"
+    },
+    {
+      "key": "nonhuman animals",
+      "source": "—",
+      "source_lang": "",
+      "target": "非人动物",
+      "basis": "动物伦理与意识研究通行译法；原文见 consciousness-animal:67",
+      "first": "consciousness-animal",
+      "grade": "A_direct",
+      "pool_key": "nonhuman animals"
+    },
+    {
+      "key": "cephalopod mollusks",
+      "source": "—",
+      "source_lang": "",
+      "target": "头足类软体动物",
+      "basis": "动物学通行汉名；原文见 consciousness-animal:192",
+      "first": "consciousness-animal",
+      "grade": "A_direct",
+      "pool_key": "cephalopod mollusks"
+    },
+    {
+      "key": "consciousness science",
+      "source": "—",
+      "source_lang": "",
+      "target": "意识科学",
+      "basis": "原文并称新兴领域，按字面直译，与库内 consciousness＝意识 配套；原文见 consciousness-animal:7",
+      "first": "consciousness-animal",
+      "grade": "A_direct",
+      "pool_key": "consciousness science"
+    },
+    {
+      "key": "wil properties",
+      "source": "—",
+      "source_lang": "",
+      "target": "WIL 性质",
+      "basis": "Lycan 篇内缩写专名（ways it looks），按缩写加性质义处理，与库内 sensory qualities＝感性性质 分列；原文见 consciousness-representational:319",
+      "first": "consciousness-representational",
+      "grade": "A_direct",
+      "pool_key": "wil properties"
+    },
+    {
+      "key": "topical framework",
+      "source": "—",
+      "source_lang": "",
+      "target": "论题框架",
+      "basis": "中世纪论题学（De Locis）的通行描述语；原文见 consequence-medieval:115",
+      "first": "consequence-medieval",
+      "grade": "A_direct",
+      "pool_key": "topical framework"
+    },
+    {
+      "key": "enthymematic consequences",
+      "source": "—",
+      "source_lang": "",
+      "target": "省略式后承",
+      "basis": "库内 enthymematic＝省略前提的，按后承义合成，与 valid consequence＝有效后承 同族；原文见 consequence-medieval:186",
+      "first": "consequence-medieval",
+      "grade": "A_direct",
+      "pool_key": "enthymematic consequences"
+    },
+    {
+      "key": "expected good",
+      "source": "—",
+      "source_lang": "",
+      "target": "预期善",
+      "basis": "原文 rationally expected good 的中心词，按预期义直译；原文见 consequentialism-rule:161",
+      "first": "consequentialism-rule",
+      "grade": "A_direct",
+      "pool_key": "expected good"
+    },
+    {
+      "key": "full rule-consequentialism",
+      "source": "—",
+      "source_lang": "",
+      "target": "完全规则后果论",
+      "basis": "Hooker 篇首定义的固定术语，按完全义直译；原文见 consequentialism-rule:7",
+      "first": "consequentialism-rule",
+      "grade": "A_direct",
+      "pool_key": "full rule-consequentialism"
+    },
+    {
+      "key": "act-consequentialist criterion",
+      "source": "—",
+      "source_lang": "",
+      "target": "行为后果论标准",
+      "basis": "原文方框内判准名，与库内 act-consequentialism＝行为后果论 配套；原文见 consequentialism-rule:105",
+      "first": "consequentialism-rule",
+      "grade": "A_direct",
+      "pool_key": "act-consequentialist criterion"
+    },
+    {
+      "key": "political morality",
+      "source": "—",
+      "source_lang": "",
+      "target": "政治道德",
+      "basis": "Rawls 式用语，按字面直译，与库内 political philosophy＝政治哲学 分列；原文见 constructivism-political:7",
+      "first": "constructivism-political",
+      "grade": "A_direct",
+      "pool_key": "political morality"
+    },
+    {
+      "key": "harmless injustice",
+      "source": "—",
+      "source_lang": "",
+      "target": "无害的不义",
+      "basis": "篇内反对意见专名，按字面直译；原文见 constructivism-political:379 小节标题",
+      "first": "constructivism-political",
+      "grade": "A_direct",
+      "pool_key": "harmless injustice"
+    },
+    {
+      "key": "moral constructivism",
+      "source": "—",
+      "source_lang": "",
+      "target": "道德建构主义",
+      "basis": "与篇题 political constructivism 对举的通行译法；原文见 constructivism-political:112",
+      "first": "constructivism-political",
+      "grade": "A_direct",
+      "pool_key": "moral constructivism"
+    },
+    {
+      "key": "social unity",
+      "source": "—",
+      "source_lang": "",
+      "target": "社会统一",
+      "basis": "Rawls 良好社会论用语，按统一义直译；原文见 constructivism-political:96",
+      "first": "constructivism-political",
+      "grade": "A_direct",
+      "pool_key": "social unity"
+    },
+    {
+      "key": "properly ignored",
+      "source": "—",
+      "source_lang": "",
+      "target": "正当忽略",
+      "basis": "Lewis 注意力规则用语 properly ignored，汉语研究多作“正当地忽略／被恰当忽略”；多译择一，2026-12-29 检索，暂取本形；原文见 contextualism-epistemology:104",
+      "first": "contextualism-epistemology",
+      "grade": "B_check",
+      "pool_key": "properly ignored"
+    },
+    {
+      "key": "knowledge claims",
+      "source": "—",
+      "source_lang": "",
+      "target": "知识主张",
+      "basis": "认识论文献通行译法，与库内 knowledge attributions＝知识归赋 分列；原文见 contextualism-epistemology:17",
+      "first": "contextualism-epistemology",
+      "grade": "A_direct",
+      "pool_key": "knowledge claims"
+    },
+    {
+      "key": "contract law",
+      "source": "—",
+      "source_lang": "",
+      "target": "合同法",
+      "basis": "法域通行译名，与篇题 Philosophy of Contract Law 对应；首见 contract-law:1",
+      "first": "contract-law",
+      "grade": "A_direct",
+      "pool_key": "contract law"
+    },
+    {
+      "key": "contractual obligations",
+      "source": "—",
+      "source_lang": "",
+      "target": "合同义务",
+      "basis": "法哲学通行译法，与库内 obligation＝义务 配套；原文见 contract-law:17",
+      "first": "contract-law",
+      "grade": "A_direct",
+      "pool_key": "contractual obligations"
+    },
+    {
+      "key": "promissory morality",
+      "source": "—",
+      "source_lang": "",
+      "target": "承诺道德",
+      "basis": "Fried《合同即承诺》论旨的固定用语，按承诺加道德义直译；原文见 contract-law:37",
+      "first": "contract-law",
+      "grade": "A_direct",
+      "pool_key": "promissory morality"
+    },
+    {
+      "key": "standard forms",
+      "source": "—",
+      "source_lang": "",
+      "target": "格式条款",
+      "basis": "合同法汉语定名（standard form contracts 之省），学界与立法通行；原文见 contract-law:201",
+      "first": "contract-law",
+      "grade": "A_direct",
+      "pool_key": "standard forms"
+    },
+    {
+      "key": "lewisian convention",
+      "source": "—",
+      "source_lang": "",
+      "target": "刘易斯式约定",
+      "basis": "Lewis 约定论的派生成语，按刘易斯式加约定直译；原文见 convention:143",
+      "first": "convention",
+      "grade": "A_direct",
+      "pool_key": "lewisian convention"
+    },
+    {
+      "key": "expected payoff",
+      "source": "—",
+      "source_lang": "",
+      "target": "期望收益",
+      "basis": "博弈论通行译法，与库内 payoff structure＝收益结构 配套；原文见 convention:195",
+      "first": "convention",
+      "grade": "A_direct",
+      "pool_key": "expected payoff"
+    },
+    {
+      "key": "equilibrium selection",
+      "source": "—",
+      "source_lang": "",
+      "target": "均衡选择",
+      "basis": "小节标题固定用语，博弈论通行译法；原文见 convention:233",
+      "first": "convention",
+      "grade": "A_direct",
+      "pool_key": "equilibrium selection"
+    },
+    {
+      "key": "counterfactual principles",
+      "source": "—",
+      "source_lang": "",
+      "target": "反事实原则",
+      "basis": "副题与节标题固定用语（Debates over Counterfactual Principles），按字面直译；原文见 counterfactuals:77",
+      "first": "counterfactuals",
+      "grade": "A_direct",
+      "pool_key": "counterfactual principles"
+    },
+    {
+      "key": "infinite agglomeration",
+      "source": "—",
+      "source_lang": "",
+      "target": "无限聚合",
+      "basis": "原篇加粗原则名（Infinite Agglomeration），按无限加聚合直译；原文见 counterfactuals.debates:222",
+      "first": "counterfactuals",
+      "grade": "A_direct",
+      "pool_key": "infinite agglomeration"
+    },
+    {
+      "key": "background facts",
+      "source": "—",
+      "source_lang": "",
+      "target": "背景事实",
+      "basis": "Goodman 问题核心短语，按背景加事实直译；原文见 counterfactuals:148",
+      "first": "counterfactuals",
+      "grade": "A_direct",
+      "pool_key": "background facts"
+    },
+    {
+      "key": "cultural claims",
+      "source": "—",
+      "source_lang": "",
+      "target": "文化主张",
+      "basis": "篇首核心短语，按主张义直译，与库内 cultural rights＝文化权利 分列；原文见 culture:7",
+      "first": "culture",
+      "grade": "A_direct",
+      "pool_key": "cultural claims"
+    },
+    {
+      "key": "societal culture",
+      "source": "—",
+      "source_lang": "",
+      "target": "社会性文化",
+      "basis": "金里卡 societal culture 汉语研究多作“社会性文化”（台大林火旺论文；张正瑞 2013 作“社会文化”），多译择一，2026-12-29 检索；原文见 culture:21",
+      "first": "culture",
+      "grade": "B_check",
+      "pool_key": "societal culture"
+    },
+    {
+      "key": "indigenous communities",
+      "source": "—",
+      "source_lang": "",
+      "target": "原住民社群",
+      "basis": "国际法与政治哲学通行译法，与库内 indigenous peoples＝土著人民 分列；原文见 culture:107",
+      "first": "culture",
+      "grade": "A_direct",
+      "pool_key": "indigenous communities"
+    },
+    {
+      "key": "cultural preservation rights",
+      "source": "—",
+      "source_lang": "",
+      "target": "文化保存权",
+      "basis": "小节标题权利名，按保存加权利直译；原文见 culture:133",
+      "first": "culture",
+      "grade": "A_direct",
+      "pool_key": "cultural preservation rights"
+    },
+    {
+      "key": "market exchange",
+      "source": "—",
+      "source_lang": "",
+      "target": "市场交换",
+      "basis": "政治经济学通行直译（马克思语境 market exchange 与 commodity form 并举）；首见 capitalism:25；与库内 wage labor、labor power 分列",
+      "first": "capitalism",
+      "grade": "A_direct",
+      "pool_key": "market exchange"
+    },
+    {
+      "key": "capital accumulation",
+      "source": "—",
+      "source_lang": "",
+      "target": "资本积累",
+      "basis": "政治经济学通行直译（马克思《资本论》accumulation of capital）；首见 capitalism:23（relentless accumulation of capital）；与库内 surplus value 关联",
+      "first": "capitalism",
+      "grade": "A_direct",
+      "pool_key": "capital accumulation"
+    },
+    {
+      "key": "economic freedom",
+      "source": "—",
+      "source_lang": "",
+      "target": "经济自由",
+      "basis": "政治哲学通行直译（弗里德曼 negative liberty 论证）；首见 capitalism:99；与库内 Freedom、private property 分列",
+      "first": "capitalism",
+      "grade": "A_direct",
+      "pool_key": "economic freedom"
+    },
+    {
+      "key": "kairetic account",
+      "source": "—",
+      "source_lang": "",
+      "target": "凯瑞梯克说明",
+      "basis": "Strevens《Depth》专属理论名；汉语学界尚无定译（初维峰 2019《解释的深度》将 kairetic account 述为“解释的关键环节表述”，属描述性改写非固定名）。查证 2026-12-29（Exa 检索中国科学院大学期刊网 jdn.ucas.ac.cn 2019 年 11 期、strevens.org/depth/）；存疑后取音译并附说明",
+      "first": "causal-explanation-science",
+      "grade": "B_check",
+      "pool_key": "kairetic account"
+    },
+    {
+      "key": "causal entailment",
+      "source": "—",
+      "source_lang": "",
+      "target": "因果蕴涵",
+      "basis": "科学哲学通行直译（Strevens 两要素说，causally entails the explanandum）；首见 causal-explanation-science:35；与库内 entailment＝蕴涵 同族",
+      "first": "causal-explanation-science",
+      "grade": "A_direct",
+      "pool_key": "causal entailment"
+    },
+    {
+      "key": "equilibrium explanations",
+      "source": "—",
+      "source_lang": "",
+      "target": "均衡说明",
+      "basis": "Sober 1983 篇名与解释类型名；库内 explanation 通译“说明”，取“均衡说明”以与“均衡解释”俗译分流；查证 2026-12-29（Exa 检索到 Sober 1983 Equilibrium Explanation 篇目，汉语定译未见，据库内体例定形）",
+      "first": "causal-explanation-science",
+      "grade": "B_check",
+      "pool_key": "equilibrium explanations"
+    },
+    {
+      "key": "causal dependence",
+      "source": "—",
+      "source_lang": "",
+      "target": "因果依赖",
+      "basis": "counterfactual 理论核心概念；汉语多作“因果依赖”，须与库内 counterfactual dependence＝反事实依赖 分流；查证 2026-12-29（Exa 未见权威定译，据 Lewis 1973 通行译法与库内体例定形）",
+      "first": "causation-counterfactual",
+      "grade": "B_check",
+      "pool_key": "causal dependence"
+    },
+    {
+      "key": "causal chain",
+      "source": "—",
+      "source_lang": "",
+      "target": "因果链",
+      "basis": "Lewis 1973 定义项（finite sequence of actual events），学界通行直译；首见 causation-counterfactual:74；与库内 deviant causal chain 分列",
+      "first": "causation-counterfactual",
+      "grade": "A_direct",
+      "pool_key": "causal chain"
+    },
+    {
+      "key": "ceteris paribus laws",
+      "source": "—",
+      "source_lang": "",
+      "target": "其他条件不变定律",
+      "basis": "题名与核心术语；库内 ceteris paribus＝其余条件相同（亦作“其他条件不变”），复合名取“其他条件不变定律”；首见 ceteris-paribus:20",
+      "first": "ceteris-paribus",
+      "grade": "A_direct",
+      "pool_key": "ceteris paribus laws"
+    },
+    {
+      "key": "independent variables",
+      "source": "—",
+      "source_lang": "",
+      "target": "自变量",
+      "basis": "科学方法论通行直译（comparative cp-law 中 X、Y 为自变量）；首见 ceteris-paribus:176；与库内 intervention variable 分列",
+      "first": "ceteris-paribus",
+      "grade": "A_direct",
+      "pool_key": "independent variables"
+    },
+    {
+      "key": "better best system",
+      "source": "—",
+      "source_lang": "",
+      "target": "更优最佳系统",
+      "basis": "Humean 最佳系统理论的比较级变体（Better Best Systems，Cohen & Callender）；汉语无定译，据库内最佳系统族体例暂定并存疑；查证 2026-12-29（Exa 检索见 Backmann & Reutlinger 2014 篇名 Better Best Systems. Too Good To Be True，汉语译名未见）",
+      "first": "ceteris-paribus",
+      "grade": "B_check",
+      "pool_key": "better best system"
+    },
+    {
+      "key": "chimeric research",
+      "source": "—",
+      "source_lang": "",
+      "target": "嵌合体研究",
+      "basis": "生命伦理学通行译法（chimera＝嵌合体，库内已有 chimera（生物医学语境）＝嵌合体）；首见 chimeras:23；定名取 to 不定式名物化",
+      "first": "chimeras",
+      "grade": "A_direct",
+      "pool_key": "chimeric research"
+    },
+    {
+      "key": "borderline persons",
+      "source": "—",
+      "source_lang": "",
+      "target": "边缘人格者",
+      "basis": "DeGrazia 道德地位分层用语（borderline persons 指仅部分满足人格标准的个体）；汉语生命伦理学多作“边缘人格者／边界性人格者”，存疑择一；查证 2026-12-29（Exa 检索见台大孙效智《处于边缘情境中人类生命之形上与道德地位》、刘星 2023《有关道德地位的五种理论》，未见该键固定译名）",
+      "first": "chimeras",
+      "grade": "B_check",
+      "pool_key": "borderline persons"
+    },
+    {
+      "key": "unequal consideration",
+      "source": "—",
+      "source_lang": "",
+      "target": "不等考量",
+      "basis": "DeGrazia 的 Unequal Consideration Model（与 Unequal Interest Model 分列）；汉语无定译，按 unequal exchange＝不等交换 的 unequal 字例取“不等”；查证 2026-12-29（Exa 检索无汉语配对条目，据原文 99–105 行语境定形并存疑）",
+      "first": "chimeras",
+      "grade": "B_check",
+      "pool_key": "unequal consideration"
+    },
+    {
+      "key": "room operator",
+      "source": "—",
+      "source_lang": "",
+      "target": "房间操作者",
+      "basis": "Searle 中文屋论证中的角色名（the person in the room），心灵哲学通行译操作者；首见 chinese-room:101；与库内 virtual mind 分列",
+      "first": "chinese-room",
+      "grade": "A_direct",
+      "pool_key": "room operator"
+    },
+    {
+      "key": "civil rights laws",
+      "source": "—",
+      "source_lang": "",
+      "target": "民权法",
+      "basis": "美国宪法学通行译法（the federal Civil Rights Acts 之总称，laws 取法律集合义）；首见 civil-rights:7；与库内 civil rights＝公民权利 分列",
+      "first": "civil-rights",
+      "grade": "A_direct",
+      "pool_key": "civil rights laws"
+    },
+    {
+      "key": "conditional threats",
+      "source": "—",
+      "source_lang": "",
+      "target": "有条件的威胁",
+      "basis": "Nozick 强制分析的核心形式（conditional threat，与 conditional offer 对举）；法学与哲学通行译法；首见 coercion:114",
+      "first": "coercion",
+      "grade": "A_direct",
+      "pool_key": "conditional threats"
+    },
+    {
+      "key": "direct force",
+      "source": "—",
+      "source_lang": "",
+      "target": "直接暴力",
+      "basis": "强制两方法之一（direct force or constraint applied to the body），与“经由意志的威胁”对举；首见 coercion:116",
+      "first": "coercion",
+      "grade": "A_direct",
+      "pool_key": "direct force"
+    },
+    {
+      "key": "reasonable rejectability",
+      "source": "—",
+      "source_lang": "",
+      "target": "可合理拒斥性",
+      "basis": "Lister 与 Gaus 的国家强制审查标准（vetted for reasonable rejectability）；汉语无定译，rejectability 取“可…性”、字根 reject 承库内 reasonably reject＝合理拒绝；查证 2026-12-29（Exa 检索未见汉语配对条目，据原文 353–355 行语境定形并存疑）",
+      "first": "coercion",
+      "grade": "B_check",
+      "pool_key": "reasonable rejectability"
+    },
+    {
+      "key": "equal moral status",
+      "source": "—",
+      "source_lang": "",
+      "target": "平等道德地位",
+      "basis": "生命伦理学通行表述（equal moral status of all human beings）；首见 cognitive-disability:69；与库内 full moral status＝完全道德地位 分列",
+      "first": "cognitive-disability",
+      "grade": "A_direct",
+      "pool_key": "equal moral status"
+    },
+    {
+      "key": "individual attributes",
+      "source": "—",
+      "source_lang": "",
+      "target": "个体属性",
+      "basis": "道德地位根据之争的核心用语（attributes of the individual）；首见 cognitive-disability:57；与库内 relational 进路对举",
+      "first": "cognitive-disability",
+      "grade": "A_direct",
+      "pool_key": "individual attributes"
+    },
+    {
+      "key": "political domination",
+      "source": "—",
+      "source_lang": "",
+      "target": "政治支配",
+      "basis": "词条定义核心语（the project of European political domination）；库内已有 domination＝支配，本条为限定复合；首见 colonialism:17",
+      "first": "colonialism",
+      "grade": "A_direct",
+      "pool_key": "political domination"
+    },
+    {
+      "key": "native peoples",
+      "source": "—",
+      "source_lang": "",
+      "target": "原住民族",
+      "basis": "与库内 indigenous peoples＝土著人民 并存；本条取 native peoples 之通行译“原住民族”；首见 colonialism:21",
+      "first": "colonialism",
+      "grade": "A_direct",
+      "pool_key": "native peoples"
+    },
+    {
+      "key": "relational obligation",
+      "source": "—",
+      "source_lang": "",
+      "target": "关系性义务",
+      "basis": "作者用语（a relational obligation they all have to care for certain interests）；库内已有 obligation＝义务、relational＝关系性；首见 common-good:7",
+      "first": "common-good",
+      "grade": "A_direct",
+      "pool_key": "relational obligation"
+    },
+    {
+      "key": "occasion meaning",
+      "source": "—",
+      "source_lang": "",
+      "target": "场合意义",
+      "basis": "形式语义学通行译法（occasion meaning 与 standing meaning 对举，指语境中的一次具体意义）；首见 compositionality:145",
+      "first": "compositionality",
+      "grade": "A_direct",
+      "pool_key": "occasion meaning"
+    },
+    {
+      "key": "immediate constituents",
+      "source": "—",
+      "source_lang": "",
+      "target": "直接成分",
+      "basis": "结构主义语言学与句法通行直译（immediate constituent analysis）；首见 compositionality:35；与库内 constituent ontology 分列",
+      "first": "compositionality",
+      "grade": "A_direct",
+      "pool_key": "immediate constituents"
+    },
+    {
+      "key": "global compositionality",
+      "source": "—",
+      "source_lang": "",
+      "target": "全局组合性",
+      "basis": "原文自设术语（与 local compositionality 对举）；库内已有 compositionality＝组合性、direct compositionality＝直接组合性，本条配对形取“全局”；首见 compositionality:53",
+      "first": "compositionality",
+      "grade": "A_direct",
+      "pool_key": "global compositionality"
+    },
+    {
+      "key": "rule-to-rule compositionality",
+      "source": "—",
+      "source_lang": "",
+      "target": "规则对规则组合性",
+      "basis": "原文引述的合题名（rule-to-rule compositionality，句法与语义规则一一对应）；汉语无定译，按组合性族体例直译并存疑；查证 2026-12-29（据原文 1.3.2 节与库内 compositionality 族体例定形，未见汉语配对条目）",
+      "first": "compositionality",
+      "grade": "B_check",
+      "pool_key": "rule-to-rule compositionality"
+    },
+    {
+      "key": "meaning representation",
+      "source": "—",
+      "source_lang": "",
+      "target": "意义表示",
+      "basis": "计算语言学通行直译（meaning representation，语义层的形式表示）；首见 computational-linguistics:158；与库内 knowledge representation＝知识表示 同族",
+      "first": "computational-linguistics",
+      "grade": "A_direct",
+      "pool_key": "meaning representation"
+    },
+    {
+      "key": "plan recognition",
+      "source": "—",
+      "source_lang": "",
+      "target": "规划识别",
+      "basis": "人工智能与计算语言学通行直译（plan recognition，由行为推断意图）；首见 computational-linguistics:703",
+      "first": "computational-linguistics",
+      "grade": "A_direct",
+      "pool_key": "plan recognition"
+    },
+    {
+      "key": "statistical semantics",
+      "source": "—",
+      "source_lang": "",
+      "target": "统计语义学",
+      "basis": "计算语言学通行直译（statistical semantics，语料统计驱动的语义方法）；首见 computational-linguistics:448；与库内 formal semantics 分列",
+      "first": "computational-linguistics",
+      "grade": "A_direct",
+      "pool_key": "statistical semantics"
+    },
+    {
+      "key": "dynamic programming",
+      "source": "—",
+      "source_lang": "",
+      "target": "动态规划",
+      "basis": "运筹与计算机科学标准术语（Richard Bellman 1950 年代提出），汉语通行译“动态规划”；查证 2026-12-29（术语在线/CCF 计算机术语通行形，与算法教材一致；本条属算法术语而非哲学专用）",
+      "first": "computational-linguistics",
+      "grade": "B_check",
+      "pool_key": "dynamic programming"
+    },
+    {
+      "key": "lexical concepts",
+      "source": "—",
+      "source_lang": "",
+      "target": "词汇概念",
+      "basis": "概念理论通行译法（lexical concepts 与 complex concepts 对举，指单一词汇化成分）；首见 concepts:61；库内 concept＝概念",
+      "first": "concepts",
+      "grade": "A_direct",
+      "pool_key": "lexical concepts"
+    },
+    {
+      "key": "prototype structure",
+      "source": "—",
+      "source_lang": "",
+      "target": "原型结构",
+      "basis": "原型理论核心用语（库内已有 prototype theory＝原型理论）；首见 concepts:79",
+      "first": "concepts",
+      "grade": "A_direct",
+      "pool_key": "prototype structure"
+    },
+    {
+      "key": "abilities view",
+      "source": "—",
+      "source_lang": "",
+      "target": "能力观",
+      "basis": "概念本体论立场名（the abilities view：概念即认知能力）；首见 concepts:29；与库内 ability hypothesis＝能力假说 分列",
+      "first": "concepts",
+      "grade": "A_direct",
+      "pool_key": "abilities view"
+    },
+    {
+      "key": "complex concepts",
+      "source": "—",
+      "source_lang": "",
+      "target": "复合概念",
+      "basis": "概念结构论通行译法（complex concepts 与 lexical concepts 对举）；首见 concepts:61；与库内 complex expressions＝复合表达式 平行",
+      "first": "concepts",
+      "grade": "A_direct",
+      "pool_key": "complex concepts"
+    },
+    {
+      "key": "relevance confirmation",
+      "source": "—",
+      "source_lang": "",
+      "target": "相关性确证",
+      "basis": "贝叶斯确证理论中的核心区分（relevance confirmation，与 firmness 对举）；汉语无定译，按 relevance＝相关性、库内 confirmation theory＝确证理论 定形；查证 2026-12-29（Exa 检索见原文 3.3 节 Probabilistic relevance confirmation，未见汉语配对条目）",
+      "first": "confirmation",
+      "grade": "B_check",
+      "pool_key": "relevance confirmation"
+    },
+    {
+      "key": "entailment condition",
+      "source": "—",
+      "source_lang": "",
+      "target": "蕴涵条件",
+      "basis": "Hempel 确证条件之一（Entailment condition, EC）；首见 confirmation:118；与库内 entailment＝蕴涵 同族",
+      "first": "confirmation",
+      "grade": "A_direct",
+      "pool_key": "entailment condition"
+    },
+    {
+      "key": "special consequence condition",
+      "source": "—",
+      "source_lang": "",
+      "target": "特殊后承条件",
+      "basis": "Hempel 确证条件之一（Special consequence condition, SCC）；首见 confirmation:122；与库内 entailment condition 同族",
+      "first": "confirmation",
+      "grade": "A_direct",
+      "pool_key": "special consequence condition"
+    },
+    {
+      "key": "observation report",
+      "source": "—",
+      "source_lang": "",
+      "target": "观察报告",
+      "basis": "确证理论用语（observation report 作为证据陈述）；汉语哲学文献有“观察报告”用法但未见审定；查证 2026-12-29（据原文行文与库内 observation 族体例定形并存疑）",
+      "first": "confirmation",
+      "grade": "B_check",
+      "pool_key": "observation report"
+    },
+    {
+      "key": "conscientia",
+      "source": "—",
+      "source_lang": "",
+      "target": "良知（conscientia）",
+      "basis": "拉丁原词；十七世纪兼指道德良知与意识（原文 11 行明言二义）；库内已有 conscience＝良心、freedom of conscience＝良心自由，唯 conscientia 未收；本条以“良知（conscientia）”立键并存原文形以记双义；首见 consciousness-17th:11",
+      "first": "consciousness-17th",
+      "grade": "A_direct",
+      "pool_key": "conscientia"
+    },
+    {
+      "key": "virtual reflection",
+      "source": "—",
+      "source_lang": "",
+      "target": "虚拟反思",
+      "basis": "Arnauld 用语（simple or virtual reflection，与第二阶反思对举）；汉语无定译，virtuality 取“虚拟”；查证 2026-12-29（据原文 73 行语境与库内 reflective act、virtuality 体例定形，未见汉语配对条目）",
+      "first": "consciousness-17th",
+      "grade": "B_check",
+      "pool_key": "virtual reflection"
+    },
+    {
+      "key": "perceptual distinctness",
+      "source": "—",
+      "source_lang": "",
+      "target": "知觉清晰性",
+      "basis": "莱布尼茨单子论用语（degrees of distinct perceptions）；库内已有 clear and distinct 族但无此键，distinctness 取“清晰性”以与 distinct perception 分流；查证 2026-12-29（据原文 352 行语境定形并存疑）",
+      "first": "consciousness-17th",
+      "grade": "B_check",
+      "pool_key": "perceptual distinctness"
+    },
+    {
+      "key": "reflective thought",
+      "source": "—",
+      "source_lang": "",
+      "target": "反思思维",
+      "basis": "十七世纪意识理论用语（reflective thought 与 direct thought 对举）；首见 consciousness-17th",
+      "first": "consciousness-17th",
+      "grade": "A_direct",
+      "pool_key": "reflective thought"
+    },
+    {
+      "key": "analytic tradition",
+      "source": "—",
+      "source_lang": "",
+      "target": "分析传统",
+      "basis": "心灵哲学通行表述（the analytic heritage／tradition，与现象学传统对举）；首见 consciousness-intentionality:9；库内已有 analytic philosophy＝分析哲学",
+      "first": "consciousness-intentionality",
+      "grade": "A_direct",
+      "pool_key": "analytic tradition"
+    },
+    {
+      "key": "phenomenological tradition",
+      "source": "—",
+      "source_lang": "",
+      "target": "现象学传统",
+      "basis": "心灵哲学通行表述（与分析传统对举）；首见 consciousness-intentionality:9；库内已有 phenomenology＝现象学",
+      "first": "consciousness-intentionality",
+      "grade": "A_direct",
+      "pool_key": "phenomenological tradition"
+    },
+    {
+      "key": "unified consciousness",
+      "source": "—",
+      "source_lang": "",
+      "target": "统一意识",
+      "basis": "意识统一性研究通行译法（unified consciousness，与 split-brain 情形对举）；首见 consciousness-unity:176；库内已有 unity thesis＝统一性论题",
+      "first": "consciousness-unity",
+      "grade": "A_direct",
+      "pool_key": "unified consciousness"
+    },
+    {
+      "key": "two-stream model",
+      "source": "—",
+      "source_lang": "",
+      "target": "双流模型",
+      "basis": "裂脑研究专名（two-stream model／two-streams model）；汉语文献多作“双流理论／双意识流模型”，存疑择一；查证 2026-12-29（据原文 176、184 行语境与库内 access unity 体例定形，未见汉语配对条目）",
+      "first": "consciousness-unity",
+      "grade": "B_check",
+      "pool_key": "two-stream model"
+    },
+    {
+      "key": "diachronic unity",
+      "source": "—",
+      "source_lang": "",
+      "target": "历时统一性",
+      "basis": "意识统一性理论通行译法（diachronic unity，与 synchronic unity 对举；库内已有 synchronic＝共时的、diachronic emergence＝历时突现）；首见 consciousness-unity",
+      "first": "consciousness-unity",
+      "grade": "A_direct",
+      "pool_key": "diachronic unity"
+    },
+    {
+      "key": "focal attention",
+      "source": "—",
+      "source_lang": "",
+      "target": "焦点注意",
+      "basis": "心理学与心灵哲学通行译法（focal attention 与 peripheral attention 对举）；首见 consciousness-unity；库内已有 attention＝注意",
+      "first": "consciousness-unity",
+      "grade": "A_direct",
+      "pool_key": "focal attention"
+    },
+    {
+      "key": "burkean conservatism",
+      "source": "—",
+      "source_lang": "",
+      "target": "伯克式保守主义",
+      "basis": "词条自设分型（1.2 Narrow sense or Burkean conservatism）；伯克（Burke）通行汉译加“式”，学界通行；首见 conservatism:35；库内已有 conservatism＝保守主义",
+      "first": "conservatism",
+      "grade": "A_direct",
+      "pool_key": "burkean conservatism"
+    },
+    {
+      "key": "glorious revolution",
+      "source": "—",
+      "source_lang": "",
+      "target": "光荣革命",
+      "basis": "英国史通行译名（1688–1689 年事件），保守主义思想史关键背景；首见 conservatism:43；按史称立键",
+      "first": "conservatism",
+      "grade": "A_direct",
+      "pool_key": "glorious revolution"
+    },
+    {
+      "key": "revealing activity",
+      "source": "—",
+      "source_lang": "",
+      "target": "揭示活动",
+      "basis": "Rowlands 延展心灵理论用语（revealing activity，心与世界的交互即内容的显现）；汉语无定译，暂取“揭示活动”；查证 2026-12-29（据原文 19、119 行语境与库内 state-oriented extended mind 体例定形，未见汉语配对条目）",
+      "first": "content-externalism",
+      "grade": "B_check",
+      "pool_key": "revealing activity"
+    },
+    {
+      "key": "etiological theory",
+      "source": "—",
+      "source_lang": "",
+      "target": "发生论理论",
+      "basis": "功能论通行名（etiological theory of functions，与 selected-effects 说同源）；汉语哲学文献多作“发生论／因果历史理论”，存疑择一；查证 2026-12-29（据原文 39–43 行语境与库内 teleosemantics 体例定形，未见汉语配对条目）",
+      "first": "content-teleological",
+      "grade": "B_check",
+      "pool_key": "etiological theory"
+    },
+    {
+      "key": "future people",
+      "source": "—",
+      "source_lang": "",
+      "target": "未来人民",
+      "basis": "非自利契约论用语（future people，指尚未存在之后代，与 future generations 分流）；库内已有 future generations＝未来世代，本条择“未来人民”以别之；查证 2026-12-29（据原文第 13 节 Can contractualism protect future people 与库内体例定形，未见汉语配对条目）",
+      "first": "contractualism",
+      "grade": "B_check",
+      "pool_key": "future people"
+    },
+    {
+      "key": "reasonable rejection",
+      "source": "—",
+      "source_lang": "",
+      "target": "合理拒斥",
+      "basis": "Scanlon 契约主义核心标准（reasonable rejection，与本节 reasonably rejected 同源）；库内已有 reasonably reject＝合理拒绝，本条取名词形“合理拒斥”以分流；查证 2026-12-29（据原文 7、12 节语境定形并存疑）",
+      "first": "contractualism",
+      "grade": "B_check",
+      "pool_key": "reasonable rejection"
+    },
+    {
+      "key": "impartial reasons",
+      "source": "—",
+      "source_lang": "",
+      "target": "不偏不倚的理由",
+      "basis": "契约主义用语（impartial reasons，与 individualist restriction 对举）；库内已有 impartiality＝公正性，reasons 取“理由”；查证 2026-12-29（据原文语境与库内体例定形，未见汉语配对条目）",
+      "first": "contractualism",
+      "grade": "B_check",
+      "pool_key": "impartial reasons"
+    },
+    {
+      "key": "anthropic principle",
+      "source": "—",
+      "source_lang": "",
+      "target": "人择原理",
+      "basis": "宇宙学与神学交叉通行名；库内已有 weak anthropic principle＝弱人择原理（审定只收“人择原理”）；本条为总名，取“人择原理”；查证 2026-12-29（据库内该键注记“审定只收人择原理”与术语在线配对线索，本片不写审定，仅记通行）",
+      "first": "cosmology-theology",
+      "grade": "B_check",
+      "pool_key": "anthropic principle"
+    },
+    {
+      "key": "physical cosmology",
+      "source": "—",
+      "source_lang": "",
+      "target": "物理宇宙学",
+      "basis": "学科名（physical cosmology），与 scientific cosmology 对举；汉语通行直译；查证 2026-12-29（天文与科学哲学通行用法，库内未收；原文第 8 节 Conclusions）",
+      "first": "cosmology-theology",
+      "grade": "B_check",
+      "pool_key": "physical cosmology"
+    },
+    {
+      "key": "special obligations",
+      "source": "—",
+      "source_lang": "",
+      "target": "特殊义务",
+      "basis": "世界主义论争核心概念（special obligations，与 general obligations 对举，指对亲近者的加权义务）；汉语伦理学多作“特殊义务”，存疑；查证 2026-12-29（据原文第 3 节 Objections 语境与库内 obligation、patriotism 体例定形，未见审定配对条目）",
+      "first": "cosmopolitanism",
+      "grade": "B_check",
+      "pool_key": "special obligations"
+    },
+    {
+      "key": "conservation thesis",
+      "source": "—",
+      "source_lang": "",
+      "target": "保全论题",
+      "basis": "词条自设论题名（The conservation thesis：受造物的持续存在依赖上帝的活动）；库内已有 continuous creation theory＝持续创造论，本条与 creation thesis 对举，取“保全论题”；查证 2026-12-29（据原文 19–24 行与库内体例定形，未见汉语配对条目）",
+      "first": "creation-conservation",
+      "grade": "B_check",
+      "pool_key": "conservation thesis"
+    },
+    {
+      "key": "agent-patient theory",
+      "source": "—",
+      "source_lang": "",
+      "target": "施动者—受动者理论",
+      "basis": "Craig 理论名（agent-patient theory：保全有受动者而创造无）；库内未有 agent／patient 复合键，按库内 agent／patient 通行译“施动者／受动者”定形；查证 2026-12-29（据原文 134–138 行语境定形并存疑）",
+      "first": "creation-conservation",
+      "grade": "B_check",
+      "pool_key": "agent-patient theory"
+    },
+    {
+      "key": "creative process",
+      "source": "—",
+      "source_lang": "",
+      "target": "创造性过程",
+      "basis": "创造力哲学通行三分（person／process／product）；首见 creativity:9；库内已有 creativity＝创造力",
+      "first": "creativity",
+      "grade": "A_direct",
+      "pool_key": "creative process"
+    },
+    {
+      "key": "creative product",
+      "source": "—",
+      "source_lang": "",
+      "target": "创造性产品",
+      "basis": "创造力哲学通行三分之一（creative product）；首见 creativity:9、33；与 creative process 同族",
+      "first": "creativity",
+      "grade": "A_direct",
+      "pool_key": "creative product"
+    },
+    {
+      "key": "value condition",
+      "source": "—",
+      "source_lang": "",
+      "target": "价值条件",
+      "basis": "创造力标准定义的条件名（the value condition，与 novelty 并列）；汉语无定译，暂取“价值条件”；查证 2026-12-29（据原文 33 行与库内 aesthetic value 体例定形，未见汉语配对条目）",
+      "first": "creativity",
+      "grade": "B_check",
+      "pool_key": "value condition"
+    },
+    {
+      "key": "cultural variants",
+      "source": "—",
+      "source_lang": "",
+      "target": "文化变体",
+      "basis": "文化演化研究用语（cultural variants，指可被模仿传播的文化单位）；汉语多作“文化变体”，存疑；查证 2026-12-29（据原文 91 行与库内 cultural evolution＝文化演化、dual inheritance＝双重继承 体例定形，未见汉语配对条目）",
+      "first": "culture-cogsci",
+      "grade": "B_check",
+      "pool_key": "cultural variants"
+    },
+    {
+      "key": "individual learning",
+      "source": "—",
+      "source_lang": "",
+      "target": "个体学习",
+      "basis": "文化演化理论双通道之一（individual learning，与 social learning 对举）；库内已有 social learning＝社会学习，本条配对形取“个体学习”；查证 2026-12-29（据原文与库内体例定形，未见汉语配对条目）",
+      "first": "culture-cogsci",
+      "grade": "B_check",
+      "pool_key": "individual learning"
+    },
+    {
+      "key": "epistemic norms",
+      "source": "—",
+      "source_lang": "",
+      "target": "认知规范",
+      "basis": "认知科学与认识论交叉通行用语（epistemic norms）；汉语多作“认知规范”或“认知准则”，择一存疑；查证 2026-12-29（据原文与库内 epistemic 族体例定形，未见审定配对条目）",
+      "first": "culture-cogsci",
+      "grade": "B_check",
+      "pool_key": "epistemic norms"
+    },
+    {
+      "key": "human knowing",
+      "source": "—",
+      "source_lang": "",
+      "target": "人的认识",
+      "basis": "库萨认识论用语（human knowing，与 divine knowing／intellectus 对举；docta ignorantia 语境）；汉语多作“人的认识”，存疑；查证 2026-12-29（据原文 2 节 Nicholas’ Thought 与库内 learned ignorance 体例定形，未见汉语配对条目）",
+      "first": "cusanus",
+      "grade": "B_check",
+      "pool_key": "human knowing"
+    },
+    {
+      "key": "divine not-other",
+      "source": "—",
+      "source_lang": "",
+      "target": "神圣的“非他者”",
+      "basis": "库萨晚期核心名（De li Non Aliud／divine Not-Other）；li non aliud 汉语译名分歧大，“非他者”为通行直译；查证 2026-12-29（据原文 159 行与库内 coincidence of opposites 体例定形，未见汉语配对条目）",
+      "first": "cusanus",
+      "grade": "B_check",
+      "pool_key": "divine not-other"
+    },
+    {
+      "key": "created universe",
+      "source": "—",
+      "source_lang": "",
+      "target": "受造宇宙",
+      "basis": "库萨宇宙论用语（created universe，与 absolute maximum 对举）；库内已有 emanation＝流溢、divine attributes＝神圣属性，本条直译取“受造宇宙”；查证 2026-12-29（据原文与库内 absolute maximum 体例定形，未见汉语配对条目）",
+      "first": "cusanus",
+      "grade": "B_check",
+      "pool_key": "created universe"
+    },
+    {
+      "key": "presuppositional account",
+      "source": "—",
+      "source_lang": "",
+      "target": "预设论说明",
+      "basis": "把范畴错误句的失当归因于预设失败的语义说明，与库内 meaninglessness view、truthvaluelessness view 并列；原文见 en/c/category-mistakes.md:293",
+      "first": "category-mistakes",
+      "grade": "A_direct",
+      "pool_key": "presuppositional account"
+    },
+    {
+      "key": "contentlessness view",
+      "source": "—",
+      "source_lang": "",
+      "target": "无内容观",
+      "basis": "与已登记 meaninglessness view（无意义观）、truthvaluelessness view（无真值观）并列的三种语义说明之一，主张句子有意义但不表达命题；原文见 en/c/category-mistakes.md:129、167",
+      "first": "category-mistakes",
+      "grade": "A_direct",
+      "pool_key": "contentlessness view"
+    },
+    {
+      "key": "syntactic approach",
+      "source": "—",
+      "source_lang": "",
+      "target": "句法进路",
+      "basis": "该文第三节标题“The Syntactic Approach”，以句法选择限制被违反解释范畴错误；原文见 en/c/category-mistakes.md:49",
+      "first": "category-mistakes",
+      "grade": "A_direct",
+      "pool_key": "syntactic approach"
+    },
+    {
+      "key": "copredication sentences",
+      "source": "—",
+      "source_lang": "",
+      "target": "共谓述句",
+      "basis": "多译法择一：汉语文献亦作“共谓语”“共谓述”；检索 2026-12-29（ACL Anthology 中文页《Cococorpus: 一个共谓词语料库》；Wang 与 Pan 2026 文题作 copredication）；原文见 en/c/category-mistakes.md:427",
+      "first": "category-mistakes",
+      "grade": "B_check",
+      "pool_key": "copredication sentences"
+    },
+    {
+      "key": "causal loops",
+      "source": "—",
+      "source_lang": "",
+      "target": "因果循环",
+      "basis": "物理学与时间哲学通行（闭合链条，与逆向因果对举）；原文见 en/c/causation-backwards.md:9、132；库内无此键",
+      "first": "causation-backwards",
+      "grade": "A_direct",
+      "pool_key": "causal loops"
+    },
+    {
+      "key": "forward causation",
+      "source": "—",
+      "source_lang": "",
+      "target": "正向因果",
+      "basis": "与已登记 backward causation（逆向因果）对举的常规译法；原文见 en/c/causation-backwards.md:27",
+      "first": "causation-backwards",
+      "grade": "A_direct",
+      "pool_key": "forward causation"
+    },
+    {
+      "key": "positive energy",
+      "source": "—",
+      "source_lang": "",
+      "target": "正能量",
+      "basis": "物理学通行（快子讨论中与逆向时间描述相对的能量符号）；原文见 en/c/causation-backwards.md:218、230",
+      "first": "causation-backwards",
+      "grade": "A_direct",
+      "pool_key": "positive energy"
+    },
+    {
+      "key": "negative energy",
+      "source": "—",
+      "source_lang": "",
+      "target": "负能量",
+      "basis": "物理学通行（快子语境中逆向时间描述的能量符号）；原文见 en/c/causation-backwards.md:218",
+      "first": "causation-backwards",
+      "grade": "A_direct",
+      "pool_key": "negative energy"
+    },
+    {
+      "key": "causal effect",
+      "source": "—",
+      "source_lang": "",
+      "target": "因果效应",
+      "basis": "Pearl 因果图框架通行译法（干预所引起的结果变化）；原文见 en/c/causation-mani.md:87",
+      "first": "causation-mani",
+      "grade": "A_direct",
+      "pool_key": "causal effect"
+    },
+    {
+      "key": "counterfactual formulation",
+      "source": "—",
+      "source_lang": "",
+      "target": "反事实表述",
+      "basis": "以反事实条件句刻画可操纵性理论的表述形式；原文见 en/c/causation-mani.md:53",
+      "first": "causation-mani",
+      "grade": "A_direct",
+      "pool_key": "counterfactual formulation"
+    },
+    {
+      "key": "direct cause",
+      "source": "—",
+      "source_lang": "",
+      "target": "直接原因",
+      "basis": "因果图与干预框架通行（与间接原因对举）；原文见 en/c/causation-mani.md:71",
+      "first": "causation-mani",
+      "grade": "A_direct",
+      "pool_key": "direct cause"
+    },
+    {
+      "key": "agency theory",
+      "source": "—",
+      "source_lang": "",
+      "target": "能动性理论",
+      "basis": "多译法择一（能动性理论／行动者理论）；检索 2026-12-29 未见中文辞书审定配对，取学界通行“能动性理论”；原文见 en/c/causation-mani.early-agency.md:7",
+      "first": "causation-mani",
+      "grade": "B_check",
+      "pool_key": "agency theory"
+    },
+    {
+      "key": "causal notions",
+      "source": "—",
+      "source_lang": "",
+      "target": "因果概念",
+      "basis": "物理学哲学论争的核心词，指原因、结果及其联系的一组概念；原文见 en/c/causation-physics.md:7、33；与 causal concepts 同族，先取频次最高者，另一形留池",
+      "first": "causation-physics",
+      "grade": "A_direct",
+      "pool_key": "causal notions"
+    },
+    {
+      "key": "final conditions",
+      "source": "—",
+      "source_lang": "",
+      "target": "末态条件",
+      "basis": "物理学通行（与初始条件对举；初始条件已登记 initial condition）；原文见 en/c/causation-physics.md:178",
+      "first": "causation-physics",
+      "grade": "A_direct",
+      "pool_key": "final conditions"
+    },
+    {
+      "key": "initial randomness assumption",
+      "source": "—",
+      "source_lang": "",
+      "target": "初始随机性假设",
+      "basis": "物理哲学与因果推断通行（Reichenbach 共同因推导的前提）；原文见 en/c/causation-physics.md:180、192",
+      "first": "causation-physics",
+      "grade": "A_direct",
+      "pool_key": "initial randomness assumption"
+    },
+    {
+      "key": "time step",
+      "source": "—",
+      "source_lang": "",
+      "target": "时间步",
+      "basis": "离散动力学与元胞自动机通行译法；原文见 en/c/cellular-automata.md:7、533",
+      "first": "cellular-automata",
+      "grade": "A_direct",
+      "pool_key": "time step"
+    },
+    {
+      "key": "finite nature",
+      "source": "—",
+      "source_lang": "",
+      "target": "有限自然假说",
+      "basis": "Fredkin 的 Finite Nature 假说；检索 2026-12-29 未见中文定译（Fredkin, Finite Nature 1992 与 Digital Mechanics 稿均只作英文），按字面定译，候选误标 person；原文见 en/c/cellular-automata.md:557",
+      "first": "cellular-automata",
+      "grade": "B_check",
+      "pool_key": "finite nature"
+    },
+    {
+      "key": "han commentators",
+      "source": "—",
+      "source_lang": "",
+      "target": "汉代注家",
+      "basis": "直译；指汉代易学注疏群体（原文 en/c/chinese-change.md:149）；与先秦文本层分列",
+      "first": "chinese-change",
+      "grade": "A_direct",
+      "pool_key": "han commentators"
+    },
+    {
+      "key": "chinese epistemology",
+      "source": "—",
+      "source_lang": "",
+      "target": "中国认识论",
+      "basis": "学科领域名；原文 en/c/chinese-epistemology.md:11；与库内 epistemology 族分列",
+      "first": "chinese-epistemology",
+      "grade": "A_direct",
+      "pool_key": "chinese epistemology"
+    },
+    {
+      "key": "zhi",
+      "source": "—",
+      "source_lang": "",
+      "target": "知",
+      "basis": "原文以 *zhi* 知标示“知／知道”（en/c/chinese-epistemology.md:33、59、61）；与库内 zhi (intention) 志、zhi (pointing) 指、zhi (uprightness) 直 同罗马化而字不同，须分行；检索 2026-12-29 未见审定配对，标“疑似撞形”交 073-D",
+      "first": "chinese-epistemology",
+      "grade": "B_check",
+      "pool_key": "zhi"
+    },
+    {
+      "key": "christian orthodoxy",
+      "source": "—",
+      "source_lang": "",
+      "target": "基督教正统",
+      "basis": "宗教史与神学通行；指帕特里帕时期确立的正统教义边界（原文 en/c/christiantheology-philosophy.md:11）；库内仅有 heresy，正统一形未登记",
+      "first": "christiantheology-philosophy",
+      "grade": "A_direct",
+      "pool_key": "christian orthodoxy"
+    },
+    {
+      "key": "revealed truths",
+      "source": "—",
+      "source_lang": "",
+      "target": "启示真理",
+      "basis": "神学与宗教哲学通行（与理性真理对举；原文 en/c/christiantheology-philosophy.md:51、95）",
+      "first": "christiantheology-philosophy",
+      "grade": "A_direct",
+      "pool_key": "revealed truths"
+    },
+    {
+      "key": "civil disobedients",
+      "source": "—",
+      "source_lang": "",
+      "target": "公民不服从者",
+      "basis": "学界通行（与已登记 civil disobedience 同族，指实施者）；原文见 en/c/civil-disobedience.md:23、67",
+      "first": "civil-disobedience",
+      "grade": "A_direct",
+      "pool_key": "civil disobedients"
+    },
+    {
+      "key": "political participation",
+      "source": "—",
+      "source_lang": "",
+      "target": "政治参与",
+      "basis": "政治哲学与民主理论通行译法；原文见 en/c/civil-disobedience.md:101",
+      "first": "civil-disobedience",
+      "grade": "A_direct",
+      "pool_key": "political participation"
+    },
+    {
+      "key": "property damage",
+      "source": "—",
+      "source_lang": "",
+      "target": "财产损害",
+      "basis": "法学与伦理学界通行（非暴力界限讨论中的损害类型）；原文见 en/c/civil-disobedience.md:55",
+      "first": "civil-disobedience",
+      "grade": "A_direct",
+      "pool_key": "property damage"
+    },
+    {
+      "key": "hunger strikes",
+      "source": "—",
+      "source_lang": "",
+      "target": "绝食抗议",
+      "basis": "学界通行（非暴力抗争形式）；原文见 en/c/civil-disobedience.md:55",
+      "first": "civil-disobedience",
+      "grade": "A_direct",
+      "pool_key": "hunger strikes"
+    },
+    {
+      "key": "climate science",
+      "source": "—",
+      "source_lang": "",
+      "target": "气候科学",
+      "basis": "学科领域名；原文见 en/c/climate-science.md:13；与库内 climate system、climate model 同族",
+      "first": "climate-science",
+      "grade": "A_direct",
+      "pool_key": "climate science"
+    },
+    {
+      "key": "climate scientists",
+      "source": "—",
+      "source_lang": "",
+      "target": "气候科学家",
+      "basis": "学科从业者通行称法；原文见 en/c/climate-science.md:19",
+      "first": "climate-science",
+      "grade": "A_direct",
+      "pool_key": "climate scientists"
+    },
+    {
+      "key": "surface temperature",
+      "source": "—",
+      "source_lang": "",
+      "target": "地表温度",
+      "basis": "气候学通行；原文 en/c/climate-science.md:37；与全球温度分列",
+      "first": "climate-science",
+      "grade": "A_direct",
+      "pool_key": "surface temperature"
+    },
+    {
+      "key": "greenhouse gas",
+      "source": "—",
+      "source_lang": "",
+      "target": "温室气体",
+      "basis": "气候学与政策文献通行译法；原文见 en/c/climate-science.md:19",
+      "first": "climate-science",
+      "grade": "A_direct",
+      "pool_key": "greenhouse gas"
+    },
+    {
+      "key": "human thinking",
+      "source": "—",
+      "source_lang": "",
+      "target": "人类思维",
+      "basis": "认知科学通行；原文 en/c/cognitive-science.md:13；与已登记 cognition 族分列",
+      "first": "cognitive-science",
+      "grade": "A_direct",
+      "pool_key": "human thinking"
+    },
+    {
+      "key": "residential segregation",
+      "source": "—",
+      "source_lang": "",
+      "target": "居住隔离",
+      "basis": "Schelling 模型研究通行译法；原文见 en/c/computational-philosophy.md:364",
+      "first": "computational-philosophy",
+      "grade": "A_direct",
+      "pool_key": "residential segregation"
+    },
+    {
+      "key": "computational techniques",
+      "source": "—",
+      "source_lang": "",
+      "target": "计算技术",
+      "basis": "本文界定计算哲学所用手段的题名式短语（原文 en/c/computational-philosophy.md:7、13）；与已登记 agent-based modeling 并列",
+      "first": "computational-philosophy",
+      "grade": "A_direct",
+      "pool_key": "computational techniques"
+    },
+    {
+      "key": "cognitive diversity",
+      "source": "—",
+      "source_lang": "",
+      "target": "认知多样性",
+      "basis": "社会认识论通行译法；原文见 en/c/computational-philosophy.md:141",
+      "first": "computational-philosophy",
+      "grade": "A_direct",
+      "pool_key": "cognitive diversity"
+    },
+    {
+      "key": "digital computer",
+      "source": "—",
+      "source_lang": "",
+      "target": "数字计算机",
+      "basis": "计算史通行；原文见 en/c/computing-history.md:15、19；候选误标 person",
+      "first": "computing-history",
+      "grade": "A_direct",
+      "pool_key": "digital computer"
+    },
+    {
+      "key": "evil action",
+      "source": "—",
+      "source_lang": "",
+      "target": "恶行",
+      "basis": "恶的概念研究通行（与已登记 evil-making properties、evil personhood 同族）；原文见 en/c/concept-evil.md:13",
+      "first": "concept-evil",
+      "grade": "A_direct",
+      "pool_key": "evil action"
+    },
+    {
+      "key": "evil character",
+      "source": "—",
+      "source_lang": "",
+      "target": "恶品格",
+      "basis": "直译；指以品性而非行为为恶之所在（原文 en/c/concept-evil.md:15、225）；与 evil personhood 分列",
+      "first": "concept-evil",
+      "grade": "A_direct",
+      "pool_key": "evil character"
+    },
+    {
+      "key": "evil feelings",
+      "source": "—",
+      "source_lang": "",
+      "target": "恶感",
+      "basis": "以情感为恶之所在的 Affect-based 说明用语；原文见 en/c/concept-evil.md:225",
+      "first": "concept-evil",
+      "grade": "A_direct",
+      "pool_key": "evil feelings"
+    },
+    {
+      "key": "regularity accounts",
+      "source": "—",
+      "source_lang": "",
+      "target": "规律性说明",
+      "basis": "与 dispositional accounts 对举，指恶人按常规表现出致恶属性的说明；原文见 en/c/concept-evil.md:223",
+      "first": "concept-evil",
+      "grade": "A_direct",
+      "pool_key": "regularity accounts"
+    },
+    {
+      "key": "training set",
+      "source": "—",
+      "source_lang": "",
+      "target": "训练集",
+      "basis": "机器学习与联结主义通行译法；原文见 en/c/connectionism.md:27",
+      "first": "connectionism",
+      "grade": "A_direct",
+      "pool_key": "training set"
+    },
+    {
+      "key": "symbolic processing",
+      "source": "—",
+      "source_lang": "",
+      "target": "符号加工",
+      "basis": "认知科学通行（与联结主义分布式加工对举；原文 en/c/connectionism.md:61）",
+      "first": "connectionism",
+      "grade": "A_direct",
+      "pool_key": "symbolic processing"
+    },
+    {
+      "key": "prefrontal cortex",
+      "source": "—",
+      "source_lang": "",
+      "target": "前额叶皮层",
+      "basis": "神经科学通行译法；原文见 en/c/consciousness-neuroscience.md:30、32",
+      "first": "consciousness-neuroscience",
+      "grade": "A_direct",
+      "pool_key": "prefrontal cortex"
+    },
+    {
+      "key": "generic consciousness",
+      "source": "—",
+      "source_lang": "",
+      "target": "一般意识",
+      "basis": "本文特有用语（与 specific consciousness 对举，指“某状态是否有意识”）；检索 2026-12-29 未见中文定译配对，按字面定“一般意识”并注回源；候选误标 person",
+      "first": "consciousness-neuroscience",
+      "grade": "B_check",
+      "pool_key": "generic consciousness"
+    },
+    {
+      "key": "specific consciousness",
+      "source": "—",
+      "source_lang": "",
+      "target": "特定意识",
+      "basis": "同上对举用语，指“意识内容为何”；检索 2026-12-29 未见定译；候选误标 person",
+      "first": "consciousness-neuroscience",
+      "grade": "B_check",
+      "pool_key": "specific consciousness"
+    },
+    {
+      "key": "ventral stream",
+      "source": "—",
+      "source_lang": "",
+      "target": "腹侧通路",
+      "basis": "视觉神经科学通行（与布罗德曼区研究并称；原文 en/c/consciousness-neuroscience.md:26）；候选误标 person",
+      "first": "consciousness-neuroscience",
+      "grade": "A_direct",
+      "pool_key": "ventral stream"
+    },
+    {
+      "key": "moral rightness",
+      "source": "—",
+      "source_lang": "",
+      "target": "道德正当性",
+      "basis": "规范伦理学界通行（与道德错误性对举）；原文见 en/c/consequentialism.md:7",
+      "first": "consequentialism",
+      "grade": "A_direct",
+      "pool_key": "moral rightness"
+    },
+    {
+      "key": "desire satisfaction",
+      "source": "—",
+      "source_lang": "",
+      "target": "欲望满足",
+      "basis": "价值论与福利主义通行译法（与福利、偏好满足并列）；原文见 en/c/consequentialism.md:77",
+      "first": "consequentialism",
+      "grade": "A_direct",
+      "pool_key": "desire satisfaction"
+    },
+    {
+      "key": "fixed view",
+      "source": "—",
+      "source_lang": "",
+      "target": "固定观",
+      "basis": "指宪法含义固定于制定时点的解释立场；检索 2026-12-29（Solum 2019 与刘晗《宪法的原旨解释及其中国路径》均用“固定命题 fixation thesis”）；本形为原文术语非通行中译，按字面定“固定观”并注回源",
+      "first": "constitutionalism",
+      "grade": "B_check",
+      "pool_key": "fixed view"
+    },
+    {
+      "key": "living constitutionalism",
+      "source": "—",
+      "source_lang": "",
+      "target": "活宪法主义",
+      "basis": "多译法择一：检索 2026-12-29（邹奕 2021《原旨主义在中国宪法解释中的基本价值探究》作“活的宪法论”；刘晗 2021 作“活宪法主义”；丁晓东 2015 作“活宪法主义”）；取“活宪法主义”",
+      "first": "constitutionalism",
+      "grade": "B_check",
+      "pool_key": "living constitutionalism"
+    },
+    {
+      "key": "twin oscar",
+      "source": "—",
+      "source_lang": "",
+      "target": "孪生奥斯卡",
+      "basis": "Putnam 孪生地球思想实验角色；检索 2026-12-29 未见中文定译（库内已有 Twin Earth 孪生地球），按字面定“孪生奥斯卡”；候选误标 person",
+      "first": "content-narrow",
+      "grade": "B_check",
+      "pool_key": "twin oscar"
+    },
+    {
+      "key": "mirror man",
+      "source": "—",
+      "source_lang": "",
+      "target": "镜像人",
+      "basis": "Yli-Vakkuri 与 Hawthorne 思想实验角色；检索 2026-12-29 未见中文定译，按字面定“镜像人”；候选误标 person",
+      "first": "content-narrow",
+      "grade": "B_check",
+      "pool_key": "mirror man"
+    },
+    {
+      "key": "mapping conception",
+      "source": "—",
+      "source_lang": "",
+      "target": "映射观",
+      "basis": "与已登记 mapping account（映射解释）同旨异形；检索 2026-12-29 无定译，按字面“映射观”，并申请并键交主代理",
+      "first": "content-narrow",
+      "grade": "B_check",
+      "pool_key": "mapping conception"
+    },
+    {
+      "key": "contemporary social contract",
+      "source": "—",
+      "source_lang": "",
+      "target": "当代社会契约论",
+      "basis": "与已登记 social contract theory（社会契约论）时代限定形；检索 2026-12-29 无辞书配对，取“当代社会契约论”",
+      "first": "contractarianism-contemporary",
+      "grade": "B_check",
+      "pool_key": "contemporary social contract"
+    },
+    {
+      "key": "deliberative model",
+      "source": "—",
+      "source_lang": "",
+      "target": "审议模型",
+      "basis": "契约论中与 bargaining model 对举的模型名；检索 2026-12-29 无辞书配对，按字面“审议模型”（库内已有 deliberation 审议）",
+      "first": "contractarianism-contemporary",
+      "grade": "B_check",
+      "pool_key": "deliberative model"
+    },
+    {
+      "key": "counterfactual agreement",
+      "source": "—",
+      "source_lang": "",
+      "target": "反事实协议",
+      "basis": "契约论通行概念（协议未必实际发生）；检索 2026-12-29 无辞书配对，按字面“反事实协议”",
+      "first": "contractarianism-contemporary",
+      "grade": "B_check",
+      "pool_key": "counterfactual agreement"
+    },
+    {
+      "key": "created nature",
+      "source": "—",
+      "source_lang": "",
+      "target": "被造本性",
+      "basis": "Conway 三层次存在论的第二层（与 middle nature 中间本性、third species 分列）；检索 2026-12-29 无定译，按字面“被造本性”；候选误标 person",
+      "first": "conway",
+      "grade": "B_check",
+      "pool_key": "created nature"
+    },
+    {
+      "key": "criminal proceedings",
+      "source": "—",
+      "source_lang": "",
+      "target": "刑事诉讼",
+      "basis": "法学通行（指法院对被告的追诉程序）；原文见 en/c/criminal-law.md:17、31",
+      "first": "criminal-law",
+      "grade": "A_direct",
+      "pool_key": "criminal proceedings"
+    },
+    {
+      "key": "criminal liability",
+      "source": "—",
+      "source_lang": "",
+      "target": "刑事责任",
+      "basis": "刑法学通行（与民事责任对举）；原文见 en/c/criminal-law.md:85",
+      "first": "criminal-law",
+      "grade": "A_direct",
+      "pool_key": "criminal liability"
+    },
+    {
+      "key": "curial view",
+      "source": "—",
+      "source_lang": "",
+      "target": "法庭观",
+      "basis": "指刑法功能在于唤被告到法庭作答的说明（Duff、Gardner）；检索 2026-12-29 未见中文定译，按字面“法庭观”并注回源",
+      "first": "criminal-law",
+      "grade": "B_check",
+      "pool_key": "curial view"
+    },
+    {
+      "key": "curry-paradox lemma",
+      "source": "—",
+      "source_lang": "",
+      "target": "柯里悖论引理",
+      "basis": "该文第 3.1 节标题“The Curry-Paradox Lemma”的通行直译；原文见 en/c/curry-paradox.md:160；库内已有 Curry’s paradox、property abstraction",
+      "first": "curry-paradox",
+      "grade": "A_direct",
+      "pool_key": "curry-paradox lemma"
+    },
+    {
+      "key": "troubling claim",
+      "source": "—",
+      "source_lang": "",
+      "target": "棘手断言",
+      "basis": "原文加粗定理名“Troubling Claim”；检索 2026-12-29 无中文定译，按字面“棘手断言”并注回源；候选误标 person",
+      "first": "curry-paradox",
+      "grade": "B_check",
+      "pool_key": "troubling claim"
+    },
+    {
+      "key": "weakly contraction-free",
+      "source": "—",
+      "source_lang": "",
+      "target": "弱无收缩",
+      "basis": "原文对回应路线的分类用语；检索 2026-12-29（张顺、张建军 2019《子結構邏輯視域下的語義悖論研究》作“非收縮”）；本形按“弱无收缩”定译，与库内 contraction 收缩规则 一致",
+      "first": "curry-paradox",
+      "grade": "B_check",
+      "pool_key": "weakly contraction-free"
+    }
+  ],
+  "mapped_existing": [
+    {
+      "key": "daode jing",
+      "note": "库内已有 Daodejing / Tao Te Ching＝《道德经》，本键仅拼音异写；申请并键、本片不重复入册；首见 chinese-phil-medicine",
+      "first": "chinese-phil-medicine"
+    },
+    {
+      "key": "materia medica",
+      "note": "库内已有 bencao＝本草（materia medica），同指；原文 en/c/chinese-phil-medicine.md:19 本草括注；申请并键、本片不重复入册；首见 chinese-phil-medicine",
+      "first": "chinese-phil-medicine"
+    },
+    {
+      "key": "superior people",
+      "note": "库内已有 junzi 与 superior man；本键为复数泛称，与本篇君子之德语境同指；申请并键、本片不重复入册；首见 chinese-social-political",
+      "first": "chinese-social-political"
+    },
+    {
+      "key": "mencius",
+      "note": "库内已有 Mencius / Mengzi＝《孟子》（书名条），本键为斜体书名的键形异写；申请并键、本片不重复入册；首见 chinese-social-political",
+      "first": "chinese-social-political"
+    },
+    {
+      "key": "emergent property",
+      "note": "库内已有 emergent properties＝涌现属性，本键仅单数形；申请并键、本片不重复入册；首见 collins",
+      "first": "collins"
+    },
+    {
+      "key": "physical ctt",
+      "note": "库内已有 physical Church-Turing thesis＝物理丘奇-图灵论题，本键为缩写形；申请并键、本片不重复入册；首见 computation-physicalsystems",
+      "first": "computation-physicalsystems"
+    },
+    {
+      "key": "nujie",
+      "note": "库内已有 Nüjie＝《女诫》，本键仅变音符号省略；申请并键、本片不重复入册；首见 confucian-gender",
+      "first": "confucian-gender"
+    },
+    {
+      "key": "lienu",
+      "note": "库内已有 Lienü Zhuan＝《列女传》，本键为书名片段截断；申请并键、本片不重复入册；首见 confucian-gender",
+      "first": "confucian-gender"
+    },
+    {
+      "key": "inner model",
+      "note": "库内已有 inner models＝内模型，本键仅单数形；申请并键、本片不重复入册；首见 continuum-hypothesis",
+      "first": "continuum-hypothesis"
+    },
+    {
+      "key": "pathe",
+      "note": "昔勒尼派认识论核心词，指苦乐等当下直接经验到的自身状态；TBX 已有 pathê＝感受，本键仅变音符号省略；核证 2026-12-29（希英词典 páthē 通行作 feelings；本库 pathê 条已立）；首见 cyrenaics；库内已有 pathê＝感受（长音符省略形同指），不另立",
+      "first": "cyrenaics"
+    },
+    {
+      "key": "phenomenally conscious",
+      "note": "库内已有 phenomenal consciousness＝现象意识，本键仅形容词形，折叠后语义同指；申请并键、本片不重复入册；首见 consciousness-higher",
+      "first": "consciousness-higher"
+    },
+    {
+      "key": "chimera research",
+      "note": "与 chimeric research 同指，候选双形；本条取 chimeric research 为主形，本键申请并键；首见 chimeras:23",
+      "first": "chimeras"
+    },
+    {
+      "key": "vital energy",
+      "note": "原文 qi 的英译（第 7 节 Coherence and Vital Energy），汉语原词即“气”，库内已有 qi；本键为英译形，申请并键 qi；首见 chinese-metaphysics:106",
+      "first": "chinese-metaphysics"
+    },
+    {
+      "key": "yi jing",
+      "note": "库内已有 Yijing / I Ching＝《周易》（亦作《易经》），本条为连写异形；申请并键、不重复入册；首见 chinese-metaphysics:138",
+      "first": "chinese-metaphysics"
+    },
+    {
+      "key": "wu",
+      "note": "原文 wu 無 指缺乏有分别的存在者而非彻底虚无；库内已有 wu (non-being) 一条，本条为裸形，三证缺译法一证；申请并键；首见 chinese-metaphysics:56",
+      "first": "chinese-metaphysics"
+    },
+    {
+      "key": "room argument",
+      "note": "截断形（Chinese Room argument 缺限定词），库内已有 Chinese Room / Chinese Room argument；申请并键；首见 chinese-room:9",
+      "first": "chinese-room"
+    },
+    {
+      "key": "thought experiment",
+      "note": "库内已有 thought experiment / Thought Experiments＝思想实验，本条同指；申请并键；首见 chinese-room:9",
+      "first": "chinese-room"
+    },
+    {
+      "key": "civil right",
+      "note": "单数形，与库内 civil rights＝公民权利 同指；申请并键；首见 civil-rights:7",
+      "first": "civil-rights"
+    },
+    {
+      "key": "full moral",
+      "note": "截断片段（full moral status 缺尾），库内已有 full moral status；申请并键；首见 cognitive-disability:57",
+      "first": "cognitive-disability"
+    },
+    {
+      "key": "radical cognitive",
+      "note": "截断片段（radical cognitive disability 缺尾），库内已有该键；申请并键；首见 cognitive-disability:17",
+      "first": "cognitive-disability"
+    },
+    {
+      "key": "natural law",
+      "note": "库内已有 natural law / natural law theory＝自然法，本条同指；申请并键；首见 colonialism:7",
+      "first": "colonialism"
+    },
+    {
+      "key": "white masks",
+      "note": "书名残片（Black Skin, White Masks 的后半），库内已有 Black Skin White Masks 合并键；申请并键；首见 colonialism",
+      "first": "colonialism"
+    },
+    {
+      "key": "black skin",
+      "note": "书名残片（Black Skin, White Masks 的前半），与 white masks 同源；申请并键；首见 colonialism",
+      "first": "colonialism"
+    },
+    {
+      "key": "least advantaged group",
+      "note": "与库内 least advantaged＝最不利者 重复（group 为后缀）；申请并键；首见 common-good",
+      "first": "common-good"
+    },
+    {
+      "key": "positive polity",
+      "note": "截断片段（System of Positive Polity 缺限定词），库内已有该键；申请并键；首见 comte:9",
+      "first": "comte"
+    },
+    {
+      "key": "course",
+      "note": "截断片段（Course on Positive Philosophy 缺尾），库内已有 Course of Positive Philosophy；申请并键；首见 comte:9",
+      "first": "comte"
+    },
+    {
+      "key": "klesas",
+      "note": "梵文复数形（kleśas），库内已有 kleśa＝烦恼（佛教），本条为复数形；申请并键；首见 concept-emotion-india:21",
+      "first": "concept-emotion-india"
+    },
+    {
+      "key": "purusa",
+      "note": "梵文转写缺变音符（puruṣa），库内已有 puruṣa＝神我；申请并键；首见 concept-emotion-india",
+      "first": "concept-emotion-india"
+    },
+    {
+      "key": "prakrti",
+      "note": "梵文转写缺变音符（prakṛti），库内已有 prakṛti＝自性（prakṛti）；申请并键；首见 concept-emotion-india",
+      "first": "concept-emotion-india"
+    },
+    {
+      "key": "vijnana",
+      "note": "梵文转写缺变音符（vijñāna），库内已有 vijñāna＝识（佛教）；申请并键；首见 concept-emotion-india",
+      "first": "concept-emotion-india"
+    },
+    {
+      "key": "vijnanas",
+      "note": "梵文复数形（vijñānas），与库内 vijñāna 单复数重复；申请并键；首见 concept-emotion-india",
+      "first": "concept-emotion-india"
+    },
+    {
+      "key": "atman",
+      "note": "梵文转写缺变音符（ātman），库内已有 ātman＝自我（我）；申请并键；首见 concept-emotion-india",
+      "first": "concept-emotion-india"
+    },
+    {
+      "key": "simple reflection",
+      "note": "与 virtual reflection 同指（Arnauld 的 simple or virtual reflection）；申请并键；首见 consciousness-17th:73",
+      "first": "consciousness-17th"
+    },
+    {
+      "key": "it’s like",
+      "note": "截断片段（what it is like 缺头），库内已有 what it is like＝是什么样子；申请并键；首见 consciousness-intentionality",
+      "first": "consciousness-intentionality"
+    },
+    {
+      "key": "logical investigation",
+      "note": "截断书名（Logical Investigations 缺尾），库内已有该键＝《逻辑研究》；申请并键；首见 consciousness-intentionality",
+      "first": "consciousness-intentionality"
+    },
+    {
+      "key": "ancien regime",
+      "note": "库内已有 ancien régime（旧制度（法文原词保留斜体）），本条无变音符且为裸形；申请并键；首见 conservatism",
+      "first": "conservatism"
+    },
+    {
+      "key": "priori",
+      "note": "截断片段（a priori 缺冠词），库内已有 a priori；申请并键；首见 conservatism",
+      "first": "conservatism"
+    },
+    {
+      "key": "individuation dependent",
+      "note": "截断片段（individuation dependent on 缺尾），库内已有 individuation dependence＝个体化依赖；申请并键；首见 content-externalism",
+      "first": "content-externalism"
+    },
+    {
+      "key": "state-oriented extended",
+      "note": "截断片段（state-oriented extended mind 缺尾），库内已有该键；申请并键；首见 content-externalism",
+      "first": "content-externalism"
+    },
+    {
+      "key": "thought experiment",
+      "note": "库内已有 thought experiment / Thought Experiments＝思想实验；申请并键；首见 content-externalism",
+      "first": "content-externalism"
+    },
+    {
+      "key": "ethical state’",
+      "note": "属格残片（ethical state’s ... 缺尾），库内已有 ethical state＝伦理国家；申请并键；首见 croce",
+      "first": "croce"
+    }
+  ],
+  "person": [
+    {
+      "name": "thomas nagel",
+      "first": "consciousness",
+      "note": "persons.tbx 已收录 Nagel, Thomas；“何所似”判准提出者；首见 consciousness"
+    },
+    {
+      "name": "mac lane",
+      "first": "category-theory",
+      "note": "persons.tbx 已收录 Saunders Mac Lane（美国，1909–2005）；范畴论创立者之一，本词条史叙核心人物；首见 category-theory:173"
+    },
+    {
+      "name": "von wright",
+      "first": "change",
+      "note": "persons.tbx 已收录 von Wright, Georg Henrik（芬兰，1916–2003）；区间本体论提出者；首见 change:77"
+    },
+    {
+      "name": "samuel clarke",
+      "first": "clarke",
+      "note": "persons.tbx 已收录 Clarke, Samuel / Samuel Clarke（英国，1675–1729）；本词条传主，避免与 Edward Clarke 混同；首见 clarke:1"
+    },
+    {
+      "name": "jonathan edwards",
+      "first": "clarke",
+      "note": "persons.tbx 已收录 Edwards, Jonathan（美国，1703–1758）；承继克拉克论题；首见 clarke"
+    },
+    {
+      "name": "gregory brown",
+      "first": "clarke",
+      "note": "persons.tbx 无键；克拉克研究现代学者（Gregory S. Brown），生卒待回源；首见 clarke"
+    },
+    {
+      "name": "anthony collins",
+      "first": "clarke",
+      "note": "persons.tbx 已收录 Collins, Anthony（英国，1676–1729）；克拉克论战对手；首见 clarke"
+    },
+    {
+      "name": "charles taylor",
+      "first": "communitarianism",
+      "note": "persons.tbx 已收录 Taylor, Charles（加拿大，1931–）；社群主义代表；首见 communitarianism:9"
+    },
+    {
+      "name": "michael sandel",
+      "first": "communitarianism",
+      "note": "persons.tbx 已收录 Sandel, Michael（美国，1953–）；首见 communitarianism:9"
+    },
+    {
+      "name": "michael walzer",
+      "first": "communitarianism",
+      "note": "persons.tbx 已收录 Walzer, Michael（美国，1935–）；首见 communitarianism:9"
+    },
+    {
+      "name": "alasdair macintyre",
+      "first": "communitarianism",
+      "note": "persons.tbx 已收录 MacIntyre, Alasdair（英国，1929–2025）；首见 communitarianism:9"
+    },
+    {
+      "name": "nancy fraser",
+      "first": "critical-theory",
+      "note": "persons.tbx 已收录 Fraser, Nancy（美国，1949–）；第三代批判理论代表；首见 critical-theory"
+    },
+    {
+      "name": "walter benjamin",
+      "first": "critical-theory",
+      "note": "persons.tbx 已收录 Benjamin, Walter（德国，1892–1940）；首见 critical-theory:23"
+    },
+    {
+      "name": "rahel jaeggi",
+      "first": "critical-theory",
+      "note": "persons.tbx 无键；德国批判理论家（1967–），生卒与译名待回源核对；首见 critical-theory:41"
+    },
+    {
+      "name": "erich fromm",
+      "first": "critical-theory",
+      "note": "persons.tbx 无键；法兰克福学派第一代成员（1900–1980），译名待回源核对；首见 critical-theory:23"
+    },
+    {
+      "name": "stephen langton",
+      "first": "conscience-medieval",
+      "note": "人名，b2 已判 person_line（persons.tbx 无键）；首见 conscience-medieval:74"
+    },
+    {
+      "name": "dutilh novaes",
+      "first": "consequence-medieval",
+      "note": "人名，b2 已判 person_line（persons.tbx 已收录）；首见 consequence-medieval:5"
+    },
+    {
+      "name": "peter vanderschraaf",
+      "first": "convention",
+      "note": "人名，persons.tbx 无键；本件与 common-knowledge 两见，转人名行；首见 convention:43"
+    },
+    {
+      "name": "zhang zai",
+      "first": "chinese-metaphysics",
+      "note": "persons.tbx 已收录 Zhang Zai（张载，1020–1077）；北宋理学家，气论代表；首见 chinese-metaphysics:206"
+    },
+    {
+      "name": "laozi",
+      "first": "chinese-metaphysics",
+      "note": "persons.tbx 已收录 Laozi（老子，fl. 前6世纪）；此处指人物，书名另有库内键 Laozi / Lao Tzu；首见 chinese-metaphysics:54"
+    },
+    {
+      "name": "guo xiang",
+      "first": "chinese-metaphysics",
+      "note": "persons.tbx 已收录 Guo Xiang（郭象，252–312）；《庄子注》作者；首见 chinese-metaphysics:138"
+    },
+    {
+      "name": "wang yangming",
+      "first": "chinese-metaphysics",
+      "note": "persons.tbx 已收录 Wang Yangming（王阳明，1472–1529）；首见 chinese-metaphysics:206"
+    },
+    {
+      "name": "brook ziporyn",
+      "first": "chinese-metaphysics",
+      "note": "persons.tbx 已收录 Brook Ziporyn（任博克，1964–）；英译《庄子》译者；首见 chinese-metaphysics:56"
+    },
+    {
+      "name": "jerry fodor",
+      "first": "chinese-room",
+      "note": "persons.tbx 已收录 Fodor, Jerry（杰瑞·福多）；首见 chinese-room"
+    },
+    {
+      "name": "stevan harnad",
+      "first": "chinese-room",
+      "note": "persons.tbx 无键；认知科学哲学家，中文屋讨论者；生卒须回源核；首见 chinese-room"
+    },
+    {
+      "name": "steven pinker",
+      "first": "chinese-room",
+      "note": "persons.tbx 已收录 Pinker, Steven（史蒂芬·平克）；首见 chinese-room"
+    },
+    {
+      "name": "grant lamond",
+      "first": "coercion",
+      "note": "persons.tbx 无键；法哲学家，强制与法律哲学研究者；首见 coercion"
+    },
+    {
+      "name": "auguste comte",
+      "first": "comte",
+      "note": "persons.tbx 已收录 Comte, Auguste（奥古斯特·孔德）；本词条传主；首见 comte:9"
+    },
+    {
+      "name": "george orwell",
+      "first": "concepts",
+      "note": "persons.tbx 已收录 Orwell, George（奥威尔）；本名 Eric Blair；首见 concepts"
+    },
+    {
+      "name": "john paul",
+      "first": "conscience",
+      "note": "persons.tbx 已收录 John Paul II（若望·保禄二世，波兰，1920–2005）；本条为截断形；首见 conscience"
+    },
+    {
+      "name": "john gray",
+      "first": "conservatism",
+      "note": "persons.tbx 仅有 Gray, Asa（阿萨·格雷），无 John Gray；英国政治哲学家（1948– ），保守主义研究者；首见 conservatism"
+    },
+    {
+      "name": "william morris",
+      "first": "conservatism",
+      "note": "persons.tbx 无键（Morris 族仅有 George S. Morris 等）；英国社会主义者、工艺美术运动者（1834–1896）；首见 conservatism"
+    },
+    {
+      "name": "adam smith",
+      "first": "conservatism",
+      "note": "persons.tbx 已收录 Smith, Adam / Adam Smith（亚当·斯密，英国苏格兰，1723–1790）；首见 conservatism"
+    },
+    {
+      "name": "derek parfit",
+      "first": "contractualism",
+      "note": "persons.tbx 已收录 Parfit, Derek（德里克·帕菲特）；首见 contractualism"
+    },
+    {
+      "name": "vander laan",
+      "first": "creation-conservation",
+      "note": "persons.tbx 无键；本词条著者（David Vander Laan），宗教哲学研究者；首见 creation-conservation"
+    },
+    {
+      "name": "jonathan edwards",
+      "first": "creation-conservation",
+      "note": "persons.tbx 已收录 Edwards, Jonathan（乔纳森·爱德华兹）；首见 creation-conservation"
+    },
+    {
+      "name": "bertrando spaventa",
+      "first": "croce",
+      "note": "persons.tbx 无键；意大利黑格尔主义者（1817–1883），克罗齐师承；首见 croce"
+    },
+    {
+      "name": "silvio spaventa",
+      "first": "croce",
+      "note": "persons.tbx 无键；意大利政治家、贝尔特拉多之兄（1822–1893）；首见 croce"
+    },
+    {
+      "name": "von platz",
+      "first": "capitalism",
+      "note": "persons.tbx 无键；耶拿大学法律与经济学学者，Reviewed Tomasi 的自由至上主义论证；生卒须回源核；首见 capitalism:113"
+    },
+    {
+      "name": "adam smith",
+      "first": "capitalism",
+      "note": "persons.tbx 已收录 Smith, Adam / Adam Smith（亚当·斯密，英国苏格兰，1723–1790）；首见 capitalism:51"
+    },
+    {
+      "name": "dalla costa",
+      "first": "capitalism",
+      "note": "persons.tbx 无键；马克思主义女权主义者（1943– ），社会再生产论提出者；首见 capitalism"
+    },
+    {
+      "name": "adam smith",
+      "first": "common-good",
+      "note": "persons.tbx 已收录 Smith, Adam / Adam Smith（亚当·斯密）；首见 common-good:13"
+    },
+    {
+      "name": "girolamo cardano",
+      "first": "cardano",
+      "note": "persons.tbx 已收录 Cardano, Girolamo；本词条传主；b2 sq2 已裁 person_line，不重复"
+    },
+    {
+      "name": "max black",
+      "first": "causation-backwards",
+      "note": "persons.tbx 已收录 Black, Max（1909–1988）；挫败论证提出者；原文见 en/c/causation-backwards.md:15"
+    },
+    {
+      "name": "von wright",
+      "first": "causation-mani",
+      "note": "persons.tbx 已收录 von Wright, Georg Henrik（1916–2003）；早期能动性理论提出者；原文见 en/c/causation-mani.early-agency.md:9"
+    },
+    {
+      "name": "stephen wolfram",
+      "first": "cellular-automata",
+      "note": "persons.tbx 无键；英国出生的美国物理学家与元胞自动机分类提出者（1959–），生平待核；原文见 en/c/cellular-automata.md:13、89"
+    },
+    {
+      "name": "von neumann",
+      "first": "cellular-automata",
+      "note": "persons.tbx 已收录 Neumann, John von / John von Neumann（1903–1957）；原文见 en/c/cellular-automata.md:75"
+    },
+    {
+      "name": "crum brown",
+      "first": "chemistry",
+      "note": "persons.tbx 无键；苏格兰化学家（1838–1932），结构式图记法先驱，生平据原文 en/c/chemistry.md:208；首见 chemistry"
+    },
+    {
+      "name": "ann margaret",
+      "first": "children",
+      "note": "persons.tbx 已收录 Sharp, Ann Margaret（1942–2011）；本键为截断形，与 Ann Margaret Sharp 同指，只出一行人名；原文见 en/c/children.md:135"
+    },
+    {
+      "name": "matthew lipman",
+      "first": "children",
+      "note": "persons.tbx 已收录 Lipman, Matthew（1923–2010）；儿童哲学纲领创始人；原文见 en/c/children.md:27"
+    },
+    {
+      "name": "gareth matthews",
+      "first": "children",
+      "note": "persons.tbx 已收录 Matthews, Gareth B.（1929–2011）；儿童哲学研究者；原文见 en/c/children.md:13"
+    },
+    {
+      "name": "shao yong",
+      "first": "chinese-epistemology",
+      "note": "persons.tbx 已收录 Shao Yong（1012–1077）；原文见 en/c/chinese-epistemology.md:185"
+    },
+    {
+      "name": "wang yangming",
+      "first": "chinese-epistemology",
+      "note": "persons.tbx 已收录 Wang Yangming（1472–1529）；原文见 en/c/chinese-epistemology.md:29、61"
+    },
+    {
+      "name": "peter french",
+      "first": "collective-responsibility",
+      "note": "persons.tbx 无键（仅有 Rohan French、Sally French）；集体责任理论家（1937–），生平待核；原文见 en/c/collective-responsibility.md:63"
+    },
+    {
+      "name": "von neumann",
+      "first": "computing-history",
+      "note": "persons.tbx 已收录 Neumann, John von / John von Neumann；存储程序概念相关；原文见 en/c/computing-history.md:79"
+    },
+    {
+      "name": "claudia card",
+      "first": "concept-evil",
+      "note": "persons.tbx 无键；美国哲学家（1940–2015），恶的概念研究关键人物，生平待核；原文见 en/c/concept-evil.md:51"
+    },
+    {
+      "name": "anne conway",
+      "first": "conway",
+      "note": "persons.tbx 已收录 Conway, Lady Anne（1631–1679）；本词条传主；原文见 en/c/conway.md:1"
+    },
+    {
+      "name": "henry more",
+      "first": "conway",
+      "note": "persons.tbx 已收录 More, Henry / Henry More（1614–1687）；剑桥柏拉图学派；原文见 en/c/conway.md:7"
+    },
+    {
+      "name": "richard swinburne",
+      "first": "cosmological-argument",
+      "note": "persons.tbx 已收录 Swinburne, Richard（1934–）；宇宙论论证当代辩护者；原文见 en/c/cosmological-argument.complexity.md:21"
+    },
+    {
+      "name": "von hirsch",
+      "first": "criminal-law",
+      "note": "persons.tbx 已收录 Andrew von Hirsch（1934–2026，亦作“安德鲁·冯·赫希”）；原文见 en/c/criminal-law.md:53"
+    }
+  ],
+  "work": [
+    {
+      "title": "pulling book",
+      "first": "chinese-phil-medicine",
+      "note": "张家山汉简医书书名，en/c/chinese-phil-medicine.md:101 括注 Yin shu 引書；工作行、不入术语；首见 chinese-phil-medicine"
+    },
+    {
+      "title": "lord shang",
+      "first": "chinese-social-political",
+      "note": "原文斜体 Book of Lord Shang 的截断，指《商君书》而非商鞅本人；工作行、不入术语；首见 chinese-social-political"
+    },
+    {
+      "title": "flumen aquae vivae",
+      "first": "condemnation",
+      "note": "1277 年 4 月 28 日教皇通谕的拉丁文篇名；工作行、不入术语；首见 condemnation"
+    },
+    {
+      "title": "collectio errorum",
+      "first": "condemnation",
+      "note": "十三世纪汇编的谴责命题集名；工作行、不入术语；首见 condemnation"
+    },
+    {
+      "title": "nusishu",
+      "first": "confucian-gender",
+      "note": "明末汇编的女子训诫读本合称；工作行、不入术语；首见 confucian-gender"
+    },
+    {
+      "title": "intellectual system",
+      "first": "cudworth",
+      "note": "b2 已判 work_line（《理智体系》，即 The True Intellectual System of the Universe）；本片不重复；en/c/cudworth.md:15 语境核；首见 cudworth"
+    },
+    {
+      "title": "analects",
+      "first": "chinese-translate-interpret",
+      "note": "书名（Confucius, Analects）；按作品行分流；首见 chinese-translate-interpret:234"
+    },
+    {
+      "title": "boyle lectures",
+      "first": "clarke",
+      "note": "讲座系列名（Boyle Lectures，1704–1705），按作品行分流；候选池误标 person；首见 clarke:19"
+    },
+    {
+      "title": "argument priori",
+      "first": "clarke",
+      "note": "a priori argument 之截断拼写（argument a priori），按论证名登记；首见 clarke:105、107；候选池 quoted 形截断"
+    },
+    {
+      "title": "nuremberg code",
+      "first": "clinical-research",
+      "note": "规范文件名（Nuremberg Code）；候选池误标 person，按作品行分流；首见 clinical-research:65"
+    },
+    {
+      "title": "brillo boxes",
+      "first": "conceptual-art",
+      "note": "作品名（Warhol, Brillo Boxes）；候选池误标 person，按作品行分流；首见 conceptual-art:75"
+    },
+    {
+      "title": "social research",
+      "first": "critical-theory",
+      "note": "机构名（Institute for Social Research）；候选池误标 person，按机构／作品行分流；首见 critical-theory:7"
+    },
+    {
+      "title": "das erkenntnisproblem",
+      "first": "cassirer",
+      "note": "书名（Das Erkenntnisproblem in der Philosophie und Wissenschaft der neuern Zeit），书名随作品行处理；首见 cassirer:19"
+    },
+    {
+      "title": "opera theologica",
+      "first": "causation-medieval",
+      "note": "书名（Ockham, Opera Theologica），候选池误标 person，按书名行处理；首见 causation-medieval:37"
+    },
+    {
+      "title": "expositio physicorum",
+      "first": "causation-medieval",
+      "note": "书名（Ockham, Expositio Physicorum），候选池误标 person；首见 causation-medieval:35"
+    },
+    {
+      "title": "general cytology",
+      "first": "cell-biology",
+      "note": "书名（Cowdry, General Cytology），候选池误标 person；首见 cell-biology:17"
+    },
+    {
+      "title": "defensio cartesiana",
+      "first": "clauberg",
+      "note": "书名（Clauberg, Defensio Cartesiana），候选池误标 person；首见 clauberg:17"
+    },
+    {
+      "title": "quaestiones disputatae",
+      "first": "conscience-medieval",
+      "note": "书名（Stephen Langton, Quaestiones disputatae），按书名行处理；首见 conscience-medieval:76"
+    },
+    {
+      "title": "dewey lectures",
+      "first": "constructivism-political",
+      "note": "书名（Rawls, Dewey Lectures），按书名行处理；首见 constructivism-political:9"
+    },
+    {
+      "title": "civil rights act",
+      "first": "civil-rights",
+      "note": "法律名（Civil Rights Act of 1964 等）；首见 civil-rights:7；按作品行处理"
+    },
+    {
+      "title": "la critica",
+      "first": "croce",
+      "note": "刊名（La Critica，克罗齐 1903 年创办）；首见 croce；按作品行处理"
+    },
+    {
+      "title": "arcanis aeternitatis",
+      "first": "cardano",
+      "note": "书名 De arcanis aeternitatis（“The Mysteries of Eternity”），原文见 en/c/cardano.md:13；候选误标 phrase"
+    },
+    {
+      "title": "libris propriis",
+      "first": "cardano",
+      "note": "书名 De libris propriis（“On His Own Books”），原文见 en/c/cardano.md:43、65"
+    },
+    {
+      "title": "somniorum synesiorum",
+      "first": "cardano",
+      "note": "书名 Somniorum Synesiorum…libri IV（“Four Books of Synesian Dreams”），原文见 en/c/cardano.md:13；候选误标 person"
+    },
+    {
+      "title": "stottlemeier’s discovery",
+      "first": "children",
+      "note": "书名 Stottlemeier’s Discovery，b2 sq4 已登记《哈里·斯托特迈尔的发现》，不重复"
+    }
+  ],
+  "pool": []
+}

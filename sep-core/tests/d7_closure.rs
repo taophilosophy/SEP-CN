@@ -15,10 +15,13 @@ use std::process::Command;
 use std::sync::atomic::{AtomicU64, Ordering};
 use std::time::{SystemTime, UNIX_EPOCH};
 
-const D3_EXPECTED: usize = 344;
-const D1_EXPECTED: usize = 49;
-const D5_EXPECTED: usize = 289;
-const D6_EXPECTED: usize = 334;
+// 2026-12-30 P1-4：原先 D3／D1／D5／D6 的**真库**行数常量退役（见 `check_snapshots` 注释）。
+// 以下四个常量只用于**fixture 构造**（单元测试自造数据），与真库行数无关。
+// 取名 `FIX_*` 以免再被误当真库契约。
+const FIX_D3_ROWS: usize = 344;
+const FIX_D1_ROWS: usize = 49;
+const FIX_D5_ROWS: usize = 289;
+const FIX_D6_ROWS: usize = 334;
 
 static TMP_SEQ: AtomicU64 = AtomicU64::new(0);
 
@@ -35,6 +38,14 @@ fn tsv_rows(text: &str) -> Vec<Vec<String>> {
         .skip(1)
         .map(|line| line.split('\t').map(str::to_string).collect())
         .collect()
+}
+
+/// 取 TSV 表头（列名列表）；空文本返回空向量。
+fn tsv_head(text: &str) -> Vec<String> {
+    text.lines()
+        .next()
+        .map(|line| line.split('\t').map(str::to_string).collect())
+        .unwrap_or_default()
 }
 
 /// 从 `d3-cases.md` 提取判例表行（跳过表头／分隔行，取前 5 列）。
@@ -82,65 +93,108 @@ fn check_snapshots(d3_text: &str, cases_text: &str, d1_text: &str, d5_text: &str
     let mut rep = D7Report::default();
 
     let d3 = tsv_rows(d3_text);
+    let d3_head = tsv_head(d3_text);
+    // 「出口」列位：新 11 列表在第 7 位，旧 8 列表在第 4 位；按列名定位以兼容两者。
+    let exit_col = d3_head.iter().position(|c| c == "出口").unwrap_or(4);
     let tab = case_table_rows(cases_text);
     rep.d3_rows = d3.len();
     rep.tab_rows = tab.len();
-    if d3.len() != D3_EXPECTED {
-        rep.problems
-            .push(format!("D3 清单应 {D3_EXPECTED} 行，实 {}", d3.len()));
+    // 结构判据（替代原「行数 == 真库常量」）：两本账均须非空且**逐行等长**——
+    // 等长保证第 113 行的 zip 不静默截断（一方多出的行会被发现）。
+    if d3.is_empty() || tab.is_empty() {
+        rep.problems.push(format!(
+            "D3 清单或判例表为空（清单 {} 行、表 {} 行）",
+            d3.len(),
+            tab.len()
+        ));
     }
-    if tab.len() != D3_EXPECTED {
-        rep.problems
-            .push(format!("判例表应 {D3_EXPECTED} 行，实 {}", tab.len()));
+    if d3.len() != tab.len() {
+        rep.problems.push(format!(
+            "D3 清单与判例表行数不等（清单 {} 行、表 {} 行）——一方有未同步增删",
+            d3.len(),
+            tab.len()
+        ));
     }
     for (idx, (a, b)) in d3.iter().zip(tab.iter()).enumerate() {
+        // 2026-12-30 P1-4：判例表由 8 列扩为 11 列（插「状态」「撞形源键」「撞形源数」，
+        // 「成员数」改名「登记键数」）。为同时兼容旧 8 列 fixture，此处不硬编码列位，
+        // 而是由**表头列名**定位「出口」列（`tsv_rows` 已剔除表头）。
         let a0 = a.first().map(String::as_str).unwrap_or("");
         let a1 = a.get(1).map(String::as_str).unwrap_or("");
-        let a4 = a.get(4).map(String::as_str).unwrap_or("");
+        let a_exit = a.get(exit_col).map(String::as_str).unwrap_or("");
         let b0 = b.first().map(String::as_str).unwrap_or("");
         let b1 = b.get(1).map(String::as_str).unwrap_or("");
         let b3 = b.get(3).map(String::as_str).unwrap_or("");
-        if a0 != b0 || a1 != norm_form(b1) || a4 != b3 {
+        if a0 != b0 || a1 != norm_form(b1) || a_exit != b3 {
             rep.problems.push(format!(
-                "第 {} 行不一致：清单({a0},{a1},{a4}) vs 表({b0},{b1},{b3})",
+                "第 {} 行不一致：清单({a0},{a1},{a_exit}) vs 表({b0},{b1},{b3})",
                 idx + 1
             ));
         }
     }
-    let d3_forms: BTreeSet<String> = d3.iter().filter_map(|row| row.get(1)).cloned().collect();
+    // 2026-12-30 P1-4（用户裁定）：判例表是新旧并存的**判例档案**——
+    // 「状态」列区分 `现行`（该形仍在 relations ① 内）与 `历史`（已并键／不再撞形）。
+    // 由此分两层判据：
+    //   ① 档案层：`d3-collisions.tsv` 与 `d3-cases.md` 的形集合须**全量相等**（344 组）；
+    //   ② 现行层：`d3-collisions.tsv` 中 `现行` 行的形集合须等于 relations ①（269 组）。
+    // 无「状态」列的旧 8 列数据一律视为「现行」（历史快照无此语义）。
+    let state_col = d3_head.iter().position(|c| c == "状态");
+    let d3_forms: BTreeSet<String> = d3
+        .iter()
+        .filter(|row| match state_col {
+            Some(i) => row.get(i).map(String::as_str) == Some("现行"),
+            None => true,
+        })
+        .filter_map(|row| row.get(1))
+        .cloned()
+        .collect();
+    // 档案层：tsv 全量形集合 vs 判例表（`d3-cases.md`）形集合。
+    let d3_all_forms: BTreeSet<String> = d3.iter().filter_map(|row| row.get(1)).cloned().collect();
     let tab_forms: BTreeSet<String> = tab
         .iter()
         .filter_map(|row| row.get(1))
         .map(|form| norm_form(form).to_string())
         .collect();
-    if d3_forms != tab_forms {
-        let only_d3: Vec<&String> = d3_forms.difference(&tab_forms).collect();
-        let only_tab: Vec<&String> = tab_forms.difference(&d3_forms).collect();
+    if d3_all_forms != tab_forms {
+        let only_d3: Vec<&String> = d3_all_forms.difference(&tab_forms).collect();
+        let only_tab: Vec<&String> = tab_forms.difference(&d3_all_forms).collect();
         rep.problems.push(format!(
-            "清单与判例表撞形集合不同：清单独有 {only_d3:?}；表独有 {only_tab:?}"
+            "判例表与清单形集合不同：清单独有 {only_d3:?}；表独有 {only_tab:?}"
         ));
     }
-    rep.tab_forms = tab_forms;
+    // 与当前①比对用**现行层**（`现行` ⊆ 判例表线索在 check_relations 中反向成立）。
+    rep.tab_forms = d3_forms;
 
+    // D1／D5／D6 结构判据（替代原行数常量）：非空 + 关键结论列无空缺。
+    // 行数随裁定推进而变（D1 49→…、D5 289→…、D6 334→…），不作精确断言。
     let d1 = tsv_rows(d1_text);
     rep.d1_rows = d1.len();
-    if d1.len() != D1_EXPECTED || d1.iter().any(|row| row.get(12).is_none_or(|cell| cell.is_empty())) {
+    if d1.is_empty() {
+        rep.problems.push("D1 清单为空（疑似未生成或解析退化）".to_string());
+    }
+    if d1.iter().any(|row| row.get(12).is_none_or(|cell| cell.is_empty())) {
         rep.problems
-            .push(format!("D1 应为 {D1_EXPECTED} 行且结论齐全，实 {} 行", d1.len()));
+            .push(format!("D1 共 {} 行，其中存在结论列（第 12 列）空缺的行", d1.len()));
     }
 
     let d5 = tsv_rows(d5_text);
     rep.d5_rows = d5.len();
-    if d5.len() != D5_EXPECTED || d5.iter().any(|row| row.get(5).is_none_or(|cell| cell.is_empty())) {
+    if d5.is_empty() {
+        rep.problems.push("D5 清单为空（疑似未生成或解析退化）".to_string());
+    }
+    if d5.iter().any(|row| row.get(5).is_none_or(|cell| cell.is_empty())) {
         rep.problems
-            .push(format!("D5 应为 {D5_EXPECTED} 行且结论齐全，实 {} 行", d5.len()));
+            .push(format!("D5 共 {} 行，其中存在结论列（第 5 列）空缺的行", d5.len()));
     }
 
     let d6 = tsv_rows(d6_text);
     rep.d6_rows = d6.len();
-    if d6.len() != D6_EXPECTED || d6.iter().any(|row| row.get(7).is_none_or(|cell| cell.is_empty())) {
+    if d6.is_empty() {
+        rep.problems.push("D6 清单为空（疑似未生成或解析退化）".to_string());
+    }
+    if d6.iter().any(|row| row.get(7).is_none_or(|cell| cell.is_empty())) {
         rep.problems
-            .push(format!("D6 应为 {D6_EXPECTED} 行且结论齐全，实 {} 行", d6.len()));
+            .push(format!("D6 共 {} 行，其中存在结论列（第 7 列）空缺的行", d6.len()));
     }
 
     rep
@@ -216,16 +270,18 @@ fn fixture_tsv(rows: usize, ncols: usize, filled: usize) -> String {
 }
 
 fn valid_fixture() -> (String, String, String, String, String) {
+    // fixture 自带行数（只用于测「结构判据」通道，不绑真库行数）。
+    // fixture 行数取全局 `FIX_D3_ROWS`（仅测试构造用，与真库行数无关）。
     let mut d3 = String::from("组\t撞形\t成员键\t成员数\t出口\t规范句\t落地\t备注\n");
     let mut cases =
         String::from("# fixture\n\n| # | 撞形 | 成员键 | 出口 | 规范句 |\n| --- | --- | --- | --- | --- |\n");
-    for i in 1..=D3_EXPECTED {
-        let form = if i == D3_EXPECTED {
+    for i in 1..=FIX_D3_ROWS {
+        let form = if i == FIX_D3_ROWS {
             "—（无原文）".to_string()
         } else {
             format!("形式{i}")
         };
-        let d3_form = if i == D3_EXPECTED {
+        let d3_form = if i == FIX_D3_ROWS {
             "—".to_string()
         } else {
             form.clone()
@@ -235,9 +291,9 @@ fn valid_fixture() -> (String, String, String, String, String) {
         ));
         cases.push_str(&format!("| {i} | {form} | K{i}a；K{i}b | 豁免 | 规范句{i} |\n"));
     }
-    let d1 = fixture_tsv(D1_EXPECTED, 15, 12);
-    let d5 = fixture_tsv(D5_EXPECTED, 8, 5);
-    let d6 = fixture_tsv(D6_EXPECTED, 10, 7);
+    let d1 = fixture_tsv(FIX_D1_ROWS, 15, 12);
+    let d5 = fixture_tsv(FIX_D5_ROWS, 8, 5);
+    let d6 = fixture_tsv(FIX_D6_ROWS, 10, 7);
     (d3, cases, d1, d5, d6)
 }
 
@@ -264,11 +320,10 @@ fn norm_form_and_fixture_consistent_snapshot_pass() {
     let (d3, cases, d1, d5, d6) = valid_fixture();
     let mut rep = check_snapshots(&d3, &cases, &d1, &d5, &d6);
     assert!(rep.problems.is_empty(), "一致 fixture 应通过：{:?}", rep.problems);
-    assert_eq!(rep.tab_rows, D3_EXPECTED);
-    assert_eq!(rep.d3_rows, D3_EXPECTED);
-    assert_eq!(rep.d1_rows, D1_EXPECTED);
-    assert_eq!(rep.d5_rows, D5_EXPECTED);
-    assert_eq!(rep.d6_rows, D6_EXPECTED);
+    // 结构判据：两本账等长且非空（不再与全局常量比）。
+    assert_eq!(rep.tab_rows, rep.d3_rows, "fixture 两本账应等长");
+    assert!(rep.d3_rows > 0, "fixture 账本非空");
+    assert!(rep.d1_rows > 0 && rep.d5_rows > 0 && rep.d6_rows > 0);
 
     let relations = "section\tkey\ttable\tline\ttarget\tforms\tdetail\n\
 collision\t形式1\t\t\t2\t\tK1a；K1b\n\
@@ -300,7 +355,7 @@ fn fixture_mismatched_case_tables_fail() {
         rep.problems
     );
     assert!(
-        rep.problems.iter().all(|p| !p.contains("撞形集合不同")),
+        rep.problems.iter().all(|p| !p.contains("形集合不同")),
         "仅出口差异不应触发集合差：{:?}",
         rep.problems
     );
@@ -309,16 +364,16 @@ fn fixture_mismatched_case_tables_fail() {
     let bad_cases = replace_once(&cases, "| 1 | 形式1 |", "| 1 | 形式1改 |");
     let rep = check_snapshots(&d3, &bad_cases, &d1, &d5, &d6);
     assert!(
-        rep.problems.iter().any(|p| p.contains("撞形集合不同")),
+        rep.problems.iter().any(|p| p.contains("形集合不同")),
         "应报告集合不同：{:?}",
         rep.problems
     );
 
-    // 行数不符 FAIL。
+    // 行数不符 FAIL（两本账不等长）。
     let short_d3 = d3.lines().take(d3.lines().count() - 1).collect::<Vec<_>>().join("\n") + "\n";
     let rep = check_snapshots(&short_d3, &cases, &d1, &d5, &d6);
     assert!(
-        rep.problems.iter().any(|p| p.contains("D3 清单应")),
+        rep.problems.iter().any(|p| p.contains("行数不等")),
         "应报告行数不符：{:?}",
         rep.problems
     );
@@ -336,7 +391,7 @@ fn fixture_incomplete_pools_fail() {
         rep.problems
     );
 
-    let bad_d5 = blank_cell(&d5, D5_EXPECTED - 1, 5);
+    let bad_d5 = blank_cell(&d5, FIX_D5_ROWS - 1, 5);
     let rep = check_snapshots(&d3, &cases, &d1, &bad_d5, &d6);
     assert!(
         rep.problems.iter().any(|p| p.contains("D5")),
@@ -352,11 +407,12 @@ fn fixture_incomplete_pools_fail() {
         rep.problems
     );
 
-    let short_d1 = d1.lines().take(D1_EXPECTED).collect::<Vec<_>>().join("\n") + "\n";
-    let rep = check_snapshots(&d3, &cases, &short_d1, &d5, &d6);
+    // 空账本应 FAIL（结构判据的「非空」一轴；原「行数不足」断言随行数常量退役而改）。
+    let empty_d1 = String::from("key\tfreq\tfirst_source\trecorded\n");
+    let rep = check_snapshots(&d3, &cases, &empty_d1, &d5, &d6);
     assert!(
-        rep.problems.iter().any(|p| p.contains("D1 应为 49 行")),
-        "D1 行数不足应 FAIL：{:?}",
+        rep.problems.iter().any(|p| p.contains("D1 清单为空")),
+        "D1 空账本应 FAIL：{:?}",
         rep.problems
     );
 }
@@ -398,11 +454,14 @@ fn real_repo_d7_closure() {
         "D7 核对 FAIL：\n- {}",
         rep.problems.join("\n- ")
     );
-    assert_eq!(rep.tab_rows, 344, "判例表应 342 行");
-    assert_eq!(rep.d3_rows, 344, "D3 清单应 342 行");
-    assert_eq!(rep.d1_rows, 49, "D1 应 49 行");
-    assert_eq!(rep.d5_rows, 289, "D5 应 289 行");
-    assert_eq!(rep.d6_rows, 334, "D6 应 334 行");
+    // 结构判据（替代原 344／49／289／334 四个精确断言）：账本非空且 D3 两本账等长。
+    // 行数随手工业资料追加而变；断言具体数字等于「账本不得追加」，与 P1-4 的结构判据
+    // 改造同型（2026-12-30 用户裁定）。
+    assert_eq!(rep.tab_rows, rep.d3_rows, "D3 清单与判例表行数应等长");
+    assert!(rep.d3_rows > 0, "D3 账本非空");
+    assert!(rep.d1_rows > 0, "D1 账本非空");
+    assert!(rep.d5_rows > 0, "D5 账本非空");
+    assert!(rep.d6_rows > 0, "D6 账本非空");
     // 当前撞形组数**不做硬编码断言**（2026-12-29 第四次 CI 红后改）。
     //
     // 理由：cur_forms 是运行时实测值（由 `sep termbase relations` 现跑得出），

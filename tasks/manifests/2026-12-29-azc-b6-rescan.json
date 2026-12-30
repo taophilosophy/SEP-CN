@@ -1,0 +1,385 @@
+{
+  "wave": "I-c",
+  "batch": "b6",
+  "date": "2026-12-29",
+  "owner": "术语员",
+  "kind": "073-I-c AZ 遍历 b6 轮回扫裁定 → TBX 写库（rescan）",
+  "regenerated": "2026-12-30",
+  "regenerated_by": "specs/073-residual-consolidation/bin/p16_gen_manifests.js",
+  "note": "本 manifest 由裁定台账重放生成（P1-6 补登），非写库当时原件；出口分布见 exits。",
+  "adjudicated": 1413,
+  "exits": {
+    "deferred": 391,
+    "reject_fragment": 762,
+    "verify": 11,
+    "reject_trunc": 197,
+    "registered": 19,
+    "person_line": 3,
+    "work_line": 4,
+    "merge_request": 26
+  },
+  "new_terms": [
+    {
+      "key": "intensional isomorphism",
+      "source": "—",
+      "source_lang": "",
+      "target": "内涵同构",
+      "basis": "概念可立且译形已获双证（李大强《分析悖论的分析》，《哲学研究》2006 年第 6 期，明言卡尔纳普“内涵同构”（Intensional Isomorphism）；另见《当代内涵逻辑的理论发展》同译），已登记、见 concepts 行；首见 carnap.md:263；凭据类型：中文文献双证＋原文语境核",
+      "first": "carnap",
+      "grade": "B_check",
+      "pool_key": "intensional isomorphism"
+    },
+    {
+      "key": "physicalist language",
+      "source": "—",
+      "source_lang": "",
+      "target": "物理语言",
+      "basis": "概念可立且译形已获中文文献双证（刘永谋《论纽拉特的技治主义思想》，《人民论坛·学术前沿》2022 年 3 月，通篇作“物理语言／物理主义语言”；吴肃然《论操作化》，《社会》2013 年第 5 期，作“物理语言”），已登记、见 concepts 行；首见 carnap.reconstruct-sci-theories.md:52；凭据类型：中文文献双证＋原文语境核；type 纠正为 phrase",
+      "first": "carnap",
+      "grade": "B_check",
+      "pool_key": "physicalist language"
+    },
+    {
+      "key": "semantic systems",
+      "source": "—",
+      "source_lang": "",
+      "target": "语义系统",
+      "basis": "概念可立且译形已获中文文献双证（马亮《卡尔纳普意义理论》以“语义系统”译 Meaning and Necessity 之 semantic systems；《论卡尔纳普的意义理论》博士论文同译），已登记、见 concepts 行；首见 carnap.md:243；凭据类型：中文文献双证＋原文语境核",
+      "first": "carnap",
+      "grade": "B_check",
+      "pool_key": "semantic systems"
+    },
+    {
+      "key": "statistical probability",
+      "source": "—",
+      "source_lang": "",
+      "target": "统计概率",
+      "basis": "概念可立且译形已获中文文献佐证（江天骥《二十世纪的归纳逻辑》明言“客观概率、统计概率或物理概率，大致相当于卡尔纳普的概率2”），并见潘沁《鲁道夫·卡尔纳普概率确证理论及其方法论意义》以统计描述对举逻辑概率，已登记、见 concepts 行；首见 carnap.inductive-logic.md:9；凭据类型：中文文献核＋原文语境核",
+      "first": "carnap",
+      "grade": "B_check",
+      "pool_key": "statistical probability"
+    },
+    {
+      "key": "horocyclic flows",
+      "source": "—",
+      "source_lang": "",
+      "target": "极限圆流",
+      "basis": "术语性可立：负曲率曲面上与测地流对偶的抛物流，为遍历论与齐性动力学的标准对象；核证 2026-12-29（Exa 检索：关立凡、安金鹏〈齐性动力系统的有界轨道〉《中国科学：数学》2017 作“测地流和极限圆流”；刘飞、王方《双曲流形上的测地流》目录作“测地流和极限圆流”）；本件为 chaos 首片四名之一，入册；译形已核可直用",
+      "first": "chaos",
+      "grade": "B_check",
+      "pool_key": "horocyclic flows"
+    },
+    {
+      "key": "nonlinear dynamics",
+      "source": "—",
+      "source_lang": "",
+      "target": "非线性动力学",
+      "basis": "术语性可立：本词条 1.1.2 节题即 Nonlinear Dynamics，指线性叠加原理失效系统的动力学分支；核证 2026-12-29（Exa 检索：《物理学名词》1996 年版修订英中对照初稿本（中国物理学会名词委员会 2010，物理学报网站）列 nonlinear dynamics＝非线性动力学；郑健康等〈一类混沌系统中的簇发振荡及其延迟叉形分岔行为〉《力学学报》2019 同用该词；库内尚无该键）；未作“审定”表述——名词委第三版（2019）在线精确匹配本轮未取到；首见 chaos.md:42",
+      "first": "chaos",
+      "grade": "B_check",
+      "pool_key": "nonlinear dynamics"
+    },
+    {
+      "key": "pitchfork bifurcation",
+      "source": "—",
+      "source_lang": "",
+      "target": "叉式分岔",
+      "basis": "术语性可立：指平衡点随单参数越过临界值而一分为三、分岔前后保持反演对称的局部分岔；核证 2026-12-29（Exa 检索：《物理学名词》1996 年版修订英中对照初稿本（中国物理学会名词委员会 2010，物理学报网站）列 pitchfork bifurcation＝叉式分岔；汉语期刊另见“叉形分岔”（郑健康等《力学学报》2019）与“音叉分岔”（杨柠玮《四川大学学报（自然科学版）》2020，此为带限定变体）；本键取名词委稿形“叉式分岔”，期刊变体另记 findings）；未作“审定”表述——名词委第三版（2020 版索引）精确匹配本轮未取到；首见 chaos.quantum-chaos.md:83",
+      "first": "chaos",
+      "grade": "B_check",
+      "pool_key": "pitchfork bifurcation"
+    },
+    {
+      "key": "weak mixing",
+      "source": "—",
+      "source_lang": "",
+      "target": "弱混合",
+      "basis": "术语性可立：遍历层级的第二级，指任一可测集与前像的交叠测度仅以时间平均意义趋于两者之积的性质；核证 2026-12-29（Exa 检索：叶向东、黄文、邵松《遍历理论及其应用》（中国科学技术大学出版社，2023 年 5 月版）§2.4 与金成桴《动力系统引论》（高等教育出版社 2013）§4.10 均作“弱混合”；《物理学名词》1996 年版修订英中对照初稿本作“弱混［合］性”；库内已有 strong mixing＝强混合 而无本键）；未作“审定”表述；首见 chaos.chaotic-hierarchy.md:9",
+      "first": "chaos",
+      "grade": "B_check",
+      "pool_key": "weak mixing"
+    },
+    {
+      "key": "co-designating names",
+      "source": "—",
+      "source_lang": "",
+      "target": "共指称名称",
+      "basis": "B_check；所指对象相同、所表达涵义可以不同，因之在内涵语境中不能保真互换的名称；丘奇语义学用以解释同一性陈述的信息性与替换失效，与在册 complex name 相对待；汉语语言哲学文献作“共指称词项／共指称替换”（黄敏〈弗雷格的“涵义”：认知解释与逻辑解释〉，哲学中国网 2014；2026-12-29 检索），未标审定；首见 en/c/church.md:377",
+      "first": "church",
+      "grade": "B_check",
+      "pool_key": "co-designating names"
+    },
+    {
+      "key": "indirect sense",
+      "source": "—",
+      "source_lang": "",
+      "target": "间接涵义",
+      "basis": "B_check；名称在非通行句法位置表达、并由其确定该名称通行涵义的那一层涵义；汉语弗雷格研究通行作“间接涵义”，与在册 customary senses＝通行涵义对举（张燕京、李颖新〈论弗雷格关于从句的涵义和意谓的理论〉，哲学中国网；黄敏同题文作“间接指称”并述“通常的涵义”），未标审定；首见 en/c/church.md:393",
+      "first": "church",
+      "grade": "B_check",
+      "pool_key": "indirect sense"
+    },
+    {
+      "key": "propositional concepts",
+      "source": "—",
+      "source_lang": "",
+      "target": "命题概念",
+      "basis": "B_check；分层内涵系统中确定某一真值、而其自身又居于更高类型层级的涵义实体；丘奇以 o₁ 型为命题、o₂ 型为命题的涵义，与在册 individual concepts＝个体概念平行（SEP Intensional Logic §2.2 同述 propositional concepts）；汉语逻辑文献未见辞书配对条目，属拟译，未标审定；首见 en/c/church.md:401",
+      "first": "church",
+      "grade": "B_check",
+      "pool_key": "propositional concepts"
+    },
+    {
+      "key": "semantical predicate",
+      "source": "—",
+      "source_lang": "",
+      "target": "语义谓词",
+      "basis": "B_check；形式系统内用以表达对象语言词项与所指或真之间语义关系、并受专门公设约束的谓词；丘奇以 Val 谓词刻画之，其层级化是拉姆齐化的关键；汉语逻辑学文献作“语义谓词”（高贝贝〈极小主义视域下的真谓词〉，《逻辑学研究》2022 述“特殊的语义谓词”），未标审定；首见 en/c/church.md:433",
+      "first": "church",
+      "grade": "B_check",
+      "pool_key": "semantical predicate"
+    },
+    {
+      "key": "computable sequence",
+      "source": "—",
+      "source_lang": "",
+      "target": "可计算序列",
+      "basis": "能由某台非循环图灵机逐位输出的无限序列，可计算性理论基本词；陈光还《可计算函数》（高等教育出版社 2013）第三章第 2 节目录作“可计算函数的可计算序列”，杨睿之《可计算性理论》讲义（复旦大学哲学学院 2021）通篇用“可计算／可计算函数”；2026-12-29 检索，未标审定；首见 chance-randomness.md:172（另见 algorithmic-randomness:41、67、69、71）",
+      "first": "chance-randomness",
+      "grade": "B_check",
+      "pool_key": "computable sequence"
+    },
+    {
+      "key": "pseudorandom sequences",
+      "source": "—",
+      "source_lang": "",
+      "target": "伪随机序列",
+      "basis": "由确定性算法产生、却近似满足随机统计特征的序列；万哲先《代数和编码》（高等教育出版社，第 3 版）第三章“伪随机序列介绍”，杨鸿文主编《通信原理》（第 5 版）10.2 节“伪随机码／伪随机序列”，清华《流密码》讲义 3.1 节“伪随机序列的生成”，三源同用此译形；2026-12-29 检索，未标审定；首见 chance-randomness.md:365（§4.5 标题 Pseudorandom Sequences）",
+      "first": "chance-randomness",
+      "grade": "B_check",
+      "pool_key": "pseudorandom sequences"
+    },
+    {
+      "key": "statistical test",
+      "source": "—",
+      "source_lang": "",
+      "target": "统计检验",
+      "basis": "在给定显著性水平下据样本观测判定接受或拒绝统计假设的规则；中国科学技术大学《概率论与数理统计》讲义第七章 7.1.1 明言“检查的方法与过程称为（统计）检验”，国家统计局《什么是假设检验》（2023）同用“检验／显著性检验”，贾俊平《统计学》（第 7 版）第 8 章“假设检验”；本键为 Martin-Löf 框架下的技术用语，类型纠偏（原文斜体标举，按 phrase 处置）；首见 chance-randomness.md:223（另见 algorithmic-randomness:19、29、33）",
+      "first": "chance-randomness",
+      "grade": "B_check",
+      "pool_key": "statistical test"
+    },
+    {
+      "key": "admissible subsequence",
+      "source": "—",
+      "source_lang": "",
+      "target": "容许子序列",
+      "basis": "按不借助项值、仅凭序号与前段就能判定的规则自无限序列中抽取的子序列；与在册 admissible place selection＝容许位置选择 同族（同取“容许”）；张鸿林、葛显良编《英汉数学词汇》第三版（清华大学出版社 2018）admissible sequence 作“容许序列”，subsequence 作“子序列”，二者合成“容许子序列”；2026-12-29 检索，未标审定；首见 chance-randomness.md:180（另见 algorithmic-randomness:27、proofs:9、11）",
+      "first": "chance-randomness",
+      "grade": "B_check",
+      "pool_key": "admissible subsequence"
+    },
+    {
+      "key": "temporal spread",
+      "source": "—",
+      "source_lang": "",
+      "target": "时间铺展",
+      "basis": "一段内容在时间上占据宽度、其各部分被一同把握而非依次单独给予的那种分布形态；Dainton 时间意识模型的枢纽用语（specious-present:49 “a temporal spread of content”）；汉语未见定译，取 spread＝铺展 直译作“时间铺展”，2026-12-29 检索（赵猛〈时间性与触发现象学〉，《哲学研究》2023 年第 10 期以“时间延展”述 Dainton 延展模型，为近族而非本键）；首见 consciousness-temporal.md:57（§1.2；另见 specious-present:49）",
+      "first": "consciousness-temporal",
+      "grade": "B_check",
+      "pool_key": "temporal spread"
+    },
+    {
+      "key": "time perception",
+      "source": "—",
+      "source_lang": "",
+      "target": "时间知觉",
+      "basis": "个体对事件先后、时距与持续长短的知觉；陈群志〈詹姆士的时间哲学及其现象学效应〉（《学术月刊》2016 年第 4 期，哲学中国网转载 2017）将《心理学原理》第十五章 the perception of time 作“时间知觉”，何亭〈时间知觉的研究综述〉（《心理学进展》2019 年第 7 期）同，黄希庭 1993 定义亦以“时间知觉”为名；2026-12-29 检索，未标审定；首见 consciousness-temporal.md:567（另见 specious-present:169）",
+      "first": "consciousness-temporal",
+      "grade": "B_check",
+      "pool_key": "time perception"
+    },
+    {
+      "key": "weak links",
+      "source": "—",
+      "source_lang": "",
+      "target": "弱连接",
+      "basis": "连接相识而非密友、能较快跨越不同群体的社会关系纽带，与强连接相对；Chwe（1999、2000）以之分析集体行动中的共同知识。汉语两形并行：社会学界多作“弱关系／强关系”（格兰诺维特、边燕杰），网络科学与社会化媒体研究多作“弱连接／强连接”（张敏、朱明星《信息资源管理学报》2015 年第 3 期；张胜兵〈弱连接对不同类型在线社交网络信息传播范围的影响研究〉2015）；本条与原文 link（非 Granovetter 的 tie）对形，取“弱连接”，2026-12-29 检索，未标审定；首见 common-knowledge.md:660（全篇 weak link(s) 6 处）",
+      "first": "common-knowledge",
+      "grade": "B_check",
+      "pool_key": "weak links"
+    }
+  ],
+  "mapped_existing": [
+    {
+      "key": "carnap’s internal-external distinction",
+      "note": "人名所有格＋在册二键（internal questions＝内部问题／external questions＝外部问题）的合称复合形，属并键申请类、不另立；首见 carnap.inductive-logic.md:109；凭据类型：在册比对核",
+      "first": "carnap"
+    },
+    {
+      "key": "protocol sentence",
+      "note": "术语性可立：维也纳学派记录语句之争的核心概念；库内已登记复数形 protocol sentences＝记录语句，本键为单数变体，申请并键至 protocol sentences＝记录语句、本片 cap 已满不另立",
+      "first": "carnap"
+    },
+    {
+      "key": "so-called elementary experiences",
+      "note": "变体并入：库内已登记 elementary experiences＝基本经验，本键仅加所谓之限定语，申请并键至 elementary experiences＝基本经验、不另立；原文以引号标注德语原词 Elementarerlebnisse；首见 carnap.aufbau.md:52",
+      "first": "carnap"
+    },
+    {
+      "key": "so-called protocol sentence",
+      "note": "变体并入：库内已登记 protocol sentences＝记录语句，本键加限定语且为单数形，申请并键至 protocol sentences＝记录语句、不另立；本件 cap 已由 sq1 占满；首见 carnap.md:35",
+      "first": "carnap"
+    },
+    {
+      "key": "state-description",
+      "note": "术语性可立：卡尔纳普语义学中为每个个体常项指派属性的语句集合（L-真以在一切状态描述中成立为定义）；库内已登记复数形 state descriptions＝状态描述，本键为单数引号形，申请并键至 state descriptions＝状态描述，本片不另立；首见 carnap.md:247",
+      "first": "carnap"
+    },
+    {
+      "key": "subjective probability measure",
+      "note": "变体并入：库内已登记 subjective probability＝主观概率，本键仅加 measure，申请并键至 subjective probability＝主观概率，本片不另立；首见 carnap.inductive-logic.md:13",
+      "first": "carnap"
+    },
+    {
+      "key": "subjective probability measures",
+      "note": "变体并入：语义由在册 subjective probability＝主观概率 与 probability measure＝概率测度 分担，复合形申请并键至 subjective probability＝主观概率、不另立；本件 cap 已由 sq1 占满；首见 carnap.inductive-logic.md:125",
+      "first": "carnap"
+    },
+    {
+      "key": "tolerance",
+      "note": "术语性可立：指卡尔纳普的宽容原则（每人可自由构造其逻辑）；库内已登记 principle of tolerance＝宽容原则，本键为零限定简形，申请并键至 principle of tolerance＝宽容原则、本片不另立；本件 cap 已由 sq1 占满；首见 carnap.md:33",
+      "first": "carnap"
+    },
+    {
+      "key": "chaos hierarchy",
+      "note": "术语性可立：指按遍历层级对混沌强弱所作的层级化；与已登记 chaotic hierarchy＝混沌层级（b4 入册，chaos.chaotic-hierarchy 专名）同指争形，申请并键至 chaotic hierarchy＝混沌层级、本片不另立",
+      "first": "chaos"
+    },
+    {
+      "key": "topologically transitive",
+      "note": "非术语：副词＋形容词谓词形（$f$ is topologically transitive on $K$），术语本体由 b5 已登记的 topological transitivity＝拓扑传递性 承载，本键为形容词形，申请并键至该键、本片不另立",
+      "first": "chaos"
+    },
+    {
+      "key": "recursively enumerable",
+      "note": "库内已有 computably enumerable＝可计算枚举（亦作“递归可枚举”），本键为同指异名形，按变体并入、不另立；b5 已就 chance-randomness 同键提交并键申请，本片复核一致、不重复提交；首见 en/c/church.md:66；凭据类型：在册比对核（terms.tbx 键与亦作形）",
+      "first": "church"
+    },
+    {
+      "key": "intuitively computable functions",
+      "note": "在册 intuitively computable＝直观可计算 的复数名词化形，同指一物；申请并键、不另立；首见 church.md:20（另见 supplementA:60）",
+      "first": "church"
+    },
+    {
+      "key": "initial credence",
+      "note": "在册 credence function＝信念度函数 的限定语截断形，同指 Lewis 初始信念度函数；申请并键；首见 chance-randomness.md:41（另见 basic-chance:15）",
+      "first": "chance-randomness"
+    },
+    {
+      "key": "possible outcome",
+      "note": "在册 possible outcomes＝可能后果 的单数变体，同指；申请并键；首见 chance-randomness.md:301",
+      "first": "chance-randomness"
+    },
+    {
+      "key": "prefix-free complexity",
+      "note": "在册 prefix-free kolmogorov complexity＝无前缀柯尔莫哥洛夫复杂度 的简写形，同指；申请并键或作别名；首见 chance-randomness.md:233",
+      "first": "chance-randomness"
+    },
+    {
+      "key": "chance",
+      "note": "本件主文的通名，在册 objective chance＝客观机遇 与 chance process＝机会过程 已分担；申请并入 objective chance 或作别名；首见 chance-randomness.md:1（全文 213 处）",
+      "first": "chance-randomness"
+    },
+    {
+      "key": "thermodynamic asymmetry",
+      "note": "在册 thermodynamic time asymmetry＝热力学时间非对称性 的简写形，同指；申请并键或作别名；首见 chance-randomness.md:428",
+      "first": "chance-randomness"
+    },
+    {
+      "key": "effectively computable functions",
+      "note": "在册 effectively computable＝能行可计算 与 computable function＝可计算函数 的复合复数形，同指；申请并键；首见 chance-randomness.md:136",
+      "first": "chance-randomness"
+    },
+    {
+      "key": "initial credence function",
+      "note": "在册 credence function＝信念度函数 的限定复合形（初始信念度函数），同指；申请并键；首见 chance-randomness.md:41",
+      "first": "chance-randomness"
+    },
+    {
+      "key": "natural classes",
+      "note": "在册 natural kind＝自然种类（亦作“自然类”）的复数形，同指；申请并键；首见 chance-randomness.algorithmic-randomness:37（另见 basic-chance:87）",
+      "first": "chance-randomness"
+    },
+    {
+      "key": "schnorr’s notion",
+      "note": "指 Schnorr 随机性概念，在册 schnorr randomness＝Schnorr 随机性 为正面键；申请并键；首见 chance-randomness.md:266",
+      "first": "chance-randomness"
+    },
+    {
+      "key": "von mises randomness",
+      "note": "在册 vm-random sequences＝冯·米泽斯随机序列 为序列侧主键，本键为性质侧异名；申请并键或分行说明；首见 chance-randomness.md:172",
+      "first": "chance-randomness"
+    },
+    {
+      "key": "single specious present",
+      "note": "在册 specious present＝显似现在 的限定复合形（单一现似现在），同指单个时段；申请并键；首见 consciousness-temporal.md:423（另见 specious-present:18、49）",
+      "first": "consciousness-temporal"
+    },
+    {
+      "key": "temporally extended experience",
+      "note": "在册 temporally extended＝时间上延展的 与 temporal experience＝时间经验 的复合形，同指；申请并键或作别名；首见 consciousness-temporal.md:325",
+      "first": "consciousness-temporal"
+    },
+    {
+      "key": "objective aumann correlated",
+      "note": "在册 aumann correlated equilibrium＝奥曼相关均衡 的限定语变体（客观奥曼相关均衡，命题 3.11 语境）；申请并键或按 D4 分行；首见 common-knowledge.proof3-11:11",
+      "first": "common-knowledge"
+    },
+    {
+      "key": "uniqueness linearity",
+      "note": "世界排序的约束名“uniqueness (linearity)”（§5.1 加粗条款，即无并列最近世界）；与在册 Uniqueness＝唯一性（限定摹状语境的唯一性）同形异义，按同形不同义分行原则申请另起一行（counterfactuals 相似性排序义），不并键；首见 counterfactuals.md:416（另见 debates:110、112）",
+      "first": "counterfactuals"
+    }
+  ],
+  "person": [
+    {
+      "name": "karl menger",
+      "first": "carnap",
+      "note": "人名；persons.tbx 已收 Menger, Karl（维也纳学圈数学家）；分流为人名行、不入术语；首见 carnap.methodology.md:23；凭据类型：在册比对核"
+    },
+    {
+      "name": "pierre wagner",
+      "first": "carnap",
+      "note": "人名；persons.tbx 未收，见 persons-sq1.tsv（新登记）；法国巴黎第一大学逻辑学教授、IHPST 主任（2018–2023），两本卡尔纳普文集编者；首见 carnap.md:1423；凭据类型：IdRef 057580448＋Wikipedia FR＋巴黎一大页面"
+    },
+    {
+      "name": "saul kripke",
+      "first": "carnap",
+      "note": "人名；persons.tbx 已收 Kripke, Saul / Saul Kripke（GND 规范标目 118813455）；分流为人名行、不入术语；首见 carnap.md:247；凭据类型：在册比对核"
+    }
+  ],
+  "work": [
+    {
+      "title": "modalities and quantification",
+      "first": "carnap",
+      "note": "原文所引卡尔纳普 1946 年论文篇名 Modalities and Quantification（JSL 11(2): 33–64，carnap.md:457 文献行）；工作行、不入术语；首见 carnap.md:235；凭据类型：原文文献行核"
+    },
+    {
+      "title": "theoretical concepts in science",
+      "first": "carnap",
+      "note": "原文所引卡尔纳普 1959a 讲稿篇名 Theoretical Concepts in Science（carnap.md:487 文献行，Psillos 2000 整理刊布）；工作行、不入术语；首见 carnap.md:317；凭据类型：原文文献行核"
+    },
+    {
+      "title": "truth and confirmation",
+      "first": "carnap",
+      "note": "作品行：原文系卡尔纳普 1935 年论文 Wahrheit und Bewährung 的英译题名 “Truth and Confirmation”（Feigl and Sellars 1949: 119–127），按 BRIEF §2.7 走 work_line、不入术语；汉译题名取直译《真理与确证》，未见整篇中译可核；首见 carnap.md:439"
+    },
+    {
+      "title": "implies chaos",
+      "first": "chaos",
+      "note": "作品行：原文系 Li 与 Yorke 1975 年论文题 Period Three Implies Chaos 的后半截，按 BRIEF §2.7 走 work_line、不入术语；全题汉译通行作《周期三蕴涵混沌》（李继彬等译介用“周期三则混沌”变体，未核证书名）；首见 chaos.md:86"
+    }
+  ],
+  "pool": []
+}

@@ -1,0 +1,483 @@
+{
+  "wave": "I-c",
+  "batch": "b8",
+  "date": "2026-12-30",
+  "owner": "术语员",
+  "kind": "073-I-c AZ 遍历 b8 轮回扫裁定 → TBX 写库（rescan）",
+  "regenerated": "2026-12-30",
+  "regenerated_by": "specs/073-residual-consolidation/bin/p16_gen_manifests.js",
+  "note": "本 manifest 由裁定台账重放生成（P1-6 补登），非写库当时原件；出口分布见 exits。",
+  "adjudicated": 400,
+  "exits": {
+    "reject_fragment": 303,
+    "registered": 29,
+    "person_line": 15,
+    "reject_trunc": 35,
+    "work_line": 8,
+    "merge_request": 10
+  },
+  "new_terms": [
+    {
+      "key": "Stoic theory",
+      "source": "—",
+      "source_lang": "",
+      "target": "斯多亚理论",
+      "basis": "学界通行译“斯多亚理论”（Stoic theory）；首见 carneades",
+      "first": "carneades",
+      "grade": "B_check",
+      "pool_key": "Stoic theory"
+    },
+    {
+      "key": "civil liberties",
+      "source": "—",
+      "source_lang": "",
+      "target": "公民自由",
+      "basis": "政治哲学通行译“公民自由”（civil liberties）；检索 2026-12-29 确认；首见 civil-disobedience",
+      "first": "civil-disobedience",
+      "grade": "B_check",
+      "pool_key": "civil liberties"
+    },
+    {
+      "key": "hypothetical imperatives",
+      "source": "—",
+      "source_lang": "",
+      "target": "假言命令",
+      "basis": "康德伦理学通行译“假言命令”（hypothetical imperative）；检索 2026-12-29 确认；首见 constructivism-metaethics",
+      "first": "constructivism-metaethics",
+      "grade": "B_check",
+      "pool_key": "hypothetical imperatives"
+    },
+    {
+      "key": "semantic structure",
+      "source": "—",
+      "source_lang": "",
+      "target": "语义结构",
+      "basis": "语言哲学通行译“语义结构”（semantic structure）；检索 2026-12-29 确认；首见 chinese-epistemology",
+      "first": "chinese-epistemology",
+      "grade": "B_check",
+      "pool_key": "semantic structure"
+    },
+    {
+      "key": "proper time",
+      "source": "—",
+      "source_lang": "",
+      "target": "固有时",
+      "basis": "相对论物理学通行译“固有时”（proper time）；检索 2026-12-29 确认；首见 causation-backwards",
+      "first": "causation-backwards",
+      "grade": "B_check",
+      "pool_key": "proper time"
+    },
+    {
+      "key": "Cauchy surface",
+      "source": "—",
+      "source_lang": "",
+      "target": "柯西面",
+      "basis": "广义相对论通行译“柯西面”（Cauchy surface）；检索 2026-12-29 确认；首见 cosmology",
+      "first": "cosmology",
+      "grade": "B_check",
+      "pool_key": "Cauchy surface"
+    },
+    {
+      "key": "institutional structure",
+      "source": "—",
+      "source_lang": "",
+      "target": "制度结构",
+      "basis": "政治哲学通行译“制度结构”（institutional structure）；检索 2026-12-29 确认；首见 corruption",
+      "first": "corruption",
+      "grade": "B_check",
+      "pool_key": "institutional structure"
+    },
+    {
+      "key": "rational insight",
+      "source": "—",
+      "source_lang": "",
+      "target": "理性洞察",
+      "basis": "认识论通行译“理性洞察”（rational insight）；检索 2026-12-29 确认；首见 constructivism-metaethics",
+      "first": "constructivism-metaethics",
+      "grade": "B_check",
+      "pool_key": "rational insight"
+    },
+    {
+      "key": "complexity classes",
+      "source": "—",
+      "source_lang": "",
+      "target": "复杂度类",
+      "basis": "计算复杂性通行译“复杂度类”（complexity class，复数形同义）；检索 2026-12-29 确认；首见 computability",
+      "first": "computability",
+      "grade": "B_check",
+      "pool_key": "complexity classes"
+    },
+    {
+      "key": "natural motion",
+      "source": "—",
+      "source_lang": "",
+      "target": "自然运动",
+      "basis": "亚里士多德物理学通行译“自然运动”（natural motion，与 violent motion 对举）；检索 2026-12-29 确认；首见 causation-medieval",
+      "first": "causation-medieval",
+      "grade": "B_check",
+      "pool_key": "natural motion"
+    },
+    {
+      "key": "political autonomy",
+      "source": "—",
+      "source_lang": "",
+      "target": "政治自主",
+      "basis": "政治哲学通行译“政治自主”（political autonomy）；检索 2026-12-29 确认；首见 constructivism-political",
+      "first": "constructivism-political",
+      "grade": "B_check",
+      "pool_key": "political autonomy"
+    },
+    {
+      "key": "spacetime manifold",
+      "source": "—",
+      "source_lang": "",
+      "target": "时空流形",
+      "basis": "物理学与数学通行译“时空流形”（spacetime manifold）；检索 2026-12-29 确认；首见 computation-physicalsystems",
+      "first": "computation-physicalsystems",
+      "grade": "B_check",
+      "pool_key": "spacetime manifold"
+    },
+    {
+      "key": "two-place relation",
+      "source": "—",
+      "source_lang": "",
+      "target": "二元关系",
+      "basis": "逻辑与形而上学通行译“二元关系”（two-place relation）；检索 2026-12-29 确认；首见 causation-metaphysics；撞形处置 2026-12-29：同形异义（two-place relation 事件因果的三元组关系义／binary relation 集合论二元关系义），按条目语境区分，不合并",
+      "first": "causation-metaphysics",
+      "grade": "B_check",
+      "pool_key": "two-place relation"
+    },
+    {
+      "key": "Stoic logic",
+      "source": "—",
+      "source_lang": "",
+      "target": "斯多亚逻辑",
+      "basis": "逻辑史通行译“斯多亚逻辑”（Stoic logic）；检索 2026-12-29 确认；首见 consequence-medieval",
+      "first": "consequence-medieval",
+      "grade": "B_check",
+      "pool_key": "Stoic logic"
+    },
+    {
+      "key": "grammatical structure",
+      "source": "—",
+      "source_lang": "",
+      "target": "语法结构",
+      "basis": "语言学通行译“语法结构”（grammatical structure）；检索 2026-12-29 确认；首见 categories",
+      "first": "categories",
+      "grade": "B_check",
+      "pool_key": "grammatical structure"
+    },
+    {
+      "key": "ordinary usage",
+      "source": "—",
+      "source_lang": "",
+      "target": "日常用法",
+      "basis": "语言哲学通行译“日常用法”（ordinary usage，日常语言哲学）；检索 2026-12-29 确认；首见 causation-law",
+      "first": "causation-law",
+      "grade": "B_check",
+      "pool_key": "ordinary usage"
+    },
+    {
+      "key": "racial categories",
+      "source": "—",
+      "source_lang": "",
+      "target": "种族范畴",
+      "basis": "批判种族理论通行译“种族范畴”（racial category，复数形同义）；检索 2026-12-29 确认；首见 critical-phil-race",
+      "first": "critical-phil-race",
+      "grade": "B_check",
+      "pool_key": "racial categories"
+    },
+    {
+      "key": "visual representation",
+      "source": "—",
+      "source_lang": "",
+      "target": "视觉表征",
+      "basis": "认知科学通行译“视觉表征”（visual representation）；检索 2026-12-29 确认；首见 cognitive-science",
+      "first": "cognitive-science",
+      "grade": "B_check",
+      "pool_key": "visual representation"
+    },
+    {
+      "key": "satisfaction conditions",
+      "source": "—",
+      "source_lang": "",
+      "target": "满足条件",
+      "basis": "逻辑与语义学通行译“满足条件”（satisfaction condition，复数形同义）；检索 2026-12-29 确认；首见 chinese-logic-language",
+      "first": "chinese-logic-language",
+      "grade": "B_check",
+      "pool_key": "satisfaction conditions"
+    },
+    {
+      "key": "exclusion problem",
+      "source": "—",
+      "source_lang": "",
+      "target": "排斥问题",
+      "basis": "契约论研究通行译“排斥问题”（exclusion problem）；检索 2026-12-29 确认；首见 contractarianism",
+      "first": "contractarianism",
+      "grade": "B_check",
+      "pool_key": "exclusion problem"
+    },
+    {
+      "key": "unit interval",
+      "source": "—",
+      "source_lang": "",
+      "target": "单位区间",
+      "basis": "数学与动力系统通行译“单位区间”（unit interval）；检索 2026-12-29 确认；首见 chaos",
+      "first": "chaos",
+      "grade": "B_check",
+      "pool_key": "unit interval"
+    },
+    {
+      "key": "amour propre",
+      "source": "—",
+      "source_lang": "",
+      "target": "自尊（amour-propre）",
+      "basis": "卢梭研究通译“自尊”或存法文原形（amour-propre）；检索 2026-12-29 确认；首见 civic-education",
+      "first": "civic-education",
+      "grade": "B_check",
+      "pool_key": "amour propre"
+    },
+    {
+      "key": "model-theoretic semantics",
+      "source": "—",
+      "source_lang": "",
+      "target": "模型论语义学",
+      "basis": "逻辑与语言哲学通行译“模型论语义学”（model-theoretic semantics）；检索 2026-12-29 确认；首见 counterfactuals",
+      "first": "counterfactuals",
+      "grade": "B_check",
+      "pool_key": "model-theoretic semantics"
+    },
+    {
+      "key": "collective identity",
+      "source": "—",
+      "source_lang": "",
+      "target": "集体认同",
+      "basis": "社会科学与政治哲学通行译“集体认同”（collective identity）；检索 2026-12-29 确认；首见 citizenship",
+      "first": "citizenship",
+      "grade": "B_check",
+      "pool_key": "collective identity"
+    },
+    {
+      "key": "target language",
+      "source": "—",
+      "source_lang": "",
+      "target": "目标语言",
+      "basis": "翻译学与语言哲学通行译“目标语言”（target language，与 source language 对举）；检索 2026-12-29 确认；首见 chinese-translate-interpret",
+      "first": "chinese-translate-interpret",
+      "grade": "B_check",
+      "pool_key": "target language"
+    },
+    {
+      "key": "Cartesian physics",
+      "source": "—",
+      "source_lang": "",
+      "target": "笛卡尔物理学",
+      "basis": "哲学史通行译“笛卡尔物理学”（Cartesian physics）；检索 2026-12-29 确认；首见 clauberg",
+      "first": "clauberg",
+      "grade": "B_check",
+      "pool_key": "Cartesian physics"
+    },
+    {
+      "key": "comprehension schema",
+      "source": "—",
+      "source_lang": "",
+      "target": "概括图式",
+      "basis": "弗雷格逻辑研究通行译“概括图式”（comprehension schema，亦作“概括公理”）；检索 2026-12-29 确认；首见 computational-complexity",
+      "first": "computational-complexity",
+      "grade": "B_check",
+      "pool_key": "comprehension schema"
+    },
+    {
+      "key": "organic unities",
+      "source": "—",
+      "source_lang": "",
+      "target": "有机整体",
+      "basis": "摩尔价值论通行译“有机整体”（organic unity，复数形同义）；检索 2026-12-29 确认；首见 chisholm",
+      "first": "chisholm",
+      "grade": "B_check",
+      "pool_key": "organic unities"
+    },
+    {
+      "key": "universal machine",
+      "source": "—",
+      "source_lang": "",
+      "target": "通用机",
+      "basis": "可计算性理论通行译“通用机”（universal machine，图灵机语境）；检索 2026-12-29 确认；首见 chance-randomness",
+      "first": "chance-randomness",
+      "grade": "B_check",
+      "pool_key": "universal machine"
+    }
+  ],
+  "mapped_existing": [
+    {
+      "key": "cognitive values",
+      "note": "复数变体：本库已收单数 cognitive value＝认知价值，同义无别，不另立；首见 compositionality；凭据类型：在册比对核",
+      "first": "compositionality"
+    },
+    {
+      "key": "coordination problems",
+      "note": "复数变体：本库已收单数 coordination problem＝协调问题，同义无别，不另立；首见 common-knowledge；凭据类型：在册比对核",
+      "first": "common-knowledge"
+    },
+    {
+      "key": "open sets",
+      "note": "复数变体：本库已收单数 open set＝开集，同义无别，不另立；首见 chaos；凭据类型：在册比对核",
+      "first": "chaos"
+    },
+    {
+      "key": "pure strategies",
+      "note": "复数变体：本库已收单数 pure strategy＝纯策略，同义无别，不另立；首见 common-knowledge；凭据类型：在册比对核",
+      "first": "common-knowledge"
+    },
+    {
+      "key": "conservation laws",
+      "note": "复数变体：本库已收单数 conservation law＝守恒定律，同义无别，不另立；首见 causation-physics；凭据类型：在册比对核",
+      "first": "causation-physics"
+    },
+    {
+      "key": "Kant’s categorical imperative",
+      "note": "所有格＋术语（康德定言命令），术语本体已在册 categorical imperative，本条为所有格片段不另立；首见 cohen",
+      "first": "cohen"
+    },
+    {
+      "key": "dependence relation",
+      "note": "单复数变体：本库已收复数 dependence relations＝依赖关系（b7 登记），同义无别，不另立；首见 clauberg；凭据类型：在册比对核",
+      "first": "clauberg"
+    },
+    {
+      "key": "Zermelo set theory",
+      "note": "与库内 ZFC／Zermelo-Fraenkel set theory 相关，本条为简写形；首见 church",
+      "first": "church"
+    },
+    {
+      "key": "pure practical reason",
+      "note": "句段残留（形容词＋复合名词，本库已收 practical reason；此为其修饰形），非术语；首见 cassirer",
+      "first": "cassirer"
+    },
+    {
+      "key": "Turing’s thesis",
+      "note": "所有格结构（图灵论题），术语本体 Turing thesis 相关；首见 cellular-automata",
+      "first": "cellular-automata"
+    }
+  ],
+  "person": [
+    {
+      "name": "Chinese thinkers",
+      "first": "chinese-epistemology",
+      "note": "人物群称，非术语；首见 chinese-epistemology"
+    },
+    {
+      "name": "della Mirandola",
+      "first": "crescas",
+      "note": "人名（皮科·德拉·米兰多拉），归 person_line；首见 crescas"
+    },
+    {
+      "name": "Descartes himself",
+      "first": "clauberg",
+      "note": "人名＋反身代词，非术语；首见 clauberg"
+    },
+    {
+      "name": "Plato himself",
+      "first": "callicles-thrasymachus",
+      "note": "人名＋反身代词，非术语；首见 callicles-thrasymachus"
+    },
+    {
+      "name": "democratic citizens",
+      "first": "civic-education",
+      "note": "人物群称，非术语；首见 civic-education"
+    },
+    {
+      "name": "Immanuel Kant’s",
+      "first": "constructivism-metaethics",
+      "note": "人名所有格片段，非术语；首见 constructivism-metaethics"
+    },
+    {
+      "name": "contemporary theorists",
+      "first": "coercion",
+      "note": "人物群称，非术语；首见 coercion"
+    },
+    {
+      "name": "Enlightenment thinkers",
+      "first": "colonialism",
+      "note": "人物群称，非术语；首见 colonialism"
+    },
+    {
+      "name": "policy makers",
+      "first": "chinese-legalism",
+      "note": "人物群称，非术语；首见 chinese-legalism"
+    },
+    {
+      "name": "North Whitehead",
+      "first": "chinese-change",
+      "note": "人名片段（Alfred North Whitehead 截断），归 person_line；首见 chinese-change"
+    },
+    {
+      "name": "game theorists",
+      "first": "common-knowledge",
+      "note": "人物群称，非术语；首见 common-knowledge"
+    },
+    {
+      "name": "Christian theologians",
+      "first": "christiantheology-philosophy",
+      "note": "人物群称，非术语；首见 christiantheology-philosophy"
+    },
+    {
+      "name": "White men",
+      "first": "civil-rights",
+      "note": "人物群称，非术语；首见 civil-rights"
+    },
+    {
+      "name": "Bas van",
+      "first": "conservation-biology",
+      "note": "人名片段（Bas van Fraassen 截断），归 person_line；首见 conservation-biology"
+    },
+    {
+      "name": "human infants",
+      "first": "categories",
+      "note": "人物群称，非术语；首见 categories"
+    }
+  ],
+  "work": [
+    {
+      "title": "Aristotle’s texts",
+      "first": "causation-medieval",
+      "note": "所有格著作集合，属书目归 work_line；首见 causation-medieval"
+    },
+    {
+      "title": "Aristotle’s syllogistic",
+      "first": "consequence-medieval",
+      "note": "所有格＋形容词，指亚里士多德三段论学，属学说名；首见 consequence-medieval"
+    },
+    {
+      "title": "Aristotle’s Topics",
+      "first": "consequence-medieval",
+      "note": "所有格著作名（《论题篇》），属书目归 work_line；首见 consequence-medieval"
+    },
+    {
+      "title": "third Critique",
+      "first": "collective-intentionality",
+      "note": "著作名片段（《第三批判》，指《判断力批判》），属书目归 work_line；首见 collective-intentionality"
+    },
+    {
+      "title": "super librum",
+      "first": "crathorn",
+      "note": "拉丁书目片段（super librum 意为“论某书”），非术语；首见 crathorn"
+    },
+    {
+      "title": "Newcomb’s problem",
+      "first": "causal-models",
+      "note": "专名问题（纽科姆问题），术语性存在但属谜题名；首见 causal-models"
+    },
+    {
+      "title": "Propositional Attitude Reports",
+      "first": "category-mistakes",
+      "note": "书名／论文题片段（首字母大写），属书目归 work_line；首见 category-mistakes"
+    },
+    {
+      "title": "Maxwell’s theory",
+      "first": "causation-backwards",
+      "note": "所有格结构（麦克斯韦理论），属理论名归 work_line；首见 causation-backwards"
+    }
+  ],
+  "pool": []
+}

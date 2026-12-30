@@ -1,0 +1,2265 @@
+{
+  "wave": "I-c",
+  "batch": "b7",
+  "date": "2026-12-30",
+  "owner": "术语员",
+  "kind": "073-I-c AZ 遍历 b7 轮回扫裁定 → TBX 写库（rescan）",
+  "regenerated": "2026-12-30",
+  "regenerated_by": "specs/073-residual-consolidation/bin/p16_gen_manifests.js",
+  "note": "本 manifest 由裁定台账重放生成（P1-6 补登），非写库当时原件；出口分布见 exits。",
+  "adjudicated": 1400,
+  "exits": {
+    "registered": 171,
+    "reject_fragment": 973,
+    "work_line": 27,
+    "person_line": 34,
+    "deferred": 103,
+    "reject_trunc": 47,
+    "merge_request": 44,
+    "verify": 1
+  },
+  "new_terms": [
+    {
+      "key": "moral principles",
+      "source": "—",
+      "source_lang": "",
+      "target": "道德原则",
+      "basis": "学界通行（ethics 通译“道德原则”）；首见 cambridge-platonists",
+      "first": "cambridge-platonists",
+      "grade": "A_direct",
+      "pool_key": "moral principles"
+    },
+    {
+      "key": "proper names",
+      "source": "—",
+      "source_lang": "",
+      "target": "专名",
+      "basis": "逻辑与语言哲学通行（proper name 通译“专名”）；首见 categories",
+      "first": "categories",
+      "grade": "A_direct",
+      "pool_key": "proper names"
+    },
+    {
+      "key": "propositional attitudes",
+      "source": "—",
+      "source_lang": "",
+      "target": "命题态度",
+      "basis": "心灵哲学通行（propositional attitude 通译“命题态度”）；首见 chinese-room",
+      "first": "chinese-room",
+      "grade": "A_direct",
+      "pool_key": "propositional attitudes"
+    },
+    {
+      "key": "natural languages",
+      "source": "—",
+      "source_lang": "",
+      "target": "自然语言",
+      "basis": "语言哲学通行（natural language 通译“自然语言”，与 formal language 对举）；首见 carnap",
+      "first": "carnap",
+      "grade": "A_direct",
+      "pool_key": "natural languages"
+    },
+    {
+      "key": "proper parts",
+      "source": "—",
+      "source_lang": "",
+      "target": "固有部分",
+      "basis": "形而上学通行（proper part 通译“固有部分”或“真部分”）；首见 computational-linguistics",
+      "first": "computational-linguistics",
+      "grade": "A_direct",
+      "pool_key": "proper parts"
+    },
+    {
+      "key": "fixed point",
+      "source": "—",
+      "source_lang": "",
+      "target": "不动点",
+      "basis": "数学与逻辑通行译“不动点”，检索 2026-12-29 确认（fixed point 通译“不动点”）；首见 common-knowledge",
+      "first": "common-knowledge",
+      "grade": "B_check",
+      "pool_key": "fixed point"
+    },
+    {
+      "key": "consequence relations",
+      "source": "—",
+      "source_lang": "",
+      "target": "后承关系",
+      "basis": "逻辑学通行（consequence relation 通译“后承关系”）；首见 connectives-logic",
+      "first": "connectives-logic",
+      "grade": "A_direct",
+      "pool_key": "consequence relations"
+    },
+    {
+      "key": "causal efficacy",
+      "source": "—",
+      "source_lang": "",
+      "target": "因果效力",
+      "basis": "哲学通行（causal efficacy 通译“因果效力”）；首见 cancer",
+      "first": "cancer",
+      "grade": "A_direct",
+      "pool_key": "causal efficacy"
+    },
+    {
+      "key": "moral virtues",
+      "source": "—",
+      "source_lang": "",
+      "target": "道德德性",
+      "basis": "伦理学通行（moral virtue 通译“道德德性”）；首见 chinese-epistemology",
+      "first": "chinese-epistemology",
+      "grade": "A_direct",
+      "pool_key": "moral virtues"
+    },
+    {
+      "key": "fine arts",
+      "source": "—",
+      "source_lang": "",
+      "target": "美的艺术",
+      "basis": "美学通行（fine arts 通译“美的艺术”或“美术”）；首见 creativity",
+      "first": "creativity",
+      "grade": "A_direct",
+      "pool_key": "fine arts"
+    },
+    {
+      "key": "stem cells",
+      "source": "—",
+      "source_lang": "",
+      "target": "干细胞",
+      "basis": "生物学通行（stem cell 通译“干细胞”）；首见 cancer",
+      "first": "cancer",
+      "grade": "A_direct",
+      "pool_key": "stem cells"
+    },
+    {
+      "key": "moral progress",
+      "source": "—",
+      "source_lang": "",
+      "target": "道德进步",
+      "basis": "伦理学通行（moral progress 通译“道德进步”）；首见 catharine-macaulay",
+      "first": "catharine-macaulay",
+      "grade": "A_direct",
+      "pool_key": "moral progress"
+    },
+    {
+      "key": "computational models",
+      "source": "—",
+      "source_lang": "",
+      "target": "计算模型",
+      "basis": "科学哲学通行（computational model 通译“计算模型”）；首见 causal-explanation-science",
+      "first": "causal-explanation-science",
+      "grade": "A_direct",
+      "pool_key": "computational models"
+    },
+    {
+      "key": "normative reasons",
+      "source": "—",
+      "source_lang": "",
+      "target": "规范性理由",
+      "basis": "伦理与行动哲学通行（normative reason 通译“规范性理由”）；首见 capitalism",
+      "first": "capitalism",
+      "grade": "A_direct",
+      "pool_key": "normative reasons"
+    },
+    {
+      "key": "gravitational field",
+      "source": "—",
+      "source_lang": "",
+      "target": "引力场",
+      "basis": "物理学通行（gravitational field 通译“引力场”）；首见 causation-physics",
+      "first": "causation-physics",
+      "grade": "A_direct",
+      "pool_key": "gravitational field"
+    },
+    {
+      "key": "practical reasons",
+      "source": "—",
+      "source_lang": "",
+      "target": "实践理由",
+      "basis": "伦理与行动哲学通行（practical reason 通译“实践理由”）；首见 catharine-macaulay",
+      "first": "catharine-macaulay",
+      "grade": "A_direct",
+      "pool_key": "practical reasons"
+    },
+    {
+      "key": "logical connectives",
+      "source": "—",
+      "source_lang": "",
+      "target": "逻辑联结词",
+      "basis": "逻辑学通行（logical connective 通译“逻辑联结词”）；首见 carnap",
+      "first": "carnap",
+      "grade": "A_direct",
+      "pool_key": "logical connectives"
+    },
+    {
+      "key": "species concepts",
+      "source": "—",
+      "source_lang": "",
+      "target": "物种概念",
+      "basis": "生物学哲学通行（species concept 通译“物种概念”）；首见 chemistry",
+      "first": "chemistry",
+      "grade": "A_direct",
+      "pool_key": "species concepts"
+    },
+    {
+      "key": "probability distributions",
+      "source": "—",
+      "source_lang": "",
+      "target": "概率分布",
+      "basis": "概率论通行（probability distribution 通译“概率分布”）；首见 causal-models",
+      "first": "causal-models",
+      "grade": "A_direct",
+      "pool_key": "probability distributions"
+    },
+    {
+      "key": "probability calculus",
+      "source": "—",
+      "source_lang": "",
+      "target": "概率演算",
+      "basis": "逻辑与概率哲学通行（probability calculus 通译“概率演算”）；首见 carnap",
+      "first": "carnap",
+      "grade": "A_direct",
+      "pool_key": "probability calculus"
+    },
+    {
+      "key": "philosophical logic",
+      "source": "—",
+      "source_lang": "",
+      "target": "哲学逻辑",
+      "basis": "逻辑学通行（philosophical logic 通译“哲学逻辑”，学科名）；首见 clauberg",
+      "first": "clauberg",
+      "grade": "A_direct",
+      "pool_key": "philosophical logic"
+    },
+    {
+      "key": "pure mathematics",
+      "source": "—",
+      "source_lang": "",
+      "target": "纯粹数学",
+      "basis": "数学哲学通行（pure mathematics 通译“纯粹数学”）；首见 cassirer",
+      "first": "cassirer",
+      "grade": "A_direct",
+      "pool_key": "pure mathematics"
+    },
+    {
+      "key": "natural kind terms",
+      "source": "—",
+      "source_lang": "",
+      "target": "自然种类词项",
+      "basis": "语言哲学通行（natural kind term 通译“自然种类词项”）；首见 ceteris-paribus",
+      "first": "ceteris-paribus",
+      "grade": "A_direct",
+      "pool_key": "natural kind terms"
+    },
+    {
+      "key": "circular motion",
+      "source": "—",
+      "source_lang": "",
+      "target": "圆周运动",
+      "basis": "物理学通行译“圆周运动”（circular motion），检索 2026-12-29 确认；首见 copernicus",
+      "first": "copernicus",
+      "grade": "B_check",
+      "pool_key": "circular motion"
+    },
+    {
+      "key": "individual substance",
+      "source": "—",
+      "source_lang": "",
+      "target": "个体实体",
+      "basis": "形而上学通行译“个体实体”（individual substance，与 individual substances 复数形同指）；首见 condillac",
+      "first": "condillac",
+      "grade": "B_check",
+      "pool_key": "individual substance"
+    },
+    {
+      "key": "normative judgments",
+      "source": "—",
+      "source_lang": "",
+      "target": "规范性判断",
+      "basis": "伦理与行动哲学通行译“规范性判断”（normative judgment），检索 2026-12-29 确认；首见 collective-intentionality",
+      "first": "collective-intentionality",
+      "grade": "B_check",
+      "pool_key": "normative judgments"
+    },
+    {
+      "key": "field equations",
+      "source": "—",
+      "source_lang": "",
+      "target": "场方程",
+      "basis": "物理学通行译“场方程”（field equations），检索 2026-12-29 确认；首见 causation-mani",
+      "first": "causation-mani",
+      "grade": "B_check",
+      "pool_key": "field equations"
+    },
+    {
+      "key": "sensory experiences",
+      "source": "—",
+      "source_lang": "",
+      "target": "感觉经验",
+      "basis": "认识论通行（sensory experience 通译“感觉经验”）；首见 closure-epistemic",
+      "first": "closure-epistemic",
+      "grade": "A_direct",
+      "pool_key": "sensory experiences"
+    },
+    {
+      "key": "kinetic theory",
+      "source": "—",
+      "source_lang": "",
+      "target": "分子运动论",
+      "basis": "物理学与化学史通行译“分子运动论”（kinetic theory），检索 2026-12-29 确认；首见 chemistry",
+      "first": "chemistry",
+      "grade": "B_check",
+      "pool_key": "kinetic theory"
+    },
+    {
+      "key": "relative frequencies",
+      "source": "—",
+      "source_lang": "",
+      "target": "相对频率",
+      "basis": "概率论通行（relative frequency 通译“相对频率”）；首见 chance-randomness",
+      "first": "chance-randomness",
+      "grade": "A_direct",
+      "pool_key": "relative frequencies"
+    },
+    {
+      "key": "Bell’s Theorem",
+      "source": "—",
+      "source_lang": "",
+      "target": "贝尔定理",
+      "basis": "物理学通行译“贝尔定理”（Bell’s theorem），检索 2026-12-29 确认；首见 chance-randomness",
+      "first": "chance-randomness",
+      "grade": "B_check",
+      "pool_key": "Bell’s Theorem"
+    },
+    {
+      "key": "ontological questions",
+      "source": "—",
+      "source_lang": "",
+      "target": "本体论问题",
+      "basis": "形而上学通行（ontological question 通译“本体论问题”）；首见 carnap",
+      "first": "carnap",
+      "grade": "A_direct",
+      "pool_key": "ontological questions"
+    },
+    {
+      "key": "aesthetic qualities",
+      "source": "—",
+      "source_lang": "",
+      "target": "审美性质",
+      "basis": "美学通行（aesthetic quality 通译“审美性质”）；首见 condillac",
+      "first": "condillac",
+      "grade": "A_direct",
+      "pool_key": "aesthetic qualities"
+    },
+    {
+      "key": "measurement outcomes",
+      "source": "—",
+      "source_lang": "",
+      "target": "测量结果",
+      "basis": "量子力学哲学通行译“测量结果”（measurement outcome），检索 2026-12-29 确认；首见 causal-models",
+      "first": "causal-models",
+      "grade": "B_check",
+      "pool_key": "measurement outcomes"
+    },
+    {
+      "key": "decision problems",
+      "source": "—",
+      "source_lang": "",
+      "target": "判定问题",
+      "basis": "可计算性理论通行（decision problem 通译“判定问题”）；首见 church",
+      "first": "church",
+      "grade": "A_direct",
+      "pool_key": "decision problems"
+    },
+    {
+      "key": "cultural appropriation",
+      "source": "—",
+      "source_lang": "",
+      "target": "文化挪用",
+      "basis": "当代美学与政治哲学通行译“文化挪用”（cultural appropriation），检索 2026-12-29 确认；首见 culture",
+      "first": "culture",
+      "grade": "B_check",
+      "pool_key": "cultural appropriation"
+    },
+    {
+      "key": "historical knowledge",
+      "source": "—",
+      "source_lang": "",
+      "target": "历史知识",
+      "basis": "史学哲学通行（historical knowledge 通译“历史知识”）；首见 collingwood",
+      "first": "collingwood",
+      "grade": "A_direct",
+      "pool_key": "historical knowledge"
+    },
+    {
+      "key": "material substance",
+      "source": "—",
+      "source_lang": "",
+      "target": "物质实体",
+      "basis": "形而上学通行译“物质实体”（material substance），检索 2026-12-29 确认；首见 clauberg",
+      "first": "clauberg",
+      "grade": "B_check",
+      "pool_key": "material substance"
+    },
+    {
+      "key": "evaluative judgments",
+      "source": "—",
+      "source_lang": "",
+      "target": "评价性判断",
+      "basis": "元伦理学通行译“评价性判断”（evaluative judgment），检索 2026-12-29 确认；首见 contextualism-epistemology",
+      "first": "contextualism-epistemology",
+      "grade": "B_check",
+      "pool_key": "evaluative judgments"
+    },
+    {
+      "key": "logical properties",
+      "source": "—",
+      "source_lang": "",
+      "target": "逻辑性质",
+      "basis": "逻辑学通行（logical property 通译“逻辑性质”）；首见 connectives-logic",
+      "first": "connectives-logic",
+      "grade": "A_direct",
+      "pool_key": "logical properties"
+    },
+    {
+      "key": "emotional state",
+      "source": "—",
+      "source_lang": "",
+      "target": "情绪状态",
+      "basis": "心灵哲学通行（emotional state 通译“情绪状态”）；首见 cognition-animal",
+      "first": "cognition-animal",
+      "grade": "A_direct",
+      "pool_key": "emotional state"
+    },
+    {
+      "key": "macroscopic objects",
+      "source": "—",
+      "source_lang": "",
+      "target": "宏观客体",
+      "basis": "科学哲学通行译“宏观客体”（macroscopic object），检索 2026-12-29 确认；首见 constructive-empiricism",
+      "first": "constructive-empiricism",
+      "grade": "B_check",
+      "pool_key": "macroscopic objects"
+    },
+    {
+      "key": "phenomenal world",
+      "source": "—",
+      "source_lang": "",
+      "target": "现象世界",
+      "basis": "哲学通行译“现象世界”（phenomenal world），检索 2026-12-29 确认；首见 cassirer",
+      "first": "cassirer",
+      "grade": "B_check",
+      "pool_key": "phenomenal world"
+    },
+    {
+      "key": "relational property",
+      "source": "—",
+      "source_lang": "",
+      "target": "关系属性",
+      "basis": "形而上学通行译“关系属性”（relational property），检索 2026-12-29 确认；首见 cognitive-disability",
+      "first": "cognitive-disability",
+      "grade": "B_check",
+      "pool_key": "relational property"
+    },
+    {
+      "key": "epistemic virtues",
+      "source": "—",
+      "source_lang": "",
+      "target": "认知德性",
+      "basis": "认识论通行译“认知德性”（epistemic virtue），检索 2026-12-29 确认；首见 cognition-animal",
+      "first": "cognition-animal",
+      "grade": "B_check",
+      "pool_key": "epistemic virtues"
+    },
+    {
+      "key": "Intrinsic properties",
+      "source": "—",
+      "source_lang": "",
+      "target": "内禀性质",
+      "basis": "形而上学与物理学哲学通行译“内禀性质”（intrinsic property，首字母大写系句中强调）；检索 2026-12-29 确认；首见 cancer；凭据类型：学界惯例＋联网核",
+      "first": "cancer",
+      "grade": "B_check",
+      "pool_key": "Intrinsic properties"
+    },
+    {
+      "key": "initial conditions",
+      "source": "—",
+      "source_lang": "",
+      "target": "初始条件",
+      "basis": "科学哲学与动力学通行译“初始条件”（initial condition）；检索 2026-12-29 确认；首见 causal-explanation-science；凭据类型：学界惯例＋联网核",
+      "first": "causal-explanation-science",
+      "grade": "B_check",
+      "pool_key": "initial conditions"
+    },
+    {
+      "key": "logical truths",
+      "source": "—",
+      "source_lang": "",
+      "target": "逻辑真理",
+      "basis": "逻辑学通行译“逻辑真理”（logical truth）；检索 2026-12-29 确认；首见 ceteris-paribus；凭据类型：学界惯例＋联网核",
+      "first": "ceteris-paribus",
+      "grade": "B_check",
+      "pool_key": "logical truths"
+    },
+    {
+      "key": "Kripke models",
+      "source": "—",
+      "source_lang": "",
+      "target": "克里普克模型",
+      "basis": "模态逻辑通行译“克里普克模型”（Kripke model）；检索 2026-12-29 确认；首见 computational-complexity；凭据类型：学界惯例＋联网核",
+      "first": "computational-complexity",
+      "grade": "B_check",
+      "pool_key": "Kripke models"
+    },
+    {
+      "key": "semantic value",
+      "source": "—",
+      "source_lang": "",
+      "target": "语义值",
+      "basis": "语言哲学通行译“语义值”（semantic value）；检索 2026-12-29 确认；首见 conditionals；凭据类型：学界惯例＋联网核",
+      "first": "conditionals",
+      "grade": "B_check",
+      "pool_key": "semantic value"
+    },
+    {
+      "key": "normative facts",
+      "source": "—",
+      "source_lang": "",
+      "target": "规范性事实",
+      "basis": "元伦理学通行译“规范性事实”（normative fact）；检索 2026-12-29 确认；首见 coercion；凭据类型：学界惯例＋联网核",
+      "first": "coercion",
+      "grade": "B_check",
+      "pool_key": "normative facts"
+    },
+    {
+      "key": "counterpart theory",
+      "source": "—",
+      "source_lang": "",
+      "target": "对应体理论",
+      "basis": "模态形而上学通行译“对应体理论”（counterpart theory，路易斯）；检索 2026-12-29 确认；首见 change；凭据类型：学界惯例＋联网核",
+      "first": "change",
+      "grade": "B_check",
+      "pool_key": "counterpart theory"
+    },
+    {
+      "key": "political rights",
+      "source": "—",
+      "source_lang": "",
+      "target": "政治权利",
+      "basis": "政治哲学通行译“政治权利”（political right）；检索 2026-12-29 确认；首见 citizenship；凭据类型：学界惯例＋联网核",
+      "first": "citizenship",
+      "grade": "B_check",
+      "pool_key": "political rights"
+    },
+    {
+      "key": "ordered pairs",
+      "source": "—",
+      "source_lang": "",
+      "target": "有序对",
+      "basis": "集合论通行译“有序对”（ordered pair）；检索 2026-12-29 确认；首见 causal-models；凭据类型：学界惯例＋联网核",
+      "first": "causal-models",
+      "grade": "B_check",
+      "pool_key": "ordered pairs"
+    },
+    {
+      "key": "intentional objects",
+      "source": "—",
+      "source_lang": "",
+      "target": "意向对象",
+      "basis": "现象学与分析哲学通行译“意向对象”（intentional object）；检索 2026-12-29 确认；首见 chisholm；凭据类型：学界惯例＋联网核",
+      "first": "chisholm",
+      "grade": "B_check",
+      "pool_key": "intentional objects"
+    },
+    {
+      "key": "Leibniz’s law",
+      "source": "—",
+      "source_lang": "",
+      "target": "莱布尼茨律",
+      "basis": "逻辑与形而上学通行译“莱布尼茨律”（Leibniz’s law，不可分辨者同一）；检索 2026-12-29 确认；首见 chisholm；凭据类型：学界惯例＋联网核",
+      "first": "chisholm",
+      "grade": "B_check",
+      "pool_key": "Leibniz’s law"
+    },
+    {
+      "key": "morphisms",
+      "source": "—",
+      "source_lang": "",
+      "target": "态射",
+      "basis": "范畴论通行译“态射”（morphism）；检索 2026-12-29 确认；首见 category-theory；凭据类型：学界惯例＋联网核",
+      "first": "category-theory",
+      "grade": "B_check",
+      "pool_key": "morphisms"
+    },
+    {
+      "key": "basic rights",
+      "source": "—",
+      "source_lang": "",
+      "target": "基本权利",
+      "basis": "政治哲学通行译“基本权利”（basic right）；检索 2026-12-29 确认；首见 capitalism；凭据类型：学界惯例＋联网核",
+      "first": "capitalism",
+      "grade": "B_check",
+      "pool_key": "basic rights"
+    },
+    {
+      "key": "received view",
+      "source": "—",
+      "source_lang": "",
+      "target": "公认观点",
+      "basis": "科学哲学通行译“公认观点”（received view，与 instrumentalism 对举）；检索 2026-12-29 确认；首见 church；凭据类型：学界惯例＋联网核",
+      "first": "church",
+      "grade": "B_check",
+      "pool_key": "received view"
+    },
+    {
+      "key": "brute luck",
+      "source": "—",
+      "source_lang": "",
+      "target": "原生运气",
+      "basis": "政治哲学通行译“原生运气”（brute luck，与 option luck 对举）；检索 2026-12-29 确认；首见 contract-law；凭据类型：学界惯例＋联网核",
+      "first": "contract-law",
+      "grade": "B_check",
+      "pool_key": "brute luck"
+    },
+    {
+      "key": "mathematical knowledge",
+      "source": "—",
+      "source_lang": "",
+      "target": "数学知识",
+      "basis": "数学哲学通行译“数学知识”（mathematical knowledge）；检索 2026-12-29 确认；首见 certainty；凭据类型：学界惯例＋联网核",
+      "first": "certainty",
+      "grade": "B_check",
+      "pool_key": "mathematical knowledge"
+    },
+    {
+      "key": "sentence meaning",
+      "source": "—",
+      "source_lang": "",
+      "target": "语句意义",
+      "basis": "语言哲学通行译“语句意义”（sentence meaning，与 speaker meaning 对举）；检索 2026-12-29 确认；首见 compositionality；凭据类型：学界惯例＋联网核",
+      "first": "compositionality",
+      "grade": "B_check",
+      "pool_key": "sentence meaning"
+    },
+    {
+      "key": "metaphysical commitments",
+      "source": "—",
+      "source_lang": "",
+      "target": "形而上学承诺",
+      "basis": "科学哲学通行译“形而上学承诺”（metaphysical commitment）；检索 2026-12-29 确认；首见 capability-approach；凭据类型：学界惯例＋联网核",
+      "first": "capability-approach",
+      "grade": "B_check",
+      "pool_key": "metaphysical commitments"
+    },
+    {
+      "key": "cognitive state",
+      "source": "—",
+      "source_lang": "",
+      "target": "认知状态",
+      "basis": "心灵哲学通行（cognitive state 通译“认知状态”）；首见 change；凭据类型：学界惯例",
+      "first": "change",
+      "grade": "A_direct",
+      "pool_key": "cognitive state"
+    },
+    {
+      "key": "dependence relations",
+      "source": "—",
+      "source_lang": "",
+      "target": "依赖关系",
+      "basis": "形而上学通行译“依赖关系”（dependence relation，本体论依赖）；检索 2026-12-29 确认；首见 categories；凭据类型：学界惯例＋联网核",
+      "first": "categories",
+      "grade": "B_check",
+      "pool_key": "dependence relations"
+    },
+    {
+      "key": "divine grace",
+      "source": "—",
+      "source_lang": "",
+      "target": "神恩",
+      "basis": "神学与宗教哲学通行译“神恩”（divine grace）；检索 2026-12-29 确认；首见 campanella；凭据类型：学界惯例＋联网核",
+      "first": "campanella",
+      "grade": "B_check",
+      "pool_key": "divine grace"
+    },
+    {
+      "key": "compositional semantics",
+      "source": "—",
+      "source_lang": "",
+      "target": "组合语义学",
+      "basis": "语言哲学通行译“组合语义学”（compositional semantics）；检索 2026-12-29 确认；首见 compositionality；凭据类型：学界惯例＋联网核",
+      "first": "compositionality",
+      "grade": "B_check",
+      "pool_key": "compositional semantics"
+    },
+    {
+      "key": "relevant logic",
+      "source": "—",
+      "source_lang": "",
+      "target": "相干逻辑",
+      "basis": "逻辑学通行译“相干逻辑”（relevant logic）；检索 2026-12-29 确认；首见 connectives-logic；凭据类型：学界惯例＋联网核",
+      "first": "connectives-logic",
+      "grade": "B_check",
+      "pool_key": "relevant logic"
+    },
+    {
+      "key": "universal concepts",
+      "source": "—",
+      "source_lang": "",
+      "target": "普遍概念",
+      "basis": "哲学通行译“普遍概念”（universal concept）；检索 2026-12-29 确认；首见 croce；凭据类型：学界惯例＋联网核",
+      "first": "croce",
+      "grade": "B_check",
+      "pool_key": "universal concepts"
+    },
+    {
+      "key": "round square",
+      "source": "—",
+      "source_lang": "",
+      "target": "圆的方",
+      "basis": "学界通行（迈农／罗素不可能对象用例）；检索 2026-12-29：哲学中国网 孙婧一《迈农对象理论在当代的新进展》（原载《哲学动态》2013 年第 10 期）、宋荣与高新民《不可回避的非存在问题》（原载《科学技术哲学研究》2009 年第 5 期）均作“圆的方”；首见 categories:81；未标审定",
+      "first": "categories",
+      "grade": "B_check",
+      "pool_key": "round square"
+    },
+    {
+      "key": "contingent beings",
+      "source": "—",
+      "source_lang": "",
+      "target": "偶然存在物",
+      "basis": "中世纪与宗教哲学通行（contingent being 通译“偶然存在物”或“可有可无的存在者”）；首见 cosmological-argument；凭据类型：学界惯例",
+      "first": "cosmological-argument",
+      "grade": "A_direct",
+      "pool_key": "contingent beings"
+    },
+    {
+      "key": "human person",
+      "source": "—",
+      "source_lang": "",
+      "target": "人（人格意义上的人）",
+      "basis": "中西哲学通行（human person 通译“人”或“人格意义上的人”，与 human being 分列）；首见 chinese-mind；凭据类型：学界惯例",
+      "first": "chinese-mind",
+      "grade": "A_direct",
+      "pool_key": "human person"
+    },
+    {
+      "key": "four elements",
+      "source": "—",
+      "source_lang": "",
+      "target": "四元素",
+      "basis": "古希腊自然哲学通行译“四元素”（four elements，土水气火）；检索 2026-12-29 确认；首见 campanella；凭据类型：学界惯例＋联网核",
+      "first": "campanella",
+      "grade": "B_check",
+      "pool_key": "four elements"
+    },
+    {
+      "key": "per accidens",
+      "source": "—",
+      "source_lang": "",
+      "target": "偶性（per accidens）",
+      "basis": "经院哲学拉丁语术语，中译“偶性”或“依偶性”，与 per se 对举；检索 2026-12-29 确认；首见 cosmological-argument；凭据类型：学界惯例＋联网核",
+      "first": "cosmological-argument",
+      "grade": "B_check",
+      "pool_key": "per accidens"
+    },
+    {
+      "key": "causal power",
+      "source": "—",
+      "source_lang": "",
+      "target": "因果力",
+      "basis": "形而上学与科学哲学通行（causal power 通译“因果力”，倾向论核心术语）；首见 causal-models；凭据类型：学界惯例",
+      "first": "causal-models",
+      "grade": "A_direct",
+      "pool_key": "causal power"
+    },
+    {
+      "key": "bodily sensations",
+      "source": "—",
+      "source_lang": "",
+      "target": "身体感觉",
+      "basis": "心灵哲学通行（bodily sensation 通译“身体感觉”）；首见 consciousness-representational；凭据类型：学界惯例",
+      "first": "consciousness-representational",
+      "grade": "A_direct",
+      "pool_key": "bodily sensations"
+    },
+    {
+      "key": "computable functions",
+      "source": "—",
+      "source_lang": "",
+      "target": "可计算函数",
+      "basis": "可计算性理论通行译“可计算函数”（computable function）；检索 2026-12-29 确认（另见本库已收“可计算序列”）；首见 chance-randomness；凭据类型：学界惯例＋联网核",
+      "first": "chance-randomness",
+      "grade": "B_check",
+      "pool_key": "computable functions"
+    },
+    {
+      "key": "speaker meaning",
+      "source": "—",
+      "source_lang": "",
+      "target": "说话者意义",
+      "basis": "语言哲学通行译“说话者意义”（speaker meaning，与 sentence meaning 对举）；检索 2026-12-29 确认；首见 chinese-translate-interpret；凭据类型：学界惯例＋联网核",
+      "first": "chinese-translate-interpret",
+      "grade": "B_check",
+      "pool_key": "speaker meaning"
+    },
+    {
+      "key": "ontological category",
+      "source": "—",
+      "source_lang": "",
+      "target": "本体论范畴",
+      "basis": "形而上学通行（ontological category 通译“本体论范畴”）；首见 computer-science；凭据类型：学界惯例",
+      "first": "computer-science",
+      "grade": "A_direct",
+      "pool_key": "ontological category"
+    },
+    {
+      "key": "evil demon",
+      "source": "—",
+      "source_lang": "",
+      "target": "恶魔（恶灵）",
+      "basis": "笛卡尔研究通行译“恶魔”或“恶灵”（evil demon／malin génie）；检索 2026-12-29 确认；首见 certainty；凭据类型：学界惯例＋联网核",
+      "first": "certainty",
+      "grade": "B_check",
+      "pool_key": "evil demon"
+    },
+    {
+      "key": "moral propositions",
+      "source": "—",
+      "source_lang": "",
+      "target": "道德命题",
+      "basis": "元伦理学通行（moral proposition 通译“道德命题”）；首见 constructivism-metaethics；凭据类型：学界惯例",
+      "first": "constructivism-metaethics",
+      "grade": "A_direct",
+      "pool_key": "moral propositions"
+    },
+    {
+      "key": "deductive reasoning",
+      "source": "—",
+      "source_lang": "",
+      "target": "演绎推理",
+      "basis": "逻辑学通行（deductive reasoning 通译“演绎推理”）；首见 chinese-logic-language；凭据类型：学界惯例",
+      "first": "chinese-logic-language",
+      "grade": "A_direct",
+      "pool_key": "deductive reasoning"
+    },
+    {
+      "key": "mental disorders",
+      "source": "—",
+      "source_lang": "",
+      "target": "精神障碍",
+      "basis": "精神病学与心灵哲学通行译“精神障碍”（mental disorder）；检索 2026-12-29 确认；首见 cognitive-science；凭据类型：学界惯例＋联网核",
+      "first": "cognitive-science",
+      "grade": "B_check",
+      "pool_key": "mental disorders"
+    },
+    {
+      "key": "ZFC",
+      "source": "—",
+      "source_lang": "",
+      "target": "ZFC",
+      "basis": "集合论通行缩写（Zermelo-Fraenkel＋Choice），中译保留“ZFC”；检索 2026-12-29 确认；首见 continuum-hypothesis；凭据类型：学界惯例＋联网核",
+      "first": "continuum-hypothesis",
+      "grade": "B_check",
+      "pool_key": "ZFC"
+    },
+    {
+      "key": "functional roles",
+      "source": "—",
+      "source_lang": "",
+      "target": "功能角色",
+      "basis": "心灵哲学通行译“功能角色”（functional role）；检索 2026-12-29 确认；首见 cellular-automata；凭据类型：学界惯例＋联网核",
+      "first": "cellular-automata",
+      "grade": "B_check",
+      "pool_key": "functional roles"
+    },
+    {
+      "key": "social goods",
+      "source": "—",
+      "source_lang": "",
+      "target": "社会善品",
+      "basis": "能力进路研究通行译“社会善品”（social goods，与 capability 对举）；检索 2026-12-29 确认；首见 capability-approach；凭据类型：学界惯例＋联网核",
+      "first": "capability-approach",
+      "grade": "B_check",
+      "pool_key": "social goods"
+    },
+    {
+      "key": "bridge principles",
+      "source": "—",
+      "source_lang": "",
+      "target": "桥接原则",
+      "basis": "意识研究通行译“桥接原则”（bridge principle，查尔默斯术语）；检索 2026-12-29 确认；首见 consciousness；凭据类型：学界惯例＋联网核",
+      "first": "consciousness",
+      "grade": "B_check",
+      "pool_key": "bridge principles"
+    },
+    {
+      "key": "fundamental properties",
+      "source": "—",
+      "source_lang": "",
+      "target": "基本性质",
+      "basis": "物理学哲学通行译“基本性质”（fundamental property）；检索 2026-12-29 确认；首见 causation-physics；凭据类型：学界惯例＋联网核",
+      "first": "causation-physics",
+      "grade": "B_check",
+      "pool_key": "fundamental properties"
+    },
+    {
+      "key": "normative power",
+      "source": "—",
+      "source_lang": "",
+      "target": "规范性权力",
+      "basis": "法哲学与政治哲学通行译“规范性权力”（normative power）；检索 2026-12-29 确认；首见 coercion；凭据类型：学界惯例＋联网核",
+      "first": "coercion",
+      "grade": "B_check",
+      "pool_key": "normative power"
+    },
+    {
+      "key": "minimal state",
+      "source": "—",
+      "source_lang": "",
+      "target": "最小国家",
+      "basis": "政治哲学通行译“最小国家”（minimal state，诺齐克术语）；检索 2026-12-29 确认；首见 capitalism；凭据类型：学界惯例＋联网核",
+      "first": "capitalism",
+      "grade": "B_check",
+      "pool_key": "minimal state"
+    },
+    {
+      "key": "Lyapunov exponents",
+      "source": "—",
+      "source_lang": "",
+      "target": "李雅普诺夫指数",
+      "basis": "动力系统理论通行译“李雅普诺夫指数”（Lyapunov exponent）；检索 2026-12-29 确认（本库另有“全局李雅普诺夫指数”）；首见 chaos；凭据类型：学界惯例＋联网核",
+      "first": "chaos",
+      "grade": "B_check",
+      "pool_key": "Lyapunov exponents"
+    },
+    {
+      "key": "divine power",
+      "source": "—",
+      "source_lang": "",
+      "target": "神圣能力",
+      "basis": "中世纪哲学通行译“神圣能力”（divine power，与 potentia ordinata 相关）；检索 2026-12-29 确认；首见 causation-medieval；凭据类型：学界惯例＋联网核",
+      "first": "causation-medieval",
+      "grade": "B_check",
+      "pool_key": "divine power"
+    },
+    {
+      "key": "Zermelo-Fraenkel set theory",
+      "source": "—",
+      "source_lang": "",
+      "target": "策梅洛—弗兰克尔集合论",
+      "basis": "集合论通行译“策梅洛—弗兰克尔集合论”（Zermelo–Fraenkel set theory）；检索 2026-12-29 确认；首见 continuum-hypothesis；凭据类型：学界惯例＋联网核",
+      "first": "continuum-hypothesis",
+      "grade": "B_check",
+      "pool_key": "Zermelo-Fraenkel set theory"
+    },
+    {
+      "key": "divine omnipotence",
+      "source": "—",
+      "source_lang": "",
+      "target": "神的全能",
+      "basis": "神学与宗教哲学通行译“神的全能”（divine omnipotence）；检索 2026-12-29 确认；首见 cardano；凭据类型：学界惯例＋联网核",
+      "first": "cardano",
+      "grade": "B_check",
+      "pool_key": "divine omnipotence"
+    },
+    {
+      "key": "mixed strategy",
+      "source": "—",
+      "source_lang": "",
+      "target": "混合策略",
+      "basis": "博弈论通行译“混合策略”（mixed strategy，与 pure strategy 对举）；检索 2026-12-29 确认；首见 collective-intentionality；凭据类型：学界惯例＋联网核",
+      "first": "collective-intentionality",
+      "grade": "B_check",
+      "pool_key": "mixed strategy"
+    },
+    {
+      "key": "basic income",
+      "source": "—",
+      "source_lang": "",
+      "target": "基本收入",
+      "basis": "政治哲学通行译“基本收入”（basic income）；检索 2026-12-29 确认；首见 capitalism；凭据类型：学界惯例＋联网核",
+      "first": "capitalism",
+      "grade": "B_check",
+      "pool_key": "basic income"
+    },
+    {
+      "key": "central fire",
+      "source": "—",
+      "source_lang": "",
+      "target": "中心火",
+      "basis": "哥白尼与前苏格拉底宇宙论通行译“中心火”（central fire）；检索 2026-12-29 确认；首见 copernicus；凭据类型：学界惯例＋联网核",
+      "first": "copernicus",
+      "grade": "B_check",
+      "pool_key": "central fire"
+    },
+    {
+      "key": "omnipotent agent",
+      "source": "—",
+      "source_lang": "",
+      "target": "全能行动者",
+      "basis": "宗教哲学通行译“全能行动者”（omnipotent agent）；检索 2026-12-29 确认；首见 cosmology-theology；凭据类型：学界惯例＋联网核",
+      "first": "cosmology-theology",
+      "grade": "B_check",
+      "pool_key": "omnipotent agent"
+    },
+    {
+      "key": "logical notions",
+      "source": "—",
+      "source_lang": "",
+      "target": "逻辑概念",
+      "basis": "范畴论与逻辑哲学通行译“逻辑概念”（logical notion）；检索 2026-12-29 确认；首见 category-theory；凭据类型：学界惯例＋联网核",
+      "first": "category-theory",
+      "grade": "B_check",
+      "pool_key": "logical notions"
+    },
+    {
+      "key": "rational capacities",
+      "source": "—",
+      "source_lang": "",
+      "target": "理性能力",
+      "basis": "行动哲学通行译“理性能力”（rational capacity）；检索 2026-12-29 确认；首见 compatibilism；凭据类型：学界惯例＋联网核",
+      "first": "compatibilism",
+      "grade": "B_check",
+      "pool_key": "rational capacities"
+    },
+    {
+      "key": "greatest happiness",
+      "source": "—",
+      "source_lang": "",
+      "target": "最大幸福",
+      "basis": "功利主义通行译“最大幸福”（greatest happiness，边沁原理）；检索 2026-12-29 确认；首见 consequentialism；凭据类型：学界惯例＋联网核",
+      "first": "consequentialism",
+      "grade": "B_check",
+      "pool_key": "greatest happiness"
+    },
+    {
+      "key": "spacetime structure",
+      "source": "—",
+      "source_lang": "",
+      "target": "时空结构",
+      "basis": "物理学哲学通行译“时空结构”（spacetime structure）；检索 2026-12-29 确认；首见 cosmology；凭据类型：学界惯例＋联网核",
+      "first": "cosmology",
+      "grade": "B_check",
+      "pool_key": "spacetime structure"
+    },
+    {
+      "key": "morally permissible",
+      "source": "—",
+      "source_lang": "",
+      "target": "道德上可允许",
+      "basis": "规范伦理学通行表述，指行为不违反道德义务因而可被许可；核证 2026-12-29（哲学中国网《论正当：一种元伦理学的解读》以“可允许／应当允许”释 permissible；库内 permission＝许可、moral obligation＝道德义务 同族）；首见 camus.md:109；凭据类型：联网文献核",
+      "first": "camus",
+      "grade": "B_check",
+      "pool_key": "morally permissible"
+    },
+    {
+      "key": "water",
+      "source": "—",
+      "source_lang": "",
+      "target": "水",
+      "basis": "亚氏化学四元素之一，指以冷与湿为基本性质、可与他物化合的单纯物体；核证 2026-12-29（亚里士多德《范畴篇》与《生灭论》汉译本以“水”对译 element 之一；库内无 water 键，四元素整体未入册）；首见 chemistry.md:26；凭据类型：联网译本核",
+      "first": "chemistry",
+      "grade": "B_check",
+      "pool_key": "water"
+    },
+    {
+      "key": "religious faith",
+      "source": "—",
+      "source_lang": "",
+      "target": "宗教信仰",
+      "basis": "宗教哲学通行译“宗教信仰”（religious faith）；检索 2026-12-29 确认；首见 concept-religion；凭据类型：学界惯例＋联网核",
+      "first": "concept-religion",
+      "grade": "B_check",
+      "pool_key": "religious faith"
+    },
+    {
+      "key": "multiple realization",
+      "source": "—",
+      "source_lang": "",
+      "target": "多重可实现性",
+      "basis": "心灵哲学通行译“多重可实现性”（multiple realization）；检索 2026-12-29 确认；首见 consciousness；凭据类型：学界惯例＋联网核",
+      "first": "consciousness",
+      "grade": "B_check",
+      "pool_key": "multiple realization"
+    },
+    {
+      "key": "dynamical systems",
+      "source": "—",
+      "source_lang": "",
+      "target": "动力系统",
+      "basis": "数学与科学哲学通行译“动力系统”（dynamical system）；检索 2026-12-29 确认；首见 causal-explanation-science；凭据类型：学界惯例＋联网核",
+      "first": "causal-explanation-science",
+      "grade": "B_check",
+      "pool_key": "dynamical systems"
+    },
+    {
+      "key": "ten categories",
+      "source": "—",
+      "source_lang": "",
+      "target": "十范畴",
+      "basis": "亚里士多德研究通行译“十范畴”（ten categories）；检索 2026-12-29 确认；首见 categories；凭据类型：学界惯例＋联网核",
+      "first": "categories",
+      "grade": "B_check",
+      "pool_key": "ten categories"
+    },
+    {
+      "key": "metaphysical possibility",
+      "source": "—",
+      "source_lang": "",
+      "target": "形而上学可能性",
+      "basis": "模态形而上学通行译“形而上学可能性”（metaphysical possibility）；检索 2026-12-29 确认；首见 consciousness-representational；凭据类型：学界惯例＋联网核",
+      "first": "consciousness-representational",
+      "grade": "B_check",
+      "pool_key": "metaphysical possibility"
+    },
+    {
+      "key": "modal properties",
+      "source": "—",
+      "source_lang": "",
+      "target": "模态性质",
+      "basis": "模态形而上学通行译“模态性质”（modal property）；检索 2026-12-29 确认；首见 causation-physics；凭据类型：学界惯例＋联网核",
+      "first": "causation-physics",
+      "grade": "B_check",
+      "pool_key": "modal properties"
+    },
+    {
+      "key": "golden mountain",
+      "source": "—",
+      "source_lang": "",
+      "target": "金山",
+      "basis": "语言哲学通行例示（golden mountain，迈农式不存在对象例）；中译“金山”；检索 2026-12-29 确认；首见 consciousness-intentionality；凭据类型：学界惯例＋联网核",
+      "first": "consciousness-intentionality",
+      "grade": "B_check",
+      "pool_key": "golden mountain"
+    },
+    {
+      "key": "created beings",
+      "source": "—",
+      "source_lang": "",
+      "target": "受造存在者",
+      "basis": "中世纪与宗教哲学通行译“受造存在者”（created being）；检索 2026-12-29 确认；首见 campanella；凭据类型：学界惯例＋联网核",
+      "first": "campanella",
+      "grade": "B_check",
+      "pool_key": "created beings"
+    },
+    {
+      "key": "ousia",
+      "source": "—",
+      "source_lang": "",
+      "target": "实体（ousia）",
+      "basis": "希腊语本原词，中译“实体”或音译“乌西亚”，与 hypostasis 对举；检索 2026-12-29 确认；首见 christiantheology-philosophy；凭据类型：学界惯例＋联网核",
+      "first": "christiantheology-philosophy",
+      "grade": "B_check",
+      "pool_key": "ousia"
+    },
+    {
+      "key": "phenomenal concepts",
+      "source": "—",
+      "source_lang": "",
+      "target": "现象概念",
+      "basis": "意识研究通行译“现象概念”（phenomenal concept）；检索 2026-12-29 确认；首见 consciousness-intentionality；凭据类型：学界惯例＋联网核",
+      "first": "consciousness-intentionality",
+      "grade": "B_check",
+      "pool_key": "phenomenal concepts"
+    },
+    {
+      "key": "inclusive care",
+      "source": "—",
+      "source_lang": "",
+      "target": "兼爱",
+      "basis": "墨家核心概念通行译“兼爱”（inclusive care）；检索 2026-12-29 确认；首见 chinese-metaphysics；凭据类型：学界惯例＋联网核",
+      "first": "chinese-metaphysics",
+      "grade": "B_check",
+      "pool_key": "inclusive care"
+    },
+    {
+      "key": "Morning Star",
+      "source": "—",
+      "source_lang": "",
+      "target": "晨星",
+      "basis": "弗雷格式例示，中译“晨星”（Morning Star，与 Evening Star 对举）；检索 2026-12-29 确认；首见 consciousness-intentionality；凭据类型：学界惯例＋联网核",
+      "first": "consciousness-intentionality",
+      "grade": "B_check",
+      "pool_key": "Morning Star"
+    },
+    {
+      "key": "type token",
+      "source": "—",
+      "source_lang": "",
+      "target": "类型—个例",
+      "basis": "心灵哲学与语言哲学通行译“类型—个例”（type–token distinction，原键缺连接符）；检索 2026-12-29 确认；首见 concepts；凭据类型：学界惯例＋联网核＋键形核",
+      "first": "concepts",
+      "grade": "B_check",
+      "pool_key": "type token"
+    },
+    {
+      "key": "Newtonian physics",
+      "source": "—",
+      "source_lang": "",
+      "target": "牛顿物理学",
+      "basis": "科学史通行译“牛顿物理学”（Newtonian physics）；检索 2026-12-29 确认；首见 cassirer；凭据类型：学界惯例＋联网核",
+      "first": "cassirer",
+      "grade": "B_check",
+      "pool_key": "Newtonian physics"
+    },
+    {
+      "key": "conversational implicatures",
+      "source": "—",
+      "source_lang": "",
+      "target": "会话隐涵",
+      "basis": "语用学通行译“会话隐涵”（conversational implicature，格莱斯术语）；检索 2026-12-29 确认；首见 compositionality；凭据类型：学界惯例＋联网核",
+      "first": "compositionality",
+      "grade": "B_check",
+      "pool_key": "conversational implicatures"
+    },
+    {
+      "key": "belief states",
+      "source": "—",
+      "source_lang": "",
+      "target": "信念状态",
+      "basis": "心灵哲学通行（belief state 通译“信念状态”）；首见 clinical-research；凭据类型：学界惯例",
+      "first": "clinical-research",
+      "grade": "A_direct",
+      "pool_key": "belief states"
+    },
+    {
+      "key": "divine action",
+      "source": "—",
+      "source_lang": "",
+      "target": "神圣行动",
+      "basis": "宗教哲学通行译“神圣行动”（divine action）；检索 2026-12-29 确认；首见 cosmological-argument；凭据类型：学界惯例＋联网核",
+      "first": "cosmological-argument",
+      "grade": "B_check",
+      "pool_key": "divine action"
+    },
+    {
+      "key": "dispositional properties",
+      "source": "—",
+      "source_lang": "",
+      "target": "倾向性质",
+      "basis": "形而上学通行译“倾向性质”（dispositional property）；检索 2026-12-29 确认；首见 ceteris-paribus；凭据类型：学界惯例＋联网核",
+      "first": "ceteris-paribus",
+      "grade": "B_check",
+      "pool_key": "dispositional properties"
+    },
+    {
+      "key": "modal status",
+      "source": "—",
+      "source_lang": "",
+      "target": "模态地位",
+      "basis": "模态形而上学通行译“模态地位”（modal status）；检索 2026-12-29 确认；首见 clarke；凭据类型：学界惯例＋联网核",
+      "first": "clarke",
+      "grade": "B_check",
+      "pool_key": "modal status"
+    },
+    {
+      "key": "infinite sets",
+      "source": "—",
+      "source_lang": "",
+      "target": "无限集",
+      "basis": "概念可立且译形有库内既有用例：计算复杂性理论以问题为有限组合对象之无限集（infinite sets of finite combinatorial objects）；译“无限集”，zh/a/axiom-choice.md“无限集都有一个可数子集”、zh/l/logic-preference.md“无限集”同用；首见 computational-complexity.md:69；凭据类型：原文语境核＋库内译形核",
+      "first": "computational-complexity",
+      "grade": "A_direct",
+      "pool_key": "infinite sets"
+    },
+    {
+      "key": "celestial bodies",
+      "source": "—",
+      "source_lang": "",
+      "target": "天体",
+      "basis": "概念可立且译形有库内既有用例：文艺复兴自然哲学以天体为有感知的宇宙构件（原文 some entities such as celestial bodies and light possess a sense）；译“天体”，“天体”在库内 zh/e/environmental-aesthetics.md、zh/n/newton-principia.md 等篇同用；首见 campanella.md:31；凭据类型：原文语境核＋库内译形核；2026-12-30 复核更正：本件 registered 合计未超 cap=4，「跨片 cap 超限」属误标，恢复 registered（ADR-0145）",
+      "first": "campanella",
+      "grade": "A_direct",
+      "pool_key": "celestial bodies"
+    },
+    {
+      "key": "sexual difference",
+      "source": "—",
+      "source_lang": "",
+      "target": "性别差异",
+      "basis": "概念可立且译形经核证：伊利格瑞《性差异的伦理学》（张念译，南京大学出版社 2022）立“性差异／性别差异”二形，聂康妮、马林刚《伊利格瑞性差异理论对身体的阐述、拆解与重构》（青岛大学学报 2025）通篇作“性别差异”；2026-12-29 联网检索（Exa），未标审定；首见 catharine-macaulay.md:199；凭据类型：联网检索核证（Exa，2026-12-29）",
+      "first": "catharine-macaulay",
+      "grade": "B_check",
+      "pool_key": "sexual difference"
+    },
+    {
+      "key": "moral discourse",
+      "source": "—",
+      "source_lang": "",
+      "target": "道德话语",
+      "basis": "概念可立且译形有库内既有用例：指以道德评价与规范主张为内容的言语实践；译“道德话语”，zh/h/habermas.md 全篇 4 处用“道德话语”；首见 chinese-logic-language.md:333；凭据类型：库内译形核＋原文语境核",
+      "first": "chinese-logic-language",
+      "grade": "A_direct",
+      "pool_key": "moral discourse"
+    },
+    {
+      "key": "singular proposition",
+      "source": "—",
+      "source_lang": "",
+      "target": "单称命题",
+      "basis": "概念可立且译形有库内既有用例：奎因式“以特定对象为成分的命题”在库内 zh/p/propositions-singular.md 篇题即作“单称命题”（4 处）；首见 consciousness-representational.md:79；凭据类型：库内译形核＋原文语境核",
+      "first": "consciousness-representational",
+      "grade": "A_direct",
+      "pool_key": "singular proposition"
+    },
+    {
+      "key": "modal knowledge",
+      "source": "—",
+      "source_lang": "",
+      "target": "模态知识",
+      "basis": "概念可立且译形经核证：王文方《对 Williamson 模态知识方法论的质疑》（《哲学与文化》第 47 卷第 8 期，2020）题名与关键词作“模態知識”；段玲玲、翟玉章《威廉姆森的模态认识论：一种温和的模态怀疑论》（《河南师范大学学报》2022 年第 6 期）作“形而上学模态知识”；2026-12-29 联网检索（Exa），未标审定；首见 counterfactuals.md:112；凭据类型：联网检索核证（Exa，2026-12-29）",
+      "first": "counterfactuals",
+      "grade": "B_check",
+      "pool_key": "modal knowledge"
+    },
+    {
+      "key": "normative concepts",
+      "source": "—",
+      "source_lang": "",
+      "target": "规范性概念",
+      "basis": "概念可立且译形经核证：陈康《道德实在论能否回答规范性问题？——科斯嘉与帕菲特之争》（《中国社会科学院大学学报》2025 年第 3 期）明言“帕菲特坚持认为，规范性概念自成一体”；江畅《对“元伦理学难题”的一种尝试性回答》（《山东社会科学》2013 年第 9 期）用“规范性”与“道德概念”对举；2026-12-29 联网检索（Exa），未标审定；首见 concept-evil.md:51；凭据类型：联网检索核证（Exa，2026-12-29）",
+      "first": "concept-evil",
+      "grade": "B_check",
+      "pool_key": "normative concepts"
+    },
+    {
+      "key": "mere means",
+      "source": "—",
+      "source_lang": "",
+      "target": "单纯手段",
+      "basis": "概念可立且译形经核证：康德人性公式“绝不仅仅当作手段”（niemals bloss als Mittel，李秋零译《康德著作全集》第 4 卷，中国人民大学出版社 2005，第 437 页），俞吾金《如何理解康德关于“人是目的”的观念？》（《哲学动态》2011 年第 5 期）专论该公式；研究伦理语境下 participants as mere means 同指；2026-12-29 联网检索（Exa），未标审定；首见 clinical-research.md:29；凭据类型：联网检索核证（Exa，2026-12-29）",
+      "first": "clinical-research",
+      "grade": "B_check",
+      "pool_key": "mere means"
+    },
+    {
+      "key": "valid inference",
+      "source": "—",
+      "source_lang": "",
+      "target": "有效推理",
+      "basis": "概念可立且译形经核证：《逻辑学（第二版）》（高等教育出版社，2018，ISBN 978-7-04-050089-9）第四章第四节列“有效公式与有效推理”；陈波《逻辑哲学研究》以“有效的推理／无效的推理”论推理有效性；2026-12-29 联网检索（Exa），未标审定；首见 chinese-logic-language.md:131（另 :135、:139、:289、:361）；凭据类型：原文语境核＋联网译形核（2026-12-29）",
+      "first": "chinese-logic-language",
+      "grade": "B_check",
+      "pool_key": "valid inference"
+    },
+    {
+      "key": "abstract ideas",
+      "source": "—",
+      "source_lang": "",
+      "target": "抽象观念",
+      "basis": "概念可立且译形经核证：洛克《人类理解论》关文运译（商务印书馆，1983）作“抽象观念”；贾克防《重新解释洛克的抽象学说》（《山西大学学报（哲学社会科学版）》2015 年第 38 卷第 2 期，7–12 页）关键词作“抽象观念”；原文 Locke’s abstract ideas 正指洛克抽象学说；2026-12-29 联网检索（Exa），未标审定；首见 chinese-translate-interpret.md:53；凭据类型：原文语境核＋联网译形核（2026-12-29）",
+      "first": "chinese-translate-interpret",
+      "grade": "B_check",
+      "pool_key": "abstract ideas"
+    },
+    {
+      "key": "noun phrases",
+      "source": "—",
+      "source_lang": "",
+      "target": "名词短语",
+      "basis": "概念可立且译形经核证：人民教育出版社中学语文室《中学教学语法系统提要（试用）》（1984）3.1 节立“名词短语”为短语类型之一（“名词短语以名词为主体”）；原文 noun phrases 指动词所带的名词性论元；2026-12-29 联网检索（Exa），未标审定；首见 chinese-logic-language.md:243；凭据类型：原文语境核＋联网译形核（2026-12-29）",
+      "first": "chinese-logic-language",
+      "grade": "B_check",
+      "pool_key": "noun phrases"
+    },
+    {
+      "key": "simpliciter",
+      "source": "—",
+      "source_lang": "",
+      "target": "绝对地（simpliciter）",
+      "basis": "经院哲学拉丁副词，中译“绝对地”或“单纯地”，与 secundum quid 对举；检索 2026-12-29 确认；首见 cardano；凭据类型：学界惯例＋联网核",
+      "first": "cardano",
+      "grade": "B_check",
+      "pool_key": "simpliciter"
+    },
+    {
+      "key": "public good",
+      "source": "—",
+      "source_lang": "",
+      "target": "公共善",
+      "basis": "政治哲学通行译“公共善”（public good）；检索 2026-12-29 确认；首见 chinese-social-political；凭据类型：学界惯例＋联网核",
+      "first": "chinese-social-political",
+      "grade": "B_check",
+      "pool_key": "public good"
+    },
+    {
+      "key": "cognitive process",
+      "source": "—",
+      "source_lang": "",
+      "target": "认知过程",
+      "basis": "心灵哲学与认知科学通行（cognitive process 通译“认知过程”）；首见 chinese-epistemology；凭据类型：学界惯例",
+      "first": "chinese-epistemology",
+      "grade": "A_direct",
+      "pool_key": "cognitive process"
+    },
+    {
+      "key": "cognitive states",
+      "source": "—",
+      "source_lang": "",
+      "target": "认知状态",
+      "basis": "心灵哲学通行译“认知状态”（cognitive state，复数形同义）；检索 2026-12-29 确认；首见 comparative-cognition；凭据类型：学界惯例＋联网核",
+      "first": "comparative-cognition",
+      "grade": "B_check",
+      "pool_key": "cognitive states"
+    },
+    {
+      "key": "subject term",
+      "source": "—",
+      "source_lang": "",
+      "target": "主词项",
+      "basis": "逻辑学通行译“主词项”（subject term，与 predicate term 对举）；检索 2026-12-29 确认；首见 category-mistakes；凭据类型：学界惯例＋联网核",
+      "first": "category-mistakes",
+      "grade": "B_check",
+      "pool_key": "subject term"
+    },
+    {
+      "key": "white horse",
+      "source": "—",
+      "source_lang": "",
+      "target": "白马",
+      "basis": "中国逻辑史通行（white horse 指公孙龙“白马非马”论题中的白马）；检索 2026-12-29 确认；首见 chinese-epistemology；凭据类型：学界惯例＋联网核",
+      "first": "chinese-epistemology",
+      "grade": "B_check",
+      "pool_key": "white horse"
+    },
+    {
+      "key": "coordinate system",
+      "source": "—",
+      "source_lang": "",
+      "target": "坐标系",
+      "basis": "数学与物理通行译“坐标系”（coordinate system）；检索 2026-12-29 确认；首见 chinese-translate-interpret；凭据类型：学界惯例＋联网核",
+      "first": "chinese-translate-interpret",
+      "grade": "B_check",
+      "pool_key": "coordinate system"
+    },
+    {
+      "key": "unmoved mover",
+      "source": "—",
+      "source_lang": "",
+      "target": "不动的推动者",
+      "basis": "亚里士多德与中世纪哲学通行译“不动的推动者”（unmoved mover）；检索 2026-12-29 确认；首见 cosmological-argument；凭据类型：学界惯例＋联网核",
+      "first": "cosmological-argument",
+      "grade": "B_check",
+      "pool_key": "unmoved mover"
+    },
+    {
+      "key": "simple substances",
+      "source": "—",
+      "source_lang": "",
+      "target": "单质",
+      "basis": "化学史与化学哲学通行译“单质”（simple substance，拉瓦锡术语）；检索 2026-12-29 确认；首见 chemistry；凭据类型：学界惯例＋联网核",
+      "first": "chemistry",
+      "grade": "B_check",
+      "pool_key": "simple substances"
+    },
+    {
+      "key": "epistemic access",
+      "source": "—",
+      "source_lang": "",
+      "target": "认知通道",
+      "basis": "认识论通行译“认知通道”或“认知接近”（epistemic access）；检索 2026-12-29 确认；首见 causation-physics；凭据类型：学界惯例＋联网核",
+      "first": "causation-physics",
+      "grade": "B_check",
+      "pool_key": "epistemic access"
+    },
+    {
+      "key": "perceptual knowledge",
+      "source": "—",
+      "source_lang": "",
+      "target": "知觉知识",
+      "basis": "认识论通行译“知觉知识”（perceptual knowledge）；检索 2026-12-29 确认；首见 common-knowledge；凭据类型：学界惯例＋联网核",
+      "first": "common-knowledge",
+      "grade": "B_check",
+      "pool_key": "perceptual knowledge"
+    },
+    {
+      "key": "modal notions",
+      "source": "—",
+      "source_lang": "",
+      "target": "模态概念",
+      "basis": "逻辑与形而上学通行译“模态概念”（modal notion，复数形同义）；检索 2026-12-29 确认；首见 causation-regularity；凭据类型：学界惯例＋联网核",
+      "first": "causation-regularity",
+      "grade": "B_check",
+      "pool_key": "modal notions"
+    },
+    {
+      "key": "distinct perception",
+      "source": "—",
+      "source_lang": "",
+      "target": "清晰分明知觉",
+      "basis": "笛卡尔研究通行译“清晰分明的知觉”（distinct perception，与 clear 对举）；检索 2026-12-29 确认；首见 certainty；凭据类型：学界惯例＋联网核",
+      "first": "certainty",
+      "grade": "B_check",
+      "pool_key": "distinct perception"
+    },
+    {
+      "key": "qualitative properties",
+      "source": "—",
+      "source_lang": "",
+      "target": "质性",
+      "basis": "科学哲学通行译“质性”（qualitative property，与 quantitative 对举）；检索 2026-12-29 确认；首见 ceteris-paribus；凭据类型：学界惯例＋联网核",
+      "first": "ceteris-paribus",
+      "grade": "B_check",
+      "pool_key": "qualitative properties"
+    },
+    {
+      "key": "descriptive psychology",
+      "source": "—",
+      "source_lang": "",
+      "target": "描述心理学",
+      "basis": "现象学通行译“描述心理学”（descriptive psychology，胡塞尔术语）；检索 2026-12-29 确认；首见 consciousness-intentionality；凭据类型：学界惯例＋联网核",
+      "first": "consciousness-intentionality",
+      "grade": "B_check",
+      "pool_key": "descriptive psychology"
+    },
+    {
+      "key": "theoretical entities",
+      "source": "—",
+      "source_lang": "",
+      "target": "理论实体",
+      "basis": "科学哲学通行译“理论实体”（theoretical entity）；检索 2026-12-29 确认；首见 cosmology-30s；凭据类型：学界惯例＋联网核",
+      "first": "cosmology-30s",
+      "grade": "B_check",
+      "pool_key": "theoretical entities"
+    },
+    {
+      "key": "prime number",
+      "source": "—",
+      "source_lang": "",
+      "target": "素数",
+      "basis": "数学通行译“素数”（prime number，与 cellular-automata 的复数形同指，本片二处同键异形）；检索 2026-12-29 确认；首见 consciousness；凭据类型：学界惯例＋联网核",
+      "first": "consciousness",
+      "grade": "B_check",
+      "pool_key": "prime number"
+    },
+    {
+      "key": "electromagnetic field",
+      "source": "—",
+      "source_lang": "",
+      "target": "电磁场",
+      "basis": "物理学通行译“电磁场”（electromagnetic field）；检索 2026-12-29 确认；首见 causation-backwards；凭据类型：学界惯例＋联网核",
+      "first": "causation-backwards",
+      "grade": "B_check",
+      "pool_key": "electromagnetic field"
+    },
+    {
+      "key": "finite sets",
+      "source": "—",
+      "source_lang": "",
+      "target": "有限集",
+      "basis": "集合论通行译“有限集”（finite set，复数形同义）；检索 2026-12-29 确认；首见 church-turing；凭据类型：学界惯例＋联网核",
+      "first": "church-turing",
+      "grade": "B_check",
+      "pool_key": "finite sets"
+    },
+    {
+      "key": "phenomenal states",
+      "source": "—",
+      "source_lang": "",
+      "target": "现象状态",
+      "basis": "意识研究通行译“现象状态”（phenomenal state，复数形同义）；检索 2026-12-29 确认；首见 chisholm；凭据类型：学界惯例＋联网核",
+      "first": "chisholm",
+      "grade": "B_check",
+      "pool_key": "phenomenal states"
+    },
+    {
+      "key": "efficient causation",
+      "source": "—",
+      "source_lang": "",
+      "target": "效能因（动力因）",
+      "basis": "中世纪与近代哲学通行译“效能因”或“动力因”（efficient causation）；检索 2026-12-29 确认；首见 clauberg；凭据类型：学界惯例＋联网核",
+      "first": "clauberg",
+      "grade": "B_check",
+      "pool_key": "efficient causation"
+    },
+    {
+      "key": "universal instantiation",
+      "source": "—",
+      "source_lang": "",
+      "target": "全称示例",
+      "basis": "逻辑学通行译“全称示例”（universal instantiation，推理规则）；检索 2026-12-29 确认；首见 church；凭据类型：学界惯例＋联网核",
+      "first": "church",
+      "grade": "B_check",
+      "pool_key": "universal instantiation"
+    },
+    {
+      "key": "situation semantics",
+      "source": "—",
+      "source_lang": "",
+      "target": "情境语义学",
+      "basis": "语言哲学通行译“情境语义学”（situation semantics）；检索 2026-12-29 确认；首见 computational-linguistics；凭据类型：学界惯例＋联网核",
+      "first": "computational-linguistics",
+      "grade": "B_check",
+      "pool_key": "situation semantics"
+    },
+    {
+      "key": "essential properties",
+      "source": "—",
+      "source_lang": "",
+      "target": "本质属性",
+      "basis": "形而上学通行译“本质属性”（essential property，复数形同义）；检索 2026-12-29 确认；首见 cancer；凭据类型：学界惯例＋联网核",
+      "first": "cancer",
+      "grade": "B_check",
+      "pool_key": "essential properties"
+    },
+    {
+      "key": "morally relevant",
+      "source": "—",
+      "source_lang": "",
+      "target": "道德上相关的",
+      "basis": "伦理与行动哲学通行译“道德上相关的”（morally relevant）；检索 2026-12-29 确认；首见 capability-approach；凭据类型：学界惯例＋联网核",
+      "first": "capability-approach",
+      "grade": "B_check",
+      "pool_key": "morally relevant"
+    },
+    {
+      "key": "rational agent",
+      "source": "—",
+      "source_lang": "",
+      "target": "理性行动者",
+      "basis": "行动哲学与决策论通行译“理性行动者”（rational agent）；检索 2026-12-29 确认；首见 causation-probabilistic；凭据类型：学界惯例＋联网核",
+      "first": "causation-probabilistic",
+      "grade": "B_check",
+      "pool_key": "rational agent"
+    },
+    {
+      "key": "thick concepts",
+      "source": "—",
+      "source_lang": "",
+      "target": "厚概念",
+      "basis": "元伦理学通行译“厚概念”（thick concept，与 thin 对举）；检索 2026-12-29 确认；首见 critical-theory；凭据类型：学界惯例＋联网核",
+      "first": "critical-theory",
+      "grade": "B_check",
+      "pool_key": "thick concepts"
+    },
+    {
+      "key": "final causes",
+      "source": "—",
+      "source_lang": "",
+      "target": "目的因",
+      "basis": "亚里士多德四因说通行译“目的因”（final cause，复数形同义）；检索 2026-12-29 确认；首见 causation-medieval；凭据类型：学界惯例＋联网核",
+      "first": "causation-medieval",
+      "grade": "B_check",
+      "pool_key": "final causes"
+    },
+    {
+      "key": "divine command",
+      "source": "—",
+      "source_lang": "",
+      "target": "神圣命令",
+      "basis": "宗教哲学通行译“神圣命令”（divine command，神圣命令论核心）；检索 2026-12-29 确认；首见 clarke；凭据类型：学界惯例＋联网核",
+      "first": "clarke",
+      "grade": "B_check",
+      "pool_key": "divine command"
+    },
+    {
+      "key": "mental event",
+      "source": "—",
+      "source_lang": "",
+      "target": "心理事件",
+      "basis": "心灵哲学通行译“心理事件”（mental event）；检索 2026-12-29 确认；首见 consciousness-higher；凭据类型：学界惯例＋联网核",
+      "first": "consciousness-higher",
+      "grade": "B_check",
+      "pool_key": "mental event"
+    },
+    {
+      "key": "lower bound",
+      "source": "—",
+      "source_lang": "",
+      "target": "下界",
+      "basis": "数学与计算理论通行译“下界”（lower bound，与 upper bound 对举）；检索 2026-12-29 确认；首见 church-turing；凭据类型：学界惯例＋联网核",
+      "first": "church-turing",
+      "grade": "B_check",
+      "pool_key": "lower bound"
+    },
+    {
+      "key": "null hypothesis",
+      "source": "—",
+      "source_lang": "",
+      "target": "零假设",
+      "basis": "统计学通行译“零假设”（null hypothesis）；检索 2026-12-29 确认；首见 cognition-animal；凭据类型：学界惯例＋联网核",
+      "first": "cognition-animal",
+      "grade": "B_check",
+      "pool_key": "null hypothesis"
+    },
+    {
+      "key": "entailment relation",
+      "source": "—",
+      "source_lang": "",
+      "target": "蕴涵关系",
+      "basis": "逻辑学通行译“蕴涵关系”（entailment relation）；检索 2026-12-29 确认；首见 certainty；凭据类型：学界惯例＋联网核",
+      "first": "certainty",
+      "grade": "B_check",
+      "pool_key": "entailment relation"
+    },
+    {
+      "key": "primitive recursive functions",
+      "source": "—",
+      "source_lang": "",
+      "target": "原始递归函数",
+      "basis": "可计算性理论通行译“原始递归函数”（primitive recursive function，复数形同义）；检索 2026-12-29 确认；首见 church-turing；凭据类型：学界惯例＋联网核",
+      "first": "church-turing",
+      "grade": "B_check",
+      "pool_key": "primitive recursive functions"
+    },
+    {
+      "key": "complex numbers",
+      "source": "—",
+      "source_lang": "",
+      "target": "复数",
+      "basis": "数学通行译“复数”（complex number，复数形同义，注意与“数”的复数形区分）；检索 2026-12-29 确认；首见 computational-linguistics；凭据类型：学界惯例＋联网核",
+      "first": "computational-linguistics",
+      "grade": "B_check",
+      "pool_key": "complex numbers"
+    },
+    {
+      "key": "linguistic community",
+      "source": "—",
+      "source_lang": "",
+      "target": "语言共同体",
+      "basis": "语言哲学通行译“语言共同体”（linguistic community）；检索 2026-12-29 确认；首见 compositionality；凭据类型：学界惯例＋联网核",
+      "first": "compositionality",
+      "grade": "B_check",
+      "pool_key": "linguistic community"
+    },
+    {
+      "key": "syntactic structure",
+      "source": "—",
+      "source_lang": "",
+      "target": "句法结构",
+      "basis": "语言学通行译“句法结构”（syntactic structure）；检索 2026-12-29 确认；首见 category-mistakes；凭据类型：学界惯例＋联网核",
+      "first": "category-mistakes",
+      "grade": "B_check",
+      "pool_key": "syntactic structure"
+    }
+  ],
+  "mapped_existing": [
+    {
+      "key": "target systems",
+      "note": "科学哲学与建模通行译“目标系统”（target system，与 model 对举）；检索 2026-12-29 确认（本库已收 target system 单数，此处复数同义）",
+      "first": "chaos"
+    },
+    {
+      "key": "true belief",
+      "note": "认知论核心组合；核查 2026-12-29 台湾师范大学 Tim Lane 英汉哲学术语对照表以“真信念”对译 true belief，库内 true beliefs＝真信念、justified true belief＝被证成的真信念 同族；单数形与库内复数形同指，按变体并键不另立；首见 certainty.md:45；凭据类型：联网词表核（不认“审定”）",
+      "first": "certainty"
+    },
+    {
+      "key": "social relations",
+      "note": "能力进路的转换因素之一，指人与人之间相互依存、塑造可行能力的制度与文化纽带；核查 2026-12-29 库内 social relation＝社会关系 与 social relationship 同族；本条为复数变体，按并键处理不另立；首见 capability-approach.md:93；凭据类型：在册比对核",
+      "first": "capability-approach"
+    },
+    {
+      "key": "Economic Analysis",
+      "note": "法哲学通行分支名，指以效率与激励等经济范畴分析法律规则的方法；库内另有 legal philosophy: economic analysis of law＝法哲学：法律的经济分析 为整键；本条为截头形，不另立；首见 contract-law.md:99；凭据类型：在册比对核",
+      "first": "contract-law"
+    },
+    {
+      "key": "material substances",
+      "note": "形而上学通行（material substance 复数形，本库已收单数 material substance；同义不另立）",
+      "first": "clarke"
+    },
+    {
+      "key": "moral obligations",
+      "note": "复数变体：库内已登记 moral obligation＝道德义务（亦作 moral duties），本键为复数形，申请并键至 moral obligation＝道德义务、不另立；原文语境为 cp-reading of moral obligations；首见 ceteris-paribus.md:463；凭据类型：在册比对核",
+      "first": "ceteris-paribus"
+    },
+    {
+      "key": "moral norms",
+      "note": "复数变体：库内已登记 moral norm＝道德规范，本键仅复数化，申请并键至 moral norm＝道德规范、不另立；首见 callicles-thrasymachus.md:90；凭据类型：在册比对核",
+      "first": "callicles-thrasymachus"
+    },
+    {
+      "key": "substantial forms",
+      "note": "复数变体：库内已登记 substantial form＝实体形式（拉丁 forma substantialis），本键为复数形，申请并键至 substantial form＝实体形式、不另立；首见 cardano.md:19；凭据类型：在册比对核",
+      "first": "cardano"
+    },
+    {
+      "key": "God’s knowledge",
+      "note": "所有格变体：库内已登记 divine knowledge＝神的知识（术语库同），本键为 God’s 所有格形，同指一物，申请并键至 divine knowledge＝神的知识、不另立；首见 clarke.md:71；凭据类型：在册比对核",
+      "first": "clarke"
+    },
+    {
+      "key": "dharmas",
+      "note": "复数变体：库内已登记 dharma / dharmas＝法（佛教语境；亦作“达摩”），本键为已在册键的组成形，申请并键至 dharma / dharmas、不另立；首见 chinese-metaphysics.md:150；凭据类型：在册比对核",
+      "first": "chinese-metaphysics"
+    },
+    {
+      "key": "primary qualities",
+      "note": "复数变体：库内已登记 primary quality＝第一性质（与 secondary qualities 第二性质对举），本键为复数形，申请并键至 primary quality＝第一性质、不另立；首见 chemistry.md:28；凭据类型：在册比对核",
+      "first": "chemistry"
+    },
+    {
+      "key": "objects",
+      "note": "复数变体：库内已登记 object＝对象，本键为 categories 语境下 objects (individual substances) 的泛形，申请并键至 object＝对象、不另立；首见 categories.md:7；凭据类型：在册比对核",
+      "first": "categories"
+    },
+    {
+      "key": "possible world semantics",
+      "note": "单复数变体：库内已登记 possible worlds semantics＝可能世界语义学，本键为单数形，申请并键至 possible worlds semantics＝可能世界语义学、不另立；首见 causation-counterfactual.md:7；凭据类型：在册比对核",
+      "first": "causation-counterfactual"
+    },
+    {
+      "key": "utility functions",
+      "note": "复数变体：库内已登记 utility function＝效用函数，本键为复数形，申请并键至 utility function＝效用函数、不另立；首见 contractarianism-contemporary.md:129；凭据类型：在册比对核",
+      "first": "contractarianism-contemporary"
+    },
+    {
+      "key": "physical property",
+      "note": "单数变体：库内已登记 physical properties＝物理属性（术语库键 physical properties），本键为单数形，申请并键、不另立；首见 color.md:29；凭据类型：在册比对核",
+      "first": "color"
+    },
+    {
+      "key": "mathematical structures",
+      "note": "复数变体：库内已登记 mathematical structure＝数学结构，本键为复数形，申请并键、不另立；首见 category-theory.md:104；凭据类型：在册比对核",
+      "first": "category-theory"
+    },
+    {
+      "key": "efficient causes",
+      "note": "复数变体：库内已登记 efficient cause＝动力因（术语库键 efficient cause），本键为复数形，申请并键、不另立；首见 causation-medieval.md:115；凭据类型：在册比对核",
+      "first": "causation-medieval"
+    },
+    {
+      "key": "conscious experiences",
+      "note": "复数变体：库内已登记 conscious experience＝意识经验，本键为复数形，申请并键、不另立；首见 consciousness-animal.md:27；凭据类型：在册比对核",
+      "first": "consciousness-animal"
+    },
+    {
+      "key": "moral standards",
+      "note": "复数变体：库内已登记 moral standard＝道德标准，本键为复数形，申请并键、不另立；首见 chinese-mind.md:69；凭据类型：在册比对核",
+      "first": "chinese-mind"
+    },
+    {
+      "key": "intellectual virtues",
+      "note": "复数变体：库内已登记 intellectual virtue＝理智德性，本键为复数形，申请并键、不另立；首见 corruption.md:7；凭据类型：在册比对核",
+      "first": "corruption"
+    },
+    {
+      "key": "intentional actions",
+      "note": "复数变体：库内已登记 intentional action＝意向行动，本键为复数形，申请并键、不另立；首见 computer-science.md:56；凭据类型：在册比对核",
+      "first": "computer-science"
+    },
+    {
+      "key": "declarative sentences",
+      "note": "复数变体：库内已登记 declarative sentence＝陈述句（审定语言学名词 04.155），本键为复数形，申请并键、不另立；首见 church.md:247；凭据类型：在册比对核",
+      "first": "church"
+    },
+    {
+      "key": "created substances",
+      "note": "复数变体：库内已登记 created substance＝被造实体，本键为复数形，申请并键、不另立；首见 clauberg.md:188；凭据类型：在册比对核",
+      "first": "clauberg"
+    },
+    {
+      "key": "Simpson’s paradox",
+      "note": "已在册：库内键形为 Simpson’s Paradox＝辛普森悖论（术语库 114968 行；词汇表 2026-11-23 亦收），本键仅大小写与小写化不同，按在册比对、不另立；首见 causation-probabilistic.md:190；凭据类型：在册比对核",
+      "first": "causation-probabilistic"
+    },
+    {
+      "key": "Mechanistic explanations",
+      "note": "复数变体：库内已登记 mechanistic explanation＝机械论解释（亦作“机制说明”），本键为复数形，申请并键、不另立；首见 causal-explanation-science.md:9；凭据类型：在册比对核",
+      "first": "causal-explanation-science"
+    },
+    {
+      "key": "differential equations",
+      "note": "复数变体：库内已登记 differential equation＝微分方程，本键为复数形，申请并键、不另立；首见 cellular-automata.md:527；凭据类型：在册比对核",
+      "first": "cellular-automata"
+    },
+    {
+      "key": "existential quantifiers",
+      "note": "复数变体：库内已登记 existential quantifier＝存在量词，本键为复数形，申请并键、不另立；首见 category-theory.md:155；凭据类型：在册比对核",
+      "first": "category-theory"
+    },
+    {
+      "key": "mental images",
+      "note": "复数变体：库内已登记 mental imagery＝心理意象（术语库键 mental imagery；词汇表 2026-11-25 收），本键为复数形、同指一物，申请并键至 mental imagery＝心理意象、不另立；首见 carnap.md:153（另 :163、:169）；凭据类型：在册比对核",
+      "first": "carnap"
+    },
+    {
+      "key": "constitutive rules",
+      "note": "复数变体：库内已登记 constitutive rule＝构成性规则（术语库键 constitutive rule；zh/shu-yu-biao.md:1753，与 regulative rule＝调节性规则对举），本键为复数形，申请并键、不另立；首见 convention.md:231（另 :423）；凭据类型：在册比对核",
+      "first": "convention"
+    },
+    {
+      "key": "non-existent objects",
+      "note": "复数＋连字符变体：库内已登记 nonexistent object＝不存在对象（术语库键 nonexistent object；zh/shu-yu-biao.md:6798），本键为复数形（原文作 non-existent objects），申请并键、不另立；首见 consciousness-intentionality.md:139；凭据类型：在册比对核",
+      "first": "consciousness-intentionality"
+    },
+    {
+      "key": "genuine knowledge",
+      "note": "在册比对：库内已登记 zhenzhi＝真知（genuine knowledge）（术语库键 zhenzhi；zh/shu-yu-biao.md:11324），原文正以“genuine knowledge”（*zhen* *zhi*）括注王阳明用语，本键即该在册键的英文形，申请并键至 zhenzhi、不另立；首见 chinese-epistemology.md:61（另 :83、:169、:225）；凭据类型：在册比对核",
+      "first": "chinese-epistemology"
+    },
+    {
+      "key": "human right",
+      "note": "单数变体：库内已登记 human rights＝人权（术语库键 human rights），原文作 a fundamental human right（:133）、the universal human right（:137），与复数键同指一物，申请并键、不另立；首见 citizenship.md:133（另 :137、:103、:153、:167、:187）；凭据类型：在册比对核",
+      "first": "citizenship"
+    },
+    {
+      "key": "structural equations",
+      "note": "复数变体：库内已登记 structural equation＝结构方程（术语库键 structural equation；zh/shu-yu-biao.md:9567 据审定名词库，2026-11-19），本键为复数形，申请并键、不另立；首见 causal-models.md:636；凭据类型：在册比对核",
+      "first": "causal-models"
+    },
+    {
+      "key": "moral facts",
+      "note": "复数变体：本库已收单数 moral fact＝道德事实，同义无别，不另立；首见 confucianism-modern；凭据类型：在册比对核",
+      "first": "confucianism-modern"
+    },
+    {
+      "key": "modal logics",
+      "note": "复数变体：本库已收单数 modal logic＝模态逻辑，同义无别，不另立；首见 computational-linguistics；凭据类型：在册比对核",
+      "first": "computational-linguistics"
+    },
+    {
+      "key": "perceptual experiences",
+      "note": "复数变体：本库已收单数 perceptual experience＝知觉经验，同义无别，不另立；首见 closure-epistemic；凭据类型：在册比对核",
+      "first": "closure-epistemic"
+    },
+    {
+      "key": "propositional functions",
+      "note": "复数变体：本库已收单数 propositional function＝命题函项，同义无别，不另立；首见 church；凭据类型：在册比对核",
+      "first": "church"
+    },
+    {
+      "key": "moral intuitions",
+      "note": "复数变体：本库已收单数 moral intuition＝道德直觉，同义无别，不另立；首见 chinese-mind；凭据类型：在册比对核",
+      "first": "chinese-mind"
+    },
+    {
+      "key": "human persons",
+      "note": "复数变体，与 human person 同指（本库已收单数），不另立；首见 clarke；凭据类型：在册比对核",
+      "first": "clarke"
+    },
+    {
+      "key": "prime numbers",
+      "note": "复数变体：本片同概念已登记 prime number＝素数，同义无别，不另立；首见 cellular-automata；凭据类型：同片比对核",
+      "first": "cellular-automata"
+    },
+    {
+      "key": "counterfactual conditionals",
+      "note": "复数变体：本库已收单数 counterfactual conditional＝反事实条件句，同义无别，不另立；首见 causation-counterfactual；凭据类型：在册比对核",
+      "first": "causation-counterfactual"
+    },
+    {
+      "key": "truth tables",
+      "note": "复数变体：本库已收单数 truth table＝真值表，同义无别，不另立；首见 computational-complexity；凭据类型：在册比对核",
+      "first": "computational-complexity"
+    },
+    {
+      "key": "proper part",
+      "note": "与在册 proper parts＝固有部分 同义（单数形），不另立；首见 callicles-thrasymachus；凭据类型：在册／同片比对核",
+      "first": "callicles-thrasymachus"
+    },
+    {
+      "key": "infinite set",
+      "note": "跨片同键降级：sq5 已判 infinite sets＝无限集（registered），本片同概念单数形不另立；首见 causation-physics；凭据类型：跨片比对核",
+      "first": "causation-physics"
+    }
+  ],
+  "person": [
+    {
+      "name": "political philosophers",
+      "first": "capability-approach",
+      "note": "人物群称，非术语；首见 capability-approach"
+    },
+    {
+      "name": "social scientists",
+      "first": "cell-biology",
+      "note": "人物群称，非术语；首见 cell-biology"
+    },
+    {
+      "name": "Aristotle himself",
+      "first": "consequence-medieval",
+      "note": "人名＋反身代词，非术语；首见 consequence-medieval"
+    },
+    {
+      "name": "logical positivists",
+      "first": "categories",
+      "note": "人物群称（学派成员），归 person_line；首见 categories"
+    },
+    {
+      "name": "modern philosophers",
+      "first": "campanella",
+      "note": "人物群称，非术语；首见 campanella"
+    },
+    {
+      "name": "American philosophers",
+      "first": "cassirer",
+      "note": "人物群称，非术语；首见 cassirer"
+    },
+    {
+      "name": "young children",
+      "first": "childhood",
+      "note": "人物群称，非术语；首见 childhood；凭据类型：键形核"
+    },
+    {
+      "name": "van Benthem",
+      "first": "chinese-logic-language",
+      "note": "人名：原文为合著者引证（Liu, Seligman, and van Benthem 2011）；persons.tbx 已收 van Benthem, Johan（荷兰，1949–），中文名约翰·范本特姆；首见 chinese-logic-language:141；凭据类型：人名库比对核"
+    },
+    {
+      "name": "Van Norden",
+      "first": "chinese-epistemology",
+      "note": "人名：原文合引 Van Norden 2000；persons.tbx 已收 van Norden, B.W.（美国，汉名万百安）；首见 chinese-epistemology:127；凭据类型：人名库比对核"
+    },
+    {
+      "name": "logical empiricists",
+      "first": "cassirer",
+      "note": "学派成员群称，归 person_line；首见 cassirer；凭据类型：键形核"
+    },
+    {
+      "name": "Ancient philosophers",
+      "first": "cambridge-platonists",
+      "note": "人物群称，非术语；首见 cambridge-platonists；凭据类型：键形核"
+    },
+    {
+      "name": "ancient Greeks",
+      "first": "cognitive-science",
+      "note": "人物群称，非术语；首见 cognitive-science；凭据类型：键形核"
+    },
+    {
+      "name": "identity theorist",
+      "first": "chinese-room",
+      "note": "人物群称（同一论者），归 person_line；首见 chinese-room；凭据类型：键形核"
+    },
+    {
+      "name": "computer scientists",
+      "first": "causation-regularity",
+      "note": "人物群称，非术语；首见 causation-regularity；凭据类型：键形核"
+    },
+    {
+      "name": "disabled people",
+      "first": "cloning",
+      "note": "人物群称，非术语；首见 cloning；凭据类型：键形核"
+    },
+    {
+      "name": "von Neumann’s",
+      "first": "cellular-automata",
+      "note": "人名所有格片段（截断），非术语；首见 cellular-automata；凭据类型：键形核"
+    },
+    {
+      "name": "John Duns Scotus",
+      "first": "conscience-medieval",
+      "note": "人名（邓斯·司各脱），归 person_line 交 I29 核（本库或已收）；首见 conscience-medieval；凭据类型：人名库比对核"
+    },
+    {
+      "name": "research participants",
+      "first": "clinical-research",
+      "note": "人物群称，非术语；首见 clinical-research；凭据类型：键形核"
+    },
+    {
+      "name": "German Idealists",
+      "first": "cudworth",
+      "note": "学派成员群称，归 person_line；首见 cudworth；凭据类型：键形核"
+    },
+    {
+      "name": "feminist philosophers",
+      "first": "capability-approach",
+      "note": "学派成员群称，归 person_line；首见 capability-approach；凭据类型：键形核"
+    },
+    {
+      "name": "Stuart Mill",
+      "first": "ceteris-paribus",
+      "note": "人名（约翰·斯图亚特·密尔），归 person_line 交 I29 核；首见 ceteris-paribus；凭据类型：人名库比对核"
+    },
+    {
+      "name": "direct realist",
+      "first": "consciousness-temporal",
+      "note": "学派成员单数（直接实在论者），归 person_line；首见 consciousness-temporal；凭据类型：键形核"
+    },
+    {
+      "name": "Plato Aristotle",
+      "first": "collins",
+      "note": "人名并列无连接词（键形异常），归 person_line；首见 collins；凭据类型：人名库比对核"
+    },
+    {
+      "name": "Kant himself",
+      "first": "cassirer",
+      "note": "人名＋反身代词，非术语；首见 cassirer；凭据类型：键形核"
+    },
+    {
+      "name": "van Dalen",
+      "first": "continuity",
+      "note": "人名（Dirk van Dalen，数学史家），归 person_line 交 I29 核；首见 continuity；凭据类型：人名库比对核"
+    },
+    {
+      "name": "modern scholars",
+      "first": "chinese-legalism",
+      "note": "人物群称，非术语；首见 chinese-legalism；凭据类型：键形核"
+    },
+    {
+      "name": "moral realists",
+      "first": "culture-cogsci",
+      "note": "学派成员群称，归 person_line；首见 culture-cogsci；凭据类型：键形核"
+    },
+    {
+      "name": "ordinary speakers",
+      "first": "categories",
+      "note": "人物群称，非术语；首见 categories；凭据类型：键形核"
+    },
+    {
+      "name": "natural philosophers",
+      "first": "campanella",
+      "note": "人物群称，归 person_line；首见 campanella；凭据类型：键形核"
+    },
+    {
+      "name": "fictional characters",
+      "first": "camus",
+      "note": "人物群称，非术语；首见 camus；凭据类型：键形核"
+    },
+    {
+      "name": "young man",
+      "first": "civil-disobedience",
+      "note": "人物泛称，非术语；首见 civil-disobedience；凭据类型：键形核"
+    },
+    {
+      "name": "Zhu Xi’s",
+      "first": "chinese-change",
+      "note": "人名所有格片段（朱熹的），非术语；首见 chinese-change；凭据类型：键形核"
+    },
+    {
+      "name": "natural philosopher",
+      "first": "clauberg",
+      "note": "人物泛称（自然哲学家），归 person_line；首见 clauberg；凭据类型：键形核"
+    },
+    {
+      "name": "Cook Wilson’s",
+      "first": "collingwood",
+      "note": "人名所有格片段（库克·威尔逊的），非术语；首见 collingwood；凭据类型：键形核"
+    }
+  ],
+  "work": [
+    {
+      "title": "Space Time",
+      "first": "cassirer",
+      "note": "术语性不足：德语 Raum und Zeit 的英文转写，属著作名片段；首见 cassirer"
+    },
+    {
+      "title": "collected works",
+      "first": "carnap",
+      "note": "出版语（Collected Works），属书目，非术语；首见 carnap"
+    },
+    {
+      "title": "Kant’s Account",
+      "first": "cohen",
+      "note": "所有格结构（指康德某论述），属论述名不入术语库；首见 cohen"
+    },
+    {
+      "title": "Einstein’s theory",
+      "first": "cassirer",
+      "note": "所有格结构（指爱因斯坦理论），属理论名归 work_line 口径待统；首见 cassirer"
+    },
+    {
+      "title": "Aristotle’s works",
+      "first": "campanella",
+      "note": "所有格著作集合，属书目归 work_line；首见 campanella；凭据类型：键形核"
+    },
+    {
+      "title": "Aristotle’s view",
+      "first": "common-good",
+      "note": "所有格结构（亚里士多德的观点），非术语；首见 common-good；凭据类型：键形核"
+    },
+    {
+      "title": "Kant’s Views",
+      "first": "clarke",
+      "note": "所有格结构（首字母大写疑为标题），属论述名归 work_line；首见 clarke；凭据类型：键形核"
+    },
+    {
+      "title": "Kant’s conception",
+      "first": "cassirer",
+      "note": "所有格结构（康德的构想），属论述名归 work_line；首见 cassirer；凭据类型：键形核"
+    },
+    {
+      "title": "PH",
+      "first": "carneades",
+      "note": "书名缩写：Sextus Empiricus 的 Pyrrhoneae hypotyposes（原文括注 henceforward *PH*）；工作行、不入术语；首见 carneades:49；凭据类型：书名还原核"
+    },
+    {
+      "title": "summa",
+      "first": "consequence-medieval",
+      "note": "书名通称（summa 指《神学大全》类著作），属书目归 work_line；首见 consequence-medieval；凭据类型：键形核"
+    },
+    {
+      "title": "Plato’s Timaeus",
+      "first": "cudworth",
+      "note": "所有格著作名（《蒂迈欧篇》），属书目归 work_line；首见 cudworth；凭据类型：键形核"
+    },
+    {
+      "title": "Women’s Rights",
+      "first": "catharine-macaulay",
+      "note": "著作／运动名（首字母大写），属专名不入术语库；首见 catharine-macaulay；凭据类型：键形核"
+    },
+    {
+      "title": "Women Philosophers",
+      "first": "conway",
+      "note": "书名／群体名（首字母大写），属专名不入术语库；首见 conway；凭据类型：键形核"
+    },
+    {
+      "title": "Aristotle’s Logic",
+      "first": "chinese-logic-language",
+      "note": "所有格著作／学说名，属专名归 work_line；首见 chinese-logic-language；凭据类型：键形核"
+    },
+    {
+      "title": "Darwin’s theory",
+      "first": "cognition-animal",
+      "note": "所有格结构（达尔文理论），属理论名归 work_line；首见 cognition-animal；凭据类型：键形核"
+    },
+    {
+      "title": "Quaestiones super",
+      "first": "crathorn",
+      "note": "拉丁著作名片段（Quaestiones super… 截断），属书目归 work_line；首见 crathorn；凭据类型：键形核"
+    },
+    {
+      "title": "Aristotle’s Categories",
+      "first": "categories",
+      "note": "作品名：亚里士多德《范畴篇》（Categories），按作品行分流；库内 ren-ming-biao／shu-yu-biao 已用“范畴篇”（5 处），译形一致；首见 categories.md:313；凭据类型：作品名核＋库内译形核"
+    },
+    {
+      "title": "NE",
+      "first": "common-good",
+      "note": "作品缩写：NE 即亚里士多德《尼各马可伦理学》（NE 1166a1–33），按作品行分流；库内 ren-ming-biao／shu-yu-biao 已用“尼各马可伦理学”（5 处）；首见 common-good.md:81；凭据类型：作品缩写核＋库内译形核"
+    },
+    {
+      "title": "Gifford lectures",
+      "first": "creationism",
+      "note": "讲座系列名（Gifford Lectures，普兰丁格 2005 年于圣安德鲁斯开讲），按作品行分流；先例见 clarke 件 boyle lectures 判 work_line；首见 creationism.md:173；凭据类型：作品名核"
+    },
+    {
+      "title": "Euclid’s Elements",
+      "first": "chinese-logic-language",
+      "note": "作品名：欧几里得《几何原本》（利玛窦、徐光启 1607 年合译），按作品行分流；库内 zh/n/newton-principia.md、zh/shu-yu-biao.md 已用“几何原本”（3 处）；首见 chinese-logic-language.md:71（原文 Euclid’s *Elements*）；凭据类型：作品名核＋库内译形核"
+    },
+    {
+      "title": "Kant’s View",
+      "first": "cohen",
+      "note": "所有格结构（首字母大写疑为标题），属论述名归 work_line；首见 cohen；凭据类型：键形核"
+    },
+    {
+      "title": "Political Regime",
+      "first": "capitalism",
+      "note": "著作名（首字母大写），属书目归 work_line；首见 capitalism；凭据类型：键形核"
+    },
+    {
+      "title": "Plato’s Republic",
+      "first": "cicero",
+      "note": "所有格著作名（《理想国》），属书目归 work_line；首见 cicero；凭据类型：键形核"
+    },
+    {
+      "title": "Porphyry’s Isagoge",
+      "first": "consequence-medieval",
+      "note": "所有格著作名（《波菲利导论》），属书目归 work_line；首见 consequence-medieval；凭据类型：键形核"
+    },
+    {
+      "title": "Aristotle’s Metaphysics",
+      "first": "change",
+      "note": "所有格著作名（《形而上学》），属书目归 work_line；首见 change；凭据类型：键形核"
+    },
+    {
+      "title": "Political Writings",
+      "first": "campanella",
+      "note": "著作名（首字母大写），属书目归 work_line；首见 campanella；凭据类型：键形核"
+    },
+    {
+      "title": "Enquiry concerning",
+      "first": "collins",
+      "note": "著作名片段（Enquiry concerning… 截断），属书目归 work_line；首见 collins；凭据类型：键形核"
+    }
+  ],
+  "pool": []
+}
