@@ -136,3 +136,21 @@
   （CSS 字节变化触发 E17）。`zola-sep` `6b4f621`，发布 **`v3.2.1`**（`v3.2.1` 与 `v3` 均指向
   `6b4f621`，资产 `zola-sep-3.2.1.tar.gz`／`SHA256SUMS`）；CI 全绿、Pages 已部署，线上
   `build-info.json` `sha=6b4f621` 且 `css/layout.css` 已含覆盖规则。
+
+## 6 补记（2026-12-30 晚，缓存治理与部署扫描增量）
+
+- **主题缓存治理**：`zola-sep` `33ca62a` 新增 slim `[profile.dev]`、`tools/cache-budget.toml`
+  （对齐 ADR-0111 Q7 C 从宽档：总 4096 MiB、debug 3072、release 2048、覆盖率 1024、
+  release 顶层产物 10 MiB）与 `sepctl cache check|clean`；`f77fe13` 修复首版把 debug 产物与
+  `release/build`、`release/deps` 中间件套用 release 单文件上限导致正常开发构建即 36 项误报，
+  并让 `cache clean` 跳过包含运行中 `sepctl` 的受保护目录而非整体拒绝（dry-run 仍列清单）。
+  实测：隔离净构 debug 1116.8 MiB；全量重建后 total 3057.5 MiB 通过预算；`cargo test --workspace`
+  395 通过、clippy/fmt 绿；主题 CI（build/CodeQL）success。
+- **部署链缓存与渲染扫描**：壳仓 `7514869` 为站点构建与 docs 扫描器接入 Rust 产物缓存；
+  渲染残留扫描先因把 en 并入硬门导致 build 失败（run 52758869696），`757943e` 明确 en 为不阻断
+  报告并写明依据，部署 run 52762108130 success；随后内容仓 `e27326f9` 清理 en 89 页／339 处残留，
+  壳仓 `7763bee` 起 en 恢复硬门并保留显式 warning＋step summary。线上 `build-info.json` 核验
+  `sha=757943e…`、`/.well-known/security.txt` 200（Contact/Policy/Canonical 归属壳仓）。
+- **审计遗留复核**：`wp/sep2-gates-ci`／`wp/sep2b-checkers` 分支尚无提交，01 分册中 S2 类
+  “整改中”条目（SEP-037/038/040/041/042/044/051/052/054/055/056/057/058/045/046/049/059/062 等）
+  仍待落地；并行会话正在 `relations.rs`／`rust_live.rs` 等 WIP 中推进 P0/P1 项，本记录不代改。
