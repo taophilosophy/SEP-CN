@@ -1,0 +1,16 @@
+LicenseRef-All-Rights-Reserved
+
+This is a custom REUSE license identifier used by SEP-CN to mark third-party
+materials whose license does not grant a known open license, and for which
+SEP-CN does not claim copyright and does not grant BSD-2-Clause or any other
+open license.
+
+Applies to external reference translations archived under translations/
+(notably translations/ja/*.md and the non-SIF files under translations/zh/*.md,
+such as weixin-cn and zh-thepaper-2024 sources). Copyright and all other rights
+in those translations remain with their respective translators, authors,
+publishers, and source institutions.
+
+See NOTICE and baseline/xref/sources.json for per-source attribution and
+license records. If a rights holder objects to archiving, remove the material
+upon notice.

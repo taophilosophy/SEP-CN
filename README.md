@@ -38,9 +38,12 @@
 >
 >—— 联合主编：Edward N. Zalta 和 Uri Nodelman
 
-
 ## 许可证
 
 [开源地址](https://github.com/taophilosophy/SEP-CN)
 
-本项目使用 BSD-2-Clause 许可证授权。
+本项目许可分层说明：
+
+* **Rust 工具与项目自有治理文本**（`sep-core/`、`rules/`、`specs/` 与根目录治理文件等）：BSD-2-Clause。
+* **SEP 英文原文及本项目中文译文**：受 SEP 原许可约束，采用 CC BY-NC-SA 4.0（署名—非商业性使用—相同方式共享）。
+* **`translations/` 外部参考译本**：著作权与许可归各自原作者与来源机构所有，不以本仓 BSD 许可授权；来源与许可记录见 `NOTICE`、`REUSE.toml` 与 `baseline/xref/sources.json`。

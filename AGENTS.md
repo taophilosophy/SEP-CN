@@ -17,7 +17,7 @@
 ## 按任务类型的必读
 
 | 要做什么 | 先读 |
-| ---- | ---- |
+| -------- | ---- |
 | 收到新指令、需求含糊 | `rules/08-intent-first.md`：先复述目标、非目标与验收判据，再选手段；含糊先问不猜 |
 | 翻译、校对词条 | `rules/04-translation-workflow.md`（任务先行，状态机禁跳步）、`rules/02-style.md`、`rules/03-terminology.md`（含正反误用手册）、`rules/07-academic-norms.md`（含缺陷分类 A–D） |
 | 改目录、标题、结构 | `rules/01-repository-structure.md`：`zh/SUMMARY.md` 唯一数据源；词条为 `zh/<letter>/<slug>.md`（ADR-0009）；`zh/mu-lu-s.md` 为手编分类目录 |
@@ -52,8 +52,8 @@
 | Rust 禁 unsafe | 一律禁止 `unsafe`；crate 级 `#![forbid(unsafe_code)]`＋根 `Cargo.toml [workspace.lints.rust]`＋CI `clippy -D unsafe_code`，违者即红 | 用户 2026-11-30 全局要求；`rules/05/rust-engineering.md` §4 |
 | LLVM 原生工具链 | Windows 一律 `x86_64-pc-windows-gnullvm`＋llvm-mingw（clang 驱动 + lld）；**禁 MSVC 工具链**（不装／不用 BuildTools，不用 msvc 目标）；**不引入 GNU 工具**（不装 gcc／binutils／MSYS2）；本机 rustup 默认 host 为 gnullvm、仅保留滚动 stable；CI Windows 腿装钉版 llvm-mingw | 用户 2026-12-26 铁律；ADR-0134、`rules/05/rust-engineering.md` R2.5／R2.6 |
 | Rust 工程治理 | Q1 A：Tier A＋B；Q2 B：CI 白名单仅格式／分析／PDF；Q3 A：标准条款级对标不认证；Q4 C：workspace＋lib＋bin；Q5 C：滚动 stable、不钉版本；Q6 B：SPDX 3.0.1＋attestation＋checksum；Q7 C：预算从宽档；Q8 A：第三方 Rust 辅助工具允许（钉版／理由／可替换，不进 CI 白名单）；缓存／产物／清理有预算；W6（T063–T070）自 2026-12-04 起并入 `specs/073-residual-consolidation/` 收尾，Python 面已清零（ADR-0126）；状态以 073 任务书为准 | `rules/05/rust-engineering.md`、073 任务书 |
-| 单一事实源 | 结构 `zh/SUMMARY.md`、术语 `zh/shu-yu-biao.md`、人名 `zh/ren-ming-biao.md`、版本 `baseline/`、任务 `tasks/`、标准 `rules/standards.json`；不一致时修弱势方 | ADR-0012、ADR-0036 |
-| 流程先行 | 动笔前先建任务；先登记术语后使用；每步留 `evidence` | `rules/04`、`rules/03` |
+| 单一事实源 | 结构 `zh/SUMMARY.md`、术语 `baseline/termbase/terms.tbx`、人名 `baseline/termbase/persons.tbx`（`zh/shu-yu-biao.md`／`ren-ming-biao.md` 为 `sep termbase render` 装配产物，禁手改）、版本 `baseline/`、任务 `tasks/`、标准 `rules/standards.json`；不一致时修弱势方 | ADR-0106、ADR-0012 |
+| 流程先行 | 动笔前先建任务；术语经 `sep termbase` 写入 TBX 并 `sep termbase render` 后使用；每步留 `evidence` | `rules/04`、`rules/03`、ADR-0106 |
 | 提交纪律 | 小步提交、中文一行信息、只提交相关文件、直接提交 main；**提交即推**（自动 push；推前 fetch，落后先 pull --rebase；禁 force）；收工核对 `git log origin/main..main` 为空 | `rules/06`、ADR-0026、ADR-0059 |
 | 抓取失败显式化 | 4xx／5xx／超时退避重试并记录最终状态，禁止静默跳过；不设最小请求间隔（ADR-0069） | `rules/05` |
 | 抓取完整性 | 词条包内被引用资产必须齐备；`sep fetch audit` 闭包迭代至不动点，缺件自动补抓 | `sep fetch audit`、`rules/05` |

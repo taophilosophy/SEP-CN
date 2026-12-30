@@ -13,24 +13,23 @@
 
 1. **翻译 / 校对词条**：在 [PROGRESS.md](zh/PROGRESS.md) 与 `tasks/` 领取任务 → `sep task create <slug> --kind retranslate`（前置：词条已建英文基线）→ 按六道状态机推进（一校→二校→三校→初审→复审→终审，禁止跳步）→ 每步留 `evidence` 凭证 → 完成即提交（中文一行信息）。
 2. **新词条 / 新页面**：文件与路径由 ykla 统一创建；缺条目请开 issue。
-3. **术语**：先登记 `shu-yu-biao.md`（人名登记 `ren-ming-biao.md`）后使用（见 `rules/03-terminology.md`；ADR-0036 发布词汇表已并网删除）。
-4. **改结构 / 标题**：只改 `SUMMARY.md`，各文件 H1 由 CI 同步；分类目录 `mu-lu-s.md` 改动后跑 `sep check mulu`。
-5. **提交前**：跑 `sep check --all`（全部门禁 + 单元测试）；定点再用 `sep check style <改动文件>`；lint 用 `bunx markdownlint-cli2`。
+3. **术语 / 人名**：用 `sep termbase` 子命令先写入 `baseline/termbase/terms.tbx`（人名 `persons.tbx`），再跑 `sep termbase render` 生成 `zh/shu-yu-biao.md`（人名 `zh/ren-ming-biao.md`）后使用；两份 MD 是装配产物，禁手改（见 `rules/03-terminology.md`；ADR-0106）。
+4. **改结构 / 标题**：只改 `zh/SUMMARY.md`，再跑 `sep check summary --sync-headers` 在本地同步各文件 H1（`sep check summary` 与 CI 只校验不写回，ADR-0024）；分类目录 `mu-lu-s.md` 改动后跑 `sep check mulu`。
+5. **提交前**：跑 `sep check --all`（全部门禁，清单以 `sep check --list-gates` 为准，不含单元测试）；Rust 单元测试单独跑 `cargo test --locked`；定点再用 `sep check style <改动文件>`；lint 用 `bunx markdownlint-cli2`。
 
 ## 本地预览阅读站
 
-依赖与构建入口在构建壳 [taophilosophy.github.io](https://github.com/taophilosophy/taophilosophy.github.io)（本仓是其 `docs/` 子模块，ADR-0055）：
+依赖与构建入口在构建壳 [taophilosophy.github.io](https://github.com/taophilosophy/taophilosophy.github.io)（本仓是其 `docs/` 子模块，ADR-0055）。需要 Zola 0.23.6、Rust stable 与 Pagefind extended 就绪：
 
 ```sh
 git clone https://github.com/taophilosophy/taophilosophy.github.io
-cd taophilosophy.github.io && git submodule update --init && bun install
-cargo run --manifest-path builder/Cargo.toml --bin sep-site-builder -- --docs docs --out content --static static
-zola build             # 需 Zola 0.23.6 在 PATH
-pagefind --site public  # 可选：重建搜索索引
-bun run serve          # 本地预览
+cd taophilosophy.github.io && git submodule update --init
+cargo run --locked --release --manifest-path themes/zola-sep/tools/Cargo.toml -p sepctl -- \
+  site build --minify --check
+zola serve  # 本地预览
 ```
 
-本仓不持有 `package.json` / `bun.lock`，不在本仓跑包管理。包管理统一 bun（ADR-0014），不使用 npm / npx。构建细节（构建器、主题契约、搜索、URL 约定）见 [specs/072-zola-site/spec.md](specs/072-zola-site/spec.md)。
+本仓不持有 `package.json` / `bun.lock`，不在本仓跑包管理；构建壳与主题也已移除 `package.json` 与 Bun 脚本链。站点构建统一由主题的 Rust 工具 `sepctl` 完成（壳仓 CI 经主题复合 action `site-build` 安装 Zola／Rust／Pagefind 后执行 `sepctl site build --minify --check`）；旧 `builder/` 二进制、手跑 `zola build`／`pagefind` 与 `bun run serve` 已弃用。构建细节（构建器、主题契约、搜索、URL 约定）见 [specs/072-zola-site/spec.md](specs/072-zola-site/spec.md) 与 [rules/05/site.md](rules/05/site.md)。
 
 ## 历史说明
 
@@ -39,4 +38,4 @@ bun run serve          # 本地预览
 
 ## 许可
 
-工程产物使用 BSD-2-Clause；SEP 词条原文为 CC BY-NC-SA，译文项目沿用仓库现行许可与发布方式，“reprinted with permission” 图片在译文中标注来源。
+Rust 工具与项目自有治理文本使用 BSD-2-Clause；SEP 英文原文与本项目译文按 CC BY-NC-SA 4.0 发布；`translations/` 外部参考译本著作权与许可归各自原作者与来源（见 `NOTICE` 与 `REUSE.toml`），不以本仓 BSD 许可授权。“reprinted with permission” 图片在译文中标注来源。

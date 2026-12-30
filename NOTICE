@@ -18,4 +18,12 @@ Copyright (c) 2024-2026 ykla and contributors
 4. 图片与引文
    - “reprinted with permission”图片在译文中标注来源；引文与参考文献按学术规范照录并注明出处。
 
+5. `translations/` 外部参考译文
+   - `translations/<lang>/` 下的外部参考译文不是本项目产出，著作权与许可归各自原作者、译者与来源机构所有；本仓库不对其主张 BSD-2-Clause 或其他开源许可，也不以本项目许可再授权。
+   - 逐源归属、来源 URL、编者／译者与许可记录以 `baseline/xref/sources.json` 为单一事实源（每件译文对应 `source_id` 见 `baseline/xref/catalog.jsonl`，取证材料在 `baseline/xref/evidence/`）。
+   - 已入库译文的许可分组：
+     * `translations/pt/`（Série Investigação Filosófica／NEPFil-UFPel，Zenodo record 15522401）与 `translations/zh/*--zh-sif-ufpel-17203290.md`（SIF 第 38 册，Zenodo record 17203290）：CC BY 4.0（全文见 `LICENSES/CC-BY-4.0.txt`）。
+     * `translations/ja/`（早稲田法学 翻訳，早稲田大学法学会）与其余 `translations/zh/*.md`（weixin-cn 与 zh-thepaper-2024 来源）：未声明开放许可，标注 `LicenseRef-All-Rights-Reserved`（说明见 `LICENSES/LicenseRef-All-Rights-Reserved.txt`）；按既有裁定全文归档，权利人异议即撤回。
+   - `translations/README.md` 与 `translations/<lang>/.markdownlint-cli2.jsonc` 为项目自产的说明与 lint 配置（非第三方译文），随项目自有工具与治理文本按 BSD-2-Clause 标注；`translations/` 下第三方译文正文不标 BSD。
+
 如发现遗漏或错误的归属，请按 `.github/SECURITY.md` 或 issue 模板报告。

@@ -23,7 +23,7 @@
 | `baseline/` | 词条版本元数据清单（slug、版本日期、存档版名、SHA-256、抓取时间） | 是 |
 | `translations/` | 多语种**外部参考译文**正文：`translations/<lang>/<slug>--<source_id>.md`（`<lang>` 取语言短名：`zh`／`pt`／`ja`…；2026-12-26 由 `baseline/xref/texts/` 迁入，ADR-0133 §2.3c；保真由 `norm_sha256` 语义归一哈希钉住） | 是 |
 | `specs/`、`.specify/` | 工程规格与项目宪法（spec-kit 体系） | 是 |
-| `tools/` | 管线与治理脚本（Python，仅标准库） | 是 |
+| `tools/` | Rust `sep` 的数据表（`data/`）、黄金用例（`golden/`）、测试夹具（`tests/fixtures/`）与 Git hooks（`hooks/`）；`tools/*.py` 已清零退役（ADR-0126） | 是 |
 | `.github/` | CI 工作流与 lint 配置 | 是 |
 | `zh/fang-fa-lun/` | **已退役**（2026-11-15 归一化折叠：活条款入 rules/03/06/07，历史版本存 `rules/reference/`；仅存退役存根 README，ADR 历史链接保留） | 是 |
 | `en/` | 英文原文**转换镜像**：`en/<letter>/<slug>.md`，与 `html/` 文字一致（ADR-0009/0062）；图片存 `en/assets/<slug>/` | 是 |
@@ -41,7 +41,7 @@
 | `README.md` | 访客说明；不承载规则 | 是 |
 | `zh/RELEASE-NOTES.md` | 发布说明；按版本追加 | 是 |
 | `zh/PROGRESS.md` | 进度汇总（受控生成物，`sep progress` 输出，不手改） | 是 |
-| `public/` | 站点静态资产 | 是 |
+| `public/` | 站点自有静态资产（`favicon.ico`、`logo.svg`、`og-cover.png` 与 `symbols/` 图标） | 是 |
 | `rules/` | 全局规则与 ADR（宪法为上位；ADR 只追加） | 是 |
 | `package.json`、`bun.lock` | 历史豁免：依赖与构建入口已迁构建壳（ADR-0055） | 否 |
 | `node_modules/` | 本地依赖（可为指向构建壳的联接） | 否 |
@@ -52,7 +52,7 @@
 | `deny.toml` | cargo-deny 配置（C1 起由 `sep-core/` 移至根；T065） | 是 |
 | `rust-toolchain.toml` | Rust 工具链声明（C1 起由 `sep-core/` 移至根；ADR-0108／0109） | 是 |
 | `REUSE.toml` | REUSE 许可登记（T064） | 是 |
-| `LICENSES/` | 许可证全文（BSD-2-Clause／CC BY-NC-SA 4.0；T064） | 是 |
+| `LICENSES/` | 许可证全文（BSD-2-Clause／CC BY-NC-SA 4.0／CC BY 4.0／自定义 LicenseRef-All-Rights-Reserved；T064） | 是 |
 | `CHANGELOG.md` | 变更日志（Keep a Changelog 1.1.0；T064） | 是 |
 | `GOVERNANCE.md` | 治理规则（T064） | 是 |
 | `CITATION.cff` | 引用元数据（T064） | 是 |

@@ -2,14 +2,74 @@ version = 1
 SPDX-PackageName = "SEP-CN"
 SPDX-PackageDownloadLocation = "https://github.com/taophilosophy/SEP-CN"
 
+# 项目自有代码、治理文本与配置（BSD-2-Clause）
 [[annotations]]
-path = "**"
+path = [
+  ".cargo/**",
+  ".github/**",
+  ".specify/**",
+  ".zcode/**",
+  ".autocorrectrc",
+  ".editorconfig",
+  ".gitattributes",
+  ".gitbook.yaml",
+  ".gitignore",
+  ".markdownlint-cli2.jsonc",
+  "AGENTS.md",
+  "CHANGELOG.md",
+  "CITATION.cff",
+  "CODE_OF_CONDUCT.md",
+  "CONTRIBUTING.md",
+  "Cargo.lock",
+  "Cargo.toml",
+  "DEPENDENCIES.md",
+  "GOVERNANCE.md",
+  "LICENSE",
+  "NOTICE",
+  "README.md",
+  "REUSE.toml",
+  "clippy.toml",
+  "deny.toml",
+  "rust-toolchain.toml",
+  "rustfmt.toml",
+  "baseline/**",
+  "journal/**",
+  "public/**",
+  "rules/**",
+  "sep-core/**",
+  "specs/**",
+  "tasks/**",
+  "tools/**",
+]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2024-2026 ykla and contributors"
 SPDX-License-Identifier = "BSD-2-Clause"
 
+# SEP 英文原文及本项目中文译文（CC BY-NC-SA 4.0）
 [[annotations]]
 path = ["zh/**", "en/**", "html/**"]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2024-2026 ykla and contributors; Stanford Encyclopedia of Philosophy"
 SPDX-License-Identifier = "CC-BY-NC-SA-4.0"
+
+# translations/ 目录内的项目自产说明与 lint 配置（非第三方译文，随项目工具/治理文本 BSD-2-Clause；
+# translations/ 下第三方译文正文不在此列，零 BSD 命中指译文正文）
+[[annotations]]
+path = ["translations/README.md", "translations/*/.markdownlint-cli2.jsonc"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "Copyright (c) 2024-2026 ykla and contributors"
+SPDX-License-Identifier = "BSD-2-Clause"
+
+# 外部参考译本：未声明开放许可者，著作权归各自原作者／译者／机构（保留所有权利）
+[[annotations]]
+path = ["translations/ja/*.md", "translations/zh/*.md"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "Original translators, authors, and publishers (see NOTICE and baseline/xref/sources.json)"
+SPDX-License-Identifier = "LicenseRef-All-Rights-Reserved"
+
+# 外部参考译本：SIF／NEPFil-UFPel（Zenodo 元数据 CC BY 4.0）；置于 zh 通配之后以精确覆盖
+[[annotations]]
+path = ["translations/pt/*.md", "translations/zh/*--zh-sif-ufpel-17203290.md"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "Série Investigação Filosófica (SIF) / NEPFil-UFPel editors and translators"
+SPDX-License-Identifier = "CC-BY-4.0"
