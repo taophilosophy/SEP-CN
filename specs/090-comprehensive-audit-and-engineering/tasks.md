@@ -13,4 +13,4 @@
 | T09 | W4 规则／ADR／根文档修订 | 完成 | ADR-0147、`rules/05/*`、`CHANGELOG.md` 等 |
 | T10 | W5 >2000 行模块拆分与 `pub(crate)` 收窄 | 完成 | 6 个模块拆为目录；`results/implementation-log.md` §2 |
 | T11 | 回归（fmt／clippy／test／build／golden／check --all） | 完成 | `results/implementation-log.md` §3（test 全过、31/31 门、49/49 黄金） |
-| T12 | 提交、推送、远端 CI 验证 | 待办 | GitHub Actions run |
+| T12 | 提交、推送、远端 CI 验证 | 完成 | `a3489400`／`8e9e4652`／`499c121f` 已推；CI 六项全绿见 `results/implementation-log.md` §4 |

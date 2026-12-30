@@ -43,3 +43,5 @@
 
 - 提交：`a3489400`（整改主体）＋`8e9e4652`（证据回填），已 fast-forward 推送 `origin/main`（基点 `109927d6`）。
 - 首轮 CI（提交 `8e9e4652`）：仓库一致性矩阵、Markdown、CodeQL、sonar、Scorecard 全 success；Rust 内核失败于 Rustdoc（拆分后 `assembly::reassemble` 模块文档仍用方括号内链引用已收窄为 `pub(crate)` 的 `Reassembler`／`reassemble_article`，`-D warnings` 报 private_intra_doc_links）。修复：文档改为纯代码格式（不加内链），本地 `RUSTDOCFLAGS=-D warnings cargo doc --no-deps --locked` 与 clippy 全过。
+- 修复提交 `499c121f` 的 CI：Rust 内核（run 52834566201）、一致性矩阵（52834566263）、Markdown（52834566258）、Scorecard（52834566227）、sonar（52834566206）全 success；CodeQL（52834566129）因并发会话随后推送新提交 `2c036172` 被 concurrency 取消（非失败）。
+- 最新 main `2c036172`（含本系列全部提交）CI 六项全 success：Rust 内核 52835175721、仓库一致性矩阵 52835175659、Markdown 52835175694、CodeQL 52835175719、OpenSSF Scorecard 52835175744、sonar 52835175613。本实施记录补充提交推送后的 HEAD CI 见 GitHub Actions main 最新结论。
