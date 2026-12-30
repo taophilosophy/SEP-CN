@@ -14,4 +14,4 @@
 | T08 | Thorndike 两包（T1–T2）隔离实施、审核合并、回归 | 完成 | `102f8bb`、`2663918`、`5accc2e`、`fab382d`；331 测试通过、clippy/fmt 绿、CI（Ubuntu＋Windows）success |
 | T09 | 新 ADR（`0146`）与规格索引 `specs/README.md` 生成；SSOT 对齐 | 完成 | `rules/adr/0146-*.md`（`18df1a36`）、`specs/README.md`（`fbe20838` 后 `specs index --check` 通过） |
 | T10 | 审计报告分册落盘 | 完成 | `results/audit-2026-12-30/` 22 册 + `00-index.md` + `10-implementation-log.md`（`fbe20838` 起） |
-| T11 | 干净快照全量复算、壳仓指针同步与 Pages 线上实测、最终汇报 | 进行中 | `10-implementation-log.md` §2 |
+| T11 | 干净快照全量复算、壳仓指针同步与 Pages 线上实测、最终汇报 | 完成 | 四仓 CI 全绿（干净提交复算）；壳仓与演示站线上探针实测通过；`10-implementation-log.md` §2 |
