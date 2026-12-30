@@ -144,4 +144,5 @@
   1. 修复后新部署产物 `public/en` 跑上述扫描命令退出 0，输出 `pages_with_artifacts = 0`（`kinds` 为空）。
   2. 复核不引入新残留（`literal**`／`raw[^`／`md-link](`／`sentinel@@M` 均为 0），并记录修复提交与重生成范围。
   3. 通知壳仓维护方按 `deploy.yml` 注释升级：删除 en 步骤的 `continue-on-error: true` 与“报告”后缀，使 en 与 zh 同为硬门；升级后部署 run success。
+- 告警要求（2026-12-30 用户指令）：以后 en、zh 渲染残留等类似错误必须显式告警——壳仓 `deploy.yml` 已改为命中残留或扫描器异常时均输出 GitHub Actions `warning`（标题含语言与命中信息）并写入 step summary（命中页数、分类合计）；不再使用 `continue-on-error` 静默通过。en 维持不阻断，但每次命中都必须可见；zh 仍硬门。
 - 证据落盘：修复报告与复算结果放 `specs/073-residual-consolidation/results/`（命名沿用 073 约定），并在 `execution-log` 登记。
