@@ -2,7 +2,7 @@
  "exit_code": 0,
  "stderr_text": "",
  "stdout_json": {
-  "generated_at": "2026-12-21T11:52:04Z",
+  "generated_at": "2026-12-30T22:39:55Z",
   "upstream": {
    "items": 1877,
    "alias_rows": 653,
@@ -25,6 +25,6 @@
   "suspended": [],
   "assembly": null,
   "changed": false,
-  "snapshot": "20261221T091620Z-contents.html"
+  "snapshot": "20261230T222040Z-contents.html"
  }
 }

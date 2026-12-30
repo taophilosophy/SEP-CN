@@ -611,7 +611,7 @@
 * [文化 Culture (Patti Tamara Lenard)](c/culture.md)
   * [文化与认知科学 Culture and Cognitive Science (Daniel Kelly、Andreas De Block)](c/culture-cogsci.md)
 * [柯里悖论 Curry’s Paradox (Lionel Shapiro、Jc Beall)](c/curry-paradox.md)
-* [库萨的尼古拉 Cusanus, Nicolaus \[Nicolas of Cusa\] (Clyde Lee Miller)](c/cusanus.md)
+* [库萨的尼古拉 Cusanus, Nicolaus \[Nicolas of Cusa\] (Clyde Lee Miller、Francesco Bossoletti)](c/cusanus.md)
 * [昔勒尼学派 The Cyrenaics (Voula Tsouna)](c/cyrenaics.md)
 
 ## D

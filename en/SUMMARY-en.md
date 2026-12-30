@@ -594,7 +594,7 @@
 * [Culture (Patti Tamara Lenard)](c/culture.md)
   * [Culture and Cognitive Science (Daniel Kelly, Andreas De Block)](c/culture-cogsci.md)
 * [Curry’s Paradox (Lionel Shapiro, Jc Beall)](c/curry-paradox.md)
-* [Cusanus, Nicolaus \[Nicolas of Cusa\] (Clyde Lee Miller)](c/cusanus.md)
+* [Cusanus, Nicolaus \[Nicolas of Cusa\] (Clyde Lee Miller, Francesco Bossoletti)](c/cusanus.md)
 * [The Cyrenaics (Voula Tsouna)](c/cyrenaics.md)
 ## D
 

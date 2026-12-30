@@ -580,7 +580,7 @@ outline: [1, 6]
 
 ##### 库萨与帕特里齐
 
-* [库萨的尼古拉 Cusanus, Nicolaus \[Nicolas of Cusa\] (Clyde Lee Miller)](c/cusanus.md)
+* [库萨的尼古拉 Cusanus, Nicolaus \[Nicolas of Cusa\] (Clyde Lee Miller、Francesco Bossoletti)](c/cusanus.md)
 * [弗朗切斯科·帕特里齐 Francesco Patrizi (Fred Purnell)](p/patrizi.md)
 
 ##### 拜占庭流亡者

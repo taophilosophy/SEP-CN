@@ -203,3 +203,14 @@ cron `0 1,9,17 * * *`（北京 09:00／17:00／次日 01:00）；抓 contents.ht
 
 ### 验收
 `sep check catalog-network --gate` 五门全绿；`sep check --all` 28/28；`sep golden --all` 53/53；issue #73 由下一班巡检目录四方全等自动关闭。
+
+## 2026-12-30 issue #85 落地：cusanus 作者变更（Clyde Lee Miller → Clyde Lee Miller and Francesco Bossoletti）
+
+### 目录（catalog 层）
+巡检漂移一件（contents.html 四方巡检＋B3.2 装配全等）：`cusanus` 作者变更（上游词条页作者栏增补 Francesco Bossoletti，`new.html` 同日记 [REVISED: December 29, 2026]）。`fetch catalog` 落快照 `20261230T222040Z-contents.html`（main 1877／alias 653），`new_vs_baseline` added／removed／renamed／alias_changed 全 0，`baseline/catalog.json` 作者字段前移；`summary-report` add 0／remove 0（mapped 1877）；作者变更按上游词条页作者栏更新 SUMMARY／mu-lu-s 行文本＋zh H1 作者括号三处（作者括号按体例保留英文原名，多位作者以“、”分隔，与 model-theory／william-champeaux 先例一致）。
+
+### 账与门禁
+`catalog build-mulu`（1877 链接行／fixed 3387／head 8／tail 2）；`rebuild --build`（exact 2523／残差池 194）→ `--check` 装配 sha256 全等（`81a754ef…` ≡ 快照）；`catalog snapshot --write`（main 1877／alias 653）；`catalog bundle --write`（changed 0）；`convert summary --write`（en/SUMMARY.md 镜像）、`gen-en-summary`（en/SUMMARY-en.md 1877）。黄金重录 2 例（catalog_drift／check_catalog）。
+
+### 验收
+`sep check catalog-network --gate` 五门全绿；`sep check --all` 31/31；`sep golden --all` 49/49（另 4 例退役）；issue #85 由下一班巡检目录四方全等自动关闭。
