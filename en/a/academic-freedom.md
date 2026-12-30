@@ -160,7 +160,7 @@ Butler (2006)[^butler-2006], by contrast, emphasizes the extent to which such di
 
 In the two decades since Butler first made this argument, a still-small but steadily-growing share of analysts of academic freedom have reached similar conclusions, not necessarily following Butler’s own critical theory-inflected analysis but responding to the increased centrality of extramural political questions— including racial equality in the United States as well as the Israel/ Palestine conflict— to on-campus questions about academic freedom. The non-neutrality of social, political, and institutional status quo and the need for academic freedom to be structured in ways that especially protect its critics have been themes emphasized by Bérubé and Ruth (2022), Wong (2024)[^wong-2024], Thermitus (2024)[^thermitus-2024], and Campbell (2024)[^campbell-2024]. If this literature does not necessarily offer a clear institutional alternative to the disciplinary self-governance model, it does at least seem to offer an ethos that is in tension with it. The vision of academic freedom that it offers is one that will prioritize the protection of socially and politically radical or subversive views, and will treat disciplinary standards with a hermeneutics of suspicion when they threaten to constrain such views.
 
-This perspective is also relevant to the discussion of institutional neutrality below in section 6**.1.**
+This perspective is also relevant to the discussion of institutional neutrality below in section 6<strong>.1.</strong>
 
 ## 4. Extramural speech
 

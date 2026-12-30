@@ -279,7 +279,7 @@ Nor were these problems confined to Christian learned contexts: they were the su
 
 [^schmitt-1983]: –––, 1983, *Aristotle and the Renaissance*, Cambridge: Harvard University Press .
 
-[^schmitt-1984]: –––, 1984, *The Aristotelian Tradition and Renaissance Universities*, London: Variorum Reprints**.**
+[^schmitt-1984]: –––, 1984, *The Aristotelian Tradition and Renaissance Universities*, London: Variorum Reprints<strong>.</strong>
 
 [^schmitt-1985]: –––, 1985, “Aristotle among the Physicians”, in *The Medical Renaissance of the Sixteenth Century*, A. Wear, R.K. French, and I.M. Lonie (eds.), Cambridge: Cambridge University Press: pp. 1–15.
 

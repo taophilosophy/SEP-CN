@@ -18,6 +18,14 @@ static SCRIPT_STYLE_RE: LazyLock<Regex> =
 /// 数学公式（`$…$`／`$$…$$`）：公式里的 `](`、`**` 是 LaTeX 而非 Markdown 残留。
 static MATH_RE: LazyLock<FancyRegex> = LazyLock::new(|| FancyRegex::new(r"(?s)\$\$.*?\$\$|\$[^$\n]+\$").unwrap());
 static TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
+/// 只把“成对的未渲染强调”当残留：`**残留**`、`1**/P**` 命中；刻意保留的字面
+/// `(NAT**)`（上游 `\*\*`）没有闭合对，不算残留。
+static LIT_STAR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\*\*[^\s*][^*\s]*\*\*").unwrap());
+/// 完整脚注引用 `[^key]`；裸 `[^` 可能是正文记号。
+static RAW_FN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\^[A-Za-z0-9_-]+\]").unwrap());
+/// 完整 Markdown 链接 `](目标)`：目标须含路径/锚点/协议字符（`/`、`.`、`:`、`#`），
+/// 排除逻辑记号 `](x)` 与含空格的 `](x y)`。
+static MD_LINK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\]\([^)\s]*[./:#][^)\s]*\)").unwrap());
 
 fn text_of(path: &Path) -> Result<String, String> {
     let raw = std::fs::read_to_string(path).map_err(|e| format!("HTML 不可读 {}：{e}", path.display()))?;
@@ -102,13 +110,12 @@ pub fn scan_with_excludes(root: &Path, dir: Option<&str>, excludes: &[String]) -
             Err(e) => return scan_error("E_READ", e),
         };
         let rel = p.strip_prefix(&dist).unwrap_or(p).to_string_lossy().replace('\\', "/");
-        for (k, pat) in [
-            ("literal**", "**"),
-            ("raw[^", "[^"),
-            ("md-link](", "]("),
-            ("sentinel@@M", "@@M"),
+        for (k, v) in [
+            ("literal**", LIT_STAR_RE.find_iter(&s).count()),
+            ("raw[^", RAW_FN_RE.find_iter(&s).count()),
+            ("md-link](", MD_LINK_RE.find_iter(&s).count()),
+            ("sentinel@@M", s.matches("@@M").count()),
         ] {
-            let v = s.matches(pat).count();
             if v > 0 {
                 by_kind.entry(k).or_default().push((rel.clone(), v));
             }
@@ -165,11 +172,33 @@ mod tests {
         let dir = std::env::temp_dir().join(format!("sep-render-math-{}", std::process::id()));
         let _ = std::fs::create_dir_all(&dir);
         let f = dir.join("x.html");
-        std::fs::write(&f, "<p>$[\\lambda x](t)$ 与 $$[\\chi{!}](p)$$</p><p>真残留 ](bad)</p>").unwrap();
+        std::fs::write(
+            &f,
+            "<p>$[\\lambda x](t)$ 与 $$[\\chi{!}](p)$$</p><p>真残留 ](bad/path)</p>",
+        )
+        .unwrap();
         let (v, has) = scan(&dir, Some(dir.to_str().unwrap()));
         assert!(has);
         let kinds = &v["kinds"];
         assert_eq!(kinds["md-link]("]["total"], 1, "{kinds}");
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn ignores_intentional_literals_and_logic_notation() {
+        let dir = temp_dir("intentional");
+        std::fs::create_dir_all(&dir).unwrap();
+        std::fs::write(
+            dir.join("x.html"),
+            "<p>(NAT**)</p><p>[∀ x :W x ][∃ y :M y ]( x squeezed y )</p><p>(ibid., 122**)**</p>",
+        )
+        .unwrap();
+        let (v, has) = scan(&dir, Some(dir.to_str().unwrap()));
+        assert!(has, "{v}");
+        let kinds = &v["kinds"];
+        assert!(kinds.get("literal**").is_some(), "成对 ** 仍须命中：{kinds}");
+        assert!(kinds.get("md-link](").is_none(), "逻辑记号不应命中：{kinds}");
+        assert_eq!(kinds["literal**"]["total"], 1, "{kinds}");
         let _ = std::fs::remove_dir_all(&dir);
     }
 
@@ -200,7 +229,7 @@ mod tests {
         std::fs::write(dir.join("index.html"), "<p>root **残留**</p>").unwrap();
         std::fs::write(dir.join("a/ok.html"), "<p>ok</p>").unwrap();
         std::fs::write(dir.join("en/x.html"), "<p>[^en]</p>").unwrap();
-        std::fs::write(dir.join("zh/x.html"), "<p>](zh)</p>").unwrap();
+        std::fs::write(dir.join("zh/x.html"), "<p>](zh/page)</p>").unwrap();
         let excludes = vec!["en".to_string(), "zh".to_string()];
         let (v, has) = scan_with_excludes(&dir, Some(dir.to_str().unwrap()), &excludes);
         assert!(has);

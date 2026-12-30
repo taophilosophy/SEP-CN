@@ -222,7 +222,7 @@ Interpretations of mass-energy equivalence can be organized according to how the
 
 The only combination of answers to questions (1) and (2) that is inconsistent is to say that mass and energy are the same property of physical systems but that the conversion of mass into energy (or vice versa) is a genuine physical process. All the other three combinations of answers to questions (1) and (2) are viable and have been held, at one time or another, by physicists or philosophers as indicated by the examples given in Table 2.
 
-<table class="avoid-break cellpad-small hrulesTH hrulesfull vert-top avoid-break"> <thead> <tr> <td></td> <th class="left" scope="col"><em>Conversion</em></th> <th class="left" scope="col"><em>No Conversion</em></th> </tr> </thead> <tbody> <tr> <th class="left" scope="row"><em>Same Property</em></th> <td>X</td> <td>Torretti (1996)[^torretti-1996], Eddington (1929)[^eddington-1929]</td> </tr> <tr> <th class="left" scope="row"><em>Different Properties</em></th> <td>Rindler (1977)[^rindler-1977] <br /> (conversion is <em>possible</em>)</td> <td>Bondi &amp; Spurgin (1987)</td> </tr> </tbody> </table>
+<table class="avoid-break cellpad-small hrulesTH hrulesfull vert-top avoid-break"> <thead> <tr> <td></td> <th class="left" scope="col"><em>Conversion</em></th> <th class="left" scope="col"><em>No Conversion</em></th> </tr> </thead> <tbody> <tr> <th class="left" scope="row"><em>Same Property</em></th> <td>X</td> <td>Torretti (1996), Eddington (1929)</td> </tr> <tr> <th class="left" scope="row"><em>Different Properties</em></th> <td>Rindler (1977) <br /> (conversion is <em>possible</em>)</td> <td>Bondi &amp; Spurgin (1987)</td> </tr> </tbody> </table>
 
 *Table 2.* Interpretations of mass-energy equivalence
 

@@ -82,7 +82,7 @@ const KNOWN_DEAD_ANCHORS: [(&str, &str); 28] = [
     ("scientific-reduction", "ModSciRedMin"),
     ("experimental-philosophy", "ArguDive"),
 ];
-const INLINE_OK: [&str; 6] = ["sub", "sup", "br", "wbr", "span", "img"];
+const INLINE_OK: [&str; 8] = ["sub", "sup", "br", "wbr", "span", "img", "strong", "em"];
 
 #[derive(Serialize, Debug, Clone, PartialEq, Eq)]
 pub struct Issue {

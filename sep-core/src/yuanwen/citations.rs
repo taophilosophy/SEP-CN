@@ -464,6 +464,26 @@ fn math_ranges(s: &str) -> Vec<(usize, usize)> {
     out
 }
 
+/// 原样 HTML 表格区间（`<table …>` 到 `</table>`，大小写不敏感）。
+///
+/// Markdown 不会解析 HTML 块内部的 `[^key]`，在表格里追加脚注引用只会留下字面
+/// `[^key]`（computational-complexity 等 13 页判例），故跳过这些区间。
+fn html_table_ranges(s: &str) -> Vec<(usize, usize)> {
+    let lower = s.to_ascii_lowercase();
+    let mut ranges = Vec::new();
+    let mut from = 0usize;
+    while let Some(p) = lower[from..].find("<table") {
+        let start = from + p;
+        let Some(q) = lower[start..].find("</table>") else {
+            break;
+        };
+        let end = start + q + "</table>".len();
+        ranges.push((start, end));
+        from = end;
+    }
+    ranges
+}
+
 /// 文内引用组后追加 `[^key]`；返回 (新文本, 追加数, 命中 key 集)。
 pub fn link_citations(md_text: &str, keys: &[CiteKey]) -> (String, usize, HashSet<String>) {
     let mut imgs: Vec<String> = Vec::new();
@@ -481,6 +501,7 @@ pub fn link_citations(md_text: &str, keys: &[CiteKey]) -> (String, usize, HashSe
         })
         .to_string();
     let math = math_ranges(&stashed);
+    let tables = html_table_ranges(&stashed);
     let mut insertions: BTreeMap<usize, Vec<String>> = BTreeMap::new();
     let mut used: HashSet<String> = HashSet::new();
     let mut count = 0usize;
@@ -536,6 +557,10 @@ pub fn link_citations(md_text: &str, keys: &[CiteKey]) -> (String, usize, HashSe
             }
             None => ge,
         };
+        // 原样 HTML 表格内部不追加：Markdown 不解析 HTML 块里的 `[^key]`。
+        if tables.iter().any(|&(a, b)| insert_at >= a && insert_at <= b) {
+            continue;
+        }
         // 幂等：紧跟插入位置的既有标记序列里已有的键不重复插入（原样 HTML 表格等）。
         let after = &stashed[insert_at..];
         let mut existing: Vec<&str> = Vec::new();

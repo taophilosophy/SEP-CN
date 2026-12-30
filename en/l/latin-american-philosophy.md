@@ -238,7 +238,7 @@ The authors would like to acknowledge the thoughtful advice of an anonymous revi
 
 [^femenías-2007]: Femenías, María Luisa and Amy Oliver, 2007, *Feminist Philosophy in Latin America and Spain*, New York, NY: Rodopi.
 
-[^fornet-betancourt-2009]: Fornet-Betancourt, Raúl, 2009, *Mujer y filosofía en el pensamiento iberoamericano: Momentos de una relación difícil***.** Barcelona: Anthropos.
+[^fornet-betancourt-2009]: Fornet-Betancourt, Raúl, 2009, *Mujer y filosofía en el pensamiento iberoamericano: Momentos de una relación difícil*<strong>.</strong> Barcelona: Anthropos.
 
 [^frondizi-1948]: Frondizi, Risieri, 1948–49, “Is There an Ibero–American Philosophy?” *Philosophy and Phenomenological Research* 9:345–55.
 

@@ -834,7 +834,12 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool, normalize_md:
                 let mut seen: HashSet<String> = HashSet::new();
                 for c in SUPP_REF_RE.captures_iter(&sp) {
                     let m = c.get(0).unwrap();
-                    if sp[m.end()..].starts_with(':') {
+                    // 只跳过行首的定义 `[^key]:`；正文里的 `[^key]:`（冒号紧跟引用）
+                    // 不是定义，否则会漏掉该引用对应的主文脚注定义（heidegger 判例）。
+                    let line_start = sp[..m.start()]
+                        .rfind('\n')
+                        .is_none_or(|p| sp[p + 1..m.start()].trim().is_empty());
+                    if line_start && sp[m.end()..].starts_with(':') {
                         continue;
                     }
                     let key = c.get(1).map_or("", |x| x.as_str()).to_string();

@@ -224,7 +224,7 @@ This representation is based on Lewis’s (1975)[^lewis-1975] paper, and is said
 
 In the above examples (27) and (28), the material from the when-clause is placed in the Restrictor, and the material from the main clause is placed in the Scope. There are two free variables in the Restrictor, namely *m* and *n*, and so both are bound by the adverb of quantification “always”, which is naturally understood as a universal quantifier.
 
-Generics are most commonly assimilated to this model **(**but see Nguyen, 2020)[^nguyen-2020]. Carlson himself (1989) rejected his original one-place generic operator, on the grounds that it could not capture ambiguities as well as a two-place operator. He considers the following sentence:
+Generics are most commonly assimilated to this model <strong>(</strong>but see Nguyen, 2020)[^nguyen-2020]. Carlson himself (1989) rejected his original one-place generic operator, on the grounds that it could not capture ambiguities as well as a two-place operator. He considers the following sentence:
 
 **(29)**
 

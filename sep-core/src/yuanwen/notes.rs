@@ -17,9 +17,10 @@ use crate::parser::{HEAD_RE, TAIL_RE};
 
 static NOTE_ANCHOR_RE: LazyLock<Regex> = LazyLock::new(|| {
     // 定义块锚点：id/name 可为 note-*、supplement-*、*-noteN（SEP 各 supplement 变体）。
-    // 不回链（<a>）当 mark；<a> 由 NM_RE／supplement_note_link 处理。
+    // 另有 `<a id="note-N">N.</a>` 形态（common-knowledge 的 note-24 起），必须与
+    // `<div id="note-N">` 同等切段，否则落在 gap 里被当普通正文丢掉定义。
     Regex::new(
-        r#"(?i)<(?:div|p|li|dt|dd)\b[^>]*\b(?:id|name)="(note-[A-Za-z0-9_-]+|supplement-[A-Za-z0-9_-]+|[A-Za-z0-9]+-note[A-Za-z0-9_-]*)"[^>]*>"#,
+        r#"(?i)(?:<(?:div|p|li|dt|dd)\b[^>]*\b(?:id|name)="(note-[A-Za-z0-9_-]+|supplement-[A-Za-z0-9_-]+|[A-Za-z0-9]+-note[A-Za-z0-9_-]*)"[^>]*>|<a\b[^>]*\bid="(note-[A-Za-z0-9_-]+)"[^>]*>)"#,
     )
     .unwrap()
 });
@@ -197,7 +198,7 @@ pub fn convert_notes(html: &str, slug: &str) -> Vec<String> {
         .captures_iter(&article)
         .filter_map(|c| {
             let m = c.get(0)?;
-            let key = c.get(1)?.as_str().to_string();
+            let key = c.get(1).or_else(|| c.get(2))?.as_str().to_string();
             Some((m.start(), key))
         })
         .collect();

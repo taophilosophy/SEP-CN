@@ -56,7 +56,7 @@ While in **CDTT** *AC* is provable, and so *a fortiori* has no “untoward” lo
 
 Maietti’s modification of the propositions-as-types doctrine to bring it into line with the set-theoretic interpretation of formulas is, in essence, to take propositions (or formulas) to correspond to *mono*-objects, that is, singletons, rather than to *arbitrary* sets. Let us call this the *propositions-as-monotypes* interpretation.
 
-Now, finally, let us reconsider *AC* under the propositions-as-monotypes interpretation within set theory**.** It will be convenient to rephrase *AC* as the assertion
+Now, finally, let us reconsider *AC* under the propositions-as-monotypes interpretation within set theory<strong>.</strong> It will be convenient to rephrase *AC* as the assertion
 
 $$ \tag{*} {\forall i \,{\in}\, I}\ {\exists j \,{\in}\, J}\ M_{ij} \leftrightarrow {\exists f \,{\in}\, J^I}\ {\forall i \,{\in}\, I}\ M_{if(i)} $$
 

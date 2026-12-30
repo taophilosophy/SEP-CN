@@ -170,7 +170,7 @@ Already in his own lifetime, the *Lectura on the Sentences* was quoted by every 
 
 [^dunne-2022a]: –––, 2022a, “Richard FitzRalph on the Religious Other: Avignonian Intersections between Christians, Muslims and Tatars”**,** in *Encountering Others, Understanding Ourselves in Medieval and Early Modern Thought,* N. Faucher and V. Mäkinen (eds.), 41–54, Berlin–Boston: De Gruyter.
 
-[^dunne-2022b]: –––, 2022b, **“**Richard FitzRalph on Toleration,” in *Tolerance and Concepts of Otherness in Medieval Philosophy,* M. W. Dunne and Susan Gottloeber (eds.), Turnhout: Brepols.
+[^dunne-2022b]: –––, 2022b, <strong>“</strong>Richard FitzRalph on Toleration,” in *Tolerance and Concepts of Otherness in Medieval Philosophy,* M. W. Dunne and Susan Gottloeber (eds.), Turnhout: Brepols.
 
 [^dunne-2019]: –––, 2019, “Richard FitzRalph: New Perspectives,” in Philosophy in Ireland. Past Actualities and Present Challenges, S. Gottloeber (ed.), Newcastle: Cambridge Scholars Publishing.
 

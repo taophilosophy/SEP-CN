@@ -509,12 +509,88 @@ fn emph_tags_to_md(s: &str) -> String {
         .replace(&format!("{O_ST}{C_ST}"), "")
 }
 
+fn is_emph_marker(c: char) -> bool {
+    matches!(c, O_EM | C_EM | O_ST | C_ST)
+}
+
+fn is_flank_punct(c: char) -> bool {
+    !c.is_alphanumeric() && !c.is_whitespace()
+}
+
+/// CommonMark 左/右可闭合判定（`*` 与 `**` 的定界符规则）。
+fn left_flanking(prev: Option<char>, next: Option<char>) -> bool {
+    let Some(next) = next else {
+        return false;
+    };
+    if next.is_whitespace() {
+        return false;
+    }
+    !(is_flank_punct(next) && prev.is_some_and(|p| !p.is_whitespace() && !is_flank_punct(p)))
+}
+
+fn right_flanking(prev: Option<char>, next: Option<char>) -> bool {
+    let Some(prev) = prev else {
+        return false;
+    };
+    if prev.is_whitespace() {
+        return false;
+    }
+    !(is_flank_punct(prev) && next.is_some_and(|n| !n.is_whitespace() && !is_flank_punct(n)))
+}
+
 fn emph_finish(s: &str) -> String {
-    let mut out = String::with_capacity(s.len());
-    for c in s.chars() {
+    let chars: Vec<char> = s.chars().collect();
+    let mut stack: Vec<(usize, char)> = Vec::new();
+    let mut pairs: Vec<(usize, usize, char)> = Vec::new();
+    for (i, &c) in chars.iter().enumerate() {
         match c {
-            O_ST | C_ST => out.push_str("**"),
-            O_EM | C_EM => out.push('*'),
+            O_ST | O_EM => stack.push((i, c)),
+            C_ST | C_EM => {
+                let want = if c == C_ST { O_ST } else { O_EM };
+                if let Some(pos) = stack.iter().rposition(|&(_, k)| k == want) {
+                    let (open, kind) = stack.remove(pos);
+                    pairs.push((open, i, kind));
+                }
+            }
+            _ => {}
+        }
+    }
+    let visible = |idx: usize, forward: bool| -> Option<char> {
+        if forward {
+            chars
+                .get(idx + 1..)
+                .and_then(|rest| rest.iter().copied().find(|c| !is_emph_marker(*c)))
+        } else {
+            chars
+                .get(..idx)
+                .and_then(|rest| rest.iter().rev().copied().find(|c| !is_emph_marker(*c)))
+        }
+    };
+    let mut html = vec![false; chars.len()];
+    for &(open, close, kind) in &pairs {
+        let prev_o = visible(open, false);
+        let next_o = visible(open, true);
+        let prev_c = visible(close, false);
+        let next_c = visible(close, true);
+        // 仅处理强强调（`**`）：扫描门禁命中 `6**.1.**`、`1**/P**` 等邻接不合法形态；
+        // 单星 `*` 在既有 en 语料里大量使用且与 CommonMark 严格侧翼规则存在历史差异，
+        // 不动它以免扩大语料改写面（sign-language-semantics 判例）。
+        if kind == O_ST {
+            let open_ok = left_flanking(prev_o, next_o);
+            let close_ok = right_flanking(prev_c, next_c);
+            if !open_ok || !close_ok {
+                html[open] = true;
+                html[close] = true;
+            }
+        }
+    }
+    let mut out = String::with_capacity(s.len());
+    for (i, &c) in chars.iter().enumerate() {
+        match c {
+            O_ST => out.push_str(if html[i] { "<strong>" } else { "**" }),
+            C_ST => out.push_str(if html[i] { "</strong>" } else { "**" }),
+            O_EM => out.push_str(if html[i] { "<em>" } else { "*" }),
+            C_EM => out.push_str(if html[i] { "</em>" } else { "*" }),
             _ => out.push(c),
         }
     }
@@ -788,6 +864,18 @@ fn link_replace(m: &str, s_before: &str, slug: Option<&str>) -> String {
     let caps = LINK_RE.captures(m).unwrap();
     let href = caps.name("href").map_or("", |x| x.as_str()).trim().to_string();
     let text = caps.name("t").map_or("", |x| x.as_str()).to_string();
+    // 链接文字本身是自动链接（`[<https://…>](…)`）时不能嵌套 `<…>`：
+    // CommonMark 禁止链接内再嵌自动链接，会退化成字面文本（genotype-phenotype 判例）。
+    let text = if let Some(rest) = text.strip_prefix("&lt;").or_else(|| text.strip_prefix('<'))
+        && rest.contains("://")
+    {
+        rest.strip_suffix("&gt;")
+            .or_else(|| rest.strip_suffix('>'))
+            .unwrap_or(rest)
+            .to_string()
+    } else {
+        text
+    };
     if href.starts_with('#') || href == "index.html" || href.starts_with("index.html#") {
         return text;
     }
@@ -829,7 +917,15 @@ fn link_replace(m: &str, s_before: &str, slug: Option<&str>) -> String {
         // Related Entries 的显示文字常含 [= ...] 内层方括号；按 rules/01 必须转义，
         // 否则 Markdown 在第一个 ] 处断链。用占位符避开后续 esc_lit 的反斜杠加倍，
         // 在 inline_to_md 末尾还原为 \[ / \]。
-        let safe = text.replace('[', "\x17A").replace(']', "\x17B");
+        let mut safe = text.replace('[', "\x17A").replace(']', "\x17B");
+        // 链接文字本身是自动链接（`[<https://…>](local)`）时不能嵌套 `<…>`：
+        // CommonMark 禁止链接内再嵌自动链接，会退化成字面文本（genotype-phenotype 判例）。
+        let trimmed = safe.trim();
+        if trimmed.starts_with('<') && trimmed.contains("://") {
+            let stripped = trimmed.strip_prefix('<').unwrap_or(trimmed);
+            let stripped = stripped.strip_suffix('>').unwrap_or(stripped);
+            safe = stripped.to_string();
+        }
         // 锚点随链接保留（上游 #KolmCompRand／#HaltProbEnts 等）；归档版 URL
         // 指向旧版本锚点，本地化到当前页时不得携带（ADR-0128）。
         let mut url = local_entry_link(&target);
@@ -979,6 +1075,9 @@ fn img_replace(tag: &str, slug: Option<&str>) -> String {
         .captures(tag)
         .map(|c| unescape(c.get(1).map_or("", |x| x.as_str())))
         .unwrap_or_default();
+    // alt 文本里的方括号（emotion `[south]`、epistemology-visual-thinking `[[…]]`）
+    // 会提前闭合 `![…]`，必须转义，否则整张图退化成字面文本。
+    let alt = alt.replace('[', "\\[").replace(']', "\\]");
     if let Some(slug) = slug
         && IMG_LOCAL_RE.is_match(&src)
     {
@@ -1138,7 +1237,6 @@ pub fn inline_to_md(html: &str, slug: Option<&str>) -> String {
     for (i, v) in cstore.iter().enumerate() {
         s = s.replace(&format!("\x07{i}\x07"), v);
     }
-    s = emph_finish(&s);
     s = BR_RE.replace_all(&s, " ").to_string();
     s = SPAN_TAG_RE.replace_all(&s, "").to_string();
     s = IMG_RE
@@ -1149,6 +1247,9 @@ pub fn inline_to_md(html: &str, slug: Option<&str>) -> String {
     s = TAG_STRIP_RE.replace_all(&s, "").to_string();
     s = unescape(&s);
     s = WS_RE.replace_all(&s, " ").trim().to_string();
+    // 定界符邻接不合法时 `emph_finish` 会改用 `<b>`/`<i>`；必须在 TAG_STRIP_RE 之后
+    // 生成，否则会被当上游残留标签剥掉。
+    s = emph_finish(&s);
     // 073-A2.3c：真标签此前已被 TAG_STRIP_RE 剥除，此处的 `<…>` 均来自上游实体
     // （`&lt;…&gt;` 的字面尖括号），转反斜杠以免被 CommonMark 当 HTML 吞掉。
     s = escape_literal_tags(&s);

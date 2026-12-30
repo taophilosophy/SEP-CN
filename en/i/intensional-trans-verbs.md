@@ -208,7 +208,7 @@ Since **contingent** expects an input of type *sb*, we cannot write
 
 **contingent((every(woollen(sweater)))(woollen))**
 
-since in evaluating this formula at a world *w* we would find ourselves trying to apply the reference of **contingent** at w, namely, the function ***c*** just defined, to the reference of **(every(woollen(sweater)))(woollen)** at w, namely, the truth-value TRUE. But ***c*** requires an input of type *sb*, not *b*. So we introduce a new operator, written **^**, such that if X is an expression and ***t*** is the type of X’s reference at each world *w*, then at each *w*, the reference at *w* of **^**X is of type *s**t***. **^**X may be read as ‘the intension of X’, since the rule for **^** is that at each world *w*, **^**X refers to that function which for each world *u*, outputs the reference of X at *u*.
+since in evaluating this formula at a world *w* we would find ourselves trying to apply the reference of **contingent** at w, namely, the function ***c*** just defined, to the reference of **(every(woollen(sweater)))(woollen)** at w, namely, the truth-value TRUE. But ***c*** requires an input of type *sb*, not *b*. So we introduce a new operator, written **^**, such that if X is an expression and ***t*** is the type of X’s reference at each world *w*, then at each *w*, the reference at *w* of <strong>^</strong>X is of type *s**t***. <strong>^</strong>X may be read as ‘the intension of X’, since the rule for **^** is that at each world *w*, <strong>^</strong>X refers to that function which for each world *u*, outputs the reference of X at *u*.
 
 If we now evaluate
 

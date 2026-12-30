@@ -701,7 +701,7 @@ Referred to as *Papers* in the text.
 
 [^russell-moral-1954]: 1954, *Human Society in Ethics and Politics*, London: George Allen and Unwin; New York: Simon and Schuster.
 
-[^russell-moral-1959]: 1959, *My Philosophical Development*, London: George Allen and Unwin**.**
+[^russell-moral-1959]: 1959, *My Philosophical Development*, London: George Allen and Unwin<strong>.</strong>
 
 [^russell-moral-1967]: 1967, 1968, 1969, *The Autobiography of Bertrand Russell*, 3 vols, London: George Allen and Unwin. One volume paperback edition (with introduction by Michael Foot) London: Routledge (2000).
 

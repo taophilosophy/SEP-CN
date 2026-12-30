@@ -554,7 +554,7 @@ The logic of conditionals then mirrors the logic of belief revision: ($*$1) corr
 
 Gärdenfors (1986; 1988 sects. 7.4–7.7) soon noticed that coupling the Ramsey test with the AGM theory of belief revision leads to a trivialization, which is in many respects similar to Lewis’s trivialization (see section 5.2).
 
-* **Triviality Theorem (Gärdenfors):**A belief revision model satisfies the AGM postulates ($*$4) and ($*$5) and Gärdenfors’s Ramsey Test only if it is trivial in the sense that it does not contain any belief set that is logically compatible with three sentences $A$, $B$ and $C$ that are pairwise inconsistent with each other.
+* <strong>Triviality Theorem (Gärdenfors):</strong>A belief revision model satisfies the AGM postulates ($*$4) and ($*$5) and Gärdenfors’s Ramsey Test only if it is trivial in the sense that it does not contain any belief set that is logically compatible with three sentences $A$, $B$ and $C$ that are pairwise inconsistent with each other.
 
 A quick and simple proof goes as follows: Suppose for reductio that we have a BRM $M = \langle \mathcal{K}, *\rangle$ with a belief set $K\in \mathcal{K}$ that is logically compatible with three pairwise inconsistent sentences $A$, $B$ and $C$. First notice that
 

@@ -219,7 +219,7 @@ It is interesting to observe that, in the light of recent developments, Weyl’s
 
 ## 4. Logical developments and paradoxes until 1930
 
-In the period until 1930, the problem of paradoxes led naturally to and was subsumed under the investigation of logical calculi (its final by-product being the Hilbert-Ackermann textbook of 1928**)[^hilbert-1928].** This in turn opened the way to the simplification of type theory, to important generalizations of the notion of set, and to an almost final axiomatic elaboration of set theory (along the Zermelian route, but also following the new path opened up by Johann von Neumann). The basic logical tool is essentially axiomatic formal analysis.
+In the period until 1930, the problem of paradoxes led naturally to and was subsumed under the investigation of logical calculi (its final by-product being the Hilbert-Ackermann textbook of 1928<strong>)[^hilbert-1928].</strong> This in turn opened the way to the simplification of type theory, to important generalizations of the notion of set, and to an almost final axiomatic elaboration of set theory (along the Zermelian route, but also following the new path opened up by Johann von Neumann). The basic logical tool is essentially axiomatic formal analysis.
 
 ### 4.1 Set Theory and paradoxes: circular sets and other matters
 

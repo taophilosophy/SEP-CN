@@ -52,7 +52,7 @@ This view, claim (a) in particular, is threatened by cases in which the reliabil
 
 Shin et al. (2013) report that formal diagrammatic systems of logic and geometry have been proven to be sound. People have indeed followed proofs in these systems. That is enough to refute claim (a), the claim that all diagrammatic thinking in thinking through a proof is superfluous. For a concrete example, Figure 1 presents a derivation of Euclid’s first theorem, that on any straight line segment an equilateral triangle is constructible, in a formal diagrammatic system of a part of Euclidean geometry (Miller 2001)[^miller-2001].
 
-![[a three by three array of rectangles each containing a diagram. Going left to right then top to bottom, the first has a line segment with each end having a dot. The second is a circle with a radius drawn and dots on each end of the radius line segment. The third is the same the second except another overlapping circle is drawn using the same radius line segment but with the first circle's center dot now on the perimeter and the first circle's perimeter dot now the center of the second circle, dots are added at the two points the circles intersect. The fourth diagram is identical to the third except a line segment is drawn from the top intersection dot to the first circle's center dot. The fifth diagram is like the fourth except a line segment is drawn from the top intersection dot to the center dot of the second circle. ...]](../assets/epistemology-visual-thinking/fig1.png)
+![\[a three by three array of rectangles each containing a diagram. Going left to right then top to bottom, the first has a line segment with each end having a dot. The second is a circle with a radius drawn and dots on each end of the radius line segment. The third is the same the second except another overlapping circle is drawn using the same radius line segment but with the first circle's center dot now on the perimeter and the first circle's perimeter dot now the center of the second circle, dots are added at the two points the circles intersect. The fourth diagram is identical to the third except a line segment is drawn from the top intersection dot to the first circle's center dot. The fifth diagram is like the fourth except a line segment is drawn from the top intersection dot to the center dot of the second circle. ...\]](../assets/epistemology-visual-thinking/fig1.png)
 
 *Figure 1*
 
@@ -68,7 +68,7 @@ The major sort of error is unwarranted generalisation. Typically diagrams (and o
 
 Indiscretion of diagrams is not confined to geometrical figures. The dot or pebble diagrams of ancient mathematics used to convince one of elementary truths of number theory necessarily display particular numbers of dots, though the truths are general. Here is an example, used to justify the formula for the $n$ᵗʰ triangular number, i.e., the sum of the first $n$ positive integers.
 
-![[a grid of blue dots 5 wide and 7 deep, on the right side is a brace embracing the right column labeled n+1 and on the bottom a brace embracing the bottom row labeled n]](../assets/epistemology-visual-thinking/fig2.png)
+![\[a grid of blue dots 5 wide and 7 deep, on the right side is a brace embracing the right column labeled n+1 and on the bottom a brace embracing the bottom row labeled n\]](../assets/epistemology-visual-thinking/fig2.png)
 
 *Figure 2*
 
@@ -102,9 +102,9 @@ Two knots are *equivalent* iff one can be smoothly deformed into the other by st
 
 The relevant kind of deformation forbids eliminating a knotted part by shrinking it down to a point. Again there are mathematically precise definitions of knot-equivalence. Figure 3 gives diagrams of equivalent knots, instances of a trefoil.
 
-![[a closed line which goes under, over, under, over, under, over itself forming a shape with three nodes]](../assets/epistemology-visual-thinking/fig3a.png)
+![\[a closed line which goes under, over, under, over, under, over itself forming a shape with three nodes\]](../assets/epistemology-visual-thinking/fig3a.png)
 
-![[a closed line which goes under, over, under, over, under, over itself but forming a shop closer to a figure 8 inside an oval]](../assets/epistemology-visual-thinking/fig3b.png)
+![\[a closed line which goes under, over, under, over, under, over itself but forming a shop closer to a figure 8 inside an oval\]](../assets/epistemology-visual-thinking/fig3b.png)
 
 (a)
 
@@ -122,11 +122,11 @@ A major task of knot theory is to find ways of telling whether two knot diagrams
 
 One way of showing that a knot diagram represents a knot equivalent to an unknot is to show that the diagram can be transformed into one without crossings by a sequence of atomic moves, known as Reidemeister moves. The relevant background fact is Reidemeister’s theorem, which links the visualizable diagrammatic changes to the mathematically precise definition of knot equivalence: Two knots are equivalent if and only if there is a finite sequence of Reidemeister moves taking a knot diagram of one to a knot diagram of the other. Figure 4 illustrates. Each knot diagram is changed into the adjacent knot diagram by a Reidemeister move; hence the knot represented by the leftmost diagram is equivalent to the unknot.
 
-![[a closed line that goes under, under, under, over, over, over but forming otherwise a shape much like figure 3a]](../assets/epistemology-visual-thinking/fig4a.png)
+![\[a closed line that goes under, under, under, over, over, over but forming otherwise a shape much like figure 3a\]](../assets/epistemology-visual-thinking/fig4a.png)
 
-![[a closed line that goes over, under forming a shape much like a loop within a loop]]](../assets/epistemology-visual-thinking/fig4b.png)
+![\[a closed line that goes over, under forming a shape much like a loop within a loop\]\]](../assets/epistemology-visual-thinking/fig4b.png)
 
-![[a closed line that forms a distorted loop with no intersections]](../assets/epistemology-visual-thinking/fig4c.png)
+![\[a closed line that forms a distorted loop with no intersections\]](../assets/epistemology-visual-thinking/fig4c.png)
 
 (a)
 
@@ -156,7 +156,7 @@ Later he claims:
 
 > Using the picture alone, we can be certain of this result—if we can be certain of anything. (1999: 28)
 
-![[a first quadrant graph, the x-axis labeled near the left with 'a' and near the right with 'b'; the y-axis labeled at the top with 'f(b)', in the middle with 'c' and near the bottom with 'f(a)'. A dotted horizontal line lines up with the 'c'. A solid curve starts the intersection of 'f(b)' and 'a', rambles horizontally for a short while before rising above the 'c' dotted line, dips below then rises again and ending at the intersection of 'f(b)' and 'b'. ]](../assets/epistemology-visual-thinking/fig5.png)
+![\[a first quadrant graph, the x-axis labeled near the left with 'a' and near the right with 'b'; the y-axis labeled at the top with 'f(b)', in the middle with 'c' and near the bottom with 'f(a)'. A dotted horizontal line lines up with the 'c'. A solid curve starts the intersection of 'f(b)' and 'a', rambles horizontally for a short while before rising above the 'c' dotted line, dips below then rises again and ending at the intersection of 'f(b)' and 'b'. \]](../assets/epistemology-visual-thinking/fig5.png)
 
 *Figure 5*
 
@@ -193,7 +193,7 @@ To *discover* a truth, as that expression is being used here, is to come to beli
 
 Sometimes one discovers something by means of visual thinking using background knowledge, resulting in a cogent argument from which one could construct a proof. A nice example is a visual argument that any knot diagram with a finite number of crossings can be turned into a diagram of an unknot by interchanging the over-strand and under-strand of some of its crossings (Adams 2001: 58–90)[^adams-2001]. That argument is a bit too long to present accessibly here. For a short example, here is a way of discovering that the geometric mean of two positive numbers is less than or equal to their arithmetic mean (Eddy 1985)[^eddy-1985] using Figure 6.
 
-![[two circles of differing sizes next to each other and touching at one point, the larger left circle has a vertical diameter line drawn and adjacent, parallel on the left is a double arrow headed line labelled 'a'. The smaller circle has a similar vertical diameter line with a double arrow headed line labelled 'b' to the right. The bottom of the diameter lines are connected by a double headed arrow line labeled 'square root of (ab)'. Another line connects the centers of both circles and has a parallel double arrow headed line labeled '(a+b)/2'. A dashed horizontal line goes horizontally from the center of the smaller circle until it hits the diameter line of the larger circle. Between this intersection and the center of the larger circle is a double arrow headed line labeled '(a-b)/2'.]](../assets/epistemology-visual-thinking/fig6.png)
+![\[two circles of differing sizes next to each other and touching at one point, the larger left circle has a vertical diameter line drawn and adjacent, parallel on the left is a double arrow headed line labelled 'a'. The smaller circle has a similar vertical diameter line with a double arrow headed line labelled 'b' to the right. The bottom of the diameter lines are connected by a double headed arrow line labeled 'square root of (ab)'. Another line connects the centers of both circles and has a parallel double arrow headed line labeled '(a+b)/2'. A dashed horizontal line goes horizontally from the center of the smaller circle until it hits the diameter line of the larger circle. Between this intersection and the center of the larger circle is a double arrow headed line labeled '(a-b)/2'.\]](../assets/epistemology-visual-thinking/fig6.png)
 
 *Figure 6*
 
@@ -205,7 +205,7 @@ This thinking does not constitute a case of proving or following a proof of the 
 
 In some cases visual thinking inclines one to believe something on the basis of assumptions suggested by the visual representation that remain to be justified given the subject’s current knowledge. In such cases there is always the danger that the subject takes the visual representation to show the correctness of the assumptions and ends up with an unwarranted belief. In such a case, even if the belief is true, the subject has not made a discovery, as the means of belief-acquisition is unreliable. Here is an example using Figure 7 (Montuchi and Page 1988)[^montuchi-1988].
 
-![[A first quadrant graph, on the x-axis are marked (2 squareroot(k), 0) and further to the right (j,0). On the y-axis is marked (0,2(squareroot(k)) and further up, (0,j). Solid lines connect (0,2(squareroot(k)) to (2(squareroot(k),0) and (0,j) to (j,0). A dotted line goes from the origin in a roughly 45 degree angle the point where it intersects the (0,2(squareroot(k)) to (2(squareroot(k),0) line is labeled (squareroot(k),squareroot(k)). A curve tangent to that point with one end heading up and the other right is labeled 'xy=k'.]](../assets/epistemology-visual-thinking/fig7.png)
+![\[A first quadrant graph, on the x-axis are marked (2 squareroot(k), 0) and further to the right (j,0). On the y-axis is marked (0,2(squareroot(k)) and further up, (0,j). Solid lines connect (0,2(squareroot(k)) to (2(squareroot(k),0) and (0,j) to (j,0). A dotted line goes from the origin in a roughly 45 degree angle the point where it intersects the (0,2(squareroot(k)) to (2(squareroot(k),0) line is labeled (squareroot(k),squareroot(k)). A curve tangent to that point with one end heading up and the other right is labeled 'xy=k'.\]](../assets/epistemology-visual-thinking/fig7.png)
 
 *Figure 7*
 
@@ -219,9 +219,9 @@ In this example, visual attention to, and reasoning about, the diagram is not pa
 
 Can visual thinking lead to discovery of an idea for a proof in more advanced contexts? Yes. Carter (2010)[^carter-2010] gives an example from free probability theory. The case is about certain permutations (those denoted by “$p$” with a circumflex in Carter 2010)[^carter-2010] on a finite set of natural numbers. Using specific kinds of diagram, easily seen properties of the diagrams lead one naturally to certain properties of the permutations (crossing and non-crossing, having neighbouring pairs), and to a certain operation (cancellation of neighbouring pairs). All of these have algebraic definitions, but the ideas defined were noticed by thinking in terms of the diagrams. For the relevant permutations *σ*, $\sigma(\sigma(n)) = n$; so a permutation can be represented by a set of lines joining dots. The permutations represented on the left and right in Figure 8 are non-crossing and crossing respectively, the former with neighbouring pairs $\{2, 3\}$ and $\{6, 7\}$.
 
-![[a circle with 8 points on the circumference, a point at about 45 degrees is labeled '1', at 15 degrees, '2', at -15 degrees '3', at -45 degrees '4', at -135 degrees '5', at -165 degrees '6', at 165 degrees '7', and at 135 degrees '8'. Smooth curves in the interior of the circle connect point 1 to 4, 2 to 3, 5 to 8, and 6 to 7.]](../assets/epistemology-visual-thinking/fig8a.png)
+![\[a circle with 8 points on the circumference, a point at about 45 degrees is labeled '1', at 15 degrees, '2', at -15 degrees '3', at -45 degrees '4', at -135 degrees '5', at -165 degrees '6', at 165 degrees '7', and at 135 degrees '8'. Smooth curves in the interior of the circle connect point 1 to 4, 2 to 3, 5 to 8, and 6 to 7.\]](../assets/epistemology-visual-thinking/fig8a.png)
 
-![[a circle with 8 points on the circumference, a point at about 45 degrees is labeled '1', at 15 degrees, '2', at -15 degrees '3', at -45 degrees '4', at -135 degrees '5', at -165 degrees '6', at 165 degrees '7', and at 135 degrees '8'. Straight lines connect 1 to 6, 2 to 5, 3 to 8, and 4 to 7.]](../assets/epistemology-visual-thinking/fig8b.png)
+![\[a circle with 8 points on the circumference, a point at about 45 degrees is labeled '1', at 15 degrees, '2', at -15 degrees '3', at -45 degrees '4', at -135 degrees '5', at -165 degrees '6', at 165 degrees '7', and at 135 degrees '8'. Straight lines connect 1 to 6, 2 to 5, 3 to 8, and 4 to 7.\]](../assets/epistemology-visual-thinking/fig8b.png)
 
 (a)
 
@@ -231,7 +231,7 @@ Can visual thinking lead to discovery of an idea for a proof in more advanced co
 
 A permutation *σ* of $\{1, 2, \ldots, 2p\}$ is defined to have a crossing just when there are $a$, $b$, $c$, $d$ in $\{1, 2, \ldots, 2p\}$ such that $a < b < c < d$ and $\sigma(a) = c$ and $\sigma(b) = d$. The focus is on the proof of a theorem which employs this notion. (The theorem is that when a permutation of $\{1, 2, \ldots, 2p\}$ of the relevant kind is non-crossing, there will be exactly $p+1$ R-equivalence classes, where $R$ is a certain equivalence relation on $\{1, 2, \ldots, 2p\}$ defined in terms of the permutation.) Carter says that the proofs of some lemmas “rely on a visualization of the setup”, in that to grasp the correctness of one or more of the steps one needs to visualize the situation. There is also a nice example of some reasoning in terms of a diagram which gives the idea for a proof (“suggests a proof strategy”) for the lemma that every non-crossing permutation has a neighbouring pair. Reflection on a diagram such as Figure 9 does the work.
 
-![[A circle, a dashed interior curve connects an unmarked point at about 40 degrees to an unmarked point at -10 degrees (the second point is labeled 'j+1'). Another dashed interior curve connects this point to an unmarked point at about -100 degrees. A solid interior curve connects and unmarked point at about 10 degrees (labeled 'j') to another unmarked point at about -60 degrees (labeled 'j+a'). Between the labels 'j+1' and 'j+a' is another label 'j+2' and then a dotted line between 'j+2' and 'j+a'.]](../assets/epistemology-visual-thinking/fig9.png)
+![\[A circle, a dashed interior curve connects an unmarked point at about 40 degrees to an unmarked point at -10 degrees (the second point is labeled 'j+1'). Another dashed interior curve connects this point to an unmarked point at about -100 degrees. A solid interior curve connects and unmarked point at about 10 degrees (labeled 'j') to another unmarked point at about -60 degrees (labeled 'j+a'). Between the labels 'j+1' and 'j+a' is another label 'j+2' and then a dotted line between 'j+2' and 'j+a'.\]](../assets/epistemology-visual-thinking/fig9.png)
 
 *Figure 9*
 
@@ -251,19 +251,19 @@ $\mathrm{r}$ (for “rotate”) takes $\langle a, b, c\rangle$ to $\langle c, a,
 
 The Cayley graph for $(S_{3}, \cdot, \{\mathrm{f}, \mathrm{r}\})$ is a graph whose vertices represent the members of $S_{3}$ and two “colours” of directed edges, representing composition with $\mathrm{f}$ and composition with $\mathrm{r}$. Figure 10 illustrates: red directed edges represent composition with $\mathrm{r}$ and black edges represent composition with $\mathrm{f}$. So a red edge from a vertex $\mathrm{v}$ representing $\mathrm{s}$ in $S_{3}$ ends at a vertex representing $\mathrm{s}\mathrm{r}$ and a black edge from $\mathrm{v}$ ends at a vertex representing $\mathrm{s}\mathrm{f}$. (Notation: “$\mathrm{s}\mathrm{r}$” abbreviates “$\mathrm{s} \cdot \mathrm{r}$” which here denotes “$\mathrm{s}$ followed by $\mathrm{r}$”; same for “$\mathrm{f}$” in place of “$\mathrm{r}$”.) A black edge has arrowheads both ways because $\mathrm{f}$ is its own inverse, that is, flipping and flipping again takes you back to where you started. (Sometimes a pair of edges with arrows in opposite directions is used instead.) The symbol “$\mathrm{e}$” denotes the identity.
 
-![[Two red equilateral triangles, one inside the other. The smaller triangle has arrows on each side pointing in a clockwise direction; the larger has arrows on each side in a counterclockwise direction. Black double arrow lines connect the respective vertices of each triangle. The top vertice of the outside triangle is labeled 'e', of the inside triangle 'f'; the bottom left vertice of the outside triangle is labeled 'r', of the inside triangle 'r'; the bottom right vertix of the outside triangle is labeled with 'rr',of the inside triangle with 'fr'.]](../assets/epistemology-visual-thinking/fig10.png)
+![\[Two red equilateral triangles, one inside the other. The smaller triangle has arrows on each side pointing in a clockwise direction; the larger has arrows on each side in a counterclockwise direction. Black double arrow lines connect the respective vertices of each triangle. The top vertice of the outside triangle is labeled 'e', of the inside triangle 'f'; the bottom left vertice of the outside triangle is labeled 'r', of the inside triangle 'r'; the bottom right vertix of the outside triangle is labeled with 'rr',of the inside triangle with 'fr'.\]](../assets/epistemology-visual-thinking/fig10.png)
 
 *Figure 10*
 
 An example of a finitely generated group of infinite order is $(\mathbb{Z}, +, \{1\})$. We can get any integer by successively adding 1 or its additive inverse $-1$. Since 3 added to the inverse of 2 is 1, and 2 added to the inverse of 3 is $-1$, we can get any integer by adding members of $\{2, 3\}$ and their inverses. Thus both $\{1\}$ and $\{2, 3\}$ are generating sets for $(\mathbb{Z}, +)$. Figure 11 illustrates part of the Cayley graph for $(\mathbb{Z}, +, \{2, 3\})$. The horizontal directed edges represent +2. The directed edges ascending or descending obliquely represent $+3$.
 
-![[Two horizontal parallel black lines with directional arrows pointing to the right. The top line has equidistant points marked '-2', '0', '2', '4' and the bottom line equidistant points marked '-1' (about half way between the upper line's '-2' and '0'), '1', '3', '5'. A red arrow goes from '-2' to '1', from somewhere to the left up to '0', from '0' to '3', from '-1' to '2', from '1' to '4, from '2' to '5', and from '3' to somewhere to the right up.]](../assets/epistemology-visual-thinking/fig11.png)
+![\[Two horizontal parallel black lines with directional arrows pointing to the right. The top line has equidistant points marked '-2', '0', '2', '4' and the bottom line equidistant points marked '-1' (about half way between the upper line's '-2' and '0'), '1', '3', '5'. A red arrow goes from '-2' to '1', from somewhere to the left up to '0', from '0' to '3', from '-1' to '2', from '1' to '4, from '2' to '5', and from '3' to somewhere to the right up.\]](../assets/epistemology-visual-thinking/fig11.png)
 
 *Figure 11*
 
 Another example of a generated group of infinite order is $F_2$, the free group generated by a pair of members. The first few iterations of its Cayley graph are shown in Figure 12, where $\{a, b\}$ is the set of generators and a right horizontal move between adjacent vertices represents composition with $a$, an upward vertical move represents composition with $b$, and leftward and downward moves represent composition with the inverse of $a$ and the inverse of $b$ respectively. The central vertex represents the identity.
 
-![[A blue vertical line pointing up labeled 'b' crossed by a red horizontal line pointing right labeled 'b'. Each line is crossed by two smaller copies of the other line on either side of the main intersection. And, in turn, each of those smaller copies of the line are crossed by two smaller copies of the other line, again on either side of their main intersection.]](../assets/epistemology-visual-thinking/fig12.png)
+![\[A blue vertical line pointing up labeled 'b' crossed by a red horizontal line pointing right labeled 'b'. Each line is crossed by two smaller copies of the other line on either side of the main intersection. And, in turn, each of those smaller copies of the line are crossed by two smaller copies of the other line, again on either side of their main intersection.\]](../assets/epistemology-visual-thinking/fig12.png)
 
 *Figure 12*
 
@@ -291,9 +291,9 @@ A triangle $T$ is δ-*thin* if and only if any point on one side of $T$ lies wit
 
 This condition is equivalent to the condition that each side of $T$ lies within the union of the δ-neighbourhoods of the other two sides, as illustrated in Figure 13, right. There is no constant δ such that all triangles in a Euclidean plane are δ-thin, because for any δ there are triangles large enough that the midpoint of a longest side lies further than δ from all points on the other two sides.
 
-![[a circle. In the interior are three arcs colored green, blue, and red. For all three smooth curves where each meets the circumference of the circle is marked as at a 90 degree angle. The green curve may actually be a straight line and goes from about 160 degrees to about -20 degrees. The blue curve goes from about 170 degrees to about 80 degrees. The red curve goes from about 90 degrees to about -25 degrees. Where the green and blue curves intersect is marked as an angle and labelled with the Greek letter alpha; where the blue and the red curves intersect is also marked as an angle and labelled with gamma; and with where the red and the green curves intersect and this labelled with beta.]](../assets/epistemology-visual-thinking/fig13a.png)
+![\[a circle. In the interior are three arcs colored green, blue, and red. For all three smooth curves where each meets the circumference of the circle is marked as at a 90 degree angle. The green curve may actually be a straight line and goes from about 160 degrees to about -20 degrees. The blue curve goes from about 170 degrees to about 80 degrees. The red curve goes from about 90 degrees to about -25 degrees. Where the green and blue curves intersect is marked as an angle and labelled with the Greek letter alpha; where the blue and the red curves intersect is also marked as an angle and labelled with gamma; and with where the red and the green curves intersect and this labelled with beta.\]](../assets/epistemology-visual-thinking/fig13a.png)
 
-![[not sure how to describe this]](../assets/epistemology-visual-thinking/fig13b.png)
+![\[not sure how to describe this\]](../assets/epistemology-visual-thinking/fig13b.png)
 
 (a)
 
@@ -310,9 +310,9 @@ The class of hyperbolic groups is large and includes important subkinds, such as
 
 How important was visual thinking to the discoveries leading to geometric group theory? Visual thinking was needed to discover Cayley graphs as a means of representing finitely generated groups. This is not the triviality it might seem: Cayley graphs must be distinguished from the diagrams we use to present them visually. A Cayley graph is a *mathematical* representation of a generated group, not a *visual* representation. It consists of the following components: a set $V$ (“vertices”), a set $E$ of ordered pairs of members of $V$ (“directed edges”) and a partition of $E$ into distinguished subsets, (“colours”, each one for representing right multiplication by a particular generator). The Cayley graph of a generated group of infinite order cannot be fully represented by a diagram given the usual conventions of representation for diagrams of graphs, and distinct diagrams may visually represent the same Cayley graph: both diagrams in Figure 14 can be labelled so that under the usual conventions they represent the Cayley graph of $(S_{3}, \cdot, \{f, r\})$, already illustrated by Figure 10. So the Cayley graph cannot be a diagram.
 
-![[two identical red triangles, one above the other and inverted. Both have arrows going clockwise around. Black lines with arrows pointing both ways link the respective vertices.]](../assets/epistemology-visual-thinking/fig14a.png)
+![\[two identical red triangles, one above the other and inverted. Both have arrows going clockwise around. Black lines with arrows pointing both ways link the respective vertices.\]](../assets/epistemology-visual-thinking/fig14a.png)
 
-![[two identical red triangles, one above the other. The bottom one has arrows going clockwise around and the top counterclockwise. Black lines with arrows pointing both ways link the respective vertices.]](../assets/epistemology-visual-thinking/fig14b.png)
+![\[two identical red triangles, one above the other. The bottom one has arrows going clockwise around and the top counterclockwise. Black lines with arrows pointing both ways link the respective vertices.\]](../assets/epistemology-visual-thinking/fig14b.png)
 
 (a)
 
@@ -332,13 +332,13 @@ While there is no reason to think that mental arithmetic (mental calculation in 
 
 In earlier times an abacus would be a rectangular board or table surface marked with lines or grooves along which pebbles or counters could be moved. The oldest surviving abacus, the Salamis abacus, dated around 300 BCE, is a white marble slab, with markings designed for monetary calculation (Fernandes 2015, Other Internet Resources). These were superseded by rectangular frames within which wires or rods parallel to the short sides are fixed, with moveable holed beads on them. There are several kinds of modern abacus — the Chinese suanpan, the Russian schoty and the Japanese soroban for example — each kind with variations. Evidence for visual processing in mental arithmetic comes from studies with well trained users of the soroban, an example of which is shown in Figure 15.
 
-![[Picture of a soroban with 17 columns of beads, each column has 1 bead above the horizontal bar used to represent 5 and 4 beads below the bar each of which represents 1. Together the beads in each column can represent any digit from 0 to 9.]](../assets/epistemology-visual-thinking/fig15.png)
+![\[Picture of a soroban with 17 columns of beads, each column has 1 bead above the horizontal bar used to represent 5 and 4 beads below the bar each of which represents 1. Together the beads in each column can represent any digit from 0 to 9.\]](../assets/epistemology-visual-thinking/fig15.png)
 
 *Figure 15*
 
 Each column of beads represents a power of 10, increasing to the left. The horizontal bar, sometimes called *the* *reckoning bar*, separates the beads on each column into one bead of value 5 above and four beads of value 1 below. The number represented in a column is determined by the beads which are not separated from the reckoning bar. A column on which all beads are separated by a gap from the bar represents zero. For example, the number 6059 is represented on a portion of a schematic soroban in Figure 16.
 
-![[A schematic soroban representing 6059. There are 8 places and the first four from the left are set to 0, then 6, then 0, then 5, then 9 ]](../assets/epistemology-visual-thinking/fig16.png)
+![\[A schematic soroban representing 6059. There are 8 places and the first four from the left are set to 0, then 6, then 0, then 5, then 9 \]](../assets/epistemology-visual-thinking/fig16.png)
 
 *Figure 16*
 
@@ -402,9 +402,9 @@ Associativity, expressed without symbols, is this: When the binary group operati
 
 Must a use of visual experience in knowledge acquisition be *evidential*, if the visual experience is not merely enabling? Here is an example which supports a negative answer. Imagine a square or look at a drawing of one. Each of its four sides has a midpoint. Now visualize the “inner” square whose sides run between the midpoints of adjacent sides of the original square (Figure 17, left). By visualizing this figure, it should be clear that the original square is composed precisely of the inner square plus four corner triangles, each side of the inner square being the base of a corner triangle. One can now visualize the corner triangles folding over, with creases along the sides of the inner square. The starting and end states of the imagery transformation can be represented by the left and right diagrams of Figure 17.
 
-![[The first of identical squares in size. The first has lines connecting the midpoints of each adjacent pair of sides to form another square. The second has in addition lines connecting the midpoints of opposite pairs of sides. In addition the outer square of the second has dashed lines instead of solid.]](../assets/epistemology-visual-thinking/fig17a.png)
+![\[The first of identical squares in size. The first has lines connecting the midpoints of each adjacent pair of sides to form another square. The second has in addition lines connecting the midpoints of opposite pairs of sides. In addition the outer square of the second has dashed lines instead of solid.\]](../assets/epistemology-visual-thinking/fig17a.png)
 
-![[The second of identical squares in size. The first has lines connecting the midpoints of each adjacent pair of sides to form another square. The second has in addition lines connecting the midpoints of opposite pairs of sides. In addition the outer square of the second has dashed lines instead of solid.]](../assets/epistemology-visual-thinking/fig17b.png)
+![\[The second of identical squares in size. The first has lines connecting the midpoints of each adjacent pair of sides to form another square. The second has in addition lines connecting the midpoints of opposite pairs of sides. In addition the outer square of the second has dashed lines instead of solid.\]](../assets/epistemology-visual-thinking/fig17b.png)
 
 (a)
 
@@ -438,7 +438,7 @@ With regard to proofs, a minimal kind of understanding consists in understanding
 
 Occasionally the author of a proof gives readers the desired understanding by adding commentary. But this is not always needed, as the idea of a proof is sometimes revealed in the presentation of the proof itself. Often this is done by using visual representations. An example is Fisk’s proof of Chvátal’s “art gallery” theorem. This theorem is the answer to a combinatorial problem in geometry. Put concretely, the problem is this. Let the $n$ walls of a single-floored gallery make a polygon. What is the smallest number of stationary guards needed to ensure that every point of the gallery wall can be seen by a guard? If the polygon is convex (all interior angles < 180°), one guard will suffice, as guards may rotate. But if the polygon is not convex, as in Figure 18, one guard may not be enough.
 
-![[An irregular 9 sided polygon.]](../assets/epistemology-visual-thinking/fig18.png)
+![\[An irregular 9 sided polygon.\]](../assets/epistemology-visual-thinking/fig18.png)
 
 *Figure 18*
 
@@ -446,7 +446,7 @@ Chvátal’s theorem gives the answer: for a gallery with $n$ walls, $\llcorner 
 
 Here is Steve Fisk’s proof. A short induction shows that every polygon can be triangulated, i.e., non-crossing edges between non-adjacent vertices (“diagonals”) can be added so that the polygon is entirely composed of non-overlapping triangles. So take any $n$-sided polygon with a fixed triangulation. Think of it as a graph, a set of vertices and connected edges, as in Figure 19.
 
-![[10 irregularly placed black dots with a solid black line connecting them to form an irregular 10 sided polygon. One black dot has dashed lines going to four other dots that are not adjacent to it and one of its adjacent dots has dashed lines going to three other non-adjacent dots (including one dot that was the endpoint for one of the first dots dashed lines), the dashed lines do not intersect.]](../assets/epistemology-visual-thinking/fig19.png)
+![\[10 irregularly placed black dots with a solid black line connecting them to form an irregular 10 sided polygon. One black dot has dashed lines going to four other dots that are not adjacent to it and one of its adjacent dots has dashed lines going to three other non-adjacent dots (including one dot that was the endpoint for one of the first dots dashed lines), the dashed lines do not intersect.\]](../assets/epistemology-visual-thinking/fig19.png)
 
 *Figure 19*
 
@@ -458,7 +458,7 @@ For $n = 3$ it is trivial. Assume it holds for all $k$, where $3 \le k < n$.
 
 Let triangulated polygon $G$ have $n$ vertices. Let $u$ and $v$ be any two vertices connected by diagonal edge $uv$. The diagonal $uv$ splits $G$ into two smaller graphs, both containing $uv$. Give $u$ and $v$ different colours, say red and white, as in Figure 20.
 
-![[Same figure as before with one of the black dots split into two red dots side-by-side and another black dot split into two white dots side-by-side. This splits the previously joined figure into two smaller graphs.]](../assets/epistemology-visual-thinking/fig20.png)
+![\[Same figure as before with one of the black dots split into two red dots side-by-side and another black dot split into two white dots side-by-side. This splits the previously joined figure into two smaller graphs.\]](../assets/epistemology-visual-thinking/fig20.png)
 
 *Figure 20*
 

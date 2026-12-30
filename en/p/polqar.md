@@ -272,7 +272,7 @@ Polqar’s philosophy should thus be seen as part of the Jewish Averroist school
 
 [^haliva-2020]: Haliva, Racheli. 2020, *Isaac Polqar – A Jewish Philosopher or a Philosopher and a Jew*? Philosophy and Religion in Isaac Polqar’s ʿEzer ha-Dat and Teshuvat Apikoros, Berlin & Boston: De Gruyter.
 
-[^haliva-2019]: –––, 2019, “The Mosaic Commandments—an Anti-Skeptical Approach in Jewish Averroism,” in: *Falsafa. Yearbook for Islamic Philosophy of Religion***,** Ahmad Milad Karimi (ed.), pp. 36–55.
+[^haliva-2019]: –––, 2019, “The Mosaic Commandments—an Anti-Skeptical Approach in Jewish Averroism,” in: *Falsafa. Yearbook for Islamic Philosophy of Religion*<strong>,</strong> Ahmad Milad Karimi (ed.), pp. 36–55.
 
 [^haliva-2018]: –––, 2018, The Origin of the World – An Anti-Sceptical Approach in Medieval Jewish Averroism, in: *Scepticism and Anti-Scepticism in Jewish Philosophy and Thought*, Racheli Haliva (ed.), Berlin & Boston: De Gruyter, pp. 130–145.
 

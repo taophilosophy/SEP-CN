@@ -429,7 +429,7 @@ We would like to thank Kim Díaz, Gregory Pappas, Fanny del Río, Carlos Alberto
 
 [^pereda-2009]: –––, 2009, *Sobre la confianza*, Madrid: Heder.
 
-[^pereda-2014]: –––, 2014, *La filosofía en México en el siglo XX. Apuntes de un participante*, CONACULTA**.**
+[^pereda-2014]: –––, 2014, *La filosofía en México en el siglo XX. Apuntes de un participante*, CONACULTA<strong>.</strong>
 
 [^pereda-2021]: –––, 2021, *Pensar a México entre otros reclamos*, Mexico: Universidad Nacional Autónoma de México.
 

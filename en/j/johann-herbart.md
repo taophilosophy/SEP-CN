@@ -213,7 +213,7 @@ $$ \sigma = S (1 - e^{-t}) $$
 
 where *S* is the inhibition sum (as eventually distributed; ≠ “$S_n$”); *σ* is the combined amount of *a* and *b* that has at any time *t* been inhibited; and *e* is the base of the natural logarithm.
 
-![[a graph with a red horizontal line labeled S and a blue line starting at coordinates (0,0) and approaching but never reaching the red line labeled s(1-e^{-t}). The x-axis is labeled t and the y axis with Greek letter sigma.]](../assets/johann-herbart/fig1.png)
+![\[a graph with a red horizontal line labeled S and a blue line starting at coordinates (0,0) and approaching but never reaching the red line labeled s(1-e^{-t}). The x-axis is labeled t and the y axis with Greek letter sigma.\]](../assets/johann-herbart/fig1.png)
 
 We can see from the graph that as *t* grows towards infinity, $e^{-t}$ diminishes towards zero, and so *σ* approaches, but never reaches *S*. That is, the total amount of *a* and *b* that is *actually* inhibited never in a finite time attains the inhibition sum; which, in turn, means that *a* and *b* never reach complete equilibrium (SW IV: 372).
 

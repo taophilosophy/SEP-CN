@@ -237,7 +237,7 @@ Like many other scientific concepts, genotype and phenotype are adapted to a var
 ## Other Internet Resources
 
 * Previous major versions of the entry, for more complete information see the [the Genotype/Phenotype Distinction version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=genotype-phenotype).
-* Taylor, Peter and Richard Lewontin, “The Genotype/Phenotype Distinction”, in *The Stanford Encyclopedia of Philosophy* (Fall 2026), Edward N. Zalta & Uri Nodelman (eds.), URL = [<https://plato.stanford.edu/archives/fall2026/entries/genotype-phenotype/](../g/genotype-phenotype.md)>.
+* Taylor, Peter and Richard Lewontin, “The Genotype/Phenotype Distinction”, in *The Stanford Encyclopedia of Philosophy* (Fall 2026), Edward N. Zalta & Uri Nodelman (eds.), URL = [https://plato.stanford.edu/archives/fall2026/entries/genotype-phenotype/](../g/genotype-phenotype.md)>.
 * Lewontin, Richard, “The Genotype/Phenotype Distinction”, *Stanford Encyclopedia of Philosophy* (Spring 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/genotype-phenotype/](../g/genotype-phenotype.md)>.
 * [MendelWeb](http://www.mendelweb.org/).
 * Peirson, Erick, 2012, [“Wilhelm Johannsen’s Genotype-Phenotype Distinction”](https://embryo.asu.edu/pages/wilhelm-johannsens-genotype-phenotype-distinction), [Embryo Project Encyclopedia](https://embryo.asu.edu/), 2012-12-07. [[Peirson 2012 pdf](https://hdl.handle.net/10776/4206)]
@@ -472,7 +472,7 @@ Michael Dietrich and Marina DiMarco contributed equally to the new version of th
 
 [^taylor-2018]: –––, 2018, “An Invitation to Explore Unexamined Shifts and Variety in the Meanings of Genotype and Phenotype, and Their Distinction”, *Philosophy, Theory, and Practice in Biology*, 10: article 006. doi:10.3998/ptpbio.16039257.0010.006
 
-[^taylor-2017]: Taylor, Peter and Richard Lewontin, 2017 [2021], “The Genotype/Phenotype Distinction”, in *The Stanford Encyclopedia of Philosophy* (Summer 2021), Edward N. Zalta (ed.), URL = [<https://plato.stanford.edu/archives/sum2021/entries/genotype-phenotype/](../g/genotype-phenotype.md)>.
+[^taylor-2017]: Taylor, Peter and Richard Lewontin, 2017 [2021], “The Genotype/Phenotype Distinction”, in *The Stanford Encyclopedia of Philosophy* (Summer 2021), Edward N. Zalta (ed.), URL = [https://plato.stanford.edu/archives/sum2021/entries/genotype-phenotype/](../g/genotype-phenotype.md)>.
 
 [^encode-2012]: The ENCODE Project Consortium, 2012, “An Integrated Encyclopedia of DNA Elements in the Human Genome”, *Nature*, 489 (7414): 57–74. doi:10.1038/nature11247.
 

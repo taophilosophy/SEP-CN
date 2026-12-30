@@ -14,7 +14,7 @@ Joe is a randomly chosen member of a large population in which 3% are heroin use
 * Specificity = 1 − **P**<sub>~*H*</sub>(*E*) = 0.90
 * Baseline "prior" probability = **P**(*H*) = 0.03.
 
-Calculation then shows that **P***<sub>E</sub>*(*H*) = 0.03×0.95**/**[0.03×0.95 + 0.97×0.1] = 0.227. So, even though the post-test probability of Joe being a user is more than seven times greater than that of the population at large, it still remains fairly unlikely that Joe is a user. (Notice how a positive result on a fairly reliable test can leave *H*'s probability quite small when its initial baseline probability starts out small!)
+Calculation then shows that **P***<sub>E</sub>*(*H*) = 0.03×0.95<strong>/</strong>[0.03×0.95 + 0.97×0.1] = 0.227. So, even though the post-test probability of Joe being a user is more than seven times greater than that of the population at large, it still remains fairly unlikely that Joe is a user. (Notice how a positive result on a fairly reliable test can leave *H*'s probability quite small when its initial baseline probability starts out small!)
 
 [Back to Text]
 

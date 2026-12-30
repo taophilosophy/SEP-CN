@@ -851,9 +851,7 @@ In this reduced game, $s_2$ is strictly dominated for Joanna by $s_1$, and so Jo
 
 since Lizzi and Joanna both know that the only possible outcomes of the game are $(s_1, s_1), (s_1, s_3), (s_3, s_1)$, and $(s_3, s_3)$.
 
-24\. In their original papers, Bernheim (1984)[^bernheim-1984] and Pearce (1984)[^pearce-1984] included in their definitions of rationalizability the requirement that the agents’ probability distributions over their opponents satisy *probabilistic independence*, that is, for each agent $k$ and for each
-
-$$ \mathbf{s}_{-k} = (s_{1j_1}, \ldots ,s_{k-1j_{k-1}}, s_{k+1j_{k+1}}, \ldots ,s_{nj_{ n} }) \in S_{-k} $$
+[^note-24]: In their original papers, Bernheim (1984)[^bernheim-1984] and Pearce (1984)[^pearce-1984] included in their definitions of rationalizability the requirement that the agents’ probability distributions over their opponents satisy *probabilistic independence*, that is, for each agent $k$ and for each $$ \mathbf{s}_{-k} = (s_{1j_1}, \ldots ,s_{k-1j_{k-1}}, s_{k+1j_{k+1}}, \ldots ,s_{nj_{ n} }) \in S_{-k} $$
 
 $k$’s joint probability must equal the product of k’s marginal probabilities, that is,
 
@@ -861,13 +859,11 @@ $$ \mu_k (\mathbf{s}_{-k}) = \mu_k (s_{1j_1}) \cdots \mu_k (s_{k-1j_{k-1}}) \cdo
 
 Brandenburger and Dekel (1987), Skyrms (1990)[^skyrms-1990], and Vanderschraaf (1995)[^vanderschraaf-1995] all argue that the probabilistic independence requirement is not well-motivated, and do not include this requirement in their presentations of rationalizability. Bernheim (1984)[^bernheim-1984] calls a Bayes concordant system of beliefs a “consistent” system of beliefs. Since the term “consistent beliefs” is used in this paper to describe probability distributions that agree with respect to a mutual opponent’s strategies, I use the term “Bayes concordant system of beliefs” rather than Bernheim’s “consistent system of beliefs”.
 
-25\. A mixed strategy is a propbability distribution $\sigma_k (\cdot)$ defined over $k$’s pure strategies by some random experiment such as the toss of a coin or the spin of a roulette wheel. $k$ plays each pure strategy *s$_{kj}$* with probability $\sigma_k$(*s$_{kj}$*) according to the outcome of the experimentm which is assumed to be probabilistically independent of the others’ experiments. A strategy is *completely mixed* when each pure strategy has a positive probability of being the one selected by the mixing device.
+[^note-25]: A mixed strategy is a propbability distribution $\sigma_k (\cdot)$ defined over $k$’s pure strategies by some random experiment such as the toss of a coin or the spin of a roulette wheel. $k$ plays each pure strategy *s$_{kj}$* with probability $\sigma_k$(*s$_{kj}$*) according to the outcome of the experimentm which is assumed to be probabilistically independent of the others’ experiments. A strategy is *completely mixed* when each pure strategy has a positive probability of being the one selected by the mixing device.
 
 Nash (1950, 1951)[^nash-1950][^nash-1951] originally developed the Nash equilibrium concept in terms of mixed strategies. In subsequent years, game theorists have realized that the Nash and more general correlated equilibrium concepts can be defined entirely in terms of agents’ beliefs, without recourse to mixed strategies. See Aumann (1987)[^aumann-1987], Brandenburger and Dekel (1988), and Skyrms (1991)[^skyrms-1991] for an extended discussion of equilibrium-in-beliefs.
 
-26\. Ron’s private recommendations in effect partition $\Omega$ as follows:
-
-$$\begin{align} \mathcal{H}_1 &= \{ \{\omega_1,\omega_2\}, \{\omega_3\} \}, \text{ and} \\ \mathcal{H}_2 &= \{ \{\omega_1,\omega_3\}, \{\omega_2\} \}. \end{align}$$
+[^note-26]: Ron’s private recommendations in effect partition $\Omega$ as follows: $$\begin{align} \mathcal{H}_1 &= \{ \{\omega_1,\omega_2\}, \{\omega_3\} \}, \text{ and} \\ \mathcal{H}_2 &= \{ \{\omega_1,\omega_3\}, \{\omega_2\} \}. \end{align}$$
 
 These partitions are diagrammed below:
 
@@ -883,32 +879,32 @@ and
 
 $$\begin{align} E(u_2 (A_2) \mid \mathcal{H}_2)(\omega_2) &= \quad 4 &\\ &\gt \quad 3 &&= E(u_2 (A_1) \mid \mathcal{H}_1)(\omega_2) \end{align}$$
 
-27\. An outcome $\mathbf{s}_1$ of a game Pareto-dominates an outcome $\mathbf{s}_2$ if, and only if,
+[^note-27]: An outcome $\mathbf{s}_1$ of a game Pareto-dominates an outcome $\mathbf{s}_2$ if, and only if,
 
 1. $E(u_k (\mathbf{s}_1)) \ge E(u_k (\mathbf{s}_2))$ for all $k \in N$.
 1. $\mathbf{s}_1$ strictly dominates $\mathbf{s}_2$ if the inequalities of (i) are all srict.
 
-28\. While both the endogenous and the Aumann correlated equilibrium concepts generalize the Nash equilibrium, neither correlated equilibrium concept contains the other. See Chapter 2 of Vanderschraaf (1995)[^vanderschraaf-1995] for examples which show this.
+[^note-28]: While both the endogenous and the Aumann correlated equilibrium concepts generalize the Nash equilibrium, neither correlated equilibrium concept contains the other. See Chapter 2 of Vanderschraaf (1995)[^vanderschraaf-1995] for examples which show this.
 
-29\. Aumann (1987)[^aumann-1987] notes that it is possible to extend the definitions of Aumann correlated equilibrium and $\mathcal{H}_i$-measurability to allow for cases in which $\Omega$ is infinite and the $\mathcal{H}_i$’s are not necessarily partitions. However, he argues that there is nothing to be gained conceptually by doing so.
+[^note-29]: Aumann (1987)[^aumann-1987] notes that it is possible to extend the definitions of Aumann correlated equilibrium and $\mathcal{H}_i$-measurability to allow for cases in which $\Omega$ is infinite and the $\mathcal{H}_i$’s are not necessarily partitions. However, he argues that there is nothing to be gained conceptually by doing so.
 
-30\. In general, the method of backwards induction is undefined for games of imperfect information, although backwards induction reasoning can be applied to a limited extent in such games.
+[^note-30]: In general, the method of backwards induction is undefined for games of imperfect information, although backwards induction reasoning can be applied to a limited extent in such games.
 
-31\. By the elementary properties of the knowledge operator, we have that $\mathbf{K}_2\mathbf{K}_1\mathbf{K}_2 (\Gamma) \subseteq \mathbf{K}_2\mathbf{K}_1 (\Gamma)$ and $\mathbf{K}_1\mathbf{K}_2\mathbf{K}_1\mathbf{K}_2 (\Gamma) \subseteq \mathbf{K}_1\mathbf{K}_2\mathbf{K}_1 (\Gamma)$, so we needn’t explicitly state that at $I^{22},$ $\mathbf{K}_2\mathbf{K}_1 (\Gamma)$ and at $I^{11},$ $\mathbf{K}_1\mathbf{K}_2\mathbf{K}_1 (\Gamma)$. By the same elementary properties, the knowledge assumptions at the latter two information sets imply that Fiona and Alan have third-order mutual knowledge of the game and second-order mutual knowledge of rationality. For instance, since $\mathbf{K}_2\mathbf{K}_1 (\Gamma)$ is given at $I^{22}$, we have that $\mathbf{K}_2\mathbf{K}_1\mathbf{K}_1 (\Gamma)$ because $\mathbf{K}_1 (\Gamma) \subseteq \mathbf{K}_1\mathbf{K}_1 (\Gamma)$ and so $\mathbf{K}_2\mathbf{K}_1 (\Gamma) \subseteq \mathbf{K}_2\mathbf{K}_1\mathbf{K}_1 (\Gamma)$. The other statements which characterize third order mutual knowledge of the game and second order mutual knowledge of rationality are similarly derived.
+[^note-31]: By the elementary properties of the knowledge operator, we have that $\mathbf{K}_2\mathbf{K}_1\mathbf{K}_2 (\Gamma) \subseteq \mathbf{K}_2\mathbf{K}_1 (\Gamma)$ and $\mathbf{K}_1\mathbf{K}_2\mathbf{K}_1\mathbf{K}_2 (\Gamma) \subseteq \mathbf{K}_1\mathbf{K}_2\mathbf{K}_1 (\Gamma)$, so we needn’t explicitly state that at $I^{22},$ $\mathbf{K}_2\mathbf{K}_1 (\Gamma)$ and at $I^{11},$ $\mathbf{K}_1\mathbf{K}_2\mathbf{K}_1 (\Gamma)$. By the same elementary properties, the knowledge assumptions at the latter two information sets imply that Fiona and Alan have third-order mutual knowledge of the game and second-order mutual knowledge of rationality. For instance, since $\mathbf{K}_2\mathbf{K}_1 (\Gamma)$ is given at $I^{22}$, we have that $\mathbf{K}_2\mathbf{K}_1\mathbf{K}_1 (\Gamma)$ because $\mathbf{K}_1 (\Gamma) \subseteq \mathbf{K}_1\mathbf{K}_1 (\Gamma)$ and so $\mathbf{K}_2\mathbf{K}_1 (\Gamma) \subseteq \mathbf{K}_2\mathbf{K}_1\mathbf{K}_1 (\Gamma)$. The other statements which characterize third order mutual knowledge of the game and second order mutual knowledge of rationality are similarly derived.
 
-32\. The version of the example Rubinstein presents is more general than the version presented here. Rubinstein notes that this game is closely related to the *coordinated attack problem* analyzed in Halpern (1986).
+[^note-32]: The version of the example Rubinstein presents is more general than the version presented here. Rubinstein notes that this game is closely related to the *coordinated attack problem* analyzed in Halpern (1986).
 
-33\. In the terminology of decision theory, $A$ is each agents’ *maximin* strategy.
+[^note-33]: In the terminology of decision theory, $A$ is each agents’ *maximin* strategy.
 
-34\. This could be achieved if the e-mail systems were constructed so that each $n$ᵗʰ confirmation is sent $2^{-n}$ seconds after receipt of the $n$ᵗʰ message.
+[^note-34]: This could be achieved if the e-mail systems were constructed so that each $n$ᵗʰ confirmation is sent $2^{-n}$ seconds after receipt of the $n$ᵗʰ message.
 
-35\. A blockchain is a distributed ledger constituted by a sequence of blocks of data. The way proof-of-work blockchains are constructed is compatible with different agents holding different versions of the ledger. Moreover, the set of agents (i.e. nodes of the blockchain) changes over time. Some agents are possibly dishonest, because of faultiness or because of maliciousness. Finally, the system is asynchronous (delivery time is bounded but uncertain.) Yet a proof-of-work blockchain allows agents (nodes in the network) to reach a consensus about the distributed ledger. Halpern and Pass (2017) offer a knowledge-based analysis of the blockchain desirable properties that make it possible to reach a distributed consensus. The first property is *T-consistency*: A blockchain protocol is said to be *T-consistent* when, except for the last $T$ transactions, all honest agents agree on the initial part of the ledger up to $T$. *T-consistency* is not strong enough to make the blockchain a useful ledger for transactions, as nothing prevents a transaction $x$ to be in $T$ for agent $i$ and yet never appear on agent $j$’s ledger, because $j$’s ledger never grows to include the block in which $x$ is to be recorded.
+[^note-35]: A blockchain is a distributed ledger constituted by a sequence of blocks of data. The way proof-of-work blockchains are constructed is compatible with different agents holding different versions of the ledger. Moreover, the set of agents (i.e. nodes of the blockchain) changes over time. Some agents are possibly dishonest, because of faultiness or because of maliciousness. Finally, the system is asynchronous (delivery time is bounded but uncertain.) Yet a proof-of-work blockchain allows agents (nodes in the network) to reach a consensus about the distributed ledger. Halpern and Pass (2017) offer a knowledge-based analysis of the blockchain desirable properties that make it possible to reach a distributed consensus. The first property is *T-consistency*: A blockchain protocol is said to be *T-consistent* when, except for the last $T$ transactions, all honest agents agree on the initial part of the ledger up to $T$. *T-consistency* is not strong enough to make the blockchain a useful ledger for transactions, as nothing prevents a transaction $x$ to be in $T$ for agent $i$ and yet never appear on agent $j$’s ledger, because $j$’s ledger never grows to include the block in which $x$ is to be recorded.
 
 To avoid this, we need a second property, said $\Delta$-*growth*, stating that if $i$ is honest and her ledger at time $t$ has length $N$, then all honest agents at time $i + \Delta$ will have ledgers of length $N$. A blockchain protocol that satisfies $T$-consistency and $\Delta$-*growth* guarantees that, within time $\Delta$ and from that point in time onwards, all honest agents will know that within time $\Delta$ and from that point in time onwards, all honest agents will know that… etc. This is called $\Delta\text{-}\Box$-*common knowledge*. There are two more factors to take into consideration: one is that the set of agents (nodes in the blockchain) is not constant. The result is shown to hold in that the “all honest agents” above should read as “all honest agents present in the blockchain at that particular point in time.” The way the result is preserved is by introducing indexical formulas and specifying semantical clauses indexed by specific agents. The second element is that, in actual blockchains, neither $T$-consistency nor $\Delta$-*growth* are guaranteed to hold but with high probability, thus the group attitude emerging from the blockchain is $\Delta\text{-}\Box$-*common knowledge*, stating that within time $\Delta$ and from that point in time onwards, all honest agents will know with probability $p$ that within time $\Delta$ and from that point in time onwards, all honest agents will know probability $p$ that… etc.
 
 ### Notes to Rubinstein’s Proof
 
-1\. If this does not look immediately obvious, consider that either
+[^note-rubinsteinsproof-1]: If this does not look immediately obvious, consider that either
 
 $E = [T_2 = t] =$ my (Lizzi’s) $t$ᵗʰ confirmation was lost,
 
