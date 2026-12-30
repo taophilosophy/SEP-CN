@@ -163,7 +163,7 @@ jobs:
       # T069 R7.3：不再用 cargo-deny-action 封装，install-action 仅作二进制安装器，
       # 判据由 `cargo deny check` 直跑（版本与本地一致）。
       - name: 安装 cargo-deny
-        uses: taiki-e/install-action@cb21635faa06ceaf680d847699fdb2eecaf38b39  # v2.91.6
+        uses: taiki-e/install-action@4fead11d320dd82fe0017341561c0da863a5896b  # v2.91.7
         with:
           tool: cargo-deny@0.22.2
 
@@ -193,7 +193,7 @@ jobs:
       # Q8 A：第三方辅助工具钉版（同 cargo-deny@0.22.2）；0.9.4 为 080 基线实测版本。
       # 升级须单独提交并回归 80% 行覆盖硬门；钉版理由／替代见 DEPENDENCIES.md。
       - name: 安装 cargo-llvm-cov
-        uses: taiki-e/install-action@cb21635faa06ceaf680d847699fdb2eecaf38b39  # v2.91.6
+        uses: taiki-e/install-action@4fead11d320dd82fe0017341561c0da863a5896b  # v2.91.7
         with:
           tool: cargo-llvm-cov@0.9.4
 
