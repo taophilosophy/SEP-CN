@@ -85,8 +85,13 @@
 5. `2a7e566`：变更记录补记。`47597ae`：GitHub 对"已存在 tag 的更新"即使祖先快进也拒收，主版本
    浮动标签的 `git push <sha>:refs/tags/v3` 被拒 → 改为祖先校验后 `--force-with-lease` 推进。
 
-最终发布：`v3.2.0` 标签 → `47597ae`（发布工作流 run `52732687262`），`v3` 浮动标签已快进到
-`47597ae`（原指向 `cf981f8`）；Release 资产以 GitHub Release 页为准。
+最终发布（2026-12-30）：`v3.2.0` 标签 → `47597ae`，`v3` 浮动标签快进到 `47597ae`（原 `cf981f8`）；
+发布工作流 run `52732687262` 第 4 次运行 success，Release 与资产 `zola-sep-3.2.0.tar.gz`／`SHA256SUMS`
+就位。第 3 次运行时 `GITHUB_TOKEN` 对 `POST /releases` 返回
+`403 Resource not accessible by integration`（同一工作流 10:29 的首次创建尚成功，根因未定），
+故由主代理以仓库管理员身份用 `gh` 补建 Release 对象（targetCommitish=`47597ae`）并上传资产，
+随后第 4 次运行改走"Release 已存在"的核对＋更新路径并成功。为排除默认权限因素，
+期间曾把仓库 Actions 默认工作流权限临时设为 `write`，结束后恢复原值 `read`。
 
 ### 2.4 壳仓
 
