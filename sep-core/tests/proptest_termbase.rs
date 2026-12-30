@@ -1,5 +1,6 @@
 //! 069 T090：折叠、序列化、往返三类性质测试（NFR-17）。
-//! 输入生成排除控制字符（换行/制表），避免把不现实的输入当作往返缺陷。
+//! 输入生成排除控制字符（换行/制表）与 XML 1.0 禁用的非字符（U+FFFE／U+FFFF），
+//! 避免把不现实的输入当作往返缺陷。
 
 use std::collections::hash_map::DefaultHasher;
 use std::hash::{Hash, Hasher};
@@ -17,8 +18,18 @@ fn config() -> ProptestConfig {
 }
 
 fn arb_text() -> impl Strategy<Value = String> {
-    proptest::collection::vec(any::<char>().prop_map(|c| if c.is_control() { ' ' } else { c }), 0..32)
-        .prop_map(|v| v.into_iter().collect())
+    proptest::collection::vec(
+        any::<char>().prop_map(|c| {
+            // XML 1.0 Char 产生式不含控制字符与 U+FFFE／U+FFFF；roxmltree 按规范拒绝它们。
+            if c.is_control() || c == '\u{fffe}' || c == '\u{ffff}' {
+                ' '
+            } else {
+                c
+            }
+        }),
+        0..32,
+    )
+    .prop_map(|v| v.into_iter().collect())
 }
 
 fn arb_record() -> impl Strategy<Value = Record> {
