@@ -148,9 +148,12 @@
   395 通过、clippy/fmt 绿；主题 CI（build/CodeQL）success。
 - **部署链缓存与渲染扫描**：壳仓 `7514869` 为站点构建与 docs 扫描器接入 Rust 产物缓存；
   渲染残留扫描先因把 en 并入硬门导致 build 失败（run 52758869696），`757943e` 明确 en 为不阻断
-  报告并写明依据，部署 run 52762108130 success；随后内容仓 `e27326f9` 清理 en 89 页／339 处残留，
-  壳仓 `7763bee` 起 en 恢复硬门并保留显式 warning＋step summary。线上 `build-info.json` 核验
-  `sha=757943e…`、`/.well-known/security.txt` 200（Contact/Policy/Canonical 归属壳仓）。
+  报告并写明依据，部署 run 52762108130 success；随后用户裁定 en 必须阻断，壳仓 `7763bee` 将 en
+  改为硬门并保留显式 warning＋step summary，内容仓 `e27326f9` 落盘 89 页／339 处残留交接清单
+  （`specs/073-residual-consolidation/results/en-render-artifacts-handover-2026-12-30.md`，未改
+  `en/` 镜像）；清零前部署保持阻断（壳仓 `f2c3946` 的部署预期在 en 硬门失败）。线上生产仍为
+  `757943e`：`build-info.json` `sha=757943e…`、`/.well-known/security.txt` 200
+  （Contact/Policy/Canonical 归属壳仓）；演示站 `build-info.json` `sha=f77fe13`。
 - **审计遗留复核**：`wp/sep2-gates-ci`／`wp/sep2b-checkers` 分支尚无提交，01 分册中 S2 类
   “整改中”条目（SEP-037/038/040/041/042/044/051/052/054/055/056/057/058/045/046/049/059/062 等）
   仍待落地；并行会话正在 `relations.rs`／`rust_live.rs` 等 WIP 中推进 P0/P1 项，本记录不代改。
