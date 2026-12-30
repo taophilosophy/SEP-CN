@@ -91,6 +91,6 @@
 | [086-zola-ecosystem-audit](086-zola-ecosystem-audit/spec.md) | 086 — Zola 生态全面审计与主题/站点改进建议书（2026-12-26） | — | — | — | — |
 | [087-llm-translation-research](087-llm-translation-research/spec.md) | 087 — 开源 LLM 翻译与相关能力项目调研、源码精读与建议书目 | — | — | ✓ | — |
 | [088-methodology-deeuropeanization-landing](088-methodology-deeuropeanization-landing/spec.md) | 088 — 去欧化汉语与方法论落地工程（SEP-CN＋魔法书） | — | — | — | — |
-| [089-comprehensive-audit-and-remediation](089-comprehensive-audit-and-remediation/spec.md) | 089 全量审计与整改：五对象、Zola 生态与 Rust 工程治理 | 执行中（2026-12-30 立项；用户逐项确认 D1–D9 后实施） | — | ✓ | — |
+| [089-comprehensive-audit-and-remediation](089-comprehensive-audit-and-remediation/spec.md) | 089 全量审计与整改：五对象、Zola 生态与 Rust 工程治理 | 已完成（2026-12-30；22 册审计分册与实施记录落盘，SEP-CN／Thorndike／zola-sep／壳仓整改已推送并回归，主题 `v3.2.0` 发布、`v3` 快进；证据见 `results/audit-2026-12-30/10-implementation-log.md`） | — | ✓ | — |
 
 共 86 个规格目录。
