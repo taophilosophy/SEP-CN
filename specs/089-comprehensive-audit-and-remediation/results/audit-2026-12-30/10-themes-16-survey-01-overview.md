@@ -1,0 +1,30 @@
+# 16 款主流 Zola 主题源码级审计与借鉴分册（10）
+
+- 源码拉取：16 款主题均以 `--depth 1` 克隆到隔离临时目录逐一审计，**不在原克隆目录构建**；全部构建测试都在排除 `.git`/`public` 的临时副本上用 Zola `0.23.6`（部分加做最小语法适配探针）实测，同时给出文件行号证据。
+- 用户点名主题均已覆盖：`tabi`、`adidoks`、`duckquill`、`anemone`、`even`（第 1 组＋第 2 组），另增补 `book`、`just-the-docs`、`zola_easydocs_theme`、`linkita`、`serene`、`blow`、`terminus`、`docsascode-theme`、`deep-thought`、`zerm`、`MATbook`，合计 **16 款**。
+- **许可红线（不可妥协）**：
+  1. `anemone` 为 **GPL-3.0** 许可——只可借鉴其概念与交互设计并**自行实现代码和文案**，严禁复制其代码或文案进 BSD-2-Clause 的 `zola-sep`（其 vendored suCSS 单列 MIT）。
+  2. 多款 elasticlunr 主题（`book`、`zola_easydocs_theme`、`docsascode-theme`、`deep-thought`（无注释溯源）、`MATbook`）中的 `makeTeaser` 片段源自 mdBook（**MPL-2.0**），复制到 BSD-2-Clause 会污染许可链，禁止照搬。
+  3. MIT 片段并入 BSD-2-Clause 必须保留原作者与上游许可全文（`even` 的 `theme.toml` `[original]` 溯源块格式值得参考）。第三方非 MIT 资产也不可搬：`MATbook` 打包的 TikZJax 字体/脚本缺上游 LICENSE 清单、`zola_easydocs_theme` 内嵌 Fabric 字体非 MIT、`blow`/博客复制片段许可不明、`terminus` 图标含 Font Awesome CC BY 4.0（图标需单独署名）。
+
+## 一、16 款主题横向总表
+
+| # | 主题 | 钉版 commit | 提交日期 | 许可证与复制边界 | Zola 0.23.6 原样构建实测 | 搜索 | 数学 | i18n | 一句话总评 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | tabi | `48e5d3ee` | 2026-12-30 | MIT（可复制需留署名许可） | **exit 0**（10.1s，79 pages／204 HTML，out 54MB 含演示图） | 原生 elasticlunr（lazy 弹窗；摘要 innerHTML 未转义） | KaTeX CDN（部分含未 SRI/浮动版本） | 自管 TOML 词典（整文件回退）；语言切换 replace 猜路径（实测 259 处失效内链） | 工程化最高（三级覆盖保留 false、防 FOUC 外链脚本、min 0.23.6），但 i18n 链接替换与搜索 XSS 是硬伤 |
+| 2 | adidoks | `5c698271` | 2022-03-14 | MIT | **exit 1**（首错 `generate_feed`；副本逐层共 7 道阻断含 Tera 1 宏、非法 `date`、内容代码块内 `{% import %}`） | elasticlunr | KaTeX | 无原生 i18n 组织 | 2022 年 Bootstrap 文档壳外观可参考，代码几乎全是 0.15 时代反模式与整包死 CSS，不可直接借鉴代码 |
+| 3 | duckquill | `6b9fe6ae`（Codeberg） | 2026-12-09 | MIT（`LICENSE.txt`） | 原样在 Windows 因 73 个 `.md` 软链接退化失败；**物化软链接后 exit 0**（8.64s，64 pages） | Fuse / elasticlunr 可选（innerHTML 拼 title/body XSS；`/` 键输入框内误关弹窗） | KaTeX（woff2 裁剪可取） | 94 处 translate 仅 3 处传 `lang`；语言切换字符串替换 | 视觉与 Zola 0.23 配置（fuse_json、feed_filenames、giallo 双 class）有亮点，但搜索/多语言正确性隐患与无 CI 问题多 |
+| 4 | anemone | `23fd554d` | 2026-11-01 | **GPL-3.0**（只借思路禁抄代码文案） | **exit 0**（1.3s，19 HTML，out 241KB，CSS gz 4.86KB） | 无重型搜索 | 轻量处理 | `i18n.t` 自写组件读 TOML（硬编码 zola.toml 文件名导致 `-c` 换名掉英文） | 最轻最快、Tera 2 组件写法最纯正；语言切换缺译文回退首页并加提示 title 的思路好（须自行写代码文案） |
+| 5 | even | `994bfdb4` | 2024-09-18 | MIT（含 `[original]` 溯源块） | **exit 1**（`generate_feed`；副本修宏后 `section.html` 缺失落占位页、无日期页 date 过滤器报错） | elasticlunr（`typeof lunr` 检查类反模式见 JTD） | KaTeX 0.10 CDN 重复 CSS＋内联 onload | 基本博客向 | 本质是博客流主题而非文档树主题；无 JS 时 TOC 子级 `display:none` 藏死、移动菜单 CDN Slideout 不可访问 |
+| 6 | book | `4d4c44d8` | 2026-01-11 | MIT（`book.js` 含 mdBook MPL-2.0 `makeTeaser` 禁抄） | **exit 1**（`templates/index.html:66` 不存在的 `filter` 过滤器；`min_version=0.17` 与 CI 0.22 不符） | elasticlunr（读 `search_index.en.js` 写死、`makeTeaser` 清空重搜 bug） | 基础/旧 | `get_section` 不传 `lang` | 两层 GitBook 章编号与 prev/next 概念可参考，但代码在 0.23.6 直接构建失败、循环内 set active 丢失、无右 TOC |
+| 7 | just-the-docs | `652a6e82` | 2020-05-31 | MIT（缺上游 Patrick Marsceill 署名） | **exit 1**（根 `highlight_code`；修后连环 Tera 1 `{% import %}` 移除、`containing` 缺 `pat=`、未定义 `site.lang` 等） | elasticlunr（检查 `typeof lunr` 永不初始化，每页仍同步拉 18KB 库＋165KB 索引） | 无 | 无 | 2020 移植 Jekyll 的半成品：350 处 `href="//..."` 而 `zola check` 返 0、页加载抢焦点、声称特性未实现 |
+| 8 | zola_easydocs_theme | `542f6999` | 2026-09-05 | MIT（内嵌 Fabric 字体非 MIT） | **exit 1**（`is starting_with` 缺 `pat=`；另 `skip_content_templating` 需数组非 bool） | elasticlunr（488KB 索引混入 `&nbsp;` 锚点文本，innerHTML 渲染） | 无/基础 | 基本缺 | 四款同组中最接近现代轻量文档（checkbox 免 JS 桌面树、`cachebust`、defer 按 lang 索引），但 42 页全无 `<html lang>` 且禁缩放 |
+| 9 | linkita | `21bf5120` | 2026-12-16 | 按源报告 LICENSE（核对宽松条款后借鉴思路） | **挂载构建 exit 0**（1.23s，16 HTML） | 原生 elasticlunr/Fuse（`window.prompt` 无 dialog 语义；本机 zh 索引报 unsupported） | 本地默认 KaTeX＋精确版本 SRI CDN 可选 | 自写 `static/i18n/*.json`（19 个 JSON＋`sync.js` 被公开 86KB，整文件覆盖丢 1 键即崩） | Tera 2 细粒度组件、`@` 隐式参数、404 上下文归一化、`date(locale=...)` 本地化日期、`get_url(cachebust)` 连 giallo CSS 都哈希值得借鉴；`static/i18n` 方案不可学 |
+| 10 | serene | `96cbbbf7` | 2026-09-07 | 按源报告 LICENSE | **exit 0（Sass 原生编译）但子路径部署有断链与无搜索/多语言短板**（详见组3报告实测） | 无（官方注明暂不支持） | KaTeX（代码重复粘贴且初始化内联破 CSP） | `extra.lang` 改 `<html lang>` 文案仍英文，无切换器 | 原生 Sass＋CSS 变量＋默认系统字体零下载、`is defined` 三级回退保留 false、figure Markdown-safe 组件设计好；子路径硬写 `/giallo-light.css` 是断链坑 |
+| 11 | blow | `22a3465d` | 2024-09-29 | 按源报告 LICENSE | **原样 exit 1**（`extra_syntaxes` 已删除字段）；挂载后 `page.extra.author.name` 严格链崩 | 自写 Fuse/elasticlunr JS（未转义 title/description 拼 `innerHTML` DOM XSS 已入索引） | 基础 | 语言切换写死跳 `/` 与 `/fr` 首页 | 预编译 Tailwind 极小（gzip 4.5KB）与零内联脚本是少数亮点；默认 `enable_adsense=true` 自动注入广告脚本严重不可接受 |
+| 12 | terminus | `8357a60a` | 2026-12-25 | 宽松许可含第三方 CC BY 4.0 图标（单独署名） | **exit 1**（仍用 Tera 1 `import`/macro 与已删除短代码；CI 钉 0.22 所以一直没暴露） | 按源报告 | 本地 KaTeX 把初始化合进外部 JS 免内联脚本 | 有，但 `or` 链吞页面 `false` | 日期新代码老：Pop 原生菜单思路、代码复制剥行号可借，但 Tera 1 模板 0.23.6 必败、字体路径靠 CI `sed` 改源码 |
+| 13 | docsascode-theme | `a968766e` | 2023-05-06 | 按源报告 LICENSE（`makeTeaser` mdBook MPL-2.0 禁抄） | **exit 1**（`highlight_code` 旧键；修后 Tera 1 `import` 失败，再修宏后 0.45s 出 61 HTML） | elasticlunr（`sort_by="date"` 下 `/search` 根本不生成 HTML 链接 404） | 基础 | 硬编码英文 UI | Docs-as-Code 工作流理念可参考；左目录文章页消失、`sort` 重排权重为路径字典序、CSS 极轻但结构不现代 |
+| 14 | deep-thought | `b1f5027a` | 2026-10-14 | 按源报告 LICENSE（`makeTeaser` 同源注意） | **exit 0**（8.26s，47 HTML；CSS 698KB raw/66KB gz，自带索引 609KB） | elasticlunr 索引（609KB，监听器滚雪球增长） | 多脚本外部加载 | 基础 | 现代活跃博客组里唯一原生完成 Tera 2 迁移且 0.23.6 原样构建通过；但最小配置因 `extra` 空直接报错、每页十余外部脚本、`filter: invert()` 暗色模式 FOUC |
+| 15 | zerm | `c9c3524c` | 2022-06-13 | 按源报告 LICENSE（KaTeX 0.12 字体缺 LICENSE 勿照搬） | **exit 1**（`generate_feed` 旧键；修后 `axar` 高亮主题不存在、`config.feed_filename` 已删） | 无/极轻 | KaTeX 0.12 本地（缺 LICENSE） | 基础 | 极简暗色风自托管字体与 CSS `cachebust`、按页 `math` 开关概念可取；版本太老（0.8–0.13）且 `page.extra.ToC or config.extra.ToC` 吞 false |
+| 16 | MATbook | `389ce0a3` | 2026-09-23 | 按源报告 LICENSE（TikZJax 资产缺清单） | demo **exit 0**（3.84s，10 HTML），但作为 `themes/` 安装最小配置 **exit 1** 报 `booktheme` 缺失 | elasticlunr（含 MPL-2.0 `makeTeaser`） | MathJax 3 CDN 未锁小版本无 SRI＋TikZJax | 基础 | demo 能跑是假象：每页无条件下发约 5.9MB gzip 的本地 CSS/JS（主因 TikZJax），theorem/proof 仍是 0.23 已删短代码，README 宣称 backlinks 未实现 |
+
