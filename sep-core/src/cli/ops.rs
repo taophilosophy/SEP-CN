@@ -223,7 +223,7 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
             include_site,
         } => {
             if cache {
-                crate::checks::clean::run_cache(
+                crate::checks::clean::run_cache_checked(
                     root,
                     go,
                     include_target,
@@ -231,6 +231,8 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                     include_state,
                     include_script,
                     include_site,
+                    check,
+                    strict,
                 )
             } else {
                 crate::checks::clean::run(root, check, strict, go)

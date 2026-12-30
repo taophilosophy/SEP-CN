@@ -151,9 +151,7 @@ pub(crate) fn latest_parsed(root: &Path) -> Result<ParsedCatalog, String> {
 }
 
 fn write_atomic(path: &Path, text: &str) -> Result<(), String> {
-    let tmp = path.with_extension("json.tmp");
-    fs::write(&tmp, text).map_err(|e| format!("写临时文件失败: {e}"))?;
-    fs::rename(&tmp, path).map_err(|e| format!("替换基线失败: {e}"))?;
+    crate::atomic_file::write_atomic_str(path, text).map_err(|e| format!("替换基线失败: {e}"))?;
     let readback = fs::read_to_string(path).map_err(|e| format!("读回基线失败: {e}"))?;
     if readback != text {
         return Err("写入后读回不一致".to_string());

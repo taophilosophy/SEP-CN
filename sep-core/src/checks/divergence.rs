@@ -206,25 +206,7 @@ fn load_divergences_doc(root: &Path) -> Value {
 }
 
 fn write_atomic(path: &Path, text: &str) -> Result<(), String> {
-    let dir = path.parent().ok_or_else(|| format!("无父目录：{}", path.display()))?;
-    std::fs::create_dir_all(dir).map_err(|e| format!("建目录失败 {}：{e}", dir.display()))?;
-    let name = path.file_name().and_then(|x| x.to_str()).unwrap_or("entries");
-    let tmp = dir.join(format!(".{name}.{}.tmp", std::process::id()));
-    if let Err(e) = std::fs::write(&tmp, text) {
-        let _ = std::fs::remove_file(&tmp);
-        return Err(format!("写临时文件失败 {}：{e}", tmp.display()));
-    }
-    let res = match std::fs::rename(&tmp, path) {
-        Ok(()) => Ok(()),
-        Err(_) if path.exists() => std::fs::remove_file(path)
-            .map_err(|e| format!("替换前删除旧文件失败 {}：{e}", path.display()))
-            .and_then(|()| std::fs::rename(&tmp, path).map_err(|e| format!("替换失败 {}：{e}", path.display()))),
-        Err(e) => Err(format!("替换失败 {}：{e}", path.display())),
-    };
-    if res.is_err() {
-        let _ = std::fs::remove_file(&tmp);
-    }
-    res
+    crate::atomic_file::write_atomic_str(path, text).map_err(|e| format!("替换失败 {}：{e}", path.display()))
 }
 
 fn save_divergences(root: &Path, doc: &Value) -> Result<(), String> {
@@ -236,7 +218,7 @@ fn save_divergences(root: &Path, doc: &Value) -> Result<(), String> {
         std::fs::create_dir_all(dir).map_err(|e| format!("{}: {e}", dir.display()))?;
     }
     let text = serde_json::to_string_pretty(&doc).map_err(|e| e.to_string())?;
-    std::fs::write(&p, text).map_err(|e| format!("{}: {e}", p.display()))
+    crate::atomic_file::write_atomic_str(&p, &text).map_err(|e| format!("{}: {e}", p.display()))
 }
 
 fn git_stdout(root: &Path, args: &[String]) -> Option<String> {

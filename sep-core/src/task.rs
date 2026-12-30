@@ -135,18 +135,7 @@ impl Ctx {
             fs::create_dir_all(dir).map_err(|e| format!("建目录失败 {}: {e}", dir.display()))?;
         }
         let data = to_pretty(task)?;
-        let tmp = path.with_extension("json.tmp");
-        {
-            let mut f = fs::File::create(&tmp).map_err(|e| format!("建临时文件失败: {e}"))?;
-            f.write_all(&data).map_err(|e| format!("写临时文件失败: {e}"))?;
-            f.sync_all().map_err(|e| format!("fsync 失败: {e}"))?;
-        }
-        let back = fs::read(&tmp).map_err(|e| format!("读回临时文件失败: {e}"))?;
-        if back != data {
-            let _ = fs::remove_file(&tmp);
-            return Err("写入自校验失败：临时文件内容不符".into());
-        }
-        fs::rename(&tmp, &path).map_err(|e| format!("原子替换失败 {}: {e}", path.display()))?;
+        crate::atomic_file::write_atomic(&path, &data).map_err(|e| format!("原子替换失败 {}: {e}", path.display()))?;
         let back = fs::read(&path).map_err(|e| format!("替换后读回失败: {e}"))?;
         if back != data {
             return Err("替换后自校验失败：文件内容不符".into());
@@ -416,16 +405,14 @@ fn sha256_file(path: &Path) -> Result<String, String> {
 
 /// 准备同目录临时文件（写满＋fsync＋读回比对），尚未替换目标。
 fn prepare_atomic_write(path: &Path, text: &str) -> Result<PathBuf, String> {
-    let dir = path
-        .parent()
-        .ok_or_else(|| format!("路径无父目录: {}", path.display()))?;
-    let name = path
-        .file_name()
-        .map(|x| x.to_string_lossy().to_string())
-        .unwrap_or_default();
-    let tmp = dir.join(format!(".{name}.{}.tmp", std::process::id()));
+    let tmp =
+        crate::atomic_file::unique_temp_path(path).map_err(|e| format!("建临时路径失败 {}: {e}", path.display()))?;
     let written = (|| -> Result<(), String> {
-        let mut f = fs::File::create(&tmp).map_err(|e| format!("建临时文件失败 {}: {e}", tmp.display()))?;
+        let mut f = fs::OpenOptions::new()
+            .write(true)
+            .create_new(true)
+            .open(&tmp)
+            .map_err(|e| format!("建临时文件失败 {}: {e}", tmp.display()))?;
         f.write_all(text.as_bytes())
             .map_err(|e| format!("写临时文件失败 {}: {e}", tmp.display()))?;
         f.sync_all().map_err(|e| format!("fsync 失败 {}: {e}", tmp.display()))?;

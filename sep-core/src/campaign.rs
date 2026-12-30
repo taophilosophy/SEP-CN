@@ -84,28 +84,9 @@ fn to_indent1<T: Serialize>(v: &T) -> String {
 }
 
 /// 同目录临时文件写入后 rename；rename 失败时清理临时文件，不留半截目标。
+/// 同目录唯一临时文件原子替换；绝不先删目标正本，失败由 guard 清理临时文件。
 fn write_atomic(path: &Path, text: &str) -> Result<(), String> {
-    let dir = path.parent().ok_or_else(|| format!("无父目录：{}", path.display()))?;
-    std::fs::create_dir_all(dir).map_err(|e| format!("建目录失败 {}：{e}", dir.display()))?;
-    let name = path.file_name().and_then(|x| x.to_str()).unwrap_or("ledger");
-    static SEQ: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(0);
-    let seq = SEQ.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
-    let tmp = dir.join(format!(".{name}.{}.{seq}.tmp", std::process::id()));
-    if let Err(e) = std::fs::write(&tmp, text) {
-        let _ = std::fs::remove_file(&tmp);
-        return Err(format!("写临时文件失败 {}：{e}", tmp.display()));
-    }
-    let res = match std::fs::rename(&tmp, path) {
-        Ok(()) => Ok(()),
-        Err(_) if path.exists() => std::fs::remove_file(path)
-            .map_err(|e| format!("替换前删除旧文件失败 {}：{e}", path.display()))
-            .and_then(|()| std::fs::rename(&tmp, path).map_err(|e| format!("替换失败 {}：{e}", path.display()))),
-        Err(e) => Err(format!("替换失败 {}：{e}", path.display())),
-    };
-    if res.is_err() {
-        let _ = std::fs::remove_file(&tmp);
-    }
-    res
+    crate::atomic_file::write_atomic_str(path, text).map_err(|e| format!("替换失败 {}：{e}", path.display()))
 }
 
 fn save_ledger(path: &Path, d: &mut Value) -> Result<(), String> {

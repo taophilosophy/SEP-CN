@@ -603,17 +603,12 @@ fn write_cache(path: &Path, ex: &Extraction) -> std::io::Result<()> {
     if let Some(parent) = path.parent() {
         std::fs::create_dir_all(parent)?;
     }
-    std::fs::write(path, format!("{text}\n"))
+    crate::atomic_file::write_atomic_str(path, &format!("{text}\n"))
 }
 
 fn write_json_atomic(path: &Path, v: &Value) -> std::io::Result<()> {
     let text = serde_json::to_string_pretty(v).map_err(std::io::Error::other)?;
-    let tmp = path.with_extension("tmp");
-    if let Some(parent) = path.parent() {
-        std::fs::create_dir_all(parent)?;
-    }
-    std::fs::write(&tmp, format!("{text}\n"))?;
-    std::fs::rename(tmp, path)
+    crate::atomic_file::write_atomic_str(path, &format!("{text}\n"))
 }
 
 fn load_registered_keys(root: &Path) -> HashSet<String> {

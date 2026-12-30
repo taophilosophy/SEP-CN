@@ -179,3 +179,4 @@
 | [0143](0143-目录页分层与左TOC契约.md) | 目录页分层与阅读站左侧 TOC 契约（前言／关于只在首页列出；卷目录不注入前言组；侧栏只列目录里确有的页面；分类分组可点；登记表页关侧栏；`mulu-map.json` 随源重建） | accepted |
 | [0144](0144-TBX-isolate状态与池superseded状态.md) | 状态机扩展：TBX `isolate`（已裁定未启用，渲染照常）与池 `superseded:<原判类>`（预筛被推翻留痕，配 `prior_status`／`superseded_by`）；修订 ADR-0094 状态集合三处为四处 | accepted |
 | [0145](0145-cap为每轮上限.md) | cap=4 为每轮上限（每件每批 registered 4 条），超限顺延 `deferred` 不入库，已入库者按 ADR-0144 恢复 `isolate`；严禁用 `withdraw`／`deprecated` 处置 cap 溢出 | accepted |
+| [0146](0146-缓存构建清理治理与原子写安全.md) | 缓存构建清理治理与原子写安全（junction 零穿透与组件级保护、target 与 release 二进制保护、清理部分失败如实报告、统一原子写禁先删正本、TBX roxmltree 真解析、回放只读隔离、周净构与发布链加固） | accepted |
