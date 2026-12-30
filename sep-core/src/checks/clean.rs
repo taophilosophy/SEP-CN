@@ -64,6 +64,9 @@ struct Target {
 #[derive(Debug, Serialize)]
 struct Report {
     targets: Vec<Target>,
+    /// 实际删除的路径（仅 `--go` 时非空）。空数组不序列化，保持 `--check` 的旧 JSON 形状
+    /// （`targets`／`issues`／`ok`），不破坏既有 golden `clean_check` 与下游解析。
+    #[serde(skip_serializing_if = "Vec::is_empty")]
     deleted: Vec<String>,
     issues: Vec<String>,
     ok: bool,
