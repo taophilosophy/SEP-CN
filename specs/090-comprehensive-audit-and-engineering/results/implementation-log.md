@@ -41,5 +41,5 @@
 
 ## 4 提交、推送与远端 CI
 
-- 提交：待填（fast-forward 推送 `origin/main`）。
-- 远端 CI：待填（核对 Rust 内核、一致性矩阵、Markdown、CodeQL、OpenSSF Scorecard 结论与 run 链接）。
+- 提交：`a3489400`（整改主体）＋`8e9e4652`（证据回填），已 fast-forward 推送 `origin/main`（基点 `109927d6`）。
+- 首轮 CI（提交 `8e9e4652`）：仓库一致性矩阵、Markdown、CodeQL、sonar、Scorecard 全 success；Rust 内核失败于 Rustdoc（拆分后 `assembly::reassemble` 模块文档仍用方括号内链引用已收窄为 `pub(crate)` 的 `Reassembler`／`reassemble_article`，`-D warnings` 报 private_intra_doc_links）。修复：文档改为纯代码格式（不加内链），本地 `RUSTDOCFLAGS=-D warnings cargo doc --no-deps --locked` 与 clippy 全过。

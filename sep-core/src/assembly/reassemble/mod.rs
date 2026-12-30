@@ -3,8 +3,7 @@
 //! 收缩对 C∘R=id_md：R 只做 md→HTML 的右逆，求值交 `crate::yuanwen` 生产函数。
 //! 与 Python 版逐字节对齐；歧义处按正文账（article-ledger）定位。
 //!
-//! 模块级可变状态在 Python 里是全局量，这里收进 [`Reassembler`]；入口
-//! [`reassemble_article`] 每次新建实例，等价于 Python 的入口重置。
+//! 模块级可变状态在 Python 里是全局量，这里收进 `Reassembler`；入口 `reassemble_article` 每次新建实例，等价于 Python 的入口重置。
 
 // 由原单文件按 ADR-0147（>2000 行模块拆分）拆分为子模块；行为与 crate 内路径不变。
 use crate::assembly::ledger::table_spans;
