@@ -10,18 +10,16 @@ use std::time::SystemTime;
 static SEQ: AtomicU64 = AtomicU64::new(0);
 
 /// 判断 metadata 是否为符号链接或 Windows 重解析点（如 junction）。
+#[cfg(windows)]
 pub fn is_link_or_reparse(meta: &fs::Metadata) -> bool {
-    if meta.file_type().is_symlink() {
-        return true;
-    }
-    #[cfg(windows)]
-    {
-        use std::os::windows::fs::MetadataExt;
-        if meta.file_attributes() & 0x400 != 0 {
-            return true;
-        }
-    }
-    false
+    use std::os::windows::fs::MetadataExt;
+    meta.file_type().is_symlink() || (meta.file_attributes() & 0x400) != 0
+}
+
+/// 判断 metadata 是否为符号链接（非 Windows 平台没有重解析点概念）。
+#[cfg(not(windows))]
+pub fn is_link_or_reparse(meta: &fs::Metadata) -> bool {
+    meta.file_type().is_symlink()
 }
 
 struct TempGuard {
