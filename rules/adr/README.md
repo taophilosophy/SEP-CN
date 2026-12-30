@@ -181,3 +181,4 @@
 | [0145](0145-cap为每轮上限.md) | cap=4 为每轮上限（每件每批 registered 4 条），超限顺延 `deferred` 不入库，已入库者按 ADR-0144 恢复 `isolate`；严禁用 `withdraw`／`deprecated` 处置 cap 溢出 | accepted |
 | [0146](0146-缓存构建清理治理与原子写安全.md) | 缓存构建清理治理与原子写安全（junction 零穿透与组件级保护、target 与 release 二进制保护、清理部分失败如实报告、统一原子写禁先删正本、TBX roxmltree 真解析、回放只读隔离、周净构与发布链加固） | accepted |
 | [0147](0147-全量审计整改二与构建缓存周净构.md) | 全量审计整改（二）：清理策略单一事实源 `rules/clean-policy.json`、CI 只缓存 registry＋周净构、release/format/Auto-Assign 加固、门禁与写入 fail-closed、原子写统一、termbase 审计与 XML 字符校验 | accepted |
+| [0148](0148-上游巡检三补取消正文顺序门与全量回源sha巡检.md) | 上游巡检三补：取消正文顺序门（目录漂移时照常执行 detect-updates 并标注不可采）、正文队列进 issue（`sep-upstream-updates`）、新增每日全量回源 sha 巡检（`upstream-drift-scan.yml`，`sep-drift-scan`）；取代 2026-11-22 顺序门与 issue 口径裁定 | accepted |

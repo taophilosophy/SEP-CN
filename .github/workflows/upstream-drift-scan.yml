@@ -1,0 +1,159 @@
+name: SEP 上游正文页全量 sha 核对
+
+# 每日一次全量回源 sha 核对（`sep drift-scan`，ADR-0045 跟进项）：抓取
+# baseline/entries.json 全部词条 live index.html，与原始网页钉（files[].sha256）
+# 比对 sha256。覆盖 new.html 时间窗之外的上游变动——link checker 批量清理、
+# 模板改动、页脚年份、实体转义、个别小修等——`catalog-drift.yml` 的
+# detect-updates 只看 new.html 的 [NEW]/[REVISED]，看不到这些（ADR-0148）。
+#
+# issue 口径（ADR-0148，2026-12-31 用户批准）：有漂移（changed>0）时开/更新
+# issue（`sep-drift-scan`）；无漂移（changed=0 且 failure=0）时关闭打开中的
+# 同名 issue；巡检自身失败（输出不可解析）另标 `sep-sync-broken`。
+#
+# 原则：只读、只报告。不写 baseline、不改 html//en/、不提交任何内容文件；
+# 落地由人工或本地会话按 rules/04 上游修订处置（ADR-0050/0051）。
+# 并发：drift-scan 自带 32 路并发（ADR-0069 无最小请求间隔）。
+# 时间：UTC 02:30（北京时间 10:30），每日一次；手动可触发。
+#
+# 日志纪律：各 step 的 stdout 只打一行人话摘要；机器可读 JSON 一律落
+# $RUNNER_TEMP 文件进 artifact，不直接刷进 Actions 日志。
+# 注意：issue 组装 step 的 echo 一律不用反引号包命令——bash 双引号内反引号
+# 是命令替换，会把工具真跑一遍并把 JSON 拼进 issue 正文（2026-11-21 修复）。
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 2 * * *"
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: upstream-drift-scan
+  cancel-in-progress: false
+
+jobs:
+  drift-scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          persist-credentials: false
+
+      - name: 安装 Rust stable
+        run: rustup toolchain install stable --profile minimal
+
+      - name: 构建 sep（全量回源 sha 核对）
+        working-directory: sep-core
+        run: cargo build --release --locked
+
+      - name: 全量回源 sha 核对（只读；报告落运行工件）
+        id: scan
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          rc=0
+          ./sep-core/target/release/sep --json drift-scan --channels 32 --report \
+            > "$RUNNER_TEMP/scan.json" 2> "$RUNNER_TEMP/scan.err" || rc=$?
+          if jq -e '(.data.total | type == "number") and (.data.changed | type == "array") and (.data.failure | type == "number")' \
+            "$RUNNER_TEMP/scan.json" >/dev/null 2>&1; then
+            jq -c '.data' "$RUNNER_TEMP/scan.json" > "$RUNNER_TEMP/scan-data.json"
+            echo "ok=1" >> "$GITHUB_OUTPUT"
+            echo "changed=$(jq -r '.changed | length' "$RUNNER_TEMP/scan-data.json")" >> "$GITHUB_OUTPUT"
+            echo "failure=$(jq -r '.failure' "$RUNNER_TEMP/scan-data.json")" >> "$GITHUB_OUTPUT"
+            jq -r '"全量回源 sha 核对：\(.total) 词条，未变 \(.unchanged)，变 \(.changed | length)，软 404 \(.soft404 | length)，404 \(.http_404 | length)，错误 \(.http_error | length)，抓取失败 \(.failure)"' "$RUNNER_TEMP/scan-data.json"
+          else
+            echo "ok=0" >> "$GITHUB_OUTPUT"
+            echo "drift-scan 输出不可解析（rc=$rc，见工件 scan.json／scan.err）"
+          fi
+
+      - name: 归档报告
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7
+        with:
+          name: upstream-drift-scan-report
+          path: |
+            ${{ runner.temp }}/scan.json
+            ${{ runner.temp }}/scan-data.json
+            ${{ runner.temp }}/scan.err
+          if-no-files-found: ignore
+
+      - name: 有漂移时创建或更新 Issue
+        if: always() && steps.scan.outputs.ok == '1' && steps.scan.outputs.changed != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TITLE="SEP 上游正文页漂移（全量回源 sha 核对）"
+          LABEL="sep-drift-scan"
+          gh label create "$LABEL" --color 5319E6 \
+            --description "SEP 上游词条页 sha 与原始钉不一致" --force >/dev/null 2>&1 || true
+          NUM=$(gh issue list --state open --search "in:title \"$TITLE\"" \
+                 --json number --jq '.[0].number' 2>/dev/null || true)
+          {
+            echo "运行：[${GITHUB_RUN_ID}](https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID})"
+            echo "巡检：全量回源 sha 核对（live index.html vs baseline/entries.json 原始钉）"
+            echo "范围：$(jq -r '.total' "$RUNNER_TEMP/scan-data.json") 词条；未变 $(jq -r '.unchanged' "$RUNNER_TEMP/scan-data.json")；变 $(jq -r '.changed | length' "$RUNNER_TEMP/scan-data.json")；软 404 $(jq -r '.soft404 | length' "$RUNNER_TEMP/scan-data.json")；404 $(jq -r '.http_404 | length' "$RUNNER_TEMP/scan-data.json")；错误 $(jq -r '.http_error | length' "$RUNNER_TEMP/scan-data.json")；抓取失败 $(jq -r '.failure' "$RUNNER_TEMP/scan-data.json")"
+            echo
+            echo "### 漂移词条"
+            jq -r '.changed[0:80][] | "- \(.slug)（pin \(.pin_sha256[0:12]) → live \(.live_sha256[0:12])）"' "$RUNNER_TEMP/scan-data.json"
+            N=$(jq -r '.changed | length' "$RUNNER_TEMP/scan-data.json")
+            if [ "$N" -gt 80 ]; then
+              echo "- …… 余 $((N-80)) 条，见运行工件 scan-data.json"
+            fi
+            if [ "$(jq -r '.failure' "$RUNNER_TEMP/scan-data.json")" != "0" ]; then
+              echo
+              echo "### 抓取失败"
+              jq -r '.failures[] | "- \(.slug)：\(.error)"' "$RUNNER_TEMP/scan-data.json" | head -40
+            fi
+            echo
+            echo "---"
+            echo "**落地**：按 rules/04 上游修订处置——cleared 件同步新源（fetch entry＋convert）；done 件按 ADR-0050/0051 判 R2（reopen --clear）或 R4（仅链接/属性/页框级，登记备查）。"
+            echo "**关闭**：下一班巡检无漂移时，本 issue 由工作流自动关闭。"
+          } > "$RUNNER_TEMP/issue-body.md"
+          if [ -n "$NUM" ]; then
+            gh issue comment "$NUM" --body-file "$RUNNER_TEMP/issue-body.md"
+            gh issue edit "$NUM" --add-label "$LABEL"
+          else
+            gh issue create --title "$TITLE" --body-file "$RUNNER_TEMP/issue-body.md" --label "$LABEL"
+          fi
+
+      - name: 无漂移时关闭 Issue
+        if: always() && steps.scan.outputs.ok == '1' && steps.scan.outputs.changed == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TITLE="SEP 上游正文页漂移（全量回源 sha 核对）"
+          NUMS=$(gh issue list --state open \
+                   --search "in:title \"$TITLE\"" --json number --jq '.[].number' 2>/dev/null || true)
+          if [ -z "$NUMS" ]; then
+            echo "全量回源 sha 核对无漂移：无打开中的 issue，无需关闭"
+          else
+            for NUM in $NUMS; do
+              gh issue close "$NUM" --reason completed \
+                --comment "本轮巡检（run ${GITHUB_RUN_ID}）全量回源 sha 核对无漂移，按 ADR-0148 自动关闭。"
+              echo "无漂移：已关闭 issue #$NUM"
+            done
+          fi
+
+      - name: 巡检失败时另开问题
+        if: always() && steps.scan.outputs.ok != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TITLE="SEP 上游正文页漂移（全量回源 sha 核对）"
+          gh label create "sep-sync-broken" --color D93F0B \
+            --description "抓取或解析失败，脚本/护栏需人工处理" --force >/dev/null 2>&1 || true
+          NUM=$(gh issue list --state open --search "in:title \"$TITLE\"" \
+                 --json number --jq '.[0].number' 2>/dev/null || true)
+          MSG="全量回源 sha 核对在运行中失败（run ${GITHUB_RUN_ID}）。请查看 [Actions 日志](https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID})。"
+          if [ -n "$NUM" ]; then
+            gh issue comment "$NUM" --body "$MSG"
+            gh issue edit "$NUM" --add-label "sep-sync-broken"
+          else
+            gh issue create --title "$TITLE" --body "$MSG" --label "sep-sync-broken"
+          fi
