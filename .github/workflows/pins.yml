@@ -3,7 +3,8 @@ name: pins
 # 每周核对 `.github/` 里 action 钉版（40 位小写 hex）与注释所标的上游 tag 是否仍对应。
 #   * tag 类（`# vX`）：钉版必须等于 tag 指向的提交（注解标签会解包到 commit）；
 #   * branch 类（`# stable`）：只输出 note（Q5 C 滚动 stable 口径，更新非必需），不失败；
-#   * 本地 composite（`./`）与其它标签跳过。
+#   * 本地 composite（`./`）与其它标签跳过；
+#   * `with.ref`（外部 checkout 钉版输入）必须是 40 位小写 hex 提交 SHA（089 D12 补遗）。
 # 不进 PR 门禁；核对失败即红（结果看 Actions 运行）。
 
 on:
@@ -83,6 +84,31 @@ jobs:
                 *)
                   echo "FAIL $f: $name 钉 $sha 的注释标签 {$label} 不是 v* 或 stable（R7 钉版须标上游 tag 或 stable）"
                   fail=1
+                  ;;
+              esac
+            done < "$f"
+          done
+          # 089 D12：检出外部仓库的 with.ref 同样必须钉 40 位提交 SHA。
+          for f in .github/workflows/*.yml .github/actions/*/action.yml; do
+            [ -f "$f" ] || continue
+            while IFS= read -r line; do
+              trim=$(echo "$line" | sed -E 's/^[[:space:]]+//')
+              case "$trim" in ref:*) ;; *) continue ;; esac
+              rspec=${trim#ref: }
+              rspec=${rspec%%#*}
+              rspec=$(echo "$rspec" | sed -E 's/^[[:space:]]+//; s/[[:space:]]+$//')
+              case "$rspec" in
+                *[!0-9a-f]*|"")
+                  echo "FAIL $f: with.ref 必须为 40 位小写 hex 提交 SHA：$rspec"
+                  fail=1
+                  ;;
+                *)
+                  if [ "${#rspec}" -ne 40 ]; then
+                    echo "FAIL $f: with.ref 长度不为 40：$rspec"
+                    fail=1
+                  else
+                    echo "ok   ref $rspec"
+                  fi
                   ;;
               esac
             done < "$f"
