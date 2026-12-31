@@ -40,7 +40,18 @@ static ANCHOR_NUM_DOT_RE: LazyLock<Regex> =
 static ANCHOR_NUM_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r#"(?i)<a\b[^>]*>\s*[0-9]+[a-z]?\s*</a>"#).unwrap());
 static TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
-static ALT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"alt="([^"]*)""#).unwrap());
+static HTML_IMG_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?is)<img\b[^>]*?\balt\s*=\s*"([^"]*)"[^>]*>"#).unwrap());
+/// bibliography 内的 `<li>` 参考文献条目与 `<dl>` 缩写的 `<dd>` 释义：md 侧均搬入文末脚注。
+static BIBLIO_LI_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?is)<li\b[^>]*>[\s\S]*?</li>|<dd\b[^>]*>[\s\S]*?</dd>").unwrap());
+static DIV_SCAN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?is)<div\b[^>]*>|</div\s*>").unwrap());
+static REF_HEADING_META_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"（引用注释）").unwrap());
+/// 转换器生成的原文脚注节题（主文 `## Notes（原文脚注）`，补充材料带“引自主文”）。
+static NOTES_HEADING_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?m)^##\s+Notes（原文脚注[^）]*）\s*$").unwrap());
+/// 词内下划线（如 DOI `…-9_10`）在 CommonMark 中不是强调定界符，规范化时须保留为分隔符。
+static INTRAWORD_UNDERSCORE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"([A-Za-z0-9])_([A-Za-z0-9])").unwrap());
 static NOTES_H2_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?is)<h2[^>]*>\s*Notes to[\s\S]{0,300}?</h2>").unwrap());
 static DIV_TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<div\b|</div\s*>").unwrap());
@@ -72,6 +83,8 @@ static LINK_TEXT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[([^\]]*)\
 static HEADING_PREFIX_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?m)^#+\s*").unwrap());
 static QUOTE_PREFIX_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?m)^>\s*").unwrap());
 static BULLET_PREFIX_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?m)^[*+-]\s+").unwrap());
+/// Markdown 有序列表序号是排版语法，源 HTML 的列表序号由 `<ol>` 渲染，不在文本流中。
+static ORDERED_PREFIX_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?m)^\d+[.)]\s+").unwrap());
 static EMPHASIS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[*_]{1,3}").unwrap());
 static IMG_ALT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"!\[([^\[\]]*)\]\([^()]*\)").unwrap());
 static FOOT_DEF_PREFIX_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\^[^\]]+\]:").unwrap());
@@ -357,6 +370,16 @@ fn stream_from_text(text: &str) -> (String, MathStats) {
     t = COMMENT_RE.replace_all(&t, " ").to_string();
     t = SCRIPT_RE.replace_all(&t, " ").to_string();
     t = STYLE_RE.replace_all(&t, " ").to_string();
+    t = HTML_IMG_RE
+        .replace_all(&t, |caps: &regex::Captures| {
+            let raw_alt = &caps[1];
+            if unescape(raw_alt).chars().count() >= ALT_MIN {
+                format!(" {raw_alt} ")
+            } else {
+                " ".to_string()
+            }
+        })
+        .to_string();
     t = BLOCK_RE.replace_all(&t, "\n").to_string();
     t = SUP_MARK_RE.replace_all(&t, " ").to_string();
     t = ANCHOR_NUM_DOT_RE.replace_all(&t, " ").to_string();
@@ -366,49 +389,75 @@ fn stream_from_text(text: &str) -> (String, MathStats) {
     strip_math_ex(&t, false)
 }
 
-fn html_text(root: &Path, slug: &str) -> Option<(String, MathStats)> {
+fn merge_stats(dst: &mut MathStats, src: MathStats) {
+    dst.spans += src.spans;
+    dst.oversize += src.oversize;
+    dst.unclosed += src.unclosed;
+}
+
+/// 主文 html 的 bibliography 列表项在 md 侧被转换为文末脚注定义（顺序随引用重排）。
+/// 这里把列表项从正文剔出作为“参考文献/脚注”附流，正文只保留标题等结构文本。
+fn split_biblio_entries(raw: &str) -> (String, String) {
+    let Some(start) = raw.find("<div id=\"bibliography\"") else {
+        return (raw.to_string(), String::new());
+    };
+    let mut depth = 0i32;
+    let mut end = None;
+    for m in DIV_SCAN_RE.find_iter(&raw[start..]) {
+        if m.as_str().to_ascii_lowercase().starts_with("</") {
+            depth -= 1;
+            if depth == 0 {
+                end = Some(start + m.end());
+                break;
+            }
+        } else {
+            depth += 1;
+        }
+    }
+    let Some(end) = end else {
+        return (raw.to_string(), String::new());
+    };
+    let region = &raw[start..end];
+    let mut cleaned = String::with_capacity(region.len());
+    let mut extra = String::new();
+    let mut last = 0usize;
+    for m in BIBLIO_LI_RE.find_iter(region) {
+        cleaned.push_str(&region[last..m.start()]);
+        extra.push_str(m.as_str());
+        extra.push('\n');
+        last = m.end();
+    }
+    cleaned.push_str(&region[last..]);
+    (format!("{}{}{}", &raw[..start], cleaned, &raw[end..]), extra)
+}
+
+/// 主文源侧拆成（正文流，参考文献/脚注附流，数学统计）。
+fn main_streams(root: &Path, slug: &str) -> Option<(String, String, MathStats)> {
     let base = root.join("html").join(slug);
-    let idx = base.join("index.html");
-    if !idx.exists() {
-        return None;
+    let raw = read_text(&base.join("index.html"))?;
+    let (raw_main, biblio_raw) = split_biblio_entries(&raw);
+    let (body, mut stats) = stream_from_text(&raw_main);
+    let (mut extra, bstats) = stream_from_text(&biblio_raw);
+    merge_stats(&mut stats, bstats);
+    if let Some(raw_notes) = read_text(&base.join("notes.html")) {
+        let raw_notes = NOTES_H2_RE.replace_all(&raw_notes, " ").to_string();
+        let (t2, nstats) = stream_from_text(&raw_notes);
+        if !extra.is_empty() {
+            extra.push('\n');
+        }
+        extra.push_str(&t2);
+        merge_stats(&mut stats, nstats);
     }
-    let raw = read_text(&idx)?;
-    let (region_start, region_end) = match (HEAD_RE.find(&raw), TAIL_RE.find(&raw)) {
-        (Some(m), Some(e)) => (m.end(), e.start()),
-        _ => (0, raw.len()),
-    };
-    let region = if region_start <= region_end {
-        COMMENT_RE.replace_all(&raw[region_start..region_end], " ").to_string()
+    Some((body, extra, stats))
+}
+
+fn html_text(root: &Path, slug: &str) -> Option<(String, MathStats)> {
+    let (body, extra, stats) = main_streams(root, slug)?;
+    let text = if extra.is_empty() {
+        body
     } else {
-        String::new()
+        format!("{body}\n{extra}")
     };
-    let mut alts: Vec<String> = ALT_RE
-        .captures_iter(&region)
-        .filter_map(|c| {
-            let a = unescape(&c[1]);
-            (a.chars().count() >= ALT_MIN).then_some(a)
-        })
-        .collect();
-    let (mut text, mut stats) = stream_from_text(&raw);
-    let notes_path = base.join("notes.html");
-    if let Some(raw_notes) = read_text(&notes_path) {
-        let raw_notes = NOTES_H2_RE.replace_all(&raw_notes, " Notes ").to_string();
-        let nregion = COMMENT_RE.replace_all(&raw_notes, " ").to_string();
-        alts.extend(ALT_RE.captures_iter(&nregion).filter_map(|c| {
-            let a = unescape(&c[1]);
-            (a.chars().count() >= ALT_MIN).then_some(a)
-        }));
-        let (t2, s2) = stream_from_text(&raw_notes);
-        text.push('\n');
-        text.push_str(&t2);
-        stats.spans += s2.spans;
-        stats.oversize += s2.oversize;
-        stats.unclosed += s2.unclosed;
-    }
-    if !alts.is_empty() {
-        text.push('\n');
-        text.push_str(&alts.join("\n"));
-    }
     Some((text, stats))
 }
 
@@ -416,6 +465,8 @@ fn md_text(text: &str) -> (String, MathStats) {
     let mut t = text.to_string();
     t = SUPP_LINE_RE.replace_all(&t, " ").to_string();
     t = CONV_NOTE_RE.replace_all(&t, " ").to_string();
+    t = REF_HEADING_META_RE.replace_all(&t, "").to_string();
+    t = NOTES_HEADING_RE.replace_all(&t, " ").to_string();
     // 作者行：仅 H1 之后、首个二级标题之前的首个整行 `*…*`
     let (head, sep, body) = match t.split_once("\n## ") {
         Some((h, b)) => (h.to_string(), "\n## ".to_string(), b.to_string()),
@@ -438,18 +489,40 @@ fn md_text(text: &str) -> (String, MathStats) {
         .replace_all(&t, |caps: &regex::Captures| {
             let m = caps.get(0).map(|x| x.as_str()).unwrap_or("");
             let lower = m.to_ascii_lowercase();
+            let inner = lower
+                .trim_start_matches("</")
+                .trim_start_matches('<')
+                .trim_start_matches('/');
+            let name_end = inner.find(|c: char| !c.is_ascii_alphanumeric()).unwrap_or(inner.len());
+            let name = &inner[..name_end];
             let has_eq = m.contains('=');
             let bare = {
-                let inner = lower
-                    .trim_start_matches("</")
-                    .trim_start_matches('<')
-                    .trim_start_matches('/');
-                let name_end = inner.find(|c: char| !c.is_ascii_alphanumeric()).unwrap_or(inner.len());
                 let rest = &inner[name_end..];
                 let rest = rest.strip_suffix('>').unwrap_or(rest);
                 rest.is_empty() || rest == "/"
             };
-            if has_eq || bare { " ".to_string() } else { m.to_string() }
+            if !has_eq && !bare {
+                return m.to_string();
+            }
+            // 与 HTML 端 TAG_RE 去标签口径对齐：行内语义标签不制造空格（如 H<sub>n</sub> → Hn），块级标签留分隔。
+            let inline = matches!(
+                name,
+                "sub"
+                    | "sup"
+                    | "em"
+                    | "i"
+                    | "b"
+                    | "strong"
+                    | "span"
+                    | "a"
+                    | "small"
+                    | "big"
+                    | "u"
+                    | "s"
+                    | "font"
+                    | "code"
+            );
+            if inline { String::new() } else { " ".to_string() }
         })
         .to_string();
     t = unescape(&t);
@@ -474,9 +547,30 @@ fn md_text(text: &str) -> (String, MathStats) {
     t = HEADING_PREFIX_RE.replace_all(&t, " ").to_string();
     t = QUOTE_PREFIX_RE.replace_all(&t, " ").to_string();
     t = BULLET_PREFIX_RE.replace_all(&t, " ").to_string();
+    t = ORDERED_PREFIX_RE.replace_all(&t, " ").to_string();
+    t = INTRAWORD_UNDERSCORE_RE.replace_all(&t, "$1\u{0001}$2").to_string();
     t = EMPHASIS_RE.replace_all(&t, "").to_string();
+    t = t.replace('\u{0001}', "_");
     t = t.replace(['{', '}'], "").replace('|', " ");
     (t, stats)
+}
+
+/// 把 md 文末脚注定义区（自首条 `[^key]: …` 起至文件末，含定义内多段/引文）从正文拆出。
+fn split_md_defs(raw: &str) -> (String, String) {
+    let mut body = String::with_capacity(raw.len());
+    let mut defs = String::new();
+    let mut in_defs = false;
+    for line in raw.split_inclusive('\n') {
+        if !in_defs && line.starts_with("[^") && line.contains("]:") {
+            in_defs = true;
+        }
+        if in_defs {
+            defs.push_str(line);
+        } else {
+            body.push_str(line);
+        }
+    }
+    (body, defs)
 }
 
 fn tokens(text: &str) -> Vec<String> {
@@ -697,27 +791,7 @@ fn supplement_html_text(root: &Path, entry: &EntryRef) -> Option<(String, MathSt
     let base = entry.base.as_deref()?;
     let path = root.join("html").join(&entry.slug).join(format!("{base}.html"));
     let raw = read_text(&path)?;
-    let (region_start, region_end) = match (HEAD_RE.find(&raw), TAIL_RE.find(&raw)) {
-        (Some(m), Some(e)) => (m.end(), e.start()),
-        _ => (0, raw.len()),
-    };
-    let region = if region_start <= region_end {
-        COMMENT_RE.replace_all(&raw[region_start..region_end], " ").to_string()
-    } else {
-        String::new()
-    };
-    let alts: Vec<String> = ALT_RE
-        .captures_iter(&region)
-        .filter_map(|c| {
-            let a = unescape(&c[1]);
-            (a.chars().count() >= ALT_MIN).then_some(a)
-        })
-        .collect();
     let (mut text, mut stats) = stream_from_text(&raw);
-    if !alts.is_empty() {
-        text.push('\n');
-        text.push_str(&alts.join("\n"));
-    }
     let notes_path = root.join("html").join(&entry.slug).join("notes.html");
     if let Some(notes_raw) = read_text(&notes_path) {
         let visible = COMMENT_RE.replace_all(&raw, " ");
@@ -765,6 +839,23 @@ fn source_html_text(root: &Path, entry: &EntryRef) -> Option<(String, MathStats)
     }
 }
 
+fn join_streams(body: &str, extra: &str) -> String {
+    if extra.is_empty() {
+        body.to_string()
+    } else {
+        format!("{body}\n{extra}")
+    }
+}
+
+/// 源侧拆成（正文流，参考文献/脚注附流，数学统计）：主文按 bibliography/notes 拆分，
+/// 补充材料无引用搬移，整体视为正文。
+fn aligned_source_streams(root: &Path, entry: &EntryRef) -> Option<(String, String, MathStats)> {
+    match &entry.base {
+        Some(_) => supplement_html_text(root, entry).map(|(text, stats)| (text, String::new(), stats)),
+        None => main_streams(root, &entry.slug),
+    }
+}
+
 fn check_entry(
     root: &Path,
     entry: &EntryRef,
@@ -776,15 +867,28 @@ fn check_entry(
     } else {
         check_pins(&entry.key, &entry.relpath, baseline)
     };
+    // 源 HTML 存在性必须 fail-closed（089 SEP-010）：缺 html 页面直接报硬问题。
+    let src_path = entry.source_path(root);
+    let src_exists = src_path.is_file();
+    if !src_exists {
+        let rel_src = src_path
+            .strip_prefix(root)
+            .map(|p| p.to_string_lossy().replace('\\', "/"))
+            .unwrap_or_else(|_| src_path.to_string_lossy().to_string());
+        issues.push(Issue {
+            slug: entry.key.clone(),
+            rule: "html-missing",
+            detail: format!("html 源缺失：{rel_src}"),
+        });
+    }
     // 主文源钉核对：html/<slug>/index.html（补充材料源钉见 check_supplement_pins）
-    if entry.base.is_none()
+    if src_exists
+        && entry.base.is_none()
         && let Some(rec) = baseline.get(&entry.key)
         && let Some(yw) = rec.get("yuanwen")
     {
         let src_sha = yw.get("source_sha256").and_then(|v| v.as_str()).unwrap_or_default();
-        let src_path = root.join("html").join(&entry.key).join("index.html");
-        if src_path.exists()
-            && !src_sha.is_empty()
+        if !src_sha.is_empty()
             && let Some(got) = sha256_file(&src_path)
             && got != src_sha
         {
@@ -802,13 +906,24 @@ fn check_entry(
     if !deep {
         return (issues, false, false);
     }
-    let Some((a, st_a)) = source_html_text(root, entry) else {
+    let Some((a_body, a_extra, st_a)) = aligned_source_streams(root, entry) else {
         return (issues, false, false);
     };
     let Some(raw) = read_text(&entry.relpath) else {
         return (issues, false, false);
     };
-    let (b, st_b) = md_text(&raw);
+    let (b_body, b_extra, st_b) = if entry.base.is_none() {
+        let (body_raw, defs_raw) = split_md_defs(&raw);
+        let (body, mut stats) = md_text(&body_raw);
+        let (extra, estats) = md_text(&defs_raw);
+        merge_stats(&mut stats, estats);
+        (body, extra, stats)
+    } else {
+        let (text, stats) = md_text(&raw);
+        (text, String::new(), stats)
+    };
+    let a = join_streams(&a_body, &a_extra);
+    let b = join_streams(&b_body, &b_extra);
     let asym =
         st_a.spans != st_b.spans || st_a.oversize > 0 || st_b.oversize > 0 || st_a.unclosed > 0 || st_b.unclosed > 0;
     if let Some((n_missing, n_extra, missing, extra, _words)) = multiset_diff(&a, &b) {
@@ -817,7 +932,7 @@ fn check_entry(
             issues.push(Issue {
                 slug: entry.key.clone(),
                 rule: "text-stream-diff",
-                detail: format!("缺 {n_missing} 字母“{missing}”；多 {n_extra}“{extra}”；数字差 {dd:+}（软信号）"),
+                detail: format!("缺 {n_missing} 字母“{missing}”；多 {n_extra}“{extra}”；数字差 {dd:+}"),
             });
         } else {
             issues.push(Issue {
@@ -835,6 +950,47 @@ fn check_entry(
                     n_extra
                 ),
             });
+        }
+    } else {
+        // 字母多重集相同不代表顺序相同（089 SEP-011）：正文按词元序列比对；
+        // 参考文献/脚注因转换器按引用顺序搬移，按词元多重集比对（保留完整性、不苛求顺序）。
+        let ta = tokens(&a_body);
+        let tb = tokens(&b_body);
+        if ta != tb {
+            let pos = ta
+                .iter()
+                .zip(tb.iter())
+                .position(|(x, y)| x != y)
+                .unwrap_or(ta.len().min(tb.len()));
+            let wa = ta.get(pos).map(String::as_str).unwrap_or("<结束>");
+            let wb = tb.get(pos).map(String::as_str).unwrap_or("<结束>");
+            issues.push(Issue {
+                slug: entry.key.clone(),
+                rule: "text-stream-diff",
+                detail: format!("正文词元序列不同（第 {} 位：html“{wa}” / md“{wb}”）", pos + 1),
+            });
+        } else {
+            let mut ea = tokens(&a_extra);
+            let mut eb = tokens(&b_extra);
+            ea.sort();
+            eb.sort();
+            if ea != eb {
+                let pos = ea
+                    .iter()
+                    .zip(eb.iter())
+                    .position(|(x, y)| x != y)
+                    .unwrap_or(ea.len().min(eb.len()));
+                let wa = ea.get(pos).map(String::as_str).unwrap_or("<结束>");
+                let wb = eb.get(pos).map(String::as_str).unwrap_or("<结束>");
+                issues.push(Issue {
+                    slug: entry.key.clone(),
+                    rule: "text-stream-diff",
+                    detail: format!(
+                        "参考文献/脚注词元多重集不同（排序后第 {} 位：html“{wa}” / md“{wb}”）",
+                        pos + 1
+                    ),
+                });
+            }
         }
     }
     (issues, true, asym)
@@ -876,6 +1032,21 @@ pub fn run(
             return Envelope::new("check.fidelity", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_DATA", e)]);
         }
     };
+    // 受管集合为空而基线含受管记录：en/ 镜像整体缺失或路径失配，按数据错误阻断（089 SEP-010）。
+    let has_managed = baseline.values().any(|rec| {
+        rec.get("zh_doc").and_then(Value::as_str).is_some()
+            || rec
+                .get("yuanwen")
+                .and_then(|y| y.get("md"))
+                .and_then(Value::as_str)
+                .is_some()
+    });
+    if entries.is_empty() && slug.is_none() && letter.is_none() && has_managed {
+        return Envelope::new("check.fidelity", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            "E_DATA",
+            "en 镜像受管集合为空但 baseline 非空（疑似镜像缺失或路径失配）",
+        )]);
+    }
     let results: Vec<(Vec<Issue>, bool, bool)> = entries
         .par_iter()
         .map(|entry| check_entry(root, entry, &baseline, deep))
@@ -892,22 +1063,84 @@ pub fn run(
             math_asymmetric += 1;
         }
     }
-    let issue_total = issues.len();
-    // 全部受检件都无基线记录（如 baseline/entries.json 为空表）等于一件未核，不得假绿。
-    let all_unverified =
-        !entries.is_empty() && issues.len() == entries.len() && issues.iter().all(|i| i.rule == "no-baseline");
-    let blocking = all_unverified || issues.iter().any(|i| i.rule != "no-baseline");
+    // baseline 记录 ↔ 磁盘 en 双向核对：基线登记但 en 缺失的件必须报 en-missing（089 SEP-010）。
+    let mut expected_missing = 0usize;
+    if limit.is_none() {
+        let mut expected: Vec<(String, PathBuf)> = Vec::new();
+        for (base_key, rec) in &baseline {
+            let Some(rest) = rec
+                .get("zh_doc")
+                .and_then(|v| v.as_str())
+                .and_then(|s| s.strip_prefix("zh/"))
+            else {
+                continue;
+            };
+            let dir = rest.split('/').next().unwrap_or("");
+            if letter.is_some_and(|l| l != dir) {
+                continue;
+            }
+            if let Some(only) = slug
+                && base_key != only
+                && !base_key.starts_with(&format!("{only}."))
+            {
+                continue;
+            }
+            expected.push((base_key.clone(), root.join("en").join(rest)));
+            if let Some(sups) = rec
+                .get("yuanwen")
+                .and_then(|y| y.get("supplements"))
+                .and_then(|s| s.as_array())
+            {
+                for s in sups {
+                    if let Some(name) = s.as_str() {
+                        let key = format!("{base_key}.{}", name.trim_end_matches(".md"));
+                        expected.push((key, root.join("en").join(dir).join(name)));
+                    }
+                }
+            }
+        }
+        expected.sort_by(|a, b| a.1.cmp(&b.1));
+        expected.dedup_by(|a, b| a.1 == b.1);
+        for (key, path) in expected {
+            if !path.is_file() {
+                expected_missing += 1;
+                let rel_path = path
+                    .strip_prefix(root)
+                    .map(|p| p.to_string_lossy().replace('\\', "/"))
+                    .unwrap_or_else(|_| path.to_string_lossy().to_string());
+                issues.push(Issue {
+                    slug: key,
+                    rule: "en-missing",
+                    detail: format!("en 镜像缺失：{rel_path}"),
+                });
+            }
+        }
+    }
+    let hard_rule = |rule: &str| {
+        matches!(
+            rule,
+            "md-hand-edited" | "source-drift" | "html-missing" | "en-missing" | "no-baseline" | "text-stream-diff"
+        )
+    };
+    let (hard, soft): (Vec<Issue>, Vec<Issue>) = issues.into_iter().partition(|i| hard_rule(i.rule));
+    let warnings: Vec<Diagnostic> = soft
+        .iter()
+        .map(|i| Diagnostic::warn("W_FIDELITY_MATH_ASYMMETRIC", format!("{}：{}", i.slug, i.detail)))
+        .collect();
+    let issue_total = hard.len();
+    let blocking = !hard.is_empty();
     let exit = if gate && blocking { EXIT_VIOLATION } else { EXIT_OK };
     let report = Report {
         schema: "sep-cn-yuanwen-fidelity/1",
-        checked: entries.len(),
+        checked: entries.len() + expected_missing,
         deep_checked,
         math_asymmetric,
-        issues: issues.into_iter().take(400).collect(),
+        issues: hard.into_iter().take(400).collect(),
         issue_total,
     };
-    let mut envelope =
-        Envelope::new("check.fidelity", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut envelope = Envelope::new("check.fidelity", exit)
+        .with_warnings(warnings)
+        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if exit != EXIT_OK {
         envelope = envelope.with_errors(vec![Diagnostic::error(
             "E_FIDELITY",
@@ -1070,6 +1303,112 @@ mod tests {
         );
     }
 
+    fn write_pinned_main_fixture(
+        root: &Path,
+        slug: &str,
+        letter: &str,
+        html_rel: &str,
+        html: &str,
+        md: &str,
+    ) -> String {
+        let html_path = root.join(html_rel);
+        write_text(&html_path, html);
+        let md_relpath = format!("en/{letter}/{slug}.md");
+        let md_path = root.join(&md_relpath);
+        write_text(&md_path, md);
+        let src_sha = sha256_file(&html_path).expect("源 sha");
+        let md_sha = sha256_file(&md_path).expect("md sha");
+        let baseline = json!({
+            "schema": "sep-cn-baseline/1",
+            "entries": [{
+                "slug": slug,
+                "files": [{
+                    "path": html_rel,
+                    "sha256": src_sha,
+                    "bytes": html.len(),
+                    "kind": "source"
+                }],
+                "yuanwen": {
+                    "md": md_relpath,
+                    "sha256": md_sha,
+                    "source_sha256": src_sha
+                }
+            }]
+        });
+        write_text(
+            &root.join("baseline").join("entries.json"),
+            &serde_json::to_string_pretty(&baseline).expect("序列化基线"),
+        );
+        md_relpath
+    }
+
+    /// SEP-011：字母多重集相同但正文词序被打乱，`--deep --gate` 必须红。
+    #[test]
+    fn deep_gate_catches_word_order_scramble() {
+        let tmp = TempRoot::new("word-order");
+        let root = &tmp.0;
+        let html = "<!-- BEGIN ARTICLE HTML --><p>Hello world of philosophy</p><!-- END ARTICLE HTML -->";
+        let md = "world Hello of philosophy\n";
+        write_pinned_main_fixture(root, "pkg", "p", "html/pkg/index.html", html, md);
+        let env = run(root, None, None, None, true, true, false);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "词序打乱应被 --deep --gate 拦住");
+        let issues = env.data.get("issues").and_then(|v| v.as_array()).expect("issues");
+        assert!(
+            issues.iter().any(|i| {
+                i.get("rule").and_then(|r| r.as_str()) == Some("text-stream-diff")
+                    && i.get("detail")
+                        .and_then(|d| d.as_str())
+                        .is_some_and(|d| d.contains("正文词元序列不同"))
+            }),
+            "应报正文词元序列差异：{issues:?}"
+        );
+    }
+
+    /// SEP-010：缺失 html 源页与 en 镜像整体缺失都必须 fail-closed。
+    #[test]
+    fn missing_html_or_en_mirror_fails_closed() {
+        let tmp = TempRoot::new("missing-sides");
+        let root = &tmp.0;
+        let html = "<!-- BEGIN ARTICLE HTML --><p>Hello</p><!-- END ARTICLE HTML -->";
+        let md = "Hello\n";
+        let md_rel = write_pinned_main_fixture(root, "pkg", "p", "html/pkg/index.html", html, md);
+        // 删 html：逐件报 html-missing。
+        fs::remove_file(root.join("html/pkg/index.html")).expect("删 html");
+        let env = run(root, None, None, None, false, true, false);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        let issues = env.data.get("issues").and_then(|v| v.as_array()).expect("issues");
+        assert!(
+            issues
+                .iter()
+                .any(|i| i.get("rule").and_then(|r| r.as_str()) == Some("html-missing")),
+            "应报 html-missing：{issues:?}"
+        );
+        // 删 en 镜像：受管集合为空而基线非空，判数据错误（exit 3）。
+        write_text(&root.join("html/pkg/index.html"), html);
+        fs::remove_file(root.join(&md_rel)).expect("删 md");
+        let env = run(root, None, None, None, false, true, false);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "en 镜像整体缺失应判数据错误");
+    }
+
+    /// SEP-011：参考文献→文末脚注的搬移是合法转换，深层比对不得误报。
+    #[test]
+    fn deep_gate_accepts_reference_to_footnote_relocation() {
+        let tmp = TempRoot::new("ref-relocation");
+        let root = &tmp.0;
+        let html = concat!(
+            "<!-- BEGIN ARTICLE HTML --><p>Body cites author.</p>",
+            "<div id=\"bibliography\"><h2><a id=\"Bib\">Bibliography</a></h2>",
+            "<ul class=\"hanging\"><li>Author, A., 2000, A Book.</li></ul></div>",
+            "<!-- END ARTICLE HTML -->"
+        );
+        let md = "Body cites author.\n\n## References（引用注释）\n\n[^author-2000]: Author, A., 2000, A Book.\n";
+        write_pinned_main_fixture(root, "pkg", "p", "html/pkg/index.html", html, md);
+        let env = run(root, None, None, None, true, true, false);
+        assert_eq!(env.exit_code, EXIT_OK, "合法搬移不应阻断：{:?}", env.data);
+        let issues = env.data.get("issues").and_then(|v| v.as_array()).expect("issues");
+        assert!(issues.is_empty(), "不应有硬问题：{issues:?}");
+    }
+
     /// A-01 回归：baseline 缺失、坏 JSON、缺 entries 数组都必须显式数据错误，不得静默按空表通过。
     #[test]
     fn missing_or_invalid_baseline_is_data_error() {
@@ -1128,6 +1467,7 @@ mod tests {
         let tmp = TempRoot::new("empty-baseline");
         let root = &tmp.0;
         write_text(&root.join("en").join("a").join("x.md"), "# X\n");
+        write_text(&root.join("html").join("x").join("index.html"), "<p>X</p>");
         write_text(&root.join("baseline").join("entries.json"), r#"{"entries": []}"#);
         let env = run(root, None, None, None, false, true, false);
         assert_eq!(env.exit_code, EXIT_VIOLATION, "空基线加 en 有件时 gate 必须判红");
