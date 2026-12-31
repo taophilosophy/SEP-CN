@@ -13,7 +13,14 @@ use std::path::{Component, Path, PathBuf};
 use std::sync::LazyLock;
 
 static MD_IMG: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"!\[(?:[^\[\]]|\[[^\[\]]*\])*\]\(\s*([^)\s]+)").unwrap());
+static MD_REF_DEF: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"^\s*\[([^\]]+)\]:\s*(?:<([^>]+)>|(\S+))"#).unwrap());
+static MD_REF_IMG: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"!\[((?:[^\[\]]|\[[^\[\]]*\])*)\]\[([^\]]*)\]").unwrap());
+static MD_SHORT_REF_IMG: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"!\[([^\[\]]+)\]").unwrap());
 static HTML_IMG: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?i)<img[^>]*\bsrc=["']([^"']+)["']"#).unwrap());
+static HTML_SRCSET: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?i)<(?:img|source)\b[^>]*\bsrcset=["']([^"']+)["']"#).unwrap());
 static LINK_IMG: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?i)\]\(\s*([^)\s]+\.(?:png|jpe?g|gif|svg|webp|bmp))(?:\s|\))").unwrap());
 static REMOTE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)^(https?:|data:|mailto:|ftp:|//)").unwrap());
@@ -101,9 +108,34 @@ fn norm(path: &Path) -> PathBuf {
     out
 }
 
+fn norm_ref_label(s: &str) -> String {
+    s.split_whitespace().collect::<Vec<_>>().join(" ").to_lowercase()
+}
+
 fn iter_refs(text: &str) -> Vec<(String, &'static str)> {
     let mut out = Vec::new();
+    // 先收集引用式图片定义（`[label]: target`），跨行解析需全文件可见。
+    let mut defs: BTreeMap<String, String> = BTreeMap::new();
     let mut fence = false;
+    for raw in text.split('\n') {
+        let s = raw.trim();
+        if s.starts_with("```") || s.starts_with("~~~") {
+            fence = !fence;
+            continue;
+        }
+        if fence {
+            continue;
+        }
+        let line = INLINE_CODE.replace_all(raw, "").to_string();
+        if let Some(c) = MD_REF_DEF.captures(&line) {
+            let label = norm_ref_label(c.get(1).map_or("", |m| m.as_str()));
+            let dest = c.get(2).or_else(|| c.get(3)).map_or("", |m| m.as_str());
+            if !label.is_empty() && !label.starts_with('^') && !dest.is_empty() {
+                defs.entry(label).or_insert_with(|| dest.to_string());
+            }
+        }
+    }
+    fence = false;
     for raw in text.split('\n') {
         let s = raw.trim();
         if s.starts_with("```") || s.starts_with("~~~") {
@@ -119,9 +151,39 @@ fn iter_refs(text: &str) -> Vec<(String, &'static str)> {
                 out.push((g.as_str().to_string(), "img"));
             }
         }
+        for m in MD_REF_IMG.captures_iter(&line) {
+            let alt = m.get(1).map_or("", |x| x.as_str());
+            let label = m.get(2).map_or("", |x| x.as_str());
+            let key = norm_ref_label(if label.trim().is_empty() { alt } else { label });
+            if let Some(dest) = defs.get(&key) {
+                out.push((dest.clone(), "img"));
+            }
+        }
+        for m in MD_SHORT_REF_IMG.captures_iter(&line) {
+            let end = m.get(0).map_or(0, |x| x.end());
+            let next = line[end..].chars().next();
+            if matches!(next, Some('(' | '[' | ':')) {
+                continue;
+            }
+            let key = norm_ref_label(m.get(1).map_or("", |x| x.as_str()));
+            if let Some(dest) = defs.get(&key) {
+                out.push((dest.clone(), "img"));
+            }
+        }
         for m in HTML_IMG.captures_iter(&line) {
             if let Some(g) = m.get(1) {
                 out.push((g.as_str().to_string(), "html"));
+            }
+        }
+        for m in HTML_SRCSET.captures_iter(&line) {
+            if let Some(g) = m.get(1) {
+                for cand in g.as_str().split(',') {
+                    if let Some(url) = cand.split_whitespace().next()
+                        && !url.is_empty()
+                    {
+                        out.push((url.to_string(), "html"));
+                    }
+                }
             }
         }
         for m in LINK_IMG.captures_iter(&line) {
@@ -509,6 +571,35 @@ mod tests {
     fn inline_code_ignored() {
         let refs = iter_refs("行内 `![图](a.png)` 代码。");
         assert!(refs.is_empty(), "{refs:?}");
+    }
+
+    #[test]
+    fn reference_style_and_shortcut_images_extracted() {
+        let refs = iter_refs(
+            "![图][pic]\n\n![Other][]\n\n![Short]\n\n[pic]: assets/p.png\n[other]: <assets/o.png>\n[short]: assets/s.png\n",
+        );
+        let imgs: Vec<&str> = refs
+            .iter()
+            .filter(|(_, k)| *k == "img")
+            .map(|(p, _)| p.as_str())
+            .collect();
+        assert!(imgs.contains(&"assets/p.png"), "{refs:?}");
+        assert!(imgs.contains(&"assets/o.png"), "{refs:?}");
+        assert!(imgs.contains(&"assets/s.png"), "{refs:?}");
+    }
+
+    #[test]
+    fn srcset_variants_extracted() {
+        let refs =
+            iter_refs("<img src=\"a.png\" srcset=\"b.png 1x, c.png 2x\" alt=\"x\">\n<source srcset=\"d.png 2x\">");
+        let imgs: Vec<&str> = refs
+            .iter()
+            .filter(|(_, k)| *k == "html")
+            .map(|(p, _)| p.as_str())
+            .collect();
+        for want in ["a.png", "b.png", "c.png", "d.png"] {
+            assert!(imgs.contains(&want), "缺 {want}: {refs:?}");
+        }
     }
 
     fn unique(tag: &str) -> PathBuf {
