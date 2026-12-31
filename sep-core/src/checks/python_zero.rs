@@ -23,9 +23,18 @@ use std::sync::LazyLock;
 const MANIFEST: &str = "specs/073-residual-consolidation/results/py-history-manifest.tsv";
 /// 089 SEP-062：非 Rust 脚本防复发扩展到 JS／MJS／CJS（Tier A/B 禁新增；历史件冻结含 sha256）。
 const JS_MANIFEST: &str = "specs/090-comprehensive-audit-and-engineering/results/js-history-manifest.tsv";
+/// 历史规格根文档（spec/plan/tasks）中保留的旧 Python 命令冻结清单（`specs/README.md` 历史档案口径）。
+const LEGACY_SPECS_MANIFEST: &str = "specs/090-comprehensive-audit-and-engineering/results/legacy-spec-python-docs.tsv";
 
 static PY_INVOKE_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r#"(?i)\bpython[0-9.]*\s+(?:-[A-Za-z]+\s+)*(?:[^\s`'"]*\.py\b|-m\s+[A-Za-z0-9_.]+)"#).unwrap()
+    Regex::new(r#"(?i)\bpython[0-9.]*\s+(?:-[A-Za-z]+\s+)*(?:[^\s`'"]*\.py\b|-m\s+[A-Za-z0-9_.]+|-c\s+\S)"#).unwrap()
+});
+/// Windows `py` 启动器：`py -3 tools/x.py`、`py -m mod`、`py -c "…"`。
+static PY_LAUNCHER_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(
+        r#"(?i)\bpy(?:\.exe)?\s+(?:-[0-9.]+\s+)?(?:-[A-Za-z]+\s+)*(?:[^\s`'"]*\.py\b|-m\s+[A-Za-z0-9_.]+|-c\s+\S)"#,
+    )
+    .unwrap()
 });
 static UV_RUN_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r#"(?i)\b(?:uv\s+run)\b[^\n`]*\bpython[0-9.]*\b"#).unwrap());
@@ -88,7 +97,26 @@ fn is_results_history(path: &str) -> bool {
         || path.ends_with("/execution-log.md")
 }
 
-/// 活跃文档面：规范、根文档、README、baseline 文本、.github、001 契约。
+fn is_spec_root_doc(path: &str) -> bool {
+    let mut parts = path.split('/');
+    matches!(
+        (parts.next(), parts.next(), parts.next(), parts.next()),
+        (Some("specs"), Some(_), Some("spec.md" | "plan.md" | "tasks.md"), None)
+    )
+}
+
+fn load_legacy_spec_docs(root: &Path) -> BTreeSet<String> {
+    let Ok(text) = fs::read_to_string(root.join(LEGACY_SPECS_MANIFEST)) else {
+        return BTreeSet::new();
+    };
+    text.lines()
+        .enumerate()
+        .filter(|(i, line)| *i > 0 && !line.trim().is_empty())
+        .filter_map(|(_, line)| line.split('\t').next().filter(|s| !s.is_empty()).map(str::to_string))
+        .collect()
+}
+
+/// 活跃文档面：规范、根文档、README、baseline 文本、.github、001 契约与规格根文档（spec/plan/tasks）。
 /// ADR／历史 results／PDF 工作流另有白名单。
 fn is_active_doc(path: &str) -> bool {
     if path.starts_with("rules/adr/") || path.starts_with("rules/reference/") || is_results_history(path) {
@@ -111,6 +139,7 @@ fn is_active_doc(path: &str) -> bool {
         || path.starts_with("baseline/")
         || path.starts_with(".github/")
         || path.starts_with("specs/001-sep-sync-pipeline/contracts/")
+        || is_spec_root_doc(path)
 }
 
 fn load_js_manifest(root: &Path) -> Result<std::collections::BTreeMap<String, String>, String> {
@@ -140,7 +169,11 @@ fn sha256_hex(path: &Path) -> Result<String, String> {
 fn scan_text_hits(text: &str) -> Vec<String> {
     let mut hits = Vec::new();
     for (i, line) in text.lines().enumerate() {
-        if PY_INVOKE_RE.is_match(line) || UV_RUN_RE.is_match(line) || JS_INVOKE_RE.is_match(line) {
+        if PY_INVOKE_RE.is_match(line)
+            || PY_LAUNCHER_RE.is_match(line)
+            || UV_RUN_RE.is_match(line)
+            || JS_INVOKE_RE.is_match(line)
+        {
             hits.push(format!("L{}: {}", i + 1, line.trim()));
         }
     }
@@ -210,9 +243,10 @@ fn evaluate(
             }
         }
     }
+    let legacy_spec_docs = load_legacy_spec_docs(root);
     let mut hits: Vec<Value> = Vec::new();
     for p in tracked {
-        if !is_active_doc(p) {
+        if !is_active_doc(p) || legacy_spec_docs.contains(p) {
             continue;
         }
         let text = fs::read_to_string(root.join(p)).map_err(|e| format!("读取活跃文档失败：{p}（{e}）"))?;
@@ -423,8 +457,46 @@ mod tests {
     fn python_dash_m_and_uv_run_detected() {
         assert!(!scan_text_hits("python -m unittest discover -s tools/tests").is_empty());
         assert!(!scan_text_hits("uv run --with typst python x.py").is_empty());
+        assert!(!scan_text_hits("python -c \"import os; print(os.getcwd())\"").is_empty());
+        assert!(!scan_text_hits("py -3 tools/old.py --check").is_empty());
+        assert!(!scan_text_hits("py.exe -c \"print(1)\"").is_empty());
         assert!(scan_text_hits("sfp sep check terms").is_empty());
         assert!(scan_text_hits("历史 `tools/old.py` 已退役").is_empty());
+        assert!(scan_text_hits("copy file to a tmp path").is_empty());
+    }
+
+    #[test]
+    fn active_spec_root_docs_are_scanned_but_legacy_manifest_freezes_old_ones() {
+        let root = tmp("spec-docs");
+        write(&root, "specs/999-new/spec.md", "运行 `python tools/old.py`\n");
+        write(&root, "specs/999-new/plan.md", "`python -c \"print(1)\"`\n");
+        write(&root, "specs/999-new/results/r.md", "`python tools/hist.py`\n");
+        write(&root, "specs/999-new/tasks.md", "`py -3 tools/old.py`\n");
+        let tracked = vec![
+            "specs/999-new/spec.md".to_string(),
+            "specs/999-new/plan.md".to_string(),
+            "specs/999-new/results/r.md".to_string(),
+            "specs/999-new/tasks.md".to_string(),
+        ];
+        let rep = evaluate(&root, &tracked, &BTreeSet::new(), &Default::default()).unwrap();
+        let paths: Vec<&str> = rep.active_ref_hits.iter().filter_map(|h| h["path"].as_str()).collect();
+        assert_eq!(
+            paths,
+            vec![
+                "specs/999-new/spec.md",
+                "specs/999-new/plan.md",
+                "specs/999-new/tasks.md"
+            ]
+        );
+        // 历史冻结清单内的规格根文档免扫，未登记的仍扫。
+        write(
+            &root,
+            LEGACY_SPECS_MANIFEST,
+            "path\nspecs/999-new/spec.md\nspecs/999-new/plan.md\nspecs/999-new/tasks.md\n",
+        );
+        let rep = evaluate(&root, &tracked, &BTreeSet::new(), &Default::default()).unwrap();
+        assert!(rep.active_ref_hits.is_empty(), "{:?}", rep.active_ref_hits);
+        let _ = fs::remove_dir_all(&root);
     }
 
     #[test]
