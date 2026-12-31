@@ -8,6 +8,20 @@
 
 * 年度标准复核；根据项目反馈校准默认阈值与指标权重。
 
+## 3.2.0 - 2027-01-01
+
+### 新增
+
+* **规则登记册**：`assets/rules/rule-registry.json`（单一事实源，75 条规则，覆盖检查器 91 个诊断代码）与派生表 `references/09-appendix/07-rule-registry.md`（字段说明、判定阶梯、阈值归一化、破折号族示范、开源对照、维护清单）；`validate_skill.py` 新增 `E_RULE_REGISTRY_*` 校验（schema、字段、编号唯一、代码覆盖、派生表同步）。
+* **规则 ID 与诊断字段**：`check_output.py` 诊断新增 `rule` 字段（规则 ID 映射）；破折号族归一为 `punct.dash.form`、`punct.dash.function`、`punct.dash.density`、`punct.dash.repair`；`05-punctuation` §7.1、D-11、M-34、`assets/prompts/03` 改为引用规则 ID。
+* **默认密度阈值**：`check_output.py` 从登记册读取默认阈值——`punct.dash.density` 的 `dash_per_1000` 默认 info 复核线 6.0/千 N 单位（来自 SEP-CN `specs/015` 的 `per_1k ≥ 6/千字` 复核口径，可 `--thresholds` 覆盖或 `--baseline` 校准）；新增 `yige_per_1000` 指标与 M-42 量词“一个”密度。
+* 证据登记册补“规则登记册与密度阈值依据”一节：SEP-CN 破折号/“一个”口径与开源项目对照（zh-punct、zh-anti-slop、anti-slop、humanizer、zh_tells、vale-styles、sloplint、ai-slop-check）。
+
+### 变更
+
+* 版本 3.1.0 → 3.2.0（次版本：新增规则登记册、规则 ID 与默认阈值、M-42 指标）。
+* `assets/prompts/README.md`：step2 提示词更新后重算 SHA-256。
+
 ## 3.1.0 - 2027-01-01
 
 ### 新增

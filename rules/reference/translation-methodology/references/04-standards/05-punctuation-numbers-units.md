@@ -77,6 +77,8 @@
 
 ### 7.1 破折号 `——`
 
+**规则编号**：`punct.dash.form`（形式与占位）、`punct.dash.function`（功能节制）、`punct.dash.density`（密度，M-34）、`punct.dash.repair`（修复）；见 [规则登记册](../09-appendix/07-rule-registry.md) §5。
+
 * 占两个字位，U+2014 两个。
 * 用于插入、转折、解释、总结。
 * 不得当作默认停顿或连接手段；同段多处破折号应改写。

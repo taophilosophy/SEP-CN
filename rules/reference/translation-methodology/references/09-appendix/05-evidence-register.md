@@ -74,3 +74,11 @@
 * [ ] T/TAC 新团标与《微短剧出海智能译制》编号。
 * [ ] MQM 类型学与评分模型更新（themqm.org，CC BY 4.0）。
 * [ ] 证据登记册中“摘要”“转述”条目的补核。
+
+## 6. 规则登记册与密度阈值依据（2027-01-01 补充）
+
+* SEP-CN 破折号节制：`rules/02-style.md`（只承担插入、转折、解释；不按个数机械判定）；修复方式为回源整句重译、禁符号层机械替换（ADR-0033、ADR-0039、ADR-0048）。
+* SEP-CN 复核口径：`specs/015-style-register-review/spec.md` §判定口径 5、7 与第 38 行“先做 dash-scan 密度 ≥6/千字的高密度段（共 51 条）”；`results/dash-handoff.md` 高密度段 50 条均判 abused；`specs/064` 抽测成稿约 1.2–2.3/千字。
+* SEP-CN 全局密度统计：`rules/04-translation-workflow.md` 记破折号数、量词“一个”频次、AI 高频词共现；量词“一个”节制仿破折号限制（`rules/02-style.md`）。
+* 开源对照：zh-punct（<https://github.com/uppercrusteve/zh-punct>）、wanght0921/zh-anti-slop（<https://github.com/wanght0921/zh-anti-slop>）、SkeinLLC/anti-slop（<https://github.com/SkeinLLC/anti-slop>）、mad01/humanizer（<https://github.com/mad01/humanizer>）、jiji262/wechat-publisher（<https://github.com/jiji262/wechat-publisher>）、benbalter/vale-styles（<https://github.com/benbalter/vale-styles>）、DW-Studio/sloplint（<https://github.com/DW-Studio/sloplint>）、bonniegeng-max/ai-slop-check（<https://github.com/bonniegeng-max/ai-slop-check>）。
+* 采用原则：密度只输出 info；阈值必须写 `basis`，未校准不设数；规则数据与检查代码分离；一条规则一个稳定 ID。

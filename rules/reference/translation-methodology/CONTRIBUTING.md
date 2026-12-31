@@ -50,7 +50,7 @@ uvx --from skills-ref==0.1.1 agentskills validate translation-methodology
 * `SKILL.md` 不超过 500 行；单个 Markdown 不超过 1000 行或 100 KB。
 * 无秘密、绝对路径、运行态缓存与 `.work/` 残留。
 * 脚本只读、离线、标准库白名单；写盘与网络调用会被校验器拒绝。
-* 退出码约定：0 成功、1 判据违例、2 输入缺失或参数错误、3 数据或实现错误；错误码与 JSON 结构见源仓 `scripts/README.md`。
+* 退出码约定：0 成功、1 判据违例、2 输入缺失或参数错误、3 数据或实现错误；错误码与 JSON 结构见 源仓 `scripts/README.md`。
 * 方法论自身文档同样过 `check_output.py`：散文行不超过 200 字符（表格行除外），不用直角引号与英文直引号。
 * 发布前按 [RELEASING.md](RELEASING.md) 执行发布清单。
 

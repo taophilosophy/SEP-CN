@@ -102,7 +102,7 @@ uvx --from skills-ref==0.1.1 agentskills validate translation-methodology
 源仓 tests/ 下 unittest
 ```
 
-`check_ledger.py` 只读校验 LLM 账本与去欧化核对单，参数见其 `--help`；三个检查器的错误码、级别、退出码、JSON 结构与参数见源仓 `scripts/README.md`。
+`check_ledger.py` 只读校验 LLM 账本与去欧化核对单，参数见其 `--help`；三个检查器的错误码、级别、退出码、JSON 结构与参数见 源仓 `scripts/README.md`。
 
 测试命令会写字节码：加 `-B` 或设 `PYTHONDONTWRITEBYTECODE=1`，否则解释器会在技能目录写出 `__pycache__/`，被自带校验判为卫生错误。
 
@@ -110,7 +110,7 @@ uvx --from skills-ref==0.1.1 agentskills validate translation-methodology
 
 ## 版本与许可
 
-* 版本：3.1.0（2027-01-01）。变更见 [CHANGELOG.md](CHANGELOG.md)。
+* 版本：3.2.0（2027-01-01）。变更见 [CHANGELOG.md](CHANGELOG.md)。
 * 许可：BSD-2-Clause，全文见 [LICENSE](LICENSE)；版权归 SEP-CN contributors。
 * 引用标准：凡规则依赖某标准条款才能执行，必须逐字照录该条款原文并注明标准编号、版本、条款号与出处；拿不到原文时的降级办法见 [CONTRIBUTING.md](CONTRIBUTING.md) 第 1 节。
 * 标准版本与检索日见 [references/09-appendix/02-standards-register.md](references/09-appendix/02-standards-register.md)。

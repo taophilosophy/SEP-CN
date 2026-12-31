@@ -4,7 +4,7 @@ description: "学术文本翻译方法论（源语 X → 目标语 Y 可参数�
 license: BSD-2-Clause
 compatibility: "无需网络或第三方运行时；自带校验脚本需 Python 3.11+，官方 skills-ref 校验器需 Python 3.11+。"
 metadata:
-  version: "3.1.0"
+  version: "3.2.0"
   author: "SEP-CN contributors"
   updated: "2027-01-01"
   status: "reference"
@@ -88,6 +88,7 @@ metadata:
 | 抽样置信区间、评分者间信度、MQM 对齐 | [统计与 MQM 对齐](references/06-quality/06-statistics-and-mqm.md) | [指标与阈值](references/06-quality/02-metrics-and-thresholds.md)、[质量评分卡](assets/templates/04-quality-scorecard.md) |
 | LLM 评判、QE 使用、错误片段标注 | [LLM 评判与 QE 使用规范](references/06-quality/07-llm-judge-and-qe.md) | [错误分类](references/06-quality/01-error-typology.md)、[证据登记册](references/09-appendix/05-evidence-register.md) |
 | 标准条款原文、规则证据与复核 | [标准条款照录](references/09-appendix/06-standard-clauses.md)、[证据登记册](references/09-appendix/05-evidence-register.md) | [标准登记册](references/09-appendix/02-standards-register.md) |
+| 规则编号、级别、阈值与归一化 | [规则登记册](references/09-appendix/07-rule-registry.md) | 源仓 `scripts/README.md`、[标点数字规范](references/04-standards/05-punctuation-numbers-units.md) |
 | 工具与模型许可证、供应链与 SBOM | [许可证矩阵](references/09-appendix/04-license-matrix.md) | [威胁模型](references/07-tooling/04-threat-model.md)、[工具链](references/07-tooling/00-toolchain.md) |
 | 提示注入、数据外泄、路径穿越防护 | [威胁模型](references/07-tooling/04-threat-model.md) | [安全边界](SECURITY.md)、[AI 与机器翻译](references/07-tooling/01-ai-and-machine-translation.md) |
 | 人名、地名、著作名 | [专名规范](references/04-standards/03-names-and-proper-nouns.md) | [术语治理](references/04-standards/02-terminology.md) |
@@ -168,7 +169,7 @@ P0 立项 → P1 源获取与源审计 → P2 准备 → P3 初译 → P4 自检
 | [开工询问记录](assets/templates/11-inquiry-record.md) | 第 0 步逐项询问、回答、日期、确认人与未答项 |
 | [交换导出记录](assets/templates/12-exchange-export.md) | TBX／XLIFF／TMX 导出、校验、回写与哈希比对 |
 
-提示词模板在 `assets/prompts/`（六件，含 SHA-256 清单）；词表在 `assets/lexicon/`（两份 TSV，未校准）；脚本参考见 `scripts/README.md`。
+提示词模板在 `assets/prompts/`（六件，含 SHA-256 清单）；词表在 `assets/lexicon/`（两份 TSV，未校准）；规则登记册在 `assets/rules/rule-registry.json`（人读表见 [07-rule-registry.md](references/09-appendix/07-rule-registry.md)）；脚本参考见 `scripts/README.md`。
 
 ## 目录地图
 
@@ -186,6 +187,7 @@ P0 立项 → P1 源获取与源审计 → P2 准备 → P3 初译 → P4 自检
 | `assets/templates/` | 可填写模板（13 件） |
 | `assets/prompts/` | 版本化提示词模板（6 件） |
 | `assets/lexicon/` | 未校准词表（AI 味、欧化模式） |
+| `assets/rules/` | 规则登记册 JSON（单一事实源） |
 | `scripts/` | 只读校验脚本：`validate_skill.py`（技能本体）、`check_output.py`（交付物）、`check_ledger.py`（账本与核对单）；参考见 `scripts/README.md` |
 | `tests/` | 校验脚本的 unittest 回归测试与夹具 |
 | `SECURITY.md` | 安全边界与漏洞报告 |
@@ -204,7 +206,7 @@ P0 立项 → P1 源获取与源审计 → P2 准备 → P3 初译 → P4 自检
 
 ## 版本与维护
 
-* 版本：3.1.0（Agent Skill 形态；2027-01-01）。
+* 版本：3.2.0（Agent Skill 形态；2027-01-01）。
 * 变更记录：[CHANGELOG.md](CHANGELOG.md)。
 * 许可：BSD-2-Clause，全文见 [LICENSE](LICENSE)。
 * 规范：符合 [Agent Skills 规范](https://agentskills.io/specification) 的目录与 frontmatter 要求；官方校验在父目录运行 `uvx --from skills-ref==0.1.1 agentskills validate translation-methodology`，技能自带校验运行 `源仓 scripts/validate_skill.py --strict --audit`，交付物检查运行 `源仓 scripts/check_output.py <文件>`，账本与核对单校验运行 `源仓 scripts/check_ledger.py <文件>`，脚本回归测试运行 `源仓 tests/ 下 unittest`。
