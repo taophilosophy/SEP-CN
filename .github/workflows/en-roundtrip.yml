@@ -149,7 +149,7 @@ jobs:
         run: |
           set -euo pipefail
           rc=0
-          ./sep-core/target/release/sep --root . --quiet check roundtrip-drift \
+          ./sep-core/target/release/sep --root . --quiet check roundtrip-drift --report-only \
             --fresh "$RUNNER_TEMP/assembly-scan.json" \
             --baseline specs/053-en-template-audit/results/assembly-scan-all.json \
             --divergence "$RUNNER_TEMP/divergence.json" \

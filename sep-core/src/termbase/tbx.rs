@@ -547,6 +547,7 @@ pub fn parse(path: &Path) -> Result<ParsedTbx, String> {
             id: id.to_string(),
             ..Default::default()
         };
+        let mut source_lang_seen = false;
         for child in entry.children().filter(|n| n.is_element()) {
             match child.tag_name().name() {
                 "descrip" => {
@@ -586,8 +587,18 @@ pub fn parse(path: &Path) -> Result<ParsedTbx, String> {
                         .ok_or_else(|| "langSec 缺 term".to_string())?;
                     let term = node_text(term);
                     if lang == "zh-Hans" {
+                        if !rec.target.is_empty() {
+                            return Err(format!("{} 重复 zh-Hans langSec（target 不唯一）", rec.id));
+                        }
                         rec.target = term;
                     } else {
+                        if source_lang_seen {
+                            return Err(format!(
+                                "{} 多个非 zh-Hans langSec（{} 与 {}），源语言不唯一",
+                                rec.id, rec.source_lang, lang
+                            ));
+                        }
+                        source_lang_seen = true;
                         rec.source = term;
                         rec.source_lang = lang.to_string();
                     }
@@ -670,15 +681,25 @@ pub fn validate(records: &[Record], kind: Kind) -> Vec<String> {
             }
         }
         for (name, value) in [
+            ("id", rec.id.as_str()),
             ("key", rec.key.as_str()),
+            ("quotation", rec.quotation.as_str()),
+            ("former_id", rec.former_id.as_str()),
             ("source", rec.source.as_str()),
             ("target", rec.target.as_str()),
+            ("source_lang", rec.source_lang.as_str()),
             ("source_ref", rec.source_ref.as_str()),
             ("definition", rec.definition.as_str()),
             ("field", rec.field.as_str()),
+            ("relation", rec.relation.as_str()),
+            ("grammar", rec.grammar.as_str()),
+            ("crossref", rec.crossref.as_str()),
             ("context", rec.context.as_str()),
+            ("status", rec.status.as_str()),
+            ("date", rec.date.as_str()),
             ("owner", rec.owner.as_str()),
-            ("quotation", rec.quotation.as_str()),
+            ("view", rec.view.as_str()),
+            ("section", rec.section.as_str()),
             ("alias", rec.alias.as_str()),
             ("nationality", rec.nationality.as_str()),
             ("life", rec.life.as_str()),

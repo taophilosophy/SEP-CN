@@ -275,7 +275,7 @@ pub fn run(root: &Path, pool: Option<&str>, out: Option<&str>, dry_run: bool) ->
     let today = crate::task::now_iso()[..10].to_string();
     let mut manifest = Manifest {
         date: today.clone(),
-        script: "tools/term_prescreen.py".to_string(),
+        script: "sep termbase prescreen".to_string(),
         pool: rel_display(root, &pool_path),
         dry_run,
         touched,

@@ -446,7 +446,10 @@ pub fn run_extract(
     person_stats.duplicate_key = person_build.duplicate_key;
     person_stats.folded_collisions = folded_collisions(&persons);
 
-    let report_dir = root.join("specs/069-tbx-standardization/results/m1");
+    let report_dir = match out_dir {
+        Some(_) => out.clone(),
+        None => root.join("specs/069-tbx-standardization/results/m1"),
+    };
     let term_sample = sample_rows(&terms, 100);
     let person_sample = sample_rows(&persons, 100);
     let fold = fold_parity_report(root);
@@ -506,21 +509,33 @@ pub fn run_extract(
     };
     let md_report = format!("{fold_line}{md_report}");
     if let Err(e) = fs::create_dir_all(&report_dir) {
-        return Envelope::new("termbase extract", EXIT_DATA_ERROR)
-            .with_errors(vec![Diagnostic::error("E_WRITE", e.to_string())]);
+        return Envelope::new("termbase extract", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            "E_WRITE",
+            format!("建报告目录 {} 失败：{e}", report_dir.display()),
+        )]);
     }
     let json_path = report_dir.join("extract-report.json");
     let md_path = report_dir.join("extract-report.md");
-    if let Err(e) = fs::write(
-        &json_path,
-        serde_json::to_string_pretty(&report).unwrap_or_default() + "\n",
-    ) {
-        return Envelope::new("termbase extract", EXIT_DATA_ERROR)
-            .with_errors(vec![Diagnostic::error("E_WRITE", e.to_string())]);
+    let json_text = match serde_json::to_string_pretty(&report) {
+        Ok(s) => s + "\n",
+        Err(e) => {
+            return Envelope::new("termbase extract", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_WRITE",
+                format!("序列化 extract 报告失败：{e}"),
+            )]);
+        }
+    };
+    if let Err(e) = crate::atomic_file::write_atomic_str(&json_path, &json_text) {
+        return Envelope::new("termbase extract", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            "E_WRITE",
+            format!("写 {} 失败：{e}", json_path.display()),
+        )]);
     }
-    if let Err(e) = fs::write(&md_path, md_report) {
-        return Envelope::new("termbase extract", EXIT_DATA_ERROR)
-            .with_errors(vec![Diagnostic::error("E_WRITE", e.to_string())]);
+    if let Err(e) = crate::atomic_file::write_atomic_str(&md_path, &md_report) {
+        return Envelope::new("termbase extract", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            "E_WRITE",
+            format!("写 {} 失败：{e}", md_path.display()),
+        )]);
     }
 
     Envelope::new("termbase extract", EXIT_OK).with_data(json!({

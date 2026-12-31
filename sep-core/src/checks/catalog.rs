@@ -545,25 +545,43 @@ fn html_unescape(s: &str) -> String {
 }
 
 fn g5(root: &Path) -> Value {
-    let snaps: Vec<String> = fs::read_dir(root.join("html").join("_catalog"))
-        .map(|rd| {
-            rd.flatten()
-                .map(|e| e.file_name().to_string_lossy().to_string())
-                .filter(|n| n.ends_with("contents.html"))
-                .collect()
-        })
-        .unwrap_or_default();
-    let mut snaps = snaps;
+    let mut snaps: Vec<String> = match fs::read_dir(root.join("html").join("_catalog")) {
+        Ok(rd) => rd
+            .flatten()
+            .map(|e| e.file_name().to_string_lossy().to_string())
+            .filter(|n| n.ends_with("contents.html"))
+            .collect(),
+        Err(e) => return json!({"gate": "G5", "ok": false, "error": format!("读 html/_catalog 失败：{e}")}),
+    };
     snaps.sort();
     let Some(snap_name) = snaps.last() else {
         return json!({"gate": "G5", "ok": false, "error": "无 contents.html 快照"});
     };
-    let raw = fs::read(root.join("html").join("_catalog").join(snap_name)).unwrap_or_default();
+    let raw = match fs::read(root.join("html").join("_catalog").join(snap_name)) {
+        Ok(b) => b,
+        Err(e) => return json!({"gate": "G5", "ok": false, "error": format!("读快照 {snap_name} 失败：{e}")}),
+    };
+    if raw.is_empty() {
+        return json!({"gate": "G5", "ok": false, "snapshot": snap_name, "error": "快照为空（拒绝空集假绿）"});
+    }
     let (main_new, alias_new, dup) = parse_contents(&raw);
-    let base =
-        load_json(&root.join(".github").join("sep-baseline").join("official-snapshot.json")).unwrap_or(Value::Null);
-    let account = load_json(&root.join("baseline").join("catalog.json")).unwrap_or(Value::Null);
+    if main_new.is_empty() {
+        return json!({"gate": "G5", "ok": false, "snapshot": snap_name, "error": "快照解析为空（拒绝空集假绿）"});
+    }
+    let base = match load_json(&root.join(".github").join("sep-baseline").join("official-snapshot.json")) {
+        Ok(v) => v,
+        Err(e) => return json!({"gate": "G5", "ok": false, "error": format!("官方快照基线缺失或不可解析：{e}")}),
+    };
+    let account = match load_json(&root.join("baseline").join("catalog.json")) {
+        Ok(v) => v,
+        Err(e) => {
+            return json!({"gate": "G5", "ok": false, "error": format!("baseline/catalog.json 缺失或不可解析：{e}")});
+        }
+    };
     let bm = obj(&base, "main");
+    if bm.is_empty() {
+        return json!({"gate": "G5", "ok": false, "error": "官方快照基线 main 为空（拒绝空集假绿）"});
+    }
     let ba = arr(&base, "alias");
     let b_alias: HashSet<(String, String)> = ba.iter().map(|x| (s(x, "alias"), s(x, "slug"))).collect();
     let n_alias: HashSet<(String, String)> = alias_new.iter().map(|x| (s(x, "alias"), s(x, "slug"))).collect();

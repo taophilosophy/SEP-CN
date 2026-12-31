@@ -161,7 +161,7 @@ pub fn run(root: &Path, pool: Option<&str>, out: Option<&str>, dry_run: bool) ->
     }
     let manifest = json!({
         "date": today,
-        "script": "tools/term_grade.py",
+        "script": "sep termbase grade",
         "pool": rel_display(root, &pool_path),
         "total_new": total,
         "counts": Value::Object(counts.clone()),

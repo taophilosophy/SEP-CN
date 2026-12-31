@@ -212,6 +212,9 @@ pub enum CheckCommand {
         md: Option<String>,
         #[arg(long)]
         quiet: bool,
+        /// 只报告不因 changed=true 退出非零（en-roundtrip 巡检沿用报告口径）
+        #[arg(long = "report-only")]
+        report_only: bool,
     },
     /// 多语种译本对照归档校验（083；ADR-0132）
     Xref,
@@ -621,6 +624,7 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                         json_out,
                         md,
                         quiet,
+                        report_only,
                     } => match crate::checks::roundtrip_drift::run(
                         &fresh,
                         &baseline,
@@ -632,7 +636,19 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                         md.as_deref(),
                         quiet,
                     ) {
-                        Ok(v) => Envelope::new("check.roundtrip-drift", EXIT_OK).with_data(v),
+                        Ok(v) => {
+                            let changed = v.get("changed").and_then(|x| x.as_bool()).unwrap_or(false);
+                            if changed && !report_only {
+                                Envelope::new("check.roundtrip-drift", EXIT_VIOLATION)
+                                    .with_data(v)
+                                    .with_errors(vec![Diagnostic::error(
+                                        "E_DRIFT",
+                                        "与基线存在互转漂移（changed=true；只读报告加 --report-only）",
+                                    )])
+                            } else {
+                                Envelope::new("check.roundtrip-drift", EXIT_OK).with_data(v)
+                            }
+                        }
                         Err(e) => Envelope::new("check.roundtrip-drift", EXIT_DATA_ERROR)
                             .with_errors(vec![Diagnostic::error("E_INPUT", e)]),
                     },

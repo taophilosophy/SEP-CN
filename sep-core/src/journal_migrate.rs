@@ -262,12 +262,21 @@ pub fn run(root: &Path, go: bool, report_path: Option<&str>) -> Envelope {
     let mut done_slugs = Vec::new();
     let mut synthetic_slugs = Vec::new();
     let mut total_events = 0usize;
+    let mut bad_files: Vec<String> = Vec::new();
     for p in files {
-        let Ok(text) = std::fs::read_to_string(&p) else {
-            continue;
+        let text = match std::fs::read_to_string(&p) {
+            Ok(t) => t,
+            Err(e) => {
+                bad_files.push(format!("{}: {e}", p.display()));
+                continue;
+            }
         };
-        let Ok(task) = serde_json::from_str::<Value>(&text) else {
-            continue;
+        let task = match serde_json::from_str::<Value>(&text) {
+            Ok(v) => v,
+            Err(e) => {
+                bad_files.push(format!("{}: {e}", p.display()));
+                continue;
+            }
         };
         if task["slug"].as_str().is_none() || !matches!(task["kind"].as_str(), Some("retranslate" | "update")) {
             continue;
@@ -288,6 +297,14 @@ pub fn run(root: &Path, go: bool, report_path: Option<&str>) -> Envelope {
     }
     done_slugs.sort();
     synthetic_slugs.sort();
+    if !bad_files.is_empty() {
+        return Envelope::new("journal.migrate", EXIT_DATA_ERROR)
+            .with_errors(vec![Diagnostic::error(
+                "E_TASKS",
+                format!("{} 个任务 JSON 不可读或非法：{}", bad_files.len(), bad_files.join("；")),
+            )])
+            .with_data(json!({"bad_files": bad_files}));
+    }
 
     let mut backup_rel = Value::Null;
     if go {
@@ -322,14 +339,21 @@ pub fn run(root: &Path, go: bool, report_path: Option<&str>) -> Envelope {
         if let Some(parent) = dst.parent()
             && let Err(e) = std::fs::create_dir_all(parent)
         {
-            return Envelope::new("journal.migrate", EXIT_VIOLATION)
-                .with_errors(vec![Diagnostic::error("E_WRITE", e.to_string())]);
+            return Envelope::new("journal.migrate", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_WRITE", format!("建报告目录失败：{e}"))]);
         }
-        if let Ok(text) = serde_json::to_string_pretty(&report)
-            && let Err(e) = std::fs::write(&dst, format!("{text}\n"))
-        {
-            return Envelope::new("journal.migrate", EXIT_VIOLATION)
-                .with_errors(vec![Diagnostic::error("E_WRITE", e.to_string())]);
+        let text = match serde_json::to_string_pretty(&report) {
+            Ok(t) => format!("{t}\n"),
+            Err(e) => {
+                return Envelope::new("journal.migrate", EXIT_DATA_ERROR)
+                    .with_errors(vec![Diagnostic::error("E_WRITE", format!("序列化迁移报告失败：{e}"))]);
+            }
+        };
+        if let Err(e) = crate::atomic_file::write_atomic_str(&dst, &text) {
+            return Envelope::new("journal.migrate", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_WRITE",
+                format!("写 {} 失败：{e}", dst.display()),
+            )]);
         }
     }
 

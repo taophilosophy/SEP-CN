@@ -88,6 +88,24 @@ fn first_diff(md0: &str, md2: &str) -> Value {
     json!({"op": "replace", "md": slice(&a), "asm": slice(&b)})
 }
 
+/// 特殊表格／上下标转 HTML 的线程局部开关 RAII 守卫（panic 安全，避免污染 rayon 线程）。
+struct SpecialHtmlGuard;
+
+impl SpecialHtmlGuard {
+    fn on() -> Self {
+        crate::yuanwen::table::set_special_tables_html(true);
+        crate::yuanwen::inline::set_supsub_html(true);
+        Self
+    }
+}
+
+impl Drop for SpecialHtmlGuard {
+    fn drop(&mut self) {
+        crate::yuanwen::table::set_special_tables_html(false);
+        crate::yuanwen::inline::set_supsub_html(false);
+    }
+}
+
 fn judge_slug(
     root: &Path,
     slug: &str,
@@ -170,12 +188,8 @@ fn judge_slug(
     // 并行安全）→ 格式归一 → 交叉引用本地化（ADR-0122）。判官按同一条链比，
     // 否则恒报假差。
     let md2 = {
-        crate::yuanwen::table::set_special_tables_html(true);
-        crate::yuanwen::inline::set_supsub_html(true);
-        let md = reassemble::convert_from_parts(slug, &title, &authors, &article_r, notes_html.as_deref());
-        crate::yuanwen::table::set_special_tables_html(false);
-        crate::yuanwen::inline::set_supsub_html(false);
-        md
+        let _guard = SpecialHtmlGuard::on();
+        reassemble::convert_from_parts(slug, &title, &authors, &article_r, notes_html.as_deref())
     };
     let md2 = crate::yuanwen::normalize::normalize_markdown(&md2);
     let md0_cmp = strip_link_targets(&md0);
@@ -326,12 +340,36 @@ pub fn roundtrip(root: &Path, slugs: &[String], all: bool, selftest_flag: bool, 
         "skipped": n_skip,
         "entries": entries,
     });
+    let default_name = if all {
+        "assembly-scan-all.json"
+    } else {
+        "assembly-trial.json"
+    };
     let out_path = out
         .map(|p| p.to_path_buf())
-        .unwrap_or_else(|| root.join("specs/053-en-template-audit/results/assembly-trial.json"));
+        .unwrap_or_else(|| root.join("specs/053-en-template-audit/results").join(default_name));
     if let Err(e) = write_json(&out_path, &payload) {
         return Envelope::new("assemble.roundtrip", EXIT_DATA_ERROR)
             .with_errors(vec![Diagnostic::error("E_ASSEMBLE", e)]);
+    }
+    let all_skipped = !entries.is_empty() && n_skip == entries.len();
+    if entries.is_empty() || all_skipped {
+        return Envelope::new("assemble.roundtrip", EXIT_DATA_ERROR)
+            .with_errors(vec![Diagnostic::error(
+                "E_ASSEMBLE",
+                if entries.is_empty() {
+                    "roundtrip 条目集合为空，拒绝判绿"
+                } else {
+                    "全部条目 skipped，拒绝判绿"
+                },
+            )])
+            .with_data(json!({
+                "total": payload["total"].clone(),
+                "ok": n_ok,
+                "fail": n_fail,
+                "skipped": n_skip,
+                "out": out_path.to_string_lossy(),
+            }));
     }
     Envelope::new("assemble.roundtrip", if n_fail == 0 { EXIT_OK } else { EXIT_VIOLATION }).with_data(json!({
         "total": payload["total"].clone(),
@@ -635,7 +673,12 @@ mod tests {
         fs::write(root.join("baseline/en-patches/INDEX.json"), "{}").expect("index");
         fs::write(root.join("baseline/entries.json"), json!({"entries": []}).to_string()).expect("entries");
         let env = roundtrip(&root, &[], false, false, None);
-        assert_eq!(env.exit_code, EXIT_OK);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        assert!(
+            env.errors.iter().any(|e| e.message.contains("全部条目 skipped")),
+            "{:?}",
+            env.errors
+        );
         assert_eq!(env.data["total"].as_u64(), Some(TRIAL.len() as u64));
         assert_eq!(env.data["skipped"].as_u64(), Some(TRIAL.len() as u64));
         let out = root.join("specs/053-en-template-audit/results/assembly-trial.json");

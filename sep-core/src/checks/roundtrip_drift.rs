@@ -139,13 +139,10 @@ pub fn run(
             return Err(format!("缺输入：{p}"));
         }
         match load(Path::new(p)) {
-            Some(d) => {
-                div_failures = d
-                    .get("failures")
-                    .and_then(|x| x.as_array())
-                    .cloned()
-                    .unwrap_or_default();
-            }
+            Some(d) => match d.get("failures").and_then(|x| x.as_array()) {
+                Some(arr) => div_failures = arr.clone(),
+                None => div_failures.push(json!({"reason": "divergence 输出缺 failures 数组（拒绝当无漂移）"})),
+            },
             None => div_failures.push(json!({"reason": "divergence 输出无法解析"})),
         }
     }

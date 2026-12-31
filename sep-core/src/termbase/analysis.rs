@@ -135,7 +135,9 @@ struct Hits {
     per_file: BTreeMap<String, usize>,
 }
 
-fn reverse_lookup(targets: &[Vec<String>], docs: &[(String, PathBuf)]) -> Vec<Hits> {
+type PerDocCounts = (String, Vec<(usize, usize)>);
+
+fn reverse_lookup(targets: &[Vec<String>], docs: &[(String, PathBuf)]) -> Result<Vec<Hits>, String> {
     use rayon::prelude::*;
     let mut by_seq: HashMap<Vec<String>, Vec<usize>> = HashMap::new();
     let mut lengths_by_first: HashMap<String, Vec<usize>> = HashMap::new();
@@ -150,12 +152,10 @@ fn reverse_lookup(targets: &[Vec<String>], docs: &[(String, PathBuf)]) -> Vec<Hi
         lens.sort_unstable();
         lens.dedup();
     }
-    let per_doc: Vec<(String, Vec<(usize, usize)>)> = docs
+    let per_doc: Result<Vec<PerDocCounts>, String> = docs
         .par_iter()
-        .map(|(rel, path)| {
-            let Ok(text) = std::fs::read_to_string(path) else {
-                return (String::new(), Vec::new());
-            };
+        .map(|(rel, path)| -> Result<PerDocCounts, String> {
+            let text = std::fs::read_to_string(path).map_err(|e| format!("读 en 文档失败 {rel}：{e}"))?;
             let toks = text_tokens(&text);
             let stem = file_stem_from_rel(rel);
             let mut local: HashMap<usize, usize> = HashMap::new();
@@ -174,9 +174,10 @@ fn reverse_lookup(targets: &[Vec<String>], docs: &[(String, PathBuf)]) -> Vec<Hi
                     }
                 }
             }
-            (stem, local.into_iter().collect())
+            Ok((stem, local.into_iter().collect()))
         })
         .collect();
+    let per_doc = per_doc?;
     let mut out = vec![Hits::default(); targets.len()];
     for (stem, local) in per_doc {
         if stem.is_empty() {
@@ -186,7 +187,7 @@ fn reverse_lookup(targets: &[Vec<String>], docs: &[(String, PathBuf)]) -> Vec<Hi
             out[ti].per_file.insert(stem.clone(), n);
         }
     }
-    out
+    Ok(out)
 }
 
 pub struct AnchorArgs<'a> {
@@ -223,7 +224,13 @@ pub fn anchors(root: &Path, args: &AnchorArgs) -> Envelope {
         }
         rows.push((i, rec.key.clone(), rec.target.clone(), rec.first.clone(), class));
     }
-    let hits = reverse_lookup(&targets, &docs);
+    let hits = match reverse_lookup(&targets, &docs) {
+        Ok(h) => h,
+        Err(e) => {
+            return Envelope::new("termbase.anchors", EXIT_DATA_ERROR)
+                .with_errors(vec![crate::Diagnostic::error("anchors", e)]);
+        }
+    };
     let mut map_lines =
         vec!["key\ttarget\tcurrent_first\tclass\tfiles\toccurrences\tmain_anchor\tsecondary\tzero_hit".to_string()];
     let mut none_lines = vec!["key\ttarget\tcurrent_first\treason".to_string()];
@@ -334,19 +341,29 @@ pub fn anchors(root: &Path, args: &AnchorArgs) -> Envelope {
     } else {
         root.join(args.out_none)
     };
-    if let Some(parent) = map_path.parent() {
-        let _ = std::fs::create_dir_all(parent);
-    }
-    if let Some(parent) = none_path.parent() {
-        let _ = std::fs::create_dir_all(parent);
-    }
-    if let Err(e) = std::fs::write(&map_path, map_text) {
+    if let Some(parent) = map_path.parent()
+        && let Err(e) = std::fs::create_dir_all(parent)
+    {
         return Envelope::new("termbase.anchors", EXIT_DATA_ERROR)
-            .with_errors(vec![crate::Diagnostic::error("anchors", e.to_string())]);
+            .with_errors(vec![crate::Diagnostic::error("anchors", format!("建目录失败：{e}"))]);
     }
-    if let Err(e) = std::fs::write(&none_path, none_text) {
+    if let Some(parent) = none_path.parent()
+        && let Err(e) = std::fs::create_dir_all(parent)
+    {
         return Envelope::new("termbase.anchors", EXIT_DATA_ERROR)
-            .with_errors(vec![crate::Diagnostic::error("anchors", e.to_string())]);
+            .with_errors(vec![crate::Diagnostic::error("anchors", format!("建目录失败：{e}"))]);
+    }
+    if let Err(e) = crate::atomic_file::write_atomic_str(&map_path, &map_text) {
+        return Envelope::new("termbase.anchors", EXIT_DATA_ERROR).with_errors(vec![crate::Diagnostic::error(
+            "anchors",
+            format!("写 {} 失败：{e}", map_path.display()),
+        )]);
+    }
+    if let Err(e) = crate::atomic_file::write_atomic_str(&none_path, &none_text) {
+        return Envelope::new("termbase.anchors", EXIT_DATA_ERROR).with_errors(vec![crate::Diagnostic::error(
+            "anchors",
+            format!("写 {} 失败：{e}", none_path.display()),
+        )]);
     }
     if let Some(jo) = args.json_out {
         let p = if Path::new(jo).is_absolute() {
@@ -354,18 +371,28 @@ pub fn anchors(root: &Path, args: &AnchorArgs) -> Envelope {
         } else {
             root.join(jo)
         };
-        let _ = std::fs::write(
-            p,
-            serde_json::to_string_pretty(&json!({
-                "total": parsed.records.len(),
-                "valid": n_valid,
-                "parsed": n_parsed,
-                "rebuild_hit": n_rebuilt,
-                "zero_hit": n_zero,
-                "rows": json_rows,
-            }))
-            .unwrap_or_default(),
-        );
+        let body = match serde_json::to_string_pretty(&json!({
+            "total": parsed.records.len(),
+            "valid": n_valid,
+            "parsed": n_parsed,
+            "rebuild_hit": n_rebuilt,
+            "zero_hit": n_zero,
+            "rows": json_rows,
+        })) {
+            Ok(b) => b,
+            Err(e) => {
+                return Envelope::new("termbase.anchors", EXIT_DATA_ERROR).with_errors(vec![crate::Diagnostic::error(
+                    "anchors",
+                    format!("序列化 JSON 失败：{e}"),
+                )]);
+            }
+        };
+        if let Err(e) = crate::atomic_file::write_atomic_str(&p, &body) {
+            return Envelope::new("termbase.anchors", EXIT_DATA_ERROR).with_errors(vec![crate::Diagnostic::error(
+                "anchors",
+                format!("写 {} 失败：{e}", p.display()),
+            )]);
+        }
     }
     Envelope::new("termbase.anchors", EXIT_OK).with_data(json!({
         "total": parsed.records.len(),
@@ -588,7 +615,7 @@ mod tests {
         let docs = en_docs(&root);
         assert_eq!(docs.len(), 3);
         let targets = vec![vec!["supervenience".to_string()]];
-        let hits = reverse_lookup(&targets, &docs);
+        let hits = reverse_lookup(&targets, &docs).expect("lookup");
         assert_eq!(hits[0].per_file.get("alpha"), Some(&2));
         assert_eq!(hits[0].per_file.get("alpha.supplement"), Some(&1));
         assert!(!hits[0].per_file.contains_key("beta"));
