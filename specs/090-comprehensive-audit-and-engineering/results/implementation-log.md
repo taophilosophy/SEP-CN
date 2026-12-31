@@ -48,7 +48,7 @@
 
 ## 5 089 中危 26 条逐条复核与 S2 第二轮整改（2026-12-31）
 
-- 工作树：隔离 `C:/Users/ykla/Documents/SEP-CN-wt2`（分支 `wp/sep2-s2-fixes`，基点 `origin/main`＝`b8c4a900`）；原工作区并发 WIP 未触碰；主体提交见 `git log --grep "S2 复核整改"`。
+- 工作树：隔离 `C:/Users/ykla/Documents/SEP-CN-wt2`（分支 `wp/sep2-s2-fixes`，基点 `origin/main`＝`b8c4a900`；推送前变基到上游新提交 `dfe61069`，冲突仅 `catalog-drift.yml`／`rules/adr/README.md`，已按“保留上游顺序门取消＋保留本批 fail-closed”合并；退出码 ADR 因 0148 已被上游巡检 ADR 占用而改用 **0149**）；原工作区并发 WIP 未触碰；主体提交 `ad8da5e9`。
 - 口径：089 01 分册中危共 **26 条**（标“整改中”23 条：SEP-037～050、051、052、054～059、062；设计裁定/后置 3 条：SEP-053、060、061）；“S2 类 21 条”属误记，已在 089 §6 与 `audit-2026-12-31.md` §3 更正。
 - 复核方法：以 `origin/main` 代码与文档逐条对照 089 判据（只读静态＋实跑门禁）；下表“首轮”指 090 整改后状态，“本轮”指本次 S2 整改结果；残余如实记录。
 
@@ -84,5 +84,5 @@
 ### 汇总（本轮结束后）
 
 - 中危 26 条本轮结束状态（逐条见上表，不再以粗分组自报“21 条”）：**已修 13**（SEP-038、042、043、044、045、046、047、048、049、056、057、058、059）；**部分修 8**（SEP-037、039、040、041、050、054、055、062）；**残余／环境记录／后置只读 5**（SEP-051、052 残余；SEP-053 环境记录；SEP-060、061 后置只读）。13＋8＋5＝26。
-- 回归证据（2026-12-31，隔离树 `wp/sep2-s2-fixes`）：`cargo fmt --all -- --check` 通过；`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code` 通过；`cargo test --locked` 全过（lib **1658 passed／0 failed**，集成套件 golden 5／proptest_merkle 1／proptest_termbase 4／cli_usage 3／term_collision_notes 6 等全部 0 failed）；`cargo build --release --locked` 成功；`sep golden --all --json` 结果 `cases=53／active=49／passed=49／failed=0`（rc=0）；release 二进制快跑门禁 `check summary`／`layout`／`junk`／`standards`／`standards-table --check`／`python-zero`／`quotes`／`doc-size`／`doc-shape`／`v2`／`stages`／`mulu`／`en-patches --strict`／`divergence`／`citation-overlap`／`collision-parity`／`term-anchor` 全部 rc=0，`sep clean --check --strict` rc=0；实测 `sep check --nonexistent-flag --json` rc=2 且 stdout 为 `E_USAGE` envelope、`sep check doc-size README-does-not-exist.md` rc=2、`sep check standards-table --write` 重生成 `rules/README.md` 后 `--check` rc=0。
-- 主体提交与远端 CI：待推送后回填。
+- 回归证据（2026-12-31，隔离树 `wp/sep2-s2-fixes`）：`cargo fmt --all -- --check` 通过；`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code` 通过；`cargo test --locked` 全过（lib **1658 passed／0 failed**，集成套件 golden 5／proptest_merkle 1／proptest_termbase 4／cli_usage 3／term_collision_notes 6 等全部 0 failed）；`cargo build --release --locked` 成功；`sep golden --all --json` 结果 `cases=53／active=49／passed=49／failed=0`（rc=0）；release 二进制快跑门禁 `check summary`／`layout`／`junk`／`standards`／`standards-table --check`／`python-zero`／`quotes`／`doc-size`／`doc-shape`／`v2`／`stages`／`mulu`／`en-patches --strict`／`divergence`／`citation-overlap`／`collision-parity`／`term-anchor` 全部 rc=0，`sep clean --check --strict` rc=0；实测 `sep check --nonexistent-flag --json` rc=2 且 stdout 为 `E_USAGE` envelope、`sep check doc-size README-does-not-exist.md` rc=2、`sep check standards-table --write` 重生成 `rules/README.md` 后 `--check` rc=0。**变基到 `dfe61069` 后复跑**：`cargo test --locked` lib 1658 passed／0 failed，集成套件全过；`sep golden --all --json` 49／49（rc=0）；快速门禁（summary／layout／junk／standards／standards-table／python-zero／quotes／doc-size／doc-shape／v2／stages／mulu／clean --check --strict）全部 rc=0。
+- 主体提交 `ad8da5e9`（已推送 `origin/main`）；远端 CI 六项结果见下条补记。
