@@ -1,0 +1,57 @@
+# specs/091 执行日志
+
+## 2026-12-31 立项与基线
+
+- 基点：`origin/main`＝`c54bfc21`（多义待审清零）；`git status` 干净；`sep sync pull` 判“本地与远端一致”。
+- CI（main 最近一次）：Rust 内核、一致性矩阵、Markdown、CodeQL、Scorecard 全绿。
+- `sep check --all`：33/33 通过（含 golden）。
+- 工具链：`cargo build --release --locked`（本机 `x86_64-pc-windows-gnullvm`）。
+
+## 2026-12-31 方向声明与用户裁定
+
+- 按 `rules/08` §1 提交方向声明（见 `spec.md` §0）＋ 八项待裁问题（AskUserQuestion 两轮）。
+- 用户裁定（逐条）：
+  1. 「词条本身」＝中文题名＋英文原题；
+  2. 「作者人名」＝目录作者栏＋人名表；
+  3. 分类锚点＝PhilPapers 主锚＋交叉校验；
+  4. 子代理＝批准只读切片扇出（当轮授权）；
+  5. 节奏＝先报后改；
+  6. 结构范围＝可改顶层结构；
+  7. 新立 091 卡；
+  8. 人名表可改。
+
+## 2026-12-31 工具
+
+- 新增 `sep-core/src/mulu_audit.rs`（Rust，禁 unsafe）：`sep catalog mulu-audit queue|verify|merge|check-ledger`。
+  - `queue`：解析 `zh/mu-lu-s.md` → 分批队列 TSV（`state/091/queue-bNN.tsv`）＋机械扫描（`state/091/mech.tsv`）。
+  - `verify`：校验切片产出（表头、枚举、seq 闭合、manifest）。
+  - `merge`：合并切片 → 台账与变动清单。
+- 切片提示词模板：`results/prompt-slice.md`。
+
+## 子代理派发登记：sq01–sq19（2026-12-31）
+
+- 批准原句（逐字）：“不计成本代价，联网逐条评估目前mu-lu-s对词条的分类，词条本身、作者人名的翻译是否合理（同步到summary 及有关工具链），完成无遗漏，国际学术分类标准是什么？有问题问我，我乐意回答。有变动时，逐条呈报我，力求符合国内国际主流学术研究发现。”＋当轮答复“批准只读切片扇出（推荐）”。
+- 授权类型：当轮（ADR-0034／ADR-0153）。
+- 切片清单：`sq01..sqNN`｜输入 `state/091/queue-bNN.tsv`｜输出 `state/091/slices/sqNN/`。
+- 允许代理类型：general-purpose（只读评估，写 `state/091/slices/` 草稿）。
+- 可写面：`state/091/slices/sqNN/`（仅 `audit-sqNN.tsv` 与 `manifest-sqNN.json`）。
+- 禁止面：`baseline/`、`zh/`、`en/`、`html/`、`tasks/`、`journal/`、`translations/`、`specs/`、`rules/`；不提交、不推送、不再扇出。
+- 并发策略：不设个数硬上限；资源自适应调度。
+- 验收命令：`sep catalog mulu-audit verify state/091/slices/sqNN --input state/091/queue-bNN.tsv`。
+- 退回标准：契约校验失败、依据不符、禁用通道、机械替换、越界写入、二次退回停用链路。
+- 复核人：主代理。
+
+### 派发记录（补）
+
+- 边界快照：`state/091/boundary-before.json`（24,937 文件／1,401,398,781 字节）。
+- 队列：`state/091/queue-b01.tsv` … `queue-b19.tsv`（每批 100 条，末批 77 条）；机械扫描 `state/091/mech.tsv`（280 行：pp_major_h1 255／pp_missing 15／authors_catalog 10）。
+- 人名表队列：`state/091/names-queue.tsv`（315 作者）→ 拆 `names-b01..b03.tsv`（各 105）。
+- 试金石：`sq01`（seq 1–100）与 `ns01`（人名表前 105）先行，人工核读后再放量。
+
+## 2027-01-01 切分与收口
+
+- 子代理按 20 条/片切分（94 片，`state/091/q20/q20-01..94.tsv`）；其中 91 片由子代理产出，3 片（57、58、74；57/58 多次停滞、74 被拒）由主代理自行评估补齐。
+- 全量校验：`sep catalog mulu-audit verify` 94 片 0 error（修 8 片 manifest seqs 数字→字符串、1 行 evidence 令牌）。
+- 合并：`sep catalog mulu-audit merge` → `results/ledger.tsv`（1877 行）、`results/changes.tsv`（258 行）；`results/names-ledger.tsv`（315 行）、`results/names-changes.tsv`（33 行）、`results/report.md`。
+- 裁定：cls 1850 KEEP／11 MOVE／16 HOLD；title 1650 KEEP／211 CHANGE／16 HOLD；en 1877 KEEP；auth 1873 KEEP／4 CHANGE；人名表 282 KEEP／20 CHANGE／13 HOLD。
+- 待用户批准后写回（先报后改）。

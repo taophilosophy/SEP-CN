@@ -1,0 +1,259 @@
+seq	slug	dim	verdict	new	basis	evidence
+5	zeno-elea	title	HOLD		人名表主形“埃利亚的芝诺”，术语表／SUMMARY 用“爱利亚”，两表冲突	PP映射+本地摘要
+12	anaxagoras	title	CHANGE	阿那克萨戈拉	人名表主形“阿那克萨戈拉”，“阿那克萨哥拉”仅列亦作	PP映射+本地摘要
+19	callicles-thrasymachus	title	CHANGE	卡利克勒斯和色拉叙马霍斯	人名表主形“色拉叙马霍斯”，“塞拉西马柯”仅列亦作	PP映射+本地摘要
+26	plato-theaetetus	title	CHANGE	柏拉图论《泰阿泰德篇》中的知识	en 作 Knowledge 非 Epistemology，语序欧化	PP映射+题名自释
+29	plato-ethics-politics	title	CHANGE	柏拉图在《理想国》中的伦理学和政治学	语序欧化，宜与 plato-sophstate 同式	PP映射+题名自释
+35	plato-myths	title	CHANGE	柏拉图的神话	术语表 Myths 作“神话”，旧译“秘所思”已废弃	PP映射+题名自释
+39	aristotle-categories	title	CHANGE	亚里士多德的《范畴篇》	术语表 Categories 作《范畴篇》，且与 category-theory 撞名	PP映射+题名自释
+43	aristotle-causality	title	CHANGE	亚里士多德论因果性	术语表 causality 作“因果性”，宜与“亚里士多德论数学”同式	PP映射+题名自释
+48	aristotle-de-motu	title	CHANGE	亚里士多德的《论动物的运动》	术语表 De Motu Animalium 作《论动物的运动》	PP映射+题名自释
+50	aristotle-politics	title	CHANGE	亚里士多德的政治理论	en 为 Political Theory，术语表作“政治理论”	PP映射+题名自释
+53	aristotle-text	title	CHANGE	亚里士多德全集的文本传承	术语表 corpus aristotelicum 作“亚里士多德全集”	PP映射+题名自释
+55	theophrastus	title	CHANGE	特奥弗拉斯托斯	人名表主形“特奥弗拉斯托斯”，题名用异译“泰奥弗拉斯特”	PP映射+题名自释
+69	antiochus-ascalon	title	CHANGE	阿斯卡隆的安提奥科斯	人名表作“阿斯卡隆的安提奥科斯”，题名“安提库斯”不符	PP映射+本地摘要
+72	sextus-empiricus	title	CHANGE	塞克斯都·恩披里柯	人名表主形“塞克斯都·恩披里柯”，“恩披里克”仅列亦作	PP映射+本地摘要
+74	alexander-aphrodisias	title	CHANGE	阿弗罗狄西亚的亚历山大	人名表主形“阿弗罗狄西亚的亚历山大”，“阿芙罗蒂西亚”仅列亦作	PP映射+本地摘要
+84	ammonius	cls	HOLD		SEP 述其执教亚历山大里亚，现簇挂普罗克洛斯（雅典学派）下，归节待定	本地摘要+题名自释
+92	episteme-techne	title	CHANGE	知识与技艺	术语表 epistêmê=知识、technê=技艺，“技术”已删	PP映射+本地摘要
+102	scottus-eriugena	title	CHANGE	约翰·司各脱·爱留根纳	人名表主形“约翰·司各脱·爱留根纳”，题名“约翰内斯·司各特”不合	PP映射+本地摘要
+106	universals-medieval	title	CHANGE	中世纪的共相问题	术语表 problem of universals 条明示旧译“普遍性问题”不采	PP映射+题名自释
+118	giles	title	CHANGE	罗马的吉莱斯	人名表主形“罗马的吉莱斯”，“罗马的吉尔斯”仅列亦作	PP映射+本地摘要
+127	radulphus-brito	title	CHANGE	拉杜尔夫·布里托	与人名表冲突：表作“拉杜尔夫·布里托”	PP映射+题名自释
+136	philip-chancellor	title	CHANGE	菲利普校长	与人名表冲突：表作“菲利普校长”	PP映射+题名自释
+139	robert-kilwardby	title	CHANGE	罗伯特·基尔沃德比	与人名表冲突：表作“罗伯特·基尔沃德比”	PP映射+相关条目
+141	modality-medieval	cls	MOVE	西方哲学史 > 中世纪哲学 > 中世纪哲学专题 > 形而上学 > 模态与未来偶然	PP 史区；专题通论非司各脱专条，同组已有 medieval-futcont	PP映射+题名自释
+150	autrecourt	title	CHANGE	奥特勒库尔的尼古拉	人名表主形“奥特勒库尔的尼古拉”，现题错译	PP映射+题名自释
+157	nicole-oresme	cls	MOVE	西方哲学史 > 中世纪哲学 > 中世纪晚期 > 牛津计算学派 > 布里丹与巴黎	奥雷斯姆属巴黎，非牛津计算成员，应归布里丹与巴黎	本地摘要+PP映射
+159	fitzralph	title	CHANGE	理查德·菲茨拉尔夫	人名表主形“理查德·菲茨拉尔夫”，现题“腓”字误	PP映射+本地摘要
+160	meister-eckhart	title	CHANGE	艾克哈特大师	人名表主形“艾克哈特大师”，现题作“埃克哈特”	PP映射+题名自释
+161	dietrich-freiberg	title	CHANGE	弗赖贝格的迪特里希	人名表主形“弗赖贝格的迪特里希”，现题用德式名	PP映射+题名自释
+163	philoponus	title	CHANGE	约翰·菲洛波努斯	人名表主形“菲洛波努斯”，现题用亦作形“菲洛波诺斯”	PP映射+题名自释
+165	joane-petrizi	cls	HOLD		格鲁吉亚新柏拉图主义者，归拜占庭亚里士多德主义不合，库内无对口节	PP映射+本地摘要
+169	obligationes	title	CHANGE	中世纪的义务论辩理论	术语表 obligationes＝义务论辩（2026-11-21 裁定）；现题作“义务理论”	PP映射+本地摘要
+170	sophismata	title	CHANGE	诡辩题	术语表 sophismata＝诡辩题（单数 sophisma＝诡辩句）；现题“诡辩”失准	PP映射+本地摘要
+171	binarium	cls	HOLD		PP 归形而上学，现属逻辑节明显错位；库内形而上学下无对口节	PP映射+本地摘要
+172	consequence-medieval	title	CHANGE	中世纪的推论理论	术语表 consequentia＝推论、consequence＝后承；“结果”误译	PP映射+本地摘要
+179	transcendentals-medieval	title	CHANGE	中世纪的超越属性理论	术语表 transcendentals＝超越属性；现题“超越”失准	PP映射+本地摘要
+182	medieval-futcont	title	CHANGE	中世纪的未来偶然事件理论	术语表 future contingents 作“未来偶然事件”	PP映射+题名自释
+197	lefevre-etaples	title	CHANGE	雅克·勒费弗尔·戴塔普勒	人名表主形“雅克·勒费弗尔·戴塔普勒”，题名“勒菲弗”冲突	PP映射+本地摘要
+198	ramus	title	HOLD		人名表主形“皮埃尔·德·拉梅（拉米斯）”，SUMMARY 用“彼得吕斯·拉米斯”	PP映射+本地摘要
+213	taurellus	cls	HOLD		德意志路德宗哲学家，非意大利亚里士多德主义；无德意志子节可迁	PP映射+本地摘要
+219	luther-influence	title	CHANGE	路德对哲学的影响	与“莱布尼茨对康德的影响”体例一致，语义明确	题名自释+本地摘要
+223	della-porta	title	CHANGE	焦万巴蒂斯塔·德拉·波尔塔	人名表主形“焦万巴蒂斯塔·德拉·波尔塔”，题名不符	PP映射+本地摘要
+224	campanella	title	CHANGE	托马索·康帕内拉	人名表主形“托马索·康帕内拉”，题名用“托马斯”	PP映射+本地摘要
+246	clauberg	title	CHANGE	约翰内斯·克劳贝格	人名表主形“克劳贝格”，现题“克劳伯格”不合	PP映射+题名自释
+253	pascal	title	CHANGE	布莱兹·帕斯卡	人名表主形“布莱兹·帕斯卡”，现题“布莱士”不合	PP映射+联网查证
+255	malebranche	title	HOLD		人名表作“马勒布朗士”（亦作重复），通行“马勒伯朗士”，冲突待裁	PP映射+联网查证
+256	malebranche-ideas	title	CHANGE	马勒伯朗士的观念论与在上帝中看见	“Vision in God”误作“上帝的视觉”，术语表作“在上帝中看见”	PP映射+题名自释
+260	francois-barre	title	CHANGE	弗朗索瓦·普兰·德·拉巴尔	人名表作“普兰·德·拉巴尔”，现题脱间隔号	PP映射+联网查证
+303	locke-moral	title	CHANGE	洛克的道德哲学	术语表 moral philosophy＝道德哲学，康德／杜威题式一致	PP映射+本地摘要
+311	hume-moral	title	CHANGE	休谟的道德哲学	术语表 moral philosophy＝道德哲学，康德／杜威题式一致	PP映射+本地摘要
+317	scottish-18th	cls	HOLD		通论非里德专条，现挂里德下；上提苏格兰常识学派或移苏格兰启蒙待裁	PP映射+本地摘要
+319	butler-moral	title	CHANGE	约瑟夫·巴特勒的道德哲学	术语表 moral philosophy＝道德哲学，巴特勒人名表一致	本地摘要+题名自释
+323	edwards	cls	HOLD		北美清教神学家，非英国；近代哲学无美洲子节可迁	PP映射+本地摘要
+336	du-bos	title	CHANGE	让-巴蒂斯特·杜博	人名表主形“让-巴蒂斯特·杜博”，题名作“杜博斯”	PP映射+本地摘要
+338	shaftesbury	cls	MOVE	西方哲学史 > 近代哲学 > 经验论 > 英国道德哲学与宗教哲学 > 道德感与理性主义伦理学	无 PP 映射；英国道德感学派创始人，现置苏格兰启蒙不合	题名自释+本地摘要
+340	smith-moral-political	title	CHANGE	亚当·斯密的道德与政治哲学	rules/03：moral 作定语译“道德”，同霍布斯题式	PP映射+本地摘要
+341	mandeville	cls	HOLD		英荷籍非苏格兰，归苏格兰启蒙存疑；无英国启蒙子节可迁	PP映射+本地摘要
+345	pufendorf	title	CHANGE	塞缪尔·普芬道夫	en 题已改人名题，人名表作“塞缪尔·普芬道夫”	本地摘要+题名自释
+357	analytic-synthetic	title	CHANGE	分析—综合区分	术语表作“分析—综合区分”，现题不符	PP映射+题名自释
+360	apriori	title	CHANGE	先天证成与先天知识	术语表 a priori＝先天，先验属 transcendental	PP映射+题名自释
+361	innateness-history	title	HOLD		术语表 innateness＝天赋性，与 SUMMARY 先天组冲突待裁	PP映射+题名自释
+362	kant-transcendental-idealism	title	CHANGE	康德的先验观念论	术语表 transcendental idealism＝先验观念论	PP映射+题名自释
+364	kant-hume-causality	title	CHANGE	康德和休谟论因果性	术语表 causality＝因果性，与 sq20-01 同式	PP映射+题名自释
+390	novalis	title	CHANGE	格奥尔格·弗里德里希·菲利普·冯·哈登贝格（诺瓦利斯）	en 题名无 Freiherr，名序应为弗里德里希·菲利普	题名自释+本地摘要
+391	schiller	title	CHANGE	弗里德里希·席勒	en 题名为 Friedrich Schiller，人名表主形弗里德里希·席勒	PP映射+题名自释
+397	nietzsche-moral-political	title	CHANGE	尼采的道德与政治哲学	rules/03：moral 作定语译道德，同康德、霍布斯题式	PP映射+题名自释
+407	ludwig-feuerbach	title	CHANGE	路德维希·安德烈亚斯·费尔巴哈	中名 Andreas 库内通作“安德烈亚斯”	PP映射+题名自释
+417	mill	title	CHANGE	约翰·斯图尔特·密尔	人名表／术语表作“密尔”，本条用“穆勒”	PP映射+题名自释
+418	mill-moral-political	title	CHANGE	密尔的伦理学和政治哲学	人名表作“密尔”，题名用“穆勒”不一致	PP映射+题名自释
+433	hempel	title	CHANGE	卡尔·G·亨佩尔	人名表主形“卡尔·G. 亨佩尔”，题名用亦作形“亨普尔”	PP映射+题名自释
+436	reichenbach	title	CHANGE	汉斯·赖欣巴哈	人名表主形“汉斯·赖欣巴哈”，题名作“赖兴巴赫”	PP映射+题名自释
+437	physics-Rpcc	title	CHANGE	汉斯·赖欣巴哈的共同原因原理	人名表主形“汉斯·赖欣巴哈”；术语表审定作“共因原理”	PP映射+题名自释
+438	poincare	cls	MOVE	科学、逻辑与数学 > 一般科学哲学 > 科学哲学史与学派 > 逻辑经验主义与先驱	庞加莱非维也纳学派成员，PP 归一般科学哲学；与迪昂同列先驱节	PP映射+本地摘要
+438	poincare	title	CHANGE	昂利·庞加莱	人名表主形“昂利·庞加莱”，题名作“亨利”	PP映射+本地摘要
+443	heinrich-rickert	title	HOLD		人名表作“Rickert（无通行汉名）”，与标题“李凯尔特”冲突待裁	PP映射+本地摘要
+457	james-ward	cls	HOLD		沃德为多元论观念论者，非新实在论，最近子节存疑	PP映射+本地摘要
+460	whitehead	title	CHANGE	阿尔弗雷德·诺思·怀特海	人名表主形“阿尔弗雷德·诺思·怀特海”，今题为异译	PP映射+本地摘要
+478	thoreau	title	CHANGE	亨利·大卫·梭罗	人名表主形“亨利·大卫·梭罗”，题名用“戴维”形	PP映射+本地摘要
+480	addams-jane	cls	MOVE	西方哲学史 > 现代哲学 > 实用主义与过程哲学 > 古典实用主义	超验主义为 19 世纪运动，亚当斯属美国实用主义传统	本地摘要+相关条目
+483	santayana	title	CHANGE	乔治·桑塔亚那	人名表主形“乔治·桑塔亚那”，题名“桑塔亚纳”不合	PP映射+本地摘要
+488	frege-theorem	title	CHANGE	弗雷格定理与算术的基础	en 为 Foundations for Arithmetic（算术的基础），非书名《算术基础》	PP映射+本地摘要
+505	emily-elizabeth-constance-jones	title	HOLD		人名表无条目；Constance 惯译“康斯坦丝”，“茨”为地名形，待核	PP映射+题名自释
+506	stebbing	title	CHANGE	苏珊·斯特宾	人名表主形“苏珊·斯特宾”，题名用“斯泰宾”	PP映射+本地摘要
+508	ruth-barcan-marcus	title	CHANGE	露丝·巴坎·马库斯	人名表主形“露丝·巴坎·马库斯”，题名作“巴肯”	PP映射+本地摘要
+513	williams-dc	cls	HOLD		威廉姆斯为美国哲学家，澳洲实在论节归属存疑，核心贡献为特普论	PP映射+本地摘要
+516	quine	title	CHANGE	威拉德·范·奥曼·蒯因	人名表主形“威拉德·范·奥曼·蒯因”，题名作“冯·奥曼”	PP映射+本地摘要
+533	austin-jl	title	CHANGE	约翰·朗肖·奥斯汀	人名表主形“奥斯汀”，与法学家“约翰·奥斯丁”分立	PP映射+题名自释
+535	grice	title	CHANGE	保罗·格赖斯	人名表主形“保罗·格赖斯”，题名与 SUMMARY 用“格莱斯”	PP映射+题名自释
+548	stein	title	CHANGE	艾迪特·施泰因	人名表主形“艾迪特·施泰因”，“埃迪特”仅列亦作	PP映射+本地摘要
+567	rosenstock-huessy	title	HOLD		人名表无条目，“胡絮”音译非常见形，待核	PP映射+题名自释
+599	philo	title	HOLD		人名表作“亚历山大的斐洛”，本条作“亚历山大里亚的斐洛”，异形待裁	PP映射+本地摘要
+610	tibbon	title	CHANGE	塞缪尔·伊本·提本	与人名表“塞缪尔·伊本·提本”冲突，题作用“撒母耳”	PP映射+本地摘要
+612	gersonides	title	CHANGE	格森尼德	与人名表“格森尼德”冲突，题作用“吉尔松尼德”	PP映射+本地摘要
+615	kaspi-joseph	cls	HOLD		摘要作约1280–1345，置15世纪不合；迁节或改节名待裁	PP映射+本地摘要
+616	polqar	cls	HOLD		摘要作13世纪末至14世纪初，置15世纪不合；迁节或改节名待裁	PP映射+本地摘要
+617	abner-burgos	cls	HOLD		摘要作约1260–1347，置15世纪不合；迁节或改节名待裁	PP映射+本地摘要
+623	rosenzweig	title	CHANGE	弗朗茨·罗森茨维格	人名表作“罗森茨维格”，题名“威格”与单一事实源冲突	题名自释+本地摘要
+658	chinese-change	title	CHANGE	中国哲学中的变化（《易经》）	非通行语序；与同组“中国哲学中的X”同式	PP映射+题名自释
+677	ratnakirti	title	HOLD		人名表记 Ratnakīrti 保留梵文，题名用“宝称”冲突待核	PP映射+本地摘要
+683	gangesa	title	CHANGE	甘格沙	人名表定名“甘格沙”，题名作“甘吉沙”冲突	PP映射+本地摘要
+686	sriharsa	title	CHANGE	室利诃奢	人名表定名“室利诃奢”，题名作“曷利沙”冲突	PP映射+本地摘要
+750	arabic-islamic-influence	title	CHANGE	阿拉伯和伊斯兰哲学对拉丁西方的影响	术语表 Latin West＝拉丁西方，旧译“西方拉丁世界”已废弃	PP映射+题名自释
+754	akan-person	title	CHANGE	阿肯哲学中的人格	术语表 Akan 作“阿肯（人）”，阿坎为异形	PP映射+题名自释
+771	latinx	cls	HOLD		Latinx 属当代美国场域，置 19—20 世纪小节存疑	题名自释+PP映射+联网查证
+771	latinx	title	CHANGE	拉丁裔哲学	与术语表 latin philosophy＝拉丁哲学 撞形，应指美国拉丁裔	题名自释+PP映射+联网查证
+781	metaphysical-explanation	title	CHANGE	形而上学说明	术语表 metaphysical explanation 作“形而上学说明”	PP映射+本地摘要
+783	idealism	title	CHANGE	唯心论	术语表 idealism 作“唯心论；观念论”，非“唯心主义”	PP映射+本地摘要
+792	sortals	title	CHANGE	种类词	术语表 Sortals 作“种类词”（FLAG 裁定同族）	PP映射+本地摘要
+798	nonexistent-objects	title	CHANGE	不存在对象	术语表 nonexistent object 作“不存在对象”	PP映射+本地摘要
+812	problem-of-many	title	CHANGE	多一问题	术语表 problem of the many＝多一问题，现题未对齐	PP映射+本地摘要
+813	metaphysics-massexpress	title	CHANGE	物质名词表达的形而上学	术语表 mass expression＝物质名词表达，现题混同 mass noun	PP映射+本地摘要
+818	determinate-determinables	title	CHANGE	可确定物与确定物	en 序 Determinables 在前，现题倒置	PP映射+题名自释
+838	causation-metaphysics	title	CHANGE	因果的形而上学	原题 Metaphysics of Causation 宜作“因果的形而上学”	PP映射+题名自释
+862	spacetime-bebecome	title	CHANGE	现代物理学中的存在与生成	becoming 通行译生成（杨国荣、维基哲学条目）；现题“变化”失准	PP映射+联网查证
+864	spacetime-theories-classical	title	CHANGE	空间与运动的绝对论与关系论：经典理论	术语表 absolutism＝绝对论、relationalism＝关系论	PP映射+题名自释
+865	spacetime-theories	title	CHANGE	空间与运动的绝对论与关系论：后牛顿理论	术语表 absolutism＝绝对论、relationalism＝关系论	PP映射+题名自释
+873	possibilism-actualism	title	CHANGE	可能论与现实主义辩论	术语表 possibilism＝可能论、actualism＝现实主义	PP映射+题名自释
+878	justep-coherence	title	CHANGE	认知证成的融贯论	术语表 epistemic justification＝认知证成	PP映射+题名自释
+879	justep-foundational	title	CHANGE	认知证成的基础主义理论	术语表 epistemic justification＝认知证成	PP映射+题名自释
+880	justep-intext	title	CHANGE	认知证成的内在主义与外在主义观念	术语表 epistemic justification＝认知证成	PP映射+题名自释
+883	epistemic-self-doubt	cls	HOLD		涉高阶证据与认知规范，非社会议题，归节存疑	题名自释+本地摘要
+883	epistemic-self-doubt	title	CHANGE	认知上的自我怀疑	术语表 epistemic＝认知的、self-doubt＝自我怀疑	题名自释+本地摘要
+886	knowledge-how	title	CHANGE	知道如何	术语表 knowing how＝知道如何，现题为释义	PP映射+本地摘要
+888	understanding	auth	CHANGE	Stephen Grimm、Kareem Khalifa	en 修订版署 Grimm、Khalifa 两人，现栏缺一人	本地摘要+PP映射
+894	contextualism-epistemology	title	CHANGE	认知语境主义	术语表 contextualism＝语境主义、epistemic＝认知的	PP映射+本地摘要
+904	epistemology-virtue	title	CHANGE	德性知识论	术语表 virtue epistemology＝德性知识论，现题不合	PP映射+本地摘要
+913	transmission-justification-warrant	title	CHANGE	证成与保证的传递	术语表 justification＝证成、warrant＝保证（勿译担保）	PP映射+本地摘要
+929	truthlikeness	cls	HOLD		似真性非形式或修正理论，宜真理总论节或科学哲学，存疑	PP映射+题名自释
+930	linguistics	title	CHANGE	语言学哲学	en 为 Philosophy of Linguistics，现题误作语言哲学	题名自释+PP映射
+939	rigid-designators	cls	MOVE	形而上学与认识论 > 语言哲学 > 语义学 > 名称与指代 > 名称与指示词	严格指示词属指称语义，非意义与规则	PP映射+题名自释
+949	indexicals	title	CHANGE	索引词	术语表 indexical 注称索引词、本质索引词同族；指代词非通行	PP映射+联网查证
+953	montague-semantics	title	CHANGE	蒙塔古语义学	人名表作理查德·蒙塔古、术语表蒙塔古语法；现题冲突	PP映射+联网查证
+959	tense-aspect	title	CHANGE	时态与体貌	术语表 Aspect＝体（体貌），旧译体态易与 posture 混	PP映射+联网查证
+963	self-reference	title	CHANGE	自我指涉与悖论	en 题含 and Paradox，中题漏译后半	PP映射+题名自释
+981	attention	title	CHANGE	注意	术语表 attention＝注意，题名作“注意力”	PP映射+题名自释
+988	consciousness-representational	title	CHANGE	意识的表征理论	与“意识的高阶理论”同式，表征理论修饰意识	PP映射+题名自释
+995	dreams-dreaming	title	CHANGE	梦与做梦	Dreaming 为动名词，题作“梦境”失准	PP映射+本地摘要
+1002	perception-contents	title	CHANGE	知觉的内容	术语表 perception＝知觉、知觉内容，现题“感知”不合	PP映射+题名自释
+1003	perception-disjunctive	title	CHANGE	知觉的析取理论	术语表 perception＝知觉，现题“感知”不合	PP映射+题名自释
+1005	perception-justification	title	CHANGE	知觉经验与知觉证成	术语表 justification 认识论语境作“证成”，现题“辩护”不合	PP映射+本地摘要
+1023	content-narrow	title	CHANGE	窄内容	术语表 narrow content 主形作“窄内容”，狭义仅列亦作	PP映射+相关条目
+1032	innateness-cognition	title	HOLD		术语表 innateness＝天赋性，与 SUMMARY 先天组冲突待裁	PP映射+题名自释
+1033	innateness-language	title	HOLD		术语表 innateness＝天赋性，与 SUMMARY 先天组冲突待裁	PP映射+题名自释
+1037	intention	cls	MOVE	形而上学与认识论 > 行动哲学 > 行动哲学与理由论 > 行动与能动性 > 行动与能动性概念	意图为行动哲学总论，非文化规范病理；与 Action、Agency 同节	PP映射+相关条目
+1042	folkpsych-simulation	auth	CHANGE	Luca Barlassina、Shannon Spaulding、Robert M. Gordon	authors 缺 Shannon Spaulding，与 authors_en 不一致	PP映射+本地摘要
+1061	empathy	title	CHANGE	共情	术语表 empathy 作“共情”，题名“同理心”冲突	PP映射+题名自释
+1069	incompatibilism-theories	title	CHANGE	自由意志的不相容论（非决定性）理论	术语表 Incompatibilism 仅收“不相容论”	PP映射+题名自释
+1070	decision-theory	title	CHANGE	决策论	术语表 decision theory 作“决策论”，题名作“理论”	PP映射+题名自释
+1071	decision-causal	title	CHANGE	因果决策论	术语表 Causal Decision Theory 作“因果决策论”	PP映射+题名自释
+1072	rationality-normative-utility	title	CHANGE	理性选择的规范理论：期望效用	术语表 expected utility 作“期望效用”；预期效用另有所指	PP映射+题名自释
+1073	rationality-normative-nonutility	title	CHANGE	理性选择的规范理论：期望效用的替代理论	术语表 expected utility 作“期望效用”；预期效用另有所指	PP映射+题名自释
+1074	decision-theory-descriptive	title	CHANGE	描述性决策论	术语表 decision theory 作“决策论”，题名用“决策理论”	PP映射+题名自释
+1107	reasons-agent	title	CHANGE	行动的理由：行动者中立与行动者相关	同节两条均作“行动的理由”，理由论宜用“理由”	PP映射+本地摘要
+1109	reasons-just-vs-expl	title	CHANGE	行动的理由：辩护、动机、解释	术语表 Justification 行动语境作“辩护”，现题“正当性”不合	PP映射+本地摘要
+1118	panentheism	title	CHANGE	万有在神论	术语表 panentheism＝万有在神论，现题“超泛神论”冲突	PP映射+本地摘要
+1124	skeptical-theism	title	CHANGE	怀疑论有神论	术语表 skeptical theism＝怀疑论有神论	PP映射+题名自释
+1128	afterlife	title	CHANGE	死后生命	术语表主形死后生命（亦作“来世”）	PP映射+题名自释
+1137	perfect-goodness	title	CHANGE	完美善	术语表 perfect goodness＝完美善	PP映射+题名自释
+1138	immutability	title	CHANGE	不可变性	术语表撞形改定 immutability＝不可变性	PP映射+题名自释
+1145	divine-freedom	title	CHANGE	神圣自由	术语表 divine freedom＝神圣自由	PP映射+题名自释
+1146	divine-revelation	title	CHANGE	启示	术语表 revelation＝启示，现题神启非表内形	PP映射+题名自释
+1159	process-theism	title	HOLD		en 作 Process Theism；术语表仅收 process theology＝过程神学，疑宜作过程有神论	PP映射+题名自释
+1162	emotion-Christian-tradition	auth	CHANGE	Robert Roberts、Adam Pelser	authors 缺 Adam Pelser，与 authors_en 不一致	PP映射+本地摘要
+1168	consequentializing	title	CHANGE	后果主义化	现题误译；术语表 consequentialism＝后果论（亦作后果主义）	题名自释+本地摘要
+1171	ethics-deontological	title	CHANGE	义务论伦理学	术语表 Deontology＝义务论；deontological＝义务论的	PP映射+本地摘要
+1174	moral-character	title	CHANGE	道德品格	术语表 moral character＝道德品格，现题“道德品质”冲突	PP映射+本地摘要
+1175	moral-character-empirical	title	CHANGE	道德品格的经验主义研究	术语表 moral character＝道德品格，现题“品质”冲突	PP映射+本地摘要
+1199	moral-epistemology-a-priori	title	CHANGE	道德认识论中的先天主义	术语表 a priori＝先天，先验属 transcendental，题名冲突	PP映射+题名自释
+1200	intuitionism-ethics	title	CHANGE	伦理直觉主义	术语表 ethical intuitionism 定名伦理直觉主义，题名冲突	PP映射+题名自释
+1203	moral-particularism-generalism	title	CHANGE	道德特殊主义与道德通则主义	术语表 generalism＝通则主义、universalism＝普遍主义，现题误作“普遍主义”	PP映射+题名自释
+1221	principle-beneficence	title	CHANGE	应用伦理学中的行善原则	术语表 beneficence＝行善（亦作“有利”），有益非登记形	PP映射+题名自释
+1238	personal-relationship-goods	title	CHANGE	人际关系善	goods 指关系善，术语表 relationship goods＝关系善	PP映射+题名自释
+1260	value-incommensurable	title	CHANGE	不可通约的价值	Incommensurable 为形容词，现题“性价值”语义倒置	题名自释+PP映射
+1264	hedonism	title	CHANGE	快乐主义	术语表 hedonism 作“快乐主义”，题名“享乐主义”冲突	PP映射+题名自释+本地摘要
+1269	perfectionism-moral	title	CHANGE	伦理学和政治哲学中的至善论	术语表 perfectionism 作“至善论”，题名“完美主义”冲突	PP映射+题名自释+本地摘要
+1285	meritocracy	title	CHANGE	贤能政治	术语表 meritocracy＝贤能政治，题名“优绩主义”冲突	PP映射+题名自释
+1298	needs	title	CHANGE	道德与政治哲学中的需要	术语表 basic needs＝基本需要；政治哲学通行“需要”	PP映射+题名自释
+1309	impartiality	title	CHANGE	公正性	术语表 impartiality＝公正性，现题“公正”缺性字	PP映射+题名自释
+1313	disability-critical	title	CHANGE	批判残障理论	术语表 Critical Disability Theory 作批判残障理论	PP映射+本地摘要
+1316	capability-approach	title	CHANGE	可行能力进路	术语表 capability approach＝可行能力进路，现题截短	PP映射+本地摘要
+1337	legitimacy	title	CHANGE	政治正当性	术语表 legitimacy＝正当性（与 legality 合法性分列）	PP映射+本地摘要+题名自释
+1339	citizenship	title	CHANGE	公民身份	术语表 citizenship＝公民身份，现题“公民”不合	PP映射+本地摘要+题名自释
+1350	international-justice	title	CHANGE	国际分配正义	术语表 international＝国际，现名与全球分配正义混淆	PP映射+题名自释
+1364	cugoano	cls	HOLD		Cugoano 属 18 世纪废奴思想家，非补偿与政策；非裔哲学无对口节	PP映射+本地摘要+联网查证
+1387	legal-rights	title	CHANGE	法定权利	术语表 legal rights 作“法定权利”	PP映射+本地摘要
+1389	rule-of-law	title	CHANGE	法治	术语表 rule of law 作“法治”；题名多出“与程序正义”	PP映射+题名自释
+1391	lawphil-naturalism	cls	MOVE	价值理论 > 法哲学 > 法概念论 > 法律本质与解释 > 法律的性质与解释	法治与界限无涉；条目属法哲学方法论，宜入法律的性质与解释	PP映射+本地摘要
+1393	legal-reas-interpret	title	CHANGE	法律推理中的解释与连贯	in Legal Reasoning 应作“法律推理中”，与先例条体例一致	PP映射+题名自释
+1395	legal-probabilism	title	CHANGE	法律概率主义	摘要为概率论应用；术语表 probability 作“概率”	PP映射+本地摘要
+1407	justice-retributive	title	CHANGE	报应正义	术语表 retributive justice＝报应正义，题名与之冲突	PP映射+题名自释+相关条目
+1411	aesthetic-concept	title	CHANGE	审美的概念	the aesthetic 为名词“审美”，非学科美学	PP映射+题名自释+相关条目
+1434	hist-westphilmusic-to-1800	title	CHANGE	西方音乐哲学史：古代至 1800 年	题名截断，缺“1800 年”	题名自释+联网查证
+1441	beardsley-aesthetics	title	CHANGE	比尔兹利的美学	人名表主形“门罗·比尔兹利”，题名“比厄斯利”不合	PP映射+本地摘要+题名自释
+1446	paradox-suspense	title	CHANGE	悬念悖论	术语表主形“悬念悖论”，题名用亦作形“悬疑悖论”	PP映射+题名自释
+1450	femapproach-continental	title	HOLD		题增“哲学”，且“欧陆”与术语表“大陆哲学”不合，待裁	PP映射+本地摘要+题名自释
+1481	feminism-objectification	title	CHANGE	女性主义视角下的对象化	术语表 objectification＝对象化，物化属 reification	PP映射+题名自释
+1486	sex-sexuality	title	CHANGE	性与性特质	“全性”非通行词，sexuality 通译性特质	PP映射+题名自释
+1490	tarski	title	CHANGE	阿尔弗雷德·塔尔斯基	人名表只作塔尔斯基；本库 Alfred 统一作阿尔弗雷德	PP映射+题名自释
+1493	church	title	CHANGE	阿隆佐·丘奇	人名表主形作丘奇，题名用邱	PP映射+题名自释
+1502	scholz	cls	MOVE	科学、逻辑与数学 > 逻辑学与逻辑哲学 > 逻辑史与逻辑学家 > 逻辑学家 > 数理逻辑与基础	摘要：创办“数理逻辑与基础研究”学科与明斯特学派，非代数逻辑传统	PP映射+本地摘要
+1504	lvov-warsaw	title	CHANGE	利沃夫—华沙学派	术语表主形“利沃夫—华沙学派”，“华沙学派”仅列亦作	PP映射+题名自释
+1505	lukasiewicz	title	CHANGE	扬·卢卡西维茨	人名表主形“扬·卢卡西维茨”，现题名用旧译“武卡谢维奇”	PP映射+题名自释
+1511	conditionals	title	CHANGE	直陈条件句	术语表作“直陈条件句”，现题名脱“句”字	PP映射+题名自释
+1519	square	title	CHANGE	传统对当方阵	术语表主形“对当方阵”，“逻辑方阵”仅列亦作	PP映射+题名自释
+1521	necessary-sufficient	title	CHANGE	充分必要条件	术语表定名“充分必要条件”（亦作充要条件）	PP映射+题名自释
+1526	logic-temporal	title	CHANGE	时态逻辑	术语表定名“时态逻辑”（审定名词库）	PP映射+本地摘要
+1529	future-contingents	title	CHANGE	未来偶然事件	术语表定名“未来偶然事件”（本词条用通名）	PP映射+本地摘要
+1530	phil-multimodallogic	title	CHANGE	多模态逻辑的哲学面向	aspects 误译为“方向”，应为“面向”	PP映射+题名自释
+1549	plural-quant	title	CHANGE	复数量化	术语表 plural logic＝复数逻辑；中文文献作复数量化	PP映射+题名自释+联网查证
+1553	logic-games	title	CHANGE	逻辑与博弈	术语表博弈语义族作博弈；节名亦作博弈	PP映射+本地摘要+题名自释
+1554	logics-for-games	title	CHANGE	分析博弈的逻辑	术语表博弈语义族作博弈；节名亦作博弈	PP映射+本地摘要+题名自释
+1555	logic-power-games	title	CHANGE	博弈中权力的推理	en 题名已改，旧译据旧题直译	PP映射+本地摘要+题名自释
+1556	situations-semantics	title	CHANGE	自然语言语义学中的情境	in 语义宜作“语义学中的情境”，题缺“中”	PP映射+题名自释
+1557	typelogical-grammar	title	CHANGE	类型逻辑语法	中文文献通行类型逻辑语法（TLG），现题漏逻辑	PP映射+题名自释+联网查证
+1567	counterfactuals	title	CHANGE	反事实条件句	术语表作反事实条件句，单用反事实歧义	PP映射+本地摘要+题名自释
+1569	settheory-early	title	CHANGE	集合论的早期发展	前缀与题名重复，宜去集合论：前缀	PP映射+题名自释
+1573	set-theory-constructive	title	CHANGE	集合论：构造性与直觉主义的 ZF	术语表 constructive 作构造性；原题含 ZF 漏译	PP映射+题名自释+本地摘要
+1575	independence-large-cardinals	title	CHANGE	独立性与大基数	原题词序 Independence 在前，宜直译	PP映射+题名自释
+1585	logic-combinatory	title	CHANGE	组合子逻辑	术语表 combinatory logic＝组合子逻辑，现题不合；节名同待改	PP映射+本地摘要
+1590	boolalg-math	title	CHANGE	布尔代数的数学	术语表 Boolean algebra＝布尔代数，现题混作逻辑代数	PP映射+本地摘要
+1596	infinite-regress	title	CHANGE	无穷倒退论证	术语表主形“无穷倒退”，“无限倒退”仅列亦作；节名同待改	PP映射+本地摘要
+1599	paradoxes-contemporary-logic	title	CHANGE	悖论与当代逻辑	contemporary 库内通译“当代”，现题作“现代”	PP映射+本地摘要
+1606	lakatos	title	HOLD		人名表作“伊姆雷·拉卡托什”，题名“拉卡托斯”通行，异译待裁	PP映射+联网查证
+1609	fleck	title	HOLD		人名表作“路德维希·弗莱克”，通行形“路德维克”，冲突待裁	PP映射+联网查证
+1615	diagrams	title	CHANGE	图表与图表推理	题名截短，失 Diagrammatical Reasoning，宜补全	PP映射+题名自释
+1619	prediction-accommodation	title	CHANGE	预测与顺应	术语表 accommodation 主形“顺应”（亦作容纳），“迁就”非通行	PP映射+联网查证
+1626	wesley-salmon	cls	MOVE	科学、逻辑与数学 > 一般科学哲学 > 科学哲学史与学派	PP 归 20 世纪哲学史；本库科学哲学人物归科学哲学史与学派	PP映射+本地摘要
+1628	ceteris-paribus	title	CHANGE	其他条件不变定律	术语表 ceteris paribus laws＝其他条件不变定律，题漏“定”	PP映射+本地摘要
+1631	realism-theory-change	title	CHANGE	实在论与科学中的理论变革	题失 en 中 in Science 限定，实在论非科学实在论	PP映射+本地摘要
+1635	science-theory-observation	title	CHANGE	科学中的理论与观察	题漏“的”，同组题式作“科学中的X”	PP映射+本地摘要
+1636	scientific-reduction	title	CHANGE	科学还原	术语表 reduction＝还原，题增“论”成还原论	PP映射+本地摘要
+1640	laws-of-nature	title	CHANGE	自然律	术语表 laws of nature＝自然律，题作自然法则不合	PP映射+本地摘要
+1641	simulations-science	title	CHANGE	科学中的计算机仿真	术语表 computer simulation＝计算机仿真	PP映射+题名自释
+1642	agent-modeling-philscience	title	CHANGE	科学哲学中基于主体的建模	术语表 agent-based modeling＝基于主体的建模	PP映射+题名自释
+1643	physics-experiment	title	CHANGE	物理学中的实验	题名宜作“物理学中的实验”，与测量条对式	PP映射+题名自释
+1647	rationality-historicist	title	CHANGE	科学合理性的历史主义理论	术语表 rationality＝合理性；题名漏 Theories	PP映射+题名自释
+1680	ergodic-hierarchy	title	CHANGE	遍历层级	术语表 ergodic hierarchy＝遍历层级，题名“层次”与之冲突	PP映射+本地摘要
+1684	equivME	title	CHANGE	质能等价性	术语表 mass-energy equivalence＝质能等价性，现题缺“性”	PP映射+题名自释
+1687	physics-interrelate	title	CHANGE	物理学中的理论间关系	术语表 intertheoretic reduction＝理论间还原，宜作理论间	PP映射+题名自释+联网查证
+1696	computation-physicalsystems	cls	MOVE	科学、逻辑与数学 > 计算与信息哲学 > 计算理论 > 计算模型与哲学	PP 归计算与信息；条目属计算哲学，物理哲学专题失当	PP映射+本地摘要+联网查证
+1725	genotype-phenotype	title	CHANGE	基因型/表型的区别	术语表 phenotype 作“表型”，“表现型”非主形	PP映射+题名自释
+1736	conservation-biology	title	CHANGE	保护生物学	术语表 conservation biology 作“保护生物学”，题名用“保育”	PP映射+题名自释
+1742	systems-synthetic-biology	title	CHANGE	系统生物学与合成生物学哲学	术语表 systems biology＝系统生物学，现题缺“学”字	PP映射+本地摘要
+1748	biology-experiment	title	CHANGE	生物学中的实验	In Biology 宜作“生物学中的”，与还原论条同式	PP映射+题名自释
+1751	innate-acquired	title	HOLD		术语表 innateness＝天赋性，与 SUMMARY 先天组冲突待裁	PP映射+题名自释
+1763	infinity	title	CHANGE	无穷	术语表 infinity＝无穷（审定名词库·数学哲学），与节名“无穷与连续”一致	PP映射+题名自释
+1775	chance-randomness	title	CHANGE	机遇与随机性	术语表 objective chance＝客观机遇；外部译本作机遇与随机性	PP映射+联网查证
+1794	comparative-cognition	title	CHANGE	比较认知中的方法	术语表作“比较认知”，“比较认知学方法”非通行	PP映射+题名自释
+1806	learning-formal	title	CHANGE	形式学习理论	清华哲学系课程与期刊均作“形式学习理论”	PP映射+联网查证
+1809	reasoning-defeasible	title	CHANGE	可废止推理	术语表 defeasible reasoning 主形“可废止推理”	PP映射+本地摘要
+1812	information-semantic	title	CHANGE	信息的语义概念	语序欧化，宜作“信息的语义概念”	PP映射+本地摘要
+1816	formal-belief	title	CHANGE	信念的形式化表示	Representation 术语表族作“表示”，“表述”非其义	PP映射+本地摘要
+1818	turing	title	CHANGE	阿兰·图灵	人名表主形“阿兰·图灵”，题名作“艾伦”	PP映射+联网查证
+1848	gametes-donation-sale	title	CHANGE	人类卵子和精子的捐赠与买卖	术语表 gamete donation＝配子捐赠，题名“捐献”冲突	题名自释+本地摘要
+1851	justice-healthcareaccess	title	CHANGE	医疗保健的公正与可及性	access 通行作“可及性”，术语表 accessibility＝可及性	题名自释+本地摘要
+1866	holism-social	title	CHANGE	社会科学中的方法论整体主义	术语表 methodological holism＝方法论整体主义，语序倒置	PP映射+题名自释
+1868	social-procedures	auth	CHANGE	Jan van Eijck、Rineke (L.C.) Verbrugge、Dominik Klein	authors 缺 Klein，authors_en 与目录均列三人	PP映射+本地摘要
+1870	history	title	CHANGE	历史哲学与史学哲学	historiography＝史学，非“史学史”；库内“史学哲学”通行	PP映射+题名自释

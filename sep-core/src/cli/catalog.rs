@@ -86,6 +86,47 @@ pub enum CatalogCommand {
     BuildMulu,
     /// 存量文件名 → slug 改名计划（dry-run JSON）
     MigratePlan,
+    /// mu-lu-s 全量评估（specs/091）：队列生成／切片校验／合并
+    MuluAudit {
+        #[command(subcommand)]
+        command: MuluAuditCommand,
+    },
+}
+
+#[derive(Debug, Subcommand)]
+pub enum MuluAuditCommand {
+    /// 生成逐条队列 TSV（按批）＋机械扫描
+    Queue {
+        /// 输出目录（默认 state/091）
+        #[arg(long)]
+        out: Option<String>,
+        /// 每批条数
+        #[arg(long = "batch-size", default_value_t = 100)]
+        batch_size: usize,
+    },
+    /// 校验子代理切片产出 TSV
+    Verify {
+        /// 切片目录
+        dir: String,
+        /// 输入队列 TSV
+        #[arg(long)]
+        input: Option<String>,
+    },
+    /// 合并切片 → 台账与变动清单
+    Merge {
+        /// 切片根目录
+        #[arg(long)]
+        slices: String,
+        /// 台账输出路径
+        #[arg(long)]
+        out: String,
+    },
+    /// 校验台账与当前 mu-lu-s 的 seq 闭合
+    CheckLedger {
+        /// 台账路径
+        #[arg(long)]
+        ledger: String,
+    },
 }
 
 #[derive(Debug, Subcommand)]
@@ -199,6 +240,14 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
             CatalogCommand::MuLuSDedupe => crate::summary_sync::mu_lu_s_dedupe(root),
             CatalogCommand::BuildMulu => crate::summary_sync::build_mulu(root),
             CatalogCommand::MigratePlan => crate::summary_sync::migrate_plan(root),
+            CatalogCommand::MuluAudit { command } => match command {
+                MuluAuditCommand::Queue { out, batch_size } => {
+                    crate::mulu_audit::queue(root, out.as_deref(), batch_size)
+                }
+                MuluAuditCommand::Verify { dir, input } => crate::mulu_audit::verify(root, &dir, input.as_deref()),
+                MuluAuditCommand::Merge { slices, out } => crate::mulu_audit::merge(root, &slices, &out),
+                MuluAuditCommand::CheckLedger { ledger } => crate::mulu_audit::check_ledger(root, &ledger),
+            },
         },
         Command::Specs { command } => match command {
             SpecsCommand::Index { check } => crate::specs_index::index(root, check),
