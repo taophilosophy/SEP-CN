@@ -10,7 +10,8 @@ on:
 
 jobs:
   assign-issue:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
     if: github.event_name == 'issues'
     permissions:
       issues: write
@@ -22,7 +23,8 @@ jobs:
           numOfAssignee: 1
 
   assign-pr:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
     if: github.event_name == 'pull_request'
     permissions:
       contents: read

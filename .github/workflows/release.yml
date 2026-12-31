@@ -18,7 +18,8 @@ jobs:
   release:
     # ADR-0147：只允许 SemVer tag（vX.Y.Z）；手动触发须选定已存在的版本 tag，分支名不得建 Release。
     if: github.ref_type == 'tag' && startsWith(github.ref_name, 'v')
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7

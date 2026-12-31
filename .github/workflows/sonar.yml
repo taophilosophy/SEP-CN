@@ -18,7 +18,8 @@ on:
 permissions: {}
 jobs:
   sonar:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
+    timeout-minutes: 15
     # 分析类只产报告、不阻断（rules/05/rust-engineering.md R7.4）：fork PR 或 secret 缺失时
     # 扫描步骤失败不应把整个检查面推红（089 SEP-047）。
     continue-on-error: true

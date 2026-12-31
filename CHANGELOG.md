@@ -38,6 +38,7 @@
 
 ### Changed
 
+- 2027-01-01 CI 运行器与超时基线：全部 workflow 的 Ubuntu 腿显式钉 `ubuntu-26.04`（不再用 `ubuntu-latest`）；补齐缺失的 job 级 `timeout-minutes`（`Auto-Assign.yml` 5、`checks.yml` plan 15／gates 10、`catalog-drift.yml` 20、`codeql.yml` detect 5／analyze 30（原 360 收紧）、`format.yml` lint-pr 10／lint-en 15／fix 30、`release.yml` 30、`scorecard.yml` 15、`sonar.yml` 15）；`rules/05/ci-workflows.md` 运行时基线同步。
 - 目录页分层（2026-12-28，用户裁定 2.8／2.9）：`zh/mu-lu-s.md` 顶部的“前言”“关于”两节移出分类目录（分类目录页只保留 A–Z 哲学分类树，正文与左 TOC 都不再出现这两个版式性标题），改列首页 `README.md` 新起的同名两节（`##` 级）。`baseline/mulu-map.json` 随源重建（`sep catalog build-mulu`，rows 1,887→1,877、fixed_rows 3,393→3,387，`order` 整体前移），`sep check catalog-network --gate` G1–G5 全绿（G3 逐行全等、G4 上游 1,877 条 0 未映射／0 多余）。
 - 073-Z4 D5／D7 现行复算（2026-12-20）：`d5_variants.py` 跳过依据列“删亦作”历史注记（13 个误报形退出），D5 现行 289 形 0 未判；D1 49／D6 334／D3 27 判例（现行 25 组）刷新，`d7_closure` 常数同步 49／289／334。
 - 073-F1 B3 收口（2026-12-20）：24 条 `editorial` 引文逐条核，原待核项清零；`c-grice-001`（Carlyle 1824）与 `c-personalism-001`（Boethius Loeb 1918）改 `published`，另修订 2 条英译；22 条 `editorial` 按 q1-cite C-4 保留 `to_verify` 标记；Q 层 75 分布 41／8／4／22，镜像 `7084a5ce2efa32f5` 与 check 绿。

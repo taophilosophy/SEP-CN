@@ -13,7 +13,8 @@ on:
 
 jobs:
   plan:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
+    timeout-minutes: 15
     outputs:
       gates: ${{ steps.matrix.outputs.gates }}
     steps:
@@ -67,7 +68,8 @@ jobs:
 
   gates:
     needs: plan
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
     name: ${{ matrix.name }}
     strategy:
       fail-fast: false # 一项红不影响其余项出结果，一次推送看全所有红灯

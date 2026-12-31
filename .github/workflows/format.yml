@@ -26,7 +26,8 @@ concurrency:
 jobs:
   lint-pr:
     if: github.event_name == 'pull_request'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
     permissions:
       contents: read
     steps:
@@ -76,7 +77,8 @@ jobs:
   # 2026-12-08 全量清零后升为 main push 与手动触发的硬门（ADR-0121 §6）。
   lint-en:
     if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
+    timeout-minutes: 15
     permissions:
       contents: read
     steps:
@@ -95,7 +97,8 @@ jobs:
 
   fix:
     if: github.event_name == 'workflow_dispatch'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
     permissions:
       contents: write
       pull-requests: write

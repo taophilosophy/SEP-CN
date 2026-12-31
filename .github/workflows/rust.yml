@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest]
+        os: [ubuntu-26.04, windows-latest]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 30
     steps:
@@ -142,7 +142,7 @@ jobs:
   # 同 job 的 test/clippy/doc，导致 clippy 与测试缺陷长期不在 CI 暴露（2026-12-25
   # HEAD 实测：fmt 红掩盖 clippy 5 错 + 1 项失败测试）。拆出后各门并行、互不遮蔽。
   fmt:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     timeout-minutes: 10
     steps:
       - name: Checkout
@@ -157,7 +157,7 @@ jobs:
         run: cargo fmt --all -- --check
 
   deny:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     timeout-minutes: 15
     steps:
       - name: Checkout
@@ -181,7 +181,7 @@ jobs:
   # 按 specs/080 §4“连续两次 CI 绿后再升”由 70 上调〔70 系 2026-12-25 由 60 上调〕；
   # 080 终级目标 80% 已达成，证据 results/k2-coverage.md）。
   coverage:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     timeout-minutes: 30
     steps:
       - name: Checkout
@@ -220,7 +220,7 @@ jobs:
 
   # 069 T047（073-B3）：登记表 TBX 作业。TBX 未入库时整组显式 skip 并打印原因。
   termbase:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     timeout-minutes: 25
     steps:
       - name: Checkout

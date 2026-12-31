@@ -37,10 +37,12 @@
 * lint 配置统一在根目录 `.markdownlint-cli2.jsonc`（规则、纳入范围、按文件豁免），这是唯一一份（`.github/.markdownlint.json` 等价副本与 `.github/.autocorrectrc` 已于 2026-11-16 退役，ADR-0061）；autocorrect 配置为根 `.autocorrectrc`；`html/`（原文照录）与 `.zcode/`（本地工具）不参与 lint。
 * 各工作流在文件顶部声明**最小 `permissions:`**（2026-11-15 按 CodeQL `actions/missing-workflow-permissions` 全量补齐）：只读校验类 `contents: read`；以 issue 反馈结果的加 `issues: write`；自动修复后开 PR 的加 `contents: write` + `pull-requests: write`。新增工作流照此就地声明，不依赖仓库默认权限。
 * **2026-12-21 安全与质量复核**：全部 workflow 的 `actions/checkout` 统一 `persist-credentials: false`（本仓无作业需要 git push；`gh` 与 create-pull-request 步骤显式传 token）；`codeql-action` 升 v4.39.7、`create-pull-request` 升 v8.1.4、`rust-toolchain` 更新到当前 stable、`taiki-e/install-action` 升 v2.91.1；`.github/dependabot.yml` 增加 `cargo` 每周更新。**2026-12-24 复核**：`taiki-e/install-action` 升 v2.91.6（钉 `cb21635f…`）；`sonarqube-scan-action` 升 v9.0.0；`gitbook-pdf-export` 钉 `57b9e18d…`。
+* **2027-01-01 运行器与超时基线**：全部工作流 Ubuntu 腿由 `ubuntu-latest` 显式改为 `ubuntu-26.04`；补齐缺失的 job 级 `timeout-minutes`——`Auto-Assign.yml` 5、`checks.yml` plan 15／gates 10、`catalog-drift.yml` 20、`codeql.yml` detect 5／analyze 30（原 360 收紧）、`format.yml` lint-pr 10／lint-en 15／fix 30、`release.yml` 30、`scorecard.yml` 15、`sonar.yml` 15。
 * 修改工作流须同步更新本表（变更管理见 [06-governance.md](../06-governance.md)）。
 
 ## 运行时基线（2026-11-10 起，ADR-0032）
 
+* **GitHub-hosted runner（2027-01-01）**：全部 workflow 的 Ubuntu 腿显式钉 `ubuntu-26.04`（不再用滚动 `ubuntu-latest`；GitHub 于 2026-11-19 完成 `ubuntu-latest` 迁移）；Windows 腿保持 `windows-latest`。每个 job 必须显式声明 `timeout-minutes`（GitHub 不允许可复用工作流调用 job 同时写 `uses` 与 `timeout-minutes`，其超时由被调用工作流内 job 承担）。
 * **Python（历史）**：Python 工具面已于 2026-12-17 清零（ADR-0126）；`create-pdf.yml` 豁免线仍用 Python 3.15。现行门禁一律 `sep`，项数以 `--list-gates` 为准。
 * **Node ≥ 26**（本地验证 26.13.0；Vite 8 要求 `^20.19 || >=22.12`，Node 26 满足；仅历史主题工具链引用，站点链已无 Bun/Node，见 ADR-0130 与 ADR-0014）。
 * **bun ≥ 1.4**（2026-12-20 起壳仓与主题仓已移除 `package.json`/`bun.lock` 与 Playwright QA；旧钉值 `taophilosophy.github.io/package.json` 已删，ADR-0130 修订 ADR-0055 的站点 QA 面）。

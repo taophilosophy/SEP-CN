@@ -28,7 +28,7 @@ Windows 侧此前使用 `x86_64-pc-windows-msvc` 目标，依赖 MSVC 生成工�
 - 本机：`rustup show` 仅 `stable-x86_64-pc-windows-gnullvm`（host `x86_64-pc-windows-gnullvm`，rustc 1.101.0）；`vswhere` 无 MSVC 实例、`where cl/link` 无结果（MSVC 生成工具 2026 已由 winget 卸载）；`cargo build --locked`、`cargo test --locked`、`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code`、`cargo fmt --all -- --check`、`cargo deny --config ../deny.toml check` 全绿。
 - 门禁与黄金：`sep check --all` 28／29（`quotes` 红来自工作树中未提交的 `rules/adr/0133-*.md` 改动，非本次引入）；`sep golden --all` 47／49（`check_academic` 与 `check_academic_strict` 的 `stats.nonentry` 期望 0 实测 257，来自工作树中未提交的 `translations/` 新增目录，非本次引入）。干净树结果以 CI（ubuntu）与提交后复核为准。
 - zola-sep：`cargo build/test/fmt/clippy`（含 edition 2024 与 clippy `--fix` 的 18 处 let-chains 折叠）通过；`taophilosophy.github.io` 文档与子模块指针同步。
-- CI：`rust.yml` 双平台腿（ubuntu-latest + windows-latest gnullvm）与 `gates.yml` windows 腿实跑绿。
+- CI：`rust.yml` 双平台腿（ubuntu-26.04 + windows-latest gnullvm）与 `gates.yml` windows 腿实跑绿。
 
 ## 复核（2026-12-31，089 SEP-053 遗留）
 
