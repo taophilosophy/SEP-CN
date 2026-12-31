@@ -17,6 +17,7 @@ Copyright (c) 2024-2026 ykla and contributors
 
 4. 图片与引文
    - “reprinted with permission”图片在译文中标注来源；引文与参考文献按学术规范照录并注明出处。
+   - 站点第三方图标 `public/symbols/sepman-icon.jpg`（SEP）、`public/symbols/inpho.png`（InPhO）、`public/symbols/pp.gif`（PhilPapers）仅作链接标识与归属指称，不在本项目 BSD-2-Clause／CC BY-NC-SA 4.0 授权范围内；版权与商标权归各自所有方，详见 `LICENSES/LicenseRef-ThirdParty-Icons.txt`。`public/` 下 `favicon.ico`、`logo.svg`、`og-cover.png` 为项目自有静态资产（BSD-2-Clause）。
 
 5. `translations/` 外部参考译文
    - `translations/<lang>/` 下的外部参考译文不是本项目产出，著作权与许可归各自原作者、译者与来源机构所有；本仓库不对其主张 BSD-2-Clause 或其他开源许可，也不以本项目许可再授权。

@@ -34,7 +34,9 @@ path = [
   "rustfmt.toml",
   "baseline/**",
   "journal/**",
-  "public/**",
+  "public/favicon.ico",
+  "public/logo.svg",
+  "public/og-cover.png",
   "rules/**",
   "sep-core/**",
   "specs/**",
@@ -73,3 +75,10 @@ path = ["translations/pt/*.md", "translations/zh/*--zh-sif-ufpel-17203290.md"]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "Série Investigação Filosófica (SIF) / NEPFil-UFPel editors and translators"
 SPDX-License-Identifier = "CC-BY-4.0"
+
+# 第三方品牌与图标（SEP／InPhO／PhilPapers）：非项目许可覆盖，权利归各自所有方（见 LICENSES/LicenseRef-ThirdParty-Icons.txt）
+[[annotations]]
+path = ["public/symbols/**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "Stanford Encyclopedia of Philosophy; InPhO; PhilPapers (respective owners)"
+SPDX-License-Identifier = "LicenseRef-ThirdParty-Icons"

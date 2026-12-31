@@ -1,0 +1,24 @@
+Third-Party Brand and Icon Assets
+=================================
+
+This file records third-party brand/icon assets redistributed under
+``public/symbols/`` solely to label links and attribution in the site and in
+the translated entries. They are NOT covered by the project's BSD-2-Clause
+license or by CC BY-NC-SA 4.0 as project output; copyright and any trademark
+rights remain with their respective owners.
+
+Files and owners
+----------------
+
+* ``public/symbols/sepman-icon.jpg`` — Stanford Encyclopedia of Philosophy
+  (SEP) icon. Copyright the Stanford Encyclopedia of Philosophy / Stanford
+  University. Used to identify SEP links and sources.
+* ``public/symbols/inpho.png`` — InPhO icon. Copyright the Indiana Philosophy
+  Ontology Project (InPhO) and its contributors. Used to identify InPhO links.
+* ``public/symbols/pp.gif`` — PhilPapers icon. Copyright PhilPapers and its
+  contributors. Used to identify PhilPapers links.
+
+No trademark license or endorsement is granted. The icons are used only for
+nominative reference to the respective services; any further reuse must follow
+the respective owner's terms. See also ``NOTICE`` section 4 and
+``rules/01-repository-structure.md``.

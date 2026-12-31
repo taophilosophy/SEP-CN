@@ -7,8 +7,11 @@ authors:
   - name: "SEP-CN Contributors"
 repository-code: "https://github.com/taophilosophy/SEP-CN"
 url: "https://github.com/taophilosophy/SEP-CN"
-license: BSD-2-Clause
-notes: "代码与治理文本为 BSD-2-Clause；SEP 原文与译文为 CC BY-NC-SA 4.0；translations/ 第三方译本按来源许可。"
+license:
+  - BSD-2-Clause
+  - CC-BY-NC-SA-4.0
+  - CC-BY-4.0
+notes: "分层许可：代码与治理文本为 BSD-2-Clause（含项目自有站点资产 public/favicon.ico、logo.svg、og-cover.png）；SEP 原文与译文为 CC BY-NC-SA 4.0；translations/ 第三方译本按来源许可（SIF／NEPFil-UFPel 为 CC-BY-4.0，其余保留所有权利）；public/symbols/ 第三方图标权利归 SEP／InPhO／PhilPapers，见 LICENSES/LicenseRef-ThirdParty-Icons.txt 与 REUSE.toml。"
 keywords:
   - philosophy
   - SEP

@@ -7,7 +7,13 @@
 //   ④ 只追加不改写：在 basis 文本尾部加「；<规范句>」，其余字节零改动（保持序列化幂等）；
 //   ⑤ 写后自检：termbase check --idempotent、render --check、sep check terms。
 //
-// 用法：node specs/073-residual-consolidation/bin/p02_apply_blank.js [write]
+// 已停用归档（089 SEP-036 / 2026-12-31）：禁止执行写入或复制到别处运行。
+// 写库请走 Rust `sep termbase`（校验、转义、锁与原子写由内核负责）；原用法仅作历史记录。
+// 用法（已停用）：node specs/073-residual-consolidation/bin/p02_apply_blank.js [write]
+if (require.main === module) {
+  console.error('p02_apply_blank.js 已停用归档（SEP-036）：禁止执行；请改用 Rust `sep termbase`。');
+  process.exit(2);
+}
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');

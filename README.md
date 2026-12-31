@@ -47,3 +47,4 @@
 * **Rust 工具与项目自有治理文本**（`sep-core/`、`rules/`、`specs/` 与根目录治理文件等）：BSD-2-Clause。
 * **SEP 英文原文及本项目中文译文**：受 SEP 原许可约束，采用 CC BY-NC-SA 4.0（署名—非商业性使用—相同方式共享）。
 * **`translations/` 外部参考译本**：著作权与许可归各自原作者与来源机构所有，不以本仓 BSD 许可授权；来源与许可记录见 `NOTICE`、`REUSE.toml` 与 `baseline/xref/sources.json`。
+* **`public/symbols/` 第三方图标**（SEP／InPhO／PhilPapers）：仅作链接标识与归属指称，版权与商标权归各自所有方，不在本项目许可范围内；详见 `LICENSES/LicenseRef-ThirdParty-Icons.txt`。`public/` 其余自有静态资产（`favicon.ico`、`logo.svg`、`og-cover.png`）随项目代码为 BSD-2-Clause。
