@@ -2666,7 +2666,7 @@
         <descrip type="key">Amie Thomasson</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行音译；籍属/生卒联网查证：Wikidata Q15429029（2026-11-24 查，凭证 people-wikidata-2026-11-24-b9.tsv）；本体论与形而上学（易进路、虚构对象）</descrip>
+        <descrip type="source">无统一通行汉名（中文文献“托马森”“汤姆逊”并存），保留英文原名（ADR-0022）；复核改定 2027-01-01：specs/091 复核（HOLD 裁定）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-24</descrip>
         <descrip type="owner">术语员</descrip>
@@ -19135,7 +19135,7 @@
         <descrip type="key">Derk Pereboom</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行汉译；审定库无相关命中（termonline-all 浏览器通道，凭证 2026-11-01）；籍属/生卒联网查证：GND 规范标目 gnd 1103247956（2026-11-14 查，凭证 verify-2026-11-14-gnd-g.tsv）</descrip>
+        <descrip type="source">译林出版社 2022 中译本《自由意志、能动性与生命的意义》（张可译）作者署名“德克·佩里布姆”；《自由的进化》人名对照表（2014）旧作“佩雷布姆”；复核改定 2027-01-01：specs/091 复核（HOLD 裁定）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-14</descrip>
         <descrip type="owner">术语员</descrip>
@@ -19146,7 +19146,7 @@
         <descrip type="nationality">美国</descrip>
         <descrip type="life">1957–</descrip>
         <langSec xml:lang="en"><termSec><term>Derk Pereboom</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>德克·佩雷布姆</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>德克·佩里布姆</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-7d86e914535832e1">
         <descrip type="key">DeRose, Keith</descrip>
@@ -21026,7 +21026,7 @@
         <descrip type="key">Dworkin, Gerald</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">音译（法哲学家，自主性理论；与 Ronald Dworkin 分立）</descrip>
+        <descrip type="source">音译（法哲学家，自主性理论；与 Ronald Dworkin 分立）；生卒/籍属复核 2027-01-01：美国哲学家，1937 年生，加州大学戴维斯分校荣休教授（校方页面；2026 年仍有出版）；specs/091 复核（HOLD 裁定）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-12</descrip>
         <descrip type="owner">术语员</descrip>
@@ -21034,8 +21034,8 @@
         <descrip type="section">D</descrip>
         <descrip type="order">1240</descrip>
         <descrip type="firstOccurrence">informed-consent</descrip>
-        <descrip type="nationality">英国／美国</descrip>
-        <descrip type="life">1937–2013</descrip>
+        <descrip type="nationality">美国</descrip>
+        <descrip type="life">1937–</descrip>
         <langSec xml:lang="en"><termSec><term>Dworkin, Gerald</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>杰拉尔德·德沃金</term></termSec></langSec>
       </conceptEntry>
@@ -21092,7 +21092,7 @@
         <descrip type="key">David Vander Laan</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">暂拟汉译；宗教认识论学者</descrip>
+        <descrip type="source">无通行汉名，保留英文原名（ADR-0022）；原译“戴维·范德兰”为暂拟汉译无凭证；复核改定 2027-01-01：specs/091 复核（HOLD 裁定）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-29</descrip>
         <descrip type="owner">术语员</descrip>
@@ -21103,7 +21103,7 @@
         <descrip type="nationality">美国</descrip>
         <descrip type="life">—</descrip>
         <langSec xml:lang="en"><termSec><term>David Vander Laan</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>戴维·范德兰</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>David Vander Laan（现代学者，保留英文）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-e3b8694ecc2ec5b1">
         <descrip type="key">Damon, William</descrip>
@@ -36194,7 +36194,7 @@
         <descrip type="key">Imre Lakatos</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行汉译（科学哲学家，《证明与反驳》作者）；籍属/生卒联网查证：GND 规范标目 gnd 118568817（2026-11-14 查，凭证 verify-2026-11-14-gnd-l.tsv）；审定库无相关命中（termonline-all 凭证 2026-11-14）</descrip>
+        <descrip type="source">学界通行汉译（上海译文出版社 兰征译《科学研究纲领方法论》署“伊姆雷·拉卡托斯”，商务印书馆 欧阳绛、范建年译同）；籍属/生卒联网查证：GND gnd 118568817（2026-11-14 查）；复核改定 2027-01-01：纠“拉卡托什”；specs/091 复核（HOLD 裁定）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-14</descrip>
         <descrip type="owner">术语员</descrip>
@@ -36205,7 +36205,7 @@
         <descrip type="nationality">匈牙利／英国</descrip>
         <descrip type="life">1922–1974</descrip>
         <langSec xml:lang="en"><termSec><term>Imre Lakatos</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>伊姆雷·拉卡托什</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>伊姆雷·拉卡托斯</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-9e38ab7fad9c0f48">
         <descrip type="key">Indrabhūti Gautama / Gautama (Indrabhūti)</descrip>
@@ -37781,7 +37781,7 @@
         <descrip type="key">Jennifer Tsien</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行汉译；SUMMARY/署名行定名沿用；审定库无相关命中（termonline-all 凭证 2026-11-14）；籍属/生卒联网查证：GND 规范标目 gnd 1017989117（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）；籍属/生卒联网佐证：GND 标目 1017989117（Tsien, Jennifer）（2026-11-22 查，凭证 gnd-verdict-2026-11-22.tsv）</descrip>
+        <descrip type="source">无通行汉名（Tsien 为华人姓氏转写，本人汉字名未见可靠记载），保留英文原名（ADR-0022）；复核改定 2027-01-01：specs/091 复核（HOLD 裁定）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-22</descrip>
         <descrip type="owner">术语员</descrip>
@@ -37791,7 +37791,7 @@
         <descrip type="firstOccurrence">aesthetics-18th-french</descrip>
         <descrip type="life">1971–</descrip>
         <langSec xml:lang="en"><termSec><term>Jennifer Tsien</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>詹妮弗·齐恩</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>Jennifer Tsien（现代学者，保留英文）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-6f5101f2d35067a8">
         <descrip type="key">Jensen, Ronald</descrip>
@@ -46976,7 +46976,7 @@
         <descrip type="key">Ludwik Fleck</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行音译；籍属/生卒联网查证：Wikidata Q523087（2026-11-24 查，凭证 people-wikidata-2026-11-24-b9.tsv）；科学知识社会学先驱（思维集体、思维风格）</descrip>
+        <descrip type="source">学界通行音译（波兰名 Ludwik；中文文献多作“路德维克·弗莱克”，库恩《科学革命的结构》2003 北大新译作“路德维希”，异形并存）；籍属/生卒联网查证：Wikidata Q523087（2026-11-24 查）；复核改定 2027-01-01：specs/091 复核（HOLD 裁定）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-24</descrip>
         <descrip type="owner">术语员</descrip>
@@ -46987,7 +46987,7 @@
         <descrip type="nationality">波兰</descrip>
         <descrip type="life">1896–1961</descrip>
         <langSec xml:lang="en"><termSec><term>Ludwik Fleck</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>路德维希·弗莱克</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>路德维克·弗莱克</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-e47d617ae7a0fa10">
         <descrip type="key">Lugones, María / María Lugones</descrip>
@@ -48212,7 +48212,7 @@
         <descrip type="key">Malebranche, Nicolas / Nicolas Malebranche</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行；2026-11-13 重复行合并（旧键 `Nicolas Malebranche`）</descrip>
+        <descrip type="source">学界通行（商务印书馆 庞景仁《马勒伯朗士的“神”的观念和朱熹的“理”的观念》、三联书店 陈乐民译《有关神的存在和性质的对话》）；2026-11-13 重复行合并；复核改定 2027-01-01：纠“马勒布朗士”；specs/091 复核（HOLD 裁定）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-13</descrip>
         <descrip type="owner">术语员</descrip>
@@ -48224,7 +48224,7 @@
         <descrip type="nationality">法国</descrip>
         <descrip type="life">1638–1715</descrip>
         <langSec xml:lang="en"><termSec><term>Malebranche, Nicolas / Nicolas Malebranche</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>尼古拉·马勒布朗士（亦作“马勒布朗士”）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>尼古拉·马勒伯朗士</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-004825e2caa530d1">
         <descrip type="key">Malgieri, Maria Evelina</descrip>
@@ -54288,7 +54288,7 @@
         <descrip type="key">Nanay, Bence</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">音译（美学与心智）；凭证 2026-11-12；籍属/生卒联网查证：GND 规范标目 gnd 1112558934（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）</descrip>
+        <descrip type="source">音译；籍属复核 2027-01-01：生于布达佩斯、匈牙利籍，安特卫普大学教授（本人主页／ORCID）；specs/091 复核（HOLD 裁定）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -54296,7 +54296,7 @@
         <descrip type="section">N</descrip>
         <descrip type="order">3205</descrip>
         <descrip type="firstOccurrence">imaginative-resistance</descrip>
-        <descrip type="nationality">美国</descrip>
+        <descrip type="nationality">匈牙利／比利时</descrip>
         <descrip type="life">1974–</descrip>
         <langSec xml:lang="en"><termSec><term>Nanay, Bence</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>本斯·纳奈</term></termSec></langSec>
@@ -56081,7 +56081,7 @@
         <descrip type="key">Ofra Magidor</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行译名；籍属/生卒联网查证：Wikidata Q55761305（2026-11-24 查，凭证 people-wikidata-2026-11-24-b15.tsv）；形而上学逻辑与矛盾论（《Contradiction in the Law of Non-Contradiction》）</descrip>
+        <descrip type="source">无通行汉名，保留英文原名（ADR-0022）；复核改定 2027-01-01：specs/091 复核（HOLD 裁定，撤“学界通行译名”旧记）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-24</descrip>
         <descrip type="owner">术语员</descrip>
@@ -61771,7 +61771,7 @@
         <descrip type="key">Peter Vanderschraaf</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">暂拟汉译，待回源；首见 convention:43</descrip>
+        <descrip type="source">无通行汉名，保留英文原名（ADR-0022）；原译“彼得·范德施拉夫”为暂拟汉译无凭证；复核改定 2027-01-01：specs/091 复核（HOLD 裁定）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-29</descrip>
         <descrip type="owner">术语员</descrip>
@@ -61782,7 +61782,7 @@
         <descrip type="nationality">美国</descrip>
         <descrip type="life">fl. 1990年代–2020年代</descrip>
         <langSec xml:lang="en"><termSec><term>Peter Vanderschraaf</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>彼得·范德施拉夫</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>Peter Vanderschraaf（现代学者，保留英文）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-75b84df83faeeae0">
         <descrip type="key">Philipp von Platz</descrip>
@@ -62605,7 +62605,7 @@
         <descrip type="key">Ramus, Petrus (La Ramée, Pierre de)</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行汉译（拉丁名 Petrus Ramus）；凭证 2026-11-10</descrip>
+        <descrip type="source">学界通行汉译（拉丁名 Petrus Ramus，又作皮埃尔·德拉拉梅）；凭证 2026-11-10；复核改定 2027-01-01：题名与人名表归并；specs/091 复核（HOLD 裁定）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -62616,7 +62616,7 @@
         <descrip type="nationality">法国／人文主义者与逻辑学家</descrip>
         <descrip type="life">1515–1572</descrip>
         <langSec xml:lang="und"><termSec><term>Ramus, Petrus (La Ramée, Pierre de)</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>皮埃尔·德·拉梅（拉米斯）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>彼得吕斯·拉米斯（皮埃尔·德拉拉梅）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-4cc899e4775b94b9">
         <descrip type="key">Randall, John Herman</descrip>
@@ -62757,7 +62757,7 @@
         <descrip type="key">Ratnakīrti</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">无汉文古译与通行今译（ADR-0022 类推，保留梵文）；凭证 2026-11-11</descrip>
+        <descrip type="source">佛学界通行汉译（宝称；刘宇光《西方学界的佛教因明量论研究专书回顾》作“寶稱 (Ratnakīrti)”，桂绍隆等）；复核改定 2027-01-01：撤“保留梵文”；specs/091 复核（HOLD 裁定）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-11</descrip>
         <descrip type="owner">术语员</descrip>
@@ -62768,7 +62768,7 @@
         <descrip type="nationality">古印度／量论</descrip>
         <descrip type="life">约 11 世纪</descrip>
         <langSec xml:lang="und"><termSec><term>Ratnakīrti</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Ratnakīrti（保留梵文）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>宝称</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-f545621d476751ec">
         <descrip type="key">Ratzinger, Joseph</descrip>
@@ -63934,7 +63934,7 @@
         <descrip type="key">Rickert, Heinrich / Heinrich Rickert</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">无通行汉名，保留英文原名；凭证 2026-11-09；2026-11-13 重复行合并（旧键 `Heinrich Rickert`）；籍属/生卒联网查证：Wikidata Q77012（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）</descrip>
+        <descrip type="source">学界通行汉译（商务印书馆汉译世界学术名著 涂纪亮译《文化科学和自然科学》作者 H.李凯尔特）；籍属/生卒联网查证：Wikidata Q77012（2026-11-20 查）；复核改定 2027-01-01：撤“无通行汉名”；specs/091 复核（HOLD 裁定）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -63945,7 +63945,7 @@
         <descrip type="nationality">德国</descrip>
         <descrip type="life">1863–1936</descrip>
         <langSec xml:lang="en"><termSec><term>Rickert, Heinrich / Heinrich Rickert</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Rickert（无通行汉名，保留英文原名）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>海因里希·李凯尔特</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-ef7ae29e31f7d2de">
         <descrip type="key">Ricoeur, Paul</descrip>
@@ -70882,7 +70882,7 @@
         <descrip type="key">Spiekermann, Kai</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">现代学者无通行汉名，保留英文（ADR-0022）；籍属/生卒联网查证：GND 规范标目 gnd 116373408X（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）</descrip>
+        <descrip type="source">现代学者无通行汉名，保留英文（ADR-0022）；籍属复核 2027-01-01：原籍德国，伦敦政治经济学院教授（本人 CV／主页）；specs/091 复核（HOLD 裁定）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -70890,7 +70890,7 @@
         <descrip type="section">S</descrip>
         <descrip type="order">4186</descrip>
         <descrip type="firstOccurrence">jury-theorems</descrip>
-        <descrip type="nationality">英国</descrip>
+        <descrip type="nationality">德国／英国</descrip>
         <descrip type="life">fl. 2018</descrip>
         <langSec xml:lang="en"><termSec><term>Spiekermann, Kai</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>Kai Spiekermann（现代学者，保留英文）</term></termSec></langSec>
@@ -74414,7 +74414,7 @@
         <descrip type="key">Thomas Hurka</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行音译；籍属/生卒联网查证：Wikidata Q7790919（2026-11-23 查，凭证 people-wikidata-2026-11-23-b7.tsv）；多伦多大学道德哲学家，至善论（perfectionism）代表；著作有中译但汉名未通行</descrip>
+        <descrip type="source">无统一通行汉名，保留英文原名（ADR-0022）；中译本《生命中最好的事物》（中央编译出版社 2012，胡晓阳译）署“托马斯·霍尔卡”，馆藏规范“胡尔卡”，异形并存；复核改定 2027-01-01：specs/091 复核（HOLD 裁定）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-23</descrip>
         <descrip type="owner">术语员</descrip>
@@ -74614,7 +74614,7 @@
         <descrip type="key">Thompson, Michael</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">音译（《生命与行动》）；凭证 2026-11-12</descrip>
+        <descrip type="source">音译（Thompson 通译“汤普森”，库内 zh/a/action.md 已用）；中译本《生命与行动》（华夏出版社，陈楚淼、马寅浩、唐继尧译）署“迈克尔·托姆森”为异形，不取；复核改定 2027-01-01：specs/091 复核（HOLD 裁定）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-12</descrip>
         <descrip type="owner">术语员</descrip>
@@ -75934,7 +75934,7 @@
         <descrip type="key">Tye, Michael / Michael Tye</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行音译；籍属/生卒联网查证：Wikidata Q708836（2026-11-22 查，凭证 people-wikidata-2026-11-22-b2.tsv）</descrip>
+        <descrip type="source">学界通行音译（“迈克尔·泰”）；籍属复核 2027-01-01：英国哲学家（1950 年生），现职美国德州大学奥斯汀分校；specs/091 复核（HOLD 裁定）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-22</descrip>
         <descrip type="owner">术语员</descrip>
@@ -75943,7 +75943,7 @@
         <descrip type="order">4483</descrip>
         <descrip type="firstOccurrence">语料回收（specs/058 全库提取）</descrip>
         <descrip type="alias">Michael Tye</descrip>
-        <descrip type="nationality">美国／心灵哲学</descrip>
+        <descrip type="nationality">英国</descrip>
         <descrip type="life">1950–</descrip>
         <langSec xml:lang="en"><termSec><term>Tye, Michael / Michael Tye</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>迈克尔·泰</term></termSec></langSec>
@@ -80040,7 +80040,7 @@
         <descrip type="key">Wierenga, Edward</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">ADR-0022：无通行汉名者保留英文；凭证 2026-11-08；籍属/生卒联网查证：GND 规范标目 gnd 172451205（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）</descrip>
+        <descrip type="source">ADR-0022：无通行汉名者保留英文；籍属复核 2027-01-01：美国罗切斯特大学荣休教授（校方页面）；specs/091 复核（HOLD 裁定）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -80048,7 +80048,7 @@
         <descrip type="section">W</descrip>
         <descrip type="order">4725</descrip>
         <descrip type="firstOccurrence">omnipresence</descrip>
-        <descrip type="nationality">英国</descrip>
+        <descrip type="nationality">美国</descrip>
         <descrip type="life">1947–</descrip>
         <langSec xml:lang="en"><termSec><term>Wierenga, Edward</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>Edward Wierenga（现代学者，保留英文）</term></termSec></langSec>
@@ -82960,7 +82960,7 @@
         <descrip type="key">Zeno of Elea</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界千年通行（埃利亚学派悖论家；与基提翁的芝诺异人；2026-11-11 名形裁定同批归一；r2 改定，初译“爱利亚”）；籍属/生卒联网查证：SEP 原文 en/presocratics:1209（2026-11-21 查，凭证 verify-2026-11-20-people.tsv）</descrip>
+        <descrip type="source">学界通行（爱利亚学派；《中国大百科全书·哲学》作“芝诺（爱利亚的）”，术语表“爱利亚学派”）；与基提翁的芝诺异人；2026-11-11 旧记“埃利亚”，复核改定 2027-01-01 归并回“爱利亚”：specs/091 复核（HOLD 裁定）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -82971,7 +82971,7 @@
         <descrip type="nationality">古希腊（爱利亚）</descrip>
         <descrip type="life">约前490–前430</descrip>
         <langSec xml:lang="en"><termSec><term>Zeno of Elea</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>埃利亚的芝诺</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>爱利亚的芝诺</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-e43d9729a4bd3498">
         <descrip type="key">Zerahia Halevi Saladin</descrip>

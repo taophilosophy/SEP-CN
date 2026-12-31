@@ -655,7 +655,7 @@
   * [经济民主 Economic Democracy (Lisa Herzog)](e/economic-democracy.md)
   * [全球民主 Global Democracy (Jonathan Kuyper)](g/global-democracy.md)
 * [德谟克利特 Democritus (Sylvia Berryman)](d/democritus.md)
-* \*演绎 demonstration
+* \*证明 demonstration
   * \*亚里士多德的理论——见亚里士多德的特色主题：亚里士多德的逻辑学 Aristotle’s Logic — see Aristotle, General Topics: logic
   * [中世纪的证明理论 Medieval Theories of Demonstration (John Longeway)](d/demonstration-medieval.md)
 * \*指示词——见索引词 demonstratives — see indexicals
@@ -944,7 +944,7 @@
 * [女性主义哲学 Feminist Philosophy (Noëlle McAfee、Ann Garry、Anita Superson、Heidi Grasswick、Serene Khader)](f/feminist-philosophy.md)
 * \*女性主义哲学方法 feminist philosophy, approaches
   * [分析女性主义 Analytic Feminism (Ann Garry)](f/femapproach-analytic.md)
-  * [欧陆女性主义哲学 Continental Feminism (Dilek Huseyinzadegan、Jana McAuliffe、Jameliah Inga Shorter-Bourhanou、B. Tamsin Kimoto、Ege Selin Islekel、Marie Draz、Erika Brown)](f/femapproach-continental.md)
+  * [欧陆女性主义 Continental Feminism (Dilek Huseyinzadegan、Jana McAuliffe、Jameliah Inga Shorter-Bourhanou、B. Tamsin Kimoto、Ege Selin Islekel、Marie Draz、Erika Brown)](f/femapproach-continental.md)
   * [分析女性主义与欧陆女性主义之间的交汇 Intersections Between Analytic and Continental Feminism (Georgia Warnke)](f/femapproach-analy-cont.md)
   * [实用主义女性主义与欧陆女性主义之间的交汇 Intersections Between Pragmatist and Continental Feminism (Shannon Sullivan、Erin Tarver)](f/femapproach-prag-cont.md)
   * [拉丁美洲女性主义 Latin American Feminism (Stephanie Rivera Berruz)](f/feminism-latin-america.md)
@@ -1284,7 +1284,7 @@
   * \*逻辑——见逻辑学：逻辑和信息 Logic and Information — see logic: and information
   * \*量子纠缠——见量子理论：量子纠缠与信息 Quantum Entanglement and Information — see quantum theory: quantum entanglement and information
   * [信息的语义概念 Semantic Conceptions of Information (Sebastian Sequoiah-Grayson、Luciano Floridi)](i/information-semantic.md)
-* \*信息处理 information processing
+* \*信息加工 information processing
   * [信息加工与热力学熵 Information Processing and Thermodynamic Entropy (Owen Maroney)](i/information-entropy.md)
 * \*信息技术 information technology
   * [信息技术与道德价值 Information Technology and Moral Values (John Sullins)](i/it-moral-values.md)
@@ -1295,10 +1295,10 @@
 * \*内在性——见实体 inherence — see substance
 * [遗传系统 Inheritance Systems (Ehud Lamm)](i/inheritance-systems.md)
 * [先天性特征与后天获得性特征的区别 The Distinction Between Innate and Acquired Characteristics (Paul Griffiths、Stefan Linquist)](i/innate-acquired.md)
-* \*先天 innateness
-  * [先天性与当代认知理论 Innateness and Contemporary Theories of Cognition (Mark Cain)](i/innateness-cognition.md)
-  * [围绕先天的历史争议 The Historical Controversies Surrounding Innateness (Jerry Samet)](i/innateness-history.md)
-  * [先天与语言 Innateness and Language (Gabe Dupre)](i/innateness-language.md)
+* \*天赋性 innateness
+  * [天赋性与当代认知理论 Innateness and Contemporary Theories of Cognition (Mark Cain)](i/innateness-cognition.md)
+  * [围绕天赋性的历史争议 The Historical Controversies Surrounding Innateness (Jerry Samet)](i/innateness-history.md)
+  * [天赋性与语言 Innateness and Language (Gabe Dupre)](i/innateness-language.md)
 * [内部言语 Inner Speech (Daniel Gregory、Peter Langland-Hassan)](i/inner-speech.md)
 * [探究 Inquiry (Arianna Falbo、David Thorstad、Dennis Whitcomb)](i/inquiry.md)
 * [不可解命题 Insolubles (Stephen Read、Paul Vincent Spade)](i/insolubles.md)
@@ -1348,7 +1348,7 @@
 * [托马斯·杰斐逊 Thomas Jefferson (M. Andrew Holowchak)](j/jefferson.md)
 * [威廉·斯坦利·杰文斯 William Stanley Jevons (Bert Mosselmans)](w/william-jevons.md)
 * [索尔兹伯里的约翰 John of Salisbury (Karen Bollermann、Cary Nederman)](j/john-salisbury.md)
-* [艾米莉·伊丽莎白·康斯坦茨·琼斯 Emily Elizabeth Constance Jones (Gary Ostertag)](e/emily-elizabeth-constance-jones.md)
+* [艾米莉·伊丽莎白·康斯坦丝·琼斯 Emily Elizabeth Constance Jones (Gary Ostertag)](e/emily-elizabeth-constance-jones.md)
 * \*犹大·哈列维——见犹大·哈列维 Judah Halevi — see Halevi, Judah
 * \*判断 judgment
   * \*美学——见美学：审美判断 aesthetic — see Aesthetic Judgment
@@ -2023,7 +2023,7 @@
 * [菲利普校长 Philip the Chancellor (Colleen McCluskey、Anthony Celano)](p/philip-chancellor.md)
 * [菲洛德穆 Philodemus (David Blank)](p/philodemus.md)
 * [菲洛劳斯 Philolaus (Carl Huffman)](p/philolaus.md)
-* [亚历山大里亚的斐洛 Philo of Alexandria (Carlos Lévy)](p/philo.md)
+* [亚历山大的斐洛 Philo of Alexandria (Carlos Lévy)](p/philo.md)
 * [拉里萨的斐洛 Philo of Larissa (Charles Brittain、Peter Osorio)](p/philo-larissa.md)
 * [约翰·菲洛波努斯 John Philoponus (Christian Wildberg、Tommaso De Robertis)](p/philoponus.md)
 * \*生物学哲学 biology, philosophy of
@@ -2092,7 +2092,7 @@
 * [可能世界 Possible Worlds (Christopher Menzel)](p/possible-worlds.md)
 * [后现代主义 Postmodernism (Gary Aylesworth)](p/postmodernism.md)
 * [弗朗索瓦·普兰·德·拉巴尔 François Poulain de la Barre (Martina Reuter)](f/francois-barre.md)
-* \*刺激贫乏论——见先天：先天与语言 poverty of the stimulus argument — see Innateness and Language
+* \*刺激贫乏论——见天赋性：天赋性与语言 poverty of the stimulus argument — see Innateness and Language
 * [实践理性 Practical Reason (R. Jay Wallace、Benjamin Kiesewetter)](p/practical-reason.md)
   * [中世纪的实践理性 Medieval Theories of Practical Reason (Anthony Celano)](p/practical-reason-med.md)
   * [实践理性与行动结构 Practical Reason and the Structure of Actions (Elijah Millgram、Margaret Bowman)](p/practical-reason-action.md)
@@ -2132,7 +2132,7 @@
 * [对概率的解释 Interpretations of Probability (Alan Hájek)](p/probability-interpret.md)
 * \*概率与逻辑——见逻辑学：逻辑与概率 probability and logic — see Logic and Probability
 * [过程哲学 Process Philosophy (Johanna Seibt)](p/process-philosophy.md)
-* [过程神学 Process Theism (Donald Viney)](p/process-theism.md)
+* [过程有神论 Process Theism (Donald Viney)](p/process-theism.md)
 * [普罗克洛斯 Proclus (Christoph Helmig、Carlos Steel)](p/proclus.md)
 * \*生育——见为人父母和生育 procreation — see parenthood and procreation
 * \*普罗狄科——见智者 Prodicus — see The Sophists
@@ -2603,7 +2603,7 @@
   * \*一神论——见一神论 monotheism — see monotheism
   * \*超泛神论——见万有在神论 panentheism — see panentheism
   * \*泛神论——见泛神论 pantheism — see pantheism
-  * \*过程——见过程神学 process — see process theism
+  * \*过程——见过程有神论 process — see process theism
   * \*怀疑论——见怀疑论有神论 skeptical — see skeptical theism
 * [神义论 Theodicies (Laura W. Ekstrom)](t/theodicies.md)
 * [自然神学与自然宗教 Natural Theology and Natural Religion (Andrew Chignell、Derk Pereboom)](n/natural-theology.md)

@@ -22017,7 +22017,7 @@
       </conceptEntry>
       <conceptEntry id="t-f227f8c33c1a1d7c">
         <descrip type="key">continental philosophy</descrip>
-        <descrip type="source">学界通行（与 analytic philosophy 分析哲学对举）</descrip>
+        <descrip type="source">学界通行（中文文献“欧陆哲学”通行，与 analytic philosophy 分析哲学对举；“大陆哲学”并存）；2026-11-11 初记“大陆哲学”；复核改定 2027-01-01：091 复核（题名欧陆女性主义，库内三题用“欧陆”）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-11</descrip>
         <descrip type="owner">术语员</descrip>
@@ -22025,7 +22025,7 @@
         <descrip type="section">C</descrip>
         <descrip type="order">1625</descrip>
         <descrip type="firstOccurrence">epistemology-latin-america 首译</descrip>
-        <langSec xml:lang="zh-Hans"><termSec><term>大陆哲学</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>欧陆哲学（亦作“大陆哲学”）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-d859a706a3c5a6eb">
         <descrip type="key">contingency</descrip>

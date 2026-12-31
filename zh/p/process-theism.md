@@ -1,1 +1,1 @@
-# 过程神学 Process Theism (Donald Viney)
+# 过程有神论 Process Theism (Donald Viney)

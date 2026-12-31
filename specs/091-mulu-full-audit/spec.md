@@ -106,3 +106,4 @@ SEP 本身**无公开分类体系**（055 实测：词条页与搜索页无 cate
 - 裁定：cls KEEP 1850／MOVE 11／HOLD 16；title KEEP 1650／CHANGE 211／HOLD 16；en KEEP 1877；auth KEEP 1873／CHANGE 4；人名表 KEEP 282／CHANGE 20／HOLD 13。
 - 切片：94 片（20 条/片，末片 17 条），逐片 `sep catalog mulu-audit verify` 通过。
 - 下一步：用户批准后写回（mu-lu-s 行迁移／题名改定／作者栏补人 → SUMMARY／H1／mulu-map／golden 同步 → 门禁复绿）。
+- HOLD 45 条（2027-01-01 复核后处置，详见 execution-log 同日节）：cls 16 条全部 MOVE；title 7 改＋1 保留（1751 改判保留原题）；人名表 13 条（4 改译名、9 修籍属／生卒／依据）；另占位母行 3 条与别名 2 行同步，改名节 4 处、新节 3 处；全部写回后 `sep check --all` 33/33 通过。

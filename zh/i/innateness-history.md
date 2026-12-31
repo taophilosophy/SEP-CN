@@ -1,1 +1,1 @@
-# 围绕先天的历史争议 The Historical Controversies Surrounding Innateness (Jerry Samet)
+# 围绕天赋性的历史争议 The Historical Controversies Surrounding Innateness (Jerry Samet)

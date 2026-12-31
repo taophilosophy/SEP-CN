@@ -213,11 +213,11 @@ outline: [1, 6]
 
 * [西里阿努斯 Syrianus (Roberto Granieri、Christian Wildberg)](s/syrianus.md)
 * [普罗克洛斯 Proclus (Christoph Helmig、Carlos Steel)](p/proclus.md)
-  * [赫尔米亚的阿莫尼俄斯 Ammonius (David Blank)](a/ammonius.md)
 * [辛普利修斯 Simplicius (Christoph Helmig)](s/simplicius.md)
 
 ##### 亚历山大里亚与晚期评注
 
+* [赫尔米亚的阿莫尼俄斯 Ammonius (David Blank)](a/ammonius.md)
 * [奥林匹奥多罗斯 Olympiodorus (Christian Wildberg)](o/olympiodorus.md)
 * [埃利亚斯 Elias (Christian Wildberg)](e/elias.md)
 * [大卫 David (Christian Wildberg)](d/david.md)
@@ -467,6 +467,9 @@ outline: [1, 6]
 
 * [约翰·菲洛波努斯 John Philoponus (Christian Wildberg、Tommaso De Robertis)](p/philoponus.md)
 * [约翰·伊塔洛斯 John Italos (András Kraft)](j/john-italos.md)
+
+#### 拜占庭新柏拉图主义
+
 * [乔安·佩特里齐 Joane Petrizi (Tengiz Iremadze)](j/joane-petrizi.md)
 
 ### 中世纪哲学专题
@@ -483,7 +486,6 @@ outline: [1, 6]
 * [不可解命题 Insolubles (Stephen Read、Paul Vincent Spade)](i/insolubles.md)
 * [中世纪的义务论辩理论 Medieval Theories of Obligationes (Mikko Yrjönsuuri)](o/obligationes.md)
 * [诡辩题 Sophismata (Fabienne Pironet、Joke Spruyt)](s/sophismata.md)
-* [最著名的一对 Binarium Famosissimum (Paul Vincent Spade)](b/binarium.md)
 
 ##### 推理与证明理论
 
@@ -498,6 +500,8 @@ outline: [1, 6]
 * [中世纪的类比理论 Medieval Theories of Analogy (E. Jennifer Ashworth、Domenic D’Ettore)](a/analogy-medieval.md)
 
 #### 形而上学
+
+* [最著名的一对 Binarium Famosissimum (Paul Vincent Spade)](b/binarium.md)
 
 ##### 范畴与超越
 
@@ -593,7 +597,6 @@ outline: [1, 6]
 
 * [彼得罗·彭波那齐 Pietro Pomponazzi (Craig Martin)](p/pomponazzi.md)
 * [贾科莫·萨巴雷拉 Giacomo Zabarella (Heikki Mikkeli、Tawrin Baker)](z/zabarella.md)
-* [尼古拉斯·塔雷路斯 Nicolaus Taurellus (Andreas Blank)](t/taurellus.md)
 
 ##### 伊比利亚经院哲学
 
@@ -609,6 +612,7 @@ outline: [1, 6]
 
 * [马丁·路德 Martin Luther (Robert Stern、Volker Leppin)](l/luther.md)
   * [路德对哲学的影响 Luther’s Influence on Philosophy (Robert Stern、Volker Leppin)](l/luther-influence.md)
+* [尼古拉斯·塔雷路斯 Nicolaus Taurellus (Andreas Blank)](t/taurellus.md)
 
 ### 自然哲学与科学革命
 
@@ -812,7 +816,6 @@ outline: [1, 6]
 * [托马斯·里德 Thomas Reid (Ryan Nichols、Gideon Yaffe)](r/reid.md)
   * [里德的伦理学 Reid’s Ethics (Terence Cuneo)](r/reid-ethics.md)
   * [里德论记忆与人格同一性 Reid on Memory and Personal Identity (Rebecca Copenhaver)](r/reid-memory-identity.md)
-  * [18 世纪苏格兰哲学 Scottish Philosophy in the 18th Century (Alexander Broadie、Craig Smith)](s/scottish-18th.md)
 
 ##### 19 世纪苏格兰哲学
 
@@ -826,11 +829,11 @@ outline: [1, 6]
 * [塞缪尔·克拉克 Samuel Clarke (Timothy Yenter、Ezio Vailati)](c/clarke.md)
 * [凯瑟琳·特洛特·考克本 Catharine Trotter Cockburn (Patricia Sheridan)](c/cockburn.md)
 * [沙夫茨伯里伯爵（第三代沙夫茨伯里伯爵安东尼·阿什利-柯柏） Lord Shaftesbury \[Anthony Ashley Cooper, 3rd Earl of Shaftesbury\] (Michael B. Gill)](s/shaftesbury.md)
+* [伯纳德·曼德维尔 Bernard Mandeville (Mikko Tolonen、Robin Douglass)](m/mandeville.md)
 
 ##### 宗教与自然神论
 
 * [安东尼·柯林斯 Anthony Collins (William Uzgalis)](c/collins.md)
-* [乔纳森·爱德华兹 Jonathan Edwards (William Wainwright)](e/edwards.md)
 * [玛格丽特·费尔 Margaret Fell (Jacqueline Broad)](m/margaret-fell.md)
 
 ##### 联想主义与女性哲学
@@ -864,6 +867,8 @@ outline: [1, 6]
 
 #### 苏格兰启蒙
 
+* [18 世纪苏格兰哲学 Scottish Philosophy in the 18th Century (Alexander Broadie、Craig Smith)](s/scottish-18th.md)
+
 ##### 道德感学派
 
 * [弗兰西斯·哈奇森 Francis Hutcheson (Dale Dorsey)](h/hutcheson.md)
@@ -871,7 +876,6 @@ outline: [1, 6]
 ##### 政治经济学与道德哲学
 
 * [亚当·斯密的道德与政治哲学 Adam Smith’s Moral and Political Philosophy (Samuel Fleischacker)](s/smith-moral-political.md)
-* [伯纳德·曼德维尔 Bernard Mandeville (Mikko Tolonen、Robin Douglass)](m/mandeville.md)
 
 #### 德国启蒙
 
@@ -903,6 +907,10 @@ outline: [1, 6]
 * [索菲·德·格鲁希 Sophie de Grouchy (Sandrine Berges)](s/sophie-de-grouchy.md)
 * [理查德·普莱斯 Richard Price (David McNaughton)](r/richard-price.md)
 
+### 北美哲学
+
+* [乔纳森·爱德华兹 Jonathan Edwards (William Wainwright)](e/edwards.md)
+
 ### 德国古典哲学
 
 #### 康德
@@ -917,7 +925,7 @@ outline: [1, 6]
   * [先验论证 Transcendental Arguments (Robert Stern、Tony Cheng)](t/transcendental-arguments.md)
   * [康德的先验论证 Kant’s Transcendental Arguments (Derk Pereboom)](k/kant-transcendental.md)
   * [先天证成与先天知识 A Priori Justification and Knowledge (Bruce Russell)](a/apriori.md)
-  * [围绕先天的历史争议 The Historical Controversies Surrounding Innateness (Jerry Samet)](i/innateness-history.md)
+  * [围绕天赋性的历史争议 The Historical Controversies Surrounding Innateness (Jerry Samet)](i/innateness-history.md)
   * [康德的先验观念论 Kant’s Transcendental Idealism (Nicholas F. Stang)](k/kant-transcendental-idealism.md)
   * [康德对形而上学的批判 Kant’s Critique of Metaphysics (Michelle Grier)](k/kant-metaphysics.md)
   * [康德和休谟论因果性 Kant and Hume on Causality (Graciela De Pierris、Michael Friedman)](k/kant-hume-causality.md)
@@ -1173,11 +1181,11 @@ outline: [1, 6]
 * [约翰·麦克塔格特 John M. E. McTaggart (Kris McDaniel)](m/mctaggart.md)
 * [罗宾·乔治·柯林武德 Robin George Collingwood (Giuseppina D’Oro、James Connelly)](c/collingwood.md)
   * [罗宾·乔治·柯林武德的美学 Collingwood’s Aesthetics (Gary Kemp)](c/collingwood-aesthetics.md)
+* [詹姆斯·沃德 James Ward (Pierfrancesco Basile)](j/james-ward.md)
 
 #### 新实在论
 
 * [塞缪尔·亚历山大 Samuel Alexander (Emily A. E. Thomas)](a/alexander.md)
-* [詹姆斯·沃德 James Ward (Pierfrancesco Basile)](j/james-ward.md)
 * [约翰·安德森 John Anderson (Creagh McLean Cole)](a/anderson-john.md)
 
 ### 人格主义
@@ -1264,7 +1272,7 @@ outline: [1, 6]
 
 * [弗兰克·拉姆齐 Frank Ramsey (Fraser MacBride、Mathieu Marion、María José Frápolli、Dorothy Edgington、Edward Elliott、Sebastian Lutz、Jeffrey Paris)](r/ramsey.md)
   * [拉姆齐与代际福利经济学 Ramsey and Intergenerational Welfare Economics (Partha Dasgupta)](r/ramsey-economics.md)
-* [艾米莉·伊丽莎白·康斯坦茨·琼斯 Emily Elizabeth Constance Jones (Gary Ostertag)](e/emily-elizabeth-constance-jones.md)
+* [艾米莉·伊丽莎白·康斯坦丝·琼斯 Emily Elizabeth Constance Jones (Gary Ostertag)](e/emily-elizabeth-constance-jones.md)
 * [苏珊·斯特宾 Susan Stebbing (Michael Beaney、Siobhan Chapman)](s/stebbing.md)
 
 ##### 牛津实在论
@@ -1277,6 +1285,8 @@ outline: [1, 6]
 
 #### 分析形而上学
 
+* [唐纳德·卡里·威廉姆斯 Donald Cary Williams (Keith Campbell、James Franklin、Douglas Ehring)](w/williams-dc.md)
+
 ##### 刘易斯
 
 * [大卫·刘易斯 David Lewis (Brian Weatherson)](d/david-lewis.md)
@@ -1286,10 +1296,6 @@ outline: [1, 6]
 
 * [查理·邓巴·布罗德 Charlie Dunbar Broad (Kent Gustavsson)](b/broad.md)
 * [亨利·哈伯利·普莱斯 Henry Habberley Price (Arthur Schipper、Paul Snowdon)](p/price.md)
-
-##### 澳洲实在论
-
-* [唐纳德·卡里·威廉姆斯 Donald Cary Williams (Keith Campbell、James Franklin、Douglas Ehring)](w/williams-dc.md)
 
 ##### 齐硕姆与芬德利
 
@@ -1578,7 +1584,7 @@ outline: [1, 6]
 
 #### 希腊化与加昂时期
 
-* [亚历山大里亚的斐洛 Philo of Alexandria (Carlos Lévy)](p/philo.md)
+* [亚历山大的斐洛 Philo of Alexandria (Carlos Lévy)](p/philo.md)
 * [萨阿迪亚·加昂 Saadya \[Saadiah\] (Gyongyi Hegedus)](s/saadya.md)
 * [伊萨克·伊斯拉埃利 Isaac Israeli (Leonard Levin、R. David Walker、Shalom Sadik)](i/israeli.md)
 
@@ -1599,6 +1605,10 @@ outline: [1, 6]
 
 #### 13—14 世纪
 
+* [约瑟夫·卡斯皮 Joseph Kaspi (Hannah Kasher、Moshe Kahan)](k/kaspi-joseph.md)
+* [以撒·波尔卡尔 Isaac Polqar (Racheli Haliva)](p/polqar.md)
+* [布尔戈斯的阿布内尔 Abner of Burgos (Shalom Sadik)](a/abner-burgos.md)
+
 ##### 翻译与百科全书
 
 * [闪-托夫·伊本·法拉奎拉 Shem Tov Ibn Falaquera (Steve Harvey)](f/falaquera.md)
@@ -1615,9 +1625,6 @@ outline: [1, 6]
 ##### 伊比利亚的教义与论战
 
 * [约瑟夫·阿尔博 Joseph Albo (Dror Ehrlich、Shira Weiss)](a/albo-joseph.md)
-* [约瑟夫·卡斯皮 Joseph Kaspi (Hannah Kasher、Moshe Kahan)](k/kaspi-joseph.md)
-* [以撒·波尔卡尔 Isaac Polqar (Racheli Haliva)](p/polqar.md)
-* [布尔戈斯的阿布内尔 Abner of Burgos (Shalom Sadik)](a/abner-burgos.md)
 
 ##### 意大利文艺复兴
 
@@ -2090,8 +2097,9 @@ outline: [1, 6]
 
 * [非裔哲学 Africana Philosophy (Lucius T. Outlaw Jr.)](a/africana.md)
 
-#### 19 世纪先驱
+#### 18—19 世纪先驱
 
+* [奥托巴·库加诺 Ottobah Cugoano (Antonia LoLordo)](c/cugoano.md)
 * [亚历山大·克鲁梅尔 Alexander Crummell (Stephen Thompson)](a/alexander-crummell.md)
 * [弗雷德里克·道格拉斯 Frederick Douglass (Ronald Sundstrom)](f/frederick-douglass.md)
   * [双重意识 Double Consciousness (John P. Pittman)](d/double-consciousness.md)
@@ -2114,7 +2122,7 @@ outline: [1, 6]
 
 * [当代非裔哲学 Contemporary Africana Philosophy (Paul C. Taylor)](a/africana-contemporary.md)
 
-## 拉丁美洲哲学
+## 拉丁美洲与拉丁裔哲学
 
 ### 19—20 世纪
 
@@ -2132,10 +2140,6 @@ outline: [1, 6]
 
 * [墨西哥哲学 Philosophy in Mexico (Guillermo Hurtado、Robert Eli Sanchez Jr.)](p/philosophy-mexico.md)
 * [19 和 20 世纪智利哲学 19th and 20th Century Chilean Philosophy (Ivan Jaksic)](p/philosophy-chile.md)
-
-#### Latinx
-
-* [拉丁裔哲学 Latinx Philosophy (Manuel Vargas)](l/latinx.md)
 
 ### 专题
 
@@ -2161,6 +2165,10 @@ outline: [1, 6]
 #### 墨西哥存在主义
 
 * [墨西哥存在主义 Mexican Existentialism (Carlos Sánchez)](e/existentialism-mexican.md)
+
+### 拉丁裔哲学
+
+* [拉丁裔哲学 Latinx Philosophy (Manuel Vargas)](l/latinx.md)
 
 # 形而上学与认识论
 
@@ -2463,7 +2471,6 @@ outline: [1, 6]
 
 * [社会认识论 Social Epistemology (Cailin O’Connor、Sanford Goldberg、Alvin Goldman)](e/epistemology-social.md)
 * [分歧 Disagreement (Bryan Frances、Jonathan Matheson)](d/disagreement.md)
-* [认知上的自我怀疑 Epistemic Self-Doubt (Sherrilyn Roush)](e/epistemic-self-doubt.md)
 
 ### 认识论总论
 
@@ -2559,6 +2566,7 @@ outline: [1, 6]
 
 * [证据 Evidence (Thomas Kelly)](e/evidence.md)
 * [高阶证据 Higher-Order Evidence (Sophie Horowitz)](h/higher-order-evidence.md)
+* [认知上的自我怀疑 Epistemic Self-Doubt (Sherrilyn Roush)](e/epistemic-self-doubt.md)
 
 #### 直觉与自我定位
 
@@ -2587,7 +2595,6 @@ outline: [1, 6]
 
 * [公理化真理论 Axiomatic Theories of Truth (Volker Halbach、Graham E. Leigh、Mateusz Łełyk)](t/truth-axiomatic.md)
 * [修正真理论 The Revision Theory of Truth (Philip Kremer、Edoardo Rivello)](t/truth-revision.md)
-* [似真性 Truthlikeness (Graham Oddie、Gustavo Cevolani)](t/truthlikeness.md)
 
 ### 语言哲学总论与专题
 
@@ -2879,10 +2886,10 @@ outline: [1, 6]
 
 * [内部言语 Inner Speech (Daniel Gregory、Peter Langland-Hassan)](i/inner-speech.md)
 
-##### 先天性
+##### 天赋性
 
-* [先天性与当代认知理论 Innateness and Contemporary Theories of Cognition (Mark Cain)](i/innateness-cognition.md)
-* [先天与语言 Innateness and Language (Gabe Dupre)](i/innateness-language.md)
+* [天赋性与当代认知理论 Innateness and Contemporary Theories of Cognition (Mark Cain)](i/innateness-cognition.md)
+* [天赋性与语言 Innateness and Language (Gabe Dupre)](i/innateness-language.md)
 
 #### 文化、规范与病理
 
@@ -3275,9 +3282,9 @@ outline: [1, 6]
 * [三位一体 Trinity (Dale Tuggy)](t/trinity.md)
 * [基督教思想中的永恒 Eternity in Christian Thought (Natalja Deng)](e/eternity.md)
 
-##### 过程神学
+##### 过程有神论
 
-* [过程神学 Process Theism (Donald Viney)](p/process-theism.md)
+* [过程有神论 Process Theism (Donald Viney)](p/process-theism.md)
 
 ### 基督教神学
 
@@ -3864,7 +3871,6 @@ outline: [1, 6]
 
 * [黑人赔偿 Black Reparations (Bernard Boxill、J. Angelo Corlett)](b/black-reparations.md)
 * [肯定性行动 Affirmative Action (Robert Fullinwider)](a/affirmative-action.md)
-* [奥托巴·库加诺 Ottobah Cugoano (Antonia LoLordo)](c/cugoano.md)
 
 ### 社会理论与公共哲学
 
@@ -4124,7 +4130,7 @@ outline: [1, 6]
 ##### 分析、欧陆与实用主义
 
 * [分析女性主义 Analytic Feminism (Ann Garry)](f/femapproach-analytic.md)
-* [欧陆女性主义哲学 Continental Feminism (Dilek Huseyinzadegan、Jana McAuliffe、Jameliah Inga Shorter-Bourhanou、B. Tamsin Kimoto、Ege Selin Islekel、Marie Draz、Erika Brown)](f/femapproach-continental.md)
+* [欧陆女性主义 Continental Feminism (Dilek Huseyinzadegan、Jana McAuliffe、Jameliah Inga Shorter-Bourhanou、B. Tamsin Kimoto、Ege Selin Islekel、Marie Draz、Erika Brown)](f/femapproach-continental.md)
 * [实用主义女性主义 Pragmatist Feminism (Judy Whipps、Danielle Lake)](f/femapproach-pragmatism.md)
 
 ##### 流派交汇
@@ -4668,6 +4674,7 @@ outline: [1, 6]
 * [科学进步 Scientific Progress (Ilkka Niiniluoto)](s/scientific-progress.md)
 * [科学革命 Scientific Revolutions (Thomas Nickles)](s/scientific-revolutions.md)
 * [科学合理性的历史主义理论 Historicist Theories of Scientific Rationality (Thomas Nickles)](r/rationality-historicist.md)
+* [似真性 Truthlikeness (Graham Oddie、Gustavo Cevolani)](t/truthlikeness.md)
 
 #### 不可通约与统一
 

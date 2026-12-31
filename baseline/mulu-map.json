@@ -584,15 +584,15 @@
     },
     {
       "kind": "link",
-      "path": "a/ammonius.md",
-      "text": "赫尔米亚的阿莫尼俄斯 Ammonius (David Blank)",
-      "indent": 2,
+      "path": "s/simplicius.md",
+      "text": "辛普利修斯 Simplicius (Christoph Helmig)",
+      "indent": 0,
       "order": 83
     },
     {
       "kind": "link",
-      "path": "s/simplicius.md",
-      "text": "辛普利修斯 Simplicius (Christoph Helmig)",
+      "path": "a/ammonius.md",
+      "text": "赫尔米亚的阿莫尼俄斯 Ammonius (David Blank)",
       "indent": 0,
       "order": 84
     },
@@ -1186,50 +1186,50 @@
     },
     {
       "kind": "link",
-      "path": "b/binarium.md",
-      "text": "最著名的一对 Binarium Famosissimum (Paul Vincent Spade)",
-      "indent": 0,
-      "order": 169
-    },
-    {
-      "kind": "link",
       "path": "c/consequence-medieval.md",
       "text": "中世纪的推论理论 Medieval Theories of Consequence (Catarina Dutilh Novaes、Milo Crimi)",
       "indent": 0,
-      "order": 170
+      "order": 169
     },
     {
       "kind": "link",
       "path": "m/medieval-syllogism.md",
       "text": "中世纪的三段论理论 Medieval Theories of the Syllogism (Henrik Lagerlund)",
       "indent": 0,
-      "order": 171
+      "order": 170
     },
     {
       "kind": "link",
       "path": "d/demonstration-medieval.md",
       "text": "中世纪的证明理论 Medieval Theories of Demonstration (John Longeway)",
       "indent": 0,
-      "order": 172
+      "order": 171
     },
     {
       "kind": "link",
       "path": "m/medieval-terms.md",
       "text": "中世纪词项属性理论 Medieval Theories: Properties of Terms (Stephen Read)",
       "indent": 0,
-      "order": 173
+      "order": 172
     },
     {
       "kind": "link",
       "path": "s/singular-terms-medieval.md",
       "text": "中世纪的单称词项理论 Medieval Theories of Singular Terms (Julie Brumberg-Chaumont、E. Jennifer Ashworth)",
       "indent": 0,
-      "order": 174
+      "order": 173
     },
     {
       "kind": "link",
       "path": "a/analogy-medieval.md",
       "text": "中世纪的类比理论 Medieval Theories of Analogy (E. Jennifer Ashworth、Domenic D’Ettore)",
+      "indent": 0,
+      "order": 174
+    },
+    {
+      "kind": "link",
+      "path": "b/binarium.md",
+      "text": "最著名的一对 Binarium Famosissimum (Paul Vincent Spade)",
       "indent": 0,
       "order": 175
     },
@@ -1487,51 +1487,51 @@
     },
     {
       "kind": "link",
-      "path": "t/taurellus.md",
-      "text": "尼古拉斯·塔雷路斯 Nicolaus Taurellus (Andreas Blank)",
-      "indent": 0,
-      "order": 212
-    },
-    {
-      "kind": "link",
       "path": "s/suarez.md",
       "text": "弗朗西斯科·苏亚雷斯 Francisco Suárez (Christopher Shields、Daniel Schwartz)",
       "indent": 0,
-      "order": 213
+      "order": 212
     },
     {
       "kind": "link",
       "path": "s/school-salamanca.md",
       "text": "萨拉曼卡学派 School of Salamanca (Thomas Izbicki、Matthias Kaufmann)",
       "indent": 0,
-      "order": 214
+      "order": 213
     },
     {
       "kind": "link",
       "path": "g/gomez-pereira.md",
       "text": "戈麦斯·佩雷拉 Gómez Pereira (José Manuel García Valverde)",
       "indent": 0,
-      "order": 215
+      "order": 214
     },
     {
       "kind": "link",
       "path": "a/aristotelianism-renaissance.md",
       "text": "文艺复兴时期的亚里士多德主义 Aristotelianism in the Renaissance (David Lines)",
       "indent": 0,
-      "order": 216
+      "order": 215
     },
     {
       "kind": "link",
       "path": "l/luther.md",
       "text": "马丁·路德 Martin Luther (Robert Stern、Volker Leppin)",
       "indent": 0,
-      "order": 217
+      "order": 216
     },
     {
       "kind": "link",
       "path": "l/luther-influence.md",
       "text": "路德对哲学的影响 Luther’s Influence on Philosophy (Robert Stern、Volker Leppin)",
       "indent": 2,
+      "order": 217
+    },
+    {
+      "kind": "link",
+      "path": "t/taurellus.md",
+      "text": "尼古拉斯·塔雷路斯 Nicolaus Taurellus (Andreas Blank)",
+      "indent": 0,
       "order": 218
     },
     {
@@ -2215,43 +2215,43 @@
     },
     {
       "kind": "link",
-      "path": "s/scottish-18th.md",
-      "text": "18 世纪苏格兰哲学 Scottish Philosophy in the 18th Century (Alexander Broadie、Craig Smith)",
-      "indent": 2,
-      "order": 316
-    },
-    {
-      "kind": "link",
       "path": "s/scottish-19th.md",
       "text": "19 世纪苏格兰哲学 Scottish Philosophy in the 19th Century (Gordon Graham)",
       "indent": 0,
-      "order": 317
+      "order": 316
     },
     {
       "kind": "link",
       "path": "b/butler-moral.md",
       "text": "约瑟夫·巴特勒的道德哲学 Joseph Butler’s Moral Philosophy (Aaron Garrett)",
       "indent": 0,
-      "order": 318
+      "order": 317
     },
     {
       "kind": "link",
       "path": "c/clarke.md",
       "text": "塞缪尔·克拉克 Samuel Clarke (Timothy Yenter、Ezio Vailati)",
       "indent": 0,
-      "order": 319
+      "order": 318
     },
     {
       "kind": "link",
       "path": "c/cockburn.md",
       "text": "凯瑟琳·特洛特·考克本 Catharine Trotter Cockburn (Patricia Sheridan)",
       "indent": 0,
-      "order": 320
+      "order": 319
     },
     {
       "kind": "link",
       "path": "s/shaftesbury.md",
       "text": "沙夫茨伯里伯爵（第三代沙夫茨伯里伯爵安东尼·阿什利-柯柏） Lord Shaftesbury \\[Anthony Ashley Cooper, 3rd Earl of Shaftesbury\\] (Michael B. Gill)",
+      "indent": 0,
+      "order": 320
+    },
+    {
+      "kind": "link",
+      "path": "m/mandeville.md",
+      "text": "伯纳德·曼德维尔 Bernard Mandeville (Mikko Tolonen、Robin Douglass)",
       "indent": 0,
       "order": 321
     },
@@ -2264,106 +2264,106 @@
     },
     {
       "kind": "link",
-      "path": "e/edwards.md",
-      "text": "乔纳森·爱德华兹 Jonathan Edwards (William Wainwright)",
-      "indent": 0,
-      "order": 323
-    },
-    {
-      "kind": "link",
       "path": "m/margaret-fell.md",
       "text": "玛格丽特·费尔 Margaret Fell (Jacqueline Broad)",
       "indent": 0,
-      "order": 324
+      "order": 323
     },
     {
       "kind": "link",
       "path": "h/hartley.md",
       "text": "大卫·哈特利 David Hartley (Richard Allen)",
       "indent": 0,
-      "order": 325
+      "order": 324
     },
     {
       "kind": "link",
       "path": "m/mary-shepherd.md",
       "text": "玛丽·谢泼德 Mary Shepherd (Martha Bolton)",
       "indent": 0,
-      "order": 326
+      "order": 325
     },
     {
       "kind": "link",
       "path": "e/enlightenment.md",
       "text": "启蒙运动 Enlightenment (William Bristow)",
       "indent": 0,
-      "order": 327
+      "order": 326
     },
     {
       "kind": "link",
       "path": "p/progress.md",
       "text": "进步 Progress (Agnes Tam、Margaret Meek Lange)",
       "indent": 2,
-      "order": 328
+      "order": 327
     },
     {
       "kind": "link",
       "path": "d/diderot.md",
       "text": "德尼·狄德罗 Denis Diderot (Charles T. Wolfe、J.B. Shank)",
       "indent": 0,
-      "order": 329
+      "order": 328
     },
     {
       "kind": "link",
       "path": "h/holbach.md",
       "text": "保尔-亨利·提利·霍尔巴赫 Paul-Henri Thiry (Baron) d’Holbach (Michael LeBuffe)",
       "indent": 0,
-      "order": 330
+      "order": 329
     },
     {
       "kind": "link",
       "path": "v/voltaire.md",
       "text": "伏尔泰 Voltaire (J.B. Shank)",
       "indent": 0,
-      "order": 331
+      "order": 330
     },
     {
       "kind": "link",
       "path": "m/montesquieu.md",
       "text": "夏尔·路易·德·塞贡达，拉布雷德与孟德斯鸠男爵 Baron de Montesquieu, Charles-Louis de Secondat (Hilary Bok)",
       "indent": 0,
-      "order": 332
+      "order": 331
     },
     {
       "kind": "link",
       "path": "r/rousseau.md",
       "text": "让-雅克·卢梭 Jean Jacques Rousseau (Christopher Bertram)",
       "indent": 0,
-      "order": 333
+      "order": 332
     },
     {
       "kind": "link",
       "path": "g/gassendi.md",
       "text": "皮埃尔·伽桑狄 Pierre Gassendi (Saul Fisher)",
       "indent": 0,
-      "order": 334
+      "order": 333
     },
     {
       "kind": "link",
       "path": "c/condillac.md",
       "text": "艾蒂安·博诺·德·孔狄亚克 Étienne Bonnot de Condillac (Lorne Falkenstein、Giovanni Grandi)",
       "indent": 0,
-      "order": 335
+      "order": 334
     },
     {
       "kind": "link",
       "path": "d/du-bos.md",
       "text": "让-巴蒂斯特·杜博 Jean-Baptiste Du Bos (James O. Young、Margaret Cameron)",
       "indent": 0,
-      "order": 336
+      "order": 335
     },
     {
       "kind": "link",
       "path": "b/bayle.md",
       "text": "皮埃尔·培尔 Pierre Bayle (Michael Hickson)",
+      "indent": 0,
+      "order": 336
+    },
+    {
+      "kind": "link",
+      "path": "s/scottish-18th.md",
+      "text": "18 世纪苏格兰哲学 Scottish Philosophy in the 18th Century (Alexander Broadie、Craig Smith)",
       "indent": 0,
       "order": 337
     },
@@ -2383,85 +2383,85 @@
     },
     {
       "kind": "link",
-      "path": "m/mandeville.md",
-      "text": "伯纳德·曼德维尔 Bernard Mandeville (Mikko Tolonen、Robin Douglass)",
-      "indent": 0,
-      "order": 340
-    },
-    {
-      "kind": "link",
       "path": "1/18thGerman-preKant.md",
       "text": "康德之前的 18 世纪德国哲学 18th Century German Philosophy Prior to Kant (Corey Dyck、Brigitte Sassen)",
       "indent": 0,
-      "order": 341
+      "order": 340
     },
     {
       "kind": "link",
       "path": "h/hamann.md",
       "text": "约翰·格奥尔格·哈曼 Johann Georg Hamann (Gwen Griffith-Dickson)",
       "indent": 0,
-      "order": 342
+      "order": 341
     },
     {
       "kind": "link",
       "path": "g/grotius.md",
       "text": "胡果·格劳秀斯 Hugo Grotius (Jon Miller)",
       "indent": 0,
-      "order": 343
+      "order": 342
     },
     {
       "kind": "link",
       "path": "p/pufendorf.md",
       "text": "塞缪尔·普芬道夫 Samuel Freiherr von Pufendorf (Michael Seidler)",
       "indent": 0,
-      "order": 344
+      "order": 343
     },
     {
       "kind": "link",
       "path": "b/burke.md",
       "text": "埃德蒙·伯克 Edmund Burke (Ian Harris)",
       "indent": 0,
-      "order": 345
+      "order": 344
     },
     {
       "kind": "link",
       "path": "p/paine.md",
       "text": "托马斯·潘恩 Thomas Paine (Mark Philp)",
       "indent": 0,
-      "order": 346
+      "order": 345
     },
     {
       "kind": "link",
       "path": "j/jefferson.md",
       "text": "托马斯·杰斐逊 Thomas Jefferson (M. Andrew Holowchak)",
       "indent": 0,
-      "order": 347
+      "order": 346
     },
     {
       "kind": "link",
       "path": "w/wollstonecraft.md",
       "text": "玛丽·沃斯通克拉夫特 Mary Wollstonecraft (Sylvana Tomaselli)",
       "indent": 0,
-      "order": 348
+      "order": 347
     },
     {
       "kind": "link",
       "path": "c/catharine-macaulay.md",
       "text": "凯瑟琳·麦考利 Catharine Macaulay (Karen Green)",
       "indent": 0,
-      "order": 349
+      "order": 348
     },
     {
       "kind": "link",
       "path": "s/sophie-de-grouchy.md",
       "text": "索菲·德·格鲁希 Sophie de Grouchy (Sandrine Berges)",
       "indent": 0,
-      "order": 350
+      "order": 349
     },
     {
       "kind": "link",
       "path": "r/richard-price.md",
       "text": "理查德·普莱斯 Richard Price (David McNaughton)",
+      "indent": 0,
+      "order": 350
+    },
+    {
+      "kind": "link",
+      "path": "e/edwards.md",
+      "text": "乔纳森·爱德华兹 Jonathan Edwards (William Wainwright)",
       "indent": 0,
       "order": 351
     },
@@ -2524,7 +2524,7 @@
     {
       "kind": "link",
       "path": "i/innateness-history.md",
-      "text": "围绕先天的历史争议 The Historical Controversies Surrounding Innateness (Jerry Samet)",
+      "text": "围绕天赋性的历史争议 The Historical Controversies Surrounding Innateness (Jerry Samet)",
       "indent": 2,
       "order": 360
     },
@@ -3181,15 +3181,15 @@
     },
     {
       "kind": "link",
-      "path": "a/alexander.md",
-      "text": "塞缪尔·亚历山大 Samuel Alexander (Emily A. E. Thomas)",
+      "path": "j/james-ward.md",
+      "text": "詹姆斯·沃德 James Ward (Pierfrancesco Basile)",
       "indent": 0,
       "order": 454
     },
     {
       "kind": "link",
-      "path": "j/james-ward.md",
-      "text": "詹姆斯·沃德 James Ward (Pierfrancesco Basile)",
+      "path": "a/alexander.md",
+      "text": "塞缪尔·亚历山大 Samuel Alexander (Emily A. E. Thomas)",
       "indent": 0,
       "order": 455
     },
@@ -3525,7 +3525,7 @@
     {
       "kind": "link",
       "path": "e/emily-elizabeth-constance-jones.md",
-      "text": "艾米莉·伊丽莎白·康斯坦茨·琼斯 Emily Elizabeth Constance Jones (Gary Ostertag)",
+      "text": "艾米莉·伊丽莎白·康斯坦丝·琼斯 Emily Elizabeth Constance Jones (Gary Ostertag)",
       "indent": 0,
       "order": 503
     },
@@ -3552,36 +3552,36 @@
     },
     {
       "kind": "link",
+      "path": "w/williams-dc.md",
+      "text": "唐纳德·卡里·威廉姆斯 Donald Cary Williams (Keith Campbell、James Franklin、Douglas Ehring)",
+      "indent": 0,
+      "order": 507
+    },
+    {
+      "kind": "link",
       "path": "d/david-lewis.md",
       "text": "大卫·刘易斯 David Lewis (Brian Weatherson)",
       "indent": 0,
-      "order": 507
+      "order": 508
     },
     {
       "kind": "link",
       "path": "l/lewis-metaphysics.md",
       "text": "大卫·刘易斯的形而上学 David Lewis’s Metaphysics (Ned Hall、Brian Rabern、Wolfgang Schwarz)",
       "indent": 2,
-      "order": 508
+      "order": 509
     },
     {
       "kind": "link",
       "path": "b/broad.md",
       "text": "查理·邓巴·布罗德 Charlie Dunbar Broad (Kent Gustavsson)",
       "indent": 0,
-      "order": 509
+      "order": 510
     },
     {
       "kind": "link",
       "path": "p/price.md",
       "text": "亨利·哈伯利·普莱斯 Henry Habberley Price (Arthur Schipper、Paul Snowdon)",
-      "indent": 0,
-      "order": 510
-    },
-    {
-      "kind": "link",
-      "path": "w/williams-dc.md",
-      "text": "唐纳德·卡里·威廉姆斯 Donald Cary Williams (Keith Campbell、James Franklin、Douglas Ehring)",
       "indent": 0,
       "order": 511
     },
@@ -4183,7 +4183,7 @@
     {
       "kind": "link",
       "path": "p/philo.md",
-      "text": "亚历山大里亚的斐洛 Philo of Alexandria (Carlos Lévy)",
+      "text": "亚历山大的斐洛 Philo of Alexandria (Carlos Lévy)",
       "indent": 0,
       "order": 597
     },
@@ -4252,64 +4252,64 @@
     },
     {
       "kind": "link",
-      "path": "f/falaquera.md",
-      "text": "闪-托夫·伊本·法拉奎拉 Shem Tov Ibn Falaquera (Steve Harvey)",
-      "indent": 0,
-      "order": 607
-    },
-    {
-      "kind": "link",
-      "path": "t/tibbon.md",
-      "text": "塞缪尔·伊本·提本 Samuel Ibn Tibbon (James T. Robinson)",
-      "indent": 0,
-      "order": 608
-    },
-    {
-      "kind": "link",
-      "path": "a/albalag.md",
-      "text": "以撒·阿尔巴拉格 Isaac Albalag (Bakinaz Abdalla)",
-      "indent": 0,
-      "order": 609
-    },
-    {
-      "kind": "link",
-      "path": "g/gersonides.md",
-      "text": "格森尼德 Gersonides (Tamar Rudavsky)",
-      "indent": 0,
-      "order": 610
-    },
-    {
-      "kind": "link",
-      "path": "c/crescas.md",
-      "text": "哈斯代·克雷斯卡斯 Hasdai Crescas (Shalom Sadik)",
-      "indent": 0,
-      "order": 611
-    },
-    {
-      "kind": "link",
-      "path": "a/albo-joseph.md",
-      "text": "约瑟夫·阿尔博 Joseph Albo (Dror Ehrlich、Shira Weiss)",
-      "indent": 0,
-      "order": 612
-    },
-    {
-      "kind": "link",
       "path": "k/kaspi-joseph.md",
       "text": "约瑟夫·卡斯皮 Joseph Kaspi (Hannah Kasher、Moshe Kahan)",
       "indent": 0,
-      "order": 613
+      "order": 607
     },
     {
       "kind": "link",
       "path": "p/polqar.md",
       "text": "以撒·波尔卡尔 Isaac Polqar (Racheli Haliva)",
       "indent": 0,
-      "order": 614
+      "order": 608
     },
     {
       "kind": "link",
       "path": "a/abner-burgos.md",
       "text": "布尔戈斯的阿布内尔 Abner of Burgos (Shalom Sadik)",
+      "indent": 0,
+      "order": 609
+    },
+    {
+      "kind": "link",
+      "path": "f/falaquera.md",
+      "text": "闪-托夫·伊本·法拉奎拉 Shem Tov Ibn Falaquera (Steve Harvey)",
+      "indent": 0,
+      "order": 610
+    },
+    {
+      "kind": "link",
+      "path": "t/tibbon.md",
+      "text": "塞缪尔·伊本·提本 Samuel Ibn Tibbon (James T. Robinson)",
+      "indent": 0,
+      "order": 611
+    },
+    {
+      "kind": "link",
+      "path": "a/albalag.md",
+      "text": "以撒·阿尔巴拉格 Isaac Albalag (Bakinaz Abdalla)",
+      "indent": 0,
+      "order": 612
+    },
+    {
+      "kind": "link",
+      "path": "g/gersonides.md",
+      "text": "格森尼德 Gersonides (Tamar Rudavsky)",
+      "indent": 0,
+      "order": 613
+    },
+    {
+      "kind": "link",
+      "path": "c/crescas.md",
+      "text": "哈斯代·克雷斯卡斯 Hasdai Crescas (Shalom Sadik)",
+      "indent": 0,
+      "order": 614
+    },
+    {
+      "kind": "link",
+      "path": "a/albo-joseph.md",
+      "text": "约瑟夫·阿尔博 Joseph Albo (Dror Ehrlich、Shira Weiss)",
       "indent": 0,
       "order": 615
     },
@@ -5281,113 +5281,113 @@
     },
     {
       "kind": "link",
+      "path": "c/cugoano.md",
+      "text": "奥托巴·库加诺 Ottobah Cugoano (Antonia LoLordo)",
+      "indent": 0,
+      "order": 754
+    },
+    {
+      "kind": "link",
       "path": "a/alexander-crummell.md",
       "text": "亚历山大·克鲁梅尔 Alexander Crummell (Stephen Thompson)",
       "indent": 0,
-      "order": 754
+      "order": 755
     },
     {
       "kind": "link",
       "path": "f/frederick-douglass.md",
       "text": "弗雷德里克·道格拉斯 Frederick Douglass (Ronald Sundstrom)",
       "indent": 0,
-      "order": 755
+      "order": 756
     },
     {
       "kind": "link",
       "path": "d/double-consciousness.md",
       "text": "双重意识 Double Consciousness (John P. Pittman)",
       "indent": 2,
-      "order": 756
+      "order": 757
     },
     {
       "kind": "link",
       "path": "a/alain-locke.md",
       "text": "阿兰·勒罗伊·洛克 Alain LeRoy Locke (Jacoby Adeshei Carter、Corey Barnes)",
       "indent": 0,
-      "order": 757
+      "order": 758
     },
     {
       "kind": "link",
       "path": "a/anna-julia-cooper.md",
       "text": "安娜·朱莉娅·库珀 Anna Julia Cooper (Kathryn Sophia Belle)",
       "indent": 0,
-      "order": 758
+      "order": 759
     },
     {
       "kind": "link",
       "path": "d/dubois.md",
       "text": "威廉·爱德华·伯格哈特·杜波依斯 W.E.B. Du Bois (Robert Gooding-Williams)",
       "indent": 0,
-      "order": 759
+      "order": 760
     },
     {
       "kind": "link",
       "path": "n/negritude.md",
       "text": "黑人性 Négritude (Souleymane Bachir Diagne)",
       "indent": 0,
-      "order": 760
+      "order": 761
     },
     {
       "kind": "link",
       "path": "f/frantz-fanon.md",
       "text": "弗朗茨·法农 Frantz Fanon (John Drabinski)",
       "indent": 0,
-      "order": 761
+      "order": 762
     },
     {
       "kind": "link",
       "path": "a/africana-contemporary.md",
       "text": "当代非裔哲学 Contemporary Africana Philosophy (Paul C. Taylor)",
       "indent": 0,
-      "order": 762
+      "order": 763
     },
     {
       "kind": "link",
       "path": "l/latin-american-philosophy.md",
       "text": "拉丁美洲哲学 Latin American Philosophy (Jorge Gracia、Manuel Vargas)",
       "indent": 0,
-      "order": 763
+      "order": 764
     },
     {
       "kind": "link",
       "path": "l/latin-american-metaphilosophy.md",
       "text": "拉丁美洲哲学：元哲学基础 Latin American Philosophy: Metaphilosophical Foundations (Susana Nuccetelli)",
       "indent": 0,
-      "order": 764
+      "order": 765
     },
     {
       "kind": "link",
       "path": "l/latin-american-analytic.md",
       "text": "拉丁美洲的分析哲学 Analytic Philosophy in Latin America (Diana Ines Perez、Santiago Echeverri)",
       "indent": 0,
-      "order": 765
+      "order": 766
     },
     {
       "kind": "link",
       "path": "e/epistemology-latin-america.md",
       "text": "拉丁美洲的认识论 Epistemology in Latin America (Diego Machuca)",
       "indent": 0,
-      "order": 766
+      "order": 767
     },
     {
       "kind": "link",
       "path": "p/philosophy-mexico.md",
       "text": "墨西哥哲学 Philosophy in Mexico (Guillermo Hurtado、Robert Eli Sanchez Jr.)",
       "indent": 0,
-      "order": 767
+      "order": 768
     },
     {
       "kind": "link",
       "path": "p/philosophy-chile.md",
       "text": "19 和 20 世纪智利哲学 19th and 20th Century Chilean Philosophy (Ivan Jaksic)",
-      "indent": 0,
-      "order": 768
-    },
-    {
-      "kind": "link",
-      "path": "l/latinx.md",
-      "text": "拉丁裔哲学 Latinx Philosophy (Manuel Vargas)",
       "indent": 0,
       "order": 769
     },
@@ -5449,729 +5449,729 @@
     },
     {
       "kind": "link",
+      "path": "l/latinx.md",
+      "text": "拉丁裔哲学 Latinx Philosophy (Manuel Vargas)",
+      "indent": 0,
+      "order": 778
+    },
+    {
+      "kind": "link",
       "path": "m/metaphysics.md",
       "text": "形而上学 Metaphysics (Peter van Inwagen、Meghan Sullivan、Sara Bernstein)",
       "indent": 0,
-      "order": 778
+      "order": 779
     },
     {
       "kind": "link",
       "path": "m/metaphysical-explanation.md",
       "text": "形而上学说明 Metaphysical Explanation (Andrew Brenner、Anna-Sofia Maurin、Alexander Skiles、Robin Stenwall、Naomi Thompson)",
       "indent": 0,
-      "order": 779
+      "order": 780
     },
     {
       "kind": "link",
       "path": "n/naturalism.md",
       "text": "自然主义 Naturalism (David Papineau)",
       "indent": 0,
-      "order": 780
+      "order": 781
     },
     {
       "kind": "link",
       "path": "i/idealism.md",
       "text": "唯心论 Idealism (Paul Guyer、Rolf-Peter Horstmann)",
       "indent": 0,
-      "order": 781
+      "order": 782
     },
     {
       "kind": "link",
       "path": "r/relativism.md",
       "text": "相对主义 Relativism (Maria Baghramian、J. Adam Carter)",
       "indent": 0,
-      "order": 782
+      "order": 783
     },
     {
       "kind": "link",
       "path": "d/dispositions.md",
       "text": "倾向 Dispositions (Sungho Choi、Michael Fara)",
       "indent": 0,
-      "order": 783
+      "order": 784
     },
     {
       "kind": "link",
       "path": "p/properties-emergent.md",
       "text": "涌现属性 Emergent Properties (Timothy O’Connor)",
       "indent": 0,
-      "order": 784
+      "order": 785
     },
     {
       "kind": "link",
       "path": "e/essential-accidental.md",
       "text": "本质属性与偶然属性 Essential vs. Accidental Properties (Philip Atkins、Fabrice Correia、Teresa Robertson Ishii)",
       "indent": 0,
-      "order": 785
+      "order": 786
     },
     {
       "kind": "link",
       "path": "n/nominalism-metaphysics.md",
       "text": "形而上学中的唯名论 Nominalism in Metaphysics (Sam Cowling、Daniel Giberman)",
       "indent": 0,
-      "order": 786
+      "order": 787
     },
     {
       "kind": "link",
       "path": "p/platonism.md",
       "text": "形而上学中的柏拉图主义 Platonism in Metaphysics (Mark Balaguer)",
       "indent": 0,
-      "order": 787
+      "order": 788
     },
     {
       "kind": "link",
       "path": "e/existence.md",
       "text": "存在 Existence (Michael Nelson)",
       "indent": 0,
-      "order": 788
+      "order": 789
     },
     {
       "kind": "link",
       "path": "c/categories.md",
       "text": "范畴 Categories (Amie Thomasson)",
       "indent": 0,
-      "order": 789
+      "order": 790
     },
     {
       "kind": "link",
       "path": "s/sortals.md",
       "text": "种类词 Sortals (Max A. Freund、Richard E. Grandy)",
       "indent": 0,
-      "order": 790
+      "order": 791
     },
     {
       "kind": "link",
       "path": "o/ontological-commitment.md",
       "text": "本体论承诺 Ontological Commitment (Phillip Bricker)",
       "indent": 0,
-      "order": 791
+      "order": 792
     },
     {
       "kind": "link",
       "path": "o/object.md",
       "text": "对象 Object (Bradley Rettler、Andrew M. Bailey)",
       "indent": 0,
-      "order": 792
+      "order": 793
     },
     {
       "kind": "link",
       "path": "s/substance.md",
       "text": "实体 Substance (Howard Robinson、Ralph Weir)",
       "indent": 0,
-      "order": 793
+      "order": 794
     },
     {
       "kind": "link",
       "path": "m/monism.md",
       "text": "一元论 Monism (Jonathan Schaffer)",
       "indent": 0,
-      "order": 794
+      "order": 795
     },
     {
       "kind": "link",
       "path": "n/nothingness.md",
       "text": "虚无 Nothingness (Roy Sorensen)",
       "indent": 0,
-      "order": 795
+      "order": 796
     },
     {
       "kind": "link",
       "path": "n/nonexistent-objects.md",
       "text": "不存在对象 Nonexistent Objects (Maria Reicher)",
       "indent": 0,
-      "order": 796
+      "order": 797
     },
     {
       "kind": "link",
       "path": "f/fictional-entities.md",
       "text": "虚构实体 Fictional Entities (Fred Kroon、Alberto Voltolini)",
       "indent": 0,
-      "order": 797
+      "order": 798
     },
     {
       "kind": "link",
       "path": "f/fictionalism.md",
       "text": "虚构主义 Fictionalism (Matti Eklund)",
       "indent": 0,
-      "order": 798
+      "order": 799
     },
     {
       "kind": "link",
       "path": "f/fictionalism-modal.md",
       "text": "模态虚构主义 Modal Fictionalism (Daniel Nolan)",
       "indent": 0,
-      "order": 799
+      "order": 800
     },
     {
       "kind": "link",
       "path": "o/ordinary-objects.md",
       "text": "日常对象 Ordinary Objects (Daniel Z. Korman、Jonathan Barker)",
       "indent": 0,
-      "order": 800
+      "order": 801
     },
     {
       "kind": "link",
       "path": "a/abstract-objects.md",
       "text": "抽象对象 Abstract Objects (José L. Falguera、Concha Martínez-Vidal、Gideon Rosen)",
       "indent": 0,
-      "order": 801
+      "order": 802
     },
     {
       "kind": "link",
       "path": "n/natural-kinds.md",
       "text": "自然类 Natural Kinds (Alexander Bird、Emma Tobin)",
       "indent": 0,
-      "order": 802
+      "order": 803
     },
     {
       "kind": "link",
       "path": "m/mereology.md",
       "text": "分体论 Mereology (Achille Varzi)",
       "indent": 0,
-      "order": 803
+      "order": 804
     },
     {
       "kind": "link",
       "path": "m/mereology-medieval.md",
       "text": "中世纪分体论 Medieval Mereology (Andrew Arlig)",
       "indent": 0,
-      "order": 804
+      "order": 805
     },
     {
       "kind": "link",
       "path": "m/material-constitution.md",
       "text": "物质构成 Material Constitution (Ryan Wasserman)",
       "indent": 0,
-      "order": 805
+      "order": 806
     },
     {
       "kind": "link",
       "path": "f/form-matter.md",
       "text": "形式与质料 Form vs. Matter (Thomas Ainsworth)",
       "indent": 0,
-      "order": 806
+      "order": 807
     },
     {
       "kind": "link",
       "path": "b/boundary.md",
       "text": "边界 Boundary (Achille Varzi)",
       "indent": 0,
-      "order": 807
+      "order": 808
     },
     {
       "kind": "link",
       "path": "h/holes.md",
       "text": "洞 Holes (Roberto Casati、Achille Varzi)",
       "indent": 0,
-      "order": 808
+      "order": 809
     },
     {
       "kind": "link",
       "path": "s/sorites-paradox.md",
       "text": "堆垛悖论 Sorites Paradox (Diana Raffman、Dominic Hyde)",
       "indent": 0,
-      "order": 809
+      "order": 810
     },
     {
       "kind": "link",
       "path": "p/problem-of-many.md",
       "text": "多一问题 The Problem of the Many (Brian Weatherson)",
       "indent": 0,
-      "order": 810
+      "order": 811
     },
     {
       "kind": "link",
       "path": "m/metaphysics-massexpress.md",
       "text": "物质名词表达的形而上学 The Metaphysics of Mass Expressions (Mark Steen)",
       "indent": 0,
-      "order": 811
+      "order": 812
     },
     {
       "kind": "link",
       "path": "n/natural-language-ontology.md",
       "text": "自然语言本体论 Natural Language Ontology (Friederike Moltmann)",
       "indent": 0,
-      "order": 812
+      "order": 813
     },
     {
       "kind": "link",
       "path": "a/artifact.md",
       "text": "人造物 Artifact (Beth Preston)",
       "indent": 0,
-      "order": 813
+      "order": 814
     },
     {
       "kind": "link",
       "path": "p/properties.md",
       "text": "属性 Properties (Francesco Orilia、Michele Paolini Paoletti)",
       "indent": 0,
-      "order": 814
+      "order": 815
     },
     {
       "kind": "link",
       "path": "n/natural-properties.md",
       "text": "自然属性 Natural Properties (Cian Dorr)",
       "indent": 0,
-      "order": 815
+      "order": 816
     },
     {
       "kind": "link",
       "path": "d/determinate-determinables.md",
       "text": "可确定物与确定物 Determinables and Determinates (Jessica Wilson)",
       "indent": 0,
-      "order": 816
+      "order": 817
     },
     {
       "kind": "link",
       "path": "t/tropes.md",
       "text": "特普 Tropes (Anna-Sofia Maurin)",
       "indent": 0,
-      "order": 817
+      "order": 818
     },
     {
       "kind": "link",
       "path": "s/states-of-affairs.md",
       "text": "事态 States of Affairs (Mark Textor)",
       "indent": 0,
-      "order": 818
+      "order": 819
     },
     {
       "kind": "link",
       "path": "f/facts.md",
       "text": "事实 Facts (Kevin Mulligan、Fabrice Correia)",
       "indent": 0,
-      "order": 819
+      "order": 820
     },
     {
       "kind": "link",
       "path": "e/events.md",
       "text": "事件 Events (Roberto Casati、Achille Varzi)",
       "indent": 0,
-      "order": 820
+      "order": 821
     },
     {
       "kind": "link",
       "path": "t/truthmakers.md",
       "text": "使真者 Truthmakers (Fraser MacBride、Christopher Daly)",
       "indent": 0,
-      "order": 821
+      "order": 822
     },
     {
       "kind": "link",
       "path": "l/logic-ontology.md",
       "text": "逻辑与本体论 Logic and Ontology (Thomas Hofweber)",
       "indent": 0,
-      "order": 822
+      "order": 823
     },
     {
       "kind": "link",
       "path": "s/supervenience.md",
       "text": "随附性 Supervenience (Brian McLaughlin、Karen Bennett)",
       "indent": 0,
-      "order": 823
+      "order": 824
     },
     {
       "kind": "link",
       "path": "d/dependence-ontological.md",
       "text": "本体论依赖 Ontological Dependence (Tuomas E. Tahko、E. Jonathan Lowe)",
       "indent": 0,
-      "order": 824
+      "order": 825
     },
     {
       "kind": "link",
       "path": "f/fundamentality.md",
       "text": "基础性 Fundamentality (Tuomas E. Tahko)",
       "indent": 0,
-      "order": 825
+      "order": 826
     },
     {
       "kind": "link",
       "path": "g/grounding.md",
       "text": "形而上学奠基 Metaphysical Grounding (Ricki Bliss、Kelly Trogdon)",
       "indent": 0,
-      "order": 826
+      "order": 827
     },
     {
       "kind": "link",
       "path": "h/haecceitism.md",
       "text": "此性论 Haecceitism (Sam Cowling)",
       "indent": 0,
-      "order": 827
+      "order": 828
     },
     {
       "kind": "link",
       "path": "r/realism.md",
       "text": "实在论 Realism (Alexander Miller)",
       "indent": 0,
-      "order": 828
+      "order": 829
     },
     {
       "kind": "link",
       "path": "r/realism-about-metaphysics.md",
       "text": "形而上学的实在论与反实在论 Realism and Anti-Realism about Metaphysics (Mark Balaguer)",
       "indent": 0,
-      "order": 829
+      "order": 830
     },
     {
       "kind": "link",
       "path": "r/realism-sem-challenge.md",
       "text": "对形而上学实在论的挑战 Challenges to Metaphysical Realism (Drew Khlentzos)",
       "indent": 0,
-      "order": 830
+      "order": 831
     },
     {
       "kind": "link",
       "path": "n/nicolai-hartmann.md",
       "text": "尼古拉·哈特曼 Nicolai Hartmann (Keith Peterson、Roberto Poli)",
       "indent": 0,
-      "order": 831
+      "order": 832
     },
     {
       "kind": "link",
       "path": "c/causation-counterfactual.md",
       "text": "因果反事实理论 Counterfactual Theories of Causation (Peter Menzies、Helen Beebee)",
       "indent": 0,
-      "order": 832
+      "order": 833
     },
     {
       "kind": "link",
       "path": "c/causation-regularity.md",
       "text": "因果的规律性和推理理论 Regularity and Inferential Theories of Causation (Holger Andreas、Mario Guenther)",
       "indent": 0,
-      "order": 833
+      "order": 834
     },
     {
       "kind": "link",
       "path": "c/causation-probabilistic.md",
       "text": "概率因果关系 Probabilistic Causation (Christopher Hitchcock)",
       "indent": 0,
-      "order": 834
+      "order": 835
     },
     {
       "kind": "link",
       "path": "c/causation-mani.md",
       "text": "因果关系与可操纵性 Causation and Manipulability (James Woodward)",
       "indent": 0,
-      "order": 835
+      "order": 836
     },
     {
       "kind": "link",
       "path": "c/causation-metaphysics.md",
       "text": "因果的形而上学 The Metaphysics of Causation (J. Dmitri Gallow)",
       "indent": 0,
-      "order": 836
+      "order": 837
     },
     {
       "kind": "link",
       "path": "c/causal-models.md",
       "text": "因果模型 Causal Models (Christopher Hitchcock)",
       "indent": 0,
-      "order": 837
+      "order": 838
     },
     {
       "kind": "link",
       "path": "d/determinism-causal.md",
       "text": "因果决定论 Causal Determinism (Carl Hoefer)",
       "indent": 0,
-      "order": 838
+      "order": 839
     },
     {
       "kind": "link",
       "path": "c/causation-backwards.md",
       "text": "逆向因果关系 Backward Causation (Jan Faye)",
       "indent": 0,
-      "order": 839
+      "order": 840
     },
     {
       "kind": "link",
       "path": "i/identity.md",
       "text": "同一性 Identity (Harold Noonan、Ben Curtis)",
       "indent": 0,
-      "order": 840
+      "order": 841
     },
     {
       "kind": "link",
       "path": "i/identity-relative.md",
       "text": "相对同一性 Relative Identity (Harry Deutsch、Pawel Garbacz)",
       "indent": 0,
-      "order": 841
+      "order": 842
     },
     {
       "kind": "link",
       "path": "i/identity-indiscernible.md",
       "text": "不可分辨者的同一性 The Identity of Indiscernibles (Gonzalo Rodriguez-Pereyra)",
       "indent": 0,
-      "order": 842
+      "order": 843
     },
     {
       "kind": "link",
       "path": "i/identity-transworld.md",
       "text": "跨界同一性 Transworld Identity (Penelope Mackie、Mark Jago)",
       "indent": 0,
-      "order": 843
+      "order": 844
     },
     {
       "kind": "link",
       "path": "t/types-tokens.md",
       "text": "类型与个例 Types and Tokens (David Liebesman)",
       "indent": 0,
-      "order": 844
+      "order": 845
     },
     {
       "kind": "link",
       "path": "r/relations.md",
       "text": "关系 Relations (Fraser MacBride)",
       "indent": 0,
-      "order": 845
+      "order": 846
     },
     {
       "kind": "link",
       "path": "i/intrinsic-extrinsic.md",
       "text": "内在属性与外在属性 Intrinsic vs. Extrinsic Properties (Dan Marshall、Brian Weatherson)",
       "indent": 0,
-      "order": 846
+      "order": 847
     },
     {
       "kind": "link",
       "path": "c/change.md",
       "text": "变化与不一致 Change and Inconsistency (Chris Mortensen)",
       "indent": 0,
-      "order": 847
+      "order": 848
     },
     {
       "kind": "link",
       "path": "i/identity-personal.md",
       "text": "人格同一性 Personal Identity (Eric T. Olson)",
       "indent": 0,
-      "order": 848
+      "order": 849
     },
     {
       "kind": "link",
       "path": "a/animalism.md",
       "text": "动物主义 Animalism (Stephan Blatti)",
       "indent": 0,
-      "order": 849
+      "order": 850
     },
     {
       "kind": "link",
       "path": "i/identity-time.md",
       "text": "历时同一性 Identity Over Time (Andre Gallois、Irem Kurtsal)",
       "indent": 0,
-      "order": 850
+      "order": 851
     },
     {
       "kind": "link",
       "path": "i/identity-ethics.md",
       "text": "人格同一性与伦理学 Personal Identity and Ethics (Annette Dufner)",
       "indent": 0,
-      "order": 851
+      "order": 852
     },
     {
       "kind": "link",
       "path": "t/transformative-experience.md",
       "text": "变革性体验 Transformative Experience (Rebecca Chan)",
       "indent": 0,
-      "order": 852
+      "order": 853
     },
     {
       "kind": "link",
       "path": "t/time.md",
       "text": "时间 Time (Nina Emery、Ned Markosian、Meghan Sullivan)",
       "indent": 0,
-      "order": 853
+      "order": 854
     },
     {
       "kind": "link",
       "path": "t/temporal-parts.md",
       "text": "时间部分 Temporal Parts (Katherine Hawley)",
       "indent": 0,
-      "order": 854
+      "order": 855
     },
     {
       "kind": "link",
       "path": "p/presentism.md",
       "text": "现在主义 Presentism (David Ingram、Jonathan Tallant)",
       "indent": 0,
-      "order": 855
+      "order": 856
     },
     {
       "kind": "link",
       "path": "t/time-machine.md",
       "text": "时间机器 Time Machines (John Earman、Christian Wüthrich、JB Manchak)",
       "indent": 0,
-      "order": 856
+      "order": 857
     },
     {
       "kind": "link",
       "path": "t/time-travel.md",
       "text": "时间旅行 Time Travel (Nicholas J.J. Smith)",
       "indent": 0,
-      "order": 857
+      "order": 858
     },
     {
       "kind": "link",
       "path": "t/time-travel-phys.md",
       "text": "时间旅行与现代物理学 Time Travel and Modern Physics (Christopher Smeenk、Frank Arntzenius、Tim Maudlin)",
       "indent": 0,
-      "order": 858
+      "order": 859
     },
     {
       "kind": "link",
       "path": "t/time-thermo.md",
       "text": "热力学时间非对称性 Thermodynamic Asymmetry in Time (Craig Callender)",
       "indent": 0,
-      "order": 859
+      "order": 860
     },
     {
       "kind": "link",
       "path": "s/spacetime-bebecome.md",
       "text": "现代物理学中的存在与生成 Being and Becoming in Modern Physics (Steven Savitt)",
       "indent": 0,
-      "order": 860
+      "order": 861
     },
     {
       "kind": "link",
       "path": "s/spacetime-supertasks.md",
       "text": "超级任务 Supertasks (JB Manchak、Bryan W. Roberts)",
       "indent": 0,
-      "order": 861
+      "order": 862
     },
     {
       "kind": "link",
       "path": "s/spacetime-theories-classical.md",
       "text": "空间与运动的绝对论与关系论：经典理论 Absolute and Relational Space and Motion: Classical Theories (Carl Hoefer、Nick Huggett、James Read)",
       "indent": 0,
-      "order": 862
+      "order": 863
     },
     {
       "kind": "link",
       "path": "s/spacetime-theories.md",
       "text": "空间与运动的绝对论与关系论：后牛顿理论 Absolute and Relational Space and Motion: Post-Newtonian Theories (Nick Huggett、Carl Hoefer、James Read)",
       "indent": 0,
-      "order": 863
+      "order": 864
     },
     {
       "kind": "link",
       "path": "s/spacetime-iframes.md",
       "text": "空间与时间：惯性系 Space and Time: Inertial Frames (Robert DiSalle)",
       "indent": 0,
-      "order": 864
+      "order": 865
     },
     {
       "kind": "link",
       "path": "l/location-mereology.md",
       "text": "位置与分体论 Location and Mereology (Cody Gilmore、Claudio Calosi、Damiano Costa)",
       "indent": 0,
-      "order": 865
+      "order": 866
     },
     {
       "kind": "link",
       "path": "s/spacetime-singularities.md",
       "text": "奇点与黑洞 Singularities and Black Holes (Erik Curiel、Manus Visser、Juliusz Doboszewski)",
       "indent": 0,
-      "order": 866
+      "order": 867
     },
     {
       "kind": "link",
       "path": "p/possible-worlds.md",
       "text": "可能世界 Possible Worlds (Christopher Menzel)",
       "indent": 0,
-      "order": 867
+      "order": 868
     },
     {
       "kind": "link",
       "path": "m/modality-varieties.md",
       "text": "模态的多样性 Varieties of Modality (Boris Kment)",
       "indent": 0,
-      "order": 868
+      "order": 869
     },
     {
       "kind": "link",
       "path": "i/impossible-worlds.md",
       "text": "不可能世界 Impossible Worlds (Francesco Berto、Mark Jago)",
       "indent": 0,
-      "order": 869
+      "order": 870
     },
     {
       "kind": "link",
       "path": "p/possible-objects.md",
       "text": "可能对象 Possible Objects (Takashi Yagisawa)",
       "indent": 0,
-      "order": 870
+      "order": 871
     },
     {
       "kind": "link",
       "path": "p/possibilism-actualism.md",
       "text": "可能论与现实主义辩论 The Possibilism-Actualism Debate (Christopher Menzel)",
       "indent": 0,
-      "order": 871
+      "order": 872
     },
     {
       "kind": "link",
       "path": "m/mysticism.md",
       "text": "神秘主义 Mysticism (Richard Jones、Jerome Gellman)",
       "indent": 0,
-      "order": 872
+      "order": 873
     },
     {
       "kind": "link",
       "path": "m/metaepistemology.md",
       "text": "元认识论 Metaepistemology (J. Adam Carter、Ernest Sosa)",
       "indent": 0,
-      "order": 873
+      "order": 874
     },
     {
       "kind": "link",
       "path": "r/rationality-structural.md",
       "text": "结构理性 Structural Rationality (Benjamin Kiesewetter、Alex Worsnip)",
       "indent": 0,
-      "order": 874
+      "order": 875
     },
     {
       "kind": "link",
       "path": "m/modality-epistemology.md",
       "text": "模态认识论 The Epistemology of Modality (Antonella Mallozzi、Anand Vaidya、Michael Wallner)",
       "indent": 0,
-      "order": 875
+      "order": 876
     },
     {
       "kind": "link",
       "path": "j/justep-coherence.md",
       "text": "认知证成的融贯论 Coherentist Theories of Epistemic Justification (Erik Olsson)",
       "indent": 0,
-      "order": 876
+      "order": 877
     },
     {
       "kind": "link",
       "path": "j/justep-foundational.md",
       "text": "认知证成的基础主义理论 Foundationalist Theories of Epistemic Justification (Ali Hasan、Richard Fumerton)",
       "indent": 0,
-      "order": 877
+      "order": 878
     },
     {
       "kind": "link",
       "path": "j/justep-intext.md",
       "text": "认知证成的内在主义与外在主义观念 Internalist vs. Externalist Conceptions of Epistemic Justification (Clayton Littlejohn)",
       "indent": 0,
-      "order": 878
+      "order": 879
     },
     {
       "kind": "link",
       "path": "e/epistemology-social.md",
       "text": "社会认识论 Social Epistemology (Cailin O’Connor、Sanford Goldberg、Alvin Goldman)",
       "indent": 0,
-      "order": 879
+      "order": 880
     },
     {
       "kind": "link",
       "path": "d/disagreement.md",
       "text": "分歧 Disagreement (Bryan Frances、Jonathan Matheson)",
-      "indent": 0,
-      "order": 880
-    },
-    {
-      "kind": "link",
-      "path": "e/epistemic-self-doubt.md",
-      "text": "认知上的自我怀疑 Epistemic Self-Doubt (Sherrilyn Roush)",
       "indent": 0,
       "order": 881
     },
@@ -6408,92 +6408,92 @@
     },
     {
       "kind": "link",
+      "path": "e/epistemic-self-doubt.md",
+      "text": "认知上的自我怀疑 Epistemic Self-Doubt (Sherrilyn Roush)",
+      "indent": 0,
+      "order": 915
+    },
+    {
+      "kind": "link",
       "path": "i/intuition.md",
       "text": "直觉 Intuition (Joel Pust)",
       "indent": 0,
-      "order": 915
+      "order": 916
     },
     {
       "kind": "link",
       "path": "s/self-locating-beliefs.md",
       "text": "自我定位信念 Self-Locating Beliefs (Andy Egan、Michael G. Titelbaum)",
       "indent": 0,
-      "order": 916
+      "order": 917
     },
     {
       "kind": "link",
       "path": "t/truth.md",
       "text": "真理 Truth (Michael Glanzberg)",
       "indent": 0,
-      "order": 917
+      "order": 918
     },
     {
       "kind": "link",
       "path": "t/truth-correspondence.md",
       "text": "真理符合论 The Correspondence Theory of Truth (Marian David)",
       "indent": 0,
-      "order": 918
+      "order": 919
     },
     {
       "kind": "link",
       "path": "t/truth-coherence.md",
       "text": "真理融贯论 The Coherence Theory of Truth (James O. Young)",
       "indent": 0,
-      "order": 919
+      "order": 920
     },
     {
       "kind": "link",
       "path": "t/truth-identity.md",
       "text": "真理同一论 The Identity Theory of Truth (Richard Gaskin)",
       "indent": 0,
-      "order": 920
+      "order": 921
     },
     {
       "kind": "link",
       "path": "t/truth-pragmatic.md",
       "text": "实用主义真理观 The Pragmatic Theory of Truth (John Capps)",
       "indent": 0,
-      "order": 921
+      "order": 922
     },
     {
       "kind": "link",
       "path": "t/truth-primitivist.md",
       "text": "真理的原始主义理论 Primitivist Theories of Truth (Jeremy Wyatt)",
       "indent": 0,
-      "order": 922
+      "order": 923
     },
     {
       "kind": "link",
       "path": "t/truth-deflationary.md",
       "text": "真理紧缩论 Deflationism About Truth (Bradley Armour-Garb、Daniel Stoljar、James Woodbridge)",
       "indent": 0,
-      "order": 923
+      "order": 924
     },
     {
       "kind": "link",
       "path": "t/truth-pluralist.md",
       "text": "多元真理论 Pluralist Theories of Truth (Nikolaj Jang Lee Linding Pedersen、Cory Wright)",
       "indent": 0,
-      "order": 924
+      "order": 925
     },
     {
       "kind": "link",
       "path": "t/truth-axiomatic.md",
       "text": "公理化真理论 Axiomatic Theories of Truth (Volker Halbach、Graham E. Leigh、Mateusz Łełyk)",
       "indent": 0,
-      "order": 925
+      "order": 926
     },
     {
       "kind": "link",
       "path": "t/truth-revision.md",
       "text": "修正真理论 The Revision Theory of Truth (Philip Kremer、Edoardo Rivello)",
-      "indent": 0,
-      "order": 926
-    },
-    {
-      "kind": "link",
-      "path": "t/truthlikeness.md",
-      "text": "似真性 Truthlikeness (Graham Oddie、Gustavo Cevolani)",
       "indent": 0,
       "order": 927
     },
@@ -7214,14 +7214,14 @@
     {
       "kind": "link",
       "path": "i/innateness-cognition.md",
-      "text": "先天性与当代认知理论 Innateness and Contemporary Theories of Cognition (Mark Cain)",
+      "text": "天赋性与当代认知理论 Innateness and Contemporary Theories of Cognition (Mark Cain)",
       "indent": 0,
       "order": 1030
     },
     {
       "kind": "link",
       "path": "i/innateness-language.md",
-      "text": "先天与语言 Innateness and Language (Gabe Dupre)",
+      "text": "天赋性与语言 Innateness and Language (Gabe Dupre)",
       "indent": 0,
       "order": 1031
     },
@@ -8103,7 +8103,7 @@
     {
       "kind": "link",
       "path": "p/process-theism.md",
-      "text": "过程神学 Process Theism (Donald Viney)",
+      "text": "过程有神论 Process Theism (Donald Viney)",
       "indent": 0,
       "order": 1157
     },
@@ -9537,1996 +9537,1996 @@
     },
     {
       "kind": "link",
-      "path": "c/cugoano.md",
-      "text": "奥托巴·库加诺 Ottobah Cugoano (Antonia LoLordo)",
-      "indent": 0,
-      "order": 1362
-    },
-    {
-      "kind": "link",
       "path": "p/public-reason.md",
       "text": "公共理性 Public Reason (Jonathan Quong)",
       "indent": 0,
-      "order": 1363
+      "order": 1362
     },
     {
       "kind": "link",
       "path": "c/common-good.md",
       "text": "共同善 The Common Good (Waheed Hussain、Margaret Kohn)",
       "indent": 0,
-      "order": 1364
+      "order": 1363
     },
     {
       "kind": "link",
       "path": "p/public-goods.md",
       "text": "公共物品 Public Goods (Julian Reiss)",
       "indent": 0,
-      "order": 1365
+      "order": 1364
     },
     {
       "kind": "link",
       "path": "p/publicity.md",
       "text": "公开性 Publicity (Axel Gosseries、Tom Parr)",
       "indent": 0,
-      "order": 1366
+      "order": 1365
     },
     {
       "kind": "link",
       "path": "w/work-labor.md",
       "text": "工作和劳动的哲学方法 Philosophical Approaches to Work and Labor (Michael Cholbi)",
       "indent": 0,
-      "order": 1367
+      "order": 1366
     },
     {
       "kind": "link",
       "path": "a/academic-freedom.md",
       "text": "学术自由 Academic Freedom (Jacob T. Levy)",
       "indent": 0,
-      "order": 1368
+      "order": 1367
     },
     {
       "kind": "link",
       "path": "s/solidarity.md",
       "text": "社会与政治哲学中的团结 Solidarity in Social and Political Philosophy (Andrea Sangiovanni、Juri Viehoff)",
       "indent": 0,
-      "order": 1369
+      "order": 1368
     },
     {
       "kind": "link",
       "path": "e/economics.md",
       "text": "经济学哲学 Philosophy of Economics (Daniel M. Hausman)",
       "indent": 0,
-      "order": 1370
+      "order": 1369
     },
     {
       "kind": "link",
       "path": "b/bounded-rationality.md",
       "text": "有限理性 Bounded Rationality (Gregory Wheeler)",
       "indent": 0,
-      "order": 1371
+      "order": 1370
     },
     {
       "kind": "link",
       "path": "e/economics-early-modern.md",
       "text": "早期现代哲学中的经济学 Economics in Early Modern Philosophy (Margaret Schabas)",
       "indent": 0,
-      "order": 1372
+      "order": 1371
     },
     {
       "kind": "link",
       "path": "m/markets.md",
       "text": "市场 Markets (Lisa Herzog)",
       "indent": 0,
-      "order": 1373
+      "order": 1372
     },
     {
       "kind": "link",
       "path": "m/money-finance.md",
       "text": "货币与金融哲学 Philosophy of Money and Finance (Boudewijn de Bruin、Lisa Herzog、Martin O’Neill、Joakim Sandberg)",
       "indent": 0,
-      "order": 1374
+      "order": 1373
     },
     {
       "kind": "link",
       "path": "e/economic-justice.md",
       "text": "规范经济学与经济正义 Normative Economics and Economic Justice (Marc Fleurbaey)",
       "indent": 0,
-      "order": 1375
+      "order": 1374
     },
     {
       "kind": "link",
       "path": "c/culture.md",
       "text": "文化 Culture (Patti Tamara Lenard)",
       "indent": 0,
-      "order": 1376
+      "order": 1375
     },
     {
       "kind": "link",
       "path": "m/multiculturalism.md",
       "text": "多元文化主义 Multiculturalism (Sarah Song)",
       "indent": 0,
-      "order": 1377
+      "order": 1376
     },
     {
       "kind": "link",
       "path": "s/sport.md",
       "text": "体育哲学 Philosophy of Sport (John William Devine、Francisco Javier Lopez Frias)",
       "indent": 0,
-      "order": 1378
+      "order": 1377
     },
     {
       "kind": "link",
       "path": "l/legal-positivism.md",
       "text": "法律实证主义 Legal Positivism (Leslie Green、Thomas Adams)",
       "indent": 0,
-      "order": 1379
+      "order": 1378
     },
     {
       "kind": "link",
       "path": "n/natural-law-theories.md",
       "text": "自然法理论 Natural Law Theories (John Finnis)",
       "indent": 0,
-      "order": 1380
+      "order": 1379
     },
     {
       "kind": "link",
       "path": "a/austin-john.md",
       "text": "约翰·奥斯丁 John Austin (Brian Bix)",
       "indent": 0,
-      "order": 1381
+      "order": 1380
     },
     {
       "kind": "link",
       "path": "l/lawphil-theory.md",
       "text": "纯粹法理论 The Pure Theory of Law (Andrei Marmor)",
       "indent": 0,
-      "order": 1382
+      "order": 1381
     },
     {
       "kind": "link",
       "path": "l/lawphil-nature.md",
       "text": "法律的本质 The Nature of Law (Emad Atiq、Andrei Marmor、Alexander Sarch)",
       "indent": 0,
-      "order": 1383
+      "order": 1382
     },
     {
       "kind": "link",
       "path": "l/law-interpretivist.md",
       "text": "法律解释主义 Legal Interpretivism (Nicos Stavropoulos)",
       "indent": 0,
-      "order": 1384
+      "order": 1383
     },
     {
       "kind": "link",
       "path": "l/lawphil-naturalism.md",
       "text": "法哲学中的自然主义 Naturalism in Legal Philosophy (Brian Leiter、Matthew X. Etchemendy)",
       "indent": 0,
-      "order": 1385
+      "order": 1384
     },
     {
       "kind": "link",
       "path": "l/legal-rights.md",
       "text": "法定权利 Legal Rights (Ori Herstein)",
       "indent": 0,
-      "order": 1386
+      "order": 1385
     },
     {
       "kind": "link",
       "path": "l/legal-obligation.md",
       "text": "法律义务和法律权威 Legal Obligation and Authority (Massimo Renzo、Leslie Green)",
       "indent": 0,
-      "order": 1387
+      "order": 1386
     },
     {
       "kind": "link",
       "path": "r/rule-of-law.md",
       "text": "法治 The Rule of Law (Kristen Rundle、Jeremy Waldron)",
       "indent": 0,
-      "order": 1388
+      "order": 1387
     },
     {
       "kind": "link",
       "path": "l/law-limits.md",
       "text": "法律的界限 The Limits of Law (John Stanton-Ife)",
       "indent": 0,
-      "order": 1389
+      "order": 1388
     },
     {
       "kind": "link",
       "path": "l/legal-interpretation.md",
       "text": "法律解释 Legal Interpretation (Mark Greenberg)",
       "indent": 0,
-      "order": 1390
+      "order": 1389
     },
     {
       "kind": "link",
       "path": "l/legal-reas-interpret.md",
       "text": "法律推理中的解释与连贯 Interpretation and Coherence in Legal Reasoning (Julie Dickson)",
       "indent": 0,
-      "order": 1391
+      "order": 1390
     },
     {
       "kind": "link",
       "path": "l/legal-reas-prec.md",
       "text": "法律推理中的先例与类推 Precedent and Analogy in Legal Reasoning (Grant Lamond)",
       "indent": 0,
-      "order": 1392
+      "order": 1391
     },
     {
       "kind": "link",
       "path": "l/legal-probabilism.md",
       "text": "法律概率主义 Legal Probabilism (Rafal Urbaniak、Marcello Di Bello)",
       "indent": 0,
-      "order": 1393
+      "order": 1392
     },
     {
       "kind": "link",
       "path": "e/evidence-legal.md",
       "text": "证据的法律概念 The Legal Concept of Evidence (Hock Lai Ho)",
       "indent": 0,
-      "order": 1394
+      "order": 1393
     },
     {
       "kind": "link",
       "path": "l/law-language.md",
       "text": "法律与语言 Law and Language (Timothy Endicott)",
       "indent": 0,
-      "order": 1395
+      "order": 1394
     },
     {
       "kind": "link",
       "path": "l/law-ideology.md",
       "text": "法律与意识形态 Law and Ideology (Christine Sypnowich)",
       "indent": 0,
-      "order": 1396
+      "order": 1395
     },
     {
       "kind": "link",
       "path": "l/legal-econanalysis.md",
       "text": "法律经济学 The Economic Analysis of Law (Lewis Kornhauser)",
       "indent": 0,
-      "order": 1397
+      "order": 1396
     },
     {
       "kind": "link",
       "path": "e/experimental-jurisprudence.md",
       "text": "实验法理学 Experimental Jurisprudence (Kevin Tobia、Guilherme Almeida、Karolina Prochownik、Ivar Hannikainen)",
       "indent": 0,
-      "order": 1398
+      "order": 1397
     },
     {
       "kind": "link",
       "path": "c/contract-law.md",
       "text": "合同法哲学 Philosophy of Contract Law (Daniel Markovits、Emad Atiq)",
       "indent": 0,
-      "order": 1399
+      "order": 1398
     },
     {
       "kind": "link",
       "path": "t/tort-theories.md",
       "text": "普通法系下的侵权法理论 Theories of the Common Law of Torts (Arthur Ripstein)",
       "indent": 0,
-      "order": 1400
+      "order": 1399
     },
     {
       "kind": "link",
       "path": "c/criminal-law.md",
       "text": "刑法理论 Theories of Criminal Law (James Edwards)",
       "indent": 0,
-      "order": 1401
+      "order": 1400
     },
     {
       "kind": "link",
       "path": "c/causation-law.md",
       "text": "法律中的因果关系 Causation in the Law (Michael Moore)",
       "indent": 0,
-      "order": 1402
+      "order": 1401
     },
     {
       "kind": "link",
       "path": "i/international-law.md",
       "text": "国际法哲学 Philosophy of International Law (John Tasioulas、Guglielmo Verdirame)",
       "indent": 0,
-      "order": 1403
+      "order": 1402
     },
     {
       "kind": "link",
       "path": "l/legal-punishment.md",
       "text": "法律惩罚 Legal Punishment (Zachary Hoskins、Antony Duff)",
       "indent": 0,
-      "order": 1404
+      "order": 1403
     },
     {
       "kind": "link",
       "path": "j/justice-retributive.md",
       "text": "报应正义 Retributive Justice (Leora Dahan-Katz、Alec Walen)",
       "indent": 0,
-      "order": 1405
+      "order": 1404
     },
     {
       "kind": "link",
       "path": "s/self-defense.md",
       "text": "自卫 Self-Defense (Helen Frowe、Jonathan Parry)",
       "indent": 0,
-      "order": 1406
+      "order": 1405
     },
     {
       "kind": "link",
       "path": "b/beauty.md",
       "text": "美 Beauty (Crispin Sartwell)",
       "indent": 0,
-      "order": 1407
+      "order": 1406
     },
     {
       "kind": "link",
       "path": "a/aesthetic-experience.md",
       "text": "审美体验 Aesthetic Experience (Antonia Peacocke)",
       "indent": 0,
-      "order": 1408
+      "order": 1407
     },
     {
       "kind": "link",
       "path": "a/aesthetic-concept.md",
       "text": "审美的概念 The Concept of the Aesthetic (James Shelley)",
       "indent": 0,
-      "order": 1409
+      "order": 1408
     },
     {
       "kind": "link",
       "path": "a/aesthetic-judgment.md",
       "text": "审美判断 Aesthetic Judgment (Nick Zangwill)",
       "indent": 0,
-      "order": 1410
+      "order": 1409
     },
     {
       "kind": "link",
       "path": "a/aesthetic-testimony.md",
       "text": "审美证言 Aesthetic Testimony (Jon Robson、Rebecca Wallbank)",
       "indent": 0,
-      "order": 1411
+      "order": 1410
     },
     {
       "kind": "link",
       "path": "i/imaginative-resistance.md",
       "text": "想象性抗拒 Imaginative Resistance (Emine Hande Tuna)",
       "indent": 0,
-      "order": 1412
+      "order": 1411
     },
     {
       "kind": "link",
       "path": "p/paradox-of-tragedy.md",
       "text": "悲剧悖论 Paradox of Tragedy (Jonathan Gilmore)",
       "indent": 0,
-      "order": 1413
+      "order": 1412
     },
     {
       "kind": "link",
       "path": "h/humor.md",
       "text": "幽默哲学 Philosophy of Humor (John Morreall)",
       "indent": 0,
-      "order": 1414
+      "order": 1413
     },
     {
       "kind": "link",
       "path": "a/aesthetics-18th-british.md",
       "text": "18 世纪的英国美学 18th Century British Aesthetics (James Shelley)",
       "indent": 0,
-      "order": 1415
+      "order": 1414
     },
     {
       "kind": "link",
       "path": "a/aesthetics-18th-french.md",
       "text": "18 世纪的法国美学 18th Century French Aesthetics (Jennifer Tsien、Jacques Morizot)",
       "indent": 0,
-      "order": 1416
+      "order": 1415
     },
     {
       "kind": "link",
       "path": "a/aesthetics-18th-german.md",
       "text": "18 世纪的德国美学 18th Century German Aesthetics (Paul Guyer)",
       "indent": 0,
-      "order": 1417
+      "order": 1416
     },
     {
       "kind": "link",
       "path": "a/aesthetics-19th-romantic.md",
       "text": "19 世纪浪漫主义美学 19th Century Romantic Aesthetics (Keren Gorodeisky)",
       "indent": 0,
-      "order": 1418
+      "order": 1417
     },
     {
       "kind": "link",
       "path": "a/aesthetics-cogsci.md",
       "text": "美学与认知科学 Aesthetics and Cognitive Science (Jon Robson、Gregory Currie)",
       "indent": 0,
-      "order": 1419
+      "order": 1418
     },
     {
       "kind": "link",
       "path": "a/aesthetics-race.md",
       "text": "美学与种族 Aesthetics and Race (Monique Roelofs)",
       "indent": 0,
-      "order": 1420
+      "order": 1419
     },
     {
       "kind": "link",
       "path": "a/aesthetics-critical-theory.md",
       "text": "批判理论中的美学 Aesthetics in Critical Theory (Owen Hulatt)",
       "indent": 0,
-      "order": 1421
+      "order": 1420
     },
     {
       "kind": "link",
       "path": "e/environmental-aesthetics.md",
       "text": "环境美学 Environmental Aesthetics (Glenn Parsons、Allen Carlson)",
       "indent": 0,
-      "order": 1422
+      "order": 1421
     },
     {
       "kind": "link",
       "path": "a/aesthetics-of-everyday.md",
       "text": "日常美学 Aesthetics of the Everyday (Yuriko Saito)",
       "indent": 0,
-      "order": 1423
+      "order": 1422
     },
     {
       "kind": "link",
       "path": "a/aesthetics-existentialist.md",
       "text": "存在主义美学 Existentialist Aesthetics (Jean-Philippe Deranty)",
       "indent": 0,
-      "order": 1424
+      "order": 1423
     },
     {
       "kind": "link",
       "path": "a/art-definition.md",
       "text": "艺术的定义 The Definition of Art (Thomas Adajian)",
       "indent": 0,
-      "order": 1425
+      "order": 1424
     },
     {
       "kind": "link",
       "path": "a/art-ontology-history.md",
       "text": "艺术本体论史 History of the Ontology of Art (Paisley Livingston)",
       "indent": 0,
-      "order": 1426
+      "order": 1425
     },
     {
       "kind": "link",
       "path": "a/art-ethical-value.md",
       "text": "艺术与伦理价值 Art and Ethical Value (A. W. Eaton、Nils-Hennes Stear)",
       "indent": 0,
-      "order": 1427
+      "order": 1426
     },
     {
       "kind": "link",
       "path": "c/conceptual-art.md",
       "text": "观念艺术 Conceptual Art (Elisabeth Schellekens)",
       "indent": 0,
-      "order": 1428
+      "order": 1427
     },
     {
       "kind": "link",
       "path": "c/creativity.md",
       "text": "创造力 Creativity (Elliot Samuel Paul、Dustin Stokes)",
       "indent": 0,
-      "order": 1429
+      "order": 1428
     },
     {
       "kind": "link",
       "path": "e/experimental-aesthetics.md",
       "text": "艺术与美学的实验哲学 Experimental Philosophy of Art and Aesthetics (Elzė Sigutė Mikalonytė、Ryan Doran、Shen-yi Liao)",
       "indent": 0,
-      "order": 1430
+      "order": 1429
     },
     {
       "kind": "link",
       "path": "m/music.md",
       "text": "音乐哲学 The Philosophy of Music (Andrew Kania)",
       "indent": 0,
-      "order": 1431
+      "order": 1430
     },
     {
       "kind": "link",
       "path": "h/hist-westphilmusic-to-1800.md",
       "text": "西方音乐哲学史：古代至 1800 年 History of Western Philosophy of Music: Antiquity to 1800 (Matteo Ravasio)",
       "indent": 0,
-      "order": 1432
+      "order": 1431
     },
     {
       "kind": "link",
       "path": "h/hist-westphilmusic-since-1800.md",
       "text": "西方音乐哲学史：自 1800 年以来 History of Western Philosophy of Music: since 1800 (Matteo Ravasio)",
       "indent": 0,
-      "order": 1433
+      "order": 1432
     },
     {
       "kind": "link",
       "path": "f/film.md",
       "text": "电影哲学 Philosophy of Film (Thomas Wartenberg)",
       "indent": 0,
-      "order": 1434
+      "order": 1433
     },
     {
       "kind": "link",
       "path": "t/theater.md",
       "text": "戏剧哲学 Philosophy of Theater (James R. Hamilton)",
       "indent": 0,
-      "order": 1435
+      "order": 1434
     },
     {
       "kind": "link",
       "path": "d/dance.md",
       "text": "舞蹈哲学 The Philosophy of Dance (Renee Conroy、Aili Bresnahan)",
       "indent": 0,
-      "order": 1436
+      "order": 1435
     },
     {
       "kind": "link",
       "path": "a/architecture.md",
       "text": "建筑哲学 Philosophy of Architecture (Saul Fisher)",
       "indent": 0,
-      "order": 1437
+      "order": 1436
     },
     {
       "kind": "link",
       "path": "d/digital-art.md",
       "text": "数字艺术哲学 The Philosophy of Digital Art (Katherine Thomson-Jones、Shelby Moser)",
       "indent": 0,
-      "order": 1438
+      "order": 1437
     },
     {
       "kind": "link",
       "path": "b/beardsley-aesthetics.md",
       "text": "比尔兹利的美学 Beardsley’s Aesthetics (Michael Wreen)",
       "indent": 0,
-      "order": 1439
+      "order": 1438
     },
     {
       "kind": "link",
       "path": "l/langer.md",
       "text": "苏珊·朗格 Susanne Langer (Juliet Floyd)",
       "indent": 0,
-      "order": 1440
+      "order": 1439
     },
     {
       "kind": "link",
       "path": "f/fiction.md",
       "text": "虚构 Fiction (Fred Kroon、Alberto Voltolini)",
       "indent": 0,
-      "order": 1441
+      "order": 1440
     },
     {
       "kind": "link",
       "path": "f/fiction-emotion-response.md",
       "text": "对虚构的情感反应 Emotional Responses to Fiction (Katie Tullmann)",
       "indent": 0,
-      "order": 1442
+      "order": 1441
     },
     {
       "kind": "link",
       "path": "d/depiction.md",
       "text": "描绘 Depiction (John Hyman、Katerina Bantinaki)",
       "indent": 0,
-      "order": 1443
+      "order": 1442
     },
     {
       "kind": "link",
       "path": "p/paradox-suspense.md",
       "text": "悬念悖论 The Paradox of Suspense (Aaron Smuts)",
       "indent": 0,
-      "order": 1444
+      "order": 1443
     },
     {
       "kind": "link",
       "path": "e/erotic-art.md",
       "text": "情色艺术 Erotic Art (Hans Maes)",
       "indent": 0,
-      "order": 1445
+      "order": 1444
     },
     {
       "kind": "link",
       "path": "f/feminist-philosophy.md",
       "text": "女性主义哲学 Feminist Philosophy (Noëlle McAfee、Ann Garry、Anita Superson、Heidi Grasswick、Serene Khader)",
       "indent": 0,
-      "order": 1446
+      "order": 1445
     },
     {
       "kind": "link",
       "path": "f/femapproach-analytic.md",
       "text": "分析女性主义 Analytic Feminism (Ann Garry)",
       "indent": 0,
-      "order": 1447
+      "order": 1446
     },
     {
       "kind": "link",
       "path": "f/femapproach-continental.md",
-      "text": "欧陆女性主义哲学 Continental Feminism (Dilek Huseyinzadegan、Jana McAuliffe、Jameliah Inga Shorter-Bourhanou、B. Tamsin Kimoto、Ege Selin Islekel、Marie Draz、Erika Brown)",
+      "text": "欧陆女性主义 Continental Feminism (Dilek Huseyinzadegan、Jana McAuliffe、Jameliah Inga Shorter-Bourhanou、B. Tamsin Kimoto、Ege Selin Islekel、Marie Draz、Erika Brown)",
       "indent": 0,
-      "order": 1448
+      "order": 1447
     },
     {
       "kind": "link",
       "path": "f/femapproach-pragmatism.md",
       "text": "实用主义女性主义 Pragmatist Feminism (Judy Whipps、Danielle Lake)",
       "indent": 0,
-      "order": 1449
+      "order": 1448
     },
     {
       "kind": "link",
       "path": "f/femapproach-analy-cont.md",
       "text": "分析女性主义与欧陆女性主义之间的交汇 Intersections Between Analytic and Continental Feminism (Georgia Warnke)",
       "indent": 0,
-      "order": 1450
+      "order": 1449
     },
     {
       "kind": "link",
       "path": "f/femapproach-prag-cont.md",
       "text": "实用主义女性主义与欧陆女性主义之间的交汇 Intersections Between Pragmatist and Continental Feminism (Shannon Sullivan、Erin Tarver)",
       "indent": 0,
-      "order": 1451
+      "order": 1450
     },
     {
       "kind": "link",
       "path": "f/feminism-ethics.md",
       "text": "女性主义伦理学 Feminist Ethics (Kathryn Norlock、Jordan Pascoe)",
       "indent": 0,
-      "order": 1452
+      "order": 1451
     },
     {
       "kind": "link",
       "path": "f/feminist-bioethics.md",
       "text": "女性主义生命伦理学 Feminist Bioethics (Jackie Leach Scully)",
       "indent": 0,
-      "order": 1453
+      "order": 1452
     },
     {
       "kind": "link",
       "path": "f/feminism-political.md",
       "text": "女性主义政治哲学 Feminist Political Philosophy (Noëlle McAfee、Katie B. Howard)",
       "indent": 0,
-      "order": 1454
+      "order": 1453
     },
     {
       "kind": "link",
       "path": "f/feminism-liberal.md",
       "text": "自由主义女性主义 Liberal Feminism (Amy R. Baehr)",
       "indent": 0,
-      "order": 1455
+      "order": 1454
     },
     {
       "kind": "link",
       "path": "f/feminism-moralpsych.md",
       "text": "女性主义道德心理学 Feminist Moral Psychology (Anita Superson)",
       "indent": 0,
-      "order": 1456
+      "order": 1455
     },
     {
       "kind": "link",
       "path": "f/feminism-epistemology.md",
       "text": "女性主义认识论和科学哲学 Feminist Epistemology and Philosophy of Science (Elizabeth Anderson)",
       "indent": 0,
-      "order": 1457
+      "order": 1456
     },
     {
       "kind": "link",
       "path": "f/feminist-social-epistemology.md",
       "text": "女性主义社会认识论 Feminist Social Epistemology (Heidi Grasswick)",
       "indent": 0,
-      "order": 1458
+      "order": 1457
     },
     {
       "kind": "link",
       "path": "f/feminist-science.md",
       "text": "女性主义对科学的观点 Feminist Perspectives on Science (Sharon Crasnow)",
       "indent": 0,
-      "order": 1459
+      "order": 1458
     },
     {
       "kind": "link",
       "path": "f/feminist-philosophy-biology.md",
       "text": "女性主义生物学哲学 Feminist Philosophy of Biology (Carla Fehr、Letitia Meynell)",
       "indent": 0,
-      "order": 1460
+      "order": 1459
     },
     {
       "kind": "link",
       "path": "f/feminism-metaphysics.md",
       "text": "女性主义形而上学 Feminist Metaphysics (Katharine Jenkins、Matthew Cull、Sally Haslanger、Ásta)",
       "indent": 0,
-      "order": 1461
+      "order": 1460
     },
     {
       "kind": "link",
       "path": "f/feminism-language.md",
       "text": "女性主义语言哲学 Feminist Philosophy of Language (Jennifer Saul、Esa Diaz-Leon、Samia Hesni)",
       "indent": 0,
-      "order": 1462
+      "order": 1461
     },
     {
       "kind": "link",
       "path": "f/feminism-femhist.md",
       "text": "女性主义哲学史 Feminist History of Philosophy (Charlotte Witt、Lisa Shapiro、Christina Van Dyke、Lydia L. Moland、Marcia Robinson)",
       "indent": 0,
-      "order": 1463
+      "order": 1462
     },
     {
       "kind": "link",
       "path": "f/feminism-aesthetics.md",
       "text": "女性主义美学 Feminist Aesthetics (Carolyn Korsmeyer、Peg Brand Weiser)",
       "indent": 0,
-      "order": 1464
+      "order": 1463
     },
     {
       "kind": "link",
       "path": "f/feminism-environmental.md",
       "text": "女性主义环境哲学 Feminist Environmental Philosophy (Karen J. Warren)",
       "indent": 0,
-      "order": 1465
+      "order": 1464
     },
     {
       "kind": "link",
       "path": "f/feminism-argumentation.md",
       "text": "女性主义对论证的观点 Feminist Perspectives on Argumentation (Catherine E. Hundleby)",
       "indent": 0,
-      "order": 1466
+      "order": 1465
     },
     {
       "kind": "link",
       "path": "f/feminism-disability.md",
       "text": "女性主义对残疾的观点 Feminist Perspectives on Disability (Anita Silvers)",
       "indent": 0,
-      "order": 1467
+      "order": 1466
     },
     {
       "kind": "link",
       "path": "f/feminism-globalization.md",
       "text": "女性主义对全球化的观点 Feminist Perspectives on Globalization (Serena Parekh、Shelley Wilcox)",
       "indent": 0,
-      "order": 1468
+      "order": 1467
     },
     {
       "kind": "link",
       "path": "f/feminism-family.md",
       "text": "女性主义对生育和家庭的观点 Feminist Perspectives on Reproduction and the Family (Debra Satz)",
       "indent": 0,
-      "order": 1469
+      "order": 1468
     },
     {
       "kind": "link",
       "path": "f/feminism-law.md",
       "text": "女性主义法哲学 Feminist Philosophy of Law (Leslie Francis)",
       "indent": 0,
-      "order": 1470
+      "order": 1469
     },
     {
       "kind": "link",
       "path": "f/feminist-religion.md",
       "text": "女性主义宗教哲学 Feminist Philosophy of Religion (Nancy Frankenberry、Mary-Jane Rubenstein)",
       "indent": 0,
-      "order": 1471
+      "order": 1470
     },
     {
       "kind": "link",
       "path": "f/feminism-psychoanalysis.md",
       "text": "精神分析女性主义 Psychoanalytic Feminism (Claudia Leeb、Emily Zakin)",
       "indent": 0,
-      "order": 1472
+      "order": 1471
     },
     {
       "kind": "link",
       "path": "h/histfem-condorcet.md",
       "text": "女性主义历史：马里·让·安托万·尼古拉·德·卡里塔，孔多塞侯爵 The History of Feminism: Marie-Jean-Antoine-Nicolas de Caritat, Marquis de Condorcet (Joan Landes)",
       "indent": 0,
-      "order": 1473
+      "order": 1472
     },
     {
       "kind": "link",
       "path": "f/feminism-gender.md",
       "text": "女性主义对性与性别的观点 Feminist Perspectives on Sex and Gender (Mari Mikkola)",
       "indent": 0,
-      "order": 1474
+      "order": 1473
     },
     {
       "kind": "link",
       "path": "t/trans.md",
       "text": "跨性别哲学 Trans Philosophy (Perry Zurn)",
       "indent": 0,
-      "order": 1475
+      "order": 1474
     },
     {
       "kind": "link",
       "path": "h/homosexuality.md",
       "text": "同性恋 Homosexuality (Brent Pickett)",
       "indent": 0,
-      "order": 1476
+      "order": 1475
     },
     {
       "kind": "link",
       "path": "f/feminism-autonomy.md",
       "text": "女性主义对自主权的观点 Feminist Perspectives on Autonomy (Natalie Stoljar)",
       "indent": 0,
-      "order": 1477
+      "order": 1476
     },
     {
       "kind": "link",
       "path": "f/feminism-class.md",
       "text": "女性主义对阶级和工作的观点 Feminist Perspectives on Class and Work (Ann Ferguson、Rosemary Hennessy、Mechthild Nagel)",
       "indent": 0,
-      "order": 1478
+      "order": 1477
     },
     {
       "kind": "link",
       "path": "f/feminism-objectification.md",
       "text": "女性主义视角下的对象化 Feminist Perspectives on Objectification (Evangelia (Lina) Papadaki)",
       "indent": 0,
-      "order": 1479
+      "order": 1478
     },
     {
       "kind": "link",
       "path": "f/feminist-power.md",
       "text": "女性主义对权力的观点 Feminist Perspectives on Power (Amy Allen)",
       "indent": 0,
-      "order": 1480
+      "order": 1479
     },
     {
       "kind": "link",
       "path": "f/feminist-body.md",
       "text": "女性主义对身体的观点 Feminist Perspectives on the Body (Kathleen Lennon、Clara Fischer)",
       "indent": 0,
-      "order": 1481
+      "order": 1480
     },
     {
       "kind": "link",
       "path": "f/feminism-self.md",
       "text": "女性主义对自我的观点 Feminist Perspectives on the Self (Ellie Anderson、Cynthia Willett、Diana Meyers)",
       "indent": 0,
-      "order": 1482
+      "order": 1481
     },
     {
       "kind": "link",
       "path": "f/feminism-trans.md",
       "text": "女性主义对跨性别议题的观点 Feminist Perspectives on Trans Issues (Talia Bettcher)",
       "indent": 0,
-      "order": 1483
+      "order": 1482
     },
     {
       "kind": "link",
       "path": "s/sex-sexuality.md",
       "text": "性与性特质 Sex and Sexuality (Raja Halwani)",
       "indent": 0,
-      "order": 1484
+      "order": 1483
     },
     {
       "kind": "link",
       "path": "p/pornography-censorship.md",
       "text": "色情与审查 Pornography and Censorship (Caroline West)",
       "indent": 0,
-      "order": 1485
+      "order": 1484
     },
     {
       "kind": "link",
       "path": "f/feminism-rape.md",
       "text": "女性主义对强奸的观点 Feminist Perspectives on Rape (Rebecca Whisnant)",
       "indent": 0,
-      "order": 1486
+      "order": 1485
     },
     {
       "kind": "link",
       "path": "f/feminist-sex-markets.md",
       "text": "女性主义对性产业的观点 Feminist Perspectives on Sex Markets (Lori Watson)",
       "indent": 0,
-      "order": 1487
+      "order": 1486
     },
     {
       "kind": "link",
       "path": "t/tarski.md",
       "text": "阿尔弗雷德·塔尔斯基 Alfred Tarski (Mario Gómez-Torrente)",
       "indent": 0,
-      "order": 1488
+      "order": 1487
     },
     {
       "kind": "link",
       "path": "t/tarski-truth.md",
       "text": "塔尔斯基的真之定义 Tarski’s Truth Definitions (Wilfrid Hodges)",
       "indent": 2,
-      "order": 1489
+      "order": 1488
     },
     {
       "kind": "link",
       "path": "g/goedel.md",
       "text": "库尔特·哥德尔 Kurt Gödel (Juliette Kennedy)",
       "indent": 0,
-      "order": 1490
+      "order": 1489
     },
     {
       "kind": "link",
       "path": "c/church.md",
       "text": "阿隆佐·丘奇 Alonzo Church (Harry Deutsch、Oliver Marshall)",
       "indent": 0,
-      "order": 1491
+      "order": 1490
     },
     {
       "kind": "link",
       "path": "t/type-theory-church.md",
       "text": "丘奇类型论 Church’s Type Theory (Christoph Benzmüller、Peter Andrews)",
       "indent": 2,
-      "order": 1492
+      "order": 1491
     },
     {
       "kind": "link",
       "path": "b/bolzano.md",
       "text": "伯恩哈德·波尔查诺 Bernard Bolzano (Edgar Morscher)",
       "indent": 0,
-      "order": 1493
+      "order": 1492
     },
     {
       "kind": "link",
       "path": "b/bolzano-logic.md",
       "text": "波尔查诺的逻辑学 Bolzano’s Logic (Paul Rusnock、Jan Šebestik)",
       "indent": 2,
-      "order": 1494
+      "order": 1493
     },
     {
       "kind": "link",
       "path": "l/lesniewski.md",
       "text": "斯坦尼斯瓦夫·莱什涅夫斯基 Stanisław Leśniewski (Peter Simons)",
       "indent": 0,
-      "order": 1495
+      "order": 1494
     },
     {
       "kind": "link",
       "path": "s/scholz.md",
       "text": "海因里希·肖尔兹 Heinrich Scholz (Volker Peckhaus)",
       "indent": 0,
-      "order": 1496
+      "order": 1495
     },
     {
       "kind": "link",
       "path": "p/prior.md",
       "text": "阿瑟·普赖尔 Arthur Prior (B. Jack Copeland)",
       "indent": 0,
-      "order": 1497
+      "order": 1496
     },
     {
       "kind": "link",
       "path": "m/mally.md",
       "text": "恩斯特·马利 Ernst Mally (Alexander Hieke、Gerhard Zecha、Hamid Taieb)",
       "indent": 0,
-      "order": 1498
+      "order": 1497
     },
     {
       "kind": "link",
       "path": "m/mally-deontic.md",
       "text": "恩斯特·马利的道义逻辑 Mally’s Deontic Logic (Gert-Jan Lokhorst、Stefania Centrone、Pierluigi Minari)",
       "indent": 2,
-      "order": 1499
+      "order": 1498
     },
     {
       "kind": "link",
       "path": "b/boole.md",
       "text": "乔治·布尔 George Boole (Stanley Burris、Marcel Jackson)",
       "indent": 0,
-      "order": 1500
+      "order": 1499
     },
     {
       "kind": "link",
       "path": "b/brouwer.md",
       "text": "勒伊岑·艾赫贝特斯·扬·布劳威尔 Luitzen Egbertus Jan Brouwer (Mark van Atten)",
       "indent": 0,
-      "order": 1501
+      "order": 1500
     },
     {
       "kind": "link",
       "path": "l/lvov-warsaw.md",
       "text": "利沃夫—华沙学派 Lvov-Warsaw School (Jan Woleński)",
       "indent": 0,
-      "order": 1502
+      "order": 1501
     },
     {
       "kind": "link",
       "path": "l/lukasiewicz.md",
       "text": "扬·卢卡西维茨 Jan Łukasiewicz (Peter Simons)",
       "indent": 2,
-      "order": 1503
+      "order": 1502
     },
     {
       "kind": "link",
       "path": "l/logic-modal-origins.md",
       "text": "现代模态逻辑的起源 Modern Origins of Modal Logic (Roberta Ballarin)",
       "indent": 0,
-      "order": 1504
+      "order": 1503
     },
     {
       "kind": "link",
       "path": "i/intuitionistic-logic-development.md",
       "text": "直觉主义逻辑的发展 The Development of Intuitionistic Logic (Mark van Atten)",
       "indent": 0,
-      "order": 1505
+      "order": 1504
     },
     {
       "kind": "link",
       "path": "l/logic-firstorder-emergence.md",
       "text": "一阶逻辑的出现 The Emergence of First-Order Logic (William Ewald)",
       "indent": 0,
-      "order": 1506
+      "order": 1505
     },
     {
       "kind": "link",
       "path": "r/reism.md",
       "text": "事物论 Reism (Jan Woleński)",
       "indent": 0,
-      "order": 1507
+      "order": 1506
     },
     {
       "kind": "link",
       "path": "p/psychologism.md",
       "text": "心理主义 Psychologism (Martin Kusch)",
       "indent": 0,
-      "order": 1508
+      "order": 1507
     },
     {
       "kind": "link",
       "path": "c/conditionals.md",
       "text": "直陈条件句 Indicative Conditionals (Dorothy Edgington)",
       "indent": 0,
-      "order": 1509
+      "order": 1508
     },
     {
       "kind": "link",
       "path": "l/logic-classical.md",
       "text": "经典逻辑 Classical Logic (Stewart Shapiro、Teresa Kouri Kissel)",
       "indent": 0,
-      "order": 1510
+      "order": 1509
     },
     {
       "kind": "link",
       "path": "l/logic-propositional.md",
       "text": "命题逻辑 Propositional Logic (Curtis Franks)",
       "indent": 0,
-      "order": 1511
+      "order": 1510
     },
     {
       "kind": "link",
       "path": "c/connectives-logic.md",
       "text": "形式逻辑中的句子连接词 Sentence Connectives in Formal Logic (Lloyd Humberstone)",
       "indent": 0,
-      "order": 1512
+      "order": 1511
     },
     {
       "kind": "link",
       "path": "l/logical-constants.md",
       "text": "逻辑常项 Logical Constants (John MacFarlane)",
       "indent": 0,
-      "order": 1513
+      "order": 1512
     },
     {
       "kind": "link",
       "path": "d/disjunction.md",
       "text": "析取/逻辑或 Disjunction (Maria Aloni)",
       "indent": 2,
-      "order": 1514
+      "order": 1513
     },
     {
       "kind": "link",
       "path": "n/natural-deduction.md",
       "text": "逻辑学中的自然演绎系统 Natural Deduction Systems in Logic (Francis Jeffry Pelletier、Allen Hazen)",
       "indent": 0,
-      "order": 1515
+      "order": 1514
     },
     {
       "kind": "link",
       "path": "s/schema.md",
       "text": "图式 Schema (John Corcoran、Idris Samawi Hamid)",
       "indent": 0,
-      "order": 1516
+      "order": 1515
     },
     {
       "kind": "link",
       "path": "s/square.md",
       "text": "传统对当方阵 The Traditional Square of Opposition (Terence Parsons、Graziana Ciola)",
       "indent": 0,
-      "order": 1517
+      "order": 1516
     },
     {
       "kind": "link",
       "path": "q/quantification.md",
       "text": "量词与量化 Quantifiers and Quantification (Gabriel Uzquiano)",
       "indent": 0,
-      "order": 1518
+      "order": 1517
     },
     {
       "kind": "link",
       "path": "n/necessary-sufficient.md",
       "text": "充分必要条件 Necessary and Sufficient Conditions (Andrew Brennan)",
       "indent": 0,
-      "order": 1519
+      "order": 1518
     },
     {
       "kind": "link",
       "path": "l/logic-algebraic-propositional.md",
       "text": "代数命题逻辑 Algebraic Propositional Logic (Ramon Jansana)",
       "indent": 0,
-      "order": 1520
+      "order": 1519
     },
     {
       "kind": "link",
       "path": "l/logic-infinitary.md",
       "text": "无穷逻辑 Infinitary Logic (John L. Bell)",
       "indent": 0,
-      "order": 1521
+      "order": 1520
     },
     {
       "kind": "link",
       "path": "l/logic-dynamic.md",
       "text": "命题动态逻辑 Propositional Dynamic Logic (Nicolas Troquard、Philippe Balbiani)",
       "indent": 0,
-      "order": 1522
+      "order": 1521
     },
     {
       "kind": "link",
       "path": "l/logic-modal.md",
       "text": "模态逻辑 Modal Logic (James Garson)",
       "indent": 0,
-      "order": 1523
+      "order": 1522
     },
     {
       "kind": "link",
       "path": "l/logic-temporal.md",
       "text": "时态逻辑 Temporal Logic (Valentin Goranko、Antje Rumberg)",
       "indent": 0,
-      "order": 1524
+      "order": 1523
     },
     {
       "kind": "link",
       "path": "l/logic-hybrid.md",
       "text": "混合逻辑 Hybrid Logic (Torben Braüner)",
       "indent": 0,
-      "order": 1525
+      "order": 1524
     },
     {
       "kind": "link",
       "path": "b/branching-time.md",
       "text": "分支时间 Branching Time (Giuseppe Spolaore、Alberto Zanardo)",
       "indent": 0,
-      "order": 1526
+      "order": 1525
     },
     {
       "kind": "link",
       "path": "f/future-contingents.md",
       "text": "未来偶然事件 Future Contingents (Peter Øhrstrøm、Per Hasle)",
       "indent": 0,
-      "order": 1527
+      "order": 1526
     },
     {
       "kind": "link",
       "path": "p/phil-multimodallogic.md",
       "text": "多模态逻辑的哲学面向 Philosophical Aspects of Multi-Modal Logic (Sonja Smets、Fernando Velázquez-Quesada)",
       "indent": 0,
-      "order": 1528
+      "order": 1527
     },
     {
       "kind": "link",
       "path": "l/logic-intuitionistic.md",
       "text": "直觉主义逻辑 Intuitionistic Logic (Joan Moschovakis)",
       "indent": 0,
-      "order": 1529
+      "order": 1528
     },
     {
       "kind": "link",
       "path": "l/logic-substructural.md",
       "text": "子结构逻辑 Substructural Logics (Greg Restall)",
       "indent": 0,
-      "order": 1530
+      "order": 1529
     },
     {
       "kind": "link",
       "path": "l/logic-linear.md",
       "text": "线性逻辑 Linear Logic (Roberto Di Cosmo、Dale Miller)",
       "indent": 0,
-      "order": 1531
+      "order": 1530
     },
     {
       "kind": "link",
       "path": "l/logic-manyvalued.md",
       "text": "多值逻辑 Many-Valued Logic (João Marcos、Adam Přenosil、Paul Egré)",
       "indent": 0,
-      "order": 1532
+      "order": 1531
     },
     {
       "kind": "link",
       "path": "l/logic-fuzzy.md",
       "text": "模糊逻辑 Fuzzy Logic (Petr Cintula、Christian G. Fermüller、Carles Noguera)",
       "indent": 0,
-      "order": 1533
+      "order": 1532
     },
     {
       "kind": "link",
       "path": "d/dynamic-epistemic.md",
       "text": "动态认知逻辑 Dynamic Epistemic Logic (Alexandru Baltag、Bryan Renne)",
       "indent": 0,
-      "order": 1534
+      "order": 1533
     },
     {
       "kind": "link",
       "path": "l/logic-epistemic.md",
       "text": "认知逻辑 Epistemic Logic (Rasmus Rendsvig、John Symons、Yanjing Wang)",
       "indent": 0,
-      "order": 1535
+      "order": 1534
     },
     {
       "kind": "link",
       "path": "l/logic-justification.md",
       "text": "确证逻辑 Justification Logic (Sergei Artemov、Melvin Fitting、Thomas Studer)",
       "indent": 0,
-      "order": 1536
+      "order": 1535
     },
     {
       "kind": "link",
       "path": "l/logic-provability.md",
       "text": "可证性逻辑 Provability Logic (Rineke (L.C.) Verbrugge)",
       "indent": 0,
-      "order": 1537
+      "order": 1536
     },
     {
       "kind": "link",
       "path": "l/logic-dialogical.md",
       "text": "对话逻辑 Dialogical Logic (Nicolas Clerbout、Zoe McConaughey)",
       "indent": 0,
-      "order": 1538
+      "order": 1537
     },
     {
       "kind": "link",
       "path": "l/logic-relevance.md",
       "text": "相干逻辑 Relevance Logic (Edwin Mares)",
       "indent": 0,
-      "order": 1539
+      "order": 1538
     },
     {
       "kind": "link",
       "path": "l/logic-paraconsistent.md",
       "text": "次协调逻辑 Paraconsistent Logic (Graham Priest、Koji Tanaka、Zach Weber)",
       "indent": 0,
-      "order": 1540
+      "order": 1539
     },
     {
       "kind": "link",
       "path": "l/logic-connexive.md",
       "text": "连接逻辑 Connexive Logic (Heinrich Wansing)",
       "indent": 0,
-      "order": 1541
+      "order": 1540
     },
     {
       "kind": "link",
       "path": "l/logic-dependence.md",
       "text": "依赖逻辑 Dependence Logic (Pietro Galliani)",
       "indent": 0,
-      "order": 1542
+      "order": 1541
     },
     {
       "kind": "link",
       "path": "l/logic-if.md",
       "text": "独立友好逻辑 Independence Friendly Logic (Tero Tulenheimo)",
       "indent": 0,
-      "order": 1543
+      "order": 1542
     },
     {
       "kind": "link",
       "path": "l/logic-free.md",
       "text": "自由逻辑 Free Logic (Norbert Gratzl、Edi Pavlović、John Nolt)",
       "indent": 0,
-      "order": 1544
+      "order": 1543
     },
     {
       "kind": "link",
       "path": "l/logic-higher-order.md",
       "text": "二阶逻辑与高阶逻辑 Second-order and Higher-order Logic (Jouko Väänänen)",
       "indent": 0,
-      "order": 1545
+      "order": 1544
     },
     {
       "kind": "link",
       "path": "g/generalized-quantifiers.md",
       "text": "广义量词 Generalized Quantifiers (Dag Westerståhl)",
       "indent": 0,
-      "order": 1546
+      "order": 1545
     },
     {
       "kind": "link",
       "path": "p/plural-quant.md",
       "text": "复数量化 Plural Quantification (Øystein Linnebo)",
       "indent": 0,
-      "order": 1547
+      "order": 1546
     },
     {
       "kind": "link",
       "path": "l/logic-many-sorted.md",
       "text": "多类逻辑 Many-Sorted Logic (María Manzano、Víctor Aranda)",
       "indent": 0,
-      "order": 1548
+      "order": 1547
     },
     {
       "kind": "link",
       "path": "l/logic-intensional.md",
       "text": "内涵逻辑 Intensional Logic (Melvin Fitting)",
       "indent": 0,
-      "order": 1549
+      "order": 1548
     },
     {
       "kind": "link",
       "path": "h/hyperintensionality.md",
       "text": "超内涵性 Hyperintensionality (Francesco Berto、Daniel Nolan)",
       "indent": 0,
-      "order": 1550
+      "order": 1549
     },
     {
       "kind": "link",
       "path": "l/logic-games.md",
       "text": "逻辑与博弈 Logic and Games (Wilfrid Hodges、Jouko Väänänen)",
       "indent": 0,
-      "order": 1551
+      "order": 1550
     },
     {
       "kind": "link",
       "path": "l/logics-for-games.md",
       "text": "分析博弈的逻辑 Logics for Analyzing Games (Johan van Benthem、Dominik Klein)",
       "indent": 0,
-      "order": 1552
+      "order": 1551
     },
     {
       "kind": "link",
       "path": "l/logic-power-games.md",
       "text": "博弈中权力的推理 Reasoning About Power in Games (Paolo Turrini、Thomas Ågotnes)",
       "indent": 0,
-      "order": 1553
+      "order": 1552
     },
     {
       "kind": "link",
       "path": "s/situations-semantics.md",
       "text": "自然语言语义学中的情境 Situations in Natural Language Semantics (Angelika Kratzer)",
       "indent": 0,
-      "order": 1554
+      "order": 1553
     },
     {
       "kind": "link",
       "path": "t/typelogical-grammar.md",
       "text": "类型逻辑语法 Typelogical Grammar (Michael Moortgat)",
       "indent": 0,
-      "order": 1555
+      "order": 1554
     },
     {
       "kind": "link",
       "path": "l/logic-combining.md",
       "text": "合并逻辑 Combining Logics (Walter Carnielli、Marcelo Esteban Coniglio)",
       "indent": 0,
-      "order": 1556
+      "order": 1555
     },
     {
       "kind": "link",
       "path": "t/truth-values.md",
       "text": "真值 Truth Values (Yaroslav Shramko、Heinrich Wansing)",
       "indent": 0,
-      "order": 1557
+      "order": 1556
     },
     {
       "kind": "link",
       "path": "l/logical-truth.md",
       "text": "逻辑真理 Logical Truth (Mario Gómez-Torrente)",
       "indent": 0,
-      "order": 1558
+      "order": 1557
     },
     {
       "kind": "link",
       "path": "l/logical-pluralism.md",
       "text": "逻辑多元主义 Logical Pluralism (Gillian Russell、Christopher Blake-Turner)",
       "indent": 0,
-      "order": 1559
+      "order": 1558
     },
     {
       "kind": "link",
       "path": "l/logic-nonmonotonic.md",
       "text": "非单调逻辑 Non-monotonic Logic (Christian Strasser、G. Aldo Antonelli)",
       "indent": 0,
-      "order": 1560
+      "order": 1559
     },
     {
       "kind": "link",
       "path": "l/logic-action.md",
       "text": "行动的逻辑 The Logic of Action (Krister Segerberg、John-Jules Meyer、Marcus Kracht)",
       "indent": 0,
-      "order": 1561
+      "order": 1560
     },
     {
       "kind": "link",
       "path": "l/logic-conditionals.md",
       "text": "条件逻辑 The Logic of Conditionals (Paul Egré、Hans Rott)",
       "indent": 0,
-      "order": 1562
+      "order": 1561
     },
     {
       "kind": "link",
       "path": "v/vagueness.md",
       "text": "模糊性 Vagueness (Roy Sorensen)",
       "indent": 0,
-      "order": 1563
+      "order": 1562
     },
     {
       "kind": "link",
       "path": "l/logic-deontic.md",
       "text": "道义逻辑 Deontic Logic (Paul McNamara、Frederik Van De Putte)",
       "indent": 0,
-      "order": 1564
+      "order": 1563
     },
     {
       "kind": "link",
       "path": "c/counterfactuals.md",
       "text": "反事实条件句 Counterfactuals (Willow Starr、Alex Kocurek)",
       "indent": 0,
-      "order": 1565
+      "order": 1564
     },
     {
       "kind": "link",
       "path": "s/set-theory.md",
       "text": "集合论 Set Theory (Joan Bagaria)",
       "indent": 0,
-      "order": 1566
+      "order": 1565
     },
     {
       "kind": "link",
       "path": "s/settheory-early.md",
       "text": "集合论的早期发展 The Early Development of Set Theory (José Ferreirós)",
       "indent": 0,
-      "order": 1567
+      "order": 1566
     },
     {
       "kind": "link",
       "path": "z/zermelo-set-theory.md",
       "text": "策梅洛的公理化集合论 Zermelo’s Axiomatization of Set Theory (Michael Hallett)",
       "indent": 0,
-      "order": 1568
+      "order": 1567
     },
     {
       "kind": "link",
       "path": "s/settheory-alternative.md",
       "text": "替代性公理集合论 Alternative Axiomatic Set Theories (M. Randall Holmes)",
       "indent": 0,
-      "order": 1569
+      "order": 1568
     },
     {
       "kind": "link",
       "path": "n/nonwellfounded-set-theory.md",
       "text": "非良基集合论 Non-wellfounded Set Theory (Lawrence S. Moss)",
       "indent": 0,
-      "order": 1570
+      "order": 1569
     },
     {
       "kind": "link",
       "path": "s/set-theory-constructive.md",
       "text": "集合论：构造性与直觉主义的 ZF 理论 Set Theory: Constructive and Intuitionistic ZF (Laura Crosilla)",
       "indent": 0,
-      "order": 1571
+      "order": 1570
     },
     {
       "kind": "link",
       "path": "c/continuum-hypothesis.md",
       "text": "集合论：连续统假设 The Continuum Hypothesis (Peter Koellner)",
       "indent": 0,
-      "order": 1572
+      "order": 1571
     },
     {
       "kind": "link",
       "path": "i/independence-large-cardinals.md",
       "text": "独立性与大基数 Independence and Large Cardinals (Peter Koellner)",
       "indent": 0,
-      "order": 1573
+      "order": 1572
     },
     {
       "kind": "link",
       "path": "l/large-cardinals-determinacy.md",
       "text": "大基数与决定性 Large Cardinals and Determinacy (Peter Koellner)",
       "indent": 0,
-      "order": 1574
+      "order": 1573
     },
     {
       "kind": "link",
       "path": "m/model-theory.md",
       "text": "模型论 Model Theory (Wilfrid Hodges、H. Dugald Macpherson)",
       "indent": 0,
-      "order": 1575
+      "order": 1574
     },
     {
       "kind": "link",
       "path": "m/modeltheory-fo.md",
       "text": "一阶模型论 First-order Model Theory (Wilfrid Hodges、Thomas Scanlon)",
       "indent": 0,
-      "order": 1576
+      "order": 1575
     },
     {
       "kind": "link",
       "path": "p/proof-theory.md",
       "text": "证明论 Proof Theory (Michael Rathjen、Wilfried Sieg)",
       "indent": 0,
-      "order": 1577
+      "order": 1576
     },
     {
       "kind": "link",
       "path": "p/proof-theory-development.md",
       "text": "证明论的发展 The Development of Proof Theory (Jan von Plato)",
       "indent": 0,
-      "order": 1578
+      "order": 1577
     },
     {
       "kind": "link",
       "path": "r/reverse-mathematics.md",
       "text": "反推数学 Reverse Mathematics (Benedict Eastaugh)",
       "indent": 0,
-      "order": 1579
+      "order": 1578
     },
     {
       "kind": "link",
       "path": "t/type-theory.md",
       "text": "类型论 Type Theory (Thierry Coquand)",
       "indent": 0,
-      "order": 1580
+      "order": 1579
     },
     {
       "kind": "link",
       "path": "t/type-theory-intuitionistic.md",
       "text": "直觉主义类型论 Intuitionistic Type Theory (Peter Dybjer、Erik Palmgren)",
       "indent": 0,
-      "order": 1581
+      "order": 1580
     },
     {
       "kind": "link",
       "path": "l/lambda-calculus.md",
       "text": "λ 演算 The Lambda Calculus (Jesse Alama、Johannes Korbmacher)",
       "indent": 0,
-      "order": 1582
+      "order": 1581
     },
     {
       "kind": "link",
       "path": "l/logic-combinatory.md",
       "text": "组合子逻辑 Combinatory Logic (Katalin Bimbó)",
       "indent": 0,
-      "order": 1583
+      "order": 1582
     },
     {
       "kind": "link",
       "path": "r/recursive-functions.md",
       "text": "递归函数 Recursive Functions (Walter Dean、Alberto Naibo)",
       "indent": 0,
-      "order": 1584
+      "order": 1583
     },
     {
       "kind": "link",
       "path": "e/epsilon-calculus.md",
       "text": "ε 演算 The Epsilon Calculus (Jeremy Avigad、Richard Zach)",
       "indent": 0,
-      "order": 1585
+      "order": 1584
     },
     {
       "kind": "link",
       "path": "c/category-theory.md",
       "text": "范畴论 Category Theory (Jean-Pierre Marquis)",
       "indent": 0,
-      "order": 1586
+      "order": 1585
     },
     {
       "kind": "link",
       "path": "a/algebra-logic-tradition.md",
       "text": "逻辑代数的传统 The Algebra of Logic Tradition (Stanley Burris、Javier Legris)",
       "indent": 0,
-      "order": 1587
+      "order": 1586
     },
     {
       "kind": "link",
       "path": "b/boolalg-math.md",
       "text": "布尔代数的数学 The Mathematics of Boolean Algebra (J. Donald Monk)",
       "indent": 0,
-      "order": 1588
+      "order": 1587
     },
     {
       "kind": "link",
       "path": "l/logicism.md",
       "text": "逻辑主义和新逻辑主义 Logicism and Neologicism (Neil Tennant)",
       "indent": 0,
-      "order": 1589
+      "order": 1588
     },
     {
       "kind": "link",
       "path": "a/argument.md",
       "text": "论证与论辩 Argument and Argumentation (Catarina Dutilh Novaes、Marcin Lewiński)",
       "indent": 0,
-      "order": 1590
+      "order": 1589
     },
     {
       "kind": "link",
       "path": "l/logic-informal.md",
       "text": "非形式逻辑 Informal Logic (Leo Groarke)",
       "indent": 0,
-      "order": 1591
+      "order": 1590
     },
     {
       "kind": "link",
       "path": "f/fallacies.md",
       "text": "谬误 Fallacies (Hans Hansen)",
       "indent": 0,
-      "order": 1592
+      "order": 1591
     },
     {
       "kind": "link",
       "path": "r/reasoning-analogy.md",
       "text": "类比与类比推理 Analogy and Analogical Reasoning (Paul Bartha)",
       "indent": 0,
-      "order": 1593
+      "order": 1592
     },
     {
       "kind": "link",
       "path": "i/infinite-regress.md",
       "text": "无穷倒退论证 Infinite Regress Arguments (Ross Cameron)",
       "indent": 0,
-      "order": 1594
+      "order": 1593
     },
     {
       "kind": "link",
       "path": "c/curry-paradox.md",
       "text": "柯里悖论 Curry’s Paradox (Lionel Shapiro、Jc Beall)",
       "indent": 0,
-      "order": 1595
+      "order": 1594
     },
     {
       "kind": "link",
       "path": "p/paradox-skolem.md",
       "text": "斯科伦悖论 Skolem’s Paradox (Timothy Bays)",
       "indent": 0,
-      "order": 1596
+      "order": 1595
     },
     {
       "kind": "link",
       "path": "p/paradoxes-contemporary-logic.md",
       "text": "悖论与当代逻辑 Paradoxes and Contemporary Logic (Andrea Cantini、Riccardo Bruni)",
       "indent": 0,
-      "order": 1597
+      "order": 1596
     },
     {
       "kind": "link",
       "path": "c/contradiction.md",
       "text": "矛盾 Contradiction (Laurence R. Horn)",
       "indent": 0,
-      "order": 1598
+      "order": 1597
     },
     {
       "kind": "link",
       "path": "l/logical-consequence.md",
       "text": "逻辑后承 Logical Consequence (Jc Beall、Greg Restall、Gil Sagi)",
       "indent": 0,
-      "order": 1599
+      "order": 1598
     },
     {
       "kind": "link",
       "path": "l/logic-probability.md",
       "text": "逻辑与概率 Logic and Probability (Lorenz Demey、Barteld Kooi、Joshua Sack)",
       "indent": 0,
-      "order": 1600
+      "order": 1599
     },
     {
       "kind": "link",
       "path": "l/logic-inductive.md",
       "text": "归纳逻辑 Inductive Logic (James Hawthorne)",
       "indent": 0,
-      "order": 1601
+      "order": 1600
     },
     {
       "kind": "link",
       "path": "l/logic-normative.md",
       "text": "逻辑的规范地位 The Normative Status of Logic (Florian Steinberger)",
       "indent": 0,
-      "order": 1602
+      "order": 1601
     },
     {
       "kind": "link",
       "path": "w/wesley-salmon.md",
       "text": "韦斯利·萨蒙 Wesley Salmon (Maria Carla Galavotti)",
       "indent": 0,
-      "order": 1603
+      "order": 1602
     },
     {
       "kind": "link",
       "path": "p/popper.md",
       "text": "卡尔·波普尔 Karl Popper (Stephen Thornton)",
       "indent": 0,
-      "order": 1604
+      "order": 1603
     },
     {
       "kind": "link",
       "path": "l/lakatos.md",
       "text": "伊姆雷·拉卡托斯 Imre Lakatos (Alan Musgrave、Charles Pigden)",
       "indent": 0,
-      "order": 1605
+      "order": 1604
     },
     {
       "kind": "link",
       "path": "t/thomas-kuhn.md",
       "text": "托马斯·库恩 Thomas Kuhn (Alexander Bird)",
       "indent": 0,
-      "order": 1606
+      "order": 1605
     },
     {
       "kind": "link",
       "path": "f/feyerabend.md",
       "text": "保罗·费耶阿本德 Paul Feyerabend (Eric Oberheim、John Preston)",
       "indent": 0,
-      "order": 1607
+      "order": 1606
     },
     {
       "kind": "link",
       "path": "f/fleck.md",
       "text": "路德维克·弗莱克 Ludwik Fleck (Wojciech Sady)",
       "indent": 0,
-      "order": 1608
+      "order": 1607
     },
     {
       "kind": "link",
       "path": "l/logical-empiricism.md",
       "text": "逻辑经验主义 Logical Empiricism (Richard Creath)",
       "indent": 0,
-      "order": 1609
+      "order": 1608
     },
     {
       "kind": "link",
       "path": "d/duhem.md",
       "text": "皮埃尔·迪昂 Pierre Duhem (Roger Ariew)",
       "indent": 0,
-      "order": 1610
+      "order": 1609
     },
     {
       "kind": "link",
       "path": "p/poincare.md",
       "text": "昂利·庞加莱 Henri Poincaré (Gerhard Heinzmann、David Stump)",
       "indent": 0,
-      "order": 1611
+      "order": 1610
     },
     {
       "kind": "link",
       "path": "s/scientific-method.md",
       "text": "科学方法 Scientific Method (Brian Hepburn、Hanne Andersen)",
       "indent": 0,
-      "order": 1612
+      "order": 1611
     },
     {
       "kind": "link",
       "path": "s/scientific-discovery.md",
       "text": "科学发现 Scientific Discovery (Jutta Schickore)",
       "indent": 0,
-      "order": 1613
+      "order": 1612
     },
     {
       "kind": "link",
       "path": "t/thought-experiment.md",
       "text": "思想实验 Thought Experiments (James Robert Brown、Yiftach Fehige)",
       "indent": 0,
-      "order": 1614
+      "order": 1613
     },
     {
       "kind": "link",
       "path": "d/diagrams.md",
       "text": "图表与图表推理 Diagrams and Diagrammatical Reasoning (Sun-Joo Shin、Oliver Lemon、John Mumma)",
       "indent": 0,
-      "order": 1615
+      "order": 1614
     },
     {
       "kind": "link",
       "path": "o/operationalism.md",
       "text": "操作主义 Operationalism (Hasok Chang)",
       "indent": 0,
-      "order": 1616
+      "order": 1615
     },
     {
       "kind": "link",
       "path": "c/confirmation.md",
       "text": "确证 Confirmation (Vincenzo Crupi)",
       "indent": 0,
-      "order": 1617
+      "order": 1616
     },
     {
       "kind": "link",
       "path": "b/bayes-theorem.md",
       "text": "贝叶斯定理 Bayes’ Theorem (James Joyce)",
       "indent": 0,
-      "order": 1618
+      "order": 1617
     },
     {
       "kind": "link",
       "path": "p/prediction-accommodation.md",
       "text": "预测与顺应 Prediction versus Accommodation (Eric Christian Barnes)",
       "indent": 0,
-      "order": 1619
+      "order": 1618
     },
     {
       "kind": "link",
       "path": "s/simplicity.md",
       "text": "简单性 Simplicity (Alan Baker)",
       "indent": 0,
-      "order": 1620
+      "order": 1619
     },
     {
       "kind": "link",
       "path": "p/pseudo-science.md",
       "text": "科学与伪科学 Science and Pseudo-Science (Sven Ove Hansson)",
       "indent": 0,
-      "order": 1621
+      "order": 1620
     },
     {
       "kind": "link",
       "path": "s/scientific-pluralism.md",
       "text": "科学多元主义 Scientific Pluralism (David Ludwig、Stéphanie Ruphy)",
       "indent": 0,
-      "order": 1622
+      "order": 1621
     },
     {
       "kind": "link",
       "path": "e/experimental-philosophy.md",
       "text": "实验哲学 Experimental Philosophy (Justin Sytsma、Kevin Reuter、Pascale Willemsen)",
       "indent": 0,
-      "order": 1623
+      "order": 1622
     },
     {
       "kind": "link",
       "path": "s/scientific-explanation-20th.md",
       "text": "20 世纪的科学解释理论 20th Century Theories of Scientific Explanation (James Woodward、Lauren Ross)",
       "indent": 0,
-      "order": 1624
+      "order": 1623
     },
     {
       "kind": "link",
       "path": "c/causal-explanation-science.md",
       "text": "科学解释的因果方法 Causal Approaches to Scientific Explanation (Lauren Ross、James Woodward)",
       "indent": 0,
-      "order": 1625
+      "order": 1624
     },
     {
       "kind": "link",
       "path": "s/science-mechanisms.md",
       "text": "科学中的机制 Mechanisms in Science (Carl Craver、James Tabery、Phyllis Illari)",
       "indent": 0,
-      "order": 1626
+      "order": 1625
     },
     {
       "kind": "link",
       "path": "c/ceteris-paribus.md",
       "text": "其他条件不变定律 Ceteris Paribus Laws (Alexander Reutlinger、Gerhard Schurz、Andreas Hüttemann、Siegfried Jaag)",
       "indent": 0,
-      "order": 1627
+      "order": 1626
     },
     {
       "kind": "link",
       "path": "s/scientific-realism.md",
       "text": "科学实在论 Scientific Realism (Anjan Chakravartty)",
       "indent": 0,
-      "order": 1628
+      "order": 1627
     },
     {
       "kind": "link",
       "path": "s/structural-realism.md",
       "text": "结构实在论 Structural Realism (James Ladyman)",
       "indent": 0,
-      "order": 1629
+      "order": 1628
     },
     {
       "kind": "link",
       "path": "r/realism-theory-change.md",
       "text": "实在论与科学中的理论变革 Realism and Theory Change in Science (Stathis Psillos)",
       "indent": 0,
-      "order": 1630
+      "order": 1629
     },
     {
       "kind": "link",
       "path": "c/constructive-empiricism.md",
       "text": "建构经验论 Constructive Empiricism (Chad Mohler、Bradley Monton)",
       "indent": 0,
-      "order": 1631
+      "order": 1630
     },
     {
       "kind": "link",
       "path": "s/scientific-underdetermination.md",
       "text": "科学理论的非充分决定性 Underdetermination of Scientific Theory (Kyle Stanford)",
       "indent": 0,
-      "order": 1632
+      "order": 1631
     },
     {
       "kind": "link",
       "path": "t/theoretical-terms-science.md",
       "text": "科学中的理论术语 Theoretical Terms in Science (Holger Andreas)",
       "indent": 0,
-      "order": 1633
+      "order": 1632
     },
     {
       "kind": "link",
       "path": "s/science-theory-observation.md",
       "text": "科学中的理论与观察 Theory and Observation in Science (Nora Mills Boyd、James Bogen)",
       "indent": 0,
-      "order": 1634
+      "order": 1633
     },
     {
       "kind": "link",
       "path": "s/scientific-reduction.md",
       "text": "科学还原 Scientific Reduction (Raphael van Riel、Robert Van Gulick)",
       "indent": 0,
-      "order": 1635
+      "order": 1634
     },
     {
       "kind": "link",
       "path": "m/models-science.md",
       "text": "科学模型 Models in Science (Roman Frigg、Stephan Hartmann)",
       "indent": 0,
-      "order": 1636
+      "order": 1635
     },
     {
       "kind": "link",
       "path": "s/structure-scientific-theories.md",
       "text": "科学理论的结构 The Structure of Scientific Theories (Rasmus Grønfeldt Winther)",
       "indent": 0,
-      "order": 1637
+      "order": 1636
     },
     {
       "kind": "link",
       "path": "s/scientific-representation.md",
       "text": "科学表征 Scientific Representation (Roman Frigg、James Nguyen)",
       "indent": 0,
-      "order": 1638
+      "order": 1637
     },
     {
       "kind": "link",
       "path": "l/laws-of-nature.md",
       "text": "自然律 Laws of Nature (John W. Carroll)",
       "indent": 0,
-      "order": 1639
+      "order": 1638
     },
     {
       "kind": "link",
       "path": "s/simulations-science.md",
       "text": "科学中的计算机仿真 Computer Simulations in Science (Eric Winsberg、Ramon Alvarado)",
       "indent": 0,
-      "order": 1640
+      "order": 1639
     },
     {
       "kind": "link",
       "path": "a/agent-modeling-philscience.md",
       "text": "科学哲学中基于主体的建模 Agent-Based Modeling in the Philosophy of Science (Dunja Šešelja)",
       "indent": 0,
-      "order": 1641
+      "order": 1640
     },
     {
       "kind": "link",
       "path": "p/physics-experiment.md",
       "text": "物理学中的实验 Experiment in Physics (Allan Franklin、Slobodan Perovic)",
       "indent": 0,
-      "order": 1642
+      "order": 1641
     },
     {
       "kind": "link",
       "path": "m/measurement-science.md",
       "text": "科学中的测量 Measurement in Science (Eran Tal)",
       "indent": 0,
-      "order": 1643
+      "order": 1642
     },
     {
       "kind": "link",
       "path": "s/scientific-progress.md",
       "text": "科学进步 Scientific Progress (Ilkka Niiniluoto)",
       "indent": 0,
-      "order": 1644
+      "order": 1643
     },
     {
       "kind": "link",
       "path": "s/scientific-revolutions.md",
       "text": "科学革命 Scientific Revolutions (Thomas Nickles)",
       "indent": 0,
-      "order": 1645
+      "order": 1644
     },
     {
       "kind": "link",
       "path": "r/rationality-historicist.md",
       "text": "科学合理性的历史主义理论 Historicist Theories of Scientific Rationality (Thomas Nickles)",
+      "indent": 0,
+      "order": 1645
+    },
+    {
+      "kind": "link",
+      "path": "t/truthlikeness.md",
+      "text": "似真性 Truthlikeness (Graham Oddie、Gustavo Cevolani)",
       "indent": 0,
       "order": 1646
     },
@@ -13672,15 +13672,15 @@
         ""
       ],
       [
-        85,
+        84,
         ""
       ],
       [
-        85,
+        84,
         "##### 亚历山大里亚与晚期评注"
       ],
       [
-        85,
+        84,
         ""
       ],
       [
@@ -14368,6 +14368,18 @@
         ""
       ],
       [
+        163,
+        ""
+      ],
+      [
+        163,
+        "#### 拜占庭新柏拉图主义"
+      ],
+      [
+        163,
+        ""
+      ],
+      [
         164,
         ""
       ],
@@ -14408,36 +14420,40 @@
         ""
       ],
       [
-        170,
+        169,
         ""
       ],
       [
-        170,
+        169,
         "##### 推理与证明理论"
       ],
       [
-        170,
+        169,
         ""
       ],
       [
-        173,
+        172,
         ""
       ],
       [
-        173,
+        172,
         "##### 词项与语义理论"
       ],
       [
-        173,
+        172,
         ""
       ],
       [
-        176,
+        175,
         ""
       ],
       [
-        176,
+        175,
         "#### 形而上学"
+      ],
+      [
+        175,
+        ""
       ],
       [
         176,
@@ -14676,39 +14692,39 @@
         ""
       ],
       [
-        213,
+        212,
         ""
       ],
       [
-        213,
+        212,
         "##### 伊比利亚经院哲学"
       ],
       [
-        213,
+        212,
         ""
       ],
       [
-        216,
+        215,
         ""
       ],
       [
-        216,
+        215,
         "##### 总论"
       ],
       [
+        215,
+        ""
+      ],
+      [
         216,
         ""
       ],
       [
-        217,
-        ""
-      ],
-      [
-        217,
+        216,
         "### 宗教改革"
       ],
       [
-        217,
+        216,
         ""
       ],
       [
@@ -15136,35 +15152,35 @@
         ""
       ],
       [
-        317,
+        316,
         ""
       ],
       [
-        317,
+        316,
         "##### 19 世纪苏格兰哲学"
       ],
       [
+        316,
+        ""
+      ],
+      [
         317,
         ""
       ],
       [
-        318,
-        ""
-      ],
-      [
-        318,
+        317,
         "#### 英国道德哲学与宗教哲学"
       ],
       [
-        318,
+        317,
         ""
       ],
       [
-        318,
+        317,
         "##### 道德感与理性主义伦理学"
       ],
       [
-        318,
+        317,
         ""
       ],
       [
@@ -15180,76 +15196,80 @@
         ""
       ],
       [
-        325,
+        324,
         ""
       ],
       [
-        325,
+        324,
         "##### 联想主义与女性哲学"
       ],
       [
-        325,
+        324,
         ""
       ],
       [
-        327,
+        326,
         ""
       ],
       [
-        327,
+        326,
         "### 启蒙运动"
       ],
       [
-        329,
+        328,
         ""
       ],
       [
-        329,
+        328,
         "#### 法国启蒙"
       ],
       [
-        329,
+        328,
         ""
       ],
       [
-        329,
+        328,
         "##### 启蒙总论与百科全书派"
       ],
       [
-        329,
+        328,
         ""
       ],
       [
-        332,
+        331,
         ""
       ],
       [
-        332,
+        331,
         "##### 政治与社会理论"
       ],
       [
-        332,
+        331,
         ""
       ],
       [
-        334,
+        333,
         ""
       ],
       [
-        334,
+        333,
         "##### 感性主义与知识论"
       ],
       [
-        334,
+        333,
         ""
       ],
       [
-        338,
+        337,
         ""
       ],
       [
-        338,
+        337,
         "#### 苏格兰启蒙"
+      ],
+      [
+        337,
+        ""
       ],
       [
         338,
@@ -15276,22 +15296,34 @@
         ""
       ],
       [
-        341,
+        340,
         ""
       ],
       [
-        341,
+        340,
         "#### 德国启蒙"
       ],
       [
-        341,
+        340,
         ""
       ],
       [
-        341,
+        340,
         "##### 前康德德国哲学"
       ],
       [
+        340,
+        ""
+      ],
+      [
+        341,
+        ""
+      ],
+      [
+        341,
+        "##### 哈曼"
+      ],
+      [
         341,
         ""
       ],
@@ -15301,54 +15333,54 @@
       ],
       [
         342,
-        "##### 哈曼"
+        "#### 自然法与社会契约"
       ],
       [
         342,
         ""
       ],
       [
-        343,
-        ""
-      ],
-      [
-        343,
-        "#### 自然法与社会契约"
-      ],
-      [
-        343,
-        ""
-      ],
-      [
-        343,
+        342,
         "##### 自然法"
       ],
       [
-        343,
+        342,
         ""
       ],
       [
-        345,
+        344,
         ""
       ],
       [
-        345,
+        344,
         "##### 社会契约与革命"
       ],
       [
-        345,
+        344,
         ""
       ],
       [
-        348,
+        347,
         ""
       ],
       [
-        348,
+        347,
         "##### 女性权利与共和主义"
       ],
       [
-        348,
+        347,
+        ""
+      ],
+      [
+        351,
+        ""
+      ],
+      [
+        351,
+        "### 北美哲学"
+      ],
+      [
+        351,
         ""
       ],
       [
@@ -16028,15 +16060,15 @@
         ""
       ],
       [
-        454,
+        455,
         ""
       ],
       [
-        454,
+        455,
         "#### 新实在论"
       ],
       [
-        454,
+        455,
         ""
       ],
       [
@@ -16232,35 +16264,27 @@
         ""
       ],
       [
-        507,
+        508,
+        ""
+      ],
+      [
+        508,
         "##### 刘易斯"
       ],
       [
-        507,
+        508,
         ""
       ],
       [
-        509,
+        510,
         ""
       ],
       [
-        509,
+        510,
         "##### 剑桥与牛津"
       ],
       [
-        509,
-        ""
-      ],
-      [
-        511,
-        ""
-      ],
-      [
-        511,
-        "##### 澳洲实在论"
-      ],
-      [
-        511,
+        510,
         ""
       ],
       [
@@ -17120,43 +17144,47 @@
         ""
       ],
       [
-        607,
+        610,
+        ""
+      ],
+      [
+        610,
         "##### 翻译与百科全书"
       ],
       [
-        607,
+        610,
         ""
       ],
       [
-        609,
+        612,
         ""
       ],
       [
-        609,
+        612,
         "##### 亚里士多德主义及其批评"
       ],
       [
-        609,
-        ""
-      ],
-      [
         612,
         ""
       ],
       [
-        612,
+        615,
+        ""
+      ],
+      [
+        615,
         "#### 15 世纪"
       ],
       [
-        612,
+        615,
         ""
       ],
       [
-        612,
+        615,
         "##### 伊比利亚的教义与论战"
       ],
       [
-        612,
+        615,
         ""
       ],
       [
@@ -18497,122 +18525,110 @@
       ],
       [
         754,
-        "#### 19 世纪先驱"
+        "#### 18—19 世纪先驱"
       ],
       [
         754,
         ""
       ],
       [
-        757,
+        758,
         ""
       ],
       [
-        757,
+        758,
         "#### 哈莱姆文艺复兴与女性"
       ],
       [
-        757,
+        758,
         ""
       ],
       [
-        759,
+        760,
         ""
       ],
       [
-        759,
+        760,
         "#### 杜波依斯与黑人性"
       ],
       [
-        759,
+        760,
         ""
       ],
       [
-        761,
+        762,
         ""
       ],
       [
-        761,
+        762,
         "#### 法农"
       ],
       [
-        761,
-        ""
-      ],
-      [
         762,
         ""
       ],
       [
-        762,
+        763,
+        ""
+      ],
+      [
+        763,
         "### 当代"
       ],
       [
-        762,
-        ""
-      ],
-      [
         763,
         ""
       ],
       [
-        763,
-        "## 拉丁美洲哲学"
-      ],
-      [
-        763,
+        764,
         ""
       ],
       [
-        763,
+        764,
+        "## 拉丁美洲与拉丁裔哲学"
+      ],
+      [
+        764,
+        ""
+      ],
+      [
+        764,
         "### 19—20 世纪"
       ],
       [
-        763,
+        764,
         ""
       ],
       [
-        763,
+        764,
         "#### 拉美哲学总论与元哲学"
       ],
       [
-        763,
+        764,
         ""
       ],
       [
-        765,
+        766,
         ""
       ],
       [
-        765,
+        766,
         "#### 分析哲学与认识论"
       ],
       [
-        765,
+        766,
         ""
       ],
       [
-        767,
+        768,
         ""
       ],
       [
-        767,
+        768,
         "#### 国别传统"
       ],
       [
-        767,
-        ""
-      ],
-      [
-        769,
-        ""
-      ],
-      [
-        769,
-        "#### Latinx"
-      ],
-      [
-        769,
+        768,
         ""
       ],
       [
@@ -18689,794 +18705,806 @@
       ],
       [
         778,
+        "### 拉丁裔哲学"
+      ],
+      [
+        778,
+        ""
+      ],
+      [
+        779,
+        ""
+      ],
+      [
+        779,
         "# 形而上学与认识论"
       ],
       [
-        778,
+        779,
         ""
       ],
       [
-        778,
+        779,
         "## 形而上学"
       ],
       [
-        778,
+        779,
         ""
       ],
       [
-        778,
+        779,
         "### 总论与解释"
       ],
       [
-        778,
+        779,
         ""
       ],
       [
-        778,
+        779,
         "#### 形而上学与解释"
       ],
       [
-        778,
+        779,
         ""
       ],
       [
-        780,
+        781,
         ""
       ],
       [
-        780,
+        781,
         "#### 立场"
       ],
       [
-        780,
+        781,
         ""
       ],
       [
-        783,
+        784,
         ""
       ],
       [
-        783,
+        784,
         "### 属性与立场"
       ],
       [
-        783,
+        784,
         ""
       ],
       [
-        783,
+        784,
         "#### 属性理论"
       ],
       [
-        783,
+        784,
         ""
       ],
       [
-        786,
+        787,
         ""
       ],
       [
-        786,
+        787,
         "#### 立场"
       ],
       [
-        786,
+        787,
         ""
       ],
       [
-        788,
+        789,
         ""
       ],
       [
-        788,
+        789,
         "### 本体论"
       ],
       [
-        788,
+        789,
         ""
       ],
       [
-        788,
+        789,
         "#### 范畴与存在方式"
       ],
       [
-        788,
+        789,
         ""
       ],
       [
-        788,
+        789,
         "##### 存在与范畴"
       ],
       [
-        788,
+        789,
         ""
       ],
       [
-        788,
+        789,
         "###### 存在"
       ],
       [
-        788,
-        ""
-      ],
-      [
         789,
         ""
       ],
       [
-        789,
+        790,
+        ""
+      ],
+      [
+        790,
         "###### 范畴与承诺"
       ],
       [
-        789,
+        790,
         ""
       ],
       [
-        792,
+        793,
         ""
       ],
       [
-        792,
+        793,
         "##### 实体、对象与一元论"
       ],
       [
-        792,
+        793,
         ""
       ],
       [
-        795,
+        796,
         ""
       ],
       [
-        795,
+        796,
         "##### 虚无"
       ],
       [
-        795,
-        ""
-      ],
-      [
         796,
         ""
       ],
       [
-        796,
+        797,
+        ""
+      ],
+      [
+        797,
         "#### 对象、虚构与抽象"
       ],
       [
-        796,
+        797,
         ""
       ],
       [
-        796,
+        797,
         "##### 虚构与非存在"
       ],
       [
-        796,
+        797,
         ""
       ],
       [
-        796,
+        797,
         "###### 非存在对象"
       ],
       [
-        796,
-        ""
-      ],
-      [
         797,
         ""
       ],
       [
-        797,
+        798,
+        ""
+      ],
+      [
+        798,
         "###### 虚构与虚构主义"
       ],
       [
-        797,
+        798,
         ""
       ],
       [
-        800,
+        801,
         ""
       ],
       [
-        800,
+        801,
         "##### 日常对象与抽象对象"
       ],
       [
-        800,
+        801,
         ""
       ],
       [
-        802,
+        803,
         ""
       ],
       [
-        802,
+        803,
         "##### 自然类"
       ],
       [
-        802,
-        ""
-      ],
-      [
         803,
         ""
       ],
       [
-        803,
+        804,
+        ""
+      ],
+      [
+        804,
         "#### 部分、构成与边界"
       ],
       [
-        803,
+        804,
         ""
       ],
       [
-        803,
+        804,
         "##### 分体论与构成"
       ],
       [
-        803,
+        804,
         ""
       ],
       [
-        803,
+        804,
         "###### 分体论"
       ],
       [
-        803,
+        804,
         ""
       ],
       [
-        805,
+        806,
         ""
       ],
       [
-        805,
+        806,
         "###### 构成与质料"
       ],
       [
-        805,
+        806,
         ""
       ],
       [
-        807,
+        808,
         ""
       ],
       [
-        807,
+        808,
         "##### 边界、洞与模糊性"
       ],
       [
-        807,
+        808,
         ""
       ],
       [
-        807,
+        808,
         "###### 边界与洞"
       ],
       [
-        807,
+        808,
         ""
       ],
       [
-        809,
+        810,
         ""
       ],
       [
-        809,
+        810,
         "###### 模糊性"
       ],
       [
-        809,
+        810,
         ""
       ],
       [
-        811,
+        812,
         ""
       ],
       [
-        811,
+        812,
         "##### 物质名词与语言本体论"
       ],
       [
-        811,
+        812,
         ""
       ],
       [
-        813,
+        814,
         ""
       ],
       [
-        813,
+        814,
         "##### 人造物"
       ],
       [
-        813,
-        ""
-      ],
-      [
         814,
         ""
       ],
       [
-        814,
+        815,
+        ""
+      ],
+      [
+        815,
         "#### 属性、关系与依赖"
       ],
       [
-        814,
+        815,
         ""
       ],
       [
-        814,
+        815,
         "##### 属性与特普"
       ],
       [
-        814,
+        815,
         ""
       ],
       [
-        814,
+        815,
         "###### 属性理论"
       ],
       [
-        814,
+        815,
         ""
       ],
       [
-        817,
+        818,
         ""
       ],
       [
-        817,
+        818,
         "###### 特普"
       ],
       [
-        817,
-        ""
-      ],
-      [
         818,
         ""
       ],
       [
-        818,
+        819,
+        ""
+      ],
+      [
+        819,
         "##### 事态、事实与事件"
       ],
       [
-        818,
+        819,
         ""
       ],
       [
-        821,
+        822,
         ""
       ],
       [
-        821,
+        822,
         "##### 使真者与逻辑本体论"
       ],
       [
-        821,
+        822,
         ""
       ],
       [
-        823,
+        824,
         ""
       ],
       [
-        823,
+        824,
         "##### 依赖、基础与奠基"
       ],
       [
-        823,
+        824,
         ""
       ],
       [
-        823,
+        824,
         "###### 依赖与随附"
       ],
       [
-        823,
+        824,
         ""
       ],
       [
-        825,
+        826,
         ""
       ],
       [
-        825,
+        826,
         "###### 基础与奠基"
       ],
       [
-        825,
+        826,
         ""
       ],
       [
-        827,
+        828,
         ""
       ],
       [
-        827,
+        828,
         "##### 此性论"
       ],
       [
-        827,
-        ""
-      ],
-      [
         828,
         ""
       ],
       [
-        828,
+        829,
+        ""
+      ],
+      [
+        829,
         "#### 实在论与反实在论"
       ],
       [
-        828,
+        829,
         ""
       ],
       [
-        831,
+        832,
         ""
       ],
       [
-        831,
+        832,
         "#### 人物"
       ],
       [
-        831,
-        ""
-      ],
-      [
         832,
         ""
       ],
       [
-        832,
+        833,
+        ""
+      ],
+      [
+        833,
         "### 因果关系"
       ],
       [
-        832,
+        833,
         ""
       ],
       [
-        832,
+        833,
         "#### 因果理论"
       ],
       [
-        832,
+        833,
         ""
       ],
       [
-        832,
+        833,
         "##### 反事实与规律性理论"
       ],
       [
-        832,
+        833,
         ""
       ],
       [
-        834,
+        835,
         ""
       ],
       [
-        834,
+        835,
         "##### 概率与干预主义"
       ],
       [
-        834,
+        835,
         ""
       ],
       [
-        836,
+        837,
         ""
       ],
       [
-        836,
+        837,
         "##### 形而上学总论"
       ],
       [
-        836,
-        ""
-      ],
-      [
         837,
         ""
       ],
       [
-        837,
+        838,
+        ""
+      ],
+      [
+        838,
         "#### 因果模型与决定论"
       ],
       [
-        837,
+        838,
         ""
       ],
       [
-        840,
+        841,
         ""
       ],
       [
-        840,
+        841,
         "### 同一性与变化"
       ],
       [
-        840,
+        841,
         ""
       ],
       [
-        840,
+        841,
         "#### 同一性与关系"
       ],
       [
-        840,
+        841,
         ""
       ],
       [
-        840,
+        841,
         "##### 同一性理论"
       ],
       [
-        840,
+        841,
         ""
       ],
       [
-        844,
+        845,
         ""
       ],
       [
-        844,
+        845,
         "##### 类型、关系与内在属性"
       ],
       [
-        844,
+        845,
         ""
       ],
       [
-        847,
+        848,
         ""
       ],
       [
-        847,
+        848,
         "##### 变化"
       ],
       [
-        847,
-        ""
-      ],
-      [
         848,
         ""
       ],
       [
-        848,
+        849,
+        ""
+      ],
+      [
+        849,
         "#### 人格同一性"
       ],
       [
-        848,
+        849,
         ""
       ],
       [
-        848,
+        849,
         "##### 人格同一性理论"
       ],
       [
-        848,
+        849,
         ""
       ],
       [
-        850,
+        851,
         ""
       ],
       [
-        850,
+        851,
         "##### 历时同一性与伦理"
       ],
       [
-        850,
+        851,
         ""
       ],
       [
-        852,
+        853,
         ""
       ],
       [
-        852,
+        853,
         "##### 变革性体验"
       ],
       [
-        852,
-        ""
-      ],
-      [
         853,
         ""
       ],
       [
-        853,
+        854,
+        ""
+      ],
+      [
+        854,
         "### 时间与空间哲学"
       ],
       [
-        853,
+        854,
         ""
       ],
       [
-        853,
+        854,
         "#### 时间与时间部分"
       ],
       [
-        853,
+        854,
         ""
       ],
       [
-        853,
+        854,
         "##### 时间与时间性"
       ],
       [
-        853,
+        854,
         ""
       ],
       [
-        856,
+        857,
         ""
       ],
       [
-        856,
+        857,
         "##### 时间旅行与时间机器"
       ],
       [
-        856,
+        857,
         ""
       ],
       [
-        859,
+        860,
         ""
       ],
       [
-        859,
+        860,
         "##### 物理学中的时间"
       ],
       [
-        859,
+        860,
         ""
       ],
       [
-        862,
+        863,
         ""
       ],
       [
-        862,
+        863,
         "#### 空间与时空"
       ],
       [
-        862,
+        863,
         ""
       ],
       [
-        862,
+        863,
         "##### 绝对与关系理论"
       ],
       [
-        862,
+        863,
         ""
       ],
       [
-        864,
+        865,
         ""
       ],
       [
-        864,
+        865,
         "##### 惯性系与位置"
       ],
       [
-        864,
+        865,
         ""
       ],
       [
-        866,
+        867,
         ""
       ],
       [
-        866,
+        867,
         "##### 奇点与黑洞"
       ],
       [
-        866,
-        ""
-      ],
-      [
         867,
         ""
       ],
       [
-        867,
+        868,
+        ""
+      ],
+      [
+        868,
         "### 模态与可能世界"
       ],
       [
-        867,
+        868,
         ""
       ],
       [
-        867,
+        868,
         "#### 可能世界与模态"
       ],
       [
-        867,
+        868,
         ""
       ],
       [
-        870,
+        871,
         ""
       ],
       [
-        870,
+        871,
         "#### 可能对象与实在论辩论"
       ],
       [
-        870,
+        871,
         ""
       ],
       [
-        872,
+        873,
         ""
       ],
       [
-        872,
+        873,
         "### 哲学中的神秘传统"
       ],
       [
-        872,
-        ""
-      ],
-      [
         873,
         ""
       ],
       [
-        873,
+        874,
+        ""
+      ],
+      [
+        874,
         "## 认识论"
       ],
       [
-        873,
+        874,
         ""
       ],
       [
-        873,
+        874,
         "### 元认识论"
       ],
       [
-        873,
+        874,
         ""
       ],
       [
-        873,
+        874,
         "#### 元认识论与规范"
       ],
       [
-        873,
+        874,
         ""
       ],
       [
-        876,
+        877,
         ""
       ],
       [
-        876,
+        877,
         "#### 证成理论"
       ],
       [
-        876,
+        877,
         ""
       ],
       [
-        879,
+        880,
         ""
       ],
       [
-        879,
+        880,
         "#### 社会与分歧"
       ],
       [
-        879,
+        880,
         ""
       ],
       [
@@ -19728,67 +19756,67 @@
         ""
       ],
       [
-        915,
+        916,
         ""
       ],
       [
-        915,
+        916,
         "#### 直觉与自我定位"
       ],
       [
-        915,
+        916,
         ""
       ],
       [
-        917,
+        918,
         ""
       ],
       [
-        917,
+        918,
         "## 语言哲学"
       ],
       [
-        917,
+        918,
         ""
       ],
       [
-        917,
+        918,
         "### 真理理论"
       ],
       [
-        917,
+        918,
         ""
       ],
       [
-        917,
+        918,
         "#### 真理总论与实质理论"
       ],
       [
-        917,
+        918,
         ""
       ],
       [
-        923,
+        924,
         ""
       ],
       [
-        923,
+        924,
         "#### 紧缩与多元"
       ],
       [
-        923,
+        924,
         ""
       ],
       [
-        925,
+        926,
         ""
       ],
       [
-        925,
+        926,
         "#### 形式与修正理论"
       ],
       [
-        925,
+        926,
         ""
       ],
       [
@@ -20549,7 +20577,7 @@
       ],
       [
         1030,
-        "##### 先天性"
+        "##### 天赋性"
       ],
       [
         1030,
@@ -21625,7 +21653,7 @@
       ],
       [
         1157,
-        "##### 过程神学"
+        "##### 过程有神论"
       ],
       [
         1157,
@@ -23160,650 +23188,686 @@
         ""
       ],
       [
-        1363,
+        1362,
         ""
       ],
       [
-        1363,
+        1362,
         "### 社会理论与公共哲学"
       ],
       [
-        1363,
+        1362,
         ""
       ],
       [
-        1363,
+        1362,
         "#### 公共理性与善"
       ],
       [
-        1363,
+        1362,
         ""
       ],
       [
-        1363,
+        1362,
         "##### 公共理性与公共善"
       ],
       [
-        1363,
+        1362,
         ""
       ],
       [
-        1365,
+        1364,
         ""
       ],
       [
-        1365,
+        1364,
         "##### 公共物品与公开性"
       ],
       [
-        1365,
+        1364,
         ""
       ],
       [
-        1367,
+        1366,
         ""
       ],
       [
-        1367,
+        1366,
         "#### 劳动、学术与团结"
       ],
       [
-        1367,
+        1366,
         ""
       ],
       [
-        1370,
+        1369,
         ""
       ],
       [
-        1370,
+        1369,
         "### 经济哲学"
       ],
       [
-        1370,
+        1369,
         ""
       ],
       [
-        1370,
+        1369,
         "#### 经济学哲学"
       ],
       [
-        1370,
+        1369,
         ""
       ],
       [
-        1373,
+        1372,
         ""
       ],
       [
-        1373,
+        1372,
         "#### 市场、货币与正义"
       ],
       [
-        1373,
+        1372,
         ""
       ],
       [
-        1376,
+        1375,
         ""
       ],
       [
-        1376,
+        1375,
         "### 文化哲学"
       ],
       [
-        1376,
+        1375,
         ""
       ],
       [
-        1376,
+        1375,
         "#### 文化与多元文化"
       ],
       [
-        1376,
+        1375,
         ""
       ],
       [
-        1378,
+        1377,
         ""
       ],
       [
-        1378,
+        1377,
         "#### 体育"
       ],
       [
+        1377,
+        ""
+      ],
+      [
         1378,
         ""
       ],
       [
-        1379,
-        ""
-      ],
-      [
-        1379,
+        1378,
         "## 法哲学"
       ],
       [
-        1379,
+        1378,
         ""
       ],
       [
-        1379,
+        1378,
         "> 本编分五节：法概念论（法的性质与效力）、法学方法论（解释、推理、证据）、法与相邻学科、部门法哲学、惩罚与责任。"
       ],
       [
-        1379,
+        1378,
         "> 主权、战争、恐怖主义、酷刑等条目分列 政治与社会哲学／政治理论 与 价值理论／应用伦理学；本编不重复收录。"
       ],
       [
-        1379,
+        1378,
         ""
       ],
       [
-        1379,
+        1378,
         "### 法概念论"
       ],
       [
-        1379,
+        1378,
         ""
       ],
       [
-        1379,
+        1378,
         "#### 法律实证主义与自然法"
       ],
       [
-        1379,
+        1378,
         ""
       ],
       [
-        1379,
+        1378,
         "##### 实证主义与自然法"
       ],
       [
-        1379,
+        1378,
         ""
       ],
       [
-        1381,
+        1380,
         ""
       ],
       [
-        1381,
+        1380,
         "##### 奥斯丁与纯粹法理论"
       ],
       [
-        1381,
+        1380,
         ""
       ],
       [
-        1383,
+        1382,
         ""
       ],
       [
-        1383,
+        1382,
         "#### 法律本质与解释"
       ],
       [
-        1383,
+        1382,
         ""
       ],
       [
-        1383,
+        1382,
         "##### 法律的性质与解释"
       ],
       [
-        1383,
+        1382,
         ""
       ],
       [
-        1386,
+        1385,
         ""
       ],
       [
-        1386,
+        1385,
         "##### 法律权利与义务"
       ],
       [
-        1386,
+        1385,
         ""
       ],
       [
-        1388,
+        1387,
         ""
       ],
       [
-        1388,
+        1387,
         "#### 法治与界限"
       ],
       [
-        1388,
+        1387,
         ""
       ],
       [
-        1390,
+        1389,
         ""
       ],
       [
-        1390,
+        1389,
         "### 法学方法论"
       ],
       [
-        1390,
+        1389,
         ""
       ],
       [
-        1390,
+        1389,
         "#### 法律推理与解释"
       ],
       [
-        1390,
+        1389,
         ""
       ],
       [
-        1393,
+        1392,
         ""
       ],
       [
-        1393,
+        1392,
         "#### 证据与概率"
       ],
       [
-        1393,
+        1392,
         ""
       ],
       [
-        1395,
+        1394,
         ""
       ],
       [
-        1395,
+        1394,
         "### 法与相邻学科"
       ],
       [
-        1395,
+        1394,
         ""
       ],
       [
-        1395,
+        1394,
         "#### 法律与语言"
       ],
       [
-        1395,
+        1394,
         ""
       ],
       [
-        1397,
+        1396,
         ""
       ],
       [
-        1397,
+        1396,
         "#### 法经济学与实验法理学"
       ],
       [
-        1397,
+        1396,
         ""
       ],
       [
-        1399,
+        1398,
         ""
       ],
       [
-        1399,
+        1398,
         "### 部门法哲学"
       ],
       [
-        1399,
+        1398,
         ""
       ],
       [
-        1399,
+        1398,
         "#### 私法"
       ],
       [
-        1399,
+        1398,
         ""
       ],
       [
-        1401,
+        1400,
         ""
       ],
       [
-        1401,
+        1400,
         "#### 公法与刑法"
       ],
       [
-        1401,
+        1400,
         ""
       ],
       [
-        1404,
+        1403,
         ""
       ],
       [
-        1404,
+        1403,
         "### 惩罚与责任"
       ],
       [
-        1404,
+        1403,
         ""
       ],
       [
-        1404,
+        1403,
         "#### 惩罚"
       ],
       [
-        1404,
+        1403,
         ""
       ],
       [
-        1406,
+        1405,
         ""
       ],
       [
-        1406,
+        1405,
         "#### 自卫"
       ],
       [
+        1405,
+        ""
+      ],
+      [
         1406,
         ""
       ],
       [
-        1407,
-        ""
-      ],
-      [
-        1407,
+        1406,
         "## 美学"
       ],
       [
-        1407,
+        1406,
         ""
       ],
       [
-        1407,
+        1406,
         "### 美学总论与理论"
       ],
       [
-        1407,
+        1406,
         ""
       ],
       [
-        1407,
+        1406,
         "#### 美与审美经验"
       ],
       [
-        1407,
+        1406,
         ""
       ],
       [
-        1410,
+        1409,
         ""
       ],
       [
-        1410,
+        1409,
         "#### 审美判断与证言"
       ],
       [
-        1410,
+        1409,
         ""
       ],
       [
-        1412,
+        1411,
         ""
       ],
       [
-        1412,
+        1411,
         "#### 想象、悲剧与幽默"
       ],
       [
-        1412,
+        1411,
         ""
       ],
       [
-        1415,
+        1414,
         ""
       ],
       [
-        1415,
+        1414,
         "### 美学史"
       ],
       [
-        1415,
+        1414,
         ""
       ],
       [
-        1415,
+        1414,
         "#### 18 世纪美学"
       ],
       [
-        1415,
+        1414,
         ""
       ],
       [
-        1418,
+        1417,
         ""
       ],
       [
-        1418,
+        1417,
         "#### 19 世纪美学"
       ],
       [
+        1417,
+        ""
+      ],
+      [
         1418,
         ""
       ],
       [
-        1419,
-        ""
-      ],
-      [
-        1419,
+        1418,
         "### 跨学科美学"
       ],
       [
-        1419,
+        1418,
         ""
       ],
       [
-        1419,
+        1418,
         "#### 认知科学与种族"
       ],
       [
-        1419,
+        1418,
         ""
       ],
       [
-        1421,
+        1420,
         ""
       ],
       [
-        1421,
+        1420,
         "#### 批判、日常与环境"
       ],
       [
-        1421,
+        1420,
         ""
       ],
       [
-        1421,
+        1420,
         "##### 批判与环境"
       ],
       [
-        1421,
+        1420,
         ""
       ],
       [
-        1423,
+        1422,
         ""
       ],
       [
-        1423,
+        1422,
         "##### 日常与存在主义"
       ],
       [
-        1423,
+        1422,
         ""
       ],
       [
-        1425,
+        1424,
         ""
       ],
       [
-        1425,
+        1424,
         "### 艺术哲学"
       ],
       [
-        1425,
+        1424,
         ""
       ],
       [
-        1425,
+        1424,
         "#### 艺术总论与定义"
       ],
       [
-        1425,
+        1424,
         ""
       ],
       [
-        1425,
+        1424,
         "##### 艺术定义与本体论"
       ],
       [
-        1425,
+        1424,
         ""
       ],
       [
-        1427,
+        1426,
         ""
       ],
       [
-        1427,
+        1426,
         "##### 艺术与伦理"
       ],
       [
+        1426,
+        ""
+      ],
+      [
         1427,
         ""
       ],
       [
-        1428,
-        ""
-      ],
-      [
-        1428,
+        1427,
         "##### 观念艺术与创造力"
       ],
       [
-        1428,
+        1427,
         ""
       ],
       [
-        1430,
+        1429,
         ""
       ],
       [
-        1430,
+        1429,
         "##### 实验美学"
       ],
       [
+        1429,
+        ""
+      ],
+      [
         1430,
         ""
       ],
       [
-        1431,
-        ""
-      ],
-      [
-        1431,
+        1430,
         "#### 各艺术门类"
       ],
       [
-        1431,
+        1430,
         ""
       ],
       [
-        1431,
+        1430,
         "##### 音乐哲学与音乐史"
       ],
       [
-        1431,
+        1430,
         ""
       ],
       [
-        1434,
+        1433,
         ""
       ],
       [
-        1434,
+        1433,
         "##### 电影、戏剧与舞蹈"
       ],
       [
-        1434,
+        1433,
         ""
       ],
       [
-        1437,
+        1436,
         ""
       ],
       [
-        1437,
+        1436,
         "##### 建筑与数字艺术"
       ],
       [
-        1437,
+        1436,
         ""
       ],
       [
-        1439,
+        1438,
         ""
       ],
       [
-        1439,
+        1438,
         "#### 美学理论家"
       ],
       [
-        1439,
+        1438,
         ""
       ],
       [
-        1441,
+        1440,
         ""
       ],
       [
-        1441,
+        1440,
         "#### 虚构、描绘与情感"
       ],
       [
-        1441,
+        1440,
         ""
       ],
       [
-        1441,
+        1440,
         "##### 虚构与情感"
       ],
       [
-        1441,
+        1440,
         ""
       ],
       [
-        1443,
+        1442,
         ""
       ],
       [
-        1443,
+        1442,
         "##### 描绘与悬疑"
       ],
       [
-        1443,
+        1442,
         ""
       ],
       [
-        1445,
+        1444,
         ""
       ],
       [
-        1445,
+        1444,
         "##### 情色艺术"
       ],
       [
+        1444,
+        ""
+      ],
+      [
+        1445,
+        ""
+      ],
+      [
+        1445,
+        "## 性别、种族与性哲学"
+      ],
+      [
+        1445,
+        ""
+      ],
+      [
+        1445,
+        "### 女性主义理论"
+      ],
+      [
+        1445,
+        ""
+      ],
+      [
+        1445,
+        "#### 女性主义总论"
+      ],
+      [
+        1445,
+        ""
+      ],
+      [
+        1445,
+        "##### 女性主义哲学总论"
+      ],
+      [
         1445,
         ""
       ],
@@ -23813,365 +23877,341 @@
       ],
       [
         1446,
-        "## 性别、种族与性哲学"
-      ],
-      [
-        1446,
-        ""
-      ],
-      [
-        1446,
-        "### 女性主义理论"
-      ],
-      [
-        1446,
-        ""
-      ],
-      [
-        1446,
-        "#### 女性主义总论"
-      ],
-      [
-        1446,
-        ""
-      ],
-      [
-        1446,
-        "##### 女性主义哲学总论"
-      ],
-      [
-        1446,
-        ""
-      ],
-      [
-        1447,
-        ""
-      ],
-      [
-        1447,
         "##### 分析、欧陆与实用主义"
       ],
       [
-        1447,
+        1446,
         ""
       ],
       [
-        1450,
+        1449,
         ""
       ],
       [
-        1450,
+        1449,
         "##### 流派交汇"
       ],
       [
-        1450,
+        1449,
         ""
       ],
       [
-        1452,
+        1451,
         ""
       ],
       [
-        1452,
+        1451,
         "#### 女性主义伦理学与政治"
       ],
       [
-        1452,
+        1451,
         ""
       ],
       [
-        1452,
+        1451,
         "##### 伦理学与生命伦理"
       ],
       [
-        1452,
+        1451,
         ""
       ],
       [
-        1454,
+        1453,
         ""
       ],
       [
-        1454,
+        1453,
         "##### 政治与自由主义"
       ],
       [
-        1454,
+        1453,
         ""
       ],
       [
-        1456,
+        1455,
         ""
       ],
       [
-        1456,
+        1455,
         "##### 道德心理学"
       ],
       [
+        1455,
+        ""
+      ],
+      [
         1456,
         ""
       ],
       [
-        1457,
-        ""
-      ],
-      [
-        1457,
+        1456,
         "#### 女性主义认识论与科学"
       ],
       [
-        1457,
+        1456,
         ""
       ],
       [
-        1457,
+        1456,
         "##### 认识论与社会认识论"
       ],
       [
-        1457,
+        1456,
         ""
       ],
       [
-        1459,
+        1458,
         ""
       ],
       [
-        1459,
+        1458,
         "##### 科学与生物学"
       ],
       [
-        1459,
+        1458,
         ""
       ],
       [
-        1461,
+        1460,
         ""
       ],
       [
-        1461,
+        1460,
         "#### 女性主义形而上学与语言"
       ],
       [
-        1461,
+        1460,
         ""
       ],
       [
-        1464,
+        1463,
         ""
       ],
       [
-        1464,
+        1463,
         "#### 女性主义专题"
       ],
       [
-        1464,
+        1463,
         ""
       ],
       [
-        1464,
+        1463,
         "##### 美学与环境"
       ],
       [
-        1464,
+        1463,
         ""
       ],
       [
-        1466,
+        1465,
         ""
       ],
       [
-        1466,
+        1465,
         "##### 论证、残疾与全球化"
       ],
       [
-        1466,
+        1465,
         ""
       ],
       [
-        1469,
+        1468,
         ""
       ],
       [
-        1469,
+        1468,
         "##### 家庭、法律与宗教"
       ],
       [
-        1469,
+        1468,
         ""
       ],
       [
-        1472,
+        1471,
         ""
       ],
       [
-        1472,
+        1471,
         "##### 精神分析与历史"
       ],
       [
-        1472,
+        1471,
         ""
       ],
       [
-        1474,
+        1473,
         ""
       ],
       [
-        1474,
+        1473,
         "### 性别与酷儿哲学"
       ],
       [
-        1474,
+        1473,
         ""
       ],
       [
-        1474,
+        1473,
         "#### 性与性别"
       ],
       [
-        1474,
+        1473,
         ""
       ],
       [
-        1477,
+        1476,
         ""
       ],
       [
-        1477,
+        1476,
         "#### 女性主义视角"
       ],
       [
-        1477,
+        1476,
         ""
       ],
       [
-        1477,
+        1476,
         "##### 自主、阶级与物化"
       ],
       [
-        1477,
+        1476,
         ""
       ],
       [
-        1480,
+        1479,
         ""
       ],
       [
-        1480,
+        1479,
         "##### 权力、身体与自我"
       ],
       [
-        1480,
+        1479,
         ""
       ],
       [
-        1483,
+        1482,
         ""
       ],
       [
-        1483,
+        1482,
         "##### 跨性别议题"
       ],
       [
+        1482,
+        ""
+      ],
+      [
         1483,
         ""
       ],
       [
-        1484,
-        ""
-      ],
-      [
-        1484,
+        1483,
         "### 性哲学"
       ],
       [
-        1484,
+        1483,
         ""
       ],
       [
-        1484,
+        1483,
         "#### 性与色情"
       ],
       [
-        1484,
+        1483,
         ""
       ],
       [
-        1486,
+        1485,
         ""
       ],
       [
-        1486,
+        1485,
         "#### 女性主义视角"
       ],
       [
-        1486,
+        1485,
         ""
       ],
       [
-        1488,
+        1487,
         ""
       ],
       [
-        1488,
+        1487,
         "# 科学、逻辑与数学"
       ],
       [
-        1488,
+        1487,
         ""
       ],
       [
-        1488,
+        1487,
         "## 逻辑学与逻辑哲学"
       ],
       [
-        1488,
+        1487,
         ""
       ],
       [
-        1488,
+        1487,
         "### 逻辑史与逻辑学家"
       ],
       [
-        1488,
+        1487,
         ""
       ],
       [
-        1488,
+        1487,
         "#### 逻辑学家"
       ],
       [
-        1488,
+        1487,
         ""
       ],
       [
-        1488,
+        1487,
         "##### 数理逻辑与基础"
       ],
       [
-        1488,
+        1487,
         ""
       ],
       [
-        1497,
+        1496,
         ""
       ],
       [
-        1497,
+        1496,
         "##### 模态与道义逻辑"
       ],
       [
-        1497,
+        1496,
         ""
       ],
       [
-        1500,
+        1499,
         ""
       ],
       [
-        1500,
+        1499,
         "##### 代数逻辑与学派"
       ],
       [
+        1499,
+        ""
+      ],
+      [
+        1500,
+        ""
+      ],
+      [
+        1500,
+        "##### 直觉主义"
+      ],
+      [
         1500,
         ""
       ],
@@ -24181,30 +24221,22 @@
       ],
       [
         1501,
-        "##### 直觉主义"
+        "#### 逻辑史"
       ],
       [
         1501,
         ""
       ],
       [
-        1502,
-        ""
-      ],
-      [
-        1502,
-        "#### 逻辑史"
-      ],
-      [
-        1502,
-        ""
-      ],
-      [
-        1502,
+        1501,
         "##### 学派与学科形成"
       ],
       [
-        1502,
+        1501,
+        ""
+      ],
+      [
+        1506,
         ""
       ],
       [
@@ -24212,68 +24244,76 @@
         ""
       ],
       [
-        1508,
-        ""
-      ],
-      [
-        1508,
+        1507,
         "##### 心理主义与条件句"
       ],
       [
-        1508,
+        1507,
         ""
       ],
       [
-        1510,
+        1509,
         ""
       ],
       [
-        1510,
+        1509,
         "### 经典逻辑与传统逻辑"
       ],
       [
-        1510,
+        1509,
         ""
       ],
       [
-        1510,
+        1509,
         ">"
       ],
       [
-        1510,
+        1509,
         "> 本节涵盖：同一律、排中律、无矛盾律(矛盾律)、充足理由律、一阶逻辑【谓词逻辑】、演绎逻辑、词项逻辑"
       ],
       [
-        1510,
+        1509,
         ""
       ],
       [
-        1510,
+        1509,
         "#### 经典逻辑总论"
       ],
       [
-        1510,
+        1509,
         ""
       ],
       [
-        1510,
+        1509,
         "##### 经典逻辑与命题逻辑"
       ],
       [
-        1510,
+        1509,
         ""
       ],
       [
-        1512,
+        1511,
         ""
       ],
       [
-        1512,
+        1511,
         "##### 连接词、常项与演绎"
       ],
       [
-        1512,
+        1511,
         ""
+      ],
+      [
+        1515,
+        ""
+      ],
+      [
+        1516,
+        ""
+      ],
+      [
+        1516,
+        "##### 传统逻辑方阵"
       ],
       [
         1516,
@@ -24285,346 +24325,338 @@
       ],
       [
         1517,
-        "##### 传统逻辑方阵"
+        "#### 量化与条件"
       ],
       [
         1517,
         ""
       ],
       [
-        1518,
-        ""
-      ],
-      [
-        1518,
-        "#### 量化与条件"
-      ],
-      [
-        1518,
-        ""
-      ],
-      [
-        1518,
+        1517,
         "##### 量化与充分必要"
       ],
       [
-        1518,
+        1517,
         ""
       ],
       [
-        1520,
+        1519,
         ""
       ],
       [
-        1520,
+        1519,
         "##### 代数与无穷逻辑"
       ],
       [
-        1520,
+        1519,
         ""
       ],
       [
-        1522,
+        1521,
         ""
       ],
       [
-        1522,
+        1521,
         "##### 动态逻辑"
       ],
       [
+        1521,
+        ""
+      ],
+      [
         1522,
         ""
       ],
       [
-        1523,
-        ""
-      ],
-      [
-        1523,
+        1522,
         "### 非经典逻辑"
       ],
       [
-        1523,
+        1522,
         ""
       ],
       [
-        1523,
+        1522,
         "#### 模态与时态"
       ],
       [
-        1523,
+        1522,
         ""
       ],
       [
-        1523,
+        1522,
         "##### 模态与时态逻辑"
       ],
       [
-        1523,
+        1522,
         ""
       ],
       [
-        1526,
+        1525,
         ""
       ],
       [
-        1526,
+        1525,
         "##### 分支时间与未来偶然"
       ],
       [
-        1526,
+        1525,
         ""
       ],
       [
-        1528,
+        1527,
         ""
       ],
       [
-        1528,
+        1527,
         "##### 多模态哲学"
       ],
       [
+        1527,
+        ""
+      ],
+      [
         1528,
         ""
       ],
       [
-        1529,
-        ""
-      ],
-      [
-        1529,
+        1528,
         "#### 直觉主义与构造"
       ],
       [
-        1529,
+        1528,
         ""
       ],
       [
-        1529,
+        1528,
         "##### 直觉主义与子结构"
       ],
       [
-        1529,
+        1528,
         ""
       ],
       [
-        1532,
+        1531,
         ""
       ],
       [
-        1532,
+        1531,
         "##### 多值与模糊"
       ],
       [
-        1532,
+        1531,
         ""
       ],
       [
-        1534,
+        1533,
         ""
       ],
       [
-        1534,
+        1533,
         "#### 认识论与动态"
       ],
       [
-        1534,
+        1533,
         ""
       ],
       [
-        1534,
+        1533,
         "##### 认知与动态"
       ],
       [
-        1534,
+        1533,
         ""
       ],
       [
-        1536,
+        1535,
         ""
       ],
       [
-        1536,
+        1535,
         "##### 确证、可证性与对话"
       ],
       [
-        1536,
+        1535,
         ""
       ],
       [
-        1539,
+        1538,
         ""
       ],
       [
-        1539,
+        1538,
         "#### 相干、次协调与依赖"
       ],
       [
-        1539,
+        1538,
         ""
       ],
       [
-        1539,
+        1538,
         "##### 相干与次协调"
       ],
       [
-        1539,
+        1538,
         ""
       ],
       [
-        1542,
+        1541,
         ""
       ],
       [
-        1542,
+        1541,
         "##### 依赖与友好逻辑"
       ],
       [
-        1542,
+        1541,
         ""
       ],
       [
-        1544,
+        1543,
         ""
       ],
       [
-        1544,
+        1543,
         "##### 自由逻辑"
       ],
       [
+        1543,
+        ""
+      ],
+      [
         1544,
         ""
       ],
       [
-        1545,
-        ""
-      ],
-      [
-        1545,
+        1544,
         "#### 量词与高阶"
       ],
       [
-        1545,
+        1544,
         ""
       ],
       [
-        1545,
+        1544,
         "##### 高阶与广义量词"
       ],
       [
-        1545,
+        1544,
         ""
       ],
       [
-        1548,
+        1547,
         ""
       ],
       [
-        1548,
+        1547,
         "##### 多类与内涵"
       ],
       [
-        1548,
+        1547,
         ""
       ],
       [
-        1550,
+        1549,
         ""
       ],
       [
-        1550,
+        1549,
         "##### 超内涵性"
       ],
       [
+        1549,
+        ""
+      ],
+      [
         1550,
         ""
       ],
       [
-        1551,
-        ""
-      ],
-      [
-        1551,
+        1550,
         "#### 游戏与语义"
       ],
       [
-        1551,
+        1550,
         ""
       ],
       [
-        1551,
+        1550,
         "##### 逻辑与博弈"
       ],
       [
-        1551,
+        1550,
         ""
       ],
       [
-        1554,
+        1553,
         ""
       ],
       [
-        1554,
+        1553,
         "##### 语义与语法"
       ],
       [
-        1554,
+        1553,
         ""
       ],
       [
-        1556,
+        1555,
         ""
       ],
       [
-        1556,
+        1555,
         "##### 合并逻辑"
       ],
       [
+        1555,
+        ""
+      ],
+      [
         1556,
         ""
       ],
       [
-        1557,
-        ""
-      ],
-      [
-        1557,
+        1556,
         "#### 专题"
       ],
       [
-        1557,
+        1556,
         ""
       ],
       [
-        1557,
+        1556,
         "##### 真值与真理"
       ],
       [
-        1557,
+        1556,
         ""
       ],
       [
-        1560,
+        1559,
         ""
       ],
       [
-        1560,
+        1559,
         "##### 非单调与行动"
       ],
       [
-        1560,
+        1559,
         ""
       ],
       [
-        1562,
+        1561,
         ""
       ],
       [
-        1562,
+        1561,
         "##### 条件、模糊与道义"
       ],
       [
-        1562,
+        1561,
+        ""
+      ],
+      [
+        1564,
         ""
       ],
       [
@@ -24632,574 +24664,582 @@
         ""
       ],
       [
-        1566,
-        ""
-      ],
-      [
-        1566,
+        1565,
         "### 数理逻辑与数学基础"
       ],
       [
-        1566,
+        1565,
         ""
       ],
       [
-        1566,
+        1565,
         "#### 集合论"
       ],
       [
-        1566,
+        1565,
         ""
       ],
       [
-        1566,
+        1565,
         "##### 集合论总论与历史"
       ],
       [
-        1566,
+        1565,
         ""
       ],
       [
-        1569,
+        1568,
         ""
       ],
       [
-        1569,
+        1568,
         "##### 替代与构造集合论"
       ],
       [
-        1569,
+        1568,
         ""
       ],
       [
-        1572,
+        1571,
         ""
       ],
       [
-        1572,
+        1571,
         "##### 连续统与大基数"
       ],
       [
-        1572,
+        1571,
         ""
       ],
       [
-        1575,
+        1574,
         ""
       ],
       [
-        1575,
+        1574,
         "#### 模型论与证明论"
       ],
       [
-        1575,
+        1574,
         ""
       ],
       [
-        1575,
+        1574,
         "##### 模型论"
       ],
       [
-        1575,
+        1574,
         ""
       ],
       [
-        1577,
+        1576,
         ""
       ],
       [
-        1577,
+        1576,
         "##### 证明论与反推数学"
       ],
       [
-        1577,
+        1576,
         ""
       ],
       [
-        1580,
+        1579,
         ""
       ],
       [
-        1580,
+        1579,
         "#### 类型论与计算"
       ],
       [
-        1580,
+        1579,
         ""
       ],
       [
-        1580,
+        1579,
         "##### 类型论"
       ],
       [
-        1580,
+        1579,
         ""
       ],
       [
-        1582,
+        1581,
         ""
       ],
       [
-        1582,
+        1581,
         "##### λ 演算与组合逻辑"
       ],
       [
-        1582,
+        1581,
         ""
       ],
       [
-        1584,
+        1583,
         ""
       ],
       [
-        1584,
+        1583,
         "##### 递归与 ε 演算"
       ],
       [
-        1584,
+        1583,
         ""
       ],
       [
-        1586,
+        1585,
         ""
       ],
       [
-        1586,
+        1585,
         "#### 代数与基础"
       ],
       [
-        1586,
+        1585,
         ""
       ],
       [
-        1586,
+        1585,
         "##### 范畴论与逻辑代数"
       ],
       [
-        1586,
+        1585,
         ""
       ],
       [
-        1589,
+        1588,
         ""
       ],
       [
-        1589,
+        1588,
         "##### 逻辑主义"
       ],
       [
+        1588,
+        ""
+      ],
+      [
         1589,
         ""
       ],
       [
-        1590,
-        ""
-      ],
-      [
-        1590,
+        1589,
         "### 悖论与非形式逻辑"
       ],
       [
-        1590,
+        1589,
         ""
       ],
       [
-        1590,
+        1589,
         "#### 推理与论证"
       ],
       [
-        1590,
+        1589,
         ""
       ],
       [
-        1590,
+        1589,
         "##### 论证与非形式逻辑"
       ],
       [
-        1590,
+        1589,
         ""
       ],
       [
-        1593,
+        1592,
         ""
       ],
       [
-        1593,
+        1592,
         "##### 类比与无限倒退"
       ],
       [
-        1593,
+        1592,
         ""
       ],
       [
-        1595,
+        1594,
         ""
       ],
       [
-        1595,
+        1594,
         "#### 悖论"
       ],
       [
-        1595,
+        1594,
         ""
       ],
       [
-        1595,
+        1594,
         "##### 具体悖论"
       ],
       [
-        1595,
+        1594,
         ""
       ],
       [
-        1597,
+        1596,
         ""
       ],
       [
-        1597,
+        1596,
         "##### 悖论与矛盾总论"
       ],
       [
-        1597,
+        1596,
         ""
       ],
       [
-        1599,
+        1598,
         ""
       ],
       [
-        1599,
+        1598,
         "#### 逻辑后承与概率"
       ],
       [
-        1599,
+        1598,
         ""
       ],
       [
-        1599,
+        1598,
         "##### 后承与概率"
       ],
       [
-        1599,
+        1598,
         ""
       ],
       [
-        1601,
+        1600,
         ""
       ],
       [
-        1601,
+        1600,
         "##### 归纳与规范"
       ],
       [
-        1601,
+        1600,
         ""
       ],
       [
-        1603,
+        1602,
         ""
       ],
       [
-        1603,
+        1602,
         "## 一般科学哲学"
       ],
       [
-        1603,
+        1602,
         ""
       ],
       [
-        1603,
+        1602,
         "> 维也纳学派、马赫主义并见 西方哲学史／现代哲学／实证主义与科学主义；此处只收以科学哲学名家的学派与人物。"
       ],
       [
-        1603,
+        1602,
         "> 女性主义科学哲学并见 价值理论／性别、种族与性哲学／女性主义理论（女性主义对科学的观点、女性主义认识论和科学哲学、女性主义生物学哲学）。"
       ],
       [
-        1603,
+        1602,
         ""
       ],
       [
-        1603,
+        1602,
         "### 科学哲学史与学派"
       ],
       [
+        1602,
+        ""
+      ],
+      [
         1603,
         ""
       ],
       [
-        1604,
-        ""
-      ],
-      [
-        1604,
+        1603,
         "#### 批判理性主义"
       ],
       [
-        1604,
+        1603,
         ""
       ],
       [
-        1606,
+        1605,
         ""
       ],
       [
-        1606,
+        1605,
         "#### 历史主义"
       ],
       [
-        1606,
+        1605,
         ""
       ],
       [
-        1609,
+        1608,
         ""
       ],
       [
-        1609,
+        1608,
         "#### 逻辑经验主义与先驱"
       ],
       [
-        1609,
+        1608,
         ""
       ],
       [
-        1612,
+        1611,
         ""
       ],
       [
-        1612,
+        1611,
         "### 科学方法与推理"
       ],
       [
-        1612,
+        1611,
         ""
       ],
       [
-        1612,
+        1611,
         ">"
       ],
       [
-        1612,
+        1611,
         "> 本节涵盖：科学研究的方法和规范、如何建立假设、设计实验、收集数据、验证理论"
       ],
       [
-        1612,
+        1611,
         ""
       ],
       [
-        1612,
+        1611,
         "#### 科学方法"
       ],
       [
-        1612,
+        1611,
         ""
       ],
       [
-        1612,
+        1611,
         "##### 方法与发现"
       ],
       [
-        1612,
+        1611,
         ""
       ],
       [
-        1614,
+        1613,
         ""
       ],
       [
-        1614,
+        1613,
         "##### 思想实验与图表"
       ],
       [
-        1614,
+        1613,
         ""
       ],
       [
-        1616,
+        1615,
         ""
       ],
       [
-        1616,
+        1615,
         "##### 操作主义"
       ],
       [
+        1615,
+        ""
+      ],
+      [
         1616,
         ""
       ],
       [
-        1617,
-        ""
-      ],
-      [
-        1617,
+        1616,
         "#### 确证与预测"
       ],
       [
-        1617,
+        1616,
         ""
       ],
       [
-        1617,
+        1616,
         "##### 确证与贝叶斯"
       ],
       [
-        1617,
+        1616,
         ""
       ],
       [
-        1619,
+        1618,
         ""
       ],
       [
-        1619,
+        1618,
         "##### 预测与简单性"
       ],
       [
-        1619,
+        1618,
         ""
       ],
       [
-        1621,
+        1620,
         ""
       ],
       [
-        1621,
+        1620,
         "#### 划界与多元"
       ],
       [
-        1621,
+        1620,
         ""
       ],
       [
-        1624,
+        1623,
         ""
       ],
       [
-        1624,
+        1623,
         "### 科学解释"
       ],
       [
-        1624,
+        1623,
         ""
       ],
       [
-        1624,
+        1623,
         "#### 解释理论"
       ],
       [
-        1624,
+        1623,
         ""
       ],
       [
-        1626,
+        1625,
         ""
       ],
       [
-        1626,
+        1625,
         ""
       ],
       [
-        1626,
+        1625,
         "#### 机制与定律"
       ],
       [
-        1626,
+        1625,
         ""
       ],
       [
-        1628,
+        1627,
         ""
       ],
       [
-        1628,
+        1627,
         "### 科学实在论与反实在论"
       ],
       [
-        1628,
+        1627,
         ""
       ],
       [
-        1628,
+        1627,
         "#### 实在论"
       ],
       [
-        1628,
+        1627,
         ""
       ],
       [
-        1631,
+        1630,
         ""
       ],
       [
-        1631,
+        1630,
         "#### 反实在论"
       ],
       [
-        1631,
+        1630,
         ""
       ],
       [
-        1633,
+        1632,
         ""
       ],
       [
-        1633,
+        1632,
         "#### 理论与观察"
       ],
       [
-        1633,
+        1632,
         ""
       ],
       [
-        1636,
+        1635,
         ""
       ],
       [
-        1636,
+        1635,
         "### 科学理论与模型"
       ],
       [
-        1636,
+        1635,
         ""
       ],
       [
-        1636,
+        1635,
         "#### 理论与模型"
       ],
       [
-        1636,
+        1635,
         ""
       ],
       [
-        1639,
+        1638,
         ""
       ],
       [
-        1639,
+        1638,
         "#### 定律与模拟"
       ],
       [
-        1639,
+        1638,
         ""
       ],
       [
-        1642,
+        1641,
         ""
       ],
       [
-        1642,
+        1641,
         "### 科学实验与测量"
       ],
       [
-        1642,
+        1641,
         ""
       ],
       [
-        1642,
+        1641,
         "#### 实验"
       ],
       [
+        1641,
+        ""
+      ],
+      [
+        1642,
+        ""
+      ],
+      [
+        1642,
+        "#### 测量"
+      ],
+      [
         1642,
         ""
       ],
@@ -25209,30 +25249,18 @@
       ],
       [
         1643,
-        "#### 测量"
+        "### 科学进步与革命"
       ],
       [
         1643,
         ""
       ],
       [
-        1644,
-        ""
-      ],
-      [
-        1644,
-        "### 科学进步与革命"
-      ],
-      [
-        1644,
-        ""
-      ],
-      [
-        1644,
+        1643,
         "#### 进步与革命"
       ],
       [
-        1644,
+        1643,
         ""
       ],
       [
