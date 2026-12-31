@@ -245,6 +245,9 @@ pub enum CheckCommand {
         /// 台账闭合校验（D 类／三出口／证据／凭证／复核人）
         #[arg(long = "check-ledger")]
         check_ledger: Option<String>,
+        /// 显式重写 8 个入库术语报告（默认只读；门禁与 --all 永不带此旗标）
+        #[arg(long = "write-reports")]
+        write_reports: bool,
     },
     /// 流程 v2 校验；`--score findings.json` 按 ISO 5060 评分卡计分
     V2 {
@@ -576,11 +579,12 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                         pair_index,
                         std_index,
                         check_ledger,
+                        write_reports,
                     } => {
                         if let Some(path) = check_ledger {
                             crate::checks::terms::check_ledger(root, &path)
                         } else {
-                            crate::checks::terms::run_opts(
+                            crate::checks::terms::run_opts_with_write(
                                 root,
                                 &crate::checks::terms::Options {
                                     registry: registry.as_deref(),
@@ -590,6 +594,7 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                                     pair_index: pair_index.as_deref(),
                                     std_index: std_index.as_deref(),
                                 },
+                                write_reports,
                             )
                         }
                     }

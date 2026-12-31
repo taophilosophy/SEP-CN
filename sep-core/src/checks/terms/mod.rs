@@ -935,15 +935,6 @@ mod tests {
     }
 
     #[test]
-    fn write_reports_env_flag_only_accepts_one() {
-        assert!(write_reports_flag_value(Some("1")));
-        assert!(write_reports_flag_value(Some(" 1 ")));
-        assert!(!write_reports_flag_value(Some("true")));
-        assert!(!write_reports_flag_value(Some("0")));
-        assert!(!write_reports_flag_value(None));
-    }
-
-    #[test]
     fn report_paths_are_centralized_and_resolve_in_repo() {
         let paths = [
             TERM_PATHS.pair_report,

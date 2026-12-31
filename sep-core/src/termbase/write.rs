@@ -62,65 +62,10 @@ fn load(root: &Path, kind: Kind) -> Result<ParsedTbx, Envelope> {
         .map_err(|e| Envelope::new("termbase", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_PARSE", e)]))
 }
 
-/// 单写者锁租约（秒）：锁文件记录 `pid` 与 `started`（Unix 秒）；
-/// 持有进程已退出或超过租约即视为残留锁回收。
-const LOCK_LEASE_SECS: u64 = 300;
-
-fn lock_field(content: &str, key: &str) -> Option<String> {
-    content.lines().find_map(|ln| {
-        let (k, v) = ln.split_once('=')?;
-        if k.trim() == key {
-            Some(v.trim().to_string())
-        } else {
-            None
-        }
-    })
-}
-
-fn file_mtime_secs(path: &Path) -> Option<u64> {
-    let modified = fs::metadata(path).ok()?.modified().ok()?;
-    modified.duration_since(std::time::UNIX_EPOCH).ok().map(|d| d.as_secs())
-}
-
-#[cfg(unix)]
-fn pid_alive(pid: u32) -> Option<bool> {
-    if Path::new("/proc").is_dir() {
-        return Some(Path::new("/proc").join(pid.to_string()).exists());
-    }
-    let out = std::process::Command::new("kill")
-        .args(["-0", &pid.to_string()])
-        .output()
-        .ok()?;
-    Some(out.status.success())
-}
-
-#[cfg(windows)]
-fn pid_alive(pid: u32) -> Option<bool> {
-    // 不引入 unsafe WinAPI：用 tasklist 过滤 PID；输出无匹配行即进程已退出。
-    let out = std::process::Command::new("tasklist")
-        .args(["/FI", &format!("PID eq {pid}"), "/NH", "/FO", "CSV"])
-        .output()
-        .ok()?;
-    if !out.status.success() {
-        return None;
-    }
-    let text = String::from_utf8_lossy(&out.stdout);
-    let want = pid.to_string();
-    Some(text.lines().any(|line| {
-        line.split(',')
-            .nth(1)
-            .is_some_and(|col| col.trim().trim_matches('"') == want.as_str())
-    }))
-}
-
-#[cfg(not(any(unix, windows)))]
-fn pid_alive(_pid: u32) -> Option<bool> {
-    None
-}
-
-/// 单写者锁：`<file>.lock` 以 create_new 建立；退出时删除。
+/// 单写者锁：使用标准库 `File::try_lock` 句柄锁（进程退出／崩溃由内核自动释放），
+/// 锁文件常驻不删，避免删除旧 inode 后新进程另建同名文件造成双持锁（089 C12）。
 struct Lock {
-    path: PathBuf,
+    _file: fs::File,
 }
 
 impl Lock {
@@ -130,73 +75,71 @@ impl Lock {
     )]
     fn acquire(root: &Path, kind: Kind) -> Result<Self, Envelope> {
         let path = file_of(root, kind).with_extension(format!("{}.lock", kind.file_name()));
-        for attempt in 0..2 {
-            match fs::OpenOptions::new().write(true).create_new(true).open(&path) {
-                Ok(mut f) => {
-                    use std::io::Write;
-                    let body = format!("pid={}\nstarted={}\n", std::process::id(), now_unix());
-                    if let Err(e) = f.write_all(body.as_bytes()).and_then(|()| f.sync_all()) {
-                        drop(f);
-                        let _ = fs::remove_file(&path);
-                        return Err(
-                            Envelope::new("termbase", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
-                                "E_LOCK",
-                                format!("写锁失败 {}: {e}", path.display()),
-                            )]),
-                        );
-                    }
-                    return Ok(Self { path });
+        if let Some(parent) = path.parent()
+            && let Err(e) = fs::create_dir_all(parent)
+        {
+            return Err(
+                Envelope::new("termbase", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                    "E_LOCK",
+                    format!("建锁目录失败 {}: {e}", parent.display()),
+                )]),
+            );
+        }
+        let file = match fs::OpenOptions::new()
+            .read(true)
+            .write(true)
+            .create(true)
+            .truncate(false)
+            .open(&path)
+        {
+            Ok(f) => f,
+            Err(e) => {
+                return Err(
+                    Envelope::new("termbase", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                        "E_LOCK",
+                        format!("打开锁文件失败 {}: {e}", path.display()),
+                    )]),
+                );
+            }
+        };
+        match file.try_lock() {
+            Ok(()) => {
+                // 写入持有者信息仅供人工排查（锁语义由 OS 句柄保证）。
+                use std::io::{Seek, SeekFrom, Write};
+                if let Ok(mut f) = fs::OpenOptions::new().write(true).open(&path) {
+                    let _ = f.set_len(0);
+                    let _ = f.seek(SeekFrom::Start(0));
+                    let _ = writeln!(f, "pid={}\nstarted={}", std::process::id(), now_unix());
+                    let _ = f.sync_all();
                 }
-                Err(e) if e.kind() == std::io::ErrorKind::AlreadyExists => {
-                    let content = fs::read_to_string(&path).unwrap_or_default();
-                    let holder = content.trim().to_string();
-                    let holder_pid = lock_field(&content, "pid").and_then(|v| v.parse::<u32>().ok());
-                    let started = lock_field(&content, "started")
-                        .and_then(|v| v.parse::<u64>().ok())
-                        .or_else(|| file_mtime_secs(&path));
-                    let age = started.map(|s| now_unix().saturating_sub(s)).unwrap_or(0);
-                    let dead = holder_pid.and_then(pid_alive) == Some(false);
-                    let expired = started.is_some_and(|s| now_unix().saturating_sub(s) >= LOCK_LEASE_SECS);
-                    if attempt == 0 && (dead || expired) {
-                        // 回收崩溃／超时残留锁，随后重试一次 create_new（并发回收仅一方成功）。
-                        let _ = fs::remove_file(&path);
-                        continue;
-                    }
-                    return Err(
-                        Envelope::new("termbase", EXIT_VIOLATION).with_errors(vec![Diagnostic::error(
-                            "E_LOCKED",
-                            format!(
-                                "写库锁已被占用（{}；已持有 {} 秒，租约 {} 秒）：{}；若确认无进程持有，可待租约过期后重试或手动删除锁文件",
-                                if holder.is_empty() { "无内容" } else { holder.as_str() },
-                                age,
-                                LOCK_LEASE_SECS,
-                                path.display()
-                            ),
-                        )]),
-                    );
-                }
-                Err(e) => {
-                    return Err(
-                        Envelope::new("termbase", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
-                            "E_LOCK",
-                            format!("建锁失败 {}: {e}", path.display()),
-                        )]),
-                    );
-                }
+                Ok(Self { _file: file })
+            }
+            Err(fs::TryLockError::WouldBlock) => {
+                let holder = fs::read_to_string(&path).unwrap_or_default();
+                Err(
+                    Envelope::new("termbase", EXIT_VIOLATION).with_errors(vec![Diagnostic::error(
+                        "E_LOCKED",
+                        format!(
+                            "写库锁已被占用（{}）：{}；进程退出后由操作系统自动释放",
+                            if holder.trim().is_empty() {
+                                "无持有者信息"
+                            } else {
+                                holder.trim()
+                            },
+                            path.display()
+                        ),
+                    )]),
+                )
+            }
+            Err(fs::TryLockError::Error(e)) => {
+                Err(
+                    Envelope::new("termbase", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                        "E_LOCK",
+                        format!("加锁失败 {}: {e}", path.display()),
+                    )]),
+                )
             }
         }
-        Err(
-            Envelope::new("termbase", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
-                "E_LOCK",
-                format!("建锁重试失败 {}", path.display()),
-            )]),
-        )
-    }
-}
-
-impl Drop for Lock {
-    fn drop(&mut self) {
-        let _ = fs::remove_file(&self.path);
     }
 }
 
@@ -1571,11 +1514,15 @@ mod tests {
     #[test]
     fn lock_blocks_second_writer() {
         let root = setup("lock");
-        fs::write(
-            file_of(&root, Kind::Terms).with_extension("terms.tbx.lock"),
-            format!("pid={}\nstarted={}\n", std::process::id(), now_unix()),
-        )
-        .expect("lock");
+        let lp = file_of(&root, Kind::Terms).with_extension("terms.tbx.lock");
+        let guard = fs::OpenOptions::new()
+            .read(true)
+            .write(true)
+            .create(true)
+            .truncate(true)
+            .open(&lp)
+            .expect("lock");
+        guard.try_lock().expect("持有 OS 文件锁");
         let e = add(&root, &base_args("terms", "存在"));
         assert_ne!(e.exit_code, EXIT_OK);
         assert!(failed(&e).contains("E_LOCKED"));
@@ -1587,7 +1534,14 @@ mod tests {
         let _ = fs::remove_dir_all(&root);
         fs::create_dir_all(root.join("baseline/termbase")).unwrap();
         let lp = file_of(&root, Kind::Terms).with_extension("terms.tbx.lock");
-        fs::write(&lp, format!("pid={}\nstarted={}\n", std::process::id(), now_unix())).unwrap();
+        let guard = fs::OpenOptions::new()
+            .read(true)
+            .write(true)
+            .create(true)
+            .truncate(true)
+            .open(&lp)
+            .unwrap();
+        guard.try_lock().unwrap();
         // terms.tbx 缺失：旧实现先 load 报 E_INPUT_MISSING；新实现入口持锁先报 E_LOCKED。
         let e = add(&root, &base_args("terms", "存在"));
         assert_eq!(e.exit_code, EXIT_VIOLATION, "{}", failed(&e));
@@ -1602,7 +1556,7 @@ mod tests {
         fs::write(&lp, "pid=999999\nstarted=0\n").unwrap();
         let e = add(&root, &base_args("terms", "存在"));
         assert_eq!(e.exit_code, EXIT_OK, "{}", failed(&e));
-        assert!(!lp.exists(), "退出后应释放锁");
+        assert!(lp.exists(), "OS 句柄锁文件常驻，不删除旧 inode");
         let _ = fs::remove_dir_all(&root);
     }
 

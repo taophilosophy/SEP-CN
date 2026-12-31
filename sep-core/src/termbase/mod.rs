@@ -410,6 +410,23 @@ pub fn local_parity(root: &Path) -> Envelope {
     env
 }
 
+/// 门禁严格版：TBX 未入库时不再 skipped 绿，直接数据错误（089 SEP-021）。
+pub fn local_parity_gate(root: &Path) -> Envelope {
+    let env = local_parity(root);
+    if env.data.get("status").and_then(|v| v.as_str()) == Some("skipped") {
+        return Envelope::new("check.termbase-parity", crate::EXIT_DATA_ERROR).with_errors(vec![
+            crate::Diagnostic::error(
+                "E_TERMBASE_MISSING",
+                env.data["reason"]
+                    .as_str()
+                    .unwrap_or("TBX 未入库；门禁不得 skip 绿")
+                    .to_string(),
+            ),
+        ]);
+    }
+    env
+}
+
 pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
     match command {
         TermbaseCommand::Extract {

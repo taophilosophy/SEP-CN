@@ -57,6 +57,7 @@ fn jobs() -> Vec<Job> {
             crate::checks::term_concepts::run(root, None, None, "2026-12-01", true)
         }),
         ("term-anchor", |root| crate::checks::term_anchor::run(root, 2.0)),
+        ("termbase-parity", crate::termbase::local_parity_gate),
         ("collision-parity", crate::checks::collision_parity::run),
         ("citation-overlap", |root| crate::checks::citation_overlap::run(root)),
         ("python-zero", |root| crate::checks::python_zero::run(root)),
@@ -134,6 +135,11 @@ pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
             "term-anchor",
             "锚点零命中率（073-A1.9）",
             "state/sep check term-anchor --threshold 2.0",
+        ),
+        (
+            "termbase-parity",
+            "TBX 与渲染 MD parity（089 SEP-021）",
+            "state/sep check termbase-parity",
         ),
         (
             "collision-parity",

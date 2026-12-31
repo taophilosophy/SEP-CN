@@ -2,6 +2,8 @@
 *.log
 *.pid
 *.pid.lock
+# TBX 单写者 OS 句柄锁（常驻锁文件，由内核释放锁）
+baseline/termbase/*.lock
 
 # 覆盖率产物
 coverage

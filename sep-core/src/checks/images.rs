@@ -4,7 +4,7 @@
 //! `--gate`：悬空／大小写／外链／镜像缺失／镜像不一致／中文基座任一 >0 退出 1；
 //! `html` 有而 `en` 无的单列报告，不硬拦。
 
-use crate::{EXIT_OK, EXIT_VIOLATION, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde_json::json;
 use sha2::{Digest, Sha256};
@@ -240,6 +240,7 @@ fn mirror_assets(root: &Path) -> Mirror {
 struct Report {
     md_files: usize,
     readable: usize,
+    unreadable: Vec<String>,
     dangling: Vec<(String, String)>,
     case: Vec<(String, String, String)>,
     remote: Vec<(String, String)>,
@@ -256,10 +257,15 @@ fn scan(root: &Path) -> Report {
     let mut remote = Vec::new();
     let mut absolute = Vec::new();
     let mut zh_base_bad = Vec::new();
+    let mut unreadable = Vec::new();
     let mut readable = 0usize;
     for path in &md_files {
-        let Ok(text) = std::fs::read_to_string(path) else {
-            continue;
+        let text = match std::fs::read_to_string(path) {
+            Ok(t) => t,
+            Err(_) => {
+                unreadable.push(rel(root, path));
+                continue;
+            }
         };
         let text = text.strip_prefix('\u{feff}').unwrap_or(&text);
         let rel_md = rel(root, path);
@@ -292,21 +298,21 @@ fn scan(root: &Path) -> Report {
                 continue;
             }
             let rel_target = rel(root, &target);
-            if rel_target.starts_with("en/assets/") && !root.join("en").join("assets").is_dir() {
-                continue;
-            }
             if let Some(hit) = case_hit(&target) {
                 case.push((rel_md.clone(), r, rel(root, &hit)));
             } else {
+                let _ = rel_target;
                 dangling.push((rel_md.clone(), r));
             }
         }
     }
     zh_base_bad.sort();
     zh_base_bad.dedup();
+    unreadable.sort();
     Report {
         md_files: md_files.len(),
         readable,
+        unreadable,
         dangling,
         case,
         remote,
@@ -401,28 +407,49 @@ pub fn run(root: &Path, gate: bool, out: Option<&str>) -> Envelope {
         || !res.remote.is_empty()
         || !res.mirror.orphan.is_empty()
         || !res.mirror.mismatch.is_empty()
-        || !res.zh_base_bad.is_empty();
+        || !res.zh_base_bad.is_empty()
+        || !res.unreadable.is_empty()
+        || res.mirror.skipped;
     let hard_n = res.dangling.len()
         + res.case.len()
         + res.remote.len()
         + res.mirror.orphan.len()
         + res.mirror.mismatch.len()
-        + res.zh_base_bad.len();
+        + res.zh_base_bad.len()
+        + res.unreadable.len();
     let total = hard_n + res.absolute.len() + res.mirror.html_only.len();
     let out_path = out
         .map(|x| root.join(x))
         .unwrap_or_else(|| root.join("state").join("image-report.md"));
     let mut written = false;
-    if total > 0 {
-        if let Some(parent) = out_path.parent() {
-            let _ = std::fs::create_dir_all(parent);
+    if !crate::golden::replaying() {
+        if total > 0 {
+            if let Some(parent) = out_path.parent()
+                && let Err(e) = std::fs::create_dir_all(parent)
+            {
+                return Envelope::new("check.images", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                    "E_WRITE",
+                    format!("建报告目录失败 {}：{e}", parent.display()),
+                )]);
+            }
+            if let Err(e) = crate::atomic_file::write_atomic_str(&out_path, &render(&res)) {
+                return Envelope::new("check.images", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                    "E_WRITE",
+                    format!("写图片报告失败 {}：{e}", out_path.display()),
+                )]);
+            }
+            written = true;
+        } else if out_path.is_file()
+            && let Err(e) = std::fs::remove_file(&out_path)
+        {
+            return Envelope::new("check.images", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_WRITE",
+                format!("删旧图片报告失败 {}：{e}", out_path.display()),
+            )]);
         }
-        written = std::fs::write(&out_path, render(&res)).is_ok();
-    } else if out_path.is_file() {
-        let _ = std::fs::remove_file(&out_path);
     }
     let code = if gate && hard { EXIT_VIOLATION } else { EXIT_OK };
-    Envelope::new("check.images", code).with_data(json!({
+    let mut data = json!({
         "md_files": res.md_files,
         "readable": res.readable,
         "dangling": res.dangling,
@@ -436,7 +463,11 @@ pub fn run(root: &Path, gate: bool, out: Option<&str>) -> Envelope {
         "mirror_skipped": res.mirror.skipped,
         "report": out_path.to_string_lossy(),
         "report_written": written,
-    }))
+    });
+    if !res.unreadable.is_empty() {
+        data["unreadable"] = json!(res.unreadable);
+    }
+    Envelope::new("check.images", code).with_data(data)
 }
 
 #[cfg(test)]
@@ -592,6 +623,7 @@ mod tests {
         let clean = unique("clean");
         write(&clean, "zh/z/good.md", "![图](../../en/assets/demo/a.png)\n");
         write(&clean, "en/assets/demo/a.png", "x");
+        write(&clean, "html/demo/a.png", "x");
         write(&clean, "state/image-report.md", "old");
         let env = run(&clean, true, None);
         assert_eq!(env.exit_code, EXIT_OK);

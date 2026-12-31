@@ -349,6 +349,16 @@ fn replay(root: &Path, name: &str, dir: &Path) -> CaseResult {
     if let Some(message) = recursion_violation(&cli.command) {
         return fail(name, true, vec![message.to_string()]);
     }
+    if !replay_command_allowed(&argv) {
+        return fail(
+            name,
+            true,
+            vec![format!(
+                "sep_command 不在回放白名单（拒绝写命令／网络命令）：{}",
+                argv.join(" ")
+            )],
+        );
+    }
     if meta.env.as_ref().is_some_and(|env| !env.is_empty()) {
         return fail(name, true, vec!["sep_command 带 env，进程内回放不支持".into()]);
     }
@@ -440,11 +450,44 @@ fn recursion_violation(command: &Command) -> Option<&'static str> {
     }
 }
 
+/// 回放白名单：只允许只读判据类命令；写库、同步、清理（非 --check）与网络抓取不得回放。
+fn replay_command_allowed(argv: &[String]) -> bool {
+    let Some(top) = argv.first().map(String::as_str) else {
+        return false;
+    };
+    match top {
+        "check" | "audit" | "mech-audit" | "qa-sample" | "qchain" | "stage" => true,
+        "clean" => argv.iter().any(|a| a == "--check"),
+        "fetch" => argv
+            .iter()
+            .any(|a| matches!(a.as_str(), "--dry-run" | "--parse-only" | "--latest" | "--no-fix")),
+        "termbase" => {
+            let sub = argv.get(1).map(String::as_str).unwrap_or("");
+            matches!(sub, "audit" | "flow" | "grade") && argv.iter().any(|a| a == "--dry-run")
+        }
+        _ => false,
+    }
+}
+
 fn run_cli(root: &Path, cli: Cli) -> Envelope {
-    REPLAYING.with(|flag| flag.set(true));
-    let result = crate::run(cli.command, root);
-    REPLAYING.with(|flag| flag.set(false));
-    result
+    let _guard = ReplayGuard::enter();
+    crate::run(cli.command, root)
+}
+
+/// RAII：回放标志在线程 panic 时也会复位（089 SEP-015）。
+struct ReplayGuard;
+
+impl ReplayGuard {
+    fn enter() -> Self {
+        REPLAYING.with(|flag| flag.set(true));
+        Self
+    }
+}
+
+impl Drop for ReplayGuard {
+    fn drop(&mut self) {
+        REPLAYING.with(|flag| flag.set(false));
+    }
 }
 
 fn fail(name: &str, mapped: bool, failures: Vec<String>) -> CaseResult {

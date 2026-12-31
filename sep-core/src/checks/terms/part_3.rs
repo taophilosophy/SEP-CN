@@ -281,23 +281,9 @@ pub(crate) fn write_reports(root: &Path, report: &Report) -> Result<(), String> 
     Ok(())
 }
 
-/// 显式请求写入那 8 个已入库术语报告的环境变量。
-pub(crate) const WRITE_REPORTS_ENV: &str = "SEP_TERMS_WRITE_REPORTS";
-
-pub(crate) fn write_reports_flag_value(value: Option<&str>) -> bool {
-    value.is_some_and(|v| v.trim() == "1")
-}
-
-/// 默认只读：`sep check terms` 与 `sep check --all` 不得覆写/重生成 specs 下已跟踪的
-/// 8 个入库报告文件（历史门禁每次跑都会重写这 8 件，污染工作区并触发 diff 噪音）。
-/// 仅当 `SEP_TERMS_WRITE_REPORTS=1` 时显式写报告。
-///
-/// 后续接线建议（`cli/check.rs` 当前为 WIP，本提交不动它）：为 `sep check terms` 增加
-/// 显式 `--write` 旗标，由 `cli/check.rs` 在设置该环境变量（或以后给 `Options` 增字段——
-/// 但必须先与 WIP `cli/check.rs` 字面量构造点同步改，否则编译失败）时打开写报告路径。
-pub(crate) fn reports_write_enabled() -> bool {
-    write_reports_flag_value(std::env::var(WRITE_REPORTS_ENV).ok().as_deref())
-}
+// 默认只读：`sep check terms` 与 `sep check --all` 不得覆写/重生成 specs 下已跟踪的
+// 8 个入库报告文件。仅显式 `--write-reports` 旗标才写入（089 B13：不再读取环境变量，
+// 门禁路径无条件禁用）；golden 回放同样不写。
 
 /// 写齐全部术语清单；任一件落盘失败即返回错误（调用方转 EXIT_DATA_ERROR 并输出诊断）。
 #[allow(clippy::too_many_arguments)]
@@ -351,6 +337,10 @@ pub(crate) fn run(
 }
 
 pub(crate) fn run_opts(root: &Path, opts: &Options) -> Envelope {
+    run_opts_with_write(root, opts, false)
+}
+
+pub(crate) fn run_opts_with_write(root: &Path, opts: &Options, write_reports: bool) -> Envelope {
     if opts.ledger.is_some() && opts.docs.is_empty() {
         return Envelope::new("check.terms", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
             "E_USAGE",
@@ -471,8 +461,8 @@ pub(crate) fn run_opts(root: &Path, opts: &Options) -> Envelope {
     };
     let (pair_lines, lib_lines, std_lines) = audit_pairs(&reg_rows, &mut report, &pair_path, &std_path);
     // 注入模式与 golden 回放不写清单（Python `injected` 同判；回放只验 stdout 视图）；
-    // 默认只读：仅 `SEP_TERMS_WRITE_REPORTS=1` 显式开启时才写这 8 个入库报告。
-    if !injected && !crate::golden::replaying() && reports_write_enabled() {
+    // 默认只读：仅 `--write-reports` 显式旗标才写这 8 个入库报告。
+    if !injected && !crate::golden::replaying() && write_reports {
         let person = person_loaded.then_some(person_rows.as_slice());
         if let Err(err) = write_all_reports(
             root,
