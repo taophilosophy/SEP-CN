@@ -260,3 +260,10 @@ python tools/rebuild_dir.py check     # 断链/镜像覆盖核验
 * **门禁**：`check --all` 31/31；`golden --all` 49/49（重录 10 例）；`catalog-network --gate` 五门绿。
 * **缺陷**：`compare` 分节正则不匹配 SEP 现行 h2 标记（`<a name>` 与 `<h2 id>` 都不匹配）→ 变更文件退化为单节；`fetch --all` 重写 entries.json 丢 `yuanwen`（14 件）；`convert entry` 对缺 BEGIN ARTICLE HTML 的补充件硬失败。
 * **证据**：`results/sync-2026-12-31.md`、`results/drift-scan-20261230T213554Z.json`、`compare/*.json`（19 件）。
+
+## 2026-12-31 补修（上节三处缺陷；用户批准）
+
+* **compare 分节**：`SECTION_RE` 只认 `<h2><a id="…">`，旧页 `<h2><a name="…">`（334 文件）与新页 `<h2 id="…">`（1,799 文件）均不匹配 → 变更文件退化为单节 `(intro)`。改为 `section_marks`：锚取 h2 自身 `id`，否则取内层 `<a>` 的 `id`／`name`；无锚 h2 跳过；新增单测 `parse_sections_old_name_anchor_and_new_h2_id`（跨形态同锚同文差集为空）、`parse_sections_h2_without_anchor_skipped`。
+* **fetch 重建记录保留旧记录独有字段**：`BaselineState::upsert` 旧记录存在时把旧记录独有的字段（`yuanwen` 等）随迁到新记录，避免 `fetch --all` 良性重建丢转换账（1877→1863 判例）；单测 `upsert_preserves_prev_only_fields`。
+* **补充件无标记容差**：`convert_supplement` 在 BEGIN/END 两标记全无时以整页为正文（与 fidelity `supplement_html_text` 同口径），vita.html 两件（albo-joseph／geometry-19th）可正常转换；有 BEGIN 缺 END、逆序等坏标记仍硬错（`malformed_supplement_markers_abort_before_any_write` 改用坏标记夹具）。
+* **验收**：单测 compare 18／fetch::entry 26／yuanwen 234 全过；端到端 `compare action --html`（旧版页面）报分节 3／9 处（修前恒为单节 `(intro)`）、`convert entry albo-joseph`／`geometry-19th` 重转成功且 en 无 diff（与旧 Python 产物一致）；`check --all` 31/31、`golden --all` 49/49。

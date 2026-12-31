@@ -213,6 +213,16 @@ impl BaselineState {
                 let merged = merge_files(prev_files, rec.get("files").and_then(|f| f.as_array()));
                 rec["files"] = json!(merged);
             }
+            // 抓取重建记录不产出转换账（`yuanwen` 由 `sep convert entry --write` 写入）：
+            // 旧记录独有的字段一律随迁，避免重写钉账时丢账（2026-12-31 判例：14 件良性重建
+            // 重写后 yuanwen 丢失 1877→1863，fidelity 报 no-baseline）。
+            if let (Some(prev_obj), Some(rec_obj)) = (prev.as_object(), rec.as_object_mut()) {
+                for (k, v) in prev_obj {
+                    if k != "files" && !rec_obj.contains_key(k) {
+                        rec_obj.insert(k.clone(), v.clone());
+                    }
+                }
+            }
         }
         entries.retain(|e| e.get("slug").and_then(|s| s.as_str()) != Some(slug.as_str()));
         entries.push(rec.clone());
@@ -1152,6 +1162,34 @@ mod tests {
             .upsert(&tmp.0, json!({"slug": "x", "result": "unchanged"}))
             .unwrap_err();
         assert!(err.contains("拒绝无 files"), "{err}");
+    }
+
+    /// 2026-12-31：抓取重建记录不得丢掉旧记录独有的字段（`yuanwen` 转换账）。
+    #[test]
+    fn upsert_preserves_prev_only_fields() {
+        let tmp = TempRoot::new("upsert-preserve");
+        write_text(
+            &tmp.0.join("baseline/entries.json"),
+            r#"{"schema":"sep-cn-baseline/1","entries":[{"slug":"alpha","title":"A","files":[{"kind":"main","sha256":"aaa"}],"yuanwen":{"md":"en/a/alpha.md","sha256":"bbb"}}]}"#,
+        );
+        let mut state = BaselineState::load(&tmp.0);
+        state
+            .upsert(
+                &tmp.0,
+                json!({"slug": "alpha", "title": "A2", "files": [{"kind": "main", "sha256": "aaa"}]}),
+            )
+            .expect("upsert 应成功");
+        let doc: serde_json::Value =
+            serde_json::from_str(&fs::read_to_string(tmp.0.join("baseline/entries.json")).expect("读账本"))
+                .expect("解析账本");
+        let e = doc["entries"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .find(|e| e["slug"] == "alpha")
+            .expect("alpha 记录");
+        assert_eq!(e["title"], "A2", "新记录字段生效");
+        assert_eq!(e["yuanwen"]["md"], "en/a/alpha.md", "旧记录独有的 yuanwen 随迁");
     }
 
     /// D-01：损坏的 baseline/entries.json 必须硬错中止，不得被空账本回写。

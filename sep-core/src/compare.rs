@@ -17,8 +17,13 @@ fn sha256_hex(bytes: &[u8]) -> String {
     Sha256::digest(bytes).iter().map(|b| format!("{b:02x}")).collect()
 }
 
-static SECTION_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r#"(?is)<h2[^>]*>\s*<a[^>]*\bid="([^"]*)"[^>]*>(.*?)</a>\s*</h2>"#).unwrap());
+// SEP 词条 h2 节标题的三种标记形态：2026-12 上游改版 `<h2 id="…">Title</h2>`；
+// 旧页 `<h2><a name="…">Title</a></h2>`；历史 `<h2><a id="…">Title</a></h2>`。
+// 旧实现只认 `<h2><a id="…">`，新旧两侧都不匹配 → 整篇退化为单节 (intro)。
+static H2_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?is)<h2\b[^>]*>(.*?)</h2>"#).unwrap());
+static ATTR_ID_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?is)(?:\s|^)id\s*=\s*"([^"]*)""#).unwrap());
+static ATTR_NAME_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?is)(?:\s|^)name\s*=\s*"([^"]*)""#).unwrap());
+static INNER_A_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?is)<a\b[^>]*>"#).unwrap());
 static TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
 static HEAD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<!--\s*BEGIN ARTICLE HTML\s*-->").unwrap());
 static TAIL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<!--\s*END ARTICLE HTML\s*-->").unwrap());
@@ -48,6 +53,33 @@ struct Section {
     paras: Vec<String>,
 }
 
+/// 扫描 h2 节标题：锚取 h2 自身 `id`，否则取内层 `<a>` 的 `id`／`name`；
+/// 标题取 h2 内文去标签。无锚 h2 跳过（不构成节，与旧行为一致）。
+fn section_marks(article: &str) -> Vec<(String, String, usize, usize)> {
+    let mut out = Vec::new();
+    for c in H2_RE.captures_iter(article) {
+        let Some(whole) = c.get(0) else { continue };
+        let inner = c.get(1).map(|m| m.as_str()).unwrap_or("");
+        let text = whole.as_str();
+        let open_end = text.find('>').map(|i| i + 1).unwrap_or(0);
+        let open = &text[..open_end];
+        let mut anchor = ATTR_ID_RE.captures(open).map(|m| m[1].to_string());
+        if anchor.is_none()
+            && let Some(a) = INNER_A_RE.captures(inner)
+        {
+            anchor = ATTR_ID_RE
+                .captures(&a[0])
+                .map(|m| m[1].to_string())
+                .or_else(|| ATTR_NAME_RE.captures(&a[0]).map(|m| m[1].to_string()));
+        }
+        let Some(anchor) = anchor.filter(|s| !s.is_empty()) else {
+            continue;
+        };
+        out.push((anchor, strip_tags(inner), whole.start(), whole.end()));
+    }
+    out
+}
+
 fn parse_sections(html: &str) -> Vec<Section> {
     let m = HEAD_RE.find(html);
     let e = TAIL_RE.find(html);
@@ -55,13 +87,7 @@ fn parse_sections(html: &str) -> Vec<Section> {
         (Some(h), Some(t)) if h.end() <= t.start() => &html[h.end()..t.start()],
         _ => html,
     };
-    let marks: Vec<(String, String, usize, usize)> = SECTION_RE
-        .captures_iter(article)
-        .map(|c| {
-            let whole = c.get(0).unwrap();
-            (c[1].to_string(), strip_tags(&c[2]), whole.start(), whole.end())
-        })
-        .collect();
+    let marks: Vec<(String, String, usize, usize)> = section_marks(article);
     if marks.is_empty() {
         let intro = strip_tags(article);
         return vec![Section {
@@ -770,6 +796,47 @@ mod tests {
         assert_eq!(secs[1].anchor, "s1");
         assert_eq!(secs[1].paras[0], "first");
         assert_eq!(secs[2].title, "Two");
+    }
+
+    #[test]
+    fn parse_sections_old_name_anchor_and_new_h2_id() {
+        // 旧页形态：<h2><a name="…">Title</a></h2>
+        let old = r#"<!-- BEGIN ARTICLE HTML -->
+<p>intro</p>
+<h2><a name="s1">One</a></h2><p>first</p>
+<h2><a name="s2">Two</a></h2><p>second</p>
+<!-- END ARTICLE HTML -->"#;
+        let secs = parse_sections(old);
+        assert_eq!(secs.len(), 3);
+        assert_eq!(secs[1].anchor, "s1");
+        assert_eq!(secs[1].title, "One");
+        assert_eq!(secs[2].anchor, "s2");
+        // 新页形态：<h2 id="…">Title</h2>
+        let new = r#"<!-- BEGIN ARTICLE HTML -->
+<p>intro</p>
+<h2 id="s1">One</h2><p>first</p>
+<h2 id="s2">Two</h2><p>second</p>
+<!-- END ARTICLE HTML -->"#;
+        let secs2 = parse_sections(new);
+        assert_eq!(secs2.len(), 3);
+        assert_eq!(secs2[1].anchor, "s1");
+        assert_eq!(secs2[1].title, "One");
+        assert_eq!(secs2[2].anchor, "s2");
+        // 跨形态同锚同文：节级差集为空（改版只换标记不应报变更）
+        assert!(diff_sections(&secs, &secs2).is_empty());
+    }
+
+    #[test]
+    fn parse_sections_h2_without_anchor_skipped() {
+        let html = r#"<!-- BEGIN ARTICLE HTML -->
+<p>intro</p>
+<h2>No anchor</h2><p>body</p>
+<h2 id="s1">One</h2><p>first</p>
+<!-- END ARTICLE HTML -->"#;
+        let secs = parse_sections(html);
+        assert_eq!(secs.len(), 2);
+        assert_eq!(secs[1].anchor, "s1");
+        assert_eq!(secs[1].title, "One");
     }
 
     #[test]

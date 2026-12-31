@@ -493,7 +493,23 @@ pub fn citations_slug(root: &std::path::Path, slug: &str) -> crate::Envelope {
 
 /// 补充材料 HTML → Markdown（`convert_supplement`）。
 pub fn convert_supplement(html: &str, slug: &str, base: &str) -> Result<String, String> {
-    let (article, stash) = article_from_html(html)?;
+    // 补充件容差（2026-12-31）：部分上游补充材料（vita.html 等）整页无 ARTICLE 标记，
+    // 整页即正文（与 fidelity 的 `supplement_html_text` 同口径：缺标记时取全文）。
+    // 只有两标记全无才走容差；有 BEGIN 缺 END、逆序等坏标记仍按标记非法硬错。
+    let (article, stash) = match article_from_html(html) {
+        Ok(x) => x,
+        Err(err) => {
+            let head = Regex::new(r"(?i)<!--\s*BEGIN ARTICLE HTML\s*-->").unwrap();
+            let tail = Regex::new(r"(?i)<!--\s*END ARTICLE HTML\s*-->").unwrap();
+            if head.is_match(html) || tail.is_match(html) {
+                return Err(err);
+            }
+            if html.trim().is_empty() {
+                return Err("补充件为空且缺 <!-- BEGIN ARTICLE HTML --> 标记".to_string());
+            }
+            protect_cross_block_math(&strip_closed_comments(html))
+        }
+    };
     let mut ctx = render::Ctx::new(slug);
     render::render_blocks(&extract_blocks_raw(&article), &mut ctx, false);
     let text = restore_cross_block_math(&format!("{}\n", ctx.out.join("\n").trim()), &stash);
@@ -1780,7 +1796,10 @@ mod tests {
         ] {
             assert!(article_from_html(bad).is_err(), "坏标记应报错：{bad}");
         }
-        assert!(convert_supplement("<p>no markers</p>", "alpha", "extra").is_err());
+        // 2026-12-31：补充件两标记全无时整页即正文（vita.html 判例）；有 BEGIN 缺 END 仍硬错
+        let ok = convert_supplement("<p>no markers</p>", "alpha", "extra").expect("无标记补充件走容差");
+        assert!(ok.contains("no markers"), "{ok}");
+        assert!(convert_supplement("<!-- BEGIN ARTICLE HTML --><p>x</p>", "alpha", "extra").is_err());
     }
 
     #[test]
@@ -1791,7 +1810,11 @@ mod tests {
             json!({"entries": [{"slug": "alpha"}]}).to_string(),
         )
         .unwrap();
-        std::fs::write(root.join("html/alpha/extra.html"), "<p>no markers</p>").unwrap();
+        std::fs::write(
+            root.join("html/alpha/extra.html"),
+            "<!-- BEGIN ARTICLE HTML --><p>x</p>",
+        )
+        .unwrap();
         let env = entry_slug(&root, "alpha", true, false);
         assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING, "{:?}", env.errors);
         assert!(
