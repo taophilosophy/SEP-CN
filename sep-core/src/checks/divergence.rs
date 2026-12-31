@@ -572,7 +572,12 @@ pub fn carry(root: &Path, path: &str, new_path: &str, merged_path: Option<&str>)
     let merged_sha = sha256_hex(&merged);
     if conflicts > 0 {
         let outdir = root.join("script").join("tmp");
-        let _ = std::fs::create_dir_all(&outdir);
+        if let Err(e) = std::fs::create_dir_all(&outdir) {
+            return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_WRITE",
+                format!("建冲突件目录 {} 失败：{e}", outdir.display()),
+            )]);
+        }
         let stamp: String = crate::summary_sync::utcnow_iso()
             .chars()
             .filter(|c| !matches!(c, ':' | '-'))
@@ -582,9 +587,14 @@ pub fn carry(root: &Path, path: &str, new_path: &str, merged_path: Option<&str>)
         let cf = outdir.join(format!("{stem}.html"));
         let of = outdir.join(format!("{stem}-ours.html"));
         let tf = outdir.join(format!("{stem}-theirs.html"));
-        let _ = std::fs::write(&cf, &merged);
-        let _ = std::fs::write(&of, &ours);
-        let _ = std::fs::write(&tf, &theirs);
+        for (path, bytes) in [(&cf, &merged), (&of, &ours), (&tf, &theirs)] {
+            if let Err(e) = crate::atomic_file::write_atomic(path, bytes) {
+                return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                    "E_WRITE",
+                    format!("写冲突件 {} 失败：{e}", path.display()),
+                )]);
+            }
+        }
         return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR).with_data(json!({
             "carry": p,
             "result": "conflict",
@@ -614,23 +624,58 @@ pub fn carry(root: &Path, path: &str, new_path: &str, merged_path: Option<&str>)
             format!("快照 {snap_rel} 已存在，拒绝覆盖"),
         )]);
     }
-    if let Some(dir) = snap_path.parent() {
-        let _ = std::fs::create_dir_all(dir);
+    if let Some(dir) = snap_path.parent()
+        && let Err(e) = std::fs::create_dir_all(dir)
+    {
+        return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            "E_WRITE",
+            format!("建快照目录 {} 失败：{e}", dir.display()),
+        )]);
     }
-    if let Err(e) = std::fs::write(&snap_path, &theirs) {
-        let _ = std::fs::remove_file(&snap_path);
-        return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR)
-            .with_errors(vec![Diagnostic::error("E_WRITE", e.to_string())]);
+    if let Err(e) = crate::atomic_file::write_atomic(&snap_path, &theirs) {
+        return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            "E_WRITE",
+            format!("写快照 {} 失败：{e}", snap_path.display()),
+        )]);
     }
-    if let Err(e) = std::fs::write(&full, &merged) {
-        let _ = std::fs::remove_file(&snap_path);
-        return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR)
-            .with_errors(vec![Diagnostic::error("E_WRITE", e.to_string())]);
+    if let Err(e) = crate::atomic_file::write_atomic(&full, &merged) {
+        let mut errs = vec![Diagnostic::error(
+            "E_WRITE",
+            format!("写回 {} 失败：{e}", full.display()),
+        )];
+        if let Err(e) = std::fs::remove_file(&snap_path)
+            && e.kind() != std::io::ErrorKind::NotFound
+        {
+            errs.push(Diagnostic::error(
+                "E_ROLLBACK",
+                format!("清理快照 {} 失败：{e}", snap_path.display()),
+            ));
+        }
+        return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR).with_errors(errs);
     }
-    // 写回失败时的回滚：恢复本地原文件并删除本次快照。
-    let rollback = || {
-        let _ = std::fs::write(&full, &ours);
-        let _ = std::fs::remove_file(&snap_path);
+    // 写回成功后的回滚：恢复本地原文件并删除本次快照；失败项并入错误列表。
+    let rollback = || -> Vec<Diagnostic> {
+        let mut errs = Vec::new();
+        if let Err(e) = crate::atomic_file::write_atomic(&full, &ours) {
+            errs.push(Diagnostic::error(
+                "E_ROLLBACK",
+                format!("回滚 {} 失败：{e}", full.display()),
+            ));
+        }
+        if let Err(e) = std::fs::remove_file(&snap_path)
+            && e.kind() != std::io::ErrorKind::NotFound
+        {
+            errs.push(Diagnostic::error(
+                "E_ROLLBACK",
+                format!("清理快照 {} 失败：{e}", snap_path.display()),
+            ));
+        }
+        errs
+    };
+    let fail_with_rollback = |code: &str, msg: String| -> Vec<Diagnostic> {
+        let mut errs = vec![Diagnostic::error(code, msg)];
+        errs.extend(rollback());
+        errs
     };
     // 基线钉前移：entries.json 必须可读可解析、含该登记项且原子写成功；
     // 任一步失败都报错并回滚，禁止静默留下旧钉而继续推进 divergences.json。
@@ -638,21 +683,19 @@ pub fn carry(root: &Path, path: &str, new_path: &str, merged_path: Option<&str>)
     let entries_text = match std::fs::read_to_string(&epath) {
         Ok(t) => t,
         Err(e) => {
-            rollback();
-            return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR).with_errors(fail_with_rollback(
                 "E_ENTRIES",
                 format!("读 {} 失败：{e}", epath.display()),
-            )]);
+            ));
         }
     };
     let mut base_all: Value = match serde_json::from_str(&entries_text) {
         Ok(v) => v,
         Err(e) => {
-            rollback();
-            return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR).with_errors(fail_with_rollback(
                 "E_ENTRIES",
                 format!("解析 {} 失败：{e}", epath.display()),
-            )]);
+            ));
         }
     };
     let located = base_all["entries"]
@@ -665,30 +708,27 @@ pub fn carry(root: &Path, path: &str, new_path: &str, merged_path: Option<&str>)
         .flatten()
         .find(|x| x["path"].as_str() == Some(p.as_str()));
     let Some(f) = located else {
-        rollback();
-        return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+        return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR).with_errors(fail_with_rollback(
             "E_ENTRIES",
             format!("baseline/entries.json 未登记 {slug}/{p}，无法前移台账钉"),
-        )]);
+        ));
     };
     f["sha256"] = json!(new_sha);
     f["bytes"] = json!(theirs.len());
     let body = match serde_json::to_string_pretty(&base_all) {
         Ok(b) => b,
         Err(e) => {
-            rollback();
-            return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR).with_errors(fail_with_rollback(
                 "E_ENTRIES",
                 format!("序列化 {} 失败：{e}", epath.display()),
-            )]);
+            ));
         }
     };
     if let Err(e) = write_atomic(&epath, &body) {
-        rollback();
-        return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+        return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR).with_errors(fail_with_rollback(
             "E_WRITE",
             format!("更新 {} 失败：{e}", epath.display()),
-        )]);
+        ));
     }
     let old_up = d["upstream_sha256"].clone();
     d["upstream_sha256"] = json!(new_sha);

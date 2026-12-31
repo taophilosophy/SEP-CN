@@ -71,7 +71,7 @@
 * **机器身份以 IP 区分**（两机 git 用户名同为 `ykla`）：M1 `192.168.5.6` → `pc6`，M2 `192.168.5.4` → `pc4`；标签存各克隆本地配置 `git config --local ykla.machine`，会话 ID 前缀取之（`pc6-c-s3-20261109`）。当场取法：`ipconfig | grep -a IPv4 | head -1`。批次交接用 `sep campaign release <批> --note`，接手方重新 claim。
 * **生成物冲突不手工解**：`zh/PROGRESS.md` 任取一侧后 `sep progress` 重生成；`zh/SUMMARY.md` 取并集后 `sep check summary`；账本 rebase 后重放 `sep campaign advance`（幂等）；术语表／人名表追加式书写，冲突取并集后 `sep check terms`。
 * 两机尽量不同时开工同一字母批，压低 `zh/SUMMARY.md` 与登记册的文本冲突面；本地相（`script/`、`state/`、`.secrets/`；`html/`、`en/` 已随 ADR-0027 入库）各机自持，不入库不共享。
-* **M1 的 GitHub 访问经 M2 代理**（`192.168.5.4:7890`，本机直连因 TLS 吊销检查脱机不可用）；M2 关机时 M1 无法 push/pull，需等其上线或改用局域网直连仓库应急。干净 HEAD 下实测 `sep check --all` 不改写入库的 `specs/001-sep-sync-pipeline/en-integrity-full.json`，只写 `state/` 下本地运行报告（不入库），无需为此还原入库文件。
+* **M1 的 GitHub 访问经 M2 代理**（`192.168.5.4:7890`，本机直连因 TLS 吊销检查脱机不可用）；M2 关机时 M1 无法 push/pull，需等其上线或改用局域网直连仓库应急。干净 HEAD 下实测 `sep check --all` 不改写入库的 `specs/001-sep-sync-pipeline/en-integrity-full.json`；门禁默认只读，`images`／`qchain`／`terms` 报告仅在显式 `--out`／`--write-reports` 时落盘（`state/` 不入库），无需为此还原入库文件。
 
 ## 质量门与完成定义
 

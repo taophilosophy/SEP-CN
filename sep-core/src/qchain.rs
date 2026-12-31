@@ -105,26 +105,24 @@ pub fn run(root: &Path, paths: &[String], all: bool, gate: bool, out: Option<&st
         "failed_nodes": fails,
     });
 
-    let dst = match out {
-        Some(p) => {
-            let pb = Path::new(p);
-            if pb.is_absolute() {
-                pb.to_path_buf()
-            } else {
-                root.join(pb)
+    // 默认只读：仅显式 `--out` 才落盘（089 SEP-022）。
+    if let Some(p) = out {
+        let pb = Path::new(p);
+        let dst = if pb.is_absolute() {
+            pb.to_path_buf()
+        } else {
+            root.join(pb)
+        };
+        match to_indent1(&doc) {
+            Ok(text) => {
+                if let Err(e) = crate::atomic_file::write_atomic(&dst, text.as_bytes()) {
+                    return Envelope::new("qchain", EXIT_DATA_ERROR)
+                        .with_errors(vec![Diagnostic::error("E_WRITE", e.to_string())]);
+                }
             }
-        }
-        None => root.join("state").join("axis").join("qchain-latest.json"),
-    };
-    match to_indent1(&doc) {
-        Ok(text) => {
-            if let Err(e) = crate::atomic_file::write_atomic(&dst, text.as_bytes()) {
-                return Envelope::new("qchain", EXIT_DATA_ERROR)
-                    .with_errors(vec![Diagnostic::error("E_WRITE", e.to_string())]);
+            Err(e) => {
+                return Envelope::new("qchain", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_JSON", e)]);
             }
-        }
-        Err(e) => {
-            return Envelope::new("qchain", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_JSON", e)]);
         }
     }
     let code = if gate && fails > 0 { EXIT_VIOLATION } else { EXIT_OK };

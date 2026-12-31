@@ -418,11 +418,12 @@ pub fn run(root: &Path, gate: bool, out: Option<&str>) -> Envelope {
         + res.zh_base_bad.len()
         + res.unreadable.len();
     let total = hard_n + res.absolute.len() + res.mirror.html_only.len();
+    // 默认只读：仅显式 `--out` 才写／删报告（089 SEP-022）。
     let out_path = out
         .map(|x| root.join(x))
         .unwrap_or_else(|| root.join("state").join("image-report.md"));
     let mut written = false;
-    if !crate::golden::replaying() {
+    if out.is_some() && !crate::golden::replaying() {
         if total > 0 {
             if let Some(parent) = out_path.parent()
                 && let Err(e) = std::fs::create_dir_all(parent)
@@ -618,14 +619,20 @@ mod tests {
         assert_eq!(res.readable, 2);
         let env = run(&root, true, None);
         assert_eq!(env.exit_code, EXIT_VIOLATION);
-        assert!(root.join("state/image-report.md").is_file());
-        // 无违规时不写报告并删除旧报告
+        assert!(!root.join("state/image-report.md").exists(), "默认只读不得写报告");
+        let env = run(&root, true, Some("state/image-report.md"));
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert!(root.join("state/image-report.md").is_file(), "显式 --out 才写报告");
+        // 无违规时默认不动旧报告；显式 --out 才删除旧报告
         let clean = unique("clean");
         write(&clean, "zh/z/good.md", "![图](../../en/assets/demo/a.png)\n");
         write(&clean, "en/assets/demo/a.png", "x");
         write(&clean, "html/demo/a.png", "x");
         write(&clean, "state/image-report.md", "old");
         let env = run(&clean, true, None);
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert!(clean.join("state/image-report.md").exists(), "默认只读不得删旧报告");
+        let env = run(&clean, true, Some("state/image-report.md"));
         assert_eq!(env.exit_code, EXIT_OK);
         assert!(!clean.join("state/image-report.md").exists());
         std::fs::remove_dir_all(&clean).expect("cleanup");
