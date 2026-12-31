@@ -276,6 +276,8 @@ pub enum CheckCommand {
     },
     /// 零 Python 防复发门（073-A3.8；ADR-0126）
     PythonZero,
+    /// 子代理策略一致性与到期门禁（ADR-0153）
+    SubagentPolicy,
     /// 目录标题层独立复算（073-A3.6：P1–P8／P11／P13／P14）
     TocTitles,
     /// 黄金回放门禁（等价 `sep golden --all`；ADR-0135）
@@ -636,6 +638,7 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                     },
                     CheckCommand::CatalogNetwork { gate } => crate::checks::catalog_network::run(root, gate),
                     CheckCommand::PythonZero => crate::checks::python_zero::run(root),
+                    CheckCommand::SubagentPolicy => crate::checks::subagent_policy::run(root),
                     CheckCommand::TocTitles => crate::checks::toc_titles::run(root),
                     CheckCommand::Golden => crate::golden::gate(root),
                     CheckCommand::Xref => crate::xref::run(root),

@@ -46,6 +46,7 @@ pub mod standard_monitor;
 pub mod standards;
 pub mod standards_table;
 pub mod style;
+pub mod subagent_policy;
 pub mod summary;
 pub mod tables_images;
 pub mod taskfile;

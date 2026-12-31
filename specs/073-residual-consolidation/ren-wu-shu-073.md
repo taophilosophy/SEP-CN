@@ -45,7 +45,7 @@
 - 数字必须给口径：`git ls-files`、`sep check --list-gates`、`cargo test`、`tool-inventory.json` 等；不引用旧报告数字。
 - 自报完成须独立复算（ADR-0039 §11）；Z7 负责全卡复算。
 - 不得手改装配产物（`zh/shu-yu-biao.md`、`zh/ren-ming-biao.md`、`baseline/term-concepts.md`）；只改 TBX 源，再 render。
-- 写库单线程；并行只到 manifest；同树串行提交；禁子代理（ADR-0034）。
+- 写库单线程；并行只到 manifest；同树串行提交；子代理依 ADR-0034、ADR-0136、ADR-0138、ADR-0153（常设例外只读切片；草稿只写 `state/`；个数不限、资源自适应调度；校验与边界审计见 `rules/05/subagent-slice-contract.md`）。
 
 ### 0.3 分组与依赖
 

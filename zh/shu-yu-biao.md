@@ -855,7 +855,7 @@
 | admissible subsequence | — | 容许子序列 | chance-randomness:180 | 按不借助项值、仅凭序号与前段就能判定的规则自无限序列中抽取的子序列；与在册 admissible place selection＝容许位置选择 同族（同取“容许”）；张鸿林、葛显良编《英汉数学词汇》第三版（清华大学出版社 2018）admissible sequence 作“容许序列”，subsequence 作“子序列”，二者合成“容许子序列”；2026-12-29 检索，未标审定；首见 chance-randomness.md:180（另见 algorithmic-randomness:27、proofs:9、11） | 2026-12-29 |
 | aesthetic qualities | — | 审美性质 | condillac | 美学通行（aesthetic quality 通译“审美性质”）；首见 condillac | 2026-12-29 |
 | abstract ideas | — | 抽象观念 | chinese-translate-interpret | 概念可立且译形经核证：洛克《人类理解论》关文运译（商务印书馆，1983）作“抽象观念”；贾克防《重新解释洛克的抽象学说》（《山西大学学报（哲学社会科学版）》2015 年第 38 卷第 2 期，7–12 页）关键词作“抽象观念”；原文 Locke’s abstract ideas 正指洛克抽象学说；2026-12-29 联网检索（Exa），未标审定；首见 chinese-translate-interpret.md:53；凭据类型：原文语境核＋联网译形核（2026-12-29） | 2026-12-29 |
-| amour propre | — | 自尊（amour-propre） | civic-education | 卢梭研究通译“自尊”或存法文原形（amour-propre）；检索 2026-12-29 确认；首见 civic-education；撞形处置 2026-12-30：同形异义（amour propre 为卢梭式自爱／自尊，可生 envy、pride、greed；self-esteem 为当代自我评价义），按条目语境区分，不合并 | 2026-12-29 |
+| amour propre | — | 自尊（amour-propre） | civic-education | 卢梭研究通译“自尊”或存法文原形（amour-propre）；检索 2026-12-29 确认；首见 civic-education；撞形处置 2026-12-30：同形异义（amour propre 为卢梭式自爱／自尊，可生 envy、pride、greed；self-esteem 为当代自我评价义），按条目语境区分，不合并 | 2026-12-30 |
 
 ## B
 
@@ -2329,12 +2329,12 @@
 | coordinate system | — | 坐标系 | chinese-translate-interpret | 数学与物理通行译“坐标系”（coordinate system）；检索 2026-12-29 确认；首见 chinese-translate-interpret；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | communicative intentions | — | 交际意图 | chinese-logic-language | 语用学通行译“交际意图”（communicative intention，格莱斯）；检索 2026-12-29 确认；首见 chinese-logic-language；凭据类型：学界惯例＋联网核 | 2026-12-30 |
 | complex numbers | — | 复数 | computational-linguistics | 数学通行译“复数”（complex number，复数形同义，注意与“数”的复数形区分）；检索 2026-12-29 确认；首见 computational-linguistics；凭据类型：学界惯例＋联网核 | 2026-12-29 |
-| civil liberties | — | 公民自由 | civil-disobedience | 政治哲学通行译“公民自由”（civil liberties）；检索 2026-12-29 确认；首见 civil-disobedience | 2026-12-29 |
-| Cauchy surface | — | 柯西面 | cosmology | 广义相对论通行译“柯西面”（Cauchy surface）；检索 2026-12-29 确认；首见 cosmology | 2026-12-29 |
-| complexity classes | — | 复杂度类 | computability | 计算复杂性通行译“复杂度类”（complexity class，复数形同义）；检索 2026-12-29 确认；首见 computability | 2026-12-29 |
-| collective identity | — | 集体认同 | citizenship | 社会科学与政治哲学通行译“集体认同”（collective identity）；检索 2026-12-29 确认；首见 citizenship | 2026-12-29 |
-| Cartesian physics | — | 笛卡尔物理学 | clauberg | 哲学史通行译“笛卡尔物理学”（Cartesian physics）；检索 2026-12-29 确认；首见 clauberg | 2026-12-29 |
-| comprehension schema | — | 概括图式 | computational-complexity | 弗雷格逻辑研究通行译“概括图式”（comprehension schema，亦作“概括公理”）；检索 2026-12-29 确认；首见 computational-complexity | 2026-12-29 |
+| civil liberties | — | 公民自由 | civil-disobedience | 政治哲学通行译“公民自由”（civil liberties）；检索 2026-12-29 确认；首见 civil-disobedience | 2026-12-30 |
+| Cauchy surface | — | 柯西面 | cosmology | 广义相对论通行译“柯西面”（Cauchy surface）；检索 2026-12-29 确认；首见 cosmology | 2026-12-30 |
+| complexity classes | — | 复杂度类 | computability | 计算复杂性通行译“复杂度类”（complexity class，复数形同义）；检索 2026-12-29 确认；首见 computability | 2026-12-30 |
+| collective identity | — | 集体认同 | citizenship | 社会科学与政治哲学通行译“集体认同”（collective identity）；检索 2026-12-29 确认；首见 citizenship | 2026-12-30 |
+| Cartesian physics | — | 笛卡尔物理学 | clauberg | 哲学史通行译“笛卡尔物理学”（Cartesian physics）；检索 2026-12-29 确认；首见 clauberg | 2026-12-30 |
+| comprehension schema | — | 概括图式 | computational-complexity | 弗雷格逻辑研究通行译“概括图式”（comprehension schema，亦作“概括公理”）；检索 2026-12-29 确认；首见 computational-complexity | 2026-12-30 |
 
 ## D
 
@@ -3617,7 +3617,7 @@
 | electromagnetic field | — | 电磁场 | causation-backwards | 物理学通行译“电磁场”（electromagnetic field）；检索 2026-12-29 确认；首见 causation-backwards；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | efficient causation | — | 效能因（动力因） | clauberg | 中世纪与近代哲学通行译“效能因”或“动力因”（efficient causation）；检索 2026-12-29 确认；首见 clauberg；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | entailment relation | — | 蕴涵关系 | certainty | 逻辑学通行译“蕴涵关系”（entailment relation）；检索 2026-12-29 确认；首见 certainty；凭据类型：学界惯例＋联网核 | 2026-12-29 |
-| exclusion problem | — | 排斥问题 | contractarianism | 契约论研究通行译“排斥问题”（exclusion problem）；检索 2026-12-29 确认；首见 contractarianism | 2026-12-29 |
+| exclusion problem | — | 排斥问题 | contractarianism | 契约论研究通行译“排斥问题”（exclusion problem）；检索 2026-12-29 确认；首见 contractarianism | 2026-12-30 |
 
 ## F
 
@@ -4256,7 +4256,7 @@
 | gravitational field | — | 引力场 | causation-physics | 物理学通行（gravitational field 通译“引力场”）；首见 causation-physics | 2026-12-29 |
 | greatest happiness | — | 最大幸福 | consequentialism | 功利主义通行译“最大幸福”（greatest happiness，边沁原理）；检索 2026-12-29 确认；首见 consequentialism；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | golden mountain | — | 金山 | consciousness-intentionality | 语言哲学通行例示（golden mountain，迈农式不存在对象例）；中译“金山”；检索 2026-12-29 确认；首见 consciousness-intentionality；凭据类型：学界惯例＋联网核 | 2026-12-29 |
-| grammatical structure | — | 语法结构 | categories | 语言学通行译“语法结构”（grammatical structure）；检索 2026-12-29 确认；首见 categories | 2026-12-29 |
+| grammatical structure | — | 语法结构 | categories | 语言学通行译“语法结构”（grammatical structure）；检索 2026-12-29 确认；首见 categories | 2026-12-30 |
 
 ## H
 
@@ -4590,7 +4590,7 @@
 | horocyclic flows | — | 极限圆流 | chaos.md:188 | 术语性可立：负曲率曲面上与测地流对偶的抛物流，为遍历论与齐性动力学的标准对象；核证 2026-12-29（Exa 检索：关立凡、安金鹏〈齐性动力系统的有界轨道〉《中国科学：数学》2017 作“测地流和极限圆流”；刘飞、王方《双曲流形上的测地流》目录作“测地流和极限圆流”）；本件为 chaos 首片四名之一，入册；译形已核可直用 | 2026-12-29 |
 | historical knowledge | — | 历史知识 | collingwood | 史学哲学通行（historical knowledge 通译“历史知识”）；首见 collingwood | 2026-12-29 |
 | human person | — | 人（人格意义上的人） | chinese-mind | 中西哲学通行（human person 通译“人”或“人格意义上的人”，与 human being 分列）；首见 chinese-mind；凭据类型：学界惯例 | 2026-12-29 |
-| hypothetical imperatives | — | 假言命令 | constructivism-metaethics | 康德伦理学通行译“假言命令”（hypothetical imperative）；检索 2026-12-29 确认；首见 constructivism-metaethics | 2026-12-29 |
+| hypothetical imperatives | — | 假言命令 | constructivism-metaethics | 康德伦理学通行译“假言命令”（hypothetical imperative）；检索 2026-12-29 确认；首见 constructivism-metaethics | 2026-12-30 |
 
 ## I
 
@@ -5177,7 +5177,7 @@
 | individual substance | — | 个体实体 | condillac | 形而上学通行译“个体实体”（individual substance，与 individual substances 复数形同指）；首见 condillac；撞形豁免 2026-12-29：同概念异形（单复数／连字符／所有格等词形差异，同指一概念），按条目语境引用，不合并 | 2026-12-29 |
 | Intrinsic properties | — | 内禀性质 | cancer | 形而上学与物理学哲学通行译“内禀性质”（intrinsic property，首字母大写系句中强调）；检索 2026-12-29 确认；首见 cancer；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | infinite sets | — | 无限集 | computational-complexity | 概念可立且译形有库内既有用例：计算复杂性理论以问题为有限组合对象之无限集（infinite sets of finite combinatorial objects）；译“无限集”，zh/a/axiom-choice.md“无限集都有一个可数子集”、zh/l/logic-preference.md“无限集”同用；首见 computational-complexity.md:69；凭据类型：原文语境核＋库内译形核 | 2026-12-29 |
-| institutional structure | — | 制度结构 | corruption | 政治哲学通行译“制度结构”（institutional structure）；检索 2026-12-29 确认；首见 corruption | 2026-12-29 |
+| institutional structure | — | 制度结构 | corruption | 政治哲学通行译“制度结构”（institutional structure）；检索 2026-12-29 确认；首见 corruption | 2026-12-30 |
 
 ## J
 
@@ -6621,7 +6621,7 @@
 | mental concepts | — | 心理概念 | categories | 概念可立且译形经核证：赵东阁《从形而上学实体到语言分析：赖尔对身心二元论的哲学重估》（《哲学进展》2026 年第 15 卷第 5 期，218–223 页）通篇作“心理概念”；刘建荣译赖尔《心的概念》（上海译文出版社，1988）；原文 mental concepts 指赖尔所析 believing／knowing 等概念；2026-12-29 联网检索（Exa），未标审定；首见 categories.md:243；凭据类型：原文语境核＋联网译形核（2026-12-29） | 2026-12-30 |
 | modal notions | — | 模态概念 | causation-regularity | 逻辑与形而上学通行译“模态概念”（modal notion，复数形同义）；检索 2026-12-29 确认；首见 causation-regularity；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | morally relevant | — | 道德上相关的 | capability-approach | 伦理与行动哲学通行译“道德上相关的”（morally relevant）；检索 2026-12-29 确认；首见 capability-approach；凭据类型：学界惯例＋联网核 | 2026-12-29 |
-| model-theoretic semantics | — | 模型论语义学 | counterfactuals | 逻辑与语言哲学通行译“模型论语义学”（model-theoretic semantics）；检索 2026-12-29 确认；首见 counterfactuals | 2026-12-29 |
+| model-theoretic semantics | — | 模型论语义学 | counterfactuals | 逻辑与语言哲学通行译“模型论语义学”（model-theoretic semantics）；检索 2026-12-29 确认；首见 counterfactuals | 2026-12-30 |
 
 ## N
 
@@ -6998,7 +6998,7 @@
 | Newtonian physics | — | 牛顿物理学 | cassirer | 科学史通行译“牛顿物理学”（Newtonian physics）；检索 2026-12-29 确认；首见 cassirer；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | normative concepts | — | 规范性概念 | concept-evil | 概念可立且译形经核证：陈康《道德实在论能否回答规范性问题？——科斯嘉与帕菲特之争》（《中国社会科学院大学学报》2025 年第 3 期）明言“帕菲特坚持认为，规范性概念自成一体”；江畅《对“元伦理学难题”的一种尝试性回答》（《山东社会科学》2013 年第 9 期）用“规范性”与“道德概念”对举；2026-12-29 联网检索（Exa），未标审定；首见 concept-evil.md:51；凭据类型：联网检索核证（Exa，2026-12-29） | 2026-12-29 |
 | noun phrases | — | 名词短语 | chinese-logic-language | 概念可立且译形经核证：人民教育出版社中学语文室《中学教学语法系统提要（试用）》（1984）3.1 节立“名词短语”为短语类型之一（“名词短语以名词为主体”）；原文 noun phrases 指动词所带的名词性论元；2026-12-29 联网检索（Exa），未标审定；首见 chinese-logic-language.md:243；凭据类型：原文语境核＋联网译形核（2026-12-29） | 2026-12-29 |
-| natural motion | — | 自然运动 | causation-medieval | 亚里士多德物理学通行译“自然运动”（natural motion，与 violent motion 对举）；检索 2026-12-29 确认；首见 causation-medieval | 2026-12-29 |
+| natural motion | — | 自然运动 | causation-medieval | 亚里士多德物理学通行译“自然运动”（natural motion，与 violent motion 对举）；检索 2026-12-29 确认；首见 causation-medieval | 2026-12-30 |
 
 ## O
 
@@ -7245,8 +7245,8 @@
 | overlap model | — | 重叠模型 | consciousness-temporal | Dainton 的 “Simple Overlap Model”，图 5.2 标题原文；汉语文献无定译，按字面取“重叠模型”；首见 consciousness-temporal，原文见 en/c/consciousness-temporal.md:433 | 2026-12-29 |
 | omnipotent agent | — | 全能行动者 | cosmology-theology | 宗教哲学通行译“全能行动者”（omnipotent agent）；检索 2026-12-29 确认；首见 cosmology-theology；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | ousia | — | 实体（ousia） | christiantheology-philosophy | 希腊语本原词，中译“实体”或音译“乌西亚”，与 hypostasis 对举；检索 2026-12-29 确认；首见 christiantheology-philosophy；凭据类型：学界惯例＋联网核 | 2026-12-29 |
-| ordinary usage | — | 日常用法 | causation-law | 语言哲学通行译“日常用法”（ordinary usage，日常语言哲学）；检索 2026-12-29 确认；首见 causation-law | 2026-12-29 |
-| organic unities | — | 有机整体 | chisholm | 摩尔价值论通行译“有机整体”（organic unity，复数形同义）；检索 2026-12-29 确认；首见 chisholm | 2026-12-29 |
+| ordinary usage | — | 日常用法 | causation-law | 语言哲学通行译“日常用法”（ordinary usage，日常语言哲学）；检索 2026-12-29 确认；首见 causation-law | 2026-12-30 |
+| organic unities | — | 有机整体 | chisholm | 摩尔价值论通行译“有机整体”（organic unity，复数形同义）；检索 2026-12-29 确认；首见 chisholm | 2026-12-30 |
 
 ## P
 
@@ -8266,8 +8266,8 @@
 | perceptual knowledge | — | 知觉知识 | common-knowledge | 认识论通行译“知觉知识”（perceptual knowledge）；检索 2026-12-29 确认；首见 common-knowledge；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | prime number | — | 素数 | cellular-automata | 数学通行译“素数”（prime number，与 cellular-automata 的复数形同指，本片二处同键异形）；检索 2026-12-29 确认；首见 consciousness；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | phenomenal states | — | 现象状态 | chisholm | 意识研究通行译“现象状态”（phenomenal state，复数形同义）；检索 2026-12-29 确认；首见 chisholm；凭据类型：学界惯例＋联网核 | 2026-12-29 |
-| proper time | — | 固有时 | causation-backwards | 相对论物理学通行译“固有时”（proper time）；检索 2026-12-29 确认；首见 causation-backwards | 2026-12-29 |
-| political autonomy | — | 政治自主 | constructivism-political | 政治哲学通行译“政治自主”（political autonomy）；检索 2026-12-29 确认；首见 constructivism-political | 2026-12-29 |
+| proper time | — | 固有时 | causation-backwards | 相对论物理学通行译“固有时”（proper time）；检索 2026-12-29 确认；首见 causation-backwards | 2026-12-30 |
+| political autonomy | — | 政治自主 | constructivism-political | 政治哲学通行译“政治自主”（political autonomy）；检索 2026-12-29 确认；首见 constructivism-political | 2026-12-30 |
 
 ## Q
 
@@ -8864,8 +8864,8 @@
 | round square | — | 圆的方 | categories | 学界通行（迈农／罗素不可能对象用例）；检索 2026-12-29：哲学中国网 孙婧一《迈农对象理论在当代的新进展》（原载《哲学动态》2013 年第 10 期）、宋荣与高新民《不可回避的非存在问题》（原载《科学技术哲学研究》2009 年第 5 期）均作“圆的方”；首见 categories:81；未标审定 | 2026-12-29 |
 | rational capacities | — | 理性能力 | compatibilism | 行动哲学通行译“理性能力”（rational capacity）；检索 2026-12-29 确认；首见 compatibilism；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | religious faith | — | 宗教信仰 | concept-religion | 宗教哲学通行译“宗教信仰”（religious faith）；检索 2026-12-29 确认；首见 concept-religion；凭据类型：学界惯例＋联网核 | 2026-12-29 |
-| rational insight | — | 理性洞察 | constructivism-metaethics | 认识论通行译“理性洞察”（rational insight）；检索 2026-12-29 确认；首见 constructivism-metaethics | 2026-12-29 |
-| racial categories | — | 种族范畴 | critical-phil-race | 批判种族理论通行译“种族范畴”（racial category，复数形同义）；检索 2026-12-29 确认；首见 critical-phil-race | 2026-12-29 |
+| rational insight | — | 理性洞察 | constructivism-metaethics | 认识论通行译“理性洞察”（rational insight）；检索 2026-12-29 确认；首见 constructivism-metaethics | 2026-12-30 |
+| racial categories | — | 种族范畴 | critical-phil-race | 批判种族理论通行译“种族范畴”（racial category，复数形同义）；检索 2026-12-29 确认；首见 critical-phil-race | 2026-12-30 |
 
 ## S
 
@@ -10108,11 +10108,11 @@
 | simple substances | — | 单质 | chemistry | 化学史与化学哲学通行译“单质”（simple substance，拉瓦锡术语）；检索 2026-12-29 确认；首见 chemistry；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | situation semantics | — | 情境语义学 | computational-linguistics | 语言哲学通行译“情境语义学”（situation semantics）；检索 2026-12-29 确认；首见 computational-linguistics；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | syntactic structure | — | 句法结构 | category-mistakes | 语言学通行译“句法结构”（syntactic structure）；检索 2026-12-29 确认；首见 category-mistakes；凭据类型：学界惯例＋联网核 | 2026-12-29 |
-| Stoic theory | — | 斯多亚理论 | carneades | 学界通行译“斯多亚理论”（Stoic theory）；首见 carneades | 2026-12-29 |
-| semantic structure | — | 语义结构 | chinese-epistemology | 语言哲学通行译“语义结构”（semantic structure）；检索 2026-12-29 确认；首见 chinese-epistemology | 2026-12-29 |
-| spacetime manifold | — | 时空流形 | computation-physicalsystems | 物理学与数学通行译“时空流形”（spacetime manifold）；检索 2026-12-29 确认；首见 computation-physicalsystems | 2026-12-29 |
-| Stoic logic | — | 斯多亚逻辑 | consequence-medieval | 逻辑史通行译“斯多亚逻辑”（Stoic logic）；检索 2026-12-29 确认；首见 consequence-medieval | 2026-12-29 |
-| satisfaction conditions | — | 满足条件 | chinese-logic-language | 逻辑与语义学通行译“满足条件”（satisfaction condition，复数形同义）；检索 2026-12-29 确认；首见 chinese-logic-language | 2026-12-29 |
+| Stoic theory | — | 斯多亚理论 | carneades | 学界通行译“斯多亚理论”（Stoic theory）；首见 carneades | 2026-12-30 |
+| semantic structure | — | 语义结构 | chinese-epistemology | 语言哲学通行译“语义结构”（semantic structure）；检索 2026-12-29 确认；首见 chinese-epistemology | 2026-12-30 |
+| spacetime manifold | — | 时空流形 | computation-physicalsystems | 物理学与数学通行译“时空流形”（spacetime manifold）；检索 2026-12-29 确认；首见 computation-physicalsystems | 2026-12-30 |
+| Stoic logic | — | 斯多亚逻辑 | consequence-medieval | 逻辑史通行译“斯多亚逻辑”（Stoic logic）；检索 2026-12-29 确认；首见 consequence-medieval | 2026-12-30 |
+| satisfaction conditions | — | 满足条件 | chinese-logic-language | 逻辑与语义学通行译“满足条件”（satisfaction condition，复数形同义）；检索 2026-12-29 确认；首见 chinese-logic-language | 2026-12-30 |
 
 ## T
 
@@ -10739,8 +10739,8 @@
 | ten categories | — | 十范畴 | categories | 亚里士多德研究通行译“十范畴”（ten categories）；检索 2026-12-29 确认；首见 categories；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | type token | — | 类型—个例 | concepts | 心灵哲学与语言哲学通行译“类型—个例”（type–token distinction，原键缺连接符）；检索 2026-12-29 确认；首见 concepts；凭据类型：学界惯例＋联网核＋键形核 | 2026-12-29 |
 | theoretical entities | — | 理论实体 | cosmology-30s | 科学哲学通行译“理论实体”（theoretical entity）；检索 2026-12-29 确认；首见 cosmology-30s；凭据类型：学界惯例＋联网核 | 2026-12-29 |
-| two-place relation | — | 二元关系 | causation-metaphysics | 逻辑与形而上学通行译“二元关系”（two-place relation）；检索 2026-12-29 确认；首见 causation-metaphysics；撞形处置 2026-12-29：同形异义（two-place relation 事件因果的三元组关系义／binary relation 集合论二元关系义），按条目语境区分，不合并 | 2026-12-29 |
-| target language | — | 目标语言 | chinese-translate-interpret | 翻译学与语言哲学通行译“目标语言”（target language，与 source language 对举）；检索 2026-12-29 确认；首见 chinese-translate-interpret | 2026-12-29 |
+| two-place relation | — | 二元关系 | causation-metaphysics | 逻辑与形而上学通行译“二元关系”（two-place relation）；检索 2026-12-29 确认；首见 causation-metaphysics；撞形处置 2026-12-29：同形异义（two-place relation 事件因果的三元组关系义／binary relation 集合论二元关系义），按条目语境区分，不合并 | 2026-12-30 |
+| target language | — | 目标语言 | chinese-translate-interpret | 翻译学与语言哲学通行译“目标语言”（target language，与 source language 对举）；检索 2026-12-29 确认；首见 chinese-translate-interpret | 2026-12-30 |
 
 ## U
 
@@ -10923,8 +10923,8 @@
 | universal concepts | — | 普遍概念 | croce | 哲学通行译“普遍概念”（universal concept）；检索 2026-12-29 确认；首见 croce；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | unmoved mover | — | 不动的推动者 | cosmological-argument | 亚里士多德与中世纪哲学通行译“不动的推动者”（unmoved mover）；检索 2026-12-29 确认；首见 cosmological-argument；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | universal instantiation | — | 全称示例 | church | 逻辑学通行译“全称示例”（universal instantiation，推理规则）；检索 2026-12-29 确认；首见 church；凭据类型：学界惯例＋联网核 | 2026-12-29 |
-| unit interval | — | 单位区间 | chaos | 数学与动力系统通行译“单位区间”（unit interval）；检索 2026-12-29 确认；首见 chaos | 2026-12-29 |
-| universal machine | — | 通用机 | chance-randomness | 可计算性理论通行译“通用机”（universal machine，图灵机语境）；检索 2026-12-29 确认；首见 chance-randomness | 2026-12-29 |
+| unit interval | — | 单位区间 | chaos | 数学与动力系统通行译“单位区间”（unit interval）；检索 2026-12-29 确认；首见 chaos | 2026-12-30 |
+| universal machine | — | 通用机 | chance-randomness | 可计算性理论通行译“通用机”（universal machine，图灵机语境）；检索 2026-12-29 确认；首见 chance-randomness | 2026-12-30 |
 
 ## V
 
@@ -11112,7 +11112,7 @@
 | vm-random sequences | — | 冯·米泽斯随机序列 | chance-randomness | “von Mises 容许位置选择条件下的随机序列类（vM-random）；汉语未见定译，暂取姓氏音译构词，待核；首见 :128” | 2026-12-29 |
 | veridical perception | — | 真实知觉 | constructive-empiricism | “所知觉者确如其所知觉、非幻觉或错觉的知觉；库内仅有 unaided veridical perception 一条；首见 :283” | 2026-12-29 |
 | valid inference | — | 有效推理 | chinese-logic-language | 概念可立且译形经核证：《逻辑学（第二版）》（高等教育出版社，2018，ISBN 978-7-04-050089-9）第四章第四节列“有效公式与有效推理”；陈波《逻辑哲学研究》以“有效的推理／无效的推理”论推理有效性；2026-12-29 联网检索（Exa），未标审定；首见 chinese-logic-language.md:131（另 :135、:139、:289、:361）；凭据类型：原文语境核＋联网译形核（2026-12-29） | 2026-12-29 |
-| visual representation | — | 视觉表征 | cognitive-science | 认知科学通行译“视觉表征”（visual representation）；检索 2026-12-29 确认；首见 cognitive-science | 2026-12-29 |
+| visual representation | — | 视觉表征 | cognitive-science | 认知科学通行译“视觉表征”（visual representation）；检索 2026-12-29 确认；首见 cognitive-science | 2026-12-30 |
 
 ## W
 

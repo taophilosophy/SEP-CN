@@ -215,6 +215,11 @@ pub enum Command {
         #[command(subcommand)]
         command: SyncCommand,
     },
+    /// 子代理切片校验与边界审计（ADR-0153）
+    Slice {
+        #[command(subcommand)]
+        command: crate::slice::SliceCommand,
+    },
     /// 全量回源 sha 核对（1.3 阶段迁移，批量只读审计）
     DriftScan {
         #[arg(long)]
@@ -419,6 +424,7 @@ pub(crate) fn dispatch(command: Command, root: &Path) -> Envelope {
         Command::Termbase { .. } | Command::Merkle { .. } | Command::Registry { .. } => term::dispatch(command, root),
         Command::Catalog { .. } | Command::Specs { .. } | Command::Convert { .. } => catalog::dispatch(command, root),
         Command::Xref { .. } => crate::xref::dispatch(&command, root),
+        Command::Slice { command } => crate::slice::run(root, command.clone()),
         Command::Journal { .. } => journal::dispatch(command, root),
         Command::Ledger { command } => crate::ledger::run(root, command.clone()),
         Command::Clean { .. }
