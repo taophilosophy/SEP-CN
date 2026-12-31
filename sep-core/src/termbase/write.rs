@@ -210,13 +210,33 @@ fn save(root: &Path, kind: Kind, records: &mut [Record], snapshot_raw: &str) -> 
         Envelope::new("termbase", EXIT_DATA_ERROR)
             .with_errors(vec![Diagnostic::error("E_READ", format!("{}: {e}", path.display()))])
     })?;
-    Ok(ParsedTbx {
+    let parsed = ParsedTbx {
         kind,
         version: kind.profile_version().to_string(),
         header: counts,
         records: records.to_vec(),
         raw,
-    })
+    };
+    // 写后自检失败必须回滚到载入快照（089 C01：不得留下不可用 TBX）。
+    if let Err(mut env) = check_after(root, kind) {
+        let restore = if snapshot_raw.is_empty() {
+            match fs::remove_file(&path) {
+                Ok(()) => Ok(()),
+                Err(e) if e.kind() == std::io::ErrorKind::NotFound => Ok(()),
+                Err(e) => Err(e),
+            }
+        } else {
+            tbx::write_atomic(&path, snapshot_raw)
+        };
+        if let Err(e) = restore {
+            env.errors.push(Diagnostic::error(
+                "E_ROLLBACK",
+                format!("写后自检失败且回滚 {} 失败：{e}", path.display()),
+            ));
+        }
+        return Err(env);
+    }
+    Ok(parsed)
 }
 
 fn date_ok(s: &str) -> bool {
