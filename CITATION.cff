@@ -8,6 +8,7 @@ authors:
 repository-code: "https://github.com/taophilosophy/SEP-CN"
 url: "https://github.com/taophilosophy/SEP-CN"
 license: BSD-2-Clause
+notes: "代码与治理文本为 BSD-2-Clause；SEP 原文与译文为 CC BY-NC-SA 4.0；translations/ 第三方译本按来源许可。"
 keywords:
   - philosophy
   - SEP

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "引用本项目时请使用以下元数据。"
+title: "translation-methodology：学术文本翻译方法论（Agent Skill）"
+abstract: "可迁移的学术文本翻译方法论：P0–P10 流程、ISO 17100／ISO 5060 条款级对标、去欧化十六轴、目标语言参数化、TBX／XLIFF／TMX 交换、LLM 账本与工程治理、统计与 MQM 对齐、许可证矩阵与威胁模型。"
+type: software
+authors:
+  - name: "SEP-CN contributors"
+repository-code: "https://github.com/FreeBSD-Ask/translation-methodology"
+license: BSD-2-Clause
+keywords:
+  - academic translation
+  - translation quality assessment
+  - terminology management
+  - de-Europeanization
+  - TBX
+  - XLIFF
+  - MQM
+  - ISO 17100
+  - ISO 5060

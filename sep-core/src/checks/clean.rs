@@ -657,7 +657,8 @@ pub(crate) fn run_cache_checked(
             let mut cleanup_subdirs: Vec<String> = Vec::new();
 
             if is_rust_target {
-                for sub in ["debug", "incremental"] {
+                // 清理 debug／incremental／llvm-cov-target；release 始终保留。
+                for sub in ["debug", "incremental", "llvm-cov-target"] {
                     let sub_path = path.join(sub);
                     let Ok(sm) = fs::symlink_metadata(&sub_path) else {
                         continue;
@@ -822,7 +823,8 @@ pub(crate) fn run_cache_checked(
     }
     let over_budget = !over_budget_targets.is_empty();
     let pending_eligible = targets.iter().any(|t| t.eligible);
-    let check_failed = !go && ((check || strict) && (pending_eligible || over_budget));
+    // ADR-0147：超预算只告警，不改退出码；--check/--strict 仅因待清理项（eligible）失败。
+    let check_failed = !go && ((check || strict) && pending_eligible);
     let failed = !failures.is_empty() || check_failed;
     let report = CacheReport {
         schema: "sep-cn-cache-report/1",

@@ -52,7 +52,7 @@
 
 ## 6 清理
 
-**R6.1** 清理／垃圾类别、预算（MiB）、保留期、保护名单与垃圾后缀的唯一机器事实源是 `rules/clean-policy.json`（ADR-0147）；`sep clean` 与 `sep check junk` 共用之，不应在代码或文档另立第二份常量表。`sep clean`（含 `--cache`）默认干跑，显式 `--go` 才删除；覆盖构建产物、测试与运行报告、会话草稿、本地工具与站点缓存、术语提取与站点缓存；已退役的 Python／VitePress 缓存仅作兼容探测（不存在不报错、不占预算告警名额）。仓外缓存（如 Cargo registry）只报告大小与状态，不纳入自动删除。构建目录 `target` 仅在显式 `--include-target` 时纳入，且始终保留 `release/` 下可执行二进制（只清 debug／incremental；`--force` 可无视保留期立即清理这两子树，仍不触碰 release）。
+**R6.1** 清理／垃圾类别、预算（MiB）、保留期、保护名单与垃圾后缀的唯一机器事实源是 `rules/clean-policy.json`（ADR-0147）；`sep clean` 与 `sep check junk` 共用之，不应在代码或文档另立第二份常量表。`sep clean`（含 `--cache`）默认干跑，显式 `--go` 才删除；覆盖构建产物、测试与运行报告、会话草稿、本地工具与站点缓存、术语提取与站点缓存；已退役的 Python／VitePress 缓存仅作兼容探测（不存在不报错、不占预算告警名额）。仓外缓存（如 Cargo registry）只报告大小与状态，不纳入自动删除。构建目录 `target` 仅在显式 `--include-target` 时纳入，且始终保留 `release/` 下可执行二进制（只清 debug／incremental／llvm-cov-target；`--force` 可无视保留期立即清理这三子树，仍不触碰 release）；超预算只告警（`W_CACHE_OVER_BUDGET`），不改退出码，`--cache --check/--strict` 仅因待清理项（eligible）失败。
 **R6.2** `.secrets/`、`.env`、`en/`、`zh/`、`baseline/`、`rules/`、`tasks/` 及布局中存在的 `html/` 应受保护（存在的受保护目录禁止删除；仓库布局本就不存在的目录不报“保护件缺失”假红）；保护判定按路径组件匹配，不做裸字符串前缀匹配；git 跟踪文件一律保护不删；符号链接与 Windows junction／reparse point 目录子树一律跳过不穿透（报告注明跳过原因），仓外路径与未登记目录拒绝删除；删除前校验父目录 `canonicalize` 在允许根内。
 **R6.3** 删除前报告输出 path／files／bytes／budget／over_budget／retention／eligible／reason（JSON 同时输出历史兼容键 `budget_bytes`／`retention_days`，不删旧键）；cache 模式 `tracked_set`（git ls-files）失败即 `E_GIT`／exit 3，不得以空集继续（R6.2 保护不可失效）；逐项捕获删除结果并继续尝试后续项，`deleted` 只列实际已删除项、失败项进错误列表，有删除失败时返回非零退出码，不应静默跳过或首错早退漏报；`--cache` 模式下 `--check`／`--strict` 参数同样生效。
 **R6.4** `check junk` 与 `sep clean --check --strict` 在干净合规仓库应双绿；根目录白名单变更应同提交更新 `rules/layout.json` 与 `rules/01` 表（`letter_dirs` 的字母规则属内容子目录规则，不得混入根白名单）。

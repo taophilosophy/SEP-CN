@@ -2,6 +2,38 @@
 
 本方法论采用语义化版本：主版本表示不兼容的结构或要求变更；次版本表示向后兼容的新增；修订号表示文字澄清、链接修复与判例补充。
 
+## [Unreleased]
+
+### 计划
+
+* 年度标准复核；根据项目反馈校准默认阈值与指标权重。
+
+## 3.0.0 - 2026-12-31
+
+### 新增
+
+* **交换格式与翻译记忆专章**：`references/04-standards/09-exchange-formats.md`，覆盖 TBX（ISO 30042:2019／GB/T 44227-2024）、XLIFF（ISO 21720:2024／XLIFF 2.1）、TMX（ETSI GS LIS 002）的导出、校验、回写与 round-trip；新增模板 `assets/templates/12-exchange-export.md`。
+* **LLM 工程治理专章**：`references/07-tooling/03-llm-engineering.md`，内容寻址账本、失败语义、重试与幂等、令牌／成本预算、上下文注入预算；账本模板升级为 `llm-ledger/v2`。
+* **统计与 MQM 对齐专章**：`references/06-quality/06-statistics-and-mqm.md`，抽样置信区间、样本量、Krippendorff α／Cohen κ、MQM 的 ETPT／APT／PWPT／NPT／OQF／OQS 公式与 ISO 5060 对齐。
+* **许可证矩阵与威胁模型**：`references/09-appendix/04-license-matrix.md`、`references/07-tooling/04-threat-model.md`（不含按出版方的 AI 披露模板）。
+* **开工询问记录模板**：`assets/templates/11-inquiry-record.md`。
+* **校验脚本加固**：`validate_skill.py` 新增链接越界防护、锚点检查、Markdown 卫生、脚本导入白名单、`--strict`／`--quiet`／`--format`；`check_output.py` 新增直引号与全角引号检查、表格分隔行列数、脚注重复定义、引用式链接、缩进与围栏长度处理、`--strict`／`--exclude`。
+* **测试与 CI**：新增 `tests/` unittest 回归测试与夹具；CI 覆盖 Python 3.8／3.12／3.13、`--strict --audit`、`check_output` 样例与官方 `skills-ref`。
+* **仓库治理**：`CODEOWNERS`、`dependabot.yml`、issue／PR 模板、`CITATION.cff`、`CODE_OF_CONDUCT.md`、`REUSE.toml`、`LICENSES/BSD-2-Clause.txt`、`AUDIT-2026-12-31.md`、发布清单。
+
+### 变更
+
+* **单一事实源修复**：核心 6 项、状态机（12 态＋blocked／cancelled 标志）、翻译简报与任务书关系、`.work/` 目录布局、七维分类、指标编号（M-01…M-33）与责任人、根因 R1–R8、去欧化 D-1…D-16 所有权、CommonMark 0.31.2、代码围栏 `text` 规则、Unicode 规范化（默认 NFC，禁止整体 NFKC）、PO 复数示例、GB/T 15835 小数点、模板数量与索引。
+* **标准登记册更新**：补 ISO 21720:2024、ISO 639:2023、ISO 15836、ISO 8601、GB/T 7408.1-2023、GB/T 40035-2021、GB/T 42092-2022、GB/T 30539-2025、CY/T 118-125、CY/T 170-174、T/TAC 10-2024、SemVer、Keep a Changelog、REUSE、SPDX、SLSA、WCAG 等；更正 ISO 17100 条款映射、ISO 18587 修订方向、ISO 5060 归属与 ISO 25964 表述；注明 GB/T 35364 与翻译无关。
+* **安全边界**：校验脚本不再探测 skill 根以外路径；`SECURITY.md` 补 `check_output.py`、审计记录与 CI 说明；检查器明确“硬门与证据，不是质量裁判”。
+* **版本号 2.1.0 → 3.0.0**：目录、脚本行为、账本 schema 与文档要求发生不兼容变更；四处副本同源升级。
+
+### 迁移
+
+* 旧账本 `source_en` 读取时映射为 `source`；新账本只用 `source`＋`source.lang`。
+* 旧项目状态 `in_progress`／`review`／`done` 映射到 00-workflow.md 的 12 态；`blocked`／`cancelled` 改为独立标志。
+* 代码围栏空标注改为 `text`；检查器对空标注发警告。
+
 ## 2.1.0 - 2026-12-28
 
 ### 新增

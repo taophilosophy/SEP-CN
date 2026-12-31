@@ -39,7 +39,7 @@
 | 判据机读件 | `rules/pipeline.json` | 22 作业节点（含 rv-03–rv-08 六轴，ADR-0079）、四类型、三档降级、`criteria_owner`——节点与判据唯一事实源（ADR-0068 W2 转正） | 治理会话（修订走 ADR） |
 | 公理登记 | `rules/axioms.json` | P1–P33 公理 + 定理 + 退役映射 + 谓词映射——公理唯一登记册（整合 041/042/043 三套，ADR-0068 W6 转正） | 治理会话（修订走 ADR） |
 | 事件模型 | `rules/journal-schema.json` | 六类事件、四节点类型、三档降级语义，`nodes_ref` 指 `pipeline.json`——事件日志模型唯一源（ADR-0068 W6 转正） | 治理会话（修订走 ADR） |
-| 参考方法论 | `rules/reference/`（[engineering-doctrine](reference/engineering-doctrine/README.md)：G0-G5 门禁、32 条总纲、知难行易（00b）、FR/NFR、交付清单；[translation-methodology](reference/translation-methodology/README.md)：学术翻译方法论 v1.0，PDF／AsciiDoc／PO→中文 Markdown） | 方法论基线，**不具约束力**，采纳进 rules/ 才生效 | 全体可读 |
+| 参考方法论 | `rules/reference/`（[engineering-doctrine](reference/engineering-doctrine/README.md)：G0-G5 门禁、32 条总纲、知难行易（00b）、FR/NFR、交付清单；[translation-methodology](reference/translation-methodology/README.md)：学术翻译方法论 v3.0.0，同源 Agent Skill 布局，PDF／AsciiDoc／PO→目标语 Markdown） | 方法论基线，**不具约束力**，采纳进 rules/ 才生效 | 全体可读 |
 | 站点实现文档 | [specs/072-zola-site/spec.md](../specs/072-zola-site/spec.md) | Zola 阅读站迁移、构建链与主题契约（**非规则**，冲突以 rules/ 为准） | 站点会话 |
 | 工程规格 | `specs/<NNN>-*/spec.md`（+ plan/tasks/checklist）——含 [specs/005 全流程翻译与债务偿还规划书](../specs/005-translation-campaign/spec.md) | 单项工程规格与验收 | 该工程会话 |
 | 管线契约 | `specs/<NNN>-*/contracts/cli.md` | 工具职责权属、CLI 行为 | 该工程会话 |
@@ -149,7 +149,7 @@
 | 软件工程 | ISO/IEC/IEEE 29119 | 系列；分册 -1:2022、-2:2021、-3:2021、-4:2021、-5:2024 均现行 | rules/09-process-standard.md |
 <!-- standards:end -->
 
-**偏离登记**（单一事实源 `rules/standards.json` 的 `deviations`）：①引号与西文/数字间保留半角空格（偏离 CY/T 154-2017 8.2）；②着重号以加粗替代、中文不用斜体；③参考文献骨架、数学定界符与单位照录（豁免 GB/T 7714、GB 3100、GB/T 15834 连接号）；④三审前两审与初译同人的偏离已撤销（ADR-0093：译者≠初审≠复审≠终审，无补偿）；⑤2026-11-25 之前的 journal 与 steps 历史已按用户授权清空（ADR-0082／0084 D4=B，此后恢复只追加）；⑥全项目双审豁免（ADR-0103，2026-12-01）：四审 actor 分离与双评强制取消，单审须记录方法与局限，偏离 ISO 17100 5.3.3／GB/T 19363.1／ISO 5060 §4。
+**偏离登记**（单一事实源 `rules/standards.json` 的 `deviations`）：①引号与西文/数字间保留半角空格（偏离 CY/T 154-2017 8.2）；②着重号以加粗替代、中文不用斜体；③参考文献骨架、数学定界符与单位照录（豁免 GB/T 7714、GB 3100、GB/T 15834 连接号）；④三审前两审与初译同人的偏离已撤销（ADR-0093：译者≠初审≠复审≠终审，无补偿；该口径自 2026-12-01 起被 ADR-0103 全项目双审豁免取代）；⑤2026-11-25 之前的 journal 与 steps 历史已按用户授权清空（ADR-0082／0084 D4=B，此后恢复只追加）；⑥全项目双审豁免（ADR-0103，2026-12-01）：四审 actor 分离与双评强制取消，单审须记录方法与局限，偏离 ISO 17100 5.3.3／GB/T 19363.1／ISO 5060 §4。
 
 **规则起草约定（GB/T 1.1-2020 助动词分级，ADR-0041）**：新写规则条文以“应/不应”表要求（不满足即违规）、“宜/不宜”表推荐（有理由可偏离但须留痕）、“可”表允许（选择自由）；“禁止”仅用于 NON-NEGOTIABLE 层（宪法/零信任级）。存量条文不追溯改写，随修订逐步归一。
 

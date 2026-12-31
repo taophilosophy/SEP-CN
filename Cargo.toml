@@ -29,8 +29,12 @@ proptest = "1"
 unsafe_code = "forbid"
 
 [profile.dev]
-# 开发构建缩小调试信息体积（ADR-0108 §1／ADR-0111 预算；错误定位仍可用行号与源码）
-debug = 1
+# 开发构建缩小调试信息体积（ADR-0108 §1／ADR-0111 预算；错误定位仍可用行号与源码）。
+# 对齐魔法史 ADR-0173：仅保留工作区行号表，第三方依赖不生成调试信息。
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = 0
 
 [profile.release]
 lto = "thin"

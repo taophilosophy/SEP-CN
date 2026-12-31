@@ -4,7 +4,7 @@
 # 动机：提交 7572be0a 漏跑 `cargo fmt` 致 CI 的 fmt 作业红（本地因随后跑过 fmt 无法复现）。
 # 推送前拦截比等 CI 反馈快，且不依赖记性。
 #
-# 覆盖范围（只检 Rust 面，因 sep check --all 已含 31 门且耗时长）：
+# 覆盖范围（只检 Rust 面，因 sep check --all 已含全部门禁且耗时长；门数以 `sep check --list-gates` 为准）：
 #   ① cargo fmt --all -- --check     （CI `fmt` 作业同口径）
 #   ② cargo clippy --all-targets -D warnings -D unsafe_code
 #

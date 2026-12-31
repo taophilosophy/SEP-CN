@@ -1,6 +1,6 @@
 # 临时工作区：一切中间产物不入库
-# 规则正文见 00-guide/04-workspace-and-cleanup.md
-# 只允许跟踪本方法论文档与 output/ 中的最终交付物。
+# 规则正文见 references/00-guide/04-workspace-and-cleanup.md
+# 只允许跟踪本方法论文档；项目工作目录中的 output/ 最终交付物由项目自行决定。
 
 # 临时工作区
 .work/
@@ -45,3 +45,6 @@ node_modules/
 .venv/
 .DS_Store
 Thumbs.db
+
+# Agent / 工具运行态（不入库）
+.mimosa/

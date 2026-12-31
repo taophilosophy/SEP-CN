@@ -91,8 +91,8 @@
 | [084-theme-security-audit](084-theme-security-audit/spec.md) | 084 — 主题仓完整安全审计（2026-12-24） | 执行完成（2026-12-24；审计基线 `zola-sep@95ac726`，产物 `results/`：424 文件／9 findings（7 CONFIRMED_DEFECT、2 ACCEPTED_RISK）；R4 clippy 门禁在主题仓提交 `14a7f67`；7 项确认缺陷已修复于 `01fee60`，首档 `d724a82`，见 `results/remediation-2026-12-24.md`） | — | ✓ | — |
 | [085-full-audit-quality-hardening](085-full-audit-quality-hardening/spec.md) | 085 — 全量工程审计、原生适配、测试密封化与覆盖率提升任务书（2026-12-25） | 已移交 073（2026-12-25 用户指令“把085任务完全移交给073”；2026-12-27 余项入 073 K 组 K1–K3）。原“执行中”状态终止；剩余工作（findings 清单、覆盖率升 ≥80%、剩余缺陷修复）由 `specs/073-residual-consolidation/` 承接记账。移交记录见 `specs/073-residual-consolidation/results/085-handover-2026-12-25.md`。已完成部分：CI 结构修复（fmt 拆独立 job）＋golden 回放纳入 CI＋golden `retired` 机制与 4 例显式退役（`sep golden --all` = 53 例／49 通过／0 失败／4 退役，exit 0）。 | — | — | — |
 | [086-zola-ecosystem-audit](086-zola-ecosystem-audit/spec.md) | 086 — Zola 生态全面审计与主题/站点改进建议书（2026-12-26） | — | — | — | — |
-| [087-llm-translation-research](087-llm-translation-research/spec.md) | 087 — 开源 LLM 翻译与相关能力项目调研、源码精读与建议书目 | — | — | ✓ | — |
-| [088-methodology-deeuropeanization-landing](088-methodology-deeuropeanization-landing/spec.md) | 088 — 去欧化汉语与方法论落地工程（SEP-CN＋魔法书） | — | — | — | — |
+| [087-llm-translation-research](087-llm-translation-research/spec.md) | 087 — 开源 LLM 翻译与相关能力项目调研、源码精读与建议书目 | 执行中（2026-12-27 立卡；调研结论见本卡 results） | — | ✓ | — |
+| [088-methodology-deeuropeanization-landing](088-methodology-deeuropeanization-landing/spec.md) | 088 — 去欧化汉语与方法论落地工程（SEP-CN＋魔法书） | 执行中（2026-12-27 立卡；参考副本与规则对齐见 ADR-0150） | — | — | — |
 | [089-comprehensive-audit-and-remediation](089-comprehensive-audit-and-remediation/spec.md) | 089 全量审计与整改：五对象、Zola 生态与 Rust 工程治理 | 已完成（2026-12-30；22 册审计分册与实施记录落盘，SEP-CN／Thorndike／zola-sep／壳仓整改已推送并回归，主题 `v3.2.0` 发布、`v3` 快进；证据见 `results/audit-2026-12-30/10-implementation-log.md`） | — | ✓ | — |
 | [090-comprehensive-audit-and-engineering](090-comprehensive-audit-and-engineering/spec.md) | 090 SEP-CN 全量审计与 Rust 工程治理（二） | — | — | ✓ | — |
 

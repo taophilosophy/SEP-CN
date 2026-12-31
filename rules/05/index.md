@@ -19,6 +19,7 @@
 | [commit-policy.md](commit-policy.md) | 提交策略（提交即推，ADR-0059） |
 | [shell-discipline.md](shell-discipline.md) | 本机 shell 工具纪律（Windows + Git Bash 实测判据） |
 | [rust-engineering.md](rust-engineering.md) | Rust 工程治理（结构、工具链、依赖供应链、构建测试、缓存、清理、CI 白名单、脚本分层、标准对标；070 W6） |
+| [translation-methodology-alignment.md](translation-methodology-alignment.md) | 方法论 v3.0.0 对齐：开工询问、证据四件套与采纳/裁剪登记（ADR-0150） |
 
 * 新增门禁/工具时：先改 `sep-core/src/checks/all.rs` 的 `gates()`（`sep check --list-gates` 是唯一事实源，CI 矩阵自动跟随），再在 [tools.md](tools.md) 工具表与 [ci-workflows.md](ci-workflows.md) 工作流条目登记；不得另立清单。判定权归属在 [judgment-rights.md](judgment-rights.md) 认领。
 * Rust 工程改动（结构、Cargo、缓存、发布、脚本迁移、CI 白名单）先读 [rust-engineering.md](rust-engineering.md)；预算数值以 ADR-0111 表 1 为准，标准登记以 `rules/standards.json` 为准。
