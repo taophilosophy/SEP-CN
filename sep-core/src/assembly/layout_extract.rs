@@ -7,7 +7,7 @@
 use super::page_layout::{B1, E1, era_id, parse_copyright, read, render_copyright, slotify, split_page};
 use regex::Regex;
 use serde_json::{Value, json};
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, BTreeSet};
 use std::path::Path;
 use std::sync::LazyLock;
 
@@ -156,18 +156,32 @@ pub fn build(root: &Path) -> Result<(usize, usize, usize), String> {
     let skel_dir = root.join(SKEL_DIR);
     std::fs::create_dir_all(&skel_dir).map_err(|e| format!("建 {} 失败：{e}", skel_dir.display()))?;
     let mut skel_count = 0usize;
+    let mut written_names: BTreeSet<String> = BTreeSet::new();
     for (kind, map) in &eras {
         for (id, text) in map {
-            let f = skel_dir.join(format!("{kind}-{id}.html"));
+            let name = format!("{kind}-{id}.html");
+            let f = skel_dir.join(&name);
             crate::atomic_file::write_atomic(&f, text.as_bytes())
                 .map_err(|e| format!("写 {} 失败：{e}", f.display()))?;
+            written_names.insert(name);
             skel_count += 1;
         }
     }
     for (id, text) in &head_a {
-        let f = skel_dir.join(format!("headA-{id}.html"));
+        let name = format!("headA-{id}.html");
+        let f = skel_dir.join(&name);
         crate::atomic_file::write_atomic(&f, text.as_bytes()).map_err(|e| format!("写 {} 失败：{e}", f.display()))?;
+        written_names.insert(name);
         skel_count += 1;
+    }
+    // 清理本轮未再生成的旧 skeleton（089 A08）。
+    for entry in std::fs::read_dir(&skel_dir).map_err(|e| format!("读 {} 失败：{e}", skel_dir.display()))? {
+        let entry = entry.map_err(|e| format!("读 {} 目录项失败：{e}", skel_dir.display()))?;
+        let name = entry.file_name().to_string_lossy().to_string();
+        if name.ends_with(".html") && !written_names.contains(&name) {
+            std::fs::remove_file(entry.path())
+                .map_err(|e| format!("清理旧 skeleton {} 失败：{e}", entry.path().display()))?;
+        }
     }
     let out = root.join(LAYOUT_PATH);
     let body = to_indent1(&payload)?;

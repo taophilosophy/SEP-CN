@@ -131,7 +131,19 @@ pub fn append_event(root: &Path, slug: &str, mut event: Value) -> Result<Value, 
     if let Some(parent) = path.parent() {
         std::fs::create_dir_all(parent).map_err(|e| format!("{}: {e}", parent.display()))?;
     }
-    let existing = read_journal_text(&path)?;
+    use std::io::{Read, Seek, SeekFrom};
+    let mut f = std::fs::OpenOptions::new()
+        .read(true)
+        .write(true)
+        .create(true)
+        .truncate(false)
+        .open(&path)
+        .map_err(|e| format!("{}: {e}", path.display()))?;
+    // 跨进程文件锁包住“读—算—追加—读回校验”，防止并发 seq 重复/读回误报（090 A18）。
+    f.lock().map_err(|e| format!("{}: 加锁失败: {e}", path.display()))?;
+    let mut existing = String::new();
+    f.read_to_string(&mut existing)
+        .map_err(|e| format!("{}: {e}", path.display()))?;
     if !existing.is_empty() && !existing.ends_with('\n') {
         return Err(format!("{}: 既有日志末行缺换行，拒绝追加", path.display()));
     }
@@ -147,15 +159,16 @@ pub fn append_event(root: &Path, slug: &str, mut event: Value) -> Result<Value, 
         event["seq"] = json!(max_seq + 1);
     }
     let line = serde_json::to_string(&event).map_err(|e| e.to_string())? + "\n";
-    let mut f = std::fs::OpenOptions::new()
-        .create(true)
-        .append(true)
-        .open(&path)
+    f.seek(SeekFrom::End(0))
         .map_err(|e| format!("{}: {e}", path.display()))?;
     f.write_all(line.as_bytes())
         .and_then(|()| f.sync_all())
         .map_err(|e| format!("{}: {e}", path.display()))?;
-    let after = std::fs::read_to_string(&path).map_err(|e| format!("{}: {e}", path.display()))?;
+    f.seek(SeekFrom::Start(0))
+        .map_err(|e| format!("{}: {e}", path.display()))?;
+    let mut after = String::new();
+    f.read_to_string(&mut after)
+        .map_err(|e| format!("{}: {e}", path.display()))?;
     if after != format!("{existing}{line}") {
         return Err(format!("{}: 追加后读回校验失败", path.display()));
     }

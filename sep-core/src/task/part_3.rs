@@ -193,8 +193,11 @@ pub(crate) fn revise(
     });
     ctx.save_task(&task)?;
     if let Err(e) = journal::append_event(&ctx.root, slug, ev) {
-        let _ = ctx.save_task(&previous);
-        return Err(TaskError::precondition(format!("journal 追加失败，已回滚任务：{e}")));
+        let msg = match ctx.save_task(&previous) {
+            Ok(()) => format!("journal 追加失败，已回滚任务：{e}"),
+            Err(re) => format!("journal 追加失败（{e}），且回滚任务失败：{re}"),
+        };
+        return Err(TaskError::precondition(msg));
     }
     Ok(task)
 }

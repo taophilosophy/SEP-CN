@@ -281,8 +281,10 @@ pub(crate) fn commit_task_with_journal(
     journal_preflight(ctx, task, step, evidence, actor)?;
     ctx.save_task(task)?;
     if let Err(e) = journal_append(ctx, task, step, evidence, actor) {
-        let _ = ctx.save_task(previous);
-        return Err(e);
+        return Err(match ctx.save_task(previous) {
+            Ok(()) => e,
+            Err(re) => format!("{e}；回滚任务失败：{re}"),
+        });
     }
     Ok(())
 }

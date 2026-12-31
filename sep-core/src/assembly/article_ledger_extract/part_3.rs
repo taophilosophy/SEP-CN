@@ -450,6 +450,7 @@ pub(crate) fn extract_bib_seq_full(region: &str, md: &str, bib_heads: &[Value]) 
                 let mut rec_pairs: Vec<Value> = Vec::new();
                 let pi0 = pi;
                 let mut ok = true;
+                let mut local_used: Vec<usize> = Vec::new();
                 for (dt_attrs, dt_in, dd_attrs, dd_in) in &pairs {
                     let mut dti: Option<usize> = None;
                     let mut ddi: Option<usize> = None;
@@ -476,10 +477,11 @@ pub(crate) fn extract_bib_seq_full(region: &str, md: &str, bib_heads: &[Value]) 
                             pi = i + 1;
                         } else {
                             if YEAR4_RE.is_match(&ddv) {
-                                let fd = (0..defs_plain.len()).find(|&i| !used.contains(&i) && defs_plain[i] == ddv);
+                                let fd = (0..defs_plain.len())
+                                    .find(|&i| !used.contains(&i) && !local_used.contains(&i) && defs_plain[i] == ddv);
                                 if let Some(i) = fd {
                                     ddef = Some(i);
-                                    used.insert(i);
+                                    local_used.push(i);
                                 }
                             }
                             if ddef.is_none() {
@@ -497,6 +499,7 @@ pub(crate) fn extract_bib_seq_full(region: &str, md: &str, bib_heads: &[Value]) 
                     ]));
                 }
                 if ok && !rec_pairs.is_empty() {
+                    used.extend(local_used.iter().copied());
                     dls.push(json!({"attrs": attrs, "pairs": rec_pairs}));
                     seq.push(json!(["dl", dls.len() - 1]));
                 } else {

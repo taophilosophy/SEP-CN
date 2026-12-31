@@ -390,14 +390,22 @@ pub(crate) fn clear(ctx: &Ctx, slug: &str) -> TaskResult<Value> {
         return Err(e.into());
     }
     if let Err(e) = commit_atomic_write(&tmp, &full) {
-        let _ = ctx.save_task(&previous);
-        return Err(e.into());
+        let mut msg = e;
+        if let Err(re) = ctx.save_task(&previous) {
+            msg = format!("{msg}；回滚任务失败：{re}");
+        }
+        return Err(msg.into());
     }
     let back = fs::read(&full).map_err(|e| format!("替换后读回失败: {e}"))?;
     if back != new_text.as_bytes() {
-        let _ = ctx.save_task(&previous);
-        let _ = write_text_atomic(&full, &text);
-        return Err("替换后自校验失败：中文文档内容不符".into());
+        let mut msg = "替换后自校验失败：中文文档内容不符".to_string();
+        if let Err(re) = ctx.save_task(&previous) {
+            msg = format!("{msg}；回滚任务失败：{re}");
+        }
+        if let Err(re) = write_text_atomic(&full, &text) {
+            msg = format!("{msg}；回滚中文文档失败：{re}");
+        }
+        return Err(msg.into());
     }
     Ok(task)
 }

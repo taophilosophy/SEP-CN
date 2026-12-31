@@ -535,11 +535,13 @@ pub fn run_opts(root: &Path, sync: bool, headers_only: bool) -> Envelope {
     }
 
     let mut orphans = Vec::new();
-    fn walk_orphans(dir: &Path, base: &Path, ref_set: &HashSet<String>, out: &mut Vec<String>) {
-        let Ok(entries) = fs::read_dir(dir) else {
-            return;
-        };
-        let mut paths: Vec<PathBuf> = entries.flatten().map(|e| e.path()).collect();
+    fn walk_orphans(dir: &Path, base: &Path, ref_set: &HashSet<String>, out: &mut Vec<String>) -> Result<(), String> {
+        let entries = fs::read_dir(dir).map_err(|e| format!("读目录 {} 失败：{e}", dir.display()))?;
+        let mut paths: Vec<PathBuf> = Vec::new();
+        for entry in entries {
+            let entry = entry.map_err(|e| format!("读目录项 {} 失败：{e}", dir.display()))?;
+            paths.push(entry.path());
+        }
         paths.sort();
         for path in paths {
             if path.is_dir() {
@@ -547,7 +549,7 @@ pub fn run_opts(root: &Path, sync: bool, headers_only: bool) -> Envelope {
                 if matches!(name.as_ref(), ".git" | "node_modules" | "script") {
                     continue;
                 }
-                walk_orphans(&path, base, ref_set, out);
+                walk_orphans(&path, base, ref_set, out)?;
             } else if path.extension().is_some_and(|e| e == "md") {
                 let rel = posix(path.strip_prefix(base).unwrap_or(&path));
                 if !ref_set.contains(&rel) {
@@ -555,8 +557,12 @@ pub fn run_opts(root: &Path, sync: bool, headers_only: bool) -> Envelope {
                 }
             }
         }
+        Ok(())
     }
-    walk_orphans(&root.join("zh"), &root.join("zh"), &ref_set, &mut orphans);
+    if let Err(e) = walk_orphans(&root.join("zh"), &root.join("zh"), &ref_set, &mut orphans) {
+        return Envelope::new("check.summary", crate::EXIT_DATA_ERROR)
+            .with_errors(vec![Diagnostic::error("E_READ", e)]);
+    }
     orphans.sort();
 
     let mut bad_names = Vec::new();
