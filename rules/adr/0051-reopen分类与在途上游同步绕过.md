@@ -17,6 +17,8 @@ ADR-0050 统一了上游更新引发的 done 件返工（reopen --clear 置空�
 | **R3 上游修订（在途）** | 实质修订/换血重发 | **drafted…r3_reviewed** | **`reopen --upstream-sync [--clear]` → pending**（可绕过） | **本 ADR** |
 | R4 不打回 | 存根/未译；仅链接/属性/页框级 | 任意 | 不建任务；翻译自带新底稿 / 登记备查 | 派工单 2026-11-15 |
 
+> **2026-12-31 ADR-0151 修订**：R4“仅链接/属性/页框级”细化为 T1–T4（格式／元数据／链接／字词，按 ADR-0151 分级处置，不重译全文）；R2/R3 对应 T6 全量层（大改/换血）。判据与阈值见 ADR-0151。
+
 2. **R3 绕过约束（四闸）**：①`--upstream-sync` 显式声明（不留痕迹的绕过不存在）；②`--reason` 必须引用凭证（`compare/<slug>.json` 变更文件或分歧账条目）；③blocked 任务不可绕（先 `--unblock`）；④pending/cleared/done 不适用（done 走 R2、cleared 无正文、pending 已在队首）。绕过后按 ADR-0050 同构置空重译；旧 steps append-only 留史，reopen step 记 `bypass: upstream-sync（ADR-0051 R3）` 标记。
 3. **与 revert-state（ADR-0043）的分工**：revert-state 是 s3+/r 链 → s2.5_checked 的受控回退（**保正文**，只重走复核）；R3 是打回 pending **置空重译**（正文作废）。判据＝上游变更是否使正文失效：实质修订/换血 → R3；仅复核面缺陷 → revert-state。
 4. **task_ops 实现**：`reopen` 增 `--upstream-sync`；无 flag 时维持“仅 done”不变（禁跳步对常态流不动）；单测四则锁死（在途无 flag 拒／带 flag 过并留标记／blocked 带 flag 拒／done 带 flag 拒）。

@@ -139,7 +139,7 @@ jobs:
             jq -r '.queue[] | "| \(.slug) | \(.action) | \(.reason) | \(.changes // "" | gsub("\\|"; "\\|")) |"' "$RUNNER_TEMP/queue.json"
             echo
             echo "---"
-            echo "**落地**：按 rules/04 上游修订处置（cleared 件同步新源；done 件 reopen --clear；在途件 reopen --upstream-sync）。"
+            echo "**落地**：按 ADR-0151 变更分级处置（T1 格式／T2 元数据／T3 链接／T4 字词／T5 段节／T6 全量）：cleared 件同步新源；T6 done 件 reopen --clear、在途件 reopen --upstream-sync；T1–T5 按 ADR-0151 对应档处置（见 rules/04 上游更新处置表）。"
             echo "**关闭**：下一班巡检队列为空时，本 issue 由工作流自动关闭。"
           } > "$RUNNER_TEMP/queue-issue-body.md"
           if [ -n "$NUM" ]; then

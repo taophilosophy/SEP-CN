@@ -184,3 +184,4 @@
 | [0148](0148-上游巡检三补取消正文顺序门与全量回源sha巡检.md) | 上游巡检三补：取消正文顺序门（目录漂移时照常执行 detect-updates 并标注不可采）、正文队列进 issue（`sep-upstream-updates`）、新增每日全量回源 sha 巡检（`upstream-drift-scan.yml`，`sep-drift-scan`）；取代 2026-11-22 顺序门与 issue 口径裁定 | accepted |
 | [0149](0149-退出码与JSON契约统一.md) | 退出码与 JSON envelope 契约统一（0 成功／1 判据违例／2 输入缺失或用法／3 数据损坏或环境；`E_PARSE` 统一 exit 3；clap 错误在 `--json` 下输出 `E_USAGE` envelope；禁止新增裸字面退出码） | accepted |
 | [0150](0150-方法论v3对齐与工程治理修订.md) | 方法论 v3.0.0 对齐、复核独立性统一为 ADR-0103、开工询问硬性化、证据四件套与 P0–P10 映射、开发构建瘦身、清理器 `llvm-cov-target` 与超预算告警语义、文档收口 | accepted |
+| [0151](0151-上游变更分级与处置限度.md) | 上游变更分级与处置限度（T1 格式／T2 元数据／T3 链接／T4 字词／T5 段节／T6 全量＋目录事件＋附属件 F；修订 ADR-0050 决策 1、ADR-0051 分类表；CI 同步） | accepted |

@@ -11,7 +11,7 @@ name: SEP 上游正文页全量 sha 核对
 # 同名 issue；巡检自身失败（输出不可解析）另标 `sep-sync-broken`。
 #
 # 原则：只读、只报告。不写 baseline、不改 html//en/、不提交任何内容文件；
-# 落地由人工或本地会话按 rules/04 上游修订处置（ADR-0050/0051）。
+# 落地由人工或本地会话按 ADR-0151 变更分级处置（T1–T6；rules/04 上游更新处置表）。
 # 并发：drift-scan 自带 32 路并发（ADR-0069 无最小请求间隔）。
 # 时间：UTC 02:30（北京时间 10:30），每日一次；手动可触发。
 #
@@ -110,7 +110,7 @@ jobs:
             fi
             echo
             echo "---"
-            echo "**落地**：按 rules/04 上游修订处置——cleared 件同步新源（fetch entry＋convert）；done 件按 ADR-0050/0051 判 R2（reopen --clear）或 R4（仅链接/属性/页框级，登记备查）。"
+            echo "**落地**：按 ADR-0151 变更分级处置（T1 格式／T2 元数据／T3 链接／T4 字词／T5 段节／T6 全量）——cleared 件同步新源（fetch entry＋convert）；done 件按级：T1 同步源不动译文、T2 改元数据行、T3 改链接行、T4 改字或不改、T5 仅重译受影响段/节、T6 reopen --clear 全量置空重译。"
             echo "**关闭**：下一班巡检无漂移时，本 issue 由工作流自动关闭。"
           } > "$RUNNER_TEMP/issue-body.md"
           if [ -n "$NUM" ]; then
