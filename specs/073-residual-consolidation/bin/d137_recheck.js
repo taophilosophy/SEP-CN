@@ -29,7 +29,17 @@ function repoRoot(start) {
 }
 const ROOT = path.resolve(repoRoot(__dirname));
 const RES = path.join(ROOT, 'specs', '073-residual-consolidation', 'results');
-const SEP = path.join(ROOT, 'state', 'sep.exe');
+// 2026-12-31：优先用当前源码构建的 release 二进制，避免 state/sep.exe 陈旧。
+const SEP = (() => {
+  const candidates = [
+    process.env.SEP_BIN,
+    path.join(ROOT, 'sep-core', 'target', 'release', process.platform === 'win32' ? 'sep.exe' : 'sep'),
+    path.join(ROOT, 'state', 'sep.exe'),
+  ].filter(Boolean);
+  const found = candidates.find((p) => fs.existsSync(p));
+  if (!found) throw new Error(`未找到 sep 二进制（候选：${candidates.join(', ')}）`);
+  return found;
+})();
 
 const readTsv = (file) => {
   const text = fs.readFileSync(file, 'utf8').split(/\r?\n/);

@@ -30,9 +30,10 @@ const ROOT = path.resolve(repoRoot(__dirname));
 const REL = path.join(ROOT, 'state', 'relations-full.tsv');
 const D1 = path.join(ROOT, 'specs', '073-residual-consolidation', 'results', 'pool-d1.tsv');
 const D3 = path.join(ROOT, 'specs', '073-residual-consolidation', 'results', 'd3-collisions.tsv');
+const ADJ = path.join(ROOT, 'specs', '073-residual-consolidation', 'results', 'az', 'c', 'p13-adjudication-2026-12-31.tsv');
 const OUT = path.join(ROOT, 'state', 'p13-classification.tsv');
 
-for (const p of [REL, D1, D3]) {
+for (const p of [REL, D1, D3, ADJ]) {
   if (!path.resolve(p).startsWith(ROOT + path.sep)) throw new Error(`路径越界：${p}`);
 }
 
@@ -72,7 +73,12 @@ for (const r of d3.rows) {
 // ③ polysemy 各行归类
 const rel = readTsv(REL);
 const poly = rel.rows.filter((r) => (r['section'] || '').trim() === 'polysemy');
-const stats = { total: poly.length, in_d1: 0, collision: 0, pending: 0 };
+const adj = new Map();
+for (const r of readTsv(ADJ).rows) {
+  const k = (r['key'] || '').trim();
+  if (k) adj.set(k, { cls: (r['proposed_class'] || '').trim(), reason: (r['reason'] || '').trim() });
+}
+const stats = { total: poly.length, in_d1: 0, collision: 0, adjudicated: 0, pending: 0 };
 const out = [['key', 'target', 'class', 'note'].join('\t')];
 const pending = [];
 for (const r of poly) {
@@ -85,6 +91,11 @@ for (const r of poly) {
     cls = 'in_d1';
     note = '已在 D1 现行多义清单';
     stats.in_d1 += 1;
+  } else if (adj.has(key)) {
+    const a = adj.get(key);
+    cls = a.cls;
+    note = `已裁（2026-12-31）：${a.reason}`;
+    stats.adjudicated += 1;
   } else {
     // 撞形留痕判据：polysemy 的 `forms`（主形集合）里任一形出现在判例表现行组的「撞形」列。
     // 注：`target` 是「译法1；译法2」组合串，不是主形；`forms` 才是与判例表同口径的主形集合
