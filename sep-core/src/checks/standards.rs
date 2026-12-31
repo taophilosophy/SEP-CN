@@ -211,6 +211,12 @@ pub fn run(root: &Path) -> Envelope {
         .iter()
         .map(|a| a["id"].as_str().unwrap_or("").to_string())
         .collect();
+    let missing_id: Vec<usize> = adopted
+        .iter()
+        .enumerate()
+        .filter(|(_, a)| a["id"].as_str().map(|s| s.trim().is_empty()).unwrap_or(true))
+        .map(|(i, _)| i)
+        .collect();
     ids.sort();
     let dup: Vec<String> = ids.windows(2).filter(|w| w[0] == w[1]).map(|w| w[0].clone()).collect();
     let cats = categories.as_object().cloned().unwrap_or_default();
@@ -272,9 +278,13 @@ pub fn run(root: &Path) -> Envelope {
         "detail": if bad_suff.is_empty() { "缺承接=无".to_string() } else { format!("缺承接={bad_suff:?}") },
     }));
     rows.push(json!({
-        "prop": "一致性", "name": "登记 id 唯一（单射）",
-        "ok": dup.is_empty(),
-        "detail": if dup.is_empty() { "重复=无".to_string() } else { format!("重复={dup:?}") },
+        "prop": "一致性", "name": "登记 id 非空且唯一（单射）",
+        "ok": dup.is_empty() && missing_id.is_empty(),
+        "detail": if dup.is_empty() && missing_id.is_empty() {
+            "重复=无；缺id=无".to_string()
+        } else {
+            format!("重复={dup:?}；缺id下标={missing_id:?}")
+        },
     }));
     rows.push(json!({
         "prop": "完备性", "name": "五类规范覆盖流程环节",

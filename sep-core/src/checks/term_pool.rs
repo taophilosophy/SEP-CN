@@ -122,6 +122,16 @@ pub fn run(root: &Path, pool: Option<&str>, manifest: Option<&str>) -> Envelope 
         }
     }
 
+    if cands.is_empty() {
+        return Envelope::new("check.term-pool", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            "E_DATA_ERROR",
+            format!(
+                "候选池 candidates 为空数组（截断或损坏），拒绝判绿: {}",
+                pool_path.display()
+            ),
+        )]);
+    }
+
     let mut orphan: Vec<String> = Vec::new();
     for c in &cands {
         let status = c.get("status").and_then(Value::as_str).unwrap_or("");

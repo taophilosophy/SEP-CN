@@ -14,16 +14,17 @@ static SPEC_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\d{3}-").unwrap
 static RULE_FILE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^0\d-.*\.md$").unwrap());
 static HAND_SCOPE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?mi)^\s*applies_to\s*:").unwrap());
 
-fn sorted_names(dir: &Path) -> Vec<String> {
-    let Ok(rd) = std::fs::read_dir(dir) else {
-        return Vec::new();
-    };
-    let mut names: Vec<String> = rd
-        .filter_map(|e| e.ok())
-        .filter_map(|e| e.file_name().into_string().ok())
-        .collect();
+fn sorted_names(dir: &Path) -> Result<Vec<String>, String> {
+    let rd = std::fs::read_dir(dir).map_err(|e| format!("读目录 {} 失败：{e}", dir.display()))?;
+    let mut names = Vec::new();
+    for entry in rd {
+        let entry = entry.map_err(|e| format!("读目录项 {} 失败：{e}", dir.display()))?;
+        if let Ok(name) = entry.file_name().into_string() {
+            names.push(name);
+        }
+    }
     names.sort();
-    names
+    Ok(names)
 }
 
 fn check_specs(root: &Path) -> Vec<Value> {
@@ -33,7 +34,14 @@ fn check_specs(root: &Path) -> Vec<Value> {
         issues.push(json!({"path": specs.to_string_lossy(), "rule": "specs-dir", "detail": "specs/ 缺失或不可读"}));
         return issues;
     }
-    for name in sorted_names(&specs) {
+    let names = match sorted_names(&specs) {
+        Ok(v) => v,
+        Err(err) => {
+            issues.push(json!({"path": specs.to_string_lossy(), "rule": "specs-unreadable", "detail": err}));
+            return issues;
+        }
+    };
+    for name in names {
         let d = specs.join(&name);
         if !d.is_dir() || !SPEC_RE.is_match(&name) {
             continue;
@@ -146,7 +154,14 @@ fn check_rule_scope(root: &Path) -> Vec<Value> {
         issues.push(config_invalid(&rules, "rules/ 目录缺失"));
         return issues;
     }
-    for name in sorted_names(&rules) {
+    let names = match sorted_names(&rules) {
+        Ok(v) => v,
+        Err(err) => {
+            issues.push(json!({"path": rules.to_string_lossy(), "rule": "rules-unreadable", "detail": err}));
+            return issues;
+        }
+    };
+    for name in names {
         if !RULE_FILE_RE.is_match(&name) {
             continue;
         }

@@ -442,6 +442,13 @@ pub fn run_opts(root: &Path, sync: bool, headers_only: bool) -> Envelope {
         }
     }
 
+    if entries.is_empty() {
+        return Envelope::new("check.summary", crate::EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            "E_EMPTY_SUMMARY",
+            "zh/SUMMARY.md 无有效条目（空集或格式损坏），拒绝判绿",
+        )]);
+    }
+
     // 空分组行：无子行
     let mut nav_empty = Vec::new();
     for (line_no, indent, title) in &navs {

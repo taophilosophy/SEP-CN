@@ -139,6 +139,12 @@ pub fn run(root: &Path) -> Envelope {
         }
     }
 
+    if summary.is_empty() {
+        return err_env("zh/SUMMARY.md 无有效条目（空集或格式损坏），拒绝判绿".to_string());
+    }
+    if mulu.is_empty() {
+        return err_env("mu-lu-s 无有效链接（空集或格式损坏），拒绝判绿".to_string());
+    }
     let not_in_summary: Vec<String> = mulu.keys().filter(|p| !summary.contains_key(*p)).cloned().collect();
 
     let mut fake: Vec<String> = Vec::new();
