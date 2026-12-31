@@ -5,7 +5,7 @@ use serde::Serialize;
 use serde_json::json;
 use std::collections::{BTreeMap, HashMap, HashSet};
 use std::fs;
-use std::path::{Path, PathBuf};
+use std::path::{Component, Path, PathBuf};
 
 const CJK_MIN: char = '\u{4e00}';
 const CJK_MAX: char = '\u{9fff}';
@@ -94,12 +94,83 @@ fn norm_title(s: &str) -> String {
     out.trim().to_string()
 }
 
-fn resolve(root: &Path, p: &str) -> PathBuf {
-    if let Some(rest) = p.strip_prefix("../") {
-        root.join(rest)
-    } else {
-        root.join("zh").join(p)
+/// 解析 SUMMARY 行的标题与链接目标；链接目标按括号配对解析，兼容含括号的文件名（089 SEP-042）。
+fn split_link(content: &str) -> Option<(String, String)> {
+    let mut search = content.len();
+    while let Some(pos) = content[..search].rfind("](") {
+        if let Some(target) = balanced_link_target(&content[pos + 2..]) {
+            let raw_title = content[..pos].trim();
+            let without_open = raw_title.strip_prefix('[').unwrap_or(raw_title);
+            let title = without_open.strip_suffix(']').unwrap_or(without_open).to_string();
+            return Some((title, target));
+        }
+        if pos == 0 {
+            break;
+        }
+        search = pos;
     }
+    None
+}
+
+/// `](` 之后的目标串：遇到与外层 `)` 配对的右括号为止（允许内层 `(...)`）。
+fn balanced_link_target(rest: &str) -> Option<String> {
+    let mut depth = 0usize;
+    for (i, ch) in rest.char_indices() {
+        match ch {
+            '(' => depth += 1,
+            ')' => {
+                if depth == 0 {
+                    return Some(rest[..i].to_string());
+                }
+                depth -= 1;
+            }
+            _ => {}
+        }
+    }
+    None
+}
+
+/// 把 SUMMARY 链接解析到仓库根内的规范路径；越界（`..` 逃出根、绝对路径、反斜杠）返回 None。
+fn resolve(root: &Path, p: &str) -> Option<PathBuf> {
+    if p.is_empty() || p.contains('\\') {
+        return None;
+    }
+    let (base, rel) = match p.strip_prefix("../") {
+        Some(rest) => (root.to_path_buf(), rest),
+        None => (root.join("zh"), p),
+    };
+    let mut stack: Vec<std::ffi::OsString> = Vec::new();
+    for comp in Path::new(rel).components() {
+        match comp {
+            Component::Normal(seg) => stack.push(seg.to_os_string()),
+            Component::CurDir => {}
+            Component::ParentDir => {
+                stack.pop()?;
+            }
+            _ => return None,
+        }
+    }
+    let mut out = base;
+    for seg in stack {
+        out.push(seg);
+    }
+    if !out.starts_with(root) {
+        return None;
+    }
+    Some(out)
+}
+
+/// 路径规范化键：折叠重复斜杠与 `.` 段，保留 `..` 前缀（用于 ref_set／duplicates 归并）。
+fn norm_rel(p: &str) -> String {
+    let mut parts: Vec<&str> = Vec::new();
+    for seg in p.split('/') {
+        match seg {
+            "" | "." => {}
+            ".." => parts.push(".."),
+            other => parts.push(other),
+        }
+    }
+    parts.join("/")
 }
 
 fn load_baseline_titles(root: &Path) -> Result<HashMap<String, String>, (i32, String)> {
@@ -144,17 +215,18 @@ fn first_line(path: &Path) -> Option<String> {
     Some(text.split('\n').next().unwrap_or_default().to_string())
 }
 
-/// SUMMARY 正式条目行 → (title, path)；标题贪婪捕获到最后一个 `](`，兼容转义方括号。
+/// SUMMARY 正式条目行 → (title, path)；标题取最后一个可配对的 `](` 之前（兼容转义方括号与文件名括号）。
 fn header_rows(text: &str) -> Vec<(String, String)> {
-    let re = Regex::new(r"^\s*\* \[(.*)\]\(([^)]*)\)\s*$").unwrap();
+    let line_re = Regex::new(r"^\s*\*\s+(.+)$").unwrap();
     let mut out = Vec::new();
     for raw in text.split('\n') {
         let s = raw.trim_end_matches('\r');
-        if let Some(c) = re.captures(s) {
-            out.push((
-                c.get(1).map(|m| m.as_str()).unwrap_or_default().to_string(),
-                c.get(2).map(|m| m.as_str()).unwrap_or_default().to_string(),
-            ));
+        let Some(caps) = line_re.captures(s) else {
+            continue;
+        };
+        let content = caps.get(1).map(|m| m.as_str()).unwrap_or_default();
+        if let Some((title, path)) = split_link(content) {
+            out.push((title, path));
         }
     }
     out
@@ -167,7 +239,9 @@ fn header_mismatches(root: &Path, text: &str) -> Result<Vec<Mismatch>, String> {
         if path == "../README.md" || is_alias(&title) {
             continue;
         }
-        let full = resolve(root, &path);
+        let Some(full) = resolve(root, &path) else {
+            continue;
+        };
         if !full.is_file() {
             continue;
         }
@@ -227,7 +301,7 @@ fn write_atomic(path: &Path, bytes: &[u8]) -> Result<(), String> {
 }
 
 fn rewrite_h1(root: &Path, rel: &str, want: &str) -> Result<(), String> {
-    let full = resolve(root, rel);
+    let full = resolve(root, rel).ok_or_else(|| format!("{rel} 路径越界或非法"))?;
     let base = fs::canonicalize(root).map_err(|e| format!("根不可读: {e}"))?;
     let target = fs::canonicalize(&full).map_err(|e| format!("{} 不可读: {e}", full.display()))?;
     if !target.starts_with(&base) {
@@ -270,7 +344,9 @@ fn sync_headers(root: &Path) -> Envelope {
         if path == "../README.md" || is_alias(&title) {
             continue;
         }
-        let full = resolve(root, &path);
+        let Some(full) = resolve(root, &path) else {
+            continue;
+        };
         if !full.is_file() {
             continue;
         }
@@ -326,8 +402,6 @@ pub fn run_opts(root: &Path, sync: bool, headers_only: bool) -> Envelope {
         return Envelope::new("check.summary", 2).with_errors(vec![Diagnostic::error("E_INPUT", "zh/SUMMARY.md 缺失")]);
     };
     let line_re = Regex::new(r"^\s*\*\s+(.*)$").unwrap();
-    let title_re = Regex::new(r"\[([^]]*)\]").unwrap();
-    let path_re = Regex::new(r"\]\(([^)]*)\)").unwrap();
     let func_start = Regex::new(r"^(and|of|in|on|to|for|with|is|are)\b").unwrap();
     let func_end = Regex::new(r"\b(and|or|of|in|on|to|for|with)$").unwrap();
 
@@ -343,16 +417,12 @@ pub fn run_opts(root: &Path, sync: bool, headers_only: bool) -> Envelope {
         };
         let content = caps.get(1).map(|m| m.as_str()).unwrap_or_default();
         let indent = s.chars().take_while(|c| c.is_whitespace()).count();
-        let mt = title_re.captures(content);
-        let mp = path_re.captures(content);
-        match (mt, mp) {
-            (Some(t), Some(p)) => {
-                let title = t.get(1).map(|m| m.as_str()).unwrap_or_default().to_string();
-                let path = p.get(1).map(|m| m.as_str()).unwrap_or_default().to_string();
+        match split_link(content) {
+            Some((title, path)) => {
                 entries.push((title, path, indent));
                 rows_meta.push((line_no, indent));
             }
-            _ => {
+            None => {
                 if content.contains("](") || content.starts_with('[') {
                     unparsed += 1;
                 } else {
@@ -435,14 +505,14 @@ pub fn run_opts(root: &Path, sync: bool, headers_only: bool) -> Envelope {
     // 存在性与后续正文抽检均按条目并行；结果按 entries 原序归并。
     let existence: Vec<bool> = entries
         .par_iter()
-        .map(|(_t, p, _i)| resolve(root, p).is_file())
+        .map(|(_t, p, _i)| resolve(root, p).is_some_and(|full| full.is_file()))
         .collect();
     for ((_t, p, indent), exists) in entries.iter().zip(existence) {
         *top_dirs
             .entry(p.split('/').next().unwrap_or_default().to_string())
             .or_insert(0) += 1;
         *indent_levels.entry(indent.to_string()).or_insert(0) += 1;
-        ref_set.insert(p.clone());
+        ref_set.insert(norm_rel(p));
         if !exists {
             missing.push(p.clone());
         }
@@ -476,9 +546,20 @@ pub fn run_opts(root: &Path, sync: bool, headers_only: bool) -> Envelope {
     let mut bad_names = Vec::new();
     for (_t, p, _i) in &entries {
         let name = p.rsplit('/').next().unwrap_or(p);
+        // 089 SEP-042：除原有非法字符外，补查 `..`、反斜杠、Windows 保留名与尾随点／空格。
+        let stem = name.split('.').next().unwrap_or(name).to_ascii_uppercase();
+        let reserved = matches!(stem.as_str(), "CON" | "PRN" | "AUX" | "NUL")
+            || (stem.len() == 4
+                && (stem.starts_with("COM") || stem.starts_with("LPT"))
+                && stem.as_bytes()[3].is_ascii_digit()
+                && stem.as_bytes()[3] != b'0');
         let bad = name
             .chars()
-            .any(|c| c.is_whitespace() || c == ':' || is_cjk(c) || matches!(c, '<' | '>' | '|' | '?' | '*' | '"'));
+            .any(|c| c.is_whitespace() || c == ':' || is_cjk(c) || matches!(c, '<' | '>' | '|' | '?' | '*' | '"'))
+            || (p != "../README.md" && p.split('/').any(|seg| seg == ".."))
+            || name.contains('\\')
+            || name.ends_with('.')
+            || reserved;
         if bad {
             bad_names.push(p.clone());
         }
@@ -487,7 +568,7 @@ pub fn run_opts(root: &Path, sync: bool, headers_only: bool) -> Envelope {
     let mut counts: HashMap<String, usize> = HashMap::new();
     for (t, p, _i) in &entries {
         if !(t.contains("— see") || t.contains("——见") || p == "../README.md") {
-            *counts.entry(p.clone()).or_insert(0) += 1;
+            *counts.entry(norm_rel(p)).or_insert(0) += 1;
         }
     }
     let mut duplicates: Vec<Dup> = counts
@@ -500,7 +581,9 @@ pub fn run_opts(root: &Path, sync: bool, headers_only: bool) -> Envelope {
     let inspected: Vec<(Option<String>, bool)> = entries
         .par_iter()
         .map(|(_t, p, _i)| {
-            let full = resolve(root, p);
+            let Some(full) = resolve(root, p) else {
+                return (None, false);
+            };
             let Ok(content) = fs::read_to_string(&full) else {
                 return (None, false);
             };
@@ -522,6 +605,9 @@ pub fn run_opts(root: &Path, sync: bool, headers_only: bool) -> Envelope {
         }
     }
 
+    // 089 SEP-042：orphans（549 存量，含 manifest／附图辅助件）、frontmatter、near_empty
+    // （1866 存量为 H1 桩条目的合法形态）在 HEAD 均非零，维持报告项不入 hard；硬门只收
+    // 结构解析、缺失、坏名、重复、H1、别名片段与空分组。
     let hard = unparsed
         + missing.len()
         + bad_names.len()
@@ -953,6 +1039,47 @@ mod tests {
             b"\xef\xbb\xbf# New\r\n\r\nbody\r\n",
             "须保留 BOM 与 CRLF"
         );
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn split_link_keeps_balanced_parens_in_filename() {
+        let (title, path) = split_link("[Foo Bar (Baz)](a/foo(1).md)").expect("应解析出链接");
+        assert_eq!(title, "Foo Bar (Baz)");
+        assert_eq!(path, "a/foo(1).md");
+        assert!(split_link("just a nav group").is_none());
+    }
+
+    #[test]
+    fn resolve_rejects_escape_and_accepts_root_relative() {
+        let root = Path::new("repo");
+        assert_eq!(
+            resolve(root, "../README.md").as_deref(),
+            Some(Path::new("repo/README.md"))
+        );
+        assert_eq!(resolve(root, "a/x.md").as_deref(), Some(Path::new("repo/zh/a/x.md")));
+        assert!(resolve(root, "../../outside.md").is_none());
+        assert!(resolve(root, "a/../../outside.md").is_none());
+        assert!(resolve(root, "a\\b.md").is_none());
+        assert!(resolve(root, "/etc/passwd").is_none());
+    }
+
+    #[test]
+    fn bad_names_cover_reserved_and_trailing_dot() {
+        let root = temp("bad-names");
+        put(&root.join("baseline/entries.json"), "{\"entries\":[]}\n");
+        put(&root.join("zh/a/good.md"), "# Good\n\nbody\n");
+        put(&root.join("zh/a/con.md"), "# Con\n\nbody\n");
+        put(&root.join("zh/a/tail."), "# Tail\n\nbody\n");
+        put(
+            &root.join("zh/SUMMARY.md"),
+            "* [Good](a/good.md)\n* [Con](a/con.md)\n* [Bad](a/tail.)\n",
+        );
+        let env = run(&root);
+        let bad = env.data["bad_names"].as_array().expect("bad_names 数组");
+        assert!(bad.iter().any(|v| v == "a/con.md"), "{bad:?}");
+        assert!(bad.iter().any(|v| v == "a/tail."), "{bad:?}");
+        assert!(!bad.iter().any(|v| v == "a/good.md"), "{bad:?}");
         let _ = std::fs::remove_dir_all(&root);
     }
 }

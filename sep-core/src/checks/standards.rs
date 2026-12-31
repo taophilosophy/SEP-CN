@@ -22,6 +22,9 @@ static STD_BASE_RE: LazyLock<Regex> = LazyLock::new(|| {
 static YEAR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(.*?)[-:](\d{4})$").unwrap());
 static DOT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(.*?)\.\d+(-\d+)?$").unwrap());
 static DASH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(.*?)-\d+$").unwrap());
+static LOCAL_PATH_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"(?:^|[^A-Za-z0-9_./-])((?:rules|specs|sep-core|baseline|tools|state)/[A-Za-z0-9_./-]+)").unwrap()
+});
 
 const FLOW_STAGES: [&str; 5] = ["翻译质量", "校对", "参考文献", "工具链安全", "合规"];
 
@@ -124,6 +127,57 @@ fn citation_resolution(cited: &[Value], not_adopted: &[Value], texts: &[(String,
     unresolved.into_iter().collect()
 }
 
+/// 本地路径存在性：逐段精确匹配；缺失时允许同级唯一前缀匹配（`rules/04` → `rules/04-*.md`）。
+fn local_path_exists(root: &Path, token: &str) -> bool {
+    let mut cur = root.to_path_buf();
+    for seg in token.split('/') {
+        if seg.is_empty() {
+            return false;
+        }
+        let exact = cur.join(seg);
+        if exact.exists() {
+            cur = exact;
+            continue;
+        }
+        let Ok(rd) = std::fs::read_dir(&cur) else {
+            return false;
+        };
+        let prefix = format!("{seg}-");
+        let mut found = None;
+        for e in rd.flatten() {
+            let name = e.file_name().to_string_lossy().to_string();
+            if name.starts_with(&prefix) {
+                found = Some(e.path());
+                break;
+            }
+        }
+        match found {
+            Some(p) => cur = p,
+            None => return false,
+        }
+    }
+    cur.exists()
+}
+
+/// adopted 条目 owner／tool 中的本地路径 token（089 SEP-059：adopted 引用的本地路径必须存在）。
+fn adopted_local_paths(adopted: &[Value]) -> Vec<String> {
+    let mut out = Vec::new();
+    for a in adopted {
+        for key in ["owner", "tool"] {
+            let text = a[key].as_str().unwrap_or("");
+            for c in LOCAL_PATH_RE.captures_iter(text) {
+                if let Some(m) = c.get(1) {
+                    let tok = m.as_str().trim_end_matches(['.', ';', ',', ':', ')', '）']).to_string();
+                    if !tok.is_empty() && !out.contains(&tok) {
+                        out.push(tok);
+                    }
+                }
+            }
+        }
+    }
+    out
+}
+
 pub fn run(root: &Path) -> Envelope {
     let p = root.join("rules").join("standards.json");
     let text = match std::fs::read_to_string(&p) {
@@ -184,6 +238,34 @@ pub fn run(root: &Path) -> Envelope {
         d["not_adopted"].as_array().map(|x| x.as_slice()).unwrap_or(&[]),
         &texts,
     );
+    // 089 SEP-059：cited 条目的 source／checked 必填（外部标准须可溯源＋有核验日期）。
+    let cited_list = d["cited"].as_array().cloned().unwrap_or_default();
+    let missing_prov: Vec<String> = cited_list
+        .iter()
+        .filter(|c| {
+            c["source"].as_str().map(|s| s.trim().is_empty()).unwrap_or(true)
+                || c["checked"].as_str().map(|s| s.trim().is_empty()).unwrap_or(true)
+        })
+        .map(|c| c["id"].as_str().unwrap_or("").to_string())
+        .collect();
+    // 089 SEP-059：status 不得同时写“待核”与“现行／废止”（不确定项入 note）。
+    let mut status_conflicts: Vec<String> = Vec::new();
+    for arr in ["adopted", "cited", "not_adopted"] {
+        for c in d[arr].as_array().into_iter().flatten() {
+            let status = c["status"].as_str().unwrap_or("");
+            if status.contains("待核") && (status.contains("现行") || status.contains("废止")) {
+                status_conflicts.push(format!("{}: {status}", c["id"].as_str().unwrap_or("?")));
+            }
+        }
+    }
+    // 089 SEP-059：adopted 引用的本地路径必须存在。
+    let mut adopted_paths = adopted_local_paths(&adopted);
+    adopted_paths.sort();
+    let missing_local_paths: Vec<String> = adopted_paths
+        .iter()
+        .filter(|t| !local_path_exists(root, t))
+        .cloned()
+        .collect();
 
     let mut rows = Vec::new();
     rows.push(json!({
@@ -208,6 +290,33 @@ pub fn run(root: &Path) -> Envelope {
             "未解析=无".to_string()
         } else {
             format!("未解析={:?}", unresolved.iter().take(8).collect::<Vec<_>>())
+        },
+    }));
+    rows.push(json!({
+        "prop": "V6", "name": "cited 条目 source／checked 必填",
+        "ok": missing_prov.is_empty(),
+        "detail": if missing_prov.is_empty() {
+            "缺溯源=无".to_string()
+        } else {
+            format!("缺溯源={missing_prov:?}")
+        },
+    }));
+    rows.push(json!({
+        "prop": "V7", "name": "status 不得同时含“待核”与“现行／废止”",
+        "ok": status_conflicts.is_empty(),
+        "detail": if status_conflicts.is_empty() {
+            "冲突=无".to_string()
+        } else {
+            format!("冲突={status_conflicts:?}")
+        },
+    }));
+    rows.push(json!({
+        "prop": "V8", "name": "adopted 引用的本地路径存在",
+        "ok": missing_local_paths.is_empty(),
+        "detail": if missing_local_paths.is_empty() {
+            format!("已核路径={}", adopted_paths.len())
+        } else {
+            format!("缺失={missing_local_paths:?}")
         },
     }));
     let failed = rows.iter().filter(|r| !r["ok"].as_bool().unwrap_or(false)).count();
@@ -282,6 +391,9 @@ mod tests {
         fs::create_dir_all(root.join("rules")).expect("rules dir");
         fs::write(root.join("rules/standards.json"), standards_json).expect("standards.json");
         fs::write(root.join("rules/example.md"), rules_md).expect("rules md");
+        // 夹具里的 adopted 路径 token（rules/04、rules/03）按前缀匹配需要对应文件存在。
+        fs::write(root.join("rules/04-fixture.md"), "# fixture\n").expect("rules/04 fixture");
+        fs::write(root.join("rules/03-fixture.md"), "# fixture\n").expect("rules/03 fixture");
         root
     }
 
@@ -298,7 +410,7 @@ mod tests {
                 "工具链安全": ["A2"],
                 "合规": ["A1"]
             },
-            "cited": [{"std_key": ["GB/T 15834-2011"]}],
+            "cited": [{"id": "K1", "std_key": ["GB/T 15834-2011"], "status": "现行", "source": "example", "checked": "2026-12-31"}],
             "not_adopted": [{"std": "ISO 860:2007"}]
         })
         .to_string()
@@ -310,7 +422,25 @@ mod tests {
         let env = run(&root);
         assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.data);
         assert_eq!(env.data["failed"], 0);
-        assert_eq!(env.data["total"], 4);
+        assert_eq!(env.data["total"], 7);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn run_flags_missing_provenance_status_conflict_and_missing_path() {
+        let mut v: Value = serde_json::from_str(&valid_json()).expect("json");
+        v["cited"][0]["source"] = json!("");
+        v["cited"][0]["status"] = json!("现行（复审结论待核）");
+        v["adopted"][0]["tool"] = json!("specs/999-missing/result.json");
+        let root = fixture("prov", &v.to_string(), "本规则引用 GB/T 15834-2011。\n");
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert_eq!(env.data["failed"], 3, "{:?}", env.data);
+        let rows = env.data["results"].as_array().expect("results");
+        for prop in ["V6", "V7", "V8"] {
+            let row = rows.iter().find(|r| r["prop"] == prop).expect(prop);
+            assert_eq!(row["ok"], false, "{prop}: {row}");
+        }
         fs::remove_dir_all(&root).expect("cleanup");
     }
 

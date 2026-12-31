@@ -315,7 +315,35 @@ fn connector_line(path: &str, lineno: usize, line: &str, warnings: &mut Vec<Issu
     }
 }
 
+/// 单行检查（测试与独立调用用）：引号配对状态以本行起止，结束时不配对即报。
+#[cfg(test)]
 fn check_line(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>) {
+    let mut parity = [0i32; 2];
+    check_line_tracked(path, lineno, line, issues, &mut parity);
+    report_unbalanced(path, lineno, &mut parity, issues, line);
+}
+
+/// 跨行引号配对状态（089 SEP-041）：`[双引号, 单引号]` 深度跨行保持，不再逐行误报合法跨行引文。
+fn report_unbalanced(path: &str, lineno: usize, parity: &mut [i32; 2], issues: &mut Vec<Issue>, sample: &str) {
+    let pairs = [('\u{201c}', '\u{201d}'), ('\u{2018}', '\u{2019}')];
+    for (idx, (lo, hi)) in pairs.into_iter().enumerate() {
+        let depth = parity[idx];
+        if depth != 0 {
+            issues.push(Issue {
+                path: path.to_string(),
+                line: lineno,
+                rule: "curly-quotes",
+                detail: format!(
+                    "引号不成对（{lo}…{hi} 差 {depth}）: {}",
+                    sample.trim().chars().take(40).collect::<String>()
+                ),
+            });
+            parity[idx] = 0;
+        }
+    }
+}
+
+fn check_line_tracked(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>, parity: &mut [i32; 2]) {
     for (is_code, seg) in segments(line) {
         if is_code || seg.is_empty() {
             continue;
@@ -371,34 +399,26 @@ fn check_line(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>) {
                 });
             }
         }
-        for (lo, hi) in [('\u{201c}', '\u{201d}'), ('\u{2018}', '\u{2019}')] {
-            let mut depth = 0i32;
+        for (idx, (lo, hi)) in [('\u{201c}', '\u{201d}'), ('\u{2018}', '\u{2019}')]
+            .into_iter()
+            .enumerate()
+        {
+            let depth = &mut parity[idx];
             for ch in stripped.chars() {
                 if ch == lo {
-                    depth += 1;
+                    *depth += 1;
                 } else if ch == hi {
-                    depth -= 1;
-                    if depth < 0 {
+                    *depth -= 1;
+                    if *depth < 0 {
                         issues.push(Issue {
                             path: path.to_string(),
                             line: lineno,
                             rule: "curly-quotes",
                             detail: format!("右引号先于左引号: {}", seg.trim().chars().take(40).collect::<String>()),
                         });
-                        depth = 0;
+                        *depth = 0;
                     }
                 }
-            }
-            if depth != 0 {
-                issues.push(Issue {
-                    path: path.to_string(),
-                    line: lineno,
-                    rule: "curly-quotes",
-                    detail: format!(
-                        "引号不成对（{lo}…{hi} 差 {depth}）: {}",
-                        seg.trim().chars().take(40).collect::<String>()
-                    ),
-                });
             }
         }
         // italic-cjk
@@ -553,6 +573,9 @@ fn check_file(path: &str, root: &Path, connector: bool) -> Result<(Vec<Issue>, V
     let mut fence_open = false;
     let mut in_bib = false;
     let mut bib_lvl = 0usize;
+    let mut parity = [0i32; 2];
+    let mut last_line = String::new();
+    let mut last_lineno = 0usize;
     for (i, line) in splitlines(&text).into_iter().enumerate() {
         let lineno = i + 1;
         if line.trim_start().starts_with("```") {
@@ -594,8 +617,11 @@ fn check_file(path: &str, root: &Path, connector: bool) -> Result<(Vec<Issue>, V
         if connector && !in_bib {
             connector_line(path, lineno, line, &mut warnings);
         }
-        check_line(path, lineno, line, &mut issues);
+        check_line_tracked(path, lineno, line, &mut issues, &mut parity);
+        last_line = line.to_string();
+        last_lineno = lineno;
     }
+    report_unbalanced(path, last_lineno, &mut parity, &mut issues, &last_line);
     Ok((issues, warnings))
 }
 
@@ -846,6 +872,22 @@ mod tests {
     #[test]
     fn real_unpaired_quote_still_flagged() {
         assert!(file_issues("unpaired", "观点：有一种‘义务’……去做事情”。").contains(&"curly-quotes"));
+    }
+
+    #[test]
+    fn multiline_quote_pair_is_not_flagged() {
+        // 089 SEP-041：合法跨行引文不应逐行误报。
+        let rules = file_issues(
+            "multiline-quote",
+            "他说“第一行没有闭合\n第二行仍然在里面”。正文继续。\n",
+        );
+        assert!(rules.is_empty(), "{rules:?}");
+    }
+
+    #[test]
+    fn multiline_unclosed_quote_is_flagged_at_file_end() {
+        let rules = file_issues("multiline-unclosed", "他说“第一行\n第二行仍然没有闭合。\n");
+        assert!(rules.contains(&"curly-quotes"), "{rules:?}");
     }
 
     /// B-49：显式路径不存在必须输入缺失，不得空集判净。

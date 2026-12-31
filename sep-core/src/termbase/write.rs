@@ -59,7 +59,7 @@ fn load(root: &Path, kind: Kind) -> Result<ParsedTbx, Envelope> {
         );
     }
     tbx::parse(&path)
-        .map_err(|e| Envelope::new("termbase", EXIT_VIOLATION).with_errors(vec![Diagnostic::error("E_PARSE", e)]))
+        .map_err(|e| Envelope::new("termbase", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_PARSE", e)]))
 }
 
 /// 单写者锁租约（秒）：锁文件记录 `pid` 与 `started`（Unix 秒）；

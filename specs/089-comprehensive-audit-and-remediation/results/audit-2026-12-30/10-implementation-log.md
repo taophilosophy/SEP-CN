@@ -154,9 +154,11 @@
   `en/` 镜像）；清零前部署保持阻断（壳仓 `f2c3946` 的部署预期在 en 硬门失败）。线上生产仍为
   `757943e`：`build-info.json` `sha=757943e…`、`/.well-known/security.txt` 200
   （Contact/Policy/Canonical 归属壳仓）；演示站 `build-info.json` `sha=f77fe13`。
-- **审计遗留复核**：`wp/sep2-gates-ci`／`wp/sep2b-checkers` 分支尚无提交，01 分册中 S2 类
-  “整改中”条目（SEP-037/038/040/041/042/044/051/052/054/055/056/057/058/045/046/049/059/062 等）
-  仍待落地；并行会话正在 `relations.rs`／`rust_live.rs` 等 WIP 中推进 P0/P1 项，本记录不代改。
+- **审计遗留复核**：`wp/sep2-gates-ci`／`wp/sep2b-checkers` 分支尚无提交，01 分册中危共 **26 条**
+  （标“整改中”23 条＋设计裁定/后置 3 条：SEP-053/060/061；此前“S2 类 21 条”为口径误记，已更正）。
+  S2 类“整改中”涉及 SEP-037/038/039/040/041/042/043/044/045～050/051/052/054～059/062；逐条复核结论与
+  后续整改见 `specs/090-comprehensive-audit-and-engineering/results/audit-2026-12-31.md` §3 与
+  `results/implementation-log.md` §5；并行会话正在 `relations.rs`／`rust_live.rs` 等 WIP 中推进 P0/P1 项，本记录不代改。
 
 ## 7 补记（2026-12-31 凌晨，en 渲染残留清零）
 

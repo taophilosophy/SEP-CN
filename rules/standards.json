@@ -444,7 +444,8 @@
     "CY/T 154"
    ],
    "title": "中文出版物夹用英文的编辑规范",
-   "status": "现行（发布/实施日期两源口径不一，待核）",
+   "status": "现行",
+   "note": "发布/实施日期两源口径不一，待核（089 SEP-059：状态字段只写现行/废止，待核项入 note）",
    "domain": "中英混排",
    "owner": "rules/02",
    "source": "nppa.gov.cn",
@@ -470,7 +471,8 @@
     "CY/T 123"
    ],
    "title": "学术出版规范 中文译著",
-   "status": "现行（发布日两源口径不一，待核）",
+   "status": "现行",
+   "note": "发布日两源口径不一，待核（089 SEP-059：状态字段只写现行/废止，待核项入 note）",
    "domain": "中文译著",
    "owner": "rules/04",
    "source": "nppa.gov.cn",
@@ -561,7 +563,8 @@
     "图书质量管理规定"
    ],
    "title": "图书质量检查与处罚",
-   "status": "现行（待核原文）",
+   "status": "现行",
+   "note": "待核原文：引用文献《图书质量管理规定》（2004，署令第26号）",
    "domain": "出版制度",
    "owner": "rules/04",
    "source": "引用文献",
@@ -1126,11 +1129,12 @@
     "GB/T 38674"
    ],
    "title": "信息安全技术——应用软件安全编程指南",
-   "status": "现行（2020；2025-12-08 复审，结论待核）",
+   "status": "现行（2020-04-28 发布，2020-11-01 实施；2025-12-08 复审结论：继续有效）",
+   "note": "2026-12-31 复核 std.samr.gov.cn 标准详情页（上次复审日期 2025-12-08，上次复审结论 继续有效）；快照见 specs/090-comprehensive-audit-and-engineering/results/c83-samr-snapshot-2026-12-31.md",
    "domain": "软件工程",
    "owner": "rules/10-standards-clauses.md",
    "source": "std.samr.gov.cn/gb/search/gbDetailed?id=A47A713B764A14ABE05397BE0A0ABB25",
-   "checked": "2026-12-03"
+   "checked": "2026-12-31"
   },
   {
    "id": "C84",
@@ -1301,10 +1305,10 @@
   },
   {
    "id": "S07",
-   "std": "SBOM（SPDX/CycloneDX）",
+   "std": "SBOM（SPDX 3.0.1）",
    "clause": "软件物料清单登记依赖与版本，可溯源",
    "owner": "rules/05/ci-workflows.md §运行时基线 SBOM 登记（ADR-0071）",
-   "tool": "specs/046-standards-compliance/results/sbom.json（登记物）；release.yml 生成 sep-core.spdx.json（SPDX 3.0.1 发布物）",
+   "tool": "release.yml 生成 SPDX 3.0.1 SBOM（sep-core.spdx.json）＋attest-build-provenance＋SHA256SUMS；历史登记物 specs/046-standards-compliance/results/sbom.json（CycloneDX 1.5 旧桩，仅存档，R3.4 禁用）",
    "status": "adopted"
   },
   {

@@ -66,8 +66,14 @@ jobs:
         if: always() && steps.fetch.outputs.snapshot != ''
         run: |
           set -o pipefail
+          rc=0
           ./sep-core/target/release/sep --quiet fetch drift --fetched "${{ steps.fetch.outputs.snapshot }}" --assembly \
-            --json-out "$RUNNER_TEMP/drift.json" --md "$RUNNER_TEMP/drift.md" || true
+            --json-out "$RUNNER_TEMP/drift.json" --md "$RUNNER_TEMP/drift.md" || rc=$?
+          echo "drift_rc=$rc" >> "$GITHUB_OUTPUT"
+          if [ "$rc" != 0 ]; then
+            echo "drift 检测失败（rc=$rc），输出见上方日志或工件"
+            exit 1
+          fi
           echo "changed=$(jq -r '.changed' "$RUNNER_TEMP/drift.json")" >> "$GITHUB_OUTPUT"
           jq -r '"目录漂移：\(if .changed then "有" else "无" end)（新增 \(.catalog.added|length)／删除 \(.catalog.removed|length)／改名 \(.catalog.renamed|length)／作者 \(.catalog.authors_changed|length)／别名＋\(.catalog.alias_added|length)－\(.catalog.alias_removed|length)；SUMMARY 缺 \(.local.upstream_missing_in_summary|length) 多 \(.local.summary_only_upstream|length)；mu-lu-s 缺 \(.local.upstream_missing_in_mulu|length) 多 \(.local.mulu_only_upstream|length)；装配核验：\(if (.assembly.ok == true) then "全等" else "不等" end)）"' "$RUNNER_TEMP/drift.json"
 
@@ -87,7 +93,6 @@ jobs:
       - name: 上游变更检测（new.html ＋ 版次核对；目录有漂移时照常执行并标注不可采）
         id: updates
         if: always() && steps.fetch.outputs.snapshot != ''
-        continue-on-error: true
         run: |
           set -o pipefail
           ./sep-core/target/release/sep --quiet detect-updates --archinfo --archinfo-max 40 --verify-web \

@@ -78,16 +78,15 @@ pub(crate) fn policy() -> &'static Policy {
     })
 }
 
+/// 按 kind 取类（089 SEP-058：不再为未知 kind 提供 1 MiB／7 天静默兜底；
+/// 调用方直接持有 `ClassPolicy`，拼错类名在编译期／策略单测即暴露）。
 pub(crate) fn class(kind: &str) -> Option<&'static ClassPolicy> {
     policy().classes.iter().find(|c| c.kind == kind)
 }
 
-pub(crate) fn budget_bytes(kind: &str) -> u64 {
-    class(kind).map_or(1024 * 1024, ClassPolicy::budget_bytes)
-}
-
-pub(crate) fn retention_days(kind: &str) -> u32 {
-    class(kind).map_or(7, |c| c.retention_days)
+/// 策略内必备类（合成候选如 `.vitepress/dist-*` 的类由策略保证存在，缺类即数据错误）。
+pub(crate) fn require_class(kind: &str) -> &'static ClassPolicy {
+    class(kind).unwrap_or_else(|| panic!("rules/clean-policy.json 缺少 class：{kind}"))
 }
 
 #[cfg(test)]
@@ -146,11 +145,12 @@ mod tests {
 
     #[test]
     fn budgets_match_adr_0111() {
-        assert_eq!(budget_bytes("rust-build"), 4 * 1024 * 1024 * 1024);
-        assert_eq!(budget_bytes("build-accel"), 2 * 1024 * 1024 * 1024);
-        assert_eq!(budget_bytes("tool-cache"), 1024 * 1024 * 1024);
-        assert_eq!(budget_bytes("python-cache"), 100 * 1024 * 1024);
-        assert_eq!(retention_days("run-report"), 30);
-        assert_eq!(retention_days("session-draft"), 7);
+        assert_eq!(require_class("rust-build").budget_bytes(), 4 * 1024 * 1024 * 1024);
+        assert_eq!(require_class("build-accel").budget_bytes(), 2 * 1024 * 1024 * 1024);
+        assert_eq!(require_class("tool-cache").budget_bytes(), 1024 * 1024 * 1024);
+        assert_eq!(require_class("python-cache").budget_bytes(), 100 * 1024 * 1024);
+        assert_eq!(require_class("run-report").retention_days, 30);
+        assert_eq!(require_class("session-draft").retention_days, 7);
+        assert!(class("no-such-kind").is_none(), "未知 kind 不得被静默兜底");
     }
 }

@@ -28,6 +28,7 @@
 | `zh/fang-fa-lun/` | **已退役**（2026-11-15 归一化折叠：活条款入 rules/03/06/07，历史版本存 `rules/reference/`；仅存退役存根 README，ADR 历史链接保留） | 是 |
 | `en/` | 英文原文**转换镜像**：`en/<letter>/<slug>.md`，与 `html/` 文字一致（ADR-0009/0062）；图片存 `en/assets/<slug>/` | 是 |
 | `script/`、`state/` | 本地草稿脚本、管线本地运行态 | 否（gitignore） |
+| `target/` | Rust 构建产物（`CARGO_TARGET_DIR=target` 时出现；清理策略见 `rules/clean-policy.json`，ADR-0147） | 否（gitignore） |
 | `.git` | 版本库本体；不可变语义由版本历史承担 | 是 |
 | `.autocorrectrc` | 拼写与格式自动修复配置（CI 修复侧） | 是 |
 | `.gitattributes` | 换行与二进制属性（UTF-8/LF 契约的机读面） | 是 |
@@ -66,9 +67,9 @@
 
 ## 根目录白名单（ADR-0023）
 
-根目录是**可枚举的契约面**：只允许登记在 Rust `checks::junk`（`sep check junk`）的 `ROOT_ALLOW` 中的条目，四类——工具链配置（`.github/`、`.specify/`、`.zcode/` 与点文件）、顶层叙事文档（`README.md` 等访客文档）、结构目录（`zh/`、`html/`、`en/`、`rules/`、`specs/`、`tools/`、`tasks/`、`baseline/` 等）与构建壳历史豁免。
+根目录是**可枚举的契约面**：只允许登记在 `rules/layout.json` 的 `entries[].path`（`sep check junk` 的根白名单唯一事实源，089 SEP-040）中的条目，四类——工具链配置（`.github/`、`.specify/`、`.zcode/` 与点文件）、顶层叙事文档（`README.md` 等访客文档）、结构目录（`zh/`、`html/`、`en/`、`rules/`、`specs/`、`tools/`、`tasks/`、`baseline/` 等）与构建壳历史豁免；`letter_dirs` 只授权单字符目录（`zh/<letter>`），不授权根级单字符散件。
 
-* **新增根级条目须走 ADR**（`rules/adr/`），同时在 `ROOT_ALLOW` 登记说明；不登记即门禁红灯。
+* **新增根级条目须走 ADR**（`rules/adr/`），同时在 `rules/layout.json` 的 `entries` 登记说明；不登记即门禁红灯。
 * **散件归置唯一路径**：本地会话草稿 → `script/`；运行态与临时文件（含 `*.tmp`）→ `state/`；批次工件与入库凭证 → `specs/<NNN>-*/bin|results/`。根目录不放中间产物、一次性脚本、抓取快照、提示词工作台。
 * **门禁双向核对**（`sep check junk`）：跟踪清单 ∩ 白名单 + 工作区 `os.listdir` ∩ 白名单。根级散件无论被 `git add -A` 扫入还是被忽略规则遮住，一律红灯；CI 侧只见跟踪清单，本地收工 `sep check --all` 同时覆盖未入库散件。
 * 判定口径：根目录出现“不在白名单的任何文件或目录”即违规——包括被 `.gitignore` 忽略的 `_xxx/` 脚手架。忽略规则只管“不入库”，不管“可以堆在根目录”。客户端运行态 `.workbuddy/`、`.workbuddy-ai/` 为登记在案的例外（ADR-0035），前提是二者持续被 `.gitignore` 覆盖；同类目录须逐项走 ADR，不得援引本条自动放行。

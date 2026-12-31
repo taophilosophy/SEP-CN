@@ -12,7 +12,7 @@
 
 ### III. 单一事实源
 
-目录结构以 `SUMMARY.md` 为唯一数据源（H1 由 CI 同步，不手改）；学科分类目录 `mu-lu-s.md` 为手工维护的独立视图，不在 SUMMARY 自动生成范围（ADR-0001 登记、`rules/01` 为准）；术语与人名译法以 `baseline/termbase/terms.tbx`／`persons.tbx` 为唯一机器载体，`zh/shu-yu-biao.md`／`ren-ming-biao.md` 为 TBX 渲染的装配产物、禁手改（ADR-0106）；任务状态以 `tasks/` 下的任务记录为准。任何地方出现两个说法，以登记在案的单一源为准并修正另一处。
+目录结构以 `SUMMARY.md` 为唯一数据源（各文件 H1 由本地 `sep check summary --sync-headers` 同步，不手改；`sep check summary` 与 CI 只校验不写回，ADR-0024）；学科分类目录 `mu-lu-s.md` 为手工维护的独立视图，不在 SUMMARY 自动生成范围（ADR-0001 登记、`rules/01` 为准）；术语与人名译法以 `baseline/termbase/terms.tbx`／`persons.tbx` 为唯一机器载体，`zh/shu-yu-biao.md`／`ren-ming-biao.md` 为 TBX 渲染的装配产物、禁手改（ADR-0106）；任务状态以 `tasks/` 下的任务记录为准。任何地方出现两个说法，以登记在案的单一源为准并修正另一处。
 
 ### IV. 流程先行、高频小步提交
 
@@ -40,4 +40,4 @@
 
 宪法优先于其他一切实践规范；修订须在提交信息中注明“修订宪法 vX.Y”并说明理由。运行期开发指引见各 feature 的 plan.md 与仓库 README。
 
-**Version**: 1.4.0 | **Ratified**: 2026-10-26 | **Last Amended**: 2026-11-18
+**Version**: 1.5.0 | **Ratified**: 2026-10-26 | **Last Amended**: 2026-12-31

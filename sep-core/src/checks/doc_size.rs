@@ -165,8 +165,7 @@ fn collect_docs(root: &Path) -> Vec<PathBuf> {
 }
 
 /// 扫描受管 Markdown，返回 (相对路径, 行数, 字节数)，按字节数降序。
-fn scan(root: &Path) -> Result<Vec<(String, usize, usize)>, String> {
-    let docs = collect_docs(root);
+fn scan_docs(root: &Path, docs: &[PathBuf]) -> Result<Vec<(String, usize, usize)>, String> {
     // 文件间独立：并行读取计数，按原路径序收集；首个读取错误仍按路径序报告。
     let probed: Vec<Result<(String, usize, usize), String>> = docs
         .par_iter()
@@ -190,15 +189,61 @@ fn scan(root: &Path) -> Result<Vec<(String, usize, usize)>, String> {
     Ok(rows)
 }
 
+fn scan(root: &Path) -> Result<Vec<(String, usize, usize)>, String> {
+    scan_docs(root, &collect_docs(root))
+}
+
+enum ExplicitScanError {
+    Missing(String),
+    Read(String),
+}
+
+/// 指定路径模式（089 SEP-039）：只检查显式给出的文件；不存在返回 exit 2（E_INPUT），
+/// 不再静默忽略 paths 参数去扫全仓。
+fn scan_explicit(root: &Path, paths: &[String]) -> Result<Vec<(String, usize, usize)>, ExplicitScanError> {
+    let mut docs = Vec::with_capacity(paths.len());
+    for p in paths {
+        let path = Path::new(p);
+        let full = if path.is_absolute() {
+            path.to_path_buf()
+        } else {
+            root.join(path)
+        };
+        if !full.is_file() {
+            return Err(ExplicitScanError::Missing(p.clone()));
+        }
+        docs.push(full);
+    }
+    scan_docs(root, &docs).map_err(ExplicitScanError::Read)
+}
+
 pub fn run(root: &Path) -> Envelope {
+    run_with_paths(root, &[])
+}
+
+pub fn run_with_paths(root: &Path, paths: &[String]) -> Envelope {
     if !root.is_dir() {
         return Envelope::new("check.doc-size", 2).with_errors(vec![Diagnostic::error("E_INPUT", "根目录不存在")]);
     }
-    let rows = match scan(root) {
-        Ok(rows) => rows,
-        Err(rel) => {
-            return Envelope::new("check.doc-size", 3)
-                .with_errors(vec![Diagnostic::error("E_READ", format!("读取失败：{rel}"))]);
+    let rows = if paths.is_empty() {
+        match scan(root) {
+            Ok(rows) => rows,
+            Err(rel) => {
+                return Envelope::new("check.doc-size", 3)
+                    .with_errors(vec![Diagnostic::error("E_READ", format!("读取失败：{rel}"))]);
+            }
+        }
+    } else {
+        match scan_explicit(root, paths) {
+            Ok(rows) => rows,
+            Err(ExplicitScanError::Missing(missing)) => {
+                return Envelope::new("check.doc-size", 2)
+                    .with_errors(vec![Diagnostic::error("E_INPUT", format!("文件不存在：{missing}"))]);
+            }
+            Err(ExplicitScanError::Read(rel)) => {
+                return Envelope::new("check.doc-size", 3)
+                    .with_errors(vec![Diagnostic::error("E_READ", format!("读取失败：{rel}"))]);
+            }
         }
     };
 
@@ -346,6 +391,29 @@ mod tests {
         fs::write(root.join("rules/untracked.md"), "x\n").expect("写 untracked 失败");
         let rows = scan(&root).expect("扫描失败");
         assert_eq!(rows, vec![("rules/tracked.md".to_string(), 1, 2)]);
+        fs::remove_dir_all(&root).expect("清理临时目录失败");
+    }
+
+    #[test]
+    fn explicit_paths_filter_and_missing_returns_exit_2() {
+        // 089 SEP-039：显式路径存在性校验（缺文件 exit 2）且只扫指定文件。
+        let root = std::env::temp_dir().join(format!("sep-doc-size-paths-{}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(root.join("rules")).expect("建临时目录失败");
+        let big = "line\n".repeat(301);
+        fs::write(root.join("rules/01-big.md"), &big).expect("写 big 失败");
+        fs::write(root.join("rules/small.md"), "# ok\n").expect("写 small 失败");
+        let env = run_with_paths(&root, &["rules/does-not-exist.md".to_string()]);
+        assert_eq!(env.exit_code, 2);
+        assert_eq!(env.errors[0].code, "E_INPUT");
+        let env = run_with_paths(&root, &["rules/small.md".to_string()]);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["scanned"], 1);
+        assert_eq!(env.data["violations"].as_array().unwrap().len(), 0);
+        let env = run_with_paths(&root, &["rules/01-big.md".to_string()]);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert_eq!(env.data["scanned"], 1);
+        assert_eq!(env.data["violations"].as_array().unwrap().len(), 1);
         fs::remove_dir_all(&root).expect("清理临时目录失败");
     }
 

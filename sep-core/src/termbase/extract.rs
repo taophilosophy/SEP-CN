@@ -554,7 +554,8 @@ pub fn run_check(root: &Path, kind_name: &str, idempotent: bool) -> Envelope {
     let parsed = match tbx::parse(&path) {
         Ok(p) => p,
         Err(e) => {
-            return Envelope::new("termbase check", EXIT_VIOLATION).with_errors(vec![Diagnostic::error("E_PARSE", e)]);
+            // 089 SEP-037／ADR-0149：数据损坏（E_PARSE）统一走退出码 3，与 term-anchor 同口径。
+            return Envelope::new("termbase check", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_PARSE", e)]);
         }
     };
     let mut errors = tbx::validate(&parsed.records, kind);
@@ -765,7 +766,10 @@ mod tests {
         assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
         write(&root, "baseline/termbase/terms.tbx", "not xml");
         let env = run_check(&root, "terms", false);
-        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert_eq!(
+            env.exit_code, EXIT_DATA_ERROR,
+            "TBX 解析失败按数据损坏 exit 3（ADR-0149）"
+        );
         assert_eq!(env.errors[0].code, "E_PARSE");
         // profile 不符
         let mut rec = Record::base(Kind::Persons, "Abelard", "Abelard", "阿伯拉尔");

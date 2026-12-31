@@ -507,6 +507,19 @@
    "desc": "工程规格、契约、执行记录与凭证"
   },
   {
+   "path": "target",
+   "domain": "runtime",
+   "role": "record",
+   "naming": "fixed",
+   "lifecycle": "transient",
+   "retention": "Rust 构建产物；按 clean-policy rust-build 清理（ADR-0147），不入库",
+   "writer": "Cargo",
+   "gate": [],
+   "index": null,
+   "tracked": false,
+   "desc": "根级 Rust 构建产物（CARGO_TARGET_DIR=target 时）；与 rules/clean-policy.json 同源登记"
+  },
+  {
    "path": "state",
    "domain": "runtime",
    "role": "record",

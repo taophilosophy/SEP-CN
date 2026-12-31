@@ -81,7 +81,8 @@ jobs:
                   fi
                   ;;
                 *)
-                  echo "note $f: $name@$sha 的标签 {$label} 不是 v* 或 stable，跳过"
+                  echo "FAIL $f: $name 钉 $sha 的注释标签 {$label} 不是 v* 或 stable（R7 钉版须标上游 tag 或 stable）"
+                  fail=1
                   ;;
               esac
             done < "$f"

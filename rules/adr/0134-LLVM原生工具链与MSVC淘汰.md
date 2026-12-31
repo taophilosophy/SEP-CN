@@ -29,3 +29,9 @@ Windows 侧此前使用 `x86_64-pc-windows-msvc` 目标，依赖 MSVC 生成工�
 - 门禁与黄金：`sep check --all` 28／29（`quotes` 红来自工作树中未提交的 `rules/adr/0133-*.md` 改动，非本次引入）；`sep golden --all` 47／49（`check_academic` 与 `check_academic_strict` 的 `stats.nonentry` 期望 0 实测 257，来自工作树中未提交的 `translations/` 新增目录，非本次引入）。干净树结果以 CI（ubuntu）与提交后复核为准。
 - zola-sep：`cargo build/test/fmt/clippy`（含 edition 2024 与 clippy `--fix` 的 18 处 let-chains 折叠）通过；`taophilosophy.github.io` 文档与子模块指针同步。
 - CI：`rust.yml` 双平台腿（ubuntu-latest + windows-latest gnullvm）与 `gates.yml` windows 腿实跑绿。
+
+## 复核（2026-12-31，089 SEP-053 遗留）
+
+- 决策 2 的“卸载 `1.101.0-x86_64-pc-windows-gnullvm`”与 `rules/05/rust-engineering.md` R2.4 的工具链回退保留条款冲突；按 R2.5“除 R2.4 登记存续期的回退工具链外”口径，本机保留该工具链作为**回退保留项**，不再要求卸载（机器上 `rustup toolchain list` 仍见 `stable-…` 与 `1.101.0-…` 两项）。
+- 本机 `PATH` 仍含已删除的 `C:\Users\ykla\.llvm-shim`（死项，不影响构建，属本机环境清理项，需用户手动从用户环境变量移除）。
+- R2.5 判定不应依赖 `where link`（本机必命中 `C:\Program Files\Git\usr\bin\link.exe` coreutils）；判定口径改为：`where cl` 为空 ＋ `rustc -vV | grep host` 为 `x86_64-pc-windows-gnullvm` ＋ `.cargo/config.toml` 的 `linker` 指向 `x86_64-w64-mingw32-clang`。

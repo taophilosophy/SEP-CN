@@ -135,7 +135,7 @@ P5 G-Proof 按 `results/t173-academic-checklist.md` 逐项验收：copyedit、pa
 | ISO/IEC 5962:2021（C69） | 同上 | 对应 SPDX 2.2.1 | 已登记；Ed.2 2026-12 处 60.00 付印 |
 | GB/T 8567-2006 | `rules/05/rust-engineering.md` §1／§4 | 文档清单、`check_doc_shape` | 候选 |
 | GB/T 25000.51-2016 | `rules/05/rust-engineering.md` §4 | 测试与发布证据 | 候选 |
-| GB/T 38674-2020 | `rules/05/rust-engineering.md` §4 | clippy、错误码、审计 | 候选；复审结论待核 |
+| GB/T 38674-2020 | `rules/05/rust-engineering.md` §4 | clippy、错误码、审计 | 现行（2025-12-08 复审结论：继续有效；快照 `specs/090-comprehensive-audit-and-engineering/results/c83-samr-snapshot-2026-12-31.md`） |
 | GB/T 22239-2019 | — | — | 不采纳（静态站＋CLI，非定级对象） |
 
 矩阵与缺口见 `specs/070-full-rust-migration/results/engineering-standards-matrix.md`；不得在未核证时写“符合某标准”。

@@ -235,7 +235,7 @@ fn load(root: &Path, kind_name: &str) -> Result<(Kind, ParsedTbx), Envelope> {
         );
     }
     let parsed = tbx::parse(&path).map_err(|e| {
-        Envelope::new("termbase render", EXIT_VIOLATION).with_errors(vec![Diagnostic::error("E_PARSE", e)])
+        Envelope::new("termbase render", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_PARSE", e)])
     })?;
     Ok((kind, parsed))
 }

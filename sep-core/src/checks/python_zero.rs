@@ -20,12 +20,22 @@ use std::process::Command;
 use std::sync::LazyLock;
 
 const MANIFEST: &str = "specs/073-residual-consolidation/results/py-history-manifest.tsv";
+/// 089 SEP-062：非 Rust 脚本防复发扩展到 JS／MJS／CJS（Tier A/B 禁新增；历史件冻结含 sha256）。
+const JS_MANIFEST: &str = "specs/090-comprehensive-audit-and-engineering/results/js-history-manifest.tsv";
 
 static PY_INVOKE_RE: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(r#"(?i)\bpython[0-9.]*\s+(?:-[A-Za-z]+\s+)*(?:[^\s`'"]*\.py\b|-m\s+[A-Za-z0-9_.]+)"#).unwrap()
 });
 static UV_RUN_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r#"(?i)\buv\s+run\b[^\n`]*\bpython[0-9.]*\b"#).unwrap());
+    LazyLock::new(|| Regex::new(r#"(?i)\b(?:uv\s+run)\b[^\n`]*\bpython[0-9.]*\b"#).unwrap());
+static JS_INVOKE_RE: LazyLock<Regex> = LazyLock::new(|| {
+    // 仅匹配 Node／Bun 直接跑 JS 文件；`bunx markdownlint-cli2` 这类工具链调用不命中。
+    Regex::new(r#"(?i)\b(?:node|bun)\s+(?:run\s+)?[^\s`'"]*\.(?:js|mjs|cjs)\b"#).unwrap()
+});
+
+fn is_js_script(path: &str) -> bool {
+    path.ends_with(".js") || path.ends_with(".mjs") || path.ends_with(".cjs")
+}
 static ROOT_DOCS: [&str; 7] = [
     "AGENTS.md",
     "README.md",
@@ -102,10 +112,34 @@ fn is_active_doc(path: &str) -> bool {
         || path.starts_with("specs/001-sep-sync-pipeline/contracts/")
 }
 
+fn load_js_manifest(root: &Path) -> Result<std::collections::BTreeMap<String, String>, String> {
+    let path = root.join(JS_MANIFEST);
+    let text = fs::read_to_string(&path).map_err(|e| format!("读 JS 冻结清单失败 {}: {e}", path.display()))?;
+    let mut out = std::collections::BTreeMap::new();
+    for (i, line) in text.lines().enumerate() {
+        if i == 0 || line.trim().is_empty() {
+            continue;
+        }
+        let mut cols = line.split('\t');
+        let rel = cols.next().unwrap_or("").to_string();
+        let sha = cols.next().unwrap_or("").to_string();
+        if !rel.is_empty() && !sha.is_empty() {
+            out.insert(rel, sha);
+        }
+    }
+    Ok(out)
+}
+
+fn sha256_hex(path: &Path) -> Result<String, String> {
+    use sha2::{Digest, Sha256};
+    let data = fs::read(path).map_err(|e| format!("读 {} 失败：{e}", path.display()))?;
+    Ok(Sha256::digest(&data).iter().map(|b| format!("{b:02x}")).collect())
+}
+
 fn scan_text_hits(text: &str) -> Vec<String> {
     let mut hits = Vec::new();
     for (i, line) in text.lines().enumerate() {
-        if PY_INVOKE_RE.is_match(line) || UV_RUN_RE.is_match(line) {
+        if PY_INVOKE_RE.is_match(line) || UV_RUN_RE.is_match(line) || JS_INVOKE_RE.is_match(line) {
             hits.push(format!("L{}: {}", i + 1, line.trim()));
         }
     }
@@ -119,11 +153,21 @@ struct Report {
     specs_py: usize,
     specs_py_outside_frozen: Vec<String>,
     frozen: usize,
+    tools_js: Vec<String>,
+    specs_js: usize,
+    specs_js_outside_frozen: Vec<String>,
+    js_sha_mismatch: Vec<String>,
+    js_frozen: usize,
     active_ref_hits: Vec<Value>,
     ok: bool,
 }
 
-fn evaluate(root: &Path, tracked: &[String], frozen: &BTreeSet<String>) -> Result<Report, String> {
+fn evaluate(
+    root: &Path,
+    tracked: &[String],
+    frozen: &BTreeSet<String>,
+    js_frozen: &std::collections::BTreeMap<String, String>,
+) -> Result<Report, String> {
     let tools_py: Vec<String> = tracked
         .iter()
         .filter(|p| p.starts_with("tools/") && p.ends_with(".py"))
@@ -140,6 +184,31 @@ fn evaluate(root: &Path, tracked: &[String], frozen: &BTreeSet<String>) -> Resul
         .map(|p| (*p).clone())
         .collect();
     outside.sort();
+    // JS：tools/ 不得有；specs/ 必须 ⊆ 冻结清单且 sha256 一致（089 SEP-062）。
+    let tools_js: Vec<String> = tracked
+        .iter()
+        .filter(|p| p.starts_with("tools/") && is_js_script(p))
+        .cloned()
+        .collect();
+    let specs_js_paths: Vec<&String> = tracked
+        .iter()
+        .filter(|p| p.starts_with("specs/") && is_js_script(p))
+        .collect();
+    let mut specs_js_outside: Vec<String> = specs_js_paths
+        .iter()
+        .filter(|p| !js_frozen.contains_key(p.as_str()))
+        .map(|p| (*p).clone())
+        .collect();
+    specs_js_outside.sort();
+    let mut js_sha_mismatch = Vec::new();
+    for p in &specs_js_paths {
+        if let Some(want) = js_frozen.get(p.as_str()) {
+            let got = sha256_hex(&root.join(p))?;
+            if got != *want {
+                js_sha_mismatch.push((*p).clone());
+            }
+        }
+    }
     let mut hits: Vec<Value> = Vec::new();
     for p in tracked {
         if !is_active_doc(p) {
@@ -150,13 +219,23 @@ fn evaluate(root: &Path, tracked: &[String], frozen: &BTreeSet<String>) -> Resul
             hits.push(json!({"path": p, "hit": h}));
         }
     }
-    let ok = tools_py.is_empty() && outside.is_empty() && hits.is_empty();
+    let ok = tools_py.is_empty()
+        && outside.is_empty()
+        && tools_js.is_empty()
+        && specs_js_outside.is_empty()
+        && js_sha_mismatch.is_empty()
+        && hits.is_empty();
     Ok(Report {
         tracked: tracked.len(),
         tools_py,
         specs_py: specs_py_paths.len(),
         specs_py_outside_frozen: outside,
         frozen: frozen.len(),
+        tools_js,
+        specs_js: specs_js_paths.len(),
+        specs_js_outside_frozen: specs_js_outside,
+        js_sha_mismatch,
+        js_frozen: js_frozen.len(),
         active_ref_hits: hits,
         ok,
     })
@@ -177,7 +256,14 @@ pub fn run(root: &Path) -> Envelope {
                 .with_errors(vec![Diagnostic::error("E_MANIFEST", err)]);
         }
     };
-    let report = match evaluate(root, &tracked, &frozen) {
+    let js_frozen = match load_js_manifest(root) {
+        Ok(v) => v,
+        Err(err) => {
+            return Envelope::new("check.python-zero", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_JS_MANIFEST", err)]);
+        }
+    };
+    let report = match evaluate(root, &tracked, &frozen, &js_frozen) {
         Ok(v) => v,
         Err(err) => {
             return Envelope::new("check.python-zero", EXIT_DATA_ERROR)
@@ -196,6 +282,11 @@ pub fn run(root: &Path) -> Envelope {
         "manifest_paths": report.frozen,
         "manifest_ok": manifest_ok,
         "manifest_error": manifest_error,
+        "tools_js": report.tools_js,
+        "specs_js": report.specs_js,
+        "specs_js_outside_frozen": report.specs_js_outside_frozen,
+        "js_sha_mismatch": report.js_sha_mismatch,
+        "js_manifest_paths": report.js_frozen,
         "active_ref_hits": report.active_ref_hits,
         "whitelist": [
             "rules/adr/**",
@@ -217,8 +308,20 @@ pub fn run(root: &Path) -> Envelope {
                 report.specs_py_outside_frozen.len()
             ));
         }
+        if !report.tools_js.is_empty() {
+            details.push(format!("tools 下出现 JS 脚本 {} 件", report.tools_js.len()));
+        }
+        if !report.specs_js_outside_frozen.is_empty() {
+            details.push(format!("specs 下未冻结 JS {} 件", report.specs_js_outside_frozen.len()));
+        }
+        if !report.js_sha_mismatch.is_empty() {
+            details.push(format!("冻结 JS 内容变化 {} 件", report.js_sha_mismatch.len()));
+        }
         if !report.active_ref_hits.is_empty() {
-            details.push(format!("活跃文档仍有 Python 调用 {} 处", report.active_ref_hits.len()));
+            details.push(format!(
+                "活跃文档仍有 Python／JS 调用 {} 处",
+                report.active_ref_hits.len()
+            ));
         }
         if let Some(err) = &manifest_error {
             details.push(err.clone());
@@ -262,7 +365,7 @@ mod tests {
         write(&root, "specs/foo/bin/hist.py", "pass\n");
         let frozen: BTreeSet<String> = ["specs/foo/bin/hist.py".to_string()].into_iter().collect();
         let tracked = vec!["rules/01.md".to_string(), "specs/foo/bin/hist.py".to_string()];
-        let rep = evaluate(&root, &tracked, &frozen).unwrap();
+        let rep = evaluate(&root, &tracked, &frozen, &Default::default()).unwrap();
         assert!(rep.ok, "{rep:?}");
         let _ = fs::remove_dir_all(&root);
     }
@@ -273,7 +376,7 @@ mod tests {
         write(&root, "tools/check_x.py", "print(1)\n");
         let frozen = BTreeSet::new();
         let tracked = vec!["tools/check_x.py".to_string()];
-        let rep = evaluate(&root, &tracked, &frozen).unwrap();
+        let rep = evaluate(&root, &tracked, &frozen, &Default::default()).unwrap();
         assert!(!rep.ok);
         assert_eq!(rep.tools_py, vec!["tools/check_x.py".to_string()]);
         let _ = fs::remove_dir_all(&root);
@@ -285,7 +388,7 @@ mod tests {
         write(&root, "specs/999-new/bin/oneoff.py", "pass\n");
         let frozen = BTreeSet::new();
         let tracked = vec!["specs/999-new/bin/oneoff.py".to_string()];
-        let rep = evaluate(&root, &tracked, &frozen).unwrap();
+        let rep = evaluate(&root, &tracked, &frozen, &Default::default()).unwrap();
         assert!(!rep.ok);
         assert_eq!(
             rep.specs_py_outside_frozen,
@@ -308,7 +411,7 @@ mod tests {
             "specs/x/results/r.md".to_string(),
             ".github/workflows/create-pdf.yml".to_string(),
         ];
-        let rep = evaluate(&root, &tracked, &frozen).unwrap();
+        let rep = evaluate(&root, &tracked, &frozen, &Default::default()).unwrap();
         assert!(!rep.ok);
         assert_eq!(rep.active_ref_hits.len(), 1, "{:?}", rep.active_ref_hits);
         assert_eq!(rep.active_ref_hits[0]["path"], "rules/05/tools.md");
@@ -324,11 +427,55 @@ mod tests {
     }
 
     #[test]
+    fn js_counterexamples_are_red() {
+        let root = tmp("js");
+        write(&root, "tools/evil.mjs", "console.log(1)\n");
+        write(&root, "specs/999-new/bin/oneoff.js", "console.log(1)\n");
+        write(
+            &root,
+            "specs/073-residual-consolidation/bin/frozen.js",
+            "console.log(1)\n",
+        );
+        let tracked = vec![
+            "tools/evil.mjs".to_string(),
+            "specs/999-new/bin/oneoff.js".to_string(),
+            "specs/073-residual-consolidation/bin/frozen.js".to_string(),
+        ];
+        let frozen = BTreeSet::new();
+        let mut js_frozen = std::collections::BTreeMap::new();
+        js_frozen.insert(
+            "specs/073-residual-consolidation/bin/frozen.js".to_string(),
+            "0".repeat(64),
+        );
+        let rep = evaluate(&root, &tracked, &frozen, &js_frozen).unwrap();
+        assert!(!rep.ok);
+        assert_eq!(rep.tools_js, vec!["tools/evil.mjs".to_string()]);
+        assert_eq!(
+            rep.specs_js_outside_frozen,
+            vec!["specs/999-new/bin/oneoff.js".to_string()]
+        );
+        assert_eq!(
+            rep.js_sha_mismatch,
+            vec!["specs/073-residual-consolidation/bin/frozen.js".to_string()]
+        );
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn js_invocation_in_active_doc_detected_but_bunx_allowed() {
+        assert!(!scan_text_hits("node specs/073/bin/p13_classify_polysemy.js").is_empty());
+        assert!(!scan_text_hits("bun run specs/x/bin/a.mjs").is_empty());
+        assert!(scan_text_hits("bunx markdownlint-cli2 \"**/*.md\"").is_empty());
+        assert!(scan_text_hits("sep check python-zero").is_empty());
+    }
+
+    #[test]
     fn unreadable_active_doc_is_error_not_skip() {
         let root = tmp("unreadable");
         let frozen = BTreeSet::new();
         let tracked = vec!["rules/missing.md".to_string()];
-        let err = evaluate(&root, &tracked, &frozen).expect_err("缺活跃文档应显式报错，不得静默跳过");
+        let err =
+            evaluate(&root, &tracked, &frozen, &Default::default()).expect_err("缺活跃文档应显式报错，不得静默跳过");
         assert!(err.contains("rules/missing.md"), "{err}");
         let _ = fs::remove_dir_all(&root);
     }

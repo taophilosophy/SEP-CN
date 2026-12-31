@@ -1,4 +1,5 @@
 //! 069 T103：Merkle 规则性质测试（排序／配对／奇节点），各 ≥10k 例。
+#![forbid(unsafe_code)]
 
 use proptest::prelude::*;
 use sha2::{Digest, Sha256};

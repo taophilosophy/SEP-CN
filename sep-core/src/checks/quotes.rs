@@ -17,7 +17,7 @@ const EXCLUDE_PREFIX: [&str; 7] = [
     "baseline/xref/",
     "translations/",
 ];
-const ALLOW_FILES: [&str; 2] = ["j/japanese-aesthetics.md", "zh/j/japanese-aesthetics.md"];
+const ALLOW_FILES: [&str; 1] = ["zh/j/japanese-aesthetics.md"];
 const MARKERS: [&str; 3] = ["<<<<<<< ", ">>>>>>> ", "||||||| "];
 
 #[derive(Debug, Serialize)]
@@ -39,21 +39,34 @@ struct Report {
 
 type FileScan = Result<(Vec<Hit>, usize), (String, String)>;
 
+/// 已跟踪 ＋ 未忽略的未跟踪 `.md`（089 SEP-041：未跟踪的 zh/、rules/ 新文件同样受检）；
+/// 排除前缀在扫描阶段统一过滤。`specs/` 整目录豁免（历史规格与证据存档允许原样引文）。
 fn tracked_md(root: &Path) -> Result<Vec<String>, String> {
     let out = Command::new("git")
-        .args(["-c", "core.quotepath=false", "ls-files", "-z", "*.md"])
+        .args([
+            "-c",
+            "core.quotepath=false",
+            "ls-files",
+            "-z",
+            "--cached",
+            "--others",
+            "--exclude-standard",
+            "*.md",
+        ])
         .current_dir(root)
         .output()
         .map_err(|e| format!("git 不可用：{e}"))?;
     if !out.status.success() {
         return Err("git ls-files 失败".to_string());
     }
-    Ok(out
-        .stdout
-        .split(|b| *b == 0)
-        .filter(|p| !p.is_empty())
-        .map(|p| String::from_utf8_lossy(p).to_string())
-        .collect())
+    let mut set = std::collections::BTreeSet::new();
+    for p in out.stdout.split(|b| *b == 0).filter(|p| !p.is_empty()) {
+        let rel = String::from_utf8_lossy(p).to_string();
+        if root.join(&rel).is_file() {
+            set.insert(rel);
+        }
+    }
+    Ok(set.into_iter().collect())
 }
 
 fn label(ch: char) -> Option<&'static str> {
@@ -133,7 +146,7 @@ fn scan_files(root: &Path, rels: &[String]) -> Result<(Vec<Hit>, usize), (String
             let mut hits = Vec::new();
             let mut allowed = 0usize;
             for (idx, line) in text.split('\n').enumerate() {
-                if MARKERS.iter().any(|m| line.starts_with(m)) {
+                if MARKERS.iter().any(|m| line.trim_start().starts_with(m)) {
                     hits.push(Hit {
                         path: (*rel).clone(),
                         line: idx + 1,
@@ -236,8 +249,8 @@ mod tests {
     #[test]
     fn allowlist_is_counted_not_reported() {
         let root = tmp_root("allow");
-        write(&root, "j/japanese-aesthetics.md", JAPANESE);
-        let (hits, allowed) = scan_files(&root, &["j/japanese-aesthetics.md".to_string()]).expect("扫描失败");
+        write(&root, "zh/j/japanese-aesthetics.md", JAPANESE);
+        let (hits, allowed) = scan_files(&root, &["zh/j/japanese-aesthetics.md".to_string()]).expect("扫描失败");
         assert!(hits.is_empty());
         assert_eq!(allowed, 2);
         fs::remove_dir_all(&root).expect("清理临时目录失败");

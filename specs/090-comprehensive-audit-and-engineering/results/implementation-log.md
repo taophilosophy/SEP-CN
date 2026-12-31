@@ -45,3 +45,44 @@
 - 首轮 CI（提交 `8e9e4652`）：仓库一致性矩阵、Markdown、CodeQL、sonar、Scorecard 全 success；Rust 内核失败于 Rustdoc（拆分后 `assembly::reassemble` 模块文档仍用方括号内链引用已收窄为 `pub(crate)` 的 `Reassembler`／`reassemble_article`，`-D warnings` 报 private_intra_doc_links）。修复：文档改为纯代码格式（不加内链），本地 `RUSTDOCFLAGS=-D warnings cargo doc --no-deps --locked` 与 clippy 全过。
 - 修复提交 `499c121f` 的 CI：Rust 内核（run 52834566201）、一致性矩阵（52834566263）、Markdown（52834566258）、Scorecard（52834566227）、sonar（52834566206）全 success；CodeQL（52834566129）因并发会话随后推送新提交 `2c036172` 被 concurrency 取消（非失败）。
 - 最新 main `2c036172`（含本系列全部提交）CI 六项全 success：Rust 内核 52835175721、仓库一致性矩阵 52835175659、Markdown 52835175694、CodeQL 52835175719、OpenSSF Scorecard 52835175744、sonar 52835175613。本实施记录补充提交推送后的 HEAD CI 见 GitHub Actions main 最新结论。
+
+## 5 089 中危 26 条逐条复核与 S2 第二轮整改（2026-12-31）
+
+- 工作树：隔离 `C:/Users/ykla/Documents/SEP-CN-wt2`（分支 `wp/sep2-s2-fixes`，基点 `origin/main`＝`b8c4a900`）；原工作区并发 WIP 未触碰；主体提交见 `git log --grep "S2 复核整改"`。
+- 口径：089 01 分册中危共 **26 条**（标“整改中”23 条：SEP-037～050、051、052、054～059、062；设计裁定/后置 3 条：SEP-053、060、061）；“S2 类 21 条”属误记，已在 089 §6 与 `audit-2026-12-31.md` §3 更正。
+- 复核方法：以 `origin/main` 代码与文档逐条对照 089 判据（只读静态＋实跑门禁）；下表“首轮”指 090 整改后状态，“本轮”指本次 S2 整改结果；残余如实记录。
+
+| 编号 | 首轮复核 | 本轮处置与证据（残余） |
+| ---- | ---- | ---- |
+| SEP-037 | 未修 | **部分修**：新增 ADR-0149 退出码契约（0／1／2／3 语义、`E_PARSE` 归 3、禁新增裸字面）；`termbase/extract.rs`／`render.rs`／`write.rs` 的 TBX `E_PARSE` 改 `EXIT_DATA_ERROR`(3) 并改单测；残余：存量裸字面 2／3 与其它检查器字面量待逐个替换（ADR-0149 §4 记为渐进项） |
+| SEP-038 | 未修 | **已修**：`bin/sep.rs` 改 `Cli::try_parse_from`：帮助／版本照常 exit 0；非法参数在 `--json` 下输出标准 envelope（`command=cli`、`E_USAGE`、exit 2），非 JSON 保持 clap 文本；线程启动失败与 panic 映射 exit 3；新增 `sep-core/tests/cli_usage.rs` 3 例 |
+| SEP-039 | 未修 | **部分修**：`doc_size` 增 `run_with_paths`（显式路径不存在 exit 2、只扫指定文件）＋单测；`StandardsTable` `--check/--write` 冲突报 `E_CONFLICT`，删 `let _ = check`；残余：`jobs_match_gates_exactly` 仍只比键集（参数等价测试未补） |
+| SEP-040 | 部分修 | **部分修**：首轮已修根白名单（`entries[].path` ＋ `letter_dirs` 仅单字符目录）；本轮 `rules/01` 根白名单表述改指 `rules/layout.json`（删 `ROOT_ALLOW`）；残余：`junk::PATTERNS` 仍只扫 tracked（未跟踪 `.log/.tmp` 依赖 `clean`／根白名单）、`layout` 读根失败仍返违例字符串而非 exit 3 |
+| SEP-041 | 未修 | **部分修**：`quotes` 扫描改为已跟踪 ∪ 未忽略未跟踪 `.md`、冲突标记 `trim_start` 识别缩进、`ALLOW_FILES` 删除不存在的 `j/…`；`style` 引号配对深度跨行保持（合法跨行引文不再逐行误报，EOF 时收口报错）＋2 单测；残余：`sep check style` 仍未进 CI／`--all`（需先清零存量，另案） |
+| SEP-042 | 未修 | **已修（主要）**：`split_link` 括号配对解析（含 `foo(1).md`）、`resolve` 限仓根（`../../`／反斜杠／绝对路径拒绝）、`norm_rel` 规范化键、`bad_names` 补 `..`／反斜杠／Windows 保留名／尾随点、`mu-lu-s-dedupe` 原子写并保留尾换行＋单测；存量实测 orphans=549、frontmatter=1、near_empty=1866，维持报告项不入 `hard`（已注代码与本节） |
+| SEP-043 | 未修 | **已修**：`all.rs` `gates()` 注释改写为 `state/sep` CI 布局说明，移除 `tools/check_all.py` 与 `./sep` 旧述 |
+| SEP-044 | 未修 | **已修**：`relations --out` 改 `atomic_file::write_atomic_str`（自动建父目录），写失败返回 `E_WRITE`／exit 3 不再假成功；＋2 断言单测 |
+| SEP-045 | 已修 | 无需再动（R7.1 已扩四类） |
+| SEP-046 | 部分修 | **已修**：`checks.yml` 的 `--unshallow` 仅在 `.git/shallow` 存在时执行；`ci-workflows.md` L7 门数表述首轮已改 |
+| SEP-047 | 未修 | **已修**：`scorecard.yml` 补 `workflow_dispatch`＋`upload-sarif`（钉 `536ab0cf…` v4.39.7，category `scorecard`）；`sonar.yml` 删 `state/sonar-project.properties` 同步声明、job `continue-on-error: true`、PR 分支／基底经 `tr` 白名单后传参、S4790 排除更新到拆分后文件（`reassemble/{mod,part_1,part_2}.rs`、`article_ledger_extract/part_1.rs`）；`codeql-config.yml` 删 Python autobuild 旧注释 |
+| SEP-048 | 部分修 | **已修**：`pins.yml` 未知标签改 FAIL；`catalog-drift.yml` 去 `fetch drift` 的 `|| true`（失败即红并触发 broken issue）与 `detect-updates` 的 `continue-on-error`；`en-roundtrip.yml` fidelity 保留真实退出码（`PIPESTATUS[0]`）；`SECURITY.md` Python 告警处置表标为历史快照并补现役 Rust 威胁模型；Auto-Assign 首轮已修 |
+| SEP-049 | 部分修 | **已修**：`rules/06`／`CONTRIBUTING` 首轮已改；本轮修订宪法 v1.5（`.specify/memory/constitution.md` H1 表述改为本地 `--sync-headers`、CI 只校验，ADR-0024；Version 1.5.0／Last Amended 2026-12-31） |
+| SEP-050 | 部分修 | **部分修**：R4.3 已去固定序号（首轮）；本轮 `CHANGELOG.md` 覆盖率门补记 →70%→80%（073-K2）、`.gitignore` 清退役 Node/Bower/Grunt/Next/Gatsby 模板并清空注释节；残余：`rules/05/rust-engineering.md` 等文档旧计数据抽核后未再发现 |
+| SEP-051 | 部分修 | 残余（未改）：`expired_files`／`scan_children` 对 IO 错静默 `continue`、`prune_expired` 的 `let _ = fs::remove_dir`（主缺陷 `deleted` 与失败明细首轮已修） |
+| SEP-052 | 部分修 | 残余（未改）：`--state`／`--script`／`--artifacts`／`--class` 别名未加（现行为 `--include-state`／`--include-script`／`--include-site`，已在 ADR-0111 表 1 注记） |
+| SEP-053 | 后置 | **记录**：ADR-0134 增 2026-12-31 复核注记（1.101.0 工具链按 R2.4 回退保留、`PATH` 的 `.llvm-shim` 死项待用户本机清理、R2.5 判定口径改为 `where cl`＋`rustc -vV` host＋config linker）；不改本机环境 |
+| SEP-054 | 部分修 | 残余（未改）：`.cargo/config.toml` 无 `--remap-path-prefix`、`SOURCE_DATE_EPOCH` 仅 `netbuild-weekly.yml` 固定、未设 `build.target` |
+| SEP-055 | 大部分修 | 残余（未改）：CI `cargo-deny@0.22.2` 与本机 0.22.3 不一致；`DEPENDENCIES.md` 仍在仓库根（ADR-0110 写 `sep-core/`） |
+| SEP-056 | 部分修 | **补修**：`golden.rs`／`proptest_merkle.rs`／`proptest_termbase.rs` 补 `#![forbid(unsafe_code)]`（现 14／14 集成测试齐全）；大模块拆分与 `lib.rs` 导出收窄首轮已做 |
+| SEP-057 | 部分修 | **补修**：`rules/layout.json` entries 增 `target` 且 `rules/01` 目录职责表同步；`tools.md` 删写死的“10 单测”；`.screenshots` 首轮已入 clean-policy 与 junk |
+| SEP-058 | 部分修 | **补修**：ADR-0111 增带编号“表 1”（kind／路径／预算 MiB／保留期／方式／开关）并注明 `clean-policy.json` 为机器单源；`clean.rs` 直接持 `ClassPolicy` 的预算与保留期，删未知 kind 的 1 MiB／7 天兜底（`require_class` 缺类即报），clean-policy 单测断言未知 kind 无兜底 |
+| SEP-059 | 未修 | **已修**：外部核证 GB/T 38674-2020：全国标准信息平台显示 2025-12-08 复审结论“继续有效”，快照 `results/c83-samr-snapshot-2026-12-31.md`；`standards.json` C83 更新状态与 checked、C29/C31/C38 状态改纯“现行”并把待核移入 `note`、S07 改指 `release.yml` SPDX 3.0.1（旧 CycloneDX 桩仅存档）、`rules/10`／`rules/README.md`／`engineering-standards-matrix.md`／`ci-workflows.md` 同步；`standards` 门增 V6（cited `source/checked` 必填）、V7（status 不得同时含待核与现行/废止）、V8（adopted 本地路径存在，逐段前缀匹配）＋反例单测 |
+| SEP-060 | 后置 | 维持只读（WIP `i_c_writeplan.js` 未入库） |
+| SEP-061 | 后置 | 维持只读（p13 JS 未跟踪） |
+| SEP-062 | 未修 | **部分修**：`rules/05/rust-engineering.md` 增 R8.5（禁新增 JS/MJS/CJS；JS 冻结清单＋sha256；活跃文档禁 `node`／`bun run` 跑 JS；`bunx markdownlint-cli2` 不误伤；R7 白名单不构成脚本语言许可）；生成 `results/js-history-manifest.tsv`（35 件，path／sha256／category）；`python_zero` 扩展 `tools_js`／`specs_js_outside_frozen`／`js_sha_mismatch`／活跃文档 JS 调用扫描＋2 单测；残余：门禁键名仍为 `python-zero`（向后兼容，未另立 `script-policy`） |
+
+### 汇总（本轮结束后）
+
+- 中危 26 条本轮结束状态（逐条见上表，不再以粗分组自报“21 条”）：**已修 13**（SEP-038、042、043、044、045、046、047、048、049、056、057、058、059）；**部分修 8**（SEP-037、039、040、041、050、054、055、062）；**残余／环境记录／后置只读 5**（SEP-051、052 残余；SEP-053 环境记录；SEP-060、061 后置只读）。13＋8＋5＝26。
+- 回归证据（2026-12-31，隔离树 `wp/sep2-s2-fixes`）：`cargo fmt --all -- --check` 通过；`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code` 通过；`cargo test --locked` 全过（lib **1658 passed／0 failed**，集成套件 golden 5／proptest_merkle 1／proptest_termbase 4／cli_usage 3／term_collision_notes 6 等全部 0 failed）；`cargo build --release --locked` 成功；`sep golden --all --json` 结果 `cases=53／active=49／passed=49／failed=0`（rc=0）；release 二进制快跑门禁 `check summary`／`layout`／`junk`／`standards`／`standards-table --check`／`python-zero`／`quotes`／`doc-size`／`doc-shape`／`v2`／`stages`／`mulu`／`en-patches --strict`／`divergence`／`citation-overlap`／`collision-parity`／`term-anchor` 全部 rc=0，`sep clean --check --strict` rc=0；实测 `sep check --nonexistent-flag --json` rc=2 且 stdout 为 `E_USAGE` envelope、`sep check doc-size README-does-not-exist.md` rc=2、`sep check standards-table --write` 重生成 `rules/README.md` 后 `--check` rc=0。
+- 主体提交与远端 CI：待推送后回填。

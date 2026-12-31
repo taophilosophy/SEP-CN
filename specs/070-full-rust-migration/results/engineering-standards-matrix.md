@@ -10,7 +10,7 @@
 
 | 域 | 标准／框架 | 版本／状态（2026-12-03） | 适用面 | 条款／要求 | 承接规则／代码 | 判定器／证据 | 缺口 | 决策 |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| 生命周期 | ISO/IEC/IEEE 12207:2026 | 现行（2026-04；2017 版已废止） | 配置管理、验证、维护、发布 | 过程架构与生命周期过程 | `rules/09-process-standard.md`；`rules/06-governance.md` | `sep check v2`、`check_governance` | 构建／发布／缓存条款未逐条映射 | 已登记 C45；条款级对标，不认证 |
+| 生命周期 | ISO/IEC/IEEE 12207:2026 | 现行（2026-04；2017 版已废止） | 配置管理、验证、维护、发布 | 过程架构与生命周期过程 | `rules/09-process-standard.md`；`rules/06-governance.md` | `sep check v2`、`sep check stages` | 构建／发布／缓存条款未逐条映射 | 已登记 C45；条款级对标，不认证 |
 | 需求 | ISO/IEC/IEEE 29148:2018 | 现行（2018 版；2024 复审确认） | 任务书与验收判据 | 需求规格、可验证性 | `specs/` 模板；T063 本文件 | `check_doc_shape`、`sep specs index --check` | 工程质量需求未单列 | 已登记 C50；T063 起补工程质量需求 |
 | 信息项 | ISO/IEC/IEEE 15289:2019 | 现行（2019 版；2026-06-11 转 90.92 修订） | 计划、报告、记录 | 信息项内容与属性 | `specs/results/`；`rules/09` | `check_doc_shape`、`check_doc_size` | 构建／SBOM／发布记录未覆盖 | 已登记 C52；T065 补 SBOM／发布记录 |
 | 用户文档 | ISO/IEC/IEEE 26514:2022 | 现行（2022 版） | README／CONTRIBUTING／运维手册 | 用户文档编制 | `README.md`、`CONTRIBUTING.md`、`.github/SECURITY.md` | 链接检查、`check_doc_shape` | 缺 CHANGELOG／运维手册 | 已登记 C51；T064 补 |
@@ -25,19 +25,19 @@
 | 安全治理 | ISO/IEC 27001:2022 | 现行（含 Amd 1:2024） | 参考，不认证 | ISMS 要求 | `.github/SECURITY.md`、dependabot | 安全策略检查 | 缺资产清单／风险评估／演练 | 候选（参考）；不声称认证 |
 | 安全治理 | ISO/IEC 27002:2022 | 现行（Ed.3） | 参考，不认证 | 信息安全控制 | 同上 | 同上 | 同上 | 候选（参考）；不声称认证 |
 | 许可合规 | ISO/IEC 5230:2020 | 现行（Ed.1，2020-12） | 开源许可合规程序 | 许可政策、培训、审计 | `deny.toml`、`LICENSE`、T064 REUSE | `cargo deny check`；REUSE lint | 缺 OpenChain 式程序与培训记录 | 候选；T064 建程序 |
-| SBOM | **SPDX 3.0.1** | 现行（2024-12 维护版） | 依赖清单与许可证 | SPDX 3.0.1 数据模型与序列化 | `sep-core/SUPPLY-CHAIN.md`；T065 发布链 | SBOM 生成器（T065 试金石后定）；SHA-256 | 未生成、未随 release 归档 | **已登记 C68**；Q6 裁 B；不声称 ISO 编号 |
+| SBOM | **SPDX 3.0.1** | 现行（2024-12 维护版） | 依赖清单与许可证 | SPDX 3.0.1 数据模型与序列化 | `sep-core/SUPPLY-CHAIN.md`；T065 发布链 | `release.yml` 生成 SPDX 3.0.1 SBOM（`sep-core.spdx.json`）＋`SHA256SUMS` | 已生成并随 release 归档（2026-12-31 复核） | **已登记 C68**；Q6 裁 B；不声称 ISO 编号 |
 | SBOM／ISO | ISO/IEC 5962:2021 | 现行（2021；对应 SPDX 2.2.1） | SPDX 2.2.1 的 ISO 标准 | SPDX 2.2.1 | 同上 | 同上 | Ed.2（SPDX 3.0）2026-12 处 60.00 付印 | **已登记 C69**；SPDX 3.0.x 非 ISO 编号 |
-| 供应链 | SLSA v1.0 | 行业框架（2023-04-19 稳定） | 构建出处 | provenance 等级 | GitHub `attest-build-provenance` | provenance 文件；release 附件 | 未接线 | 候选；Q6 裁 B |
+| 供应链 | SLSA v1.0 | 行业框架（2023-04-19 稳定） | 构建出处 | provenance 等级 | GitHub `attest-build-provenance` | provenance 文件；release 附件 | 已接线：`release.yml` 的 `actions/attest-build-provenance`（2026-12-31 复核） | 候选；Q6 裁 B |
 | 供应链 | NIST SP 800-218 SSDF v1.1 | 行业框架（2022-02 终稿；v1.2 草案待核） | 安全开发 | 组织／保护／生产／响应 | `.github/SECURITY.md`、CI | 安全策略与 CI 记录 | 无 SSDF 条款映射 | 候选；T070 映射 |
-| 供应链 | OpenSSF Scorecard | 行业工具（持续更新，无固定版） | 仓库安全基线 | 分支保护、依赖更新、令牌权限等 | GitHub 设置、dependabot | Scorecard 报告 | 无基线记录 | 候选；T064 记录基线 |
+| 供应链 | OpenSSF Scorecard | 行业工具（持续更新，无固定版） | 仓库安全基线 | 分支保护、依赖更新、令牌权限等 | GitHub 设置、dependabot | Scorecard 报告 | 已建基线 `specs/070-full-rust-migration/results/scorecard-baseline.md`；`scorecard.yml` 周跑＋main push（2026-12-31 复核） | 候选；T064 记录基线 |
 | 文档（GB） | GB/T 8567-2006 | 现行（2006-07-01 实施） | 软件文档编制 | 文档编制规范 | `README.md`、`specs/`、`sep-core/README.md` | `check_doc_shape`、`check_doc_size` | 缺软件设计／测试／运维文档 | 候选；T064／T061 补 |
 | 质量（GB） | GB/T 25000.51-2016 | 现行（采 ISO/IEC 25051:2014） | 就绪可用软件产品质量要求与测试 | 质量要求与测试细则 | `sep-core` 测试与发布 | `cargo test`／`cargo bloat`／release 记录 | 未映射功能／性能／安全指标 | 候选；T065 映射 |
 | 安全（GB） | GB/T 22239-2019 | 现行（2019-12-01 实施） | 等级保护基本要求 | 定级、备案、测评 | — | — | 本项目为静态站＋CLI，非境内定级对象 | **不采纳**；写入 `not_adopted` 并留理由 |
-| 安全编码（GB） | GB/T 38674-2020 | 现行（2025-12-08 复审，结论待核） | 应用软件安全编程 | 输入校验、错误处理、最小权限 | `cargo clippy`、`sep` 错误码 | `cargo clippy -D warnings`；代码审计 | 无条款映射 | 候选；T070 映射 |
+| 安全编码（GB） | GB/T 38674-2020 | 现行（2025-12-08 复审结论：继续有效） | 应用软件安全编程 | 输入校验、错误处理、最小权限 | `cargo clippy`、`sep` 错误码 | `cargo clippy -D warnings`；代码审计 | 无条款映射 | 已登记 C83；T070 映射 |
 | 版本 | SemVer 2.0.0 | 行业规范 | 版本策略 | 主／次／补丁版本语义 | `CHANGELOG.md`、release tag | tag 与版本一致性检查 | 无版本策略 | 候选；T064／T065 建 |
 | 变更日志 | Keep a Changelog 1.1.0 | 行业规范 | 变更日志 | Added／Changed／Fixed 等 | `CHANGELOG.md` | `check_doc_shape` | 缺 CHANGELOG | 候选；T064 建 |
 | 提交 | Conventional Commits 1.0.0 | 行业规范 | 提交信息 | 类型／范围／描述 | 提交纪律（中文一行） | 人工复核 | 与现行中文一行提交不完全一致 | 候选；只作参考，不强制改写历史 |
-| 许可标注 | REUSE 3.3 | 行业规范（2024-11-14） | 文件级许可与版权 | SPDX 头／`.reuse/dep5` | `LICENSES/`、代码／配置／规则文件 | REUSE lint | 代码面 0 标注 | 候选；T064 落地 |
+| 许可标注 | REUSE 3.3 | 行业规范（2024-11-14） | 文件级许可与版权 | SPDX 头／`.reuse/dep5` | `LICENSES/`、代码／配置／规则文件 | REUSE lint | 已落地 `REUSE.toml` 全量覆盖（2026-12-26 起；2026-12-31 复核） | 候选（程序性认证）；T064 落地 |
 
 ## 2 核证要点
 

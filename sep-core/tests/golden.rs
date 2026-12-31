@@ -2,6 +2,7 @@
 //!
 //! 全部子进程都经 `CARGO_BIN_EXE_sep` 走真实 CLI；回放全量 31 例由
 //! `sep golden --all` 在 T060 显式跑（依赖工作区状态，不宜进每次 cargo test）。
+#![forbid(unsafe_code)]
 
 use serde_json::Value;
 use std::fs;

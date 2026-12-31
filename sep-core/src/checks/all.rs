@@ -72,8 +72,10 @@ struct Outcome {
     duration_ms: u128,
 }
 
-/// CI 门禁矩阵（与 `tools/check_all.py` 的 `GATES` 同集）。已迁门的 `run` 用
-/// `./sep`（CI 把二进制放在仓库根）；未迁门暂留 Python，逐门迁移时只改本表。
+/// CI 门禁矩阵（单源：`gates()` 即 `sep check --list-gates` 的唯一事实源；与 [`jobs`] 键集一致）。
+/// `run` 字段适配 CI 作业布局：二进制放在 `state/`，故全部门禁写作 `state/sep ...`；
+/// 本地请直接运行 `sep check <key>`（或 `sep check --all`），不要把 `run` 当本地 shell 命令。
+/// 089 SEP-043：旧注释中的 `tools/check_all.py` 与 `./sep` 均已退役，不再存在。
 pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
     vec![
         ("summary", "SUMMARY 结构审计", "state/sep check summary"),

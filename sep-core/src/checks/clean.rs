@@ -31,12 +31,25 @@ fn skip_dirs() -> Vec<&'static str> {
     policy().skip_dirs.iter().map(String::as_str).collect()
 }
 
-fn budget_for(kind: &str) -> u64 {
-    clean_policy::budget_bytes(kind)
+#[derive(Debug, Clone)]
+struct Candidate {
+    rel: String,
+    kind: &'static str,
+    eligible: bool,
+    budget: u64,
+    retention: u32,
+    mode: &'static str,
 }
 
-fn retention_days_for(kind: &str) -> u32 {
-    clean_policy::retention_days(kind)
+fn candidate_from_class(class: &'static clean_policy::ClassPolicy, rel: &str, eligible: bool) -> Candidate {
+    Candidate {
+        rel: rel.to_string(),
+        kind: class.kind.as_str(),
+        eligible,
+        budget: class.budget_bytes(),
+        retention: class.retention_days,
+        mode: class.mode.as_str(),
+    }
 }
 
 #[derive(Debug, Serialize, Clone)]
@@ -541,7 +554,7 @@ pub(crate) fn run_cache_checked(
     strict: bool,
     force: bool,
 ) -> Envelope {
-    let mut candidates: Vec<(String, &'static str, bool)> = Vec::new();
+    let mut candidates: Vec<Candidate> = Vec::new();
     for class in &policy().classes {
         let eligible_by_flag = match class.flag.as_str() {
             "" => true,
@@ -553,9 +566,11 @@ pub(crate) fn run_cache_checked(
             _ => false,
         };
         for path in &class.paths {
-            candidates.push((path.clone(), class.kind.as_str(), eligible_by_flag));
+            candidates.push(candidate_from_class(class, path, eligible_by_flag));
         }
     }
+    let site_build = clean_policy::require_class("site-build");
+    let tool_cache = clean_policy::require_class("tool-cache");
     if let Ok(entries) = fs::read_dir(root.join(".vitepress")) {
         for entry in entries.flatten() {
             let name = entry.file_name().to_string_lossy().to_string();
@@ -565,15 +580,19 @@ pub(crate) fn run_cache_checked(
                 && m.is_dir()
                 && !is_link_or_reparse(&m)
             {
-                candidates.push((format!(".vitepress/{name}"), "site-build", include_site));
+                candidates.push(candidate_from_class(
+                    site_build,
+                    &format!(".vitepress/{name}"),
+                    include_site,
+                ));
             }
         }
     }
     for rel in nested_mimosa_dirs(root) {
-        candidates.push((rel, "tool-cache", include_mimosa));
+        candidates.push(candidate_from_class(tool_cache, &rel, include_mimosa));
     }
-    candidates.sort_by(|a, b| a.0.cmp(&b.0));
-    candidates.dedup_by(|a, b| a.0 == b.0);
+    candidates.sort_by(|a, b| a.rel.cmp(&b.rel));
+    candidates.dedup_by(|a, b| a.rel == b.rel);
 
     // git 不可用即 fail-closed：tracked 保护不可失效（R6.2）。
     let tracked = match tracked_set(root) {
@@ -585,13 +604,16 @@ pub(crate) fn run_cache_checked(
     let root_canon = fs::canonicalize(root).unwrap_or_else(|_| root.to_path_buf());
     let scanned: Vec<Option<CacheTarget>> = candidates
         .par_iter()
-        .map(|(rel, kind, eligible_by_flag)| {
+        .map(|cand| {
+            let rel = &cand.rel;
+            let kind = cand.kind;
+            let eligible_by_flag = cand.eligible;
+            let budget = cand.budget;
+            let retention = cand.retention;
             let path = root.join(rel);
             let Ok(meta) = fs::symlink_metadata(&path) else {
                 return None;
             };
-            let budget = budget_for(kind);
-            let retention = retention_days_for(kind);
             let excluded = |reason: &'static str| {
                 Some(CacheTarget {
                     path: rel.clone(),
@@ -626,7 +648,7 @@ pub(crate) fn run_cache_checked(
                 return excluded("protected");
             }
 
-            let class_mode = clean_policy::class(kind).map(|c| c.mode.as_str()).unwrap_or("dir");
+            let class_mode = cand.mode;
             let per_file = class_mode == "per-file";
             let is_rust_target = class_mode == "rust-target" && path.file_name().is_some_and(|n| n == "target");
             let (files, bytes, newest, scan_errors) = dir_usage(&path);
@@ -667,7 +689,7 @@ pub(crate) fn run_cache_checked(
             let tracked_hit = !per_file && !is_rust_target && has_tracked_under(rel.as_str(), &tracked);
             let (eligible, reason) = if tracked_hit {
                 (false, "git-tracked")
-            } else if !*eligible_by_flag {
+            } else if !eligible_by_flag {
                 (false, "flag-required")
             } else if is_rust_target {
                 if cleanup_subdirs.is_empty() {

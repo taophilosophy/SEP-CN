@@ -445,7 +445,7 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                 (false, None) => Envelope::new("check", EXIT_INPUT_MISSING)
                     .with_errors(vec![Diagnostic::error("E_NO_COMMAND", "缺少子命令；全量用 --all")]),
                 (false, Some(command)) => match command {
-                    CheckCommand::DocSize { .. } => crate::checks::doc_size::run(root),
+                    CheckCommand::DocSize { paths } => crate::checks::doc_size::run_with_paths(root, &paths),
                     CheckCommand::DocShape => crate::checks::doc_shape::run(root),
                     CheckCommand::Images { gate, out } => crate::checks::images::run(root, gate, out.as_deref()),
                     CheckCommand::Junk => crate::checks::junk::run(root),
@@ -454,8 +454,13 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                     CheckCommand::Stages => crate::checks::stages::run(root),
                     CheckCommand::Standards => crate::checks::standards::run(root),
                     CheckCommand::StandardsTable { check, write } => {
-                        let _ = check;
-                        crate::checks::standards_table::run(root, write)
+                        // `--check` 即默认只比对不写；与 `--write` 同时给出是用法冲突（089 SEP-039）。
+                        if check && write {
+                            Envelope::new("check.standards-table", EXIT_INPUT_MISSING)
+                                .with_errors(vec![Diagnostic::error("E_CONFLICT", "--check 与 --write 不可同时使用")])
+                        } else {
+                            crate::checks::standards_table::run(root, write)
+                        }
                     }
                     CheckCommand::StandardMonitor => crate::checks::standard_monitor::run(root),
                     CheckCommand::FormatClosure { paths } => crate::checks::format_closure::run(root, &paths),

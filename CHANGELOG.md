@@ -14,7 +14,7 @@
 - 070 W6：结构、工具链、依赖与供应链、缓存与产物治理 4 份 ADR（0108–0111）。
 - 2026-12-31 全量审计整改（二）（ADR-0147）：清理策略单一事实源 `rules/clean-policy.json`（clean/junk 共用、预算 MiB、仓外缓存只报不删、`--force` 清 debug/incremental 保留 release）；CI 缓存收敛为只缓存 cargo registry 并补全指纹；新增周净构 `netbuild-weekly.yml`；`release.yml` SemVer tag 校验、`format.yml` 冻结面排除、Auto-Assign 权限修正；一批门禁与写入 fail-closed（terms 空册、citation-overlap、divergence、doc-shape、term-concepts、collision-parity、task advance/clear/create、link_cache TTL、qchain gate、TBX XML 字符校验与审计事件、原子写统一）；发布件体积进 CI 告警。
 - 开源治理文件：GOVERNANCE、CODEOWNERS、issue／PR 模板、CITATION、LICENSES、NOTICE、DEPENDENCIES。
-- CI 覆盖率作业：`cargo llvm-cov` 生成 lcov 报告并上传产物；行覆盖最低门按 `specs/080` 逐级上调：46%（2026-12-14 初值；CI Linux 实测 46.13%）→52%（2026-12-15 实测 61.70% 后上调）→56%→60%（2026-12-16，各级连续两次 CI 绿后上调）。
+- CI 覆盖率作业：`cargo llvm-cov` 生成 lcov 报告并上传产物；行覆盖最低门按 `specs/080` 逐级上调：46%（2026-12-14 初值；CI Linux 实测 46.13%）→52%（2026-12-15 实测 61.70% 后上调）→56%→60%（2026-12-16，各级连续两次 CI 绿后上调）→70%（2026-12-25）→**80%**（2026-12-27，073-K2 终级目标达成，CI 连续两次实测 ≥80.48%，见 `specs/080` `k2-coverage.md`）。
 - `specs/080` 覆盖率补测第一波：新增约 130 例单测（覆盖 checks、termbase、assembly、merkle、patch_pool、summary_sync、campaign、catalog_snapshot 等模块），本地行覆盖 51.75%→73.60%。
 - 080 补遗（2026-12-16）：`termbase/harvest` 10 例、`fetch/all` 4 例、`assembly/cli` 8 例、`yuanwen` 7 例、`assembly/reassemble` 2 例；并补 B3.1 判官对齐回归。
 - 080 补遗（2026-12-19）：`termbase::flow` 4 例、`termbase::relations` 3 例、`summary_sync` 6 例；`termbase::tbx_export` 6 例、`checks::biblio` 3 例；本地行覆盖率续升。

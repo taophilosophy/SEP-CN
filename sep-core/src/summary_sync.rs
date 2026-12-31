@@ -541,11 +541,14 @@ pub fn mu_lu_s_dedupe(root: &Path) -> crate::Envelope {
         }
         out.push(ln.to_string());
     }
-    if !removed.is_empty()
-        && let Err(err) = std::fs::write(&path, out.join("\n"))
-    {
-        return crate::Envelope::new("catalog.mu-lu-s-dedupe", crate::EXIT_DATA_ERROR)
-            .with_errors(vec![crate::Diagnostic::error("E_SUMMARY", err.to_string())]);
+    // 089 SEP-042：原子写并保留原尾随换行（旧实现 fs::write 直写且丢尾换行）。
+    if !removed.is_empty() {
+        let trailing = if text.ends_with('\n') { "\n" } else { "" };
+        let body = format!("{}{trailing}", out.join("\n"));
+        if let Err(err) = crate::atomic_file::write_atomic_str(&path, &body) {
+            return crate::Envelope::new("catalog.mu-lu-s-dedupe", crate::EXIT_DATA_ERROR)
+                .with_errors(vec![crate::Diagnostic::error("E_WRITE", err.to_string())]);
+        }
     }
     crate::Envelope::new("catalog.mu-lu-s-dedupe", crate::EXIT_OK).with_data(json!({
         "duplicates_removed": removed.len(),

@@ -73,7 +73,8 @@
 **R8.2** Tier A＋B 应全部由 `sep` 承担；Tier C 应分类留档，仍被文档调用者升 Tier B；Tier D 不应迁移，按清理策略处置。
 **R8.3** 每件迁移应以 Python 为 oracle 做逐字节／逐字段 parity，过 ≥3 件试金石，补 Rust 单测，删 Python，更新 `rules/05/tools.md` 与 `tool-inventory.json`。
 **R8.4** 目标态 `git ls-files 'tools/*.py'` 应为空；原 `unittest` 子进程门不应作为门禁（已随 ADR-0126 移除，代以 `sep check python-zero`）；禁止新增 Python 脚本——`tools/**/*.py` 出现即红、`specs/**/*.py` 必须 ⊆ 冻结清单、活跃文档不得出现 Python 调用；冻结清单生成／校验由 Rust `sep audit py-manifest [--write]` 承担；`pyproject.toml`／`uv.lock`／`tools/__init__.py` 应退役（前二者已删）。
-- owner：§8；判定器：`git ls-files 'tools/*.py'`、`sep check --list-gates`、`results/tool-inventory.json`；偏离出口：ADR。
+**R8.5** 同 R8.4 的口径扩展到 JS／MJS／CJS（089 SEP-062）：`tools/**/*.{js,mjs,cjs}` 出现即红；`specs/**/*.{js,mjs,cjs}` 必须 ⊆ 冻结清单 `specs/090-comprehensive-audit-and-engineering/results/js-history-manifest.tsv` 且内容 sha256 与清单一致（历史冻结、不改写）；活跃文档不得出现 `node … .js`／`bun run … .js` 调用（`bunx markdownlint-cli2` 等工具链调用不命中）。判定器并入 `sep check python-zero`（键名向后兼容；输出新增 `tools_js`／`specs_js_outside_frozen`／`js_sha_mismatch` 字段）；R7 白名单只管 CI action，不构成战役脚本语言许可。
+- owner：§8；判定器：`git ls-files 'tools/*.py'`、`sep check python-zero`、`sep check --list-gates`、`results/tool-inventory.json`；偏离出口：ADR。
 
 ## 9 标准对标
 

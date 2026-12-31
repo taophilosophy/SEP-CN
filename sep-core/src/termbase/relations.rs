@@ -366,9 +366,14 @@ pub fn run(root: &Path, docs: &[String], out: Option<&str>, all: bool, tsv: bool
         } else {
             format!("{report}\n")
         };
-        if std::fs::write(&path, body).is_ok() {
-            out_path = json!(p);
+        // 089 SEP-044：原子写（自动建父目录、同目录唯一临时名）；失败显式报 E_WRITE／exit 3，
+        // 不得静默返回成功让调用方误以为已产出 --out 文件。
+        if let Err(err) = crate::atomic_file::write_atomic_str(&path, &body) {
+            return Envelope::new("termbase.relations", crate::EXIT_DATA_ERROR).with_errors(vec![
+                crate::Diagnostic::error("E_WRITE", format!("写出 {} 失败：{err}", path.display())),
+            ]);
         }
+        out_path = json!(p);
     }
     Envelope::new("termbase.relations", EXIT_OK).with_data(json!({
         "docs": targets.len(),
@@ -612,6 +617,16 @@ mod tests {
         let env = run(&root, &docs, Some(&abs.to_string_lossy()), false, false);
         assert_eq!(env.data["out"], abs.to_string_lossy().to_string());
         assert!(abs.is_file());
+        // 089 SEP-044：父目录自动创建（原子写）且 --out 不可写时 exit 3／E_WRITE，不得假成功。
+        let env = run(&root, &docs, Some("deep/nested/relations.tsv"), false, true);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert!(root.join("deep/nested/relations.tsv").is_file());
+        let blocked = root.join("blocked");
+        std::fs::create_dir_all(&blocked).unwrap();
+        let env = run(&root, &docs, Some("blocked"), false, true);
+        assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR);
+        assert_eq!(env.errors[0].code, "E_WRITE");
+        assert!(env.data.is_null(), "写失败不得混入成功数据");
         std::fs::remove_dir_all(&root).ok();
     }
 
