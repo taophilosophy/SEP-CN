@@ -5,9 +5,9 @@
 ## 1. 发布前
 
 * [ ] 工作树干净；无 `.work/`、`output/`、`.mimosa/` 等运行态文件。
-* [ ] `python scripts/validate_skill.py --strict --audit` 通过（错误 0，警告 0 或逐条记录理由）。
-* [ ] `python scripts/check_output.py --strict tests/fixtures/valid-output.md` 通过。
-* [ ] `python -m unittest discover -s tests -v` 全部通过。
+* [ ] 源仓 `scripts/validate_skill.py --strict --audit` 通过（错误 0，警告 0 或逐条记录理由）。
+* [ ] 源仓 `scripts/check_output.py --strict <文件>` 通过。
+* [ ] 源仓 `tests/` 下 unittest 全部通过。
 * [ ] 官方校验通过：`cd .. && uvx --from skills-ref agentskills validate translation-methodology`。
 * [ ] 版本号同步：`SKILL.md` frontmatter `metadata.version`、`README.md`、`references/README.md`、`CHANGELOG.md` 一致。
 * [ ] 日期同步：`metadata.updated` 与 `CHANGELOG.md` 最新版本日期一致。

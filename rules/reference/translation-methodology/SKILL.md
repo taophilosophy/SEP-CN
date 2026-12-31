@@ -201,5 +201,5 @@ P0 立项 → P1 源获取与源审计 → P2 准备 → P3 初译 → P4 自检
 * 版本：3.0.0（Agent Skill 形态；2026-12-31）。
 * 变更记录：[CHANGELOG.md](CHANGELOG.md)。
 * 许可：BSD-2-Clause，全文见 [LICENSE](LICENSE)。
-* 规范：符合 [Agent Skills 规范](https://agentskills.io/specification) 的目录与 frontmatter 要求；官方校验在父目录运行 `uvx --from skills-ref agentskills validate translation-methodology`，技能自带校验运行 `python scripts/validate_skill.py --strict --audit`，交付物检查运行 `python scripts/check_output.py <文件>`，脚本回归测试运行 `python -m unittest discover -s tests -v`。
+* 规范：符合 [Agent Skills 规范](https://agentskills.io/specification) 的目录与 frontmatter 要求；官方校验在父目录运行 `uvx --from skills-ref agentskills validate translation-methodology`，技能自带校验运行 `scripts/validate_skill.py --strict --audit`，交付物检查运行 `scripts/check_output.py <文件>`，脚本回归测试运行 `tests/` 下的 unittest（本参考副本不含 `scripts/` 与 `tests/`）。
 * 维护：至少每年复核外部标准、判例与阈值；复核结论写入变更记录，不以“没有发现问题”代替复核。

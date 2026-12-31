@@ -50,10 +50,6 @@ translation-methodology/
 ├── LICENSE                  # BSD-2-Clause
 ├── SECURITY.md              # 安全边界与漏洞报告
 ├── CONTRIBUTING.md          # 贡献与版本规则
-├── scripts/
-│   ├── validate_skill.py    # 只读校验：frontmatter、链接、版本、安全边界、危险模式
-│   └── check_output.py      # 只读检查交付物：编码、标题、脚注、表格、围栏、链接、引号
-├── tests/                   # unittest 回归测试与夹具
 ├── references/
 │   ├── README.md            # 方法论总览与逐文件索引
 │   ├── 00-guide/ ... 09-appendix/
@@ -62,6 +58,8 @@ translation-methodology/
 ```
 
 渐进披露：启动时只加载 `name` 与 `description`；触发后加载 `SKILL.md`；具体分册与模板按需读取。
+
+> **本副本说明**：按宿主仓库零 Python 门禁（R-14／`python-zero`），本参考副本不含 `scripts/` 与 `tests/`；校验脚本与测试见源仓 `translation-methodology`。文档、模板与 `SKILL.md` 与源仓逐文件一致。
 
 ## 文档地图
 
@@ -74,13 +72,7 @@ cd ..
 uvx --from skills-ref agentskills validate translation-methodology
 ```
 
-或在本目录运行自带校验（只读、无网络）：
-
-```sh
-python scripts/validate_skill.py --strict --audit
-python scripts/check_output.py --strict output/your-file.md
-python -m unittest discover -s tests -v
-```
+自带校验脚本与回归测试在源仓 `translation-methodology` 运行（本参考副本不含 `scripts/` 与 `tests/`，以遵守宿主仓库零 Python 门禁）：运行 `scripts/validate_skill.py --strict --audit`、`scripts/check_output.py --strict <文件>` 与 `tests/` 下的 unittest。
 
 规范要求：`name` 1–64 字符、小写字母数字与连字符、与父目录同名；`description` 1–1024 字符；`SKILL.md` 建议 500 行以内。本包另做链接闭包检查，确保 `references/` 与 `assets/` 中所有相对链接可达。
 

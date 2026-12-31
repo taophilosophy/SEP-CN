@@ -22,11 +22,7 @@
 
 提交前运行：
 
-```sh
-python scripts/validate_skill.py --strict --audit
-python scripts/check_output.py --strict tests/fixtures/valid-output.md
-python -m unittest discover -s tests -v
-```
+在源仓 `translation-methodology` 运行 `scripts/validate_skill.py --strict --audit`、`scripts/check_output.py --strict <文件>` 与 `tests/` 下的 unittest（本参考副本不含 `scripts/` 与 `tests/`）。
 
 官方规范校验（在父目录运行）：
 

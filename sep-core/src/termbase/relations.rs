@@ -253,11 +253,45 @@ pub fn run(root: &Path, docs: &[String], out: Option<&str>, all: bool, tsv: bool
     for e in &ye_zuo {
         push_tsv("alias", &e.term, e.table, &e.line.to_string(), "", &e.trans, "亦作链");
     }
-    // ③ 一词多义
-    let poly: Vec<&TableEntry> = tables.iter().filter(|e| e.forms.len() >= 2).collect();
+    // ③ 一词多义（2026-12-31 判据修正，审计 C-2 复核）
+    //
+    // 判据（两轴，满足其一即计入，保留人审候选召回）：
+    //   ① 键名不含并列标记：`/`、`／`、`&`、`;`、`；`（排除 `active/passive` 式并列概念），
+    //      且同一条记录译法串拆出 ≥2 个译名（如 `Account = 解释；说明；原理`）；
+    //   ② 同一键在**同表**中有 ≥2 条记录且译法不全同（真「分行多义」，如 `true-poly`）。
+    //
+    // 与 2026-12-30 首版差异：首版只保留②，现行登记册几乎不存在同键多条（TBX 键唯一性由
+    // `termbase check` 硬校验），导致发现器在真实全库恒为 0、失去召回；现恢复①并保留②作兜底。
+    // 键名并列型（113/147）仍排除，避免把并列概念误报为多义。
+    let poly: Vec<&TableEntry> = {
+        // 键名并列标记（含括号并列；括号内 `/` 已被 `/` 命中，无需重复分支）
+        let key_parallel = |term: &str| {
+            let t = term.trim();
+            ["/", "／", "&", ";", "；"].iter().any(|m| t.contains(*m))
+        };
+        // 同键同表的分组（键归一）
+        let mut by_key: std::collections::BTreeMap<(String, &'static str), Vec<&TableEntry>> =
+            std::collections::BTreeMap::new();
+        for e in &tables {
+            by_key.entry((norm_key(&e.term), e.table)).or_default().push(e);
+        }
+        let mut out: Vec<&TableEntry> = Vec::new();
+        for e in &tables {
+            if key_parallel(&e.term) {
+                continue;
+            }
+            let group = by_key.get(&(norm_key(&e.term), e.table));
+            let multi_row = group.is_some_and(|v| v.len() >= 2 && v.iter().any(|o| o.trans.trim() != e.trans.trim()));
+            let multi_form = e.forms.len() >= 2;
+            if multi_row || multi_form {
+                out.push(e);
+            }
+        }
+        out
+    };
     rep.push(String::new());
     rep.push(format!(
-        "## ③ 一词多义（主形 ≥2 义，按语境分行使用）：{} 行",
+        "## ③ 一词多义（同键多译法或同键多行；键名并列型不计）：{} 行",
         poly.len()
     ));
     for e in poly.iter().take(25) {
@@ -540,6 +574,8 @@ mod tests {
 | key-two | 二 | 同形 | a/alpha | ADR | 2026-12-01 |
 | alias/row | 别名行 | 甲 | a/alpha | ADR | 2026-12-01 |
 | poly-row | 多义 | 甲；乙 | a/alpha | ADR | 2026-12-01 |
+| true-poly | 真多义 | 丁 | a/alpha | ADR | 2026-12-01 |
+| true-poly | 真多义 | 戊 | a/alpha | ADR | 2026-12-01 |
 | also-row | 亦作 | 丙（亦作“亦名”） | a/alpha | ADR | 2026-12-01 |
 ",
         )
@@ -575,12 +611,16 @@ mod tests {
         let env = run(&root, &docs, None, false, false);
         assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
         assert_eq!(env.data["docs"], 1);
-        assert_eq!(env.data["rows"], 6);
+        // 登记行数：术语表 6 行（key-one／key-two／alias/row／poly-row／also-row）
+        // ＋2026-12-30 为验证「同键多行」新增 true-poly 两行 = 8 行。
+        assert_eq!(env.data["rows"], 8);
         // 同形两行 → 1 组重名；poly-row 的“甲；乙”与 alias/row 的“甲”再撞 1 组 → 2 组；
-        // 归并 1 行＋亦作 1 行 → 别名 2；多义 1 行
+        // 归并 1 行＋亦作 1 行 → 别名 2；
+        // 多义：2026-12-31 判据恢复①同键多译法（`poly-row` 的「甲；乙」）与②同键多行
+        // （`true-poly` 的丁／戊各一行）→ 3 行。
         assert_eq!(env.data["collisions"], 2);
         assert_eq!(env.data["aliases"], 2);
-        assert_eq!(env.data["polysemy"], 1);
+        assert_eq!(env.data["polysemy"], 3);
         // 匿名：quuxology 计入；single 频次<2、registered term 无登记但有空格键？登记键为别名甲 等
         // 注意登记键集合含 Person One 与别名甲／别名乙，不阻断 quuxology
         assert_eq!(env.data["cache_hits"], 1);
@@ -603,6 +643,8 @@ mod tests {
         );
         assert!(tsv.contains("collision\t同形\t\t\t2\t\t"), "{tsv}");
         assert!(tsv.contains("alias\talias/row\t术语\t"), "{tsv}");
+        // 2026-12-31 判据修正：同键多译法（poly-row）与同键多行（true-poly）均计入。
+        assert!(tsv.contains("polysemy\ttrue-poly\t术语\t"), "{tsv}");
         assert!(tsv.contains("polysemy\tpoly-row\t术语\t"), "{tsv}");
         assert!(
             tsv.contains("anonymous\tquuxology\t\t\tzh/a/alpha.md\t5\tphrase"),

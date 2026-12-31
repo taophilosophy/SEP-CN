@@ -37,10 +37,27 @@ function findRoot(start) {
 const ROOT = findRoot(__dirname);
 const ADIR = path.join(ROOT, 'specs', '073-residual-consolidation', 'results', 'az', 'c');
 const TBX = path.join(ROOT, 'baseline', 'termbase', 'terms.tbx');
-const DATE = '2026-12-29';
+// 禁硬编码日期（P2-3）：取 `--date YYYY-MM-DD` 或环境变量 SEP_WP_DATE，两者皆缺则拒绝运行。
+// 原写死 '2026-12-29' 导致 b8 在 12-30 写库时日期错记一天（审计 §5.6 已列）。
+const DATE = (() => {
+  const argv = process.argv.slice(2);
+  const i = argv.indexOf('--date');
+  const eq = argv.find((a) => a.startsWith('--date='));
+  const fromArg = i >= 0 ? argv[i + 1] : (eq ? eq.slice('--date='.length) : null);
+  const d = fromArg || process.env.SEP_WP_DATE || '';
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) {
+    console.error('须显式指定日期：`--date YYYY-MM-DD` 或环境变量 SEP_WP_DATE');
+    process.exit(2);
+  }
+  return d;
+})();
 const CAP = 4;
 
 const fold = (s) => s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
+// H2／H3 的比较口径（P2-2）：剥掉全角／半角括注后再折叠。
+// 原整串比较把 `自尊（amour-propre）` 与 `自尊` 判为不同译法而漏检撞形（b8 实测漏两组）。
+const stripParen = (s) => s.replace(/（[^（）]*）|\([^()]*\)/g, '').trim();
+const foldTrans = (s) => fold(stripParen(s || ''));
 
 function readTsv(p) {
   const text = fs.readFileSync(p, 'utf8');
@@ -75,9 +92,11 @@ function main(round, slices) {
     first: (m[1].match(/<descrip type="firstOccurrence">([^<]+)</) || [])[1],
   })).filter((e) => e.key && e.zh && e.status !== 'deprecated');
 
+  // H2 索引口径（P2-2）：按「剥括注后折叠」索引已有的中文译法，
+  // 使 `自尊（amour-propre）` 与库内 `自尊` 归入同一桶（原整串比较漏检，b8 实测漏两组）。
   const byZh = new Map();
   for (const e of ents) {
-    const z = e.zh.trim();
+    const z = foldTrans(e.zh);
     const arr = byZh.get(z) || [];
     arr.push(e.key);
     byZh.set(z, arr);
@@ -104,8 +123,15 @@ function main(round, slices) {
     const key = r[1];
     const trans = (r[5] || '').trim();
     const hasNote = /撞形(?:豁免|改定|处置|残余并键)/.test(r[6] || '');
-    const existing = byZh.get(trans) || [];
-    if (!hasNote && !noted.has(fold(key)) && existing.length && !existing.some((k) => fold(k) === fold(key))) {
+    // H2：译法按「剥括注后折叠」比对（P2-2）。原实现用原串查 byZh 且原串比较，
+    // 使 `自尊（amour-propre）` 与库内 `自尊` 既不命中桶、也不被判同形（b8 实测漏两组）。
+    const existing = byZh.get(foldTrans(trans)) || [];
+    if (
+      !hasNote
+      && !noted.has(fold(key))
+      && existing.length
+      && !existing.some((k) => fold(k) === fold(key))
+    ) {
       sameZh.push(`${key} → ${trans}（既有：${existing.join(' / ')}）`);
     }
     const fk = fold(key);
@@ -120,6 +146,14 @@ function main(round, slices) {
       const mine = r[0].trim();
       const theirs = firstOf.get(fk + 's') || '';
       if (theirs && theirs !== mine) diffFirst.push(`${key}（本片首见 ${mine}）↔ ${fk + 's'}（库内首见 ${theirs}）`);
+    }
+    // H3 补轴（P2-2）：剥括注后的键形同形（如 `自尊(amour-propre)` 与 `自尊`）。
+    // 原实现只比单／复数形，括注变体漏检；此轴只报「剥括注后同形」，仍交人工判语义。
+    // 用 `ents`（带原键）而非 `tbxKeys`（已折叠），否则 stripParen 会作用在折叠后的串上。
+    const keyBare = fold(stripParen(key));
+    if (keyBare.length > 3) {
+      const twin = ents.find((e) => fold(e.key) !== fk && fold(stripParen(e.key)) === keyBare);
+      if (twin) pluralTwin.push(`${key}（剥括注后与库内 ${twin.key} 同形）`);
     }
   }
 
@@ -203,9 +237,21 @@ function main(round, slices) {
   }, null, 1));
 }
 
-const [round, ...slices] = process.argv.slice(2);
+// 位置参数：`<round> <sq1> ...`；`--date YYYY-MM-DD` 是选项，须先剔除，
+// 否则会被当成 round 后缀进切片目录路径（P2-3 改造引入的坑，2026-12-30 实测）。
+const positional = (() => {
+  const raw = process.argv.slice(2);
+  const out = [];
+  for (let i = 0; i < raw.length; i += 1) {
+    if (raw[i] === '--date') { i += 1; continue; }
+    if (raw[i].startsWith('--date=')) continue;
+    out.push(raw[i]);
+  }
+  return out;
+})();
+const [round, ...slices] = positional;
 if (!round || !slices.length) {
-  console.error('usage: node specs/073-residual-consolidation/bin/i_c_writeplan.js <round> <sq1> ...');
+  console.error('usage: node specs/073-residual-consolidation/bin/i_c_writeplan.js <round> <sq1> ... [--date YYYY-MM-DD]');
   process.exit(2);
 }
 main(round, slices);

@@ -7,6 +7,7 @@
 ### Added
 
 - 2026-12-31 方法论 v3.0.0 对齐与工程治理修订（ADR-0150）：复核独立性统一为 ADR-0103；`rules/04` 增开工询问／证据四件套／采纳裁剪登记；`rules/09` 增 P0–P10 映射；参考副本升级为同源 Agent Skill 布局；`Cargo.toml` 开发构建 `debug = "line-tables-only"`＋第三方依赖 `debug = 0`；`sep clean` 的 `rust-target` 增 `llvm-cov-target`、超预算只告警不改退出码；`CITATION.cff` 增许可分层说明；文档门数改为以 `sep check --list-gates` 为准。
+- 2026-12-31 WIP 补遗审计整改（ADR-0152）：撤回 `rust-live` 的 `--all`／CI 矩阵接线（保留 `sep check rust-live` 独立子命令）；恢复 `relations` 多义发现器召回（非并列键的多译法＋同键多行）；`i_c_writeplan.js` 支持 `--date=`；参考副本移除 `scripts/`／`tests/` 并去文档 Python 调用以过零 Python 门禁；提交 `p13_*.js`／`d137_recheck.js` 与 `results/az/c/*.tsv`。
 - `sep check golden`（ADR-0135，2026-12-27）：黄金回放入门禁矩阵（门数动态以 `sep check --list-gates` 为准），本地 `sep check --all` 与 CI 同源；回放标志改线程局部（`--all` 并行时不影响其他门的报表写盘），案例回调 `check golden`／`check --all` 显式失败。
 - 规程（ADR-0135）：开工查 main 最近 CI 结论、红则先修红；新增根级目录、迁移冻结面或改检查器后推送前必跑 `sep check --all`（`AGENTS.md` 开工与收工、`rules/05/ci-workflows.md`、`rules/05/rust-engineering.md` R4.3）。
 - `rules/adr/0136-I组并行只读裁定常设授权.md`：073-I 组只读裁定切片常设并行授权（修订 ADR-0034 适用边界；写库仍由主代理单线程并逐条核对，073 关闭即失效）。

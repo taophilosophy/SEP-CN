@@ -116,6 +116,8 @@ pub enum CheckCommand {
     },
     /// 撞形留痕两套事实源一致性（P0-2；ADR-0144 决策 2）
     CollisionParity,
+    /// 快速真库测试三支（P2-1；闭 ADR-0135 未竟的「本地 --all 与 CI 同源」）
+    RustLive,
     /// 反欧化语言质量预检（告警级；`--strict` 升硬；T068 自 check_prose.py 迁移）
     Prose {
         #[arg(num_args = 1..)]
@@ -497,6 +499,7 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                         crate::checks::term_anchor::run(root, threshold.unwrap_or(2.0))
                     }
                     CheckCommand::CollisionParity => crate::checks::collision_parity::run(root),
+                    CheckCommand::RustLive => crate::checks::rust_live::run(root),
                     CheckCommand::Prose { paths, strict } => crate::checks::prose::run(root, &paths, strict),
                     CheckCommand::TablesImages { yuanwen, corpus, gate } => {
                         crate::checks::tables_images::run(root, yuanwen, corpus.as_deref(), gate)

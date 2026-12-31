@@ -40,6 +40,7 @@ pub mod quotes;
 pub mod register;
 pub mod render_artifacts;
 pub mod roundtrip_drift;
+pub mod rust_live;
 pub mod stages;
 pub mod standard_monitor;
 pub mod standards;
