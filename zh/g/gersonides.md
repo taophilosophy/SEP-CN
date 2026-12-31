@@ -1,1 +1,1 @@
-# 吉尔松尼德 Gersonides (Tamar Rudavsky)
+# 格森尼德 Gersonides (Tamar Rudavsky)

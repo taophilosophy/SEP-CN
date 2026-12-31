@@ -1,1 +1,1 @@
-# 乔治·桑塔亚纳 George Santayana (Herman Saatkamp、Martin Coleman)
+# 乔治·桑塔亚那 George Santayana (Herman Saatkamp、Martin Coleman)

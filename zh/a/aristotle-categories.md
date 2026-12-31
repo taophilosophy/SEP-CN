@@ -1,1 +1,1 @@
-# 亚里士多德的范畴论 Aristotle’s Categories (Paul Studtmann)
+# 亚里士多德的《范畴篇》 Aristotle’s Categories (Paul Studtmann)

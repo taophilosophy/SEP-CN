@@ -1,1 +1,1 @@
-# 塞克斯都·恩披里克 Sextus Empiricus (Benjamin Morison)
+# 塞克斯都·恩披里柯 Sextus Empiricus (Benjamin Morison)

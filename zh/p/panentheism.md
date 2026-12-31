@@ -1,1 +1,1 @@
-# 超泛神论 Panentheism (John Culp)
+# 万有在神论 Panentheism (John Culp)

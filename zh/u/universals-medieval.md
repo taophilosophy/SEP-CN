@@ -1,1 +1,1 @@
-# 中世纪的“普遍性”问题 The Medieval Problem of Universals (Gyula Klima)
+# 中世纪的共相问题 The Medieval Problem of Universals (Gyula Klima)

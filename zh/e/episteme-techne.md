@@ -1,1 +1,1 @@
-# 科学与技术 Episteme and Techne (Richard Parry)
+# 知识与技艺 Episteme and Techne (Richard Parry)

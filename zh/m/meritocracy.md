@@ -1,1 +1,1 @@
-# 优绩主义 Meritocracy (Thomas Mulligan)
+# 贤能政治 Meritocracy (Thomas Mulligan)

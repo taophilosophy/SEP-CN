@@ -1,1 +1,1 @@
-# 预测与迁就 Prediction versus Accommodation (Eric Christian Barnes)
+# 预测与顺应 Prediction versus Accommodation (Eric Christian Barnes)

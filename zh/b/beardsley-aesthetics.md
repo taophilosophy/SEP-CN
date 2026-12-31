@@ -1,1 +1,1 @@
-# 比厄斯利的美学 Beardsley’s Aesthetics (Michael Wreen)
+# 比尔兹利的美学 Beardsley’s Aesthetics (Michael Wreen)

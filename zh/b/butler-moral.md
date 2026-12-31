@@ -1,1 +1,1 @@
-# 约瑟夫·巴特勒的伦理学 Joseph Butler’s Moral Philosophy (Aaron Garrett)
+# 约瑟夫·巴特勒的道德哲学 Joseph Butler’s Moral Philosophy (Aaron Garrett)

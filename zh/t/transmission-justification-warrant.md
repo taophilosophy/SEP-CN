@@ -1,1 +1,1 @@
-# 辩护与担保的传递 Transmission of Justification and Warrant (Luca Moretti、Tommaso Piazza)
+# 证成与保证的传递 Transmission of Justification and Warrant (Luca Moretti、Tommaso Piazza)

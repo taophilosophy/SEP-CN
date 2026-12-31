@@ -1,1 +1,1 @@
-# 约翰内斯·克劳伯格 Johannes Clauberg (Nabeel Hamid)
+# 约翰内斯·克劳贝格 Johannes Clauberg (Nabeel Hamid)

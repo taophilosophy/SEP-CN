@@ -1,1 +1,1 @@
-# 政治合法性 Political Legitimacy (Fabienne Peter)
+# 政治正当性 Political Legitimacy (Fabienne Peter)

@@ -1,1 +1,1 @@
-# 神启 Divine Revelation (Mats Wahlberg)
+# 启示 Divine Revelation (Mats Wahlberg)

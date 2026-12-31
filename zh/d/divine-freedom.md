@@ -1,1 +1,1 @@
-# 神的自由 Divine Freedom (Klaas Kraay)
+# 神圣自由 Divine Freedom (Klaas Kraay)

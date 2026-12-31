@@ -1,1 +1,1 @@
-# 约翰·斯图亚特·穆勒 John Stuart Mill (Christopher Macleod)
+# 约翰·斯图尔特·密尔 John Stuart Mill (Christopher Macleod)

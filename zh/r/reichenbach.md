@@ -1,1 +1,1 @@
-# 汉斯·赖兴巴赫 Hans Reichenbach (Clark Glymour、Frederick Eberhardt)
+# 汉斯·赖欣巴哈 Hans Reichenbach (Clark Glymour、Frederick Eberhardt)

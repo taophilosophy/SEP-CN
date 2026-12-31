@@ -1,1 +1,1 @@
-# 泰奥弗拉斯特 Theophrastus (Katerina Ierodiakonou)
+# 特奥弗拉斯托斯 Theophrastus (Katerina Ierodiakonou)

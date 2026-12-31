@@ -1,1 +1,1 @@
-# 美学的概念 The Concept of the Aesthetic (James Shelley)
+# 审美的概念 The Concept of the Aesthetic (James Shelley)

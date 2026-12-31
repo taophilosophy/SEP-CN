@@ -1,1 +1,1 @@
-# 甘吉沙 Gaṅgeśa (Stephen Phillips)
+# 甘格沙 Gaṅgeśa (Stephen Phillips)

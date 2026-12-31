@@ -1,1 +1,1 @@
-# 唯心主义 Idealism (Paul Guyer、Rolf-Peter Horstmann)
+# 唯心论 Idealism (Paul Guyer、Rolf-Peter Horstmann)

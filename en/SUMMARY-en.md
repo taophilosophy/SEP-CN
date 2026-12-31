@@ -765,7 +765,7 @@
 * [Emotion (Andrea Scarantino, Ronald de Sousa)](e/emotion.md)
   * [17th and 18th Century Theories of Emotions (Amy M. Schmitter)](e/emotions-17th18th.md)
   * The Emotions in Early Chinese Philosophy — see Chinese Philosophy: emotions in early Chinese Philosophy
-  * [Emotions in the Christian Tradition (Robert Roberts)](e/emotion-Christian-tradition.md)
+  * [Emotions in the Christian Tradition (Robert Roberts, Adam Pelser)](e/emotion-Christian-tradition.md)
   * [Medieval Theories of the Emotions (Simo Knuuttila)](m/medieval-emotions.md)
   * responses to fiction — see Emotional Responses to Fiction
 * [Empathy (Karsten Stueber)](e/empathy.md)
@@ -985,7 +985,7 @@
 * [Richard FitzRalph (Michael W. Dunne)](f/fitzralph.md)
 * [Ludwik Fleck (Wojciech Sady)](f/fleck.md)
 * folk psychology
-  * [Folk Psychology as Mental Simulation (Luca Barlassina, Robert M. Gordon)](f/folkpsych-simulation.md)
+  * [Folk Psychology as Mental Simulation (Luca Barlassina, Shannon Spaulding, Robert M. Gordon)](f/folkpsych-simulation.md)
   * [Folk Psychology as a Theory (Daniel Hutto, Ian Ravenscroft)](f/folkpsych-theory.md)
 * [Philippa Foot (John Hacker-Wright)](p/philippa-foot.md)
 * [Forgiveness (Luke Russell, Brandon Warmke)](f/forgiveness.md)
@@ -2460,7 +2460,7 @@
 * [Social Networking and Ethics (Shannon Vallor)](e/ethics-social-networking.md)
 * [Social Norms (Cristina Bicchieri, Ryan Muldoon, Alessandro Sontuoso)](s/social-norms.md)
 * [Social Ontology (Brian Epstein)](s/social-ontology.md)
-* [Formal Approaches to Social Procedures (Jan van Eijck, Rineke (L.C.) Verbrugge)](s/social-procedures.md)
+* [Formal Approaches to Social Procedures (Jan van Eijck, Rineke (L.C.) Verbrugge, Dominik Klein)](s/social-procedures.md)
 * [Sociobiology (Catherine Driscoll)](s/sociobiology.md)
 * [Socrates (Debra Nails, S. Sara Monoson)](s/socrates.md)
 * [Solidarity in Social and Political Philosophy (Andrea Sangiovanni, Juri Viehoff)](s/solidarity.md)
@@ -2644,7 +2644,7 @@
 * [Umar Khayyam (Seyed N. Mousavian, Suzanne Sumner, Mehdi Aminrazavi, Glen Van Brummelen)](u/umar-khayyam.md)
 * [The Uncertainty Principle (Jan Hilgevoord, Jos Uffink)](q/qt-uncertainty.md)
 * [Underdetermination of Scientific Theory (Kyle Stanford)](s/scientific-underdetermination.md)
-* [Understanding (Stephen Grimm)](u/understanding.md)
+* [Understanding (Stephen Grimm, Kareem Khalifa)](u/understanding.md)
 * units and levels of natural selection — see Units and Levels of Selection
 * unity of science — see The Unity of Science
 * universal hylomorphism — see binarium famosissimum

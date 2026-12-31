@@ -1,1 +1,1 @@
-# 阿那克萨哥拉 Anaxagoras (John Sisko、Patricia Curd)
+# 阿那克萨戈拉 Anaxagoras (John Sisko、Patricia Curd)

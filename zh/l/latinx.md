@@ -1,1 +1,1 @@
-# 拉丁哲学 Latinx Philosophy (Manuel Vargas)
+# 拉丁裔哲学 Latinx Philosophy (Manuel Vargas)

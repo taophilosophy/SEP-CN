@@ -1,1 +1,1 @@
-# 语义概念的信息 Semantic Conceptions of Information (Sebastian Sequoiah-Grayson、Luciano Floridi)
+# 信息的语义概念 Semantic Conceptions of Information (Sebastian Sequoiah-Grayson、Luciano Floridi)

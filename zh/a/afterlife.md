@@ -1,1 +1,1 @@
-# 来世 Afterlife (William Hasker、Charles Taliaferro)
+# 死后生命 Afterlife (William Hasker、Charles Taliaferro)

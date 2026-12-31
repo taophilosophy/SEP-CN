@@ -1,1 +1,1 @@
-# 未来偶然性 Future Contingents (Peter Øhrstrøm、Per Hasle)
+# 未来偶然事件 Future Contingents (Peter Øhrstrøm、Per Hasle)

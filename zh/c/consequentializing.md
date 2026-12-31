@@ -1,1 +1,1 @@
-# 功利主义 Consequentializing (Douglas W. Portmore)
+# 后果主义化 Consequentializing (Douglas W. Portmore)

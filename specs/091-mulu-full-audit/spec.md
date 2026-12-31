@@ -1,7 +1,7 @@
 # specs/091 — mu-lu-s 全量评估（分类／题名／作者人名，联网逐条）
 
 - 编号：`specs/091-mulu-full-audit`；立项日期：2026-12-31
-- 状态：**评估完成，台账与变动清单已出，待用户批准写回**（2027-01-01）
+- 状态：**已完成**（2027-01-01：评估 1877 行 → 用户批准 → 写回 → 门禁 33/33 全绿）
 - 承办：主代理（ADR-0034）；**子代理只读切片当轮授权**（2026-12-31，见 §1 裁定 4）
 - 上位：宪法、`rules/08-intent-first.md`、`rules/01-repository-structure.md`、`rules/03-terminology.md`、`rules/05/subagent-slice-contract.md`、ADR-0012、ADR-0022、ADR-0039、ADR-0078、ADR-0153
 

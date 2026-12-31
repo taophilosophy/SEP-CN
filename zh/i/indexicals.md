@@ -1,1 +1,1 @@
-# 指代词 Indexicals (David Braun、Alexandru Radulescu)
+# 索引词 Indexicals (David Braun、Alexandru Radulescu)

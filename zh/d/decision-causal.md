@@ -1,1 +1,1 @@
-# 因果决策理论 Causal Decision Theory (Paul Weirich)
+# 因果决策论 Causal Decision Theory (Paul Weirich)

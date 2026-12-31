@@ -1,1 +1,1 @@
-# 认识语境论 Epistemic Contextualism (Patrick Rysiew)
+# 认知语境主义 Epistemic Contextualism (Patrick Rysiew)

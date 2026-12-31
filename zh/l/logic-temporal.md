@@ -1,1 +1,1 @@
-# 时间逻辑 Temporal Logic (Valentin Goranko、Antje Rumberg)
+# 时态逻辑 Temporal Logic (Valentin Goranko、Antje Rumberg)

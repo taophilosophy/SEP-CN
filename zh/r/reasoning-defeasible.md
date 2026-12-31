@@ -1,1 +1,1 @@
-# 可辩驳推理 Defeasible Reasoning (Robert Koons)
+# 可废止推理 Defeasible Reasoning (Robert Koons)

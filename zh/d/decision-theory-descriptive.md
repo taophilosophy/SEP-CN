@@ -1,1 +1,1 @@
-# 描述性决策理论 Descriptive Decision Theory (Jake Chandler)
+# 描述性决策论 Descriptive Decision Theory (Jake Chandler)

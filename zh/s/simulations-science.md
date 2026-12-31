@@ -1,1 +1,1 @@
-# 科学中的计算机模拟 Computer Simulations in Science (Eric Winsberg、Ramon Alvarado)
+# 科学中的计算机仿真 Computer Simulations in Science (Eric Winsberg、Ramon Alvarado)

@@ -1,1 +1,1 @@
-# 物理学中的跨理论关系 Intertheory Relations in Physics (Patricia Palacios)
+# 物理学中的理论间关系 Intertheory Relations in Physics (Patricia Palacios)

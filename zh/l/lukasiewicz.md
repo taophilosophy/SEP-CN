@@ -1,1 +1,1 @@
-# 扬·武卡谢维奇 Jan Łukasiewicz (Peter Simons)
+# 扬·卢卡西维茨 Jan Łukasiewicz (Peter Simons)

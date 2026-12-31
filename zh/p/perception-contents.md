@@ -1,1 +1,1 @@
-# 感知的内容 The Contents of Perception (Susanna Siegel)
+# 知觉的内容 The Contents of Perception (Susanna Siegel)

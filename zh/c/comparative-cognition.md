@@ -1,1 +1,1 @@
-# 比较认知学方法 Methods in Comparative Cognition (Marta Halina)
+# 比较认知中的方法 Methods in Comparative Cognition (Marta Halina)

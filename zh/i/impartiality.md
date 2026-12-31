@@ -1,1 +1,1 @@
-# 公正 Impartiality (Troy Jollimore)
+# 公正性 Impartiality (Troy Jollimore)

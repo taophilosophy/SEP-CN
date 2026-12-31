@@ -1,1 +1,1 @@
-# 法治与程序正义 The Rule of Law (Kristen Rundle、Jeremy Waldron)
+# 法治 The Rule of Law (Kristen Rundle、Jeremy Waldron)

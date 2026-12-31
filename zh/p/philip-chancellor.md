@@ -1,1 +1,1 @@
-# 总务长菲利普 Philip the Chancellor (Colleen McCluskey、Anthony Celano)
+# 菲利普校长 Philip the Chancellor (Colleen McCluskey、Anthony Celano)

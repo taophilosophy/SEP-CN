@@ -1,1 +1,1 @@
-# 批判的残疾理论 Critical Disability Theory (Melinda C. Hall)
+# 批判残障理论 Critical Disability Theory (Melinda C. Hall)

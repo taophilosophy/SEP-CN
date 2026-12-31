@@ -1,1 +1,1 @@
-# 道德品质 Moral Character (Marcia Homiak)
+# 道德品格 Moral Character (Marcia Homiak)

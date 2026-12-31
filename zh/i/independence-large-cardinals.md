@@ -1,1 +1,1 @@
-# 大基数与独立性 Independence and Large Cardinals (Peter Koellner)
+# 独立性与大基数 Independence and Large Cardinals (Peter Koellner)

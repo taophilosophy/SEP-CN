@@ -1,1 +1,1 @@
-# 自然法则 Laws of Nature (John W. Carroll)
+# 自然律 Laws of Nature (John W. Carroll)

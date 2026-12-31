@@ -1,1 +1,1 @@
-# 苏珊·斯泰宾 Susan Stebbing (Michael Beaney、Siobhan Chapman)
+# 苏珊·斯特宾 Susan Stebbing (Michael Beaney、Siobhan Chapman)

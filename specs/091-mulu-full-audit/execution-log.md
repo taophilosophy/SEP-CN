@@ -55,3 +55,11 @@
 - 合并：`sep catalog mulu-audit merge` → `results/ledger.tsv`（1877 行）、`results/changes.tsv`（258 行）；`results/names-ledger.tsv`（315 行）、`results/names-changes.tsv`（33 行）、`results/report.md`。
 - 裁定：cls 1850 KEEP／11 MOVE／16 HOLD；title 1650 KEEP／211 CHANGE／16 HOLD；en 1877 KEEP；auth 1873 KEEP／4 CHANGE；人名表 282 KEEP／20 CHANGE／13 HOLD。
 - 待用户批准后写回（先报后改）。
+
+## 2027-01-01 写回（用户「继续」批准后）
+
+- mu-lu-s 写回：题名改定 211 条；作者栏补人 4 条；MOVE 11 条（迁移到目标节；迁出后变空的「##### 庞加莱」节删除）。
+- 题名微调 1 条：1573 `set-theory-constructive` 写回用「集合论：构造性与直觉主义的 ZF 理论」（原建议「…的 ZF」——`gen-en-summary` 按最后一个汉字切英文段，会把「ZF Set Theory…」截错；加「理论」后英文段恢复正确）。
+- 同步：zh/SUMMARY.md 同改；zh 词条 H1 215 件（211 题名＋4 作者）；`en/SUMMARY-en.md` 重生成（`sep check gen-en-summary`，4 处作者变更）；`baseline/mulu-map.json` 重建（`sep catalog build-mulu`）。
+- 人名表：20 条 CHANGE 走 `sep termbase set --kind persons --field target/source_ref`，`sep termbase render --kind persons` 重渲染（4,960 条）。
+- 门禁：`sep check --all` 33/33 通过（含 golden）；`sep check mulu` 0 硬错；`sep check toc-titles` 0；`sep check summary` 0。

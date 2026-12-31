@@ -1,1 +1,1 @@
-# 诡辩 Sophismata (Fabienne Pironet、Joke Spruyt)
+# 诡辩题 Sophismata (Fabienne Pironet、Joke Spruyt)

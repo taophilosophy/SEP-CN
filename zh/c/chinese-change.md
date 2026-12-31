@@ -1,1 +1,1 @@
-# 中国易经哲学 Chinese Philosophy of Change (Yijing) (Tze-Ki Hon)
+# 中国哲学中的变化（《易经》） Chinese Philosophy of Change (Yijing) (Tze-Ki Hon)

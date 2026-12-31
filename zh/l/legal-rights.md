@@ -1,1 +1,1 @@
-# 法律权利 Legal Rights (Ori Herstein)
+# 法定权利 Legal Rights (Ori Herstein)

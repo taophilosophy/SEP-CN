@@ -1,1 +1,1 @@
-# 理查德·腓茨拉尔夫 Richard FitzRalph (Michael W. Dunne)
+# 理查德·菲茨拉尔夫 Richard FitzRalph (Michael W. Dunne)

@@ -1,1 +1,1 @@
-# 必要条件和充分条件 Necessary and Sufficient Conditions (Andrew Brennan)
+# 充分必要条件 Necessary and Sufficient Conditions (Andrew Brennan)

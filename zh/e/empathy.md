@@ -1,1 +1,1 @@
-# 同理心 Empathy (Karsten Stueber)
+# 共情 Empathy (Karsten Stueber)

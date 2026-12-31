@@ -1,1 +1,1 @@
-# 曷利沙 Śrīharṣa (Nilanjan Das)
+# 室利诃奢 Śrīharṣa (Nilanjan Das)

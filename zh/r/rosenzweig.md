@@ -1,1 +1,1 @@
-# 弗朗茨·罗森茨威格 Franz Rosenzweig (Benjamin Pollock)
+# 弗朗茨·罗森茨维格 Franz Rosenzweig (Benjamin Pollock)

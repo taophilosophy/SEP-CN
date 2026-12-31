@@ -1,1 +1,1 @@
-# 华沙学派 Lvov-Warsaw School (Jan Woleński)
+# 利沃夫—华沙学派 Lvov-Warsaw School (Jan Woleński)

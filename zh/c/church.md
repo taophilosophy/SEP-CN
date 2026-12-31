@@ -1,1 +1,1 @@
-# 阿隆佐·邱奇 Alonzo Church (Harry Deutsch、Oliver Marshall)
+# 阿隆佐·丘奇 Alonzo Church (Harry Deutsch、Oliver Marshall)

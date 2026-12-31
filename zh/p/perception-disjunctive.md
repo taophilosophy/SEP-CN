@@ -1,1 +1,1 @@
-# 感知的析取理论 The Disjunctive Theory of Perception (Matthew Soteriou)
+# 知觉的析取理论 The Disjunctive Theory of Perception (Matthew Soteriou)

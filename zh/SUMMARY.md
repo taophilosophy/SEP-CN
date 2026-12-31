@@ -43,7 +43,7 @@
 * [预先指示和替代决策 Advance Directives and Substitute Decision-Making (Agnieszka Jaworska)](a/advance-directives.md)
 * \*罗马的吉尔斯——见罗马的吉尔斯 Aegidius Romanus — see Giles of Rome
 * \*埃奈西德谟——见怀疑论：古代怀疑论 Aenesidemus — see Ancient Skepticism
-* [美学的概念 The Concept of the Aesthetic (James Shelley)](a/aesthetic-concept.md)
+* [审美的概念 The Concept of the Aesthetic (James Shelley)](a/aesthetic-concept.md)
 * [审美体验 Aesthetic Experience (Antonia Peacocke)](a/aesthetic-experience.md)
 * \*美学 aesthetics
   * [19 世纪浪漫主义美学 19th Century Romantic Aesthetics (Keren Gorodeisky)](a/aesthetics-19th-romantic.md)
@@ -83,7 +83,7 @@
   * [非洲伦理学 African Ethics (Kwame Gyekye)](a/african-ethics.md)
   * [非洲智者哲学 African Sage Philosophy (Dismas Masolo)](a/african-sage.md)
   * [沙班·罗伯特的德性伦理学 Shaaban Robert’s Virtue Ethics (Dismas Masolo)](s/shaaban-robert-ethics.md)
-* [来世 Afterlife (William Hasker、Charles Taliaferro)](a/afterlife.md)
+* [死后生命 Afterlife (William Hasker、Charles Taliaferro)](a/afterlife.md)
 * [能动性 Agency (Markus Schlosser)](a/agency.md)
   * [共享能动性 Shared Agency (Abraham Sesshu Roth)](s/shared-agency.md)
 * \*科学哲学中的基于主体的模型——见科学哲学中基于主体的模型 agent-based modeling in philosophy of science — see Agent-Based Modeling in the Philosophy of Science
@@ -91,7 +91,7 @@
 * \*阿格里帕——见怀疑论：古代怀疑论 Agrippa — see Ancient Skepticism
 * [海因里希·阿格里帕·冯·内特斯海姆 Heinrich Cornelius Agrippa von Nettesheim (Vittoria Perrone Compagni)](a/agrippa-nettesheim.md)
 * \*阿坎哲学 Akan Philosophy
-  * [阿坎哲学中的人格 Akan Philosophy of the Person (Ajume Wingo)](a/akan-person.md)
+  * [阿肯哲学中的人格 Akan Philosophy of the Person (Ajume Wingo)](a/akan-person.md)
 * \*不自制——见意志薄弱 akrasia — see weakness of will
 * [阿卜杜勒·拉蒂夫·巴格达迪 ‘Abd al-Latif al-Baghdadi (Cecilia Martini Bonadeo)](a/al-baghdadi.md)
 * [法拉比 al-Farabi (Therese-Anne Druart)](a/al-farabi.md)
@@ -112,7 +112,7 @@
 * [约瑟夫·阿尔博 Joseph Albo (Dror Ehrlich、Shira Weiss)](a/albo-joseph.md)
 * [克罗顿的阿尔克迈翁 Alcmaeon (Carl Huffman)](a/alcmaeon.md)
 * [塞缪尔·亚历山大 Samuel Alexander (Emily A. E. Thomas)](a/alexander.md)
-* [阿芙罗蒂西亚的亚历山大 Alexander of Aphrodisias (Dorothea Frede、Marije Martijn)](a/alexander-aphrodisias.md)
+* [阿弗罗狄西亚的亚历山大 Alexander of Aphrodisias (Dorothea Frede、Marije Martijn)](a/alexander-aphrodisias.md)
 * [代数 Algebra (Vaughan Pratt)](a/algebra.md)
 * [逻辑代数的传统 The Algebra of Logic Tradition (Stanley Burris、Javier Legris)](a/algebra-logic-tradition.md)
 * \*算法公平——见算法公平 algorithmic fairness — see fairness: algorithmic
@@ -129,10 +129,10 @@
   * [中世纪的类比理论 Medieval Theories of Analogy (E. Jennifer Ashworth、Domenic D’Ettore)](a/analogy-medieval.md)
 * [类比与类比推理 Analogy and Analogical Reasoning (Paul Bartha)](r/reasoning-analogy.md)
 * [分析 Analysis (Michael Beaney、Thomas Raysmith)](a/analysis.md)
-* [分析/综合的区别 The Analytic/Synthetic Distinction (Georges Rey)](a/analytic-synthetic.md)
+* [分析—综合区分 The Analytic/Synthetic Distinction (Georges Rey)](a/analytic-synthetic.md)
 * [回指 Anaphora (Jeffrey C. King、Karen S. Lewis)](a/anaphora.md)
 * [无政府主义 Anarchism (Andrew Fiala)](a/anarchism.md)
-* [阿那克萨哥拉 Anaxagoras (John Sisko、Patricia Curd)](a/anaxagoras.md)
+* [阿那克萨戈拉 Anaxagoras (John Sisko、Patricia Curd)](a/anaxagoras.md)
 * \*阿那克萨库——见皮浪 Anaxarchus — see Pyrrho
 * [约翰·安德森 John Anderson (Creagh McLean Cole)](a/anderson-john.md)
 * \*罗得岛的安德罗尼柯——见亚里士多德的评注者 Andronicus of Rhodes — see Commentators on Aristotle
@@ -148,12 +148,12 @@
 * [格特鲁德·伊丽莎白·玛格丽特·安斯康姆 Gertrude Elizabeth Margaret Anscombe (Eric Wiland、Julia Driver)](a/anscombe.md)
 * [坎特伯雷的安瑟伦 Anselm of Canterbury (Thomas Williams)](a/anselm.md)
 * \*道德反实在论——见道德反实在论 anti-realism, moral — see moral anti-realism
-* [阿斯卡隆的安提库斯 Antiochus of Ascalon (James Allen)](a/antiochus-ascalon.md)
+* [阿斯卡隆的安提奥科斯 Antiochus of Ascalon (James Allen)](a/antiochus-ascalon.md)
 * \*后验知识——见先验证成与先验知识 a posteriori knowledge — see a priori justification and knowledge
 * \*表象与实在 appearance vs. reality
   * \*知觉的认识论问题——见知觉：知觉的认识论问题 epistemological problems of perception — see perception: epistemological problems of
   * \*怀疑论——见怀疑论 skepticism — see skepticism
-* [先验证成与先验知识 A Priori Justification and Knowledge (Bruce Russell)](a/apriori.md)
+* [先天证成与先天知识 A Priori Justification and Knowledge (Bruce Russell)](a/apriori.md)
 * [托马斯·阿奎那 Thomas Aquinas (Robert Pasnau)](a/aquinas.md)
   * [托马斯·阿奎那的伦理学、政治哲学和法哲学 Aquinas’ Moral, Political, and Legal Philosophy (John Finnis)](a/aquinas-moral-political.md)
 * \*阿拉伯和伊斯兰哲学相关 Arabic and Islamic Philosophy, disciplines in
@@ -166,7 +166,7 @@
 * \*阿拉伯和伊斯兰哲学中的历史和方法论相关 Arabic and Islamic Philosophy, historical and methodological topics in
   * [阿拉伯和伊斯兰哲学中的希腊文献 Greek Sources in Arabic and Islamic Philosophy (Cristina D’Ancona)](a/arabic-islamic-greek.md)
   * [阿拉伯和伊斯兰哲学对犹太思想的影响 Influence of Arabic and Islamic Philosophy on Judaic Thought (Mauro Zonta、Charles Manekin)](a/arabic-islamic-judaic.md)
-  * [阿拉伯和伊斯兰哲学对西方拉丁世界的影响 Influence of Arabic and Islamic Philosophy on the Latin West (Dag Nikolaus Hasse)](a/arabic-islamic-influence.md)
+  * [阿拉伯和伊斯兰哲学对拉丁西方的影响 Influence of Arabic and Islamic Philosophy on the Latin West (Dag Nikolaus Hasse)](a/arabic-islamic-influence.md)
 * \*阿拉伯和伊斯兰哲学中的特色主题 Arabic and Islamic Philosophy, special topics in
   * [阿拉伯和伊斯兰哲学中的本质与存在 Essence and Existence in Arabic and Islamic Philosophy (Fedor Benevich)](a/arabic-islamic-essence.md)
   * \*伊本·凯姆那——见伊本·凯姆那 Ibn Kammūna — see Ibn Kammūna
@@ -185,7 +185,7 @@
   * \*亚里士多德的评注者——见亚里士多德的评注者 commentators on Aristotle — see Aristotle, commentators on
   * [文艺复兴时期的亚里士多德主义 Aristotelianism in the Renaissance (David Lines)](a/aristotelianism-renaissance.md)
 * [亚里士多德 Aristotle (Christopher Shields)](a/aristotle.md)
-  * [亚里士多德的《动物的运动》 Aristotle’s De Motu Animalium (Klaus Corcilius)](a/aristotle-de-motu.md)
+  * [亚里士多德的《论动物的运动》 Aristotle’s De Motu Animalium (Klaus Corcilius)](a/aristotle-de-motu.md)
 * [亚里士多德的评注者 Commentators on Aristotle (Andrea Falcon)](a/aristotle-commentators.md)
   * \*阿芙罗蒂西亚的亚历山大——见阿芙罗蒂西亚的亚历山大 Alexander of Aphrosias — see Alexander of Aphrodisias
   * \*赫尔米亚的阿莫尼俄斯——见赫尔米亚的阿莫尼俄斯 Ammonius — see Ammonius
@@ -197,19 +197,19 @@
 * \*关于亚里士多德的一般性主题 Aristotle, General Topics
   * [亚里士多德的美学 Aristotle’s Aesthetics (Pierre Destrée)](a/aristotle-aesthetics.md)
   * [亚里士多德的生物学 Aristotle’s Biology (James Lennox、Mariska Leunissen)](a/aristotle-biology.md)
-  * [亚里士多德的范畴论 Aristotle’s Categories (Paul Studtmann)](a/aristotle-categories.md)
+  * [亚里士多德的《范畴篇》 Aristotle’s Categories (Paul Studtmann)](a/aristotle-categories.md)
   * [亚里士多德的伦理学 Aristotle’s Ethics (Richard Kraut)](a/aristotle-ethics.md)
   * [亚里士多德的逻辑学 Aristotle’s Logic (Robin Smith)](a/aristotle-logic.md)
   * [亚里士多德的形而上学 Aristotle’s Metaphysics (S. Marc Cohen、C. D. C. Reeve)](a/aristotle-metaphysics.md)
-  * [亚里士多德的政治学 Aristotle’s Political Theory (Fred Miller)](a/aristotle-politics.md)
+  * [亚里士多德的政治理论 Aristotle’s Political Theory (Fred Miller)](a/aristotle-politics.md)
   * [亚里士多德的心理学 Aristotle’s Psychology (Christopher Shields)](a/aristotle-psychology.md)
   * [亚里士多德的修辞学 Aristotle’s Rhetoric (Christof Rapp)](a/aristotle-rhetoric.md)
 * \*亚里士多德的特色主题 Aristotle, Special Topics
-  * [亚里士多德因果学说 Aristotle on Causality (Andrea Falcon)](a/aristotle-causality.md)
+  * [亚里士多德论因果性 Aristotle on Causality (Andrea Falcon)](a/aristotle-causality.md)
   * [亚里士多德论数学 Aristotle and Mathematics (Henry Mendell)](a/aristotle-mathematics.md)
   * [亚里士多德的自然哲学 Aristotle’s Natural Philosophy (Istvan Bodnar)](a/aristotle-natphil.md)
   * [亚里士多德的矛盾律 Aristotle on Non-contradiction (Paula Gottlieb)](a/aristotle-noncontradiction.md)
-  * [亚里士多德文本的传承 The Textual Transmission of the Aristotelian Corpus (Justin Winzenrieth)](a/aristotle-text.md)
+  * [亚里士多德全集的文本传承 The Textual Transmission of the Aristotelian Corpus (Justin Winzenrieth)](a/aristotle-text.md)
 * [安托万·阿尔诺 Antoine Arnauld (Elmar Kremer)](a/arnauld.md)
 * \*弗朗索瓦-马里·阿鲁埃——见伏尔泰 Arouet, François-Marie — see Voltaire
 * [阿罗定理 Arrow’s Theorem (Michael Morreau)](a/arrows-theorem.md)
@@ -241,13 +241,13 @@
   * [17 至 20 世纪的原子论 Atomism from the 17th to the 20th Century (Alan Chalmers、Klodian Coko)](a/atomism-modern.md)
   * [古代原子论 Ancient Atomism (Sylvia Berryman)](a/atomism-ancient.md)
 * [赎罪 Atonement (Joshua C. Thurow)](a/atonement.md)
-* [注意力 Attention (Christopher Mole)](a/attention.md)
+* [注意 Attention (Christopher Mole)](a/attention.md)
 * \*属性——见属性 attributes — see properties
 * \*听知觉——见知觉：听知觉 auditory perception — see perception: auditory
 * [希波的奥古斯丁 Augustine of Hippo (Christian Tornau)](a/augustine.md)
 * [彼得·奥雷奥利 Peter Auriol (Russell L. Friedman、Giacomo Fornasieri)](a/auriol.md)
 * [约翰·奥斯丁 John Austin (Brian Bix)](a/austin-john.md)
-* [约翰·朗肖·奥斯丁 John Langshaw Austin (Guy Longworth)](a/austin-jl.md)
+* [约翰·朗肖·奥斯汀 John Langshaw Austin (Guy Longworth)](a/austin-jl.md)
 * [本真性 Authenticity (Somogy Varga、Charles Guignon)](a/authenticity.md)
 * [权威 Authority (Tom Christiano、Stefan Sciaraffa)](a/authority.md)
   * \*法律——见法律义务和法律权威 legal — see legal obligation and authority
@@ -276,7 +276,7 @@
 * [贝叶斯定理 Bayes’ Theorem (James Joyce)](b/bayes-theorem.md)
 * [皮埃尔·培尔 Pierre Bayle (Michael Hickson)](b/bayle.md)
 * \*门罗·C.比厄斯利 Beardsley, Monroe C
-  * [比厄斯利的美学 Beardsley’s Aesthetics (Michael Wreen)](b/beardsley-aesthetics.md)
+  * [比尔兹利的美学 Beardsley’s Aesthetics (Michael Wreen)](b/beardsley-aesthetics.md)
 * \*詹姆斯·比蒂——见苏格兰哲学：18 世纪苏格兰哲学 Beattie, James — see Scottish Philosophy in the 18th Century
 * [美 Beauty (Crispin Sartwell)](b/beauty.md)
 * [西蒙娜·德·波伏娃 Simone de Beauvoir (Debra Bergoffen、Megan Burke)](b/beauvoir.md)
@@ -287,10 +287,10 @@
 * [信念 Belief (Eric Schwitzgebel)](b/belief.md)
   * \*自我定位——见自我定位信念 self-locating — see self-locating beliefs
 * [信念伦理学 The Ethics of Belief (Andrew Chignell)](e/ethics-belief.md)
-* [信念的形式化表述 Formal Representations of Belief (Konstantin Genin、Franz Huber)](f/formal-belief.md)
+* [信念的形式化表示 Formal Representations of Belief (Konstantin Genin、Franz Huber)](f/formal-belief.md)
 * [信念合并与判断聚合 Belief Merging and Judgment Aggregation (Gabriella Pigozzi)](b/belief-merging.md)
 * [贝尔定理 Bell’s Theorem (Wayne Myrvold、Marco Genovese、Abner Shimony)](b/bell-theorem.md)
-* [应用伦理学中的有益原则 The Principle of Beneficence in Applied Ethics (Tom Beauchamp)](p/principle-beneficence.md)
+* [应用伦理学中的行善原则 The Principle of Beneficence in Applied Ethics (Tom Beauchamp)](p/principle-beneficence.md)
 * [瓦尔特·本雅明 Walter Benjamin (Peter Osborne、Matthew Charles)](b/benjamin.md)
 * [杰里米·边沁 Jeremy Bentham (James E. Crimmins)](b/bentham.md)
 * [亨利·柏格森 Henri Bergson (Leonard Lawlor、Valentine Moulard-Leonard)](b/bergson.md)
@@ -310,7 +310,7 @@
 * \*生物学 biology
   * \*保育——见保育生物学 conservation — see conservation biology
   * \*发育——见发育生物学 developmental — see developmental biology
-  * [生物学实验 Experiment in Biology (Marcel Weber)](b/biology-experiment.md)
+  * [生物学中的实验 Experiment in Biology (Marcel Weber)](b/biology-experiment.md)
   * \*分子——见分子生物学 molecular — see molecular biology
   * [生物学哲学 Philosophy of Biology (Jay Odenbaugh、Paul Griffiths)](b/biology-philosophy.md)
   * \*还原——见科学还原论：生物学中的还原论 Reductionism in Biology — see reduction, scientific: in biology
@@ -333,7 +333,7 @@
 * [波纳文图拉 Bonaventure (Tim Noone、R. E. Houser、Joshua Benson)](b/bonaventure.md)
 * [乔治·布尔 George Boole (Stanley Burris、Marcel Jackson)](b/boole.md)
 * \*逻辑代数 Boolean algebra
-  * [数学中的逻辑代数 The Mathematics of Boolean Algebra (J. Donald Monk)](b/boolalg-math.md)
+  * [布尔代数的数学 The Mathematics of Boolean Algebra (J. Donald Monk)](b/boolalg-math.md)
 * [伯纳德·鲍桑葵 Bernard Bosanquet (William Sweet)](b/bosanquet.md)
 * [边界 Boundary (Achille Varzi)](b/boundary.md)
 * [有限理性 Bounded Rationality (Gregory Wheeler)](b/bounded-rationality.md)
@@ -366,7 +366,7 @@
 * [沃尔特·伯利 Walter Burley (Alessandro Conti)](b/burley.md)
 * \*詹姆斯·伯内特（蒙博多勋爵）——见 18 世纪苏格兰哲学 Burnett, James [Lord Monboddo] — see Scottish Philosophy in the 18th Century
 * \*约瑟夫·巴特勒 Butler, Joseph
-  * [约瑟夫·巴特勒的伦理学 Joseph Butler’s Moral Philosophy (Aaron Garrett)](b/butler-moral.md)
+  * [约瑟夫·巴特勒的道德哲学 Joseph Butler’s Moral Philosophy (Aaron Garrett)](b/butler-moral.md)
 * [拜占庭哲学 Byzantine Philosophy (Katerina Ierodiakonou、Börje Bydén)](b/byzantine-philosophy.md)
 
 ## C
@@ -374,11 +374,11 @@
 * \*爱德华·凯尔德——见苏格兰哲学：19 世纪苏格兰哲学 Caird, Edward — see Scottish Philosophy in the 19th Century
 * \*卡利克勒斯——见柏拉图：卡利克勒斯和塞拉西马柯 Callicles — see Callicles and Thrasymachus
 * [剑桥柏拉图学派 The Cambridge Platonists (Sarah Hutton)](c/cambridge-platonists.md)
-* [托马斯·康帕内拉 Tommaso Campanella (Germana Ernst、Jean-Paul De Lucca)](c/campanella.md)
+* [托马索·康帕内拉 Tommaso Campanella (Germana Ernst、Jean-Paul De Lucca)](c/campanella.md)
 * \*乔治·坎贝尔——见苏格兰哲学：18 世纪苏格兰哲学 Campbell, George — see Scottish Philosophy in the 18th Century
 * [阿尔贝·加缪 Albert Camus (Ronald Aronson)](c/camus.md)
 * [癌症 Cancer (Anya Plutynski、Lucie Laplane)](c/cancer.md)
-* [可行能力 The Capability Approach (Ingrid Robeyns、Morten Fibieger Byskov)](c/capability-approach.md)
+* [可行能力进路 The Capability Approach (Ingrid Robeyns、Morten Fibieger Byskov)](c/capability-approach.md)
 * [资本主义 Capitalism (Chiara Cordelli)](c/capitalism.md)
 * [吉罗拉莫·卡尔达诺 Girolamo [Geronimo] Cardano (Guido Giglioni、Jonathan Regier)](c/cardano.md)
 * \*格肖姆·卡迈克尔——见苏格兰哲学：18 世纪苏格兰哲学 Carmichael, Gershom — see Scottish Philosophy in the 18th Century
@@ -401,7 +401,7 @@
   * [因果关系与可操纵性 Causation and Manipulability (James Woodward)](c/causation-mani.md)
   * [中世纪的因果理论 Medieval Theories of Causation (Graham White)](c/causation-medieval.md)
   * \*心理——见心灵因果 mental — see mental causation
-  * [形而上学中的因果关系 The Metaphysics of Causation (J. Dmitri Gallow)](c/causation-metaphysics.md)
+  * [因果的形而上学 The Metaphysics of Causation (J. Dmitri Gallow)](c/causation-metaphysics.md)
   * [概率因果关系 Probabilistic Causation (Christopher Hitchcock)](c/causation-probabilistic.md)
   * [因果的规律性和推理理论 Regularity and Inferential Theories of Causation (Holger Andreas、Mario Guenther)](c/causation-regularity.md)
   * \*逆因果性——见量子力学：量子力学中的逆因果关系 retrocausality in quantum mechanics — see quantum mechanics: retrocausality
@@ -412,13 +412,13 @@
 * [确定性 Certainty (Baron Reed)](c/certainty.md)
 * \*其他条件不变律——见自然法则：其他条件不变律 ceteris paribus laws — see laws of nature: ceteris paribus
 * \*概率 chance
-  * [机会与随机性 Chance versus Randomness (Antony Eagle)](c/chance-randomness.md)
+  * [机遇与随机性 Chance versus Randomness (Antony Eagle)](c/chance-randomness.md)
 * \*变化 change
   * [变化与不一致 Change and Inconsistency (Chris Mortensen)](c/change.md)
 * \*易经：中国哲学——见中国哲学：中国易经哲学 Chinese Philosophy of Change (Yijing) — see Chinese Philosophy: philosophy of change
 * [混沌 Chaos (Robert Bishop)](c/chaos.md)
-* [道德品质 Moral Character (Marcia Homiak)](m/moral-character.md)
-  * [道德品质的经验主义研究 Empirical Approaches to Moral Character (Christian B. Miller)](m/moral-character-empirical.md)
+* [道德品格 Moral Character (Marcia Homiak)](m/moral-character.md)
+  * [道德品格的经验主义研究 Empirical Approaches to Moral Character (Christian B. Miller)](m/moral-character-empirical.md)
 * [夏特莱侯爵夫人 Émilie du Châtelet (Karen Detlefsen)](e/emilie-du-chatelet.md)
 * [沃尔特·查顿 Walter Chatton (Rondo Keele、Jenny Pelletier)](w/walter-chatton.md)
 * [化学哲学 Philosophy of Chemistry (Michael Weisberg、Paul Needham、Robin Hendry)](c/chemistry.md)
@@ -452,7 +452,7 @@
   * [墨家 Mohism (Chris Fraser)](m/mohism.md)
   * [墨经 Mohist Canons (Chris Fraser)](m/mohist-canons.md)
   * \*玄学——见玄学 Neo-Daoism — see Neo-Daoism
-  * [中国易经哲学 Chinese Philosophy of Change (Yijing) (Tze-Ki Hon)](c/chinese-change.md)
+  * [中国哲学中的变化（《易经》） Chinese Philosophy of Change (Yijing) (Tze-Ki Hon)](c/chinese-change.md)
   * [清代哲学 Qing Philosophy (On-cho Ng)](q/qing-philosophy.md)
   * [中国哲学与科学 Science and Chinese Philosophy (Lisa Raphals)](c/chinese-phil-science.md)
   * [中国哲学中的社会与政治思想 Social and Political Thought in Chinese Philosophy (Stephen C. Angle)](c/chinese-social-political.md)
@@ -469,17 +469,17 @@
 * [动态选择 Dynamic Choice (Chrisoula Andreou)](d/dynamic-choice.md)
 * \*社会选择——见社会选择理论 choice, social — see social choice theory
 * [哲学与基督教神学 Philosophy and Christian Theology (William Wood)](c/christiantheology-philosophy.md)
-* [阿隆佐·邱奇 Alonzo Church (Harry Deutsch、Oliver Marshall)](c/church.md)
+* [阿隆佐·丘奇 Alonzo Church (Harry Deutsch、Oliver Marshall)](c/church.md)
 * [邱奇-图灵论题 The Church-Turing Thesis (B. Jack Copeland)](c/church-turing.md)
 * \*邱奇论题——见邱奇-图灵论题 Church’s Thesis — see The Church-Turing Thesis
 * [西塞罗 Cicero (Raphael Woolf)](c/cicero.md)
-* [公民 Citizenship (Dominique Leydet)](c/citizenship.md)
+* [公民身份 Citizenship (Dominique Leydet)](c/citizenship.md)
 * [公民教育 Civic Education (Jack Crittenden、Peter Levine)](c/civic-education.md)
 * [公民人文主义 Civic Humanism (Cary Nederman)](h/humanism-civic.md)
 * [公民不服从 Civil Disobedience (Candice Delmas、Kimberley Brownlee)](c/civil-disobedience.md)
 * [公民权利 Civil Rights (Robin L. West)](c/civil-rights.md)
 * [塞缪尔·克拉克 Samuel Clarke (Timothy Yenter、Ezio Vailati)](c/clarke.md)
-* [约翰内斯·克劳伯格 Johannes Clauberg (Nabeel Hamid)](c/clauberg.md)
+* [约翰内斯·克劳贝格 Johannes Clauberg (Nabeel Hamid)](c/clauberg.md)
 * \*亚历山大的克莱门特——见古代哲学学述 Clement of Alexandria — see doxography of ancient philosophy
 * \*气候正义——见正义：气候正义 climate justice — see justice: climate
 * [气候科学 Climate Science (Wendy Parker)](c/climate-science.md)
@@ -506,7 +506,7 @@
 * \*交流 communication
   * \*动物——见动物交流 animal — see Animal Communication
 * [社群主义 Communitarianism (Daniel Bell)](c/communitarianism.md)
-* [比较认知学方法 Methods in Comparative Cognition (Marta Halina)](c/comparative-cognition.md)
+* [比较认知中的方法 Methods in Comparative Cognition (Marta Halina)](c/comparative-cognition.md)
 * \*比较哲学 comparative philosophy
   * [比较哲学：中西哲学 Comparative Philosophy: Chinese and Western (David Wong)](c/comparphil-chiwes.md)
 * [相容论 Compatibilism (Michael McKenna、D. Justin Coates)](c/compatibilism.md)
@@ -531,8 +531,8 @@
 * [概念 Concepts (Eric Margolis、Stephen Laurence)](c/concepts.md)
 * [1277 年巴黎谴责 Condemnation of 1277 (Hans Thijssen)](c/condemnation.md)
 * [艾蒂安·博诺·德·孔狄亚克 Étienne Bonnot de Condillac (Lorne Falkenstein、Giovanni Grandi)](c/condillac.md)
-* [直陈条件 Indicative Conditionals (Dorothy Edgington)](c/conditionals.md)
-  * [反事实 Counterfactuals (Willow Starr、Alex Kocurek)](c/counterfactuals.md)
+* [直陈条件句 Indicative Conditionals (Dorothy Edgington)](c/conditionals.md)
+  * [反事实条件句 Counterfactuals (Willow Starr、Alex Kocurek)](c/counterfactuals.md)
   * \*逻辑——见逻辑学：直陈条件 The Logic of Conditionals — see logic: conditionals
 * \*马里·让·安托万·尼古拉·德·卡里塔，孔多塞侯爵 Condorcet, Marie-Jean-Antoine-Nicolas de Caritat, Marquis de
   * [女性主义历史：马里·让·安托万·尼古拉·德·卡里塔，孔多塞侯爵 The History of Feminism: Marie-Jean-Antoine-Nicolas de Caritat, Marquis de Condorcet (Joan Landes)](h/histfem-condorcet.md)
@@ -554,22 +554,22 @@
   * [意识的高阶理论 Higher-Order Theories of Consciousness (Peter Carruthers、Rocco Gennaro)](c/consciousness-higher.md)
   * [意识与意向性 Consciousness and Intentionality (Charles Siewert)](c/consciousness-intentionality.md)
   * [意识的神经科学 The Neuroscience of Consciousness (Wayne Wu、Jorge Morales)](c/consciousness-neuroscience.md)
-  * [意识表征理论 Representational Theories of Consciousness (William Lycan)](c/consciousness-representational.md)
+  * [意识的表征理论 Representational Theories of Consciousness (William Lycan)](c/consciousness-representational.md)
   * [17 世纪的意识理论 Seventeenth-Century Theories of Consciousness (Larry M. Jorgensen)](c/consciousness-17th.md)
   * [时间意识 Temporal Consciousness (Barry Dainton)](c/consciousness-temporal.md)
   * [意识的统一性 The Unity of Consciousness (Farid Masrour、Andrew Brook、Paul Raymont)](c/consciousness-unity.md)
-* [中世纪结果理论 Medieval Theories of Consequence (Catarina Dutilh Novaes、Milo Crimi)](c/consequence-medieval.md)
+* [中世纪的推论理论 Medieval Theories of Consequence (Catarina Dutilh Novaes、Milo Crimi)](c/consequence-medieval.md)
 * [后果主义 Consequentialism (Walter Sinnott-Armstrong)](c/consequentialism.md)
   * [规则后果主义 Rule Consequentialism (Brad Hooker)](c/consequentialism-rule.md)
-* [功利主义 Consequentializing (Douglas W. Portmore)](c/consequentializing.md)
-* [保育生物学 Conservation Biology (Jay Odenbaugh)](c/conservation-biology.md)
+* [后果主义化 Consequentializing (Douglas W. Portmore)](c/consequentializing.md)
+* [保护生物学 Conservation Biology (Jay Odenbaugh)](c/conservation-biology.md)
 * [保守主义 Conservatism (Andy Hamilton)](c/conservatism.md)
 * [宪政主义 Constitutionalism (Wil Waluchow、Dimitrios Kyritsis)](c/constitutionalism.md)
 * [建构经验论 Constructive Empiricism (Chad Mohler、Bradley Monton)](c/constructive-empiricism.md)
 * \*建构主义 constructivism
   * [元伦理学中的建构主义 Constructivism in Metaethics (Carla Bagnoli)](c/constructivism-metaethics.md)
   * [政治哲学中的建构主义 Constructivism in Political Philosophy (Andrew Williams)](c/constructivism-political.md)
-* [认识语境论 Epistemic Contextualism (Patrick Rysiew)](c/contextualism-epistemology.md)
+* [认知语境主义 Epistemic Contextualism (Patrick Rysiew)](c/contextualism-epistemology.md)
 * [连续性与无穷小 Continuity and Infinitesimals (John L. Bell)](c/continuity.md)
 * \*连续统假设——见集合论：连续统假设 continuum hypothesis — see The Continuum Hypothesis
 * [自利契约论 Contractarianism (Ann Cudd、Seena Eftekhari)](c/contractarianism.md)
@@ -636,9 +636,9 @@
   * \*定义——见谎言与欺骗：谎言与欺骗的定义 The Definition of Lying and Deception — see lying and deception: definition of
   * \*自我——见自我欺骗 self — see self-deception
 * [决策能力 Decision-Making Capacity (Jennifer Hawkins、Louis C. Charland)](d/decision-capacity.md)
-* [决策理论 Decision Theory (Katie Steele、H. Orri Stefánsson)](d/decision-theory.md)
-  * [因果决策理论 Causal Decision Theory (Paul Weirich)](d/decision-causal.md)
-  * [描述性决策理论 Descriptive Decision Theory (Jake Chandler)](d/decision-theory-descriptive.md)
+* [决策论 Decision Theory (Katie Steele、H. Orri Stefánsson)](d/decision-theory.md)
+  * [因果决策论 Causal Decision Theory (Paul Weirich)](d/decision-causal.md)
+  * [描述性决策论 Descriptive Decision Theory (Jake Chandler)](d/decision-theory-descriptive.md)
   * \*期望效用的理性选择理论——见理性选择的规范理论：理性选择的规范理论：预期效用 expected utility theories of rational choice — see Normative Theories of Rational Choice: Expected Utility
   * \*非期望效用的理性选择理论——见理性选择的规范理论：理性选择的规范理论：预期效用的替代理论 non-expected-utility theories of rational choice — see Normative Theories of Rational Choice: Rivals to Expected Utility
 * \*理查德·戴德金 Dedekind, Richard
@@ -680,7 +680,7 @@
 * [罗伯特·戴加贝 Robert Desgabets (Patricia Easton)](d/desgabets.md)
 * \*设计论证——见目的论：上帝存在的目的论论证 design, argument from — see teleology: teleological arguments for God’s existence
 * [欲望 Desire (Tim Schroeder)](d/desire.md)
-* [确定物与可确定物 Determinables and Determinates (Jessica Wilson)](d/determinate-determinables.md)
+* [可确定物与确定物 Determinables and Determinates (Jessica Wilson)](d/determinate-determinables.md)
 * \*决定论 determinism
   * \*古代的理论——见自由：古代自由与决定论理论 Ancient Theories of Freedom and Determinism — see freedom: ancient theories of
   * [因果决定论 Causal Determinism (Carl Hoefer)](d/determinism-causal.md)
@@ -691,13 +691,13 @@
   * [杜威的道德哲学 Dewey’s Moral Philosophy (Elizabeth Anderson)](d/dewey-moral.md)
   * [杜威的政治哲学 Dewey’s Political Philosophy (Matthew Festenstein)](d/dewey-political.md)
 * [法称 Dharmakīrti (Tom Tillemans)](d/dharmakiirti.md)
-* [图表 Diagrams and Diagrammatical Reasoning (Sun-Joo Shin、Oliver Lemon、John Mumma)](d/diagrams.md)
+* [图表与图表推理 Diagrams and Diagrammatical Reasoning (Sun-Joo Shin、Oliver Lemon、John Mumma)](d/diagrams.md)
   * \*认识论——见数学中的视觉化思维：数学中的视觉思维认识论 The Epistemology of Visual Thinking in Mathematics — see visual thinking in mathematics: epistemology of
 * [辩证学派 Dialectical School (Susanne Bobzien、Matthew Duncombe)](d/dialectical-school.md)
 * \*黑格尔的辩证法——见格奥尔格·威廉·弗里德里希·黑格尔的辩证法 dialectics, Hegel’s — see Hegel’s Dialectics
 * [双面真理论 Dialetheism (Graham Priest、Francesco Berto、Zach Weber)](d/dialetheism.md)
 * [德尼·狄德罗 Denis Diderot (Charles T. Wolfe、J.B. Shank)](d/diderot.md)
-* [迪特里希·冯·弗赖贝格 Dietrich of Freiberg (Sylvain Roudaut、Véronique Decaix、Markus Führer)](d/dietrich-freiberg.md)
+* [弗赖贝格的迪特里希 Dietrich of Freiberg (Sylvain Roudaut、Véronique Decaix、Markus Führer)](d/dietrich-freiberg.md)
 * [数字艺术哲学 The Philosophy of Digital Art (Katherine Thomson-Jones、Shelby Moser)](d/digital-art.md)
 * [尊严 Dignity (Remy Debes)](d/dignity.md)
 * [威廉·狄尔泰 Wilhelm Dilthey (Rudolf Makkreel)](d/dilthey.md)
@@ -706,7 +706,7 @@
 * \*亚略巴古的狄奥尼修斯——见伪狄奥尼修斯 Dionysius the Areopagite — see Pseudo-Dionysius the Areopagite
 * [肮脏的手问题 The Problem of Dirty Hands (C.A.J. Coady)](d/dirty-hands.md)
 * \*残疾 disability
-  * [批判的残疾理论 Critical Disability Theory (Melinda C. Hall)](d/disability-critical.md)
+  * [批判残障理论 Critical Disability Theory (Melinda C. Hall)](d/disability-critical.md)
   * [残疾的定义与模型 Disability: Definitions and Models (David Wasserman、Sean Aas)](d/disability.md)
   * \*女性主义视角——见女性主义哲学主题：女性主义对残疾的观点 Feminist Perspectives on Disability — see feminist philosophy, topics: perspectives on disability
   * [残疾与医疗卫生配给 Disability and Health Care Rationing (Jerome Bickenbach)](d/disability-care-rationing.md)
@@ -737,17 +737,17 @@
 * [造成伤害与允许伤害 Doing vs. Allowing Harm (Fiona Woollard、Frances Howard-Snyder、Charlotte Unruh)](d/doing-allowing.md)
 * \*婚姻和同居伴侣——见婚姻和同居伴侣 domestic partnership and marriage — see marriage and domestic partnership
 * [支配 Domination (Richard C. McCammon)](d/domination.md)
-* [人类卵子和精子的捐献与买卖 The Donation and Sale of Human Eggs and Sperm (Reuven Brandt、Stephen Wilkinson、Nicola Williams)](g/gametes-donation-sale.md)
+* [人类卵子和精子的捐赠与买卖 The Donation and Sale of Human Eggs and Sperm (Reuven Brandt、Stephen Wilkinson、Nicola Williams)](g/gametes-donation-sale.md)
 * [人体器官捐献 The Donation of Human Organs (Martin Wilkinson、Stephen Wilkinson)](o/organ-donation.md)
 * [双重意识 Double Consciousness (John P. Pittman)](d/double-consciousness.md)
 * [双重效应原则 Doctrine of Double Effect (Alison McIntyre)](d/double-effect.md)
 * [弗雷德里克·道格拉斯 Frederick Douglass (Ronald Sundstrom)](f/frederick-douglass.md)
 * [信念自愿论 Doxastic Voluntarism (Mark Boespflug、Elizabeth Jackson)](d/doxastic-voluntarism.md)
 * [古代哲学学述 Doxography of Ancient Philosophy (Jaap Mansfeld、David Runia)](d/doxography-ancient.md)
-* [梦与梦境 Dreams and Dreaming (Jennifer M. Windt)](d/dreams-dreaming.md)
+* [梦与做梦 Dreams and Dreaming (Jennifer M. Windt)](d/dreams-dreaming.md)
 * [二元论 Dualism (Howard Robinson、Ralph Weir)](d/dualism.md)
 * [威廉·爱德华·伯格哈特·杜波依斯 W.E.B. Du Bois (Robert Gooding-Williams)](d/dubois.md)
-* [让·巴蒂斯特·杜博斯 Jean-Baptiste Du Bos (James O. Young、Margaret Cameron)](d/du-bos.md)
+* [让-巴蒂斯特·杜博 Jean-Baptiste Du Bos (James O. Young、Margaret Cameron)](d/du-bos.md)
 * [皮埃尔·迪昂 Pierre Duhem (Roger Ariew)](d/duhem.md)
 * \*詹姆斯·邓巴——见苏格兰哲学：18 世纪苏格兰哲学 Dunbar, James — see Scottish Philosophy in the 18th Century
 * [约翰·邓·司各脱 John Duns Scotus (Thomas Williams)](d/duns-scotus.md)
@@ -784,10 +784,10 @@
 * [情感 Emotion (Andrea Scarantino、Ronald de Sousa)](e/emotion.md)
   * [17 世纪和 18 世纪的情感理论 17th and 18th Century Theories of Emotions (Amy M. Schmitter)](e/emotions-17th18th.md)
   * \*早期中国哲学——见早期中国哲学中的情 The Emotions in Early Chinese Philosophy — see Chinese Philosophy: emotions in early Chinese Philosophy
-  * [基督教传统中的情感 Emotions in the Christian Tradition (Robert Roberts)](e/emotion-Christian-tradition.md)
+  * [基督教传统中的情感 Emotions in the Christian Tradition (Robert Roberts、Adam Pelser)](e/emotion-Christian-tradition.md)
   * [中世纪情感理论 Medieval Theories of the Emotions (Simo Knuuttila)](m/medieval-emotions.md)
   * \*虚构作品的回应——见虚构：虚构作品引起的情感反应 responses to fiction — see Emotional Responses to Fiction
-* [同理心 Empathy (Karsten Stueber)](e/empathy.md)
+* [共情 Empathy (Karsten Stueber)](e/empathy.md)
 * [恩培多克勒 Empedocles (K. Scarlett Kingsley、Richard Parry)](e/empedocles.md)
 * \*经验主义研究 empirical approaches
   * \*利他主义——见利他主义：利他主义的经验主义研究 altruism — see Empirical Approaches to Altruism
@@ -807,7 +807,7 @@
 * [爱比克泰德 Epictetus (Margaret Graver)](e/epictetus.md)
 * [伊壁鸠鲁 Epicurus (David Konstan)](e/epicurus.md)
 * [副现象主义 Epiphenomenalism (William Robinson)](e/epiphenomenalism.md)
-* [科学与技术 Episteme and Techne (Richard Parry)](e/episteme-techne.md)
+* [知识与技艺 Episteme and Techne (Richard Parry)](e/episteme-techne.md)
 * \*认知基础关系——见认知基础关系 epistemic basing relation — see The Epistemic Basing Relation
 * [认知闭合 Epistemic Closure (Marc Alspector-Kelly)](c/closure-epistemic.md)
 * [认知悖论 Epistemic Paradoxes (Roy Sorensen)](e/epistemic-paradoxes.md)
@@ -827,16 +827,16 @@
   * \*可靠主义——见可靠主义认识论 reliabilist — see reliabilist epistemology
   * [社会认识论 Social Epistemology (Cailin O’Connor、Sanford Goldberg、Alvin Goldman)](e/epistemology-social.md)
   * \*社会女性主义——见女性主义哲学介入：女性主义社会认识论 social feminist — see Feminist Social Epistemology
-  * [美德认识论 Virtue Epistemology (John Turri、Mark Alfano、John Greco)](e/epistemology-virtue.md)
+  * [德性知识论 Virtue Epistemology (John Turri、Mark Alfano、John Greco)](e/epistemology-virtue.md)
 * [形式认识论 Formal Epistemology (Jonathan Weisberg)](f/formal-epistemology.md)
 * [ε 演算 The Epsilon Calculus (Jeremy Avigad、Richard Zach)](e/epsilon-calculus.md)
 * [平等 Equality (Stefan Gosepath)](e/equality.md)
   * [教育机会均等 Equality of Educational Opportunity (Liam Shields、Anne Newman、Debra Satz)](e/equal-ed-opportunity.md)
   * [机会平等 Equality of Opportunity (Gideon Elford)](e/equal-opportunity.md)
-* [质能等价 The Equivalence of Mass and Energy (Francisco Fernflores)](e/equivME.md)
+* [质能等价性 The Equivalence of Mass and Energy (Francisco Fernflores)](e/equivME.md)
 * [德西德里乌斯·伊拉斯谟 Desiderius Erasmus (Erika Rummel、Eric MacPhail)](e/erasmus.md)
-* [遍历层次 The Ergodic Hierarchy (Roman Frigg、Joseph Berkovitz、Fred Kronz)](e/ergodic-hierarchy.md)
-* [约翰内斯·司各特·爱留根纳 John Scottus Eriugena (Dermot Moran、Adrian Guiu)](s/scottus-eriugena.md)
+* [遍历层级 The Ergodic Hierarchy (Roman Frigg、Joseph Berkovitz、Fred Kronz)](e/ergodic-hierarchy.md)
+* [约翰·司各脱·爱留根纳 John Scottus Eriugena (Dermot Moran、Adrian Guiu)](s/scottus-eriugena.md)
 * \*实在本质——见约翰·洛克：约翰·洛克的实在本质 essence, real — see Locke on Real Essence
 * \*本质属性——见本质属性与偶然属性 essentialism — see essential vs. accidental properties
 * [本质属性与偶然属性 Essential vs. Accidental Properties (Philip Atkins、Fabrice Correia、Teresa Robertson Ishii)](e/essential-accidental.md)
@@ -847,7 +847,7 @@
   * \*信念——见信念伦理 The Ethics of Belief — see belief, ethics of
   * [商业伦理学 Business Ethics (Jeffrey Moriarty)](e/ethics-business.md)
   * \*中国——见中国哲学：中国哲学中的伦理学 Chinese — see Chinese Ethics
-  * [义务伦理学 Deontological Ethics (Larry Alexander、Michael Moore)](e/ethics-deontological.md)
+  * [义务论伦理学 Deontological Ethics (Larry Alexander、Michael Moore)](e/ethics-deontological.md)
   * [环境伦理学 Environmental Ethics (Andrew Brennan、Norva Y. S. Lo)](e/ethics-environmental.md)
   * \*女性主义——见女性主义哲学介入：女性主义伦理学 feminist — see Feminist Ethics
   * [印度佛教中的伦理学 Ethics in Indian Buddhism (Charles Goodman、Aaron Schultz)](e/ethics-indian-buddhism.md)
@@ -876,7 +876,7 @@
   * \*人类增强——见人类增强 human enhancement — see human enhancement
   * \*知情同意——见知情同意 informed consent — see informed consent
   * [正义、不平等和健康 Justice, Inequality, and Health (Douglas MacKay、Gopal Sreenivasan)](j/justice-inequality-health.md)
-  * [医疗保健的公正与获取 Justice and Access to Health Care (Norman Daniels)](j/justice-healthcareaccess.md)
+  * [医疗保健的公正与可及性 Justice and Access to Health Care (Norman Daniels)](j/justice-healthcareaccess.md)
   * \*怀孕、分娩和医学——见怀孕、分娩和医学 pregnancy, birth, and medicine — see pregnancy, birth, and medicine
   * [健康照护与研究中的隐私 Privacy in Health Care and Research (Leslie Francis)](p/privacy-health.md)
   * \*公共卫生伦理——见公共卫生：公共卫生伦理 public health ethics — see public health: ethics
@@ -972,7 +972,7 @@
   * [女性主义对阶级和工作的观点 Feminist Perspectives on Class and Work (Ann Ferguson、Rosemary Hennessy、Mechthild Nagel)](f/feminism-class.md)
   * [女性主义对残疾的观点 Feminist Perspectives on Disability (Anita Silvers)](f/feminism-disability.md)
   * [女性主义对全球化的观点 Feminist Perspectives on Globalization (Serena Parekh、Shelley Wilcox)](f/feminism-globalization.md)
-  * [女性主义视角下的物化 Feminist Perspectives on Objectification (Evangelia (Lina) Papadaki)](f/feminism-objectification.md)
+  * [女性主义视角下的对象化 Feminist Perspectives on Objectification (Evangelia (Lina) Papadaki)](f/feminism-objectification.md)
   * [女性主义对权力的观点 Feminist Perspectives on Power (Amy Allen)](f/feminist-power.md)
   * [女性主义对强奸的观点 Feminist Perspectives on Rape (Rebecca Whisnant)](f/feminism-rape.md)
   * [女性主义对生育和家庭的观点 Feminist Perspectives on Reproduction and the Family (Debra Satz)](f/feminism-family.md)
@@ -984,7 +984,7 @@
   * [女性主义对跨性别议题的观点 Feminist Perspectives on Trans Issues (Talia Bettcher)](f/feminism-trans.md)
 * \*亚当·弗格森——见苏格兰哲学：18 世纪苏格兰哲学 Ferguson, Adam — see Scottish Philosophy in the 18th Century
 * \*詹姆斯·弗雷德里克·费里尔——见苏格兰哲学：19 世纪苏格兰哲学 Ferrier, James — see Scottish Philosophy: in the 19th century
-* [路德维希·安德列斯·费尔巴哈 Ludwig Andreas Feuerbach (Todd Gooch)](l/ludwig-feuerbach.md)
+* [路德维希·安德烈亚斯·费尔巴哈 Ludwig Andreas Feuerbach (Todd Gooch)](l/ludwig-feuerbach.md)
 * [保罗·费耶阿本德 Paul Feyerabend (Eric Oberheim、John Preston)](f/feyerabend.md)
 * [约翰·戈特利布·费希特 Johann Gottlieb Fichte (Dan Breazeale)](j/johann-fichte.md)
 * [马尔西利奥·费奇诺 Marsilio Ficino (Christopher S. Celenza)](f/ficino.md)
@@ -1002,10 +1002,10 @@
 * [菲奇的可知性悖论 Fitch’s Paradox of Knowability (Berit Brogaard、Joe Salerno)](f/fitch-paradox.md)
 * [适合度 Fitness (Alexander Rosenberg、Frederic Bouchard)](f/fitness.md)
 * [恰当态度的价值理论 Fitting Attitude Theories of Value (Christopher Howard)](f/fitting-attitude-theories.md)
-* [理查德·腓茨拉尔夫 Richard FitzRalph (Michael W. Dunne)](f/fitzralph.md)
+* [理查德·菲茨拉尔夫 Richard FitzRalph (Michael W. Dunne)](f/fitzralph.md)
 * [路德维克·弗莱克 Ludwik Fleck (Wojciech Sady)](f/fleck.md)
 * \*民间心理学 folk psychology
-  * [作为心理模拟的民间心理学 Folk Psychology as Mental Simulation (Luca Barlassina、Robert M. Gordon)](f/folkpsych-simulation.md)
+  * [作为心理模拟的民间心理学 Folk Psychology as Mental Simulation (Luca Barlassina、Shannon Spaulding、Robert M. Gordon)](f/folkpsych-simulation.md)
   * [作为理论的民间心理学 Folk Psychology as a Theory (Daniel Hutto、Ian Ravenscroft)](f/folkpsych-theory.md)
 * [菲利帕·富特 Philippa Foot (John Hacker-Wright)](p/philippa-foot.md)
 * [宽恕 Forgiveness (Luke Russell、Brandon Warmke)](f/forgiveness.md)
@@ -1024,7 +1024,7 @@
   * \*学术——见学术自由 academic — see academic freedom
   * [古代自由与决定论理论 Ancient Theories of Freedom and Determinism (Tim O’Keefe)](f/freedom-ancient.md)
   * [结社自由 Freedom of Association (Kimberley Brownlee、David Jenkins)](f/freedom-association.md)
-  * [神的自由 Divine Freedom (Klaas Kraay)](d/divine-freedom.md)
+  * [神圣自由 Divine Freedom (Klaas Kraay)](d/divine-freedom.md)
   * \*积极和消极——见自由：积极自由和消极自由 positive and negative — see Positive and Negative Liberty
   * [言论自由 Freedom of Speech (Jeffrey W. Howard)](f/freedom-speech.md)
 * [搭便车问题 The Free Rider Problem (Garrett Cullity)](f/free-rider.md)
@@ -1034,7 +1034,7 @@
 * [戈特洛布·弗雷格 Gottlob Frege (Edward N. Zalta)](f/frege.md)
   * [弗雷格-希尔伯特争论 The Frege-Hilbert Controversy (Patricia Blanchette)](f/frege-hilbert.md)
   * [弗雷格的逻辑学 Frege’s Logic (Roy Cook)](f/frege-logic.md)
-  * [弗雷格定理和算术基础 Frege’s Theorem and Foundations for Arithmetic (Edward N. Zalta)](f/frege-theorem.md)
+  * [弗雷格定理与算术的基础 Frege’s Theorem and Foundations for Arithmetic (Edward N. Zalta)](f/frege-theorem.md)
 * [友谊 Friendship (Bennett Helm)](f/friendship.md)
 * [玛格丽特·富勒 Margaret Fuller (Daniel Howe、Sonia Di Loreto)](f/fuller-margaret.md)
 * \*函项 function
@@ -1043,8 +1043,8 @@
   * \*递归——见递归函数 recursive — see recursive functions
 * [功能主义 Functionalism (Janet Levin)](f/functionalism.md)
 * [基础性 Fundamentality (Tuomas E. Tahko)](f/fundamentality.md)
-* [未来偶然性 Future Contingents (Peter Øhrstrøm、Per Hasle)](f/future-contingents.md)
-  * [中世纪的未来偶然性理论 Medieval Theories of Future Contingents (Gloria Frost、Simo Knuuttila)](m/medieval-futcont.md)
+* [未来偶然事件 Future Contingents (Peter Øhrstrøm、Per Hasle)](f/future-contingents.md)
+  * [中世纪的未来偶然事件理论 Medieval Theories of Future Contingents (Gloria Frost、Simo Knuuttila)](m/medieval-futcont.md)
 
 ## G
 
@@ -1060,7 +1060,7 @@
   * [博弈论的认识论基础 Epistemic Foundations of Game Theory (Eric Pacuit、Olivier Roy)](e/epistemic-game.md)
   * [博弈论与伦理学 Game Theory and Ethics (Keith Hankins、Peter Vanderschraaf)](g/game-ethics.md)
   * [演化博弈论 Evolutionary Game Theory (J. McKenzie Alexander)](g/game-evolutionary.md)
-* [甘吉沙 Gaṅgeśa (Stephen Phillips)](g/gangesa.md)
+* [甘格沙 Gaṅgeśa (Stephen Phillips)](g/gangesa.md)
 * [皮埃尔·伽桑狄 Pierre Gassendi (Saul Fisher)](g/gassendi.md)
 * [物理学中的规范理论 Gauge Theories in Physics (John Dougherty)](g/gauge-theories.md)
 * [格鲁派 Gelukpa \[dge lugs pa\] (Douglas Duckworth)](g/gelukpa.md)
@@ -1072,7 +1072,7 @@
 * [遗传漂变 Genetic Drift (Roberta L. Millstein)](g/genetic-drift.md)
 * [遗传学 Genetics (James Tabery)](g/genetics.md)
   * [生态遗传学 Ecological Genetics (Michael Wade)](e/ecological-genetics.md)
-  * [基因型/表现型的区别 The Genotype/Phenotype Distinction (Michael Dietrich、Marina DiMarco)](g/genotype-phenotype.md)
+  * [基因型/表型的区别 The Genotype/Phenotype Distinction (Michael Dietrich、Marina DiMarco)](g/genotype-phenotype.md)
   * [分子遗传学 Molecular Genetics (Ken Waters、Marcel Weber)](m/molecular-genetics.md)
   * [群体遗传学 Population Genetics (Samir Okasha)](p/population-genetics.md)
 * [基因组学和后基因组学 Genomics and Postgenomics (Stephan Guttinger、John Dupré)](g/genomics.md)
@@ -1084,8 +1084,8 @@
 * \*亚历山大·杰拉德——见苏格兰哲学：18 世纪苏格兰哲学 Gerard, Alexander — see Scottish Philosophy in the 18th Century
 * \*德国哲学 German Philosophy
   * [康德之前的 18 世纪德国哲学 18th Century German Philosophy Prior to Kant (Corey Dyck、Brigitte Sassen)](1/18thGerman-preKant.md)
-* [吉尔松尼德 Gersonides (Tamar Rudavsky)](g/gersonides.md)
-* [罗马的吉尔斯 Giles of Rome (Roberto Lambertini)](g/giles.md)
+* [格森尼德 Gersonides (Tamar Rudavsky)](g/gersonides.md)
+* [罗马的吉莱斯 Giles of Rome (Roberto Lambertini)](g/giles.md)
 * \*证成——见知识证成：知识证成的基础主义理论 given, the — see Foundationalist Theories of Epistemic Justification
 * \*全球民主——见民主：全球民主 global democracy — see democracy: global
 * [全球化 Globalization (William Scheuerman)](g/globalization.md)
@@ -1106,17 +1106,17 @@
   * [哥德尔不完备定理 Gödel’s Incompleteness Theorems (Panu Raatikainen)](g/goedel-incompleteness.md)
 * [纳尔逊·古德曼 Nelson Goodman (Daniel Cohnitz、Marcus Rossberg)](g/goodman.md)
   * [古德曼的美学 Goodman’s Aesthetics (Alessandro Giovannelli)](g/goodman-aesthetics.md)
-* [全善 Perfect Goodness (Mark Murphy)](p/perfect-goodness.md)
+* [完美善 Perfect Goodness (Mark Murphy)](p/perfect-goodness.md)
 * \*公共物品——见公共物品 goods, public — see public goods
 * [果让巴·索南僧格 Gorampa \[go rams pa\] (Ryan Conlon)](g/gorampa.md)
 * \*语法 grammar
   * \*范畴——见语法：类型语法 categorial — see Typelogical Grammar
-  * [类型语法 Typelogical Grammar (Michael Moortgat)](t/typelogical-grammar.md)
+  * [类型逻辑语法 Typelogical Grammar (Michael Moortgat)](t/typelogical-grammar.md)
 * [安东尼奥·葛兰西 Antonio Gramsci (James Martin)](g/gramsci.md)
 * [感恩 Gratitude (Tony Manela)](g/gratitude.md)
 * [托马斯·希尔·格林 Thomas Hill Green (David Brink)](g/green.md)
 * [里米尼的格里高利 Gregory of Rimini (Christopher Schabel、Charles Girard)](g/gregory-rimini.md)
-* [保罗·格莱斯 Paul Grice (Richard E. Grandy、Richard Warner)](g/grice.md)
+* [保罗·格赖斯 Paul Grice (Richard E. Grandy、Richard Warner)](g/grice.md)
 * [罗伯特·格罗斯泰斯特 Robert Grosseteste (Neil Lewis、Nicola Polloni)](g/grosseteste.md)
 * [胡果·格劳秀斯 Hugo Grotius (Jon Miller)](g/grotius.md)
 * [形而上学奠基 Metaphysical Grounding (Ricki Bliss、Kelly Trogdon)](g/grounding.md)
@@ -1141,7 +1141,7 @@
 * [疾病与健康的概念 Concepts of Disease and Health (Dominic Murphy)](h/health-disease.md)
 * \*中国哲学的心——见中国哲学：中国哲学中的心 heart-mind, in Chinese Philosophy — see Mind (Heart-Mind) in Chinese Philosophy
 * [基督教思想中的天堂与地狱 Heaven and Hell in Christian Thought (Thomas Talbott)](h/heaven-hell.md)
-* [享乐主义 Hedonism (Andrew Moore、Joseph Burke)](h/hedonism.md)
+* [快乐主义 Hedonism (Andrew Moore、Joseph Burke)](h/hedonism.md)
 * [格奥尔格·威廉·弗里德里希·黑格尔 Georg Wilhelm Friedrich Hegel (Paul Redding)](h/hegel.md)
   * [黑格尔的美学 Hegel’s Aesthetics (Stephen Houlgate)](h/hegel-aesthetics.md)
   * [黑格尔的辩证法 Hegel’s Dialectics (Julie E. Maybee)](h/hegel-dialectics.md)
@@ -1150,7 +1150,7 @@
   * [海德格尔的美学 Heidegger’s Aesthetics (Iain Thomson)](h/heidegger-aesthetics.md)
 * \*基督教思想中的地狱与天堂——见基督教思想中的天堂与地狱 hell and heaven in Christian thought — see heaven and hell in Christian thought
 * [赫尔曼·冯·亥姆霍兹 Hermann von Helmholtz (Lydia Patton)](h/hermann-helmholtz.md)
-* [卡尔·G·亨普尔 Carl Hempel (James Fetzer)](h/hempel.md)
+* [卡尔·G·亨佩尔 Carl Hempel (James Fetzer)](h/hempel.md)
 * [米歇尔·亨利 Michel Henry (Frédéric Seyler)](m/michel-henry.md)
 * [根特的亨利 Henry of Ghent (Pasquale Porro)](h/henry-ghent.md)
 * [赫拉克利特 Heraclitus (Daniel W. Graham)](h/heraclitus.md)
@@ -1165,7 +1165,7 @@
   * \*与弗雷格的争议——见戈特洛布·弗雷格：弗雷格-希尔伯特争论 controversy with Frege — see The Frege-Hilbert Controversy
   * [希尔伯特纲领 Hilbert’s Program (Richard Zach)](h/hilbert-program.md)
 * \*希庇亚斯——见智者 Hippias — see The Sophists
-* [历史与史学史哲学 Philosophy of History and Historiography (Jouni-Matti Kuukkanen)](h/history.md)
+* [历史哲学与史学哲学 Philosophy of History and Historiography (Jouni-Matti Kuukkanen)](h/history.md)
 * [托马斯·霍布斯 Thomas Hobbes (Stewart Duncan)](h/hobbes.md)
   * [霍布斯的道德与政治哲学 Hobbes’s Moral and Political Philosophy (Sharon A. Lloyd、Susanne Sreedhar)](h/hobbes-moral.md)
   * [霍布斯的科学哲学 Hobbes’ Philosophy of Science (Marcus P. Adams)](h/hobbes-science.md)
@@ -1191,7 +1191,7 @@
   * [休谟的美学 Hume’s Aesthetics (Theodore Gracyk)](h/hume-aesthetics.md)
   * \*康德关于因果关系的论述——见伊曼努尔·康德：康德和休谟论因果关系 Kant and Hume on Causality — see Kant, Immanuel: and Hume on causality
   * \*康德关于道德的论述——见伊曼努尔·康德：康德和休谟论道德 Kant and Hume on Morality — see Kant, Immanuel: and Hume on morality
-  * [休谟的伦理学 Hume’s Moral Philosophy (Rachel Cohon)](h/hume-moral.md)
+  * [休谟的道德哲学 Hume’s Moral Philosophy (Rachel Cohon)](h/hume-moral.md)
   * [休谟的牛顿主义与反牛顿主义 Hume’s Newtonianism and Anti-Newtonianism (Eric Schliesser、Tamás Demeter)](h/hume-newton.md)
   * [休谟论自由意志 Hume on Free Will (Paul Russell)](h/hume-freewill.md)
   * [休谟论宗教 Hume on Religion (Paul Russell、Anders Kraal)](h/hume-religion.md)
@@ -1224,7 +1224,7 @@
   * [伊本·西那（阿维森纳）的自然哲学 Ibn Sina’s Natural Philosophy (Jon McGinnis)](i/ibn-sina-natural.md)
 * [伊本·泰米叶 Ibn Taymiyya (Jon Hoover)](i/ibn-taymiyya.md)
 * \*撒母耳·伊本·提波安——见撒母耳·伊本·提本 Ibn Tibbon, Samuel — see Samuel Ibn Tibbon
-* [唯心主义 Idealism (Paul Guyer、Rolf-Peter Horstmann)](i/idealism.md)
+* [唯心论 Idealism (Paul Guyer、Rolf-Peter Horstmann)](i/idealism.md)
 * [同一性 Identity (Harold Noonan、Ben Curtis)](i/identity.md)
   * [不可分辨者的同一性 The Identity of Indiscernibles (Gonzalo Rodriguez-Pereyra)](i/identity-indiscernible.md)
   * [历时同一性 Identity Over Time (Andre Gallois、Irem Kurtsal)](i/identity-time.md)
@@ -1244,8 +1244,8 @@
 * [移民 Immigration (Christopher Heath Wellman)](i/immigration.md)
 * \*永生——见来世 immortality — see afterlife
 * [免疫学哲学 Philosophy of Immunology (Bartlomiej Swiatczak、Alfred I. Tauber)](i/immunology.md)
-* [不变性 Immutability (Brian Leftow)](i/immutability.md)
-* [公正 Impartiality (Troy Jollimore)](i/impartiality.md)
+* [不可变性 Immutability (Brian Leftow)](i/immutability.md)
+* [公正性 Impartiality (Troy Jollimore)](i/impartiality.md)
 * [含义 Implicature (Wayne Davis)](i/implicature.md)
   * [优选论和博弈论对含义的研究方法 Optimality-Theoretic and Game-Theoretic Approaches to Implicature (Robert van Rooij、Michael Franke)](i/implicature-optimality-games.md)
 * \*内隐偏见——见内隐偏见 implicit bias — see bias, implicit
@@ -1255,9 +1255,9 @@
   * \*价值——见价值：不可通约性价值 Incommensurable Values — see value: incommensurable
 * \*价值不可共量——见价值：不可通约性价值 incomparable values — see Incommensurable Values
 * \*不相容论 incompatibilism
-  * [自由意志的不相容主义（非决定性）理论 Incompatibilist (Nondeterministic) Theories of Free Will (Randolph Clarke、Justin Capes、Philip Swenson)](i/incompatibilism-theories.md)
+  * [自由意志的不相容论（非决定性）理论 Incompatibilist (Nondeterministic) Theories of Free Will (Randolph Clarke、Justin Capes、Philip Swenson)](i/incompatibilism-theories.md)
   * [自由意志的不相容论论证 Arguments for Incompatibilism (Kadri Vihvelin)](i/incompatibilism-arguments.md)
-* [指代词 Indexicals (David Braun、Alexandru Radulescu)](i/indexicals.md)
+* [索引词 Indexicals (David Braun、Alexandru Radulescu)](i/indexicals.md)
 * \*印度哲学 Indian Philosophy (Classical)
   * [古典印度哲学中的情感概念 The Concept of Emotion in Classical Indian Philosophy (Joerg Tuske)](c/concept-emotion-india.md)
   * [古典印度哲学中的认识论 Epistemology in Classical Indian Philosophy (Stephen Phillips、Anand Vaidya)](e/epistemology-india.md)
@@ -1275,15 +1275,15 @@
 * \*不平等——见平等 inequality — see equality
 * \*惯性系统——见空间和时间：空间与时间：惯性参考系 inertial systems — see space and time: inertial frames
 * \*推断至最佳解释——见溯因 inference to the best explanation — see abduction
-* [无限倒退论证 Infinite Regress Arguments (Ross Cameron)](i/infinite-regress.md)
+* [无穷倒退论证 Infinite Regress Arguments (Ross Cameron)](i/infinite-regress.md)
 * \*无限小——见连续性与无穷小 infinitesimals — see continuity and infinitesimals
-* [无限 Infinity (Kenny Easwaran、Alan Hájek、Paolo Mancosu、Graham Oppy)](i/infinity.md)
+* [无穷 Infinity (Kenny Easwaran、Alan Hájek、Paolo Mancosu、Graham Oppy)](i/infinity.md)
 * \*非形式逻辑——见逻辑学：非形式逻辑 informal logic — see logic: informal
 * [信息 Information (Pieter Adriaans)](i/information.md)
   * [生物信息 Biological Information (Marc Artiga)](i/information-biological.md)
   * \*逻辑——见逻辑学：逻辑和信息 Logic and Information — see logic: and information
   * \*量子纠缠——见量子理论：量子纠缠与信息 Quantum Entanglement and Information — see quantum theory: quantum entanglement and information
-  * [语义概念的信息 Semantic Conceptions of Information (Sebastian Sequoiah-Grayson、Luciano Floridi)](i/information-semantic.md)
+  * [信息的语义概念 Semantic Conceptions of Information (Sebastian Sequoiah-Grayson、Luciano Floridi)](i/information-semantic.md)
 * \*信息处理 information processing
   * [信息加工与热力学熵 Information Processing and Thermodynamic Entropy (Owen Maroney)](i/information-entropy.md)
 * \*信息技术 information technology
@@ -1366,16 +1366,16 @@
   * [全球正义 Global Justice (Gillian Brock、Nicole Hassoun)](j/justice-global.md)
   * \*健康和不平等——见生物医学伦理学：正义、不平等和健康 inequality and health — see Justice, Inequality, and Health
   * [代际正义 Intergenerational Justice (Lukas Meyer)](j/justice-intergenerational.md)
-  * [全球分配正义 International Distributive Justice (Michael Blake、Patrick Taylor Smith)](i/international-justice.md)
-  * [应报正义 Retributive Justice (Leora Dahan-Katz、Alec Walen)](j/justice-retributive.md)
+  * [国际分配正义 International Distributive Justice (Michael Blake、Patrick Taylor Smith)](i/international-justice.md)
+  * [报应正义 Retributive Justice (Leora Dahan-Katz、Alec Walen)](j/justice-retributive.md)
   * \*领土——见领土权利与领土正义 territorial — see Territorial Rights and Territorial Justice
   * [转型正义 Transitional Justice (Nir Eisikovits)](j/justice-transitional.md)
   * [作为美德的正义 Justice as a Virtue (Mark LeBar)](j/justice-virtue.md)
 * \*知识证成 justification, epistemic
   * \*先验——见先验论证与知识 a priori — see a priori justification and knowledge
-  * [知识证成的融贯论 Coherentist Theories of Epistemic Justification (Erik Olsson)](j/justep-coherence.md)
-  * [知识证成的基础主义理论 Foundationalist Theories of Epistemic Justification (Ali Hasan、Richard Fumerton)](j/justep-foundational.md)
-  * [知识证成的内在主义与外在主义观念 Internalist vs. Externalist Conceptions of Epistemic Justification (Clayton Littlejohn)](j/justep-intext.md)
+  * [认知证成的融贯论 Coherentist Theories of Epistemic Justification (Erik Olsson)](j/justep-coherence.md)
+  * [认知证成的基础主义理论 Foundationalist Theories of Epistemic Justification (Ali Hasan、Richard Fumerton)](j/justep-foundational.md)
+  * [认知证成的内在主义与外在主义观念 Internalist vs. Externalist Conceptions of Epistemic Justification (Clayton Littlejohn)](j/justep-intext.md)
   * \*可靠主义——见可靠主义认识论 reliabilism — see reliabilist epistemology
   * \*传递——见辩护与担保的传递 Transmission of Justification and Warrant — see transmission of justification and warrant
 * \*政治正当性 justification, political
@@ -1388,7 +1388,7 @@
   * [康德的美学与目的论 Kant’s Aesthetics and Teleology (Hannah Ginsborg)](k/kant-aesthetics.md)
   * [康德式概念主义/非概念主义 Kantian Conceptualism/Nonconceptualism (Colin McLear)](k/kant-conceptualism.md)
   * [康德对形而上学的批判 Kant’s Critique of Metaphysics (Michelle Grier)](k/kant-metaphysics.md)
-  * [康德和休谟论因果关系 Kant and Hume on Causality (Graciela De Pierris、Michael Friedman)](k/kant-hume-causality.md)
+  * [康德和休谟论因果性 Kant and Hume on Causality (Graciela De Pierris、Michael Friedman)](k/kant-hume-causality.md)
   * [康德和休谟论道德 Kant and Hume on Morality (Eric Entrican Wilson、Lara Denis)](k/kant-hume-morality.md)
   * [莱布尼茨对康德的影响 Leibniz’s Influence on Kant (Catherine Wilson)](k/kant-leibniz.md)
   * [康德的道德哲学 Kant’s Moral Philosophy (Robert Johnson、Adam Cureton)](k/kant-moral.md)
@@ -1399,7 +1399,7 @@
   * [康德的社会与政治哲学 Kant’s Social and Political Philosophy (Frederick Rauscher)](k/kant-social-political.md)
   * [康德的判断理论 Kant’s Theory of Judgment (Robert Hanna)](k/kant-judgment.md)
   * [康德的先验论证 Kant’s Transcendental Arguments (Derk Pereboom)](k/kant-transcendental.md)
-  * [康德的先验唯心论 Kant’s Transcendental Idealism (Nicholas F. Stang)](k/kant-transcendental-idealism.md)
+  * [康德的先验观念论 Kant’s Transcendental Idealism (Nicholas F. Stang)](k/kant-transcendental-idealism.md)
   * [康德对心灵和自我意识的观点 Kant’s View of the Mind and Consciousness of Self (Andrew Brook、Julian Wuerth)](k/kant-mind.md)
   * [康德对空间和时间的观点 Kant’s Views on Space and Time (Andrew Janiak)](k/kant-spacetime.md)
 * [约瑟夫·卡斯皮 Joseph Kaspi (Hannah Kasher、Moshe Kahan)](k/kaspi-joseph.md)
@@ -1407,13 +1407,13 @@
 * [索伦·克尔凯郭尔 Søren Kierkegaard (John Lippitt、C. Stephen Evans)](k/kierkegaard.md)
 * \*杀害或让其死亡——见造成伤害与允许伤害 killing vs. letting die — see doing vs. allowing harm
 * [理查德·基尔文顿 Richard Kilvington (Elzbieta Jung)](k/kilvington.md)
-* [罗伯特·基尔沃比 Robert Kilwardby (José Filipe Silva)](r/robert-kilwardby.md)
+* [罗伯特·基尔沃德比 Robert Kilwardby (José Filipe Silva)](r/robert-kilwardby.md)
 * \*知识 knowledge
   * [知识的分析 The Analysis of Knowledge (Jonathan Ichikawa、Matthias Steup)](k/knowledge-analysis.md)
   * [亲知与摹状知识 Knowledge by Acquaintance vs. Description (Ali Hasan、Richard Fumerton)](k/knowledge-acquaindescrip.md)
   * \*自我——见自我认识 self- — see self-knowledge
 * [知识的价值 The Value of Knowledge (Duncan Pritchard、John Turri、J. Adam Carter)](k/knowledge-value.md)
-* [关于如何做某事的知识 Knowledge How (Carlotta Pavese)](k/knowledge-how.md)
+* [知道如何 Knowledge How (Carlotta Pavese)](k/knowledge-how.md)
 * \*科亨-施佩克尔定理（KS 定理）——见量子力学：科亨-施佩克尔定理（KS 定理） Kochen-Specker theorem — see The Kochen-Specker Theorem
 * \*日本国学——见日本哲学：日本国学 Kokugaku (Native Japan Studies) School — see The Kokugaku (Native Japan Studies) School
 * [韩国哲学 Korean Philosophy (Halla Kim)](k/korean-philosophy.md)
@@ -1446,31 +1446,31 @@
   * \*生物学哲学——见生物学哲学：拉丁美洲的生物学哲学 philosophy of biology — see Philosophy of Biology in Latin America
   * \*科学哲学——见科学哲学：拉丁美洲的科学哲学 philosophy of science — see Philosophy of Science in Latin America
   * \*怀疑论——见怀疑论：拉丁美洲的怀疑论 skepticism — see Skepticism in Latin America
-* [拉丁哲学 Latinx Philosophy (Manuel Vargas)](l/latinx.md)
+* [拉丁裔哲学 Latinx Philosophy (Manuel Vargas)](l/latinx.md)
 * \*法律 law
   * [法律与意识形态 Law and Ideology (Christine Sypnowich)](l/law-ideology.md)
   * [法律与语言 Law and Language (Timothy Endicott)](l/law-language.md)
   * \*限制——见法律的界限 The Limits of Law — see limits of law
   * \*自然——见自然法：自然法理论 Natural Law Theories — see nature of law: natural law theories
   * \*规则——见法治与程序正义 The Rule of Law — see rule of law and procedural fairness
-* [自然法则 Laws of Nature (John W. Carroll)](l/laws-of-nature.md)
-  * [其他条件不变律 Ceteris Paribus Laws (Alexander Reutlinger、Gerhard Schurz、Andreas Hüttemann、Siegfried Jaag)](c/ceteris-paribus.md)
+* [自然律 Laws of Nature (John W. Carroll)](l/laws-of-nature.md)
+  * [其他条件不变定律 Ceteris Paribus Laws (Alexander Reutlinger、Gerhard Schurz、Andreas Hüttemann、Siegfried Jaag)](c/ceteris-paribus.md)
 * \*道德学习——见道德学习 learning, moral — see moral learning
 * [知觉学习 Perceptual Learning (Kevin Connolly、Adrienne Prettyman)](p/perceptual-learning.md)
-* [形式化学习理论 Formal Learning Theory (Oliver Schulte)](l/learning-formal.md)
-* [雅克·勒菲弗·戴塔普勒 Jacques Lefèvre d’Étaples (Richard J. Oosterhoff)](l/lefevre-etaples.md)
+* [形式学习理论 Formal Learning Theory (Oliver Schulte)](l/learning-formal.md)
+* [雅克·勒费弗尔·戴塔普勒 Jacques Lefèvre d’Étaples (Richard J. Oosterhoff)](l/lefevre-etaples.md)
 * [法律解释 Legal Interpretation (Mark Greenberg)](l/legal-interpretation.md)
 * [法律义务和法律权威 Legal Obligation and Authority (Massimo Renzo、Leslie Green)](l/legal-obligation.md)
 * \*法哲学 legal philosophy
   * [法律经济学 The Economic Analysis of Law (Lewis Kornhauser)](l/legal-econanalysis.md)
 * \*法律实证主义——见法律的本质：法律实证主义 legal positivism — see nature of law: legal positivism
-* [法律概然性 Legal Probabilism (Rafal Urbaniak、Marcello Di Bello)](l/legal-probabilism.md)
+* [法律概率主义 Legal Probabilism (Rafal Urbaniak、Marcello Di Bello)](l/legal-probabilism.md)
 * \*法律惩罚——见法律惩罚 legal punishment — see punishment, legal
 * \*法律推理 legal reasoning
-  * [法律推理的解释与连贯 Interpretation and Coherence in Legal Reasoning (Julie Dickson)](l/legal-reas-interpret.md)
+  * [法律推理中的解释与连贯 Interpretation and Coherence in Legal Reasoning (Julie Dickson)](l/legal-reas-interpret.md)
   * [法律推理中的先例与类推 Precedent and Analogy in Legal Reasoning (Grant Lamond)](l/legal-reas-prec.md)
-* [法律权利 Legal Rights (Ori Herstein)](l/legal-rights.md)
-* [政治合法性 Political Legitimacy (Fabienne Peter)](l/legitimacy.md)
+* [法定权利 Legal Rights (Ori Herstein)](l/legal-rights.md)
+* [政治正当性 Political Legitimacy (Fabienne Peter)](l/legitimacy.md)
 * [安托万·勒·格兰德 Antoine Le Grand (Patricia Easton)](l/legrand.md)
 * [戈特弗里德·威廉·莱布尼茨 Gottfried Wilhelm Leibniz (Brandon C. Look)](l/leibniz.md)
   * [莱布尼茨的伦理学 Leibniz’s Ethics (Andrew Youpa、Saja Parvizian)](l/leibniz-ethics.md)
@@ -1506,14 +1506,14 @@
 * \*线性逻辑——见逻辑学：线性逻辑 linear logic — see logic: linear
 * \*语言学 linguistics
   * [计算语言学 Computational Linguistics (Lenhart Schubert)](c/computational-linguistics.md)
-  * [语言哲学 Philosophy of Linguistics (Barbara C. Scholz、Francis Jeffry Pelletier、Geoffrey K. Pullum、Ryan Nefdt)](l/linguistics.md)
+  * [语言学哲学 Philosophy of Linguistics (Barbara C. Scholz、Francis Jeffry Pelletier、Geoffrey K. Pullum、Ryan Nefdt)](l/linguistics.md)
 * [尤斯图斯·利普修斯 Justus Lipsius (Jan Papy)](j/justus-lipsius.md)
 * \*生前遗嘱——见预先指示和替代决策 living wills — see Advance Directives and Substitute Decision-Making
 * [拉蒙·柳利 Ramon Llull (Ernesto Priani)](l/llull.md)
 * [位置与分体论 Location and Mereology (Cody Gilmore、Claudio Calosi、Damiano Costa)](l/location-mereology.md)
 * [阿兰·勒罗伊·洛克 Alain LeRoy Locke (Jacoby Adeshei Carter、Corey Barnes)](a/alain-locke.md)
 * [约翰·洛克 John Locke (William Uzgalis)](l/locke.md)
-  * [洛克的伦理学 Locke’s Moral Philosophy (Patricia Sheridan)](l/locke-moral.md)
+  * [洛克的道德哲学 Locke’s Moral Philosophy (Patricia Sheridan)](l/locke-moral.md)
   * [洛克论自由 Locke On Freedom (Samuel Rickless)](l/locke-freedom.md)
   * [洛克论医学 Locke on Medicine (Jonathan Craig Walmsley)](l/locke-on-medicine.md)
   * [洛克论人格同一性 Locke on Personal Identity (Jessica Gordon-Roth)](l/locke-personal-identity.md)
@@ -1526,7 +1526,7 @@
   * [古代逻辑学 Ancient Logic (Susanne Bobzien)](l/logic-ancient.md)
   * [信念修正的逻辑 Logic of Belief Revision (Sven Ove Hansson)](l/logic-belief-revision.md)
   * [经典逻辑 Classical Logic (Stewart Shapiro、Teresa Kouri Kissel)](l/logic-classical.md)
-  * [组合逻辑 Combinatory Logic (Katalin Bimbó)](l/logic-combinatory.md)
+  * [组合子逻辑 Combinatory Logic (Katalin Bimbó)](l/logic-combinatory.md)
   * [合并逻辑 Combining Logics (Walter Carnielli、Marcelo Esteban Coniglio)](l/logic-combining.md)
   * [条件逻辑 The Logic of Conditionals (Paul Egré、Hans Rott)](l/logic-conditionals.md)
   * [连接逻辑 Connexive Logic (Heinrich Wansing)](l/logic-connexive.md)
@@ -1535,11 +1535,11 @@
   * [对话逻辑 Dialogical Logic (Nicolas Clerbout、Zoe McConaughey)](l/logic-dialogical.md)
   * [动态认知逻辑 Dynamic Epistemic Logic (Alexandru Baltag、Bryan Renne)](d/dynamic-epistemic.md)
   * [认知逻辑 Epistemic Logic (Rasmus Rendsvig、John Symons、Yanjing Wang)](l/logic-epistemic.md)
-  * [分析游戏的逻辑 Logics for Analyzing Games (Johan van Benthem、Dominik Klein)](l/logics-for-games.md)
-  * [用于分析标准形式博弈中权力的逻辑 Reasoning About Power in Games (Paolo Turrini、Thomas Ågotnes)](l/logic-power-games.md)
+  * [分析博弈的逻辑 Logics for Analyzing Games (Johan van Benthem、Dominik Klein)](l/logics-for-games.md)
+  * [博弈中权力的推理 Reasoning About Power in Games (Paolo Turrini、Thomas Ågotnes)](l/logic-power-games.md)
   * [自由逻辑 Free Logic (Norbert Gratzl、Edi Pavlović、John Nolt)](l/logic-free.md)
   * [模糊逻辑 Fuzzy Logic (Petr Cintula、Christian G. Fermüller、Carles Noguera)](l/logic-fuzzy.md)
-  * [逻辑与游戏 Logic and Games (Wilfrid Hodges、Jouko Väänänen)](l/logic-games.md)
+  * [逻辑与博弈 Logic and Games (Wilfrid Hodges、Jouko Väänänen)](l/logic-games.md)
   * [混合逻辑 Hybrid Logic (Torben Braüner)](l/logic-hybrid.md)
   * \*古典印度哲学——见古典印度哲学：古典印度哲学中的逻辑学 Logic in Classical Indian Philosophy — see Indian Philosophy (Classical): logic
   * [独立友好逻辑 Independence Friendly Logic (Tero Tulenheimo)](l/logic-if.md)
@@ -1570,7 +1570,7 @@
   * [二阶逻辑与高阶逻辑 Second-order and Higher-order Logic (Jouko Väänänen)](l/logic-higher-order.md)
   * \*句子连接词——见连接词：形式逻辑中的句子连接词 Sentence Connectives in Formal Logic — see connectives: sentence connectives in formal logic
   * [子结构逻辑 Substructural Logics (Greg Restall)](l/logic-substructural.md)
-  * [时间逻辑 Temporal Logic (Valentin Goranko、Antje Rumberg)](l/logic-temporal.md)
+  * [时态逻辑 Temporal Logic (Valentin Goranko、Antje Rumberg)](l/logic-temporal.md)
 * \*逻辑史 logic, history of
   * [一阶逻辑的出现 The Emergence of First-Order Logic (William Ewald)](l/logic-firstorder-emergence.md)
   * [直觉主义逻辑的发展 The Development of Intuitionistic Logic (Mark van Atten)](i/intuitionistic-logic-development.md)
@@ -1597,11 +1597,11 @@
   * [道德运气 Moral Luck (Dana K. Nelkin)](m/moral-luck.md)
 * [卢克莱修 Lucretius (Simon Trépanier)](l/lucretius.md)
 * [格奥尔格·卢卡奇 Georg [György] Lukács (Titus Stahl)](l/lukacs.md)
-* [扬·武卡谢维奇 Jan Łukasiewicz (Peter Simons)](l/lukasiewicz.md)
+* [扬·卢卡西维茨 Jan Łukasiewicz (Peter Simons)](l/lukasiewicz.md)
 * [马丁·路德 Martin Luther (Robert Stern、Volker Leppin)](l/luther.md)
-  * [路德的哲学影响 Luther’s Influence on Philosophy (Robert Stern、Volker Leppin)](l/luther-influence.md)
+  * [路德对哲学的影响 Luther’s Influence on Philosophy (Robert Stern、Volker Leppin)](l/luther-influence.md)
 * [罗莎·卢森堡 Rosa Luxemburg (Lea Ypi)](l/luxemburg.md)
-* [华沙学派 Lvov-Warsaw School (Jan Woleński)](l/lvov-warsaw.md)
+* [利沃夫—华沙学派 Lvov-Warsaw School (Jan Woleński)](l/lvov-warsaw.md)
 * \*谎言与欺骗 lying and deception
   * [谎言与欺骗的定义 The Definition of Lying and Deception (James Edwin Mahon)](l/lying-definition.md)
 * [让-弗朗索瓦·利奥塔 Jean François Lyotard (Peter Gratton)](l/lyotard.md)
@@ -1618,14 +1618,14 @@
   * [伊斯兰思想对迈蒙尼德的影响 The Influence of Islamic Thought on Maimonides (Sarah Pessin)](m/maimonides-islamic.md)
 * [尼古拉·马勒伯朗士 Nicolas Malebranche (Tad Schmaltz)](m/malebranche.md)
   * \*情感理论——见情绪：17 和 18 世纪的情感理论 theory of emotion — see 17th and 18th Century Theories of Emotions
-  * [马勒伯朗士论上帝的观念和视觉 Malebranche’s Theory of Ideas and Vision in God (Lawrence Nolan)](m/malebranche-ideas.md)
+  * [马勒伯朗士的观念论与在上帝中看见 Malebranche’s Theory of Ideas and Vision in God (Lawrence Nolan)](m/malebranche-ideas.md)
 * [恩斯特·马利 Ernst Mally (Alexander Hieke、Gerhard Zecha、Hamid Taieb)](m/mally.md)
   * [恩斯特·马利的道义逻辑 Mally’s Deontic Logic (Gert-Jan Lokhorst、Stefania Centrone、Pierluigi Minari)](m/mally-deontic.md)
 * [伯纳德·曼德维尔 Bernard Mandeville (Mikko Tolonen、Robin Douglass)](m/mandeville.md)
 * [操纵的伦理 The Ethics of Manipulation (Robert Noggle)](e/ethics-manipulation.md)
-* [多的难题 The Problem of the Many (Brian Weatherson)](p/problem-of-many.md)
+* [多一问题 The Problem of the Many (Brian Weatherson)](p/problem-of-many.md)
 * [加布里埃尔·马塞尔 Gabriel (-Honoré) Marcel (Brian Treanor、Brendan Sweetman)](m/marcel.md)
-* [露丝·巴肯·马库斯 Ruth Barcan Marcus (Roberta Ballarin)](r/ruth-barcan-marcus.md)
+* [露丝·巴坎·马库斯 Ruth Barcan Marcus (Roberta Ballarin)](r/ruth-barcan-marcus.md)
 * [马可·奥勒留 Marcus Aurelius (Rachana Kamtekar)](m/marcus-aurelius.md)
 * [赫伯特·马尔库塞 Herbert Marcuse (Arnold Farr)](m/marcuse.md)
 * [卢克雷齐娅·马里内拉 Lucrezia Marinella (Marguerite Deslauriers)](l/lucrezia-marinella.md)
@@ -1641,7 +1641,7 @@
 * \*质能等价——见质能等价 mass/energy equivalence — see The Equivalence of Mass and Energy
 * \*物质名词 mass expressions
   * [物质名词的逻辑 The Logic of Mass Expressions (David Nicolas)](l/logic-massexpress.md)
-  * [物质名词的形而上学 The Metaphysics of Mass Expressions (Mark Steen)](m/metaphysics-massexpress.md)
+  * [物质名词表达的形而上学 The Metaphysics of Mass Expressions (Mark Steen)](m/metaphysics-massexpress.md)
 * [物质构成 Material Constitution (Ryan Wasserman)](m/material-constitution.md)
 * \*唯物主义——见物理主义 materialism — see physicalism
   * [取消唯物主义 Eliminative Materialism (William Ramsey)](m/materialism-eliminative.md)
@@ -1703,7 +1703,7 @@
   * \*三段论——见三段论：中世纪的三段论理论 syllogism — see Medieval Theories of the Syllogism
   * \*超越——见中世纪的超越理论 transcendentals — see Medieval Theories of Transcendentals
 * [亚历克修斯·迈农 Alexius Meinong (Johann Marek)](m/meinong.md)
-* [埃克哈特大师 Meister Eckhart (Amber L. Griffioen)](m/meister-eckhart.md)
+* [艾克哈特大师 Meister Eckhart (Amber L. Griffioen)](m/meister-eckhart.md)
 * [记忆 Memory (Kourken Michaelian、John Sutton)](m/memory.md)
   * [记忆的认识论问题 Epistemological Problems of Memory (Matthew Frise)](m/memory-episprob.md)
 * [孟子 Mencius (Bryan Van Norden)](m/mencius.md)
@@ -1712,7 +1712,7 @@
 * \*心理内容 mental content
   * [心理内容的因果理论 Causal Theories of Mental Content (Fred Adams、Ken Aizawa)](c/content-causal.md)
   * \*心灵外在主义——见心灵外在主义 externalism about the mind — see externalism about the mind
-  * [狭义心理内容 Narrow Mental Content (Curtis Brown)](c/content-narrow.md)
+  * [窄内容 Narrow Mental Content (Curtis Brown)](c/content-narrow.md)
   * [非概念性心理内容 Nonconceptual Mental Content (José Bermúdez、Arnon Cahen)](c/content-nonconceptual.md)
   * [心理内容的目的论 Teleological Theories of Mental Content (Peter Schulte、Karen Neander)](c/content-teleological.md)
 * [精神障碍（精神疾病） Mental Disorder (Illness) (Jennifer Radden、Jonathan Y. Tsou)](m/mental-disorder.md)
@@ -1723,27 +1723,27 @@
 * [分体论 Mereology (Achille Varzi)](m/mereology.md)
   * \*位置——见位置与分体论 Location and Mereology — see location and mereology
   * [中世纪分体论 Medieval Mereology (Andrew Arlig)](m/mereology-medieval.md)
-* [优绩主义 Meritocracy (Thomas Mulligan)](m/meritocracy.md)
+* [贤能政治 Meritocracy (Thomas Mulligan)](m/meritocracy.md)
 * [莫里斯·梅洛-庞蒂 Maurice Merleau-Ponty (Ted Toadvine)](m/merleau-ponty.md)
 * [马兰·梅森 Marin Mersenne (Philippe Hamou)](m/mersenne.md)
 * [元认识论 Metaepistemology (J. Adam Carter、Ernest Sosa)](m/metaepistemology.md)
 * [元伦理学 Metaethics (Geoff Sayre-McCord)](m/metaethics.md)
 * [元伦理学的规范性 Normativity in Metaethics (David Copp、Justin Morton)](n/normativity-metaethics.md)
 * [隐喻 Metaphor (David Hills)](m/metaphor.md)
-* [形而上学解释 Metaphysical Explanation (Andrew Brenner、Anna-Sofia Maurin、Alexander Skiles、Robin Stenwall、Naomi Thompson)](m/metaphysical-explanation.md)
+* [形而上学说明 Metaphysical Explanation (Andrew Brenner、Anna-Sofia Maurin、Alexander Skiles、Robin Stenwall、Naomi Thompson)](m/metaphysical-explanation.md)
 * [形而上学 Metaphysics (Peter van Inwagen、Meghan Sullivan、Sara Bernstein)](m/metaphysics.md)
   * [形而上学的实在论与反实在论 Realism and Anti-Realism about Metaphysics (Mark Balaguer)](r/realism-about-metaphysics.md)
 * \*16 世纪的形而上学 metaphysics in the 16th century
   * \*弗朗西斯科·苏亚雷斯——见弗朗西斯科·苏亚雷斯 Francisco Suárez — see Suárez, Francisco
-* [社会科学中的整体主义方法论 Methodological Holism in the Social Sciences (Julie Zahle)](h/holism-social.md)
+* [社会科学中的方法论整体主义 Methodological Holism in the Social Sciences (Julie Zahle)](h/holism-social.md)
 * \*墨西哥存在主义——见墨西哥存在主义 Mexican existentialism — see existentialism: Mexican
 * \*墨西哥 Mexico
   * [墨西哥哲学 Philosophy in Mexico (Guillermo Hurtado、Robert Eli Sanchez Jr.)](p/philosophy-mexico.md)
 * [微生物学哲学 Philosophy of Microbiology (Maureen A. O’Malley、Emily C. Parke)](m/microbiology.md)
 * [哈丽雅特·泰勒·密尔 Harriet Taylor Mill (Dale E. Miller)](h/harriet-mill.md)
 * [詹姆斯·密尔 James Mill (Terence Ball、Antis Loizides)](j/james-mill.md)
-* [约翰·斯图亚特·穆勒 John Stuart Mill (Christopher Macleod)](m/mill.md)
-  * [穆勒的伦理学和政治哲学 Mill’s Moral and Political Philosophy (David Brink)](m/mill-moral-political.md)
+* [约翰·斯图尔特·密尔 John Stuart Mill (Christopher Macleod)](m/mill.md)
+  * [密尔的伦理学和政治哲学 Mill’s Moral and Political Philosophy (David Brink)](m/mill-moral-political.md)
 * \*心灵 mind
   * [心灵计算理论 The Computational Theory of Mind (Michael Rescorla)](c/computational-mind.md)
   * \*中国哲学——见中国哲学：中国哲学中的心 Mind (Heart-Mind) in Chinese Philosophy — see Chinese Philosophy: mind (heart-mind)
@@ -1767,7 +1767,7 @@
 * \*模态逻辑——见逻辑学：模态逻辑 modal logic — see logic: modal
   * \*现代起源——见逻辑史：现代模态逻辑的起源 modern origins — see Modern Origins of Modal Logic
   * \*多模态逻辑的哲学方向——见多模态逻辑的哲学方向 philosophical aspects of multi-modal logic — see multi-modal logic, philosophical aspects of
-* [科学哲学中基于主体的模型 Agent-Based Modeling in the Philosophy of Science (Dunja Šešelja)](a/agent-modeling-philscience.md)
+* [科学哲学中基于主体的建模 Agent-Based Modeling in the Philosophy of Science (Dunja Šešelja)](a/agent-modeling-philscience.md)
 * [模式生物 Model Organisms (Michael Dietrich、Nedah Nemati)](m/model-organisms.md)
 * [科学模型 Models in Science (Roman Frigg、Stephan Hartmann)](m/models-science.md)
 * [模型论 Model Theory (Wilfrid Hodges、H. Dugald Macpherson)](m/model-theory.md)
@@ -1798,9 +1798,9 @@
 * [道德困境 Moral Dilemmas (Terrance McConnell)](m/moral-dilemmas.md)
 * [道德分歧 Moral Disagreement (Folke Tersman)](d/disagreement-moral.md)
 * [道德认识论 Moral Epistemology (Richmond Campbell)](m/moral-epistemology.md)
-  * [道德认识论中的先验主义 A Priorism in Moral Epistemology (Elijah Chudnoff)](m/moral-epistemology-a-priori.md)
+  * [道德认识论中的先天主义 A Priorism in Moral Epistemology (Elijah Chudnoff)](m/moral-epistemology-a-priori.md)
 * \*道德普遍主义——见道德普遍主义：道德特殊主义与道德普遍主义 moral generalism — see Moral Particularism and Moral Generalism
-* [道德直觉主义 Intuitionism in Ethics (Matthew S. Bedke)](i/intuitionism-ethics.md)
+* [伦理直觉主义 Intuitionism in Ethics (Matthew S. Bedke)](i/intuitionism-ethics.md)
 * \*道德 morality
   * [道德与演化生物学 Morality and Evolutionary Biology (William FitzPatrick)](m/morality-biology.md)
 * [道德的定义 The Definition of Morality (Joshua Gert、Bernard Gert)](m/morality-definition.md)
@@ -1811,7 +1811,7 @@
 * \*道德自然主义——见自然主义：道德自然主义 moral naturalism — see naturalism: moral
 * [道德非自然主义 Moral Non-Naturalism (Michael Ridge)](m/moral-non-naturalism.md)
 * [道德特殊主义 Moral Particularism (Jonathan Dancy)](m/moral-particularism.md)
-  * [道德特殊主义与道德普遍主义 Moral Particularism and Moral Generalism (Michael Ridge、Sean McKeever)](m/moral-particularism-generalism.md)
+  * [道德特殊主义与道德通则主义 Moral Particularism and Moral Generalism (Michael Ridge、Sean McKeever)](m/moral-particularism-generalism.md)
 * \*道德现象学——见现象学：道德现象学 moral phenomenology — see phenomenology: moral
 * \*道德心理学 moral psychology
   * [道德心理学的经验主义研究 Moral Psychology: Empirical Approaches (John Doris、Stephen Stich、Jonathan Phillips、Lachlan Walmsley)](m/moral-psych-emp.md)
@@ -1835,12 +1835,12 @@
 * \*动机 motivation
   * \*道德——见道德动机 moral — see moral motivation
 * [穆拉·萨德拉 Mulla Sadra (Sajjad Rizvi)](m/mulla-sadra.md)
-* [多模态逻辑的哲学方向 Philosophical Aspects of Multi-Modal Logic (Sonja Smets、Fernando Velázquez-Quesada)](p/phil-multimodallogic.md)
+* [多模态逻辑的哲学面向 Philosophical Aspects of Multi-Modal Logic (Sonja Smets、Fernando Velázquez-Quesada)](p/phil-multimodallogic.md)
 * [多元文化主义 Multiculturalism (Sarah Song)](m/multiculturalism.md)
 * [多重可实现性 Multiple Realizability (John Bickle)](m/multiple-realizability.md)
 * [艾丽丝·默多克 Iris Murdoch (Lawrence Blum)](m/murdoch.md)
 * \*音乐 music
-  * [西方音乐哲学史：古代至 History of Western Philosophy of Music: Antiquity to 1800 (Matteo Ravasio)](h/hist-westphilmusic-to-1800.md)
+  * [西方音乐哲学史：古代至 1800 年 History of Western Philosophy of Music: Antiquity to 1800 (Matteo Ravasio)](h/hist-westphilmusic-to-1800.md)
   * [西方音乐哲学史：自 1800 年以来 History of Western Philosophy of Music: since 1800 (Matteo Ravasio)](h/hist-westphilmusic-since-1800.md)
   * [音乐哲学 The Philosophy of Music (Andrew Kania)](m/music.md)
 * [神秘主义 Mysticism (Richard Jones、Jerome Gellman)](m/mysticism.md)
@@ -1873,10 +1873,10 @@
   * [自然法理论 Natural Law Theories (John Finnis)](n/natural-law-theories.md)
   * [纯粹法理论 The Pure Theory of Law (Andrei Marmor)](l/lawphil-theory.md)
 * \*新正理派——见早期现代印度的分析哲学 Navya-Nyāya — see Analytic Philosophy in Early Modern India
-* [必要条件和充分条件 Necessary and Sufficient Conditions (Andrew Brennan)](n/necessary-sufficient.md)
+* [充分必要条件 Necessary and Sufficient Conditions (Andrew Brennan)](n/necessary-sufficient.md)
 * [上帝和其他必然存在 God and Other Necessary Beings (Matthew Davidson)](g/god-necessary-being.md)
   * \*上帝——见上帝和其他必然存在 God and Other Necessary Beings — see God: and other necessary beings
-* [道德与政治哲学中的需求 Needs in Moral and Political Philosophy (Gillian Brock、David Miller)](n/needs.md)
+* [道德与政治哲学中的需要 Needs in Moral and Political Philosophy (Gillian Brock、David Miller)](n/needs.md)
 * [否定 Negation (Laurence R. Horn、Heinrich Wansing)](n/negation.md)
 * [黑人性 Négritude (Souleymane Bachir Diagne)](n/negritude.md)
 * [玄学 Neo-Daoism (Alan Chan)](n/neo-daoism.md)
@@ -1891,12 +1891,12 @@
   * [自然哲学的数学原理 Newton’s Philosophiae Naturalis Principia Mathematica (George Smith)](n/newton-principia.md)
   * [牛顿的哲学 Newton’s Philosophy (Andrew Janiak)](n/newton-philosophy.md)
   * [牛顿对空间、时间和运动的观点 Newton’s Views on Space, Time, and Motion (Robert Rynasiewicz)](n/newton-stm.md)
-* [奥特古的尼克拉 Nicholas of Autrecourt (Hans Thijssen)](a/autrecourt.md)
+* [奥特勒库尔的尼古拉 Nicholas of Autrecourt (Hans Thijssen)](a/autrecourt.md)
 * \*库萨的尼古拉——见库萨的尼古拉 Nicolas of Cusa — see Cusanus, Nicolaus \[Nicolas of Cusa\]
 * [弗里德里希·尼采 Friedrich Nietzsche (R. Lanier Anderson)](n/nietzsche.md)
   * [尼采的美学 Nietzsche’s Aesthetics (Timothy Stoll)](n/nietzsche-aesthetics.md)
   * [尼采的生平与著作 Nietzsche’s Life and Works (Robert Wicks)](n/nietzsche-life-works.md)
-  * [尼采的伦理与政治哲学 Nietzsche’s Moral and Political Philosophy (Brian Leiter)](n/nietzsche-moral-political.md)
+  * [尼采的道德与政治哲学 Nietzsche’s Moral and Political Philosophy (Brian Leiter)](n/nietzsche-moral-political.md)
 * [西田几多郎 Nishida Kitarō (John C. Maraldo)](n/nishida-kitaro.md)
 * \*意向对象——见埃德蒙德·胡塞尔 noema — see Edmund Husserl
 * \*唯名论 nominalism
@@ -1904,7 +1904,7 @@
   * \*数学哲学——见数学哲学：数学哲学中的唯名论 Nominalism in the Philosophy of Mathematics — see mathematics, philosophy of: nominalism
 * \*道德非自然主义——见道德非自然主义 non-naturalism, moral — see moral non-naturalism
 * \*非概念性内容——见非概念性心智内容 nonconceptual content — see Nonconceptual Mental Content
-* [非存在对象 Nonexistent Objects (Maria Reicher)](n/nonexistent-objects.md)
+* [不存在对象 Nonexistent Objects (Maria Reicher)](n/nonexistent-objects.md)
 * [非同一性问题 The Nonidentity Problem (M. A. Roberts)](n/nonidentity-problem.md)
 * \*正规型博弈 normal form games
   * \*分析权力的逻辑——见逻辑学：博弈中的权力推理 Reasoning About Power in Games — see logic: for analyzing power in normal form games
@@ -1917,7 +1917,7 @@
 * \*合作规范——见社会规范 norms of cooperation — see social norms
 * [约翰·诺里斯 John Norris (June Yang)](j/john-norris.md)
 * [虚无 Nothingness (Roy Sorensen)](n/nothingness.md)
-* [格奥尔格·菲利普·弗里德里希·弗莱赫尔·冯·哈登贝格（诺瓦利斯） Georg Friedrich Philipp von Hardenberg \[Novalis\] (Kristin Gjesdal)](n/novalis.md)
+* [格奥尔格·弗里德里希·菲利普·冯·哈登贝格（诺瓦利斯） Georg Friedrich Philipp von Hardenberg \[Novalis\] (Kristin Gjesdal)](n/novalis.md)
 * \*罗伯特·诺齐克 Nozick, Robert
   * [罗伯特·诺齐克的政治哲学 Robert Nozick’s Political Philosophy (Eric Mack)](n/nozick-political.md)
 * [阿帕梅亚的努梅尼乌斯 Numenius (George Karamanolis)](n/numenius.md)
@@ -1930,7 +1930,7 @@
   * \*科学——见科学客观性 scientific — see scientific objectivity
 * \*义务 obligation
   * \*法律——见法律义务和法律权威 legal — see legal obligation and authority
-* [中世纪的义务理论 Medieval Theories of Obligationes (Mikko Yrjönsuuri)](o/obligationes.md)
+* [中世纪的义务论辩理论 Medieval Theories of Obligationes (Mikko Yrjönsuuri)](o/obligationes.md)
 * \*义务 obligations
   * [特殊义务 Special Obligations (Diane Jeske、Jörg Löschke)](s/special-obligations.md)
 * [对自己的义务 Obligations to Oneself (Daniel Muñoz)](s/self-obligations.md)
@@ -1963,7 +1963,7 @@
 * [和平主义 Pacifism (Andrew Fiala)](p/pacifism.md)
 * [疼痛 Pain (Murat Aydede)](p/pain.md)
 * [托马斯·潘恩 Thomas Paine (Mark Philp)](p/paine.md)
-* [超泛神论 Panentheism (John Culp)](p/panentheism.md)
+* [万有在神论 Panentheism (John Culp)](p/panentheism.md)
 * [泛心论 Panpsychism (Philip Goff、William Seager、Sean Allen-Hermanson)](p/panpsychism.md)
 * [泛神论 Pantheism (William Mander)](p/pantheism.md)
 * \*悖论 paradox
@@ -1976,13 +1976,13 @@
   * \*圣彼得堡悖论——见圣彼得堡悖论 St. Petersburg paradox — see The St. Petersburg Paradox
   * \*悬疑——见悬疑悖论 The Paradox of Suspense — see suspense, paradox of
   * \*芝诺悖论——见爱利亚的芝诺：芝诺悖论 Zeno’s paradoxes — see Zeno of Elea: Zeno’s paradoxes
-  * [悖论与现代逻辑 Paradoxes and Contemporary Logic (Andrea Cantini、Riccardo Bruni)](p/paradoxes-contemporary-logic.md)
+  * [悖论与当代逻辑 Paradoxes and Contemporary Logic (Andrea Cantini、Riccardo Bruni)](p/paradoxes-contemporary-logic.md)
   * \*认知——见认知悖论 epistemic — see epistemic paradoxes
 * [悲剧悖论 Paradox of Tragedy (Jonathan Gilmore)](p/paradox-of-tragedy.md)
 * [为人父母和生育 Parenthood and Procreation (Elizabeth Brake、Joseph Millum)](p/parenthood.md)
 * [巴门尼德 Parmenides (John Palmer)](p/parmenides.md)
 * \*部分/整体——见分体论 part/whole — see mereology
-* [布莱士·帕斯卡 Blaise Pascal (Desmond Clarke、William Wood)](p/pascal.md)
+* [布莱兹·帕斯卡 Blaise Pascal (Desmond Clarke、William Wood)](p/pascal.md)
 * [帕斯卡的赌注 Pascal’s Wager (Alan Hájek)](p/pascal-wager.md)
 * [家长主义 Paternalism (Gerald Dworkin)](p/paternalism.md)
 * [爱国主义 Patriotism (Igor Primoratz)](p/patriotism.md)
@@ -1996,19 +1996,19 @@
 * \*知觉 perception
   * \*基于行动的感知理论——见基于行动的知觉理论 action-based theories — see action-based theories of perception
   * [听知觉 Auditory Perception (Casey O’Callaghan)](p/perception-auditory.md)
-  * [感知的内容 The Contents of Perception (Susanna Siegel)](p/perception-contents.md)
-  * [感知的析取理论 The Disjunctive Theory of Perception (Matthew Soteriou)](p/perception-disjunctive.md)
+  * [知觉的内容 The Contents of Perception (Susanna Siegel)](p/perception-contents.md)
+  * [知觉的析取理论 The Disjunctive Theory of Perception (Matthew Soteriou)](p/perception-disjunctive.md)
   * [知觉的认识论问题 Epistemological Problems of Perception (Jack Lyons)](p/perception-episprob.md)
-  * [知觉经验与知觉辩护 Perceptual Experience and Perceptual Justification (Nicholas Silins)](p/perception-justification.md)
+  * [知觉经验与知觉证成 Perceptual Experience and Perceptual Justification (Nicholas Silins)](p/perception-justification.md)
   * [知觉问题 The Problem of Perception (Tim Crane、Craig French)](p/perception-problem.md)
 * \*知觉学习——见知觉学习 perceptual learning — see learning, perceptual
 * [戈麦斯·佩雷拉 Gómez Pereira (José Manuel García Valverde)](g/gomez-pereira.md)
-* [伦理学和政治哲学中的完美主义 Perfectionism in Moral and Political Philosophy (Steven Wall)](p/perfectionism-moral.md)
+* [伦理学和政治哲学中的至善论 Perfectionism in Moral and Political Philosophy (Steven Wall)](p/perfectionism-moral.md)
 * \*持存——见时间部分 persistence — see temporal parts
 * [人格同一性 Personal Identity (Eric T. Olson)](i/identity-personal.md)
   * [人格同一性与伦理学 Personal Identity and Ethics (Annette Dufner)](i/identity-ethics.md)
 * [人格主义 Personalism (Thomas D. Williams、Jan Olof Bengtsson)](p/personalism.md)
-* [人际关系中的物品 Personal Relationship Goods (Anca Gheaus)](p/personal-relationship-goods.md)
+* [人际关系善 Personal Relationship Goods (Anca Gheaus)](p/personal-relationship-goods.md)
 * \*人格 personhood
   * \*古典印度哲学——见古典印度哲学：古典印度哲学中的人格 Personhood in Classical Indian Philosophy — see Indian Philosophy (Classical): personhood
 * \*人格——见人格同一性 persons — see personal identity
@@ -2020,12 +2020,12 @@
   * [道德现象学 Moral Phenomenology (John Drummond、Mark Timmons)](m/moral-phenomenology.md)
   * [慕尼黑学派和哥廷根学派的现象学 The Phenomenology of the Munich and Göttingen Circles (Alessandro Salice)](p/phenomenology-mg.md)
 * [慈善 Philanthropy (Theodore M. Lechterman、Emma Saunders-Hastings、Rob Reich)](p/philanthropy.md)
-* [总务长菲利普 Philip the Chancellor (Colleen McCluskey、Anthony Celano)](p/philip-chancellor.md)
+* [菲利普校长 Philip the Chancellor (Colleen McCluskey、Anthony Celano)](p/philip-chancellor.md)
 * [菲洛德穆 Philodemus (David Blank)](p/philodemus.md)
 * [菲洛劳斯 Philolaus (Carl Huffman)](p/philolaus.md)
 * [亚历山大里亚的斐洛 Philo of Alexandria (Carlos Lévy)](p/philo.md)
 * [拉里萨的斐洛 Philo of Larissa (Charles Brittain、Peter Osorio)](p/philo-larissa.md)
-* [约翰·菲洛波诺斯 John Philoponus (Christian Wildberg、Tommaso De Robertis)](p/philoponus.md)
+* [约翰·菲洛波努斯 John Philoponus (Christian Wildberg、Tommaso De Robertis)](p/philoponus.md)
 * \*生物学哲学 biology, philosophy of
   * [拉丁美洲的生物学哲学 Philosophy of Biology in Latin America (Pablo Lorenzano)](p/phil-bio-latin-america.md)
 * \*科学哲学 philosophy of science
@@ -2034,9 +2034,9 @@
 * [系统发生推断 Phylogenetic Inference (Matt Haber、Joel Velasco)](p/phylogenetic-inference.md)
 * [物理主义 Physicalism (Daniel Stoljar)](p/physicalism.md)
 * \*物理学 physics
-  * [物理实验 Experiment in Physics (Allan Franklin、Slobodan Perovic)](p/physics-experiment.md)
+  * [物理学中的实验 Experiment in Physics (Allan Franklin、Slobodan Perovic)](p/physics-experiment.md)
   * [物理学中的整体论和不可分离性 Holism and Nonseparability in Physics (Richard Healey、Henrique Gomes)](p/physics-holism.md)
-  * [物理学中的跨理论关系 Intertheory Relations in Physics (Patricia Palacios)](p/physics-interrelate.md)
+  * [物理学中的理论间关系 Intertheory Relations in Physics (Patricia Palacios)](p/physics-interrelate.md)
   * \*量子场论——见量子理论：量子场论 quantum field theory — see quantum theory: quantum field theory
   * [物理学中的结构主义 Structuralism in Physics (Heinz-Juergen Schmidt)](p/physics-structuralism.md)
   * [对称性与对称性破缺 Symmetry and Symmetry Breaking (Katherine Brading、Elena Castellani、Nicholas Teh)](s/symmetry-breaking.md)
@@ -2045,16 +2045,16 @@
 * [乔瓦尼·弗朗切斯科·皮科·德拉·米兰多拉 Giovanni Francesco [Gianfrancesco] Pico della Mirandola (Francesco Molinarolo)](g/gianfrancesco-pico.md)
 * [柏拉图 Plato (Richard Kraut)](p/plato.md)
   * [柏拉图的美学 Plato’s Aesthetics (Nickolas Pappas)](p/plato-aesthetics.md)
-  * [卡利克勒斯和塞拉西马柯 Callicles and Thrasymachus (Rachel Barney)](c/callicles-thrasymachus.md)
+  * [卡利克勒斯和色拉叙马霍斯 Callicles and Thrasymachus (Rachel Barney)](c/callicles-thrasymachus.md)
   * [柏拉图的《克拉底鲁篇》 Plato’s Cratylus (David Meißner)](p/plato-cratylus.md)
   * [柏拉图伦理学概述 Plato’s Ethics: An Overview (Dorothea Frede、Mi-Kyoung Lee)](p/plato-ethics.md)
-  * [在《理想国》中柏拉图的伦理学和政治学 Plato’s Ethics and Politics in The Republic (Eric Brown)](p/plato-ethics-politics.md)
+  * [柏拉图在《理想国》中的伦理学和政治学 Plato’s Ethics and Politics in The Republic (Eric Brown)](p/plato-ethics-politics.md)
   * [柏拉图论友爱与爱欲 Plato on Friendship and Eros (C. D. C. Reeve)](p/plato-friendship.md)
   * [柏拉图的《法律篇》 Plato’s Laws (Chris Bobonich、Katherine Meadows)](p/plato-laws.md)
   * [柏拉图在《智者篇》和《政治家篇》中的方法论与形而上学 Method and Metaphysics in Plato’s Sophist and Statesman (Mary-Louise Gill)](p/plato-sophstate.md)
   * [柏拉图中期的形而上学和认识论 Plato’s Middle Period Metaphysics and Epistemology (Allan Silverman)](p/plato-metaphysics.md)
-  * [柏拉图的秘所思 Plato’s Myths (Catalin Partenie)](p/plato-myths.md)
-  * [在《泰阿泰德篇》中柏拉图的认识论 Plato on Knowledge in the Theaetetus (Sophie-Grace Chappell、Francesco Verde)](p/plato-theaetetus.md)
+  * [柏拉图的神话 Plato’s Myths (Catalin Partenie)](p/plato-myths.md)
+  * [柏拉图论《泰阿泰德篇》中的知识 Plato on Knowledge in the Theaetetus (Sophie-Grace Chappell、Francesco Verde)](p/plato-theaetetus.md)
   * [柏拉图的《巴门尼德篇》 Plato’s Parmenides (Samuel Rickless)](p/plato-parmenides.md)
   * [柏拉图论修辞学和诗歌 Plato on Rhetoric and Poetry (Charles L. Griswold)](p/plato-rhetoric.md)
   * [柏拉图的短篇伦理学著作 Plato’s Shorter Ethical Works (Paul Woodruff)](p/plato-ethics-shorter.md)
@@ -2067,9 +2067,9 @@
 * \*多元主义 pluralism
   * \*宗教——见宗教多样性 religious — see Religious Diversity (Pluralism)
 * \*形式的多样性——见最著名的一对 plurality of forms — see binarium famosissimum
-* [多元量化 Plural Quantification (Øystein Linnebo)](p/plural-quant.md)
+* [复数量化 Plural Quantification (Øystein Linnebo)](p/plural-quant.md)
 * [普鲁塔克 Plutarch (George Karamanolis)](p/plutarch.md)
-* [亨利·庞加莱 Henri Poincaré (Gerhard Heinzmann、David Stump)](p/poincare.md)
+* [昂利·庞加莱 Henri Poincaré (Gerhard Heinzmann、David Stump)](p/poincare.md)
 * \*以撒·波尔卡尔——见以撒·波尔卡尔 Polgar, Isaac — see Isaac Polqar
 * [政治义务 Political Obligation (Richard Dagger、David Lefkowitz)](p/political-obligation.md)
 * \*政治哲学 political philosophy
@@ -2085,13 +2085,13 @@
 * \*色情 pornography
   * [色情与审查 Pornography and Censorship (Caroline West)](p/pornography-censorship.md)
 * [波菲利 Porphyry (Riccardo Chiaradonna、Eyjólfur Emilsson)](p/porphyry.md)
-* [吉安巴蒂斯塔·德拉·波尔塔 Giambattista della Porta (Sergius Kodera)](d/della-porta.md)
+* [焦万巴蒂斯塔·德拉·波尔塔 Giambattista della Porta (Sergius Kodera)](d/della-porta.md)
 * [《波尔·罗亚尔逻辑》（《逻辑或思维的艺术》） Port Royal Logic (Alan Nelson、Jill Buroker)](p/port-royal-logic.md)
-* [可能性主义与实在主义辩论 The Possibilism-Actualism Debate (Christopher Menzel)](p/possibilism-actualism.md)
+* [可能论与现实主义辩论 The Possibilism-Actualism Debate (Christopher Menzel)](p/possibilism-actualism.md)
 * [可能对象 Possible Objects (Takashi Yagisawa)](p/possible-objects.md)
 * [可能世界 Possible Worlds (Christopher Menzel)](p/possible-worlds.md)
 * [后现代主义 Postmodernism (Gary Aylesworth)](p/postmodernism.md)
-* [弗朗索瓦·普兰·德拉巴尔 François Poulain de la Barre (Martina Reuter)](f/francois-barre.md)
+* [弗朗索瓦·普兰·德·拉巴尔 François Poulain de la Barre (Martina Reuter)](f/francois-barre.md)
 * \*刺激贫乏论——见先天：先天与语言 poverty of the stimulus argument — see Innateness and Language
 * [实践理性 Practical Reason (R. Jay Wallace、Benjamin Kiesewetter)](p/practical-reason.md)
   * [中世纪的实践理性 Medieval Theories of Practical Reason (Anthony Celano)](p/practical-reason-med.md)
@@ -2103,7 +2103,7 @@
 * \*祷告 prayer
   * [祈求式祷告 Petitionary Prayer (Scott A. Davison)](p/petitionary-prayer.md)
 * \*低阶谓词演算——见逻辑学：经典逻辑 predicate calculus — see Classical Logic
-* [预测与迁就 Prediction versus Accommodation (Eric Christian Barnes)](p/prediction-accommodation.md)
+* [预测与顺应 Prediction versus Accommodation (Eric Christian Barnes)](p/prediction-accommodation.md)
 * \*预测主义——见预测与迁就 predictivism — see prediction versus accommodation
 * [偏好 Preferences (Sven Ove Hansson、Till Grüne-Yanoff)](p/preferences.md)
   * \*逻辑——见偏好逻辑 logic — see Preference Logic
@@ -2170,7 +2170,7 @@
   * [公共卫生伦理 Public Health Ethics (Ruth Faden、Justin Bernstein、Sirine Shebaya)](p/publichealth-ethics.md)
 * [公开性 Publicity (Axel Gosseries、Tom Parr)](p/publicity.md)
 * [公共理性 Public Reason (Jonathan Quong)](p/public-reason.md)
-* [普芬道夫的伦理学和政治哲学 Samuel Freiherr von Pufendorf (Michael Seidler)](p/pufendorf.md)
+* [塞缪尔·普芬道夫 Samuel Freiherr von Pufendorf (Michael Seidler)](p/pufendorf.md)
 * [法律惩罚 Legal Punishment (Zachary Hoskins、Antony Duff)](l/legal-punishment.md)
 * [皮浪 Pyrrho (Richard Bett)](p/pyrrho.md)
 * \*皮浪主义——见怀疑论：古代怀疑论 Pyrrhonism — see Ancient Skepticism
@@ -2212,7 +2212,7 @@
   * [量子逻辑和概率论 Quantum Logic and Probability Theory (Alexander Wilce)](q/qt-quantlog.md)
   * \*不确定性原理——见不确定性原理 The Uncertainty Principle — see Uncertainty Principle
 * [问题 Questions (Charles Cross、Floris Roelofsen)](q/questions.md)
-* [威拉德·冯·奥曼·蒯因 Willard Van Orman Quine (Peter Hylton、Gary Kemp)](q/quine.md)
+* [威拉德·范·奥曼·蒯因 Willard Van Orman Quine (Peter Hylton、Gary Kemp)](q/quine.md)
   * \*不可或缺性论证——见数学哲学：数学哲学中的不可或缺性论证 indispensability argument — see Indispensability Arguments in the Philosophy of Mathematics
   * [蒯因的新基础 Quine’s New Foundations (Thomas Forster)](q/quine-nf.md)
 * [引语 Quotation (Herman Cappelen、Ernest Lepore、Matthew McKeever)](q/quotation.md)
@@ -2222,7 +2222,7 @@
 * [种族 Race (Michael James、Adam Burgos)](r/race.md)
   * \*美学——见美学与种族 Aesthetics and Race — see aesthetics: and race
   * \*批判种族哲学——见批判种族哲学 Critical Philosophy of Race — see critical philosophy of race
-* [拉杜尔弗斯·布里托 Radulphus Brito (Ana María Mora-Márquez、Iacopo Costa)](r/radulphus-brito.md)
+* [拉杜尔夫·布里托 Radulphus Brito (Ana María Mora-Márquez、Iacopo Costa)](r/radulphus-brito.md)
 * [弗兰克·拉姆齐 Frank Ramsey (Fraser MacBride、Mathieu Marion、María José Frápolli、Dorothy Edgington、Edward Elliott、Sebastian Lutz、Jeffrey Paris)](r/ramsey.md)
   * [拉姆齐与代际福利经济学 Ramsey and Intergenerational Welfare Economics (Partha Dasgupta)](r/ramsey-economics.md)
 * [彼得吕斯·拉米斯 Petrus Ramus (Erland Sellberg)](r/ramus.md)
@@ -2230,15 +2230,15 @@
 * \*随机性 randomness
   * \*随机性与概率——见概率：机会与随机性 versus chance — see Chance versus Randomness
 * \*理性选择的规范理论 rational choice, normative
-  * [理性选择的规范理论：预期效用 Normative Theories of Rational Choice: Expected Utility (R. A. Briggs)](r/rationality-normative-utility.md)
-  * [理性选择的规范理论：预期效用的替代理论 Normative Theories of Rational Choice: Rivals to Expected Utility (Lara Buchak)](r/rationality-normative-nonutility.md)
+  * [理性选择的规范理论：期望效用 Normative Theories of Rational Choice: Expected Utility (R. A. Briggs)](r/rationality-normative-utility.md)
+  * [理性选择的规范理论：期望效用的替代理论 Normative Theories of Rational Choice: Rivals to Expected Utility (Lara Buchak)](r/rationality-normative-nonutility.md)
 * [早期近代理性主义 Early Modern Rationalism (Peter West、Kevin Lower、Natalia Strok、Pedro Pricladnitzky、Fabio Malfara、Manuel Fasko、Christopher P. Noble)](r/rationalism-early-modern.md)
 * [理性主义与经验主义 Rationalism vs. Empiricism (Peter Markie、M. Folescu)](r/rationalism-empiricism.md)
 * \*理性 rationality
   * \*贝叶斯主义——见认识论：贝叶斯认识论 Bayesian — see Bayesian Epistemology
   * \*有限性——见有限理性 bounded — see bounded rationality
   * \*博弈论的认识论基础——见博弈论：博弈论的认识论基础 epistemic foundations of game theory — see game theory: epistemic foundations of
-  * [科学理性的历史主义 Historicist Theories of Scientific Rationality (Thomas Nickles)](r/rationality-historicist.md)
+  * [科学合理性的历史主义理论 Historicist Theories of Scientific Rationality (Thomas Nickles)](r/rationality-historicist.md)
   * [工具理性 Instrumental Rationality (Niko Kolodny、John Brunero)](r/rationality-instrumental.md)
   * [结构理性 Structural Rationality (Benjamin Kiesewetter、Alex Worsnip)](r/rationality-structural.md)
 * [宝称 Ratnakīrti (Patrick McAllister)](r/ratnakirti.md)
@@ -2248,30 +2248,30 @@
   * \*道德——见道德实在论 moral — see moral realism
   * \*国际关系中的政治现实主义——见政治现实主义：国际关系中的政治现实主义 political, in international relations — see Political Realism in International Relations
   * \*结构实在论——见结构实在论 structural — see structural realism
-  * [科学实在论和理论变革 Realism and Theory Change in Science (Stathis Psillos)](r/realism-theory-change.md)
+  * [实在论与科学中的理论变革 Realism and Theory Change in Science (Stathis Psillos)](r/realism-theory-change.md)
 * \*理性与宗教承诺——见理性与宗教承诺 reason and religious commitment — see religious commitment and reason
 * \*推理 reasoning
   * [自动推理 Automated Reasoning (Frederic Portoraro)](r/reasoning-automated.md)
   * \*类比——见类比与类比推理 by analogy — see analogy and analogical reasoning
-  * [可辩驳推理 Defeasible Reasoning (Robert Koons)](r/reasoning-defeasible.md)
+  * [可废止推理 Defeasible Reasoning (Robert Koons)](r/reasoning-defeasible.md)
   * [道德推理 Moral Reasoning (Henry S. Richardson)](r/reasoning-moral.md)
 * \*行动的理由 reasons for action
-  * [行动的原因：行动者中立与行动者相关 Reasons for Action: Agent-Neutral vs. Agent-Relative (Michael Ridge)](r/reasons-agent.md)
+  * [行动的理由：行动者中立与行动者相关 Reasons for Action: Agent-Neutral vs. Agent-Relative (Michael Ridge)](r/reasons-agent.md)
   * [行动的理由：内在或外在 Reasons for Action: Internal vs. External (Stephen Finlay、Mark Schroeder)](r/reasons-internal-external.md)
-  * [行动的理由：正当性、动机、解释 Reasons for Action: Justification, Motivation, Explanation (Maria Alvarez、Jonathan Way)](r/reasons-just-vs-expl.md)
+  * [行动的理由：辩护、动机、解释 Reasons for Action: Justification, Motivation, Explanation (Maria Alvarez、Jonathan Way)](r/reasons-just-vs-expl.md)
 * [承认 Recognition (Mattias Iser)](r/recognition.md)
 * [和解 Reconciliation (Linda Radzik、Colleen Murphy)](r/reconciliation.md)
 * [递归函数 Recursive Functions (Walter Dean、Alberto Naibo)](r/recursive-functions.md)
 * [再分配 Redistribution (Christian Barry)](r/redistribution.md)
-* [科学还原论 Scientific Reduction (Raphael van Riel、Robert Van Gulick)](s/scientific-reduction.md)
+* [科学还原 Scientific Reduction (Raphael van Riel、Robert Van Gulick)](s/scientific-reduction.md)
   * [生物学中的还原论 Reductionism in Biology (Ingo Brigandt、Alan Love)](r/reduction-biology.md)
   * \*物理学——见物理学：物理学中的跨理论关系 Intertheory Relations in Physics — see physics: intertheory relations in
 * [指称 Reference (Eliot Michaelson)](r/reference.md)
 * [反思平衡 Reflective Equilibrium (Carl Knight)](r/reflective-equilibrium.md)
 * [亨利·雷吉乌斯 Henricus Regius (Desmond Clarke、Erik-Jan Bos)](h/henricus-regius.md)
 * [奥古斯特·威廉·雷贝格 August Wilhelm Rehberg (Frederick C. Beiser)](a/august-rehberg.md)
-* [汉斯·赖兴巴赫 Hans Reichenbach (Clark Glymour、Frederick Eberhardt)](r/reichenbach.md)
-  * [汉斯·赖兴巴赫的共同原因原理 Reichenbach’s Common Cause Principle (Christopher Hitchcock、Miklós Rédei)](p/physics-Rpcc.md)
+* [汉斯·赖欣巴哈 Hans Reichenbach (Clark Glymour、Frederick Eberhardt)](r/reichenbach.md)
+  * [汉斯·赖欣巴哈的共同原因原理 Reichenbach’s Common Cause Principle (Christopher Hitchcock、Miklós Rédei)](p/physics-Rpcc.md)
 * [托马斯·里德 Thomas Reid (Ryan Nichols、Gideon Yaffe)](r/reid.md)
   * [里德的伦理学 Reid’s Ethics (Terence Cuneo)](r/reid-ethics.md)
   * [里德论记忆与人格同一性 Reid on Memory and Personal Identity (Rebecca Copenhaver)](r/reid-memory-identity.md)
@@ -2311,7 +2311,7 @@
 * \*责任 responsibility
   * [集体责任 Collective Responsibility (Marion Smiley)](c/collective-responsibility.md)
 * \*应报正义——见正义：应报正义 retributive justice — see justice: retributive
-* [神启 Divine Revelation (Mats Wahlberg)](d/divine-revelation.md)
+* [启示 Divine Revelation (Mats Wahlberg)](d/divine-revelation.md)
 * [反推数学 Reverse Mathematics (Benedict Eastaugh)](r/reverse-mathematics.md)
 * [革命 Revolution (Allen Buchanan、Alexander Motchoulski)](r/revolution.md)
 * [诡辩家理查德 Richard the Sophister (Paul Streveler)](r/richard-sophister.md)
@@ -2332,7 +2332,7 @@
 * \*角色义务——见义务：特殊义务 role obligations — see obligations: special
 * [理查德·罗蒂 Richard Rorty (Bjørn Ramberg、Susan Dieleman)](r/rorty.md)
 * [欧根·罗森斯托克-胡絮 Eugen Rosenstock-Huessy (Wayne Cristaudo)](r/rosenstock-huessy.md)
-* [弗朗茨·罗森茨威格 Franz Rosenzweig (Benjamin Pollock)](r/rosenzweig.md)
+* [弗朗茨·罗森茨维格 Franz Rosenzweig (Benjamin Pollock)](r/rosenzweig.md)
 * [安东尼奥·罗斯米尼 Antonio Rosmini (Denis Cleary)](a/antonio-rosmini.md)
 * [威廉·大卫·罗斯 William David Ross (Anthony Skelton)](w/william-david-ross.md)
 * [让-雅克·卢梭 Jean Jacques Rousseau (Christopher Bertram)](r/rousseau.md)
@@ -2341,7 +2341,7 @@
 * \*理查德·鲁弗斯——见诡辩家理查德 Rufus, Richard — see Richard the Sophister
 * [遵循规则与意向性 Rule-Following and Intentionality (Alexander Miller、Olivia Sultanescu)](r/rule-following.md)
 * \*规则后果主义——见结果主义：规则后果主义 rule consequentialism — see consequentialism: rule
-* [法治与程序正义 The Rule of Law (Kristen Rundle、Jeremy Waldron)](r/rule-of-law.md)
+* [法治 The Rule of Law (Kristen Rundle、Jeremy Waldron)](r/rule-of-law.md)
 * [伯特兰·罗素 Bertrand Russell (Andrew David Irvine)](r/russell.md)
   * \*逻辑原子主义——见逻辑原子主义：罗素的逻辑原子主义 logical atomism — see Russell’s Logical Atomism
   * [罗素的伦理学 Russell’s Moral Philosophy (Charles Pigden)](r/russell-moral.md)
@@ -2358,13 +2358,13 @@
 * [韦斯利·萨蒙 Wesley Salmon (Maria Carla Galavotti)](w/wesley-salmon.md)
 * [弗朗西斯科·桑切斯 Francisco Sanches (Rolando Pérez)](f/francisco-sanches.md)
 * [商羯罗 Śaṅkara (Neil Dalal)](s/shankara.md)
-* [乔治·桑塔亚纳 George Santayana (Herman Saatkamp、Martin Coleman)](s/santayana.md)
+* [乔治·桑塔亚那 George Santayana (Herman Saatkamp、Martin Coleman)](s/santayana.md)
 * [让-保罗·萨特 Jean-Paul Sartre (Jack Reynolds、Pierre-Jean Renaudie)](s/sartre.md)
 * \*怀疑论——见怀疑论 scepticism — see skepticism
 * [马克斯·舍勒 Max Scheler (Zachary Davis、Anthony Steinbock)](s/scheler.md)
 * [弗里德里希·威廉·约瑟夫·冯·谢林 Friedrich Wilhelm Joseph von Schelling (Andrew Bowie)](s/schelling.md)
 * [图式 Schema (John Corcoran、Idris Samawi Hamid)](s/schema.md)
-* [约翰·克里斯托弗·弗里德里希·冯·席勒 Friedrich Schiller (Lydia L. Moland)](s/schiller.md)
+* [弗里德里希·席勒 Friedrich Schiller (Lydia L. Moland)](s/schiller.md)
 * [奥古斯特·威廉·冯·施莱格尔 August Wilhelm von Schlegel (Katia D. Hay)](s/schlegel-aw.md)
 * [弗里德里希·施莱格尔 Friedrich Schlegel (Allen Speight)](s/schlegel.md)
 * [弗里德里希·丹尼尔·恩斯特·施莱尔马赫 Friedrich Daniel Ernst Schleiermacher (Michael Forster)](s/schleiermacher.md)
@@ -2380,7 +2380,7 @@
 * \*科学 science
   * \*科学模型——见科学模型 Models in Science — see models in science
   * [科学与伪科学 Science and Pseudo-Science (Sven Ove Hansson)](p/pseudo-science.md)
-  * [科学中理论与观察 Theory and Observation in Science (Nora Mills Boyd、James Bogen)](s/science-theory-observation.md)
+  * [科学中的理论与观察 Theory and Observation in Science (Nora Mills Boyd、James Bogen)](s/science-theory-observation.md)
   * [统一科学 The Unity of Science (Jordi Cat)](s/scientific-unity.md)
 * [科学发现 Scientific Discovery (Jutta Schickore)](s/scientific-discovery.md)
   * [20 世纪的科学解释理论 20th Century Theories of Scientific Explanation (James Woodward、Lauren Ross)](s/scientific-explanation-20th.md)
@@ -2419,18 +2419,18 @@
   * [自我意识的现象学方法 Phenomenological Approaches to Self-Consciousness (Shaun Gallagher、Dan Zahavi)](s/self-consciousness-phenomenological.md)
 * [自我欺骗 Self-Deception (Ian Deweese-Boyd)](s/self-deception.md)
 * [自卫 Self-Defense (Helen Frowe、Jonathan Parry)](s/self-defense.md)
-* [认识论上的自我怀疑 Epistemic Self-Doubt (Sherrilyn Roush)](e/epistemic-self-doubt.md)
+* [认知上的自我怀疑 Epistemic Self-Doubt (Sherrilyn Roush)](e/epistemic-self-doubt.md)
 * [自我认识 Self-Knowledge (Brie Gertler、Matt Duncan)](s/self-knowledge.md)
   * \*外在主义——见外在主义：外在主义与自我认识 Externalism and Self-Knowledge — see externalism: and self-knowledge
 * [自我定位信念 Self-Locating Beliefs (Andy Egan、Michael G. Titelbaum)](s/self-locating-beliefs.md)
-* [自我指涉 Self-Reference and Paradox (Thomas Bolander)](s/self-reference.md)
+* [自我指涉与悖论 Self-Reference and Paradox (Thomas Bolander)](s/self-reference.md)
 * \*自尊——见尊重 self-respect — see respect
 * [威尔弗里德·塞拉斯 Wilfrid Sellars (Willem deVries、Carl Sachs)](s/sellars.md)
 * \*语义整体论——见意义整体论 semantic holism — see meaning holism
 * \*语义 semantics
   * \*默认——见语义和语用中的默认 Defaults in Semantics and Pragmatics — see defaults in semantics and pragmatics
   * [动态语义 Dynamic Semantics (Rick Nouwen、Adrian Brasoveanu、Jan van Eijck、Albert Visser)](d/dynamic-semantics.md)
-  * [蒙太古语义学 Montague Semantics (Theo M. V. Janssen、Thomas Ede Zimmermann)](m/montague-semantics.md)
+  * [蒙塔古语义学 Montague Semantics (Theo M. V. Janssen、Thomas Ede Zimmermann)](m/montague-semantics.md)
   * [证明论语义 Proof-Theoretic Semantics (Peter Schroeder-Heister)](p/proof-theoretic-semantics.md)
   * \*手语语义学——见手语语义学 Sign Language Semantics — see sign language semantics
   * [二维语义学 Two-Dimensional Semantics (Laura Schroeter)](t/two-dimensional-semantics.md)
@@ -2442,15 +2442,15 @@
 * \*道德情感主义——见道德情感主义 sentimentalism, moral — see moral sentimentalism
 * [集合论 Set Theory (Joan Bagaria)](s/set-theory.md)
   * [替代性公理集合论 Alternative Axiomatic Set Theories (M. Randall Holmes)](s/settheory-alternative.md)
-  * [集合论：构造主义和直觉主义 Set Theory: Constructive and Intuitionistic ZF (Laura Crosilla)](s/set-theory-constructive.md)
+  * [集合论：构造性与直觉主义的 ZF 理论 Set Theory: Constructive and Intuitionistic ZF (Laura Crosilla)](s/set-theory-constructive.md)
   * [集合论：连续统假设 The Continuum Hypothesis (Peter Koellner)](c/continuum-hypothesis.md)
-  * [集合论：集合论的早期发展 The Early Development of Set Theory (José Ferreirós)](s/settheory-early.md)
-  * [大基数与独立性 Independence and Large Cardinals (Peter Koellner)](i/independence-large-cardinals.md)
+  * [集合论的早期发展 The Early Development of Set Theory (José Ferreirós)](s/settheory-early.md)
+  * [独立性与大基数 Independence and Large Cardinals (Peter Koellner)](i/independence-large-cardinals.md)
   * [大基数与决定性 Large Cardinals and Determinacy (Peter Koellner)](l/large-cardinals-determinacy.md)
   * [非良基集合论 Non-wellfounded Set Theory (Lawrence S. Moss)](n/nonwellfounded-set-theory.md)
   * [策梅洛的公理化集合论 Zermelo’s Axiomatization of Set Theory (Michael Hallett)](z/zermelo-set-theory.md)
-* [性与全性 Sex and Sexuality (Raja Halwani)](s/sex-sexuality.md)
-* [塞克斯都·恩披里克 Sextus Empiricus (Benjamin Morison)](s/sextus-empiricus.md)
+* [性与性特质 Sex and Sexuality (Raja Halwani)](s/sex-sexuality.md)
+* [塞克斯都·恩披里柯 Sextus Empiricus (Benjamin Morison)](s/sextus-empiricus.md)
 * [沙夫茨伯里伯爵（第三代沙夫茨伯里伯爵安东尼·阿什利-柯柏） Lord Shaftesbury \[Anthony Ashley Cooper, 3rd Earl of Shaftesbury\] (Michael B. Gill)](s/shaftesbury.md)
 * [约翰·夏普 Johannes Sharpe (Alessandro Conti)](s/sharpe.md)
 * [玛丽·谢泼德 Mary Shepherd (Martha Bolton)](m/mary-shepherd.md)
@@ -2462,13 +2462,13 @@
   * [神圣单纯性 Divine Simplicity (William F. Vallicella)](d/divine-simplicity.md)
 * [辛普利修斯 Simplicius (Christoph Helmig)](s/simplicius.md)
 * [辛普森悖论 Simpson’s Paradox (Jan Sprenger、Naftali Weinberger)](p/paradox-simpson.md)
-* [科学中的计算机模拟 Computer Simulations in Science (Eric Winsberg、Ramon Alvarado)](s/simulations-science.md)
+* [科学中的计算机仿真 Computer Simulations in Science (Eric Winsberg、Ramon Alvarado)](s/simulations-science.md)
 * [基督教思想中的罪 Sin in Christian Thought (Kevin Timpe)](s/sin-christian.md)
 * \*单称词项 singular terms
   * [中世纪的单称词项理论 Medieval Theories of Singular Terms (Julie Brumberg-Chaumont、E. Jennifer Ashworth)](s/singular-terms-medieval.md)
 * \*情境 situations
-  * [自然语言语义学的情境 Situations in Natural Language Semantics (Angelika Kratzer)](s/situations-semantics.md)
-* [怀疑论式有神论 Skeptical Theism (Timothy Perrine)](s/skeptical-theism.md)
+  * [自然语言语义学中的情境 Situations in Natural Language Semantics (Angelika Kratzer)](s/situations-semantics.md)
+* [怀疑论有神论 Skeptical Theism (Timothy Perrine)](s/skeptical-theism.md)
 * [怀疑论 Skepticism (Juan Comesaña、Peter Klein)](s/skepticism.md)
   * [道德责任怀疑论 Skepticism About Moral Responsibility (Gregg Caruso)](s/skepticism-moral-responsibility.md)
   * [古代怀疑论 Ancient Skepticism (Katja Vogt)](s/skepticism-ancient.md)
@@ -2478,7 +2478,7 @@
   * \*道德——见道德怀疑论 moral — see moral skepticism
 * \*斯科伦悖论——见悖论：斯科伦悖论 Skolem’s paradox — see paradox: Skolem’s
 * \*亚当·斯密——见苏格兰哲学：18 世纪苏格兰哲学 Smith, Adam — see Scottish Philosophy in the 18th Century
-  * [亚当·斯密的伦理学和政治哲学 Adam Smith’s Moral and Political Philosophy (Samuel Fleischacker)](s/smith-moral-political.md)
+  * [亚当·斯密的道德与政治哲学 Adam Smith’s Moral and Political Philosophy (Samuel Fleischacker)](s/smith-moral-political.md)
 * [社会选择理论 Social Choice Theory (Christian List)](s/social-choice.md)
 * \*社会认知 social cognition
   * \*动物——见动物社会认知 animal — see Animal Social Cognition
@@ -2493,22 +2493,22 @@
 * [网络社交与伦理学 Social Networking and Ethics (Shannon Vallor)](e/ethics-social-networking.md)
 * [社会规范 Social Norms (Cristina Bicchieri、Ryan Muldoon、Alessandro Sontuoso)](s/social-norms.md)
 * [社会本体论 Social Ontology (Brian Epstein)](s/social-ontology.md)
-* [社会程序的形式化进路 Formal Approaches to Social Procedures (Jan van Eijck、Rineke (L.C.) Verbrugge)](s/social-procedures.md)
+* [社会程序的形式化进路 Formal Approaches to Social Procedures (Jan van Eijck、Rineke (L.C.) Verbrugge、Dominik Klein)](s/social-procedures.md)
 * [社会生物学 Sociobiology (Catherine Driscoll)](s/sociobiology.md)
 * [苏格拉底 Socrates (Debra Nails、S. Sara Monoson)](s/socrates.md)
 * [社会与政治哲学中的团结 Solidarity in Social and Political Philosophy (Andrea Sangiovanni、Juri Viehoff)](s/solidarity.md)
 * [索菲·德·格鲁希 Sophie de Grouchy (Sandrine Berges)](s/sophie-de-grouchy.md)
-* [诡辩 Sophismata (Fabienne Pironet、Joke Spruyt)](s/sophismata.md)
+* [诡辩题 Sophismata (Fabienne Pironet、Joke Spruyt)](s/sophismata.md)
 * [智者 The Sophists (C.C.W. Taylor、Mi-Kyoung Lee)](s/sophists.md)
 * [堆垛悖论 Sorites Paradox (Diana Raffman、Dominic Hyde)](s/sorites-paradox.md)
-* [类别 Sortals (Max A. Freund、Richard E. Grandy)](s/sortals.md)
+* [种类词 Sortals (Max A. Freund、Richard E. Grandy)](s/sortals.md)
 * [古代灵魂理论 Ancient Theories of Soul (Hendrik Lorenz)](a/ancient-soul.md)
 * [声音 Sounds (Roberto Casati、Jerome Dokic、Elvira Di Bona)](s/sounds.md)
 * [主权 Sovereignty (Daniel Philpott)](s/sovereignty.md)
 * \*时空 space and time
-  * [经典理论中的空间与运动的绝对性与相对性 Absolute and Relational Space and Motion: Classical Theories (Carl Hoefer、Nick Huggett、James Read)](s/spacetime-theories-classical.md)
-  * [后牛顿理论中的空间与运动的绝对性与相对性 Absolute and Relational Space and Motion: Post-Newtonian Theories (Nick Huggett、Carl Hoefer、James Read)](s/spacetime-theories.md)
-  * [现代物理学中的存在与变化 Being and Becoming in Modern Physics (Steven Savitt)](s/spacetime-bebecome.md)
+  * [空间与运动的绝对论与关系论：经典理论 Absolute and Relational Space and Motion: Classical Theories (Carl Hoefer、Nick Huggett、James Read)](s/spacetime-theories-classical.md)
+  * [空间与运动的绝对论与关系论：后牛顿理论 Absolute and Relational Space and Motion: Post-Newtonian Theories (Nick Huggett、Carl Hoefer、James Read)](s/spacetime-theories.md)
+  * [现代物理学中的存在与生成 Being and Becoming in Modern Physics (Steven Savitt)](s/spacetime-bebecome.md)
   * [同时性的约定性 Conventionality of Simultaneity (Allen Janis)](s/spacetime-convensimul.md)
   * [空穴论证 The Hole Argument (John D. Norton、Oliver Pooley、James Read)](s/spacetime-holearg.md)
   * [空间与时间：惯性系 Space and Time: Inertial Frames (Robert DiSalle)](s/spacetime-iframes.md)
@@ -2528,17 +2528,17 @@
   * [斯宾诺莎的心理学理论 Spinoza’s Psychological Theory (Michael LeBuffe)](s/spinoza-psychological.md)
   * [斯宾诺莎的属性理论 Spinoza’s Theory of Attributes (Noa Shein)](s/spinoza-attributes.md)
 * [体育哲学 Philosophy of Sport (John William Devine、Francisco Javier Lopez Frias)](s/sport.md)
-* [传统逻辑方阵 The Traditional Square of Opposition (Terence Parsons、Graziana Ciola)](s/square.md)
+* [传统对当方阵 The Traditional Square of Opposition (Terence Parsons、Graziana Ciola)](s/square.md)
 * [室利笈多 Śrīgupta (Allison Aitken)](s/srigupta.md)
-* [曷利沙 Śrīharṣa (Nilanjan Das)](s/sriharsa.md)
+* [室利诃奢 Śrīharṣa (Nilanjan Das)](s/sriharsa.md)
 * [圣彼得堡悖论 The St. Petersburg Paradox (Martin Peterson)](p/paradox-stpetersburg.md)
 * [事态 States of Affairs (Mark Textor)](s/states-of-affairs.md)
 * \*统计物理学 statistical physics
   * [玻尔兹曼在统计物理学方面的研究 Boltzmann’s Work in Statistical Physics (Jos Uffink)](s/statphys-Boltzmann.md)
   * [统计力学哲学 Philosophy of Statistical Mechanics (Roman Frigg、Charlotte Werndl)](s/statphys-statmech.md)
 * [统计学哲学 Philosophy of Statistics (Jan-Willem Romeijn)](s/statistics.md)
-* [苏珊·斯泰宾 Susan Stebbing (Michael Beaney、Siobhan Chapman)](s/stebbing.md)
-* [埃迪特·施泰因 Edith Stein (Thomas Szanto、Dermot Moran)](s/stein.md)
+* [苏珊·斯特宾 Susan Stebbing (Michael Beaney、Siobhan Chapman)](s/stebbing.md)
+* [艾迪特·施泰因 Edith Stein (Thomas Szanto、Dermot Moran)](s/stein.md)
 * \*干细胞研究的伦理问题——见生物医学伦理学：干细胞研究的伦理问题 Ethics of Stem Cell Research — see ethics, biomedical: stem cell research
 * [查尔斯·莱斯利·史蒂文森 Charles Leslie Stevenson (Daniel Boisvert、Teemu Toppinen)](s/stevenson.md)
 * \*杜格尔·斯图尔特——见苏格兰哲学：18 世纪苏格兰哲学 Stewart, Dugald — see Scottish Philosophy in the 18th Century
@@ -2564,19 +2564,19 @@
   * [道德随附性 Supervenience in Ethics (Tristram McPherson)](s/supervenience-ethics.md)
 * \*预先指示和替代决策——见预先指示和替代决策 surrogate decision-making for incompetent individuals — see advance directives
 * [玛格丽特·苏斯曼 Margarete Susman (Willi Goetschel)](s/susman-margarete.md)
-* [悬疑悖论 The Paradox of Suspense (Aaron Smuts)](p/paradox-suspense.md)
+* [悬念悖论 The Paradox of Suspense (Aaron Smuts)](p/paradox-suspense.md)
 * \*三段论 syllogism
   * [中世纪的三段论理论 Medieval Theories of the Syllogism (Henrik Lagerlund)](m/medieval-syllogism.md)
 * [理查德·西尔万（理查德·劳特利） Richard Sylvan \[Routley\] (Dominic Hyde、Filippo Casati、Zach Weber)](s/sylvan-routley.md)
 * \*对称性与对称性破缺——见物理学：对称性与对称性破缺 symmetry and symmetry breaking — see physics: symmetry and symmetry breaking
 * \*综合——见分析/综合的区别 synthetic — see The Analytic/Synthetic Distinction
 * [西里阿努斯 Syrianus (Roberto Granieri、Christian Wildberg)](s/syrianus.md)
-* [系统与合成生物哲学 Philosophy of Systems and Synthetic Biology (Sara Green)](s/systems-synthetic-biology.md)
+* [系统生物学与合成生物学哲学 Philosophy of Systems and Synthetic Biology (Sara Green)](s/systems-synthetic-biology.md)
 
 ## T
 
 * \*道家/道教——见道家/道教 Taoism — see Daoism
-* [阿尔弗莱德·塔尔斯基 Alfred Tarski (Mario Gómez-Torrente)](t/tarski.md)
+* [阿尔弗雷德·塔尔斯基 Alfred Tarski (Mario Gómez-Torrente)](t/tarski.md)
   * [塔尔斯基的真之定义 Tarski’s Truth Definitions (Wilfrid Hodges)](t/tarski-truth.md)
 * [尼古拉斯·塔雷路斯 Nicolaus Taurellus (Andreas Blank)](t/taurellus.md)
 * [税收 Taxation (Adam Kern)](t/taxation.md)
@@ -2589,7 +2589,7 @@
 * [贝尔纳迪诺·特莱西奥 Bernardino Telesio (Michaela Boenke)](t/telesio.md)
 * \*时间意识——见意识：时间意识 temporal consciousness — see consciousness: temporal
 * [时间部分 Temporal Parts (Katherine Hawley)](t/temporal-parts.md)
-* [时态与体态 Tense and Aspect (Friedrich Hamm、Oliver Bott)](t/tense-aspect.md)
+* [时态与体貌 Tense and Aspect (Friedrich Hamm、Oliver Bott)](t/tense-aspect.md)
 * \*词项属性 terms, properties of
   * [中世纪词项属性理论 Medieval Theories: Properties of Terms (Stephen Read)](m/medieval-terms.md)
 * [领土权利与领土正义 Territorial Rights and Territorial Justice (Margaret Moore)](t/territorial-rights.md)
@@ -2608,15 +2608,15 @@
 * [神义论 Theodicies (Laura W. Ekstrom)](t/theodicies.md)
 * [自然神学与自然宗教 Natural Theology and Natural Religion (Andrew Chignell、Derk Pereboom)](n/natural-theology.md)
 * [亚里士多德的神学 The Theology of Aristotle (Peter Adamson)](t/theology-aristotle.md)
-* [泰奥弗拉斯特 Theophrastus (Katerina Ierodiakonou)](t/theophrastus.md)
+* [特奥弗拉斯托斯 Theophrastus (Katerina Ierodiakonou)](t/theophrastus.md)
 * [科学中的理论术语 Theoretical Terms in Science (Holger Andreas)](t/theoretical-terms-science.md)
 * [厚伦理概念 Thick Ethical Concepts (Pekka Väyrynen)](t/thick-ethical-concepts.md)
 * [埃尔福特的托马斯 Thomas of Erfurt (Jack Zupko)](e/erfurt.md)
-* [亨利·戴维·梭罗 Henry David Thoreau (Rick Anthony Furtak)](t/thoreau.md)
+* [亨利·大卫·梭罗 Henry David Thoreau (Rick Anthony Furtak)](t/thoreau.md)
 * \*联想主义的思维理论——见联想主义的思维理论 Associationist Theories of Thought — see associationist theories of thought
 * [思想实验 Thought Experiments (James Robert Brown、Yiftach Fehige)](t/thought-experiment.md)
 * \*塞拉西马柯——见柏拉图：卡利克勒斯和塞拉西马柯 Thrasymachus — see Callicles and Thrasymachus
-* [撒母耳·伊本·提本 Samuel Ibn Tibbon (James T. Robinson)](t/tibbon.md)
+* [塞缪尔·伊本·提本 Samuel Ibn Tibbon (James T. Robinson)](t/tibbon.md)
 * [藏传认识论与语言哲学 Tibetan Epistemology and Philosophy of Language (Pascale Hugon)](e/epistemology-language-tibetan.md)
 * [时间 Time (Nina Emery、Ned Markosian、Meghan Sullivan)](t/time.md)
   * \*现代物理学中的存在与变化——见时间与空间：现代物理学中的存在与变化 being and becoming in modern physics — see space and time: being and becoming in modern physics
@@ -2634,10 +2634,10 @@
 * [先验论证 Transcendental Arguments (Robert Stern、Tony Cheng)](t/transcendental-arguments.md)
   * \*康德——见伊曼努尔·康德：康德的先验论证 Kant — see Kant’s Transcendental Arguments
 * [超验主义 Transcendentalism (Russell Goodman)](t/transcendentalism.md)
-* [中世纪的超越理论 Medieval Theories of Transcendentals (Wouter Goris、Jan Aertsen)](t/transcendentals-medieval.md)
+* [中世纪的超越属性理论 Medieval Theories of Transcendentals (Wouter Goris、Jan Aertsen)](t/transcendentals-medieval.md)
 * [变革性体验 Transformative Experience (Rebecca Chan)](t/transformative-experience.md)
 * \*女性主义对跨性别议题的观点——见女性主义哲学主题：女性主义对跨性别议题的观点 Feminist Perspectives on Trans Issues — see feminist philosophy, topics: perspectives on trans issues
-* [辩护与担保的传递 Transmission of Justification and Warrant (Luca Moretti、Tommaso Piazza)](t/transmission-justification-warrant.md)
+* [证成与保证的传递 Transmission of Justification and Warrant (Luca Moretti、Tommaso Piazza)](t/transmission-justification-warrant.md)
 * [跨性别哲学 Trans Philosophy (Perry Zurn)](t/trans.md)
 * \*跨界同一性——见同一性：跨界同一性 transworld identity — see identity: transworld
 * [把人当作手段 Treating Persons as Means (Samuel Kerstein)](p/persons-means.md)
@@ -2659,7 +2659,7 @@
 * [使真者 Truthmakers (Fraser MacBride、Christopher Daly)](t/truthmakers.md)
 * [真值 Truth Values (Yaroslav Shramko、Heinrich Wansing)](t/truth-values.md)
 * [宗喀巴 Tsongkhapa (Gareth Sparham、Chandra Chiara Ehm)](t/tsongkhapa.md)
-* [艾伦·图灵 Alan Turing (Andrew Hodges)](t/turing.md)
+* [阿兰·图灵 Alan Turing (Andrew Hodges)](t/turing.md)
 * [图灵机 Turing Machines (Liesbeth De Mol)](t/turing-machine.md)
 * [图灵测试 The Turing Test (Graham Oppy、David Dowe)](t/turing-test.md)
 * \*乔治·特恩布尔——见苏格兰哲学：18 世纪苏格兰哲学 Turnbull, George — see Scottish Philosophy in the 18th Century
@@ -2679,12 +2679,12 @@
 * [欧玛尔·海亚姆 Umar Khayyam (Seyed N. Mousavian、Suzanne Sumner、Mehdi Aminrazavi、Glen Van Brummelen)](u/umar-khayyam.md)
 * [不确定性原理 The Uncertainty Principle (Jan Hilgevoord、Jos Uffink)](q/qt-uncertainty.md)
 * [科学理论的非充分决定性 Underdetermination of Scientific Theory (Kyle Stanford)](s/scientific-underdetermination.md)
-* [理解 Understanding (Stephen Grimm)](u/understanding.md)
+* [理解 Understanding (Stephen Grimm、Kareem Khalifa)](u/understanding.md)
 * \*自然选择的单位与层次——见自然选择：选择的单位与层次 units and levels of natural selection — see Units and Levels of Selection
 * \*统一科学——见科学：统一科学 unity of science — see The Unity of Science
 * \*普遍的形质论——见最著名的一对 universal hylomorphism — see binarium famosissimum
 * \*普遍性——见属性 universals — see properties
-  * [中世纪的“普遍性”问题 The Medieval Problem of Universals (Gyula Klima)](u/universals-medieval.md)
+  * [中世纪的共相问题 The Medieval Problem of Universals (Gyula Klima)](u/universals-medieval.md)
 * \*功利主义——见后果主义 utilitarianism — see consequentialism
   * [功利主义史 The History of Utilitarianism (Julia Driver)](u/utilitarianism-history.md)
   * \*规则——见后果主义：规则后果主义 rule — see Rule Consequentialism
@@ -2697,7 +2697,7 @@
 * \*有效性——见逻辑真理 validity — see logical truth
 * [劳伦佐·瓦拉 Lorenzo Valla (Lodi Nauta)](l/lorenzo-valla.md)
 * \*价值 value
-  * [不可通约性价值 Incommensurable Values (Henrik Andersson、Nien-hê Hsieh)](v/value-incommensurable.md)
+  * [不可通约的价值 Incommensurable Values (Henrik Andersson、Nien-hê Hsieh)](v/value-incommensurable.md)
   * [内在价值与外在价值 Intrinsic vs. Extrinsic Value (Michael J. Zimmerman、Ben Bradley)](v/value-intrinsic-extrinsic.md)
   * \*知识——见知识的价值 knowledge — see The Value of Knowledge
   * [价值多元主义 Value Pluralism (Elinor Mason)](v/value-pluralism.md)
@@ -2741,7 +2741,7 @@
 * [赫尔曼·外尔 Hermann Weyl (John L. Bell、Herbert Korté)](w/weyl.md)
 * [威廉·惠威尔 William Whewell (Laura J. Snyder)](w/whewell.md)
 * \*本杰明·惠科特——见剑桥柏拉图学派 Whichcote, Benjamin — see The Cambridge Platonists
-* [阿弗烈·诺夫·怀特海 Alfred North Whitehead (Ronald Desmet、Andrew David Irvine)](w/whitehead.md)
+* [阿尔弗雷德·诺思·怀特海 Alfred North Whitehead (Ronald Desmet、Andrew David Irvine)](w/whitehead.md)
 * [奥弗涅的威廉 William of Auvergne (Neil Lewis、Katrin Fischer)](w/william-auvergne.md)
 * [尚波的威廉 William of Champeaux (Irene Binini、Charles Girard)](w/william-champeaux.md)
 * \*奥卡姆的威廉——见奥卡姆的威廉 William of Ockham — see Ockham, William

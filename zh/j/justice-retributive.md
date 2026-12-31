@@ -1,1 +1,1 @@
-# 应报正义 Retributive Justice (Leora Dahan-Katz、Alec Walen)
+# 报应正义 Retributive Justice (Leora Dahan-Katz、Alec Walen)

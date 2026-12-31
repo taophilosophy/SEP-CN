@@ -1,1 +1,1 @@
-# 性与全性 Sex and Sexuality (Raja Halwani)
+# 性与性特质 Sex and Sexuality (Raja Halwani)

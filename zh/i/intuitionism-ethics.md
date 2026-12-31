@@ -1,1 +1,1 @@
-# 道德直觉主义 Intuitionism in Ethics (Matthew S. Bedke)
+# 伦理直觉主义 Intuitionism in Ethics (Matthew S. Bedke)

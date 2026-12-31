@@ -1,1 +1,1 @@
-# 艾伦·图灵 Alan Turing (Andrew Hodges)
+# 阿兰·图灵 Alan Turing (Andrew Hodges)
