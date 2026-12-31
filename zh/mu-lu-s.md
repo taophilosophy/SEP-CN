@@ -401,7 +401,7 @@ outline: [1, 6]
 
 #### 唯名论与奥康主义
 
-> 并见 中世纪哲学专题／中世纪的词项属性理论、不可解命题、诡辩。
+> 并见 中世纪哲学专题／中世纪的词项属性理论、不可解命题、诡辩题。
 
 ##### 奥卡姆
 
@@ -4547,6 +4547,8 @@ outline: [1, 6]
 
 ### 科学哲学史与学派
 
+* [韦斯利·萨蒙 Wesley Salmon (Maria Carla Galavotti)](w/wesley-salmon.md)
+
 #### 批判理性主义
 
 * [卡尔·波普尔 Karl Popper (Stephen Thornton)](p/popper.md)
@@ -4563,7 +4565,6 @@ outline: [1, 6]
 * [逻辑经验主义 Logical Empiricism (Richard Creath)](l/logical-empiricism.md)
 * [皮埃尔·迪昂 Pierre Duhem (Roger Ariew)](d/duhem.md)
 * [昂利·庞加莱 Henri Poincaré (Gerhard Heinzmann、David Stump)](p/poincare.md)
-* [韦斯利·萨蒙 Wesley Salmon (Maria Carla Galavotti)](w/wesley-salmon.md)
 
 ### 科学方法与推理
 

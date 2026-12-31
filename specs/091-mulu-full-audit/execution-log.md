@@ -63,3 +63,10 @@
 - 同步：zh/SUMMARY.md 同改；zh 词条 H1 215 件（211 题名＋4 作者）；`en/SUMMARY-en.md` 重生成（`sep check gen-en-summary`，4 处作者变更）；`baseline/mulu-map.json` 重建（`sep catalog build-mulu`）。
 - 人名表：20 条 CHANGE 走 `sep termbase set --kind persons --field target/source_ref`，`sep termbase render --kind persons` 重渲染（4,960 条）。
 - 门禁：`sep check --all` 33/33 通过（含 golden）；`sep check mulu` 0 硬错；`sep check toc-titles` 0；`sep check summary` 0。
+
+## 2027-01-01 复核（写回后）
+
+- 复核范围：题名/作者栏三处同步（mu-lu-s / SUMMARY / H1）经 `sep check mulu`（title_diff 空）与 `sep check summary`（h1_mismatch 空）确认；11 条 MOVE 落点逐条对账：10 条与 `cls_target` 吻合，1 条（1626 `wesley-salmon`）落入子节「逻辑经验主义与先驱」而非 H3 级，已移至 `### 科学哲学史与学派` 标题下直属条目位。
+- 复核发现：91 条别名行（SUMMARY 的 `——见<中文目标题>` 段）仍引用旧题名；按边界规则（旧题名须在目标段末尾或以 `：`/`:` 界）更新 79 行，其余 12 行为左侧索引词、保持不动。首轮尝试（82 行）误伤「公民人文主义」「公民权利」「诡辩家理查德」三处，已回退重做。
+- 节注一处：「不可解命题、诡辩。」→「不可解命题、诡辩题。」。
+- 复检：`sep check --all` 33/33；`catalog-network` G1–G5 ok；`gen-en-summary` 无需再生成。
