@@ -83,7 +83,13 @@
 
 ### 汇总（本轮结束后）
 
-- 中危 26 条本轮结束状态（逐条见上表，不再以粗分组自报“21 条”）：**已修 13**（SEP-038、042、043、044、045、046、047、048、049、056、057、058、059）；**部分修 8**（SEP-037、039、040、041、050、054、055、062）；**残余／环境记录／后置只读 5**（SEP-051、052 残余；SEP-053 环境记录；SEP-060、061 后置只读）。13＋8＋5＝26。
+- 中危 26 条本轮结束状态（逐条见上表，不再以粗分组自报“21 条”）：**已修 13**（SEP-038、042、043、044、045、046、047、048、049、056、057、058、059）；**部分修 8**（SEP-037、039、040、041、050、054、055、062）；**残余／环境记录／后置只读 5**（SEP-051、052 残余；SEP-053 环境记录；SEP-060、061 后置只读）。13＋8＋5＝26。（2026-12-31 全量复核更正：SEP-045 因 `ci-workflows.md` 缺逐 action 理由表改记部分修，最终为已修 12／部分修 11／环境记录与后置 3，见 `recheck-addendum-2026-12-31.md` §1.1。）
 - 回归证据（2026-12-31，隔离树 `wp/sep2-s2-fixes`）：`cargo fmt --all -- --check` 通过；`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code` 通过；`cargo test --locked` 全过（lib **1658 passed／0 failed**，集成套件 golden 5／proptest_merkle 1／proptest_termbase 4／cli_usage 3／term_collision_notes 6 等全部 0 failed）；`cargo build --release --locked` 成功；`sep golden --all --json` 结果 `cases=53／active=49／passed=49／failed=0`（rc=0）；release 二进制快跑门禁 `check summary`／`layout`／`junk`／`standards`／`standards-table --check`／`python-zero`／`quotes`／`doc-size`／`doc-shape`／`v2`／`stages`／`mulu`／`en-patches --strict`／`divergence`／`citation-overlap`／`collision-parity`／`term-anchor` 全部 rc=0，`sep clean --check --strict` rc=0；实测 `sep check --nonexistent-flag --json` rc=2 且 stdout 为 `E_USAGE` envelope、`sep check doc-size README-does-not-exist.md` rc=2、`sep check standards-table --write` 重生成 `rules/README.md` 后 `--check` rc=0。**变基到 `dfe61069` 后复跑**：`cargo test --locked` lib 1658 passed／0 failed，集成套件全过；`sep golden --all --json` 49／49（rc=0）；快速门禁（summary／layout／junk／standards／standards-table／python-zero／quotes／doc-size／doc-shape／v2／stages／mulu／clean --check --strict）全部 rc=0。
 - 主体提交 `ad8da5e9`（已推送 `origin/main`，记录提交 `4e64d703`）。
 - 远端 CI（2026-12-31，main `4e64d703`）六项全 success：Rust 内核（sep-core）run `52892963326`（12m56s）、仓库一致性门禁（矩阵）run `52892963551`（7m13s）、CodeQL run `52892963390`（6m18s）、sonar run `52892963396`（2m40s）、Markdown 格式 run `52892963627`（3m34s）、OpenSSF Scorecard run `52892963640`（2m42s）。
+
+## 6 全量复核补遗（2026-12-31）
+
+- 基点：`origin/main`＝`7dd5e171`（隔离工作树 `SEP-CN-wt3`）；对照 089 64 条与 090 85 条逐条复核当前代码／规则／工作流，并在隔离树复跑 `cargo test --locked`（库 1658 通过、0 失败，集成套件全过）。
+- 产物：`results/recheck-addendum-2026-12-31.md`（总账、089 逐条最终状态、090 状态勘误、补遗新增发现 N0–N4、待批准事项）。N0：`7dd5e171` 新增 `rules/reference/translation-methodology/` 后 `sep check python-zero` 命中 14 处 Python 调用，本地 rc=1、远端矩阵 run `52903206942` 的“零 Python 防复发”作业失败，main 当前红。N4：`release.yml` 的 ref／tag 校验步骤排在 Checkout 之前，无 `.git` 时 `git ls-remote` 必失败，会阻断全部 tag 发布（D01 回归）。两项均需先修。
+- 结论：089 已修 15／部分修 30／开放 10／设计裁定·环境·合规记录 9；090 已修 28／部分修 23／开放 31／记录 2／完成 1。090 台账 A11、B03、B06、B19、C14、D01、D11、D12、D13、D15、E01 状态已按补遗 §3.1 勘误；实施记录 §5 的中危汇总已加更正注（SEP-045 改部分修，12／11／3）。

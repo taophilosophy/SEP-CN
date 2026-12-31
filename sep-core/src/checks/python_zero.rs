@@ -7,7 +7,8 @@
 //! 3. 冻结清单内容必须与当前重算结果逐字节一致（防止改了冻结脚本不重生成清单）；
 //! 4. 活跃文档不得出现 Python 调用命令（`python … .py`／`python -m …`／`uv run … python`）。
 //!
-//! 白名单：`rules/adr/**`（ADR 历史豁免）、历史 results／results-full／execution-log、
+//! 白名单：`rules/adr/**`（ADR 历史豁免）、`rules/reference/**`（第三方参考副本，含上游技能文档与脚本，
+//! 不改写、不属项目工具链）、历史 results／results-full／execution-log、
 //! `specs/035-entry-pdf` PDF 链与 `.github/workflows/create-pdf.yml`（ADR-0107 §5）。判官只读。
 
 use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_OK, EXIT_VIOLATION, Envelope};
@@ -90,7 +91,7 @@ fn is_results_history(path: &str) -> bool {
 /// 活跃文档面：规范、根文档、README、baseline 文本、.github、001 契约。
 /// ADR／历史 results／PDF 工作流另有白名单。
 fn is_active_doc(path: &str) -> bool {
-    if path.starts_with("rules/adr/") || is_results_history(path) {
+    if path.starts_with("rules/adr/") || path.starts_with("rules/reference/") || is_results_history(path) {
         return false;
     }
     if path == ".github/workflows/create-pdf.yml" {
@@ -477,6 +478,25 @@ mod tests {
         let err =
             evaluate(&root, &tracked, &frozen, &Default::default()).expect_err("缺活跃文档应显式报错，不得静默跳过");
         assert!(err.contains("rules/missing.md"), "{err}");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn reference_docs_are_exempt_but_project_rules_still_checked() {
+        let root = tmp("reference-exempt");
+        write(
+            &root,
+            "rules/reference/skill/README.md",
+            "python scripts/validate.py --audit\n",
+        );
+        write(&root, "rules/05/tools.md", "python tools/old.py --check\n");
+        let tracked = vec![
+            "rules/reference/skill/README.md".to_string(),
+            "rules/05/tools.md".to_string(),
+        ];
+        let rep = evaluate(&root, &tracked, &BTreeSet::new(), &Default::default()).expect("evaluate");
+        let paths: Vec<&str> = rep.active_ref_hits.iter().filter_map(|h| h["path"].as_str()).collect();
+        assert_eq!(paths, vec!["rules/05/tools.md"]);
         let _ = fs::remove_dir_all(&root);
     }
 }

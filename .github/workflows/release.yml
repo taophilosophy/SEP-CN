@@ -20,6 +20,11 @@ jobs:
     if: github.ref_type == 'tag' && startsWith(github.ref_name, 'v')
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          persist-credentials: false
+
       - name: 校验发布 ref（SemVer tag 且已存在）
         shell: bash
         run: |
@@ -33,10 +38,6 @@ jobs:
             exit 1
           fi
           echo "release tag ok: $tag"
-      - name: Checkout
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
-        with:
-          persist-credentials: false
 
       - name: 安装 Rust stable
         run: rustup toolchain install stable --profile minimal
