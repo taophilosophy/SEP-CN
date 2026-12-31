@@ -28,7 +28,7 @@ pub fn run(root: &Path) -> Envelope {
     let core = root.join("sep-core");
     if !core.join("Cargo.toml").is_file() {
         return Envelope::new("check.rust-live", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
-            "rust-live",
+            "E_INPUT",
             format!("缺 {}/Cargo.toml", core.display()),
         )]);
     }
@@ -56,7 +56,7 @@ pub fn run(root: &Path) -> Envelope {
             }
             Err(e) => {
                 return Envelope::new("check.rust-live", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
-                    "rust-live",
+                    "E_INPUT",
                     format!("无法执行 cargo（{e}）：本门禁需要 Rust 工具链"),
                 )]);
             }

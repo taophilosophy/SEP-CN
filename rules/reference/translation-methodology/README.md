@@ -59,7 +59,7 @@ translation-methodology/
 
 渐进披露：启动时只加载 `name` 与 `description`；触发后加载 `SKILL.md`；具体分册与模板按需读取。
 
-> **本副本说明**：按宿主仓库零 Python 门禁（R-14／`python-zero`），本参考副本不含 `scripts/` 与 `tests/`；校验脚本与测试见源仓 `translation-methodology`。文档、模板与 `SKILL.md` 与源仓逐文件一致。
+> **本副本说明**：按宿主仓库零 Python 门禁（R-14／`python-zero`），本参考副本不含 `scripts/` 与 `tests/`；校验脚本与测试见源仓 `translation-methodology`。文档与模板同源；为过零 Python 门禁，`README.md`、`CONTRIBUTING.md`、`RELEASING.md`、`SECURITY.md`、`AUDIT-2026-12-31.md`、`SKILL.md` 中的校验命令已改为指向源仓（不逐字节一致）。
 
 ## 文档地图
 
