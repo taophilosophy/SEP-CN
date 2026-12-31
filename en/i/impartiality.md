@@ -274,7 +274,7 @@ As always, the issue is complicated by the effects of context. Whether they are 
 
 * [William Godwin: Enquiry Concerning Political Justice (Liberty Fund)](http://files.libertyfund.org/files/90/0164-01_Bk.pdf)
 * [Impartiality (Routledge Encyclopedia of Philosophy)](https://www.rep.routledge.com/articles/thematic/impartiality/)
-* [Kant on the Web](http://www.hkbu.edu.hk/~ppp/Kant.html)
+* [Kant on the Web](https://staffweb.hkbu.edu.hk/ppp/Kant.html)
 * [Utilitarianism.com: John Stuart Mill](http://www.utilitarianism.com/jsmill.htm)
 
 ## Related Entries

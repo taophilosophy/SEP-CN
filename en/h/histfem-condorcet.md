@@ -230,7 +230,6 @@ Had he lived longer, he would have seen many disappointments, watching as so man
 * Diderot, Denis, 1772, “[Sur les Femmes](https://fr.wikisource.org/wiki/Sur_les_femmes)”, in *Oeuvres complètes de Diderot*, vol. ii: 251–262, edited by J. Assézat and M. Tourneux, Garnier.
 * Dupont-Chatelain, M., 1911, *[Les encyclopédistes et les femme: Diderot–D’Alembert–Grimm–Helvetius–D’Holbach–Rousseau–Voltaire](https://archive.org/details/lesencyclopdis00dupo)*, Paris: H. Daragon.
 * Fauré, C., 2008, “[A nom de l’égalité entre femmes et hommes-dix-huitième siècle](https://halshs.archives-ouvertes.fr/halshs-00274877/document)”.
-* [International Society for Eighteenth Century Studies](http://www.c18.org/).
 * [*Declaration of the Rights of Woman*](https://revolution.chnm.org/d/293/), by Olympe De Gouges, 1791.
 * [The Partisan of Political Equality between Individuals](http://chnm.gmu.edu/revolution/d/597/), Excerpt of a pamphlet by Pierre Guyomar (written in April 1793), from *The French Revolution and Human Rights: A Brief Documentary History*, translated, edited, and with an introduction by Lynn Hunt (Bedford/St. Martin’s: Boston/New York), 1996, 133–135; reproduced at Center for History and New Media, George Mason University.
 * [*Les Femmes de la Révolution*](http://www.gutenberg.org/etext/18738), by Jules Michelet (1798–1874), ebook at Project Gutenberg.

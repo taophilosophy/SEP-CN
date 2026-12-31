@@ -218,7 +218,6 @@ The International Hamann-Colloquium meets every few years. Collections of its pa
 
 * [The Hamann-Ausgabe](https://hamann-ausgabe.de/) contains the new critically-edited and noted editions of Hamann’s letters. They also have updates on the publications of the new critical edition of Hamann’s works.
 * [Internationales Hamann-Kolloquium](http://www.hamann-kolloquium.de/). The International Hamann Colloquium website, under the directorship of Professor Bernhard Gajek, contains bibliography and information about the colloquium meetings and publications.
-* [Johann Georg Hamann (1730–1788). A portata di click l’intero corpus dell’edizione critica del Briefwechsel del filosofo prussiano](https://www.vitaepensiero.it/landing-page/johann-georg-hamann-1730-1788-a-portata-di-click-lintero-corpus-delledizione-critica-del-briefwechsel-del-filosofo-prussiano-5272.html), an Italian resource for downloading a critical edition of Hamann’s letters, by Angelo Pupi.
 
 ## Related Entries
 

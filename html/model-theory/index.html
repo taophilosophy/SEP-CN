@@ -13,11 +13,13 @@ Model Theory (Stanford Encyclopedia of Philosophy)
 <meta name="robots" content="noarchive, noodp" />
 <meta name="citation_title" content="Model Theory" />
 <meta name="citation_author" content="Hodges, Wilfrid" />
+<meta name="citation_author" content="Macpherson, H. Dugald" />
 <meta name="citation_publication_date" content="2001/11/10" />
 <meta name="DC.title" content="Model Theory" />
 <meta name="DC.creator" content="Hodges, Wilfrid" />
+<meta name="DC.creator" content="Macpherson, H. Dugald" />
 <meta name="DCTERMS.issued" content="2001-11-10" />
-<meta name="DCTERMS.modified" content="2020-10-16" />
+<meta name="DCTERMS.modified" content="2026-12-14" />
 
 <!-- NOTE: Import webfonts using this link: -->
 <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,300,600,200&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css" />
@@ -47,7 +49,7 @@ Model Theory (Stanford Encyclopedia of Philosophy)
 <div id="header-wrapper">
   <div id="header">
     <div id="branding">
-      <div id="site-logo"><a href="../../index.html"><img src="../../symbols/sep-man-red.png" alt="SEP home page" /></a></div>
+      <div id="site-logo"><img src="../../symbols/sep-man-red.png" alt="" /></div>
       <div id="site-title"><a href="../../index.html">Stanford Encyclopedia of Philosophy</a></div>
     </div>
     <div id="navigation">
@@ -139,7 +141,7 @@ Model Theory (Stanford Encyclopedia of Philosophy)
 
 <div id="aueditable"><!--DO NOT MODIFY THIS LINE AND ABOVE-->
 
-<h1>Model Theory</h1><div id="pubinfo"><em>First published Sat Nov 10, 2001; substantive revision Fri Oct 16, 2020</em></div>
+<h1>Model Theory</h1><div id="pubinfo"><em>First published Sat Nov 10, 2001; substantive revision Mon Dec 14, 2026</em></div>
 
 <div id="preamble">
 
@@ -164,8 +166,9 @@ and in the semantics of natural languages.</p>
 	<li><a href="#Def">2. Model-theoretic definition</a></li>
 	<li><a href="#Cons">3. Model-theoretic consequence</a></li>
 	<li><a href="#Exp">4. Expressive strength</a></li>
-	<li><a href="#Modelling">5. Models and modelling</a></li>
-	<li><a href="#Philosophy">6. Model theory as a source of philosophical questions</a></li>
+	<li><a href="#ContModeTheo">5. Continuous Model Theory</a></li>
+	<li><a href="#Modelling">6. Models and modelling</a></li>
+	<li><a href="#Philosophy">7. Model theory as a source of philosophical questions</a></li>
 	<li><a href="#Bib">Bibliography</a></li>
 	<li><a href="#Aca">Academic Tools</a></li>
 	<li><a href="#Oth">Other Internet Resources</a></li>
@@ -177,7 +180,7 @@ and in the semantics of natural languages.</p>
 
 <div id="main-text">
 
-<h2><a name="Basic">1. Basic notions of model theory</a></h2>
+<h2 id="Basic">1. Basic notions of model theory</h2>
 
 <p>
 Sometimes we write or speak a sentence \(S\) that expresses nothing
@@ -284,7 +287,7 @@ See the entry on
  <a href="../tarski-truth/">Tarski&rsquo;s truth definitions</a>
  for more details.</p>
 
-<h2><a name="Def">2. Model-theoretic definition</a></h2>
+<h2 id="Def">2. Model-theoretic definition</h2>
 
 <p>
 A sentence \(S\) divides all its possible interpretations into two
@@ -582,7 +585,7 @@ seems to have surfaced first in the group around Giuseppe Peano in the
 1890s, and it reached the English-speaking world through Bertrand
 Russell&rsquo;s <em>Principles of Mathematics</em> in 1903.</p>
 
-<h2><a name="Cons">3. Model-theoretic consequence</a></h2>
+<h2 id="Cons">3. Model-theoretic consequence</h2>
 
 <p>
 Suppose \(L\) is a language of signature \(K, T\) is a set of
@@ -767,7 +770,7 @@ sentences of a formal language with a precisely defined semantics.</p>
 On all of this section, see also the entry on
  <a href="../logical-consequence/">logical consequence</a>.</p>
  
-<h2><a name="Exp">4. Expressive strength</a></h2>
+<h2 id="Exp">4. Expressive strength</h2>
 
 <p>
 A sentence \(S\) defines its class \(\Mod(S)\) of models. Given two
@@ -885,7 +888,153 @@ for mathematical analysts. Jacques Fleuriot in his Ph.D. thesis (2001)
 automated the proof theory of nonstandard analysis and used it to
 mechanise some of the proofs in Newton&rsquo;s <em>Principia</em>.</p>
 
-<h2><a name="Modelling">5. Models and modelling</a></h2>
+<h2 id="ContModeTheo">5. Continuous Model Theory</h2>
+
+<p>
+Continuous model theory, or continuous logic, has developed prominence
+since around 2005 as a variant of first-order model theory
+particularly well-suited for the logic of functional analysis, when
+dealing with the logic of objects such as Banach spaces, Hilbert
+spaces, and \(C^*\)-algebras. However it is a flexible tool, with an
+important place in general model theory. A key feature is that the
+Compactness Theorem holds in continuous model theory. The theory
+builds on earlier work of Chang and Keisler, Henson, and others, and
+can be viewed as part of a broader tradition on many-valued logics,
+that is, logic where \(\{{\rm True}, {\rm False}\}\) (or \(\{0,1\}\))
+is replaced by a possibly-infinite set of truth values. There are
+several closely-related presentations of the theory, with the
+connections well-summarised in a 2024 book by Pillay. Below, an
+overview is given of the presentation of continuous logic for example
+in a 2008 survey by Ben Yaacov, Berenstein, Henson, and Usvyatsov, but
+there are several variants.</p>
+
+<p>
+The set of truth values will be the interval \([0,1]\) in the real
+numbers, with 0 corresponding to &lsquo;True&rsquo; and 1 to
+&lsquo;False&rsquo;. Analogously to first-order logic, a
+&lsquo;language&rsquo; \(L\) of continuous logic consists of logical
+symbols and non-logical symbols. The logical symbols are again
+parentheses, commas, variable symbols, propositional connectives, and
+quantifiers, but in continuous model theory, propositional connectives
+correspond to continuous functions \([0,1]^n \to [0,1]\) (for all
+\(n\)), and quantifiers take the form \({\rm inf}\) and \({\rm sup}\)
+(corresponding respectively to the existential quantifier \(\exists\)
+and the universal quantifier \(\forall\) of first-order logic). In
+principle, we here have as propositional connectives <em>all</em>
+continuous functions \([0,1]^n \to [0,1]\) for all \(n\), so there are
+uncountably many &lsquo;propositional connectives&rsquo;. However, for
+most purposes one can make do with a finite carefully chosen set of
+such continuous functions, and, after closing under projections and
+compositions, approximate arbitrarily well any continuous function
+\([0,1]^n\to [0,1]\). This is analogous to the fact that in ordinary
+propositional logic, <em>any</em> propositional function \(\{T,F\}\to
+\{T,F\}\) can be built from the connectives \(\wedge, \neg\).</p>
+
+<p>
+As with first-order logic, the non-logical symbols consist of
+predicate symbols, function symbols each equipped as in first-order
+logic with an &lsquo;arity&rsquo; (the number of arguments), and also
+equipped with a &lsquo;modulus of uniform continuity&rsquo;; we may
+also have some constant symbols. In place of = in classical first
+order logic, we also have a symbol \(d\), intended to denote a
+real-valued metric, or concept of distance, taking values in
+\([0,1]\). This is viewed as a privileged binary predicate symbol.</p>
+
+<p>
+Given such a language \(L\), an <em>\(L\)-structure</em> will consist
+of a set \(M\) equipped with a metric \(d^M\) (interpreting the above
+special predicate symbol \(d\)), taking values in the interval
+\([0,1]\), such that \((M,d^M)\) is <em>complete</em>, that is, every
+Cauchy sequence in \(M\) converges to an element of \(M\). Each
+predicate symbol \(P\) of arity \(n\) is interpreted by a function
+\(P^M:M^n\to [0,1]\) which is uniformly continuous with the
+appropriate modulus of continuity; this is a natural extension of
+first-order logic, in which the interpretation in \(M\) of an
+\(n\)-ary predicate \(P\) could be viewed as a function \(P^M:M^n \to
+\{0,1\}\). Likewise, every function symbol \(F\) of arity \(n\) will
+be interpreted by a uniformly continuous function (with the
+appropriate modulus of continuity) \(F^M:M^n \to M\), and every
+constant symbol \(c\) will be interpreted by some \(c^M\in M\).</p>
+
+<p>
+In classical first-order logic, we build inductively <em>terms</em>
+and <em>formulas</em>. We do the same here. So variable symbols and
+constant symbols are terms, and if \(t_1,\ldots,t_n\) are terms and
+\(f\) is an \(n\)-ary function symbol, then \(f(t_1,\ldots, t_n)\) is
+a term. For formulas, an atomic formula (the base case of the
+inductive definition) is one of the form \(P(t_1,\ldots,t_n)\) where
+\(P\) is an \(n\)-ary predicate (which might be the binary metric
+symbol \(d\)) and \(t_1,\ldots,t_n\) are terms. As the inductive step,
+if \(\phi_1,\ldots,\phi_n\) are formulas and \(F:[0,1]^n \to [0,1]\)
+is a propositional connective, then \(F(\phi_1,\ldots,\phi_n)\) is a
+formula. Likewise, for the quantifier step, if \(\phi\) is a formula
+and \(x\) is a variable, then \({\rm sup}_x\phi\) and \({\rm
+inf}_x\phi\) are formulas. We define free variables in analogy with
+first order logic, and a <em>sentence</em> is a formula with no free
+variables.</p>
+
+<p>
+The above summarises the syntax. For the semantics, given an
+\(L\)-structure \(M\) and elements \(a_1,\ldots,a_m\in M\), and
+variables \(x_1,\ldots,x_m\), if \(t\) is a term with variables from
+\(x_1,\ldots,x_m\), then the interpretation of \(t\) in \(M\) under
+the assignment of the \(a_i\) to the \(x_i\) is an element of \(M\),
+defined inductively as for first order logic; intuitively, the \(a_i\)
+are substituted for the \(x_i\) and the term evaluated, rather like
+evaluating a polynomial when values are substituted for the variables.
+The interpretation of the formula \(\phi(x_1,\ldots,x_m)\) in \(M\),
+under the interpretation of the \(x_i\) by elements \(a_i\in M\), will
+be an element \(\phi(M)(a_1,\ldots,a_m)\) of \([0,1]\). This is
+defined inductively, and as a base case, if \(\phi\) is the atomic
+formula \(P(t_1,\ldots,t_n)\) where the variables for
+\(t_1,\ldots,t_n\) are from \(x_1,\ldots,x_m\), then
+\(\phi(M)(a_1,\ldots,a_m)\) is the element
+\(P^M(t_1^M(a_1,\ldots,a_m),\ldots, t_n^M(a_1,\ldots,a_m))\). We omit
+the details for the inductive step. Thus a formula \(\phi\) in free
+variables \(x_1,\ldots,x_m\) will determine a function \(M^m\to
+[0,1]\), and if \(\sigma\) is a sentence, then \(\sigma^M\) is just a
+value in \([0,1]\); this is just as in first-order logic, where for a
+sentence \(\sigma\), the value of \(\sigma^M\) would be \(0\) or \(1\)
+(&lsquo;True&rsquo; or &lsquo;False&rsquo;, respectively).</p>
+
+<p>
+An important further concept is that of a <em>condition</em>, that is,
+an expression of the form \(\phi=0\) where \(\phi\) is a formula. If
+\(\phi\) is a sentence, we call the expression \(\phi=0\) a <em>closed
+condition</em>. If \(\phi\) has free variables \(x_1,\ldots,x_m\), and
+\(a_1,\ldots,a_m\in M\), then we say \(\phi=0\) is <em>true</em> of
+\(a_1,\ldots,a_m\) in \(M\) and write \(M\models
+\phi[a_1,\ldots,a_m]=0\) if the element \(\phi^M(a_1,\ldots,a_m)\) of
+\([0,1]\) is 0. We can now define the <em>theory</em> of \(M\) to be
+the set of closed conditions which are true in \(M\); we say that
+\(M\) <em>is a model</em> of these closed conditions.</p>
+
+<p>
+Many of the tools and concepts of first-order logic have versions that
+can be developed in this framework too, though there are often
+subtleties. For example, there is a notion of <em>metric
+ultraproduct</em> in continuous logic, a version of &#321;os&rsquo;s
+Theorem, and hence a Compactness Theorem: namely, if a set of closed
+conditions is finitely satisfiable (that is, every finite subset has a
+model), then it has a model. Other concepts such as that of
+<em>stable</em> formula and stable theory can also be developed. There
+is a rich supply of important examples often from functional analysis,
+hard to treat in first-order logic, whose model theory can be smoothly
+developed in this setting. For example, in continuous logic there is a
+complete and stable theory of real infinite-dimensional Hilbert
+spaces, and likewise a complete stable theory of atomless probability
+spaces. A rich model theory of \(C^*\)-algebras has been developed
+in continuous logic, and the framework also has strong interactions
+with descriptive set theory and topological dynamics. Continuous logic
+is another flexible tool and, for example, leads to the treatment of
+&lsquo;probability logic&rsquo; adopted by Hrushovski to develop the
+model theory of &lsquo;approximate equivalence relations&rsquo;. The
+latter builds on the theory of &lsquo;approximate subgroups&rsquo; in
+additive combinatorics, and yields many results, such as
+measure-theoretic statements about the amalgamation of families of
+sets in a structure.</p>
+
+<h2 id="Modelling">6. Models and modelling</h2>
 
 <p>
 To <em>model</em> a phenomenon is to construct a formal theory that
@@ -1007,7 +1156,7 @@ theory, but it will be surprising if model-theoretic ideas don&rsquo;t
 continue to make a major contribution in this area.</p>
 </div>
 
-<h2><a name="Philosophy">6. Model theory as a source of philosophical questions</a></h2>
+<h2 id="Philosophy">7. Model theory as a source of philosophical questions</h2>
 
 <p>
 The sections above considered some of the basic ideas that fed into
@@ -1062,7 +1211,7 @@ and remarkably little technical notation.</p>
 
 <div id="bibliography">
 
-<h2><a name="Bib">Bibliography</a></h2>
+<h2 id="Bib">Bibliography</h2>
 
 <h3>Introductory texts</h3>
 
@@ -1073,6 +1222,9 @@ Publications.</li>
 
 <li>Hodges, W., 1997, <em>A Shorter Model Theory</em>, Cambridge:
 Cambridge University Press.</li>
+
+<li>Kirby, J., 2019, <em>An Invitation to Model Theory</em>,
+Cambridge: Cambridge University Press.</li>
 
 <li>Manzano, M., 1999, <em>Model Theory</em>, Oxford: Oxford
 University Press.</li>
@@ -1096,34 +1248,37 @@ Appliqu&eacute;es</em>, 9: 1&ndash;35.</li>
 <li>Hilbert, D., 1899, <em>Grundlagen der Geometrie</em>, Leipzig:
 Teubner.</li>
 
-<li>Hodges, W., 2008, &ldquo;Tarski&rsquo;s theory of
-definition&rdquo;, in Patterson, D. <em>New Essays on Tarski and
+<li>Hodges, W., 2008, &ldquo;Tarski&rsquo;s Theory of
+Definition&rdquo;, in D. Patterson (ed.), <em>New Essays on Tarski and
 Philosophy</em>, Oxford: Oxford University Press, pp.
 94&ndash;132.</li>
 
-<li>Lascar, D., 1998, &ldquo;Perspective historique sur les rapports
-entre la th&eacute;orie des mod&egrave;les et
-l&rsquo;alg&egrave;bre&rdquo;, <em>Revue d&rsquo;histoire des
+<li>Lascar, D., 1998, &ldquo;Perspective Historique sur les Rapports
+entre la Th&eacute;orie des Mod&egrave;les et
+L&rsquo;alg&egrave;bre&rdquo;, <em>Revue d&rsquo;histoire des
 math&eacute;matiques</em>, 4: 237&ndash;260.</li>
 
-<li>Mancosu, P., Zach, R. and Badesa, C., 2009, &ldquo;The development
-of mathematical logic from Russell to Tarski&rdquo;, in L. Haaparanta
+<li>Mancosu, P., R. Zach, and C. Badesa, 2009, &ldquo;The Development
+of Mathematical Logic from Russell to Tarski&rdquo;, in L. Haaparanta
 (ed.), <em>The Development of Modern Logic</em>, Oxford: Oxford
 University Press, pp. 318&ndash;470.</li>
 
 <li>Pasch, M., 1882, <em>Vorlesungen &uuml;ber Neuere Geometrie</em>,
 Berlin: Springer-Verlag.</li>
 
-<li>Robinson, A., 1952, &ldquo;On the application of symbolic logic to
-algebra&rdquo;, <em>Proceedings of the International Congress of
+<li>Robinson, A., 1952, &ldquo;On the Application of Symbolic Logic to
+Algebra&rdquo;, <em>Proceedings of the International Congress of
 Mathematicians</em> (Cambridge, MA, 1950, Volume 1), Providence, RI:
 American Mathematical Society, pp. 686&ndash;694.</li>
 
-<li>Suppes, P., 1957, &ldquo;Theory of definition&rdquo; in
+<li>Russell, B., 1903, <em>Principles of Mathematics</em>, first
+  edition, London: George Allen &amp; Unwin.</li>
+
+<li>Suppes, P., 1957, &ldquo;Theory of Definition&rdquo; in
 <em>Introduction to Logic</em> (Chapter 8), Princeton, NJ: Van
 Nostrand.</li>
 
-<li>Tarski, A., 1954, &ldquo;Contributions to the theory of models,
+<li>Tarski, A., 1954, &ldquo;Contributions to the Theory of Models,
 I&rdquo;, <em>Indagationes Mathematicae</em>, 16: 572&ndash;581.</li>
 </ul>
 
@@ -1132,11 +1287,16 @@ I&rdquo;, <em>Indagationes Mathematicae</em>, 16: 572&ndash;581.</li>
 <ul class="hanging">
 
 <li>Blanchette, P., 1996, &ldquo;Frege and Hilbert on
-consistency&rdquo;, <em>The Journal of Philosophy</em>, 93:
+Consistency&rdquo;, <em>The Journal of Philosophy</em>, 93:
 317&ndash;336.</li>
 
 <li>&ndash;&ndash;&ndash;, 2012, <em>Frege&rsquo;s Conception of
 Logic</em>, New York: Oxford University Press.</li>
+
+<li>Bolzano, B., 1837, <em>Wissenschaftslehre</em>. <em>Versuch einer
+ausf&uuml;hrlichen und gr&ouml;sstentheils neuen Darstellung der Logik
+mit steter R&uuml;cksicht auf deren bisherige Bearbeiter</em>, 4
+volumes, Sulzbach: J. E. v. Seidel.</li>
 
 <li>Boole, G., 1847, <em>The Mathematical Analysis of Logic</em>,
 Cambridge: Macmillan, Barclay and Macmillan.</li>
@@ -1148,26 +1308,30 @@ Cambridge, MA: Harvard University Press.</li>
 Theories of Arithmetic</em>, E. Kluge (trans.), New Haven: Yale
 University Press.</li>
 
-<li>G&oacute;mez-Torrente, M., 1996, &ldquo;Tarski on logical
-consequence&rdquo;, <em>Notre Dame Journal of Formal Logic</em>, 37:
+<li>G&oacute;mez-Torrente, M., 1996, &ldquo;Tarski on Logical
+Consequence&rdquo;, <em>Notre Dame Journal of Formal Logic</em>, 37:
 125&ndash;151.</li>
 
-<li>Hodges, W. 2004, &ldquo;The importance and neglect of conceptual
-analysis: Hilbert-Ackermann iii.3&rdquo;, in V. Hendricks <em>et
+<li>Hodges, W., 2004, &ldquo;The Importance and Neglect of Conceptual
+Analysis: Hilbert-Ackermann iii.3&rdquo;, in V. Hendricks <em>et
 al</em>. (eds.), <em>First-Order Logic Revisited</em>, Berlin: Logos,
 pp. 129&ndash;153.</li>
 
-<li>&ndash;&ndash;&ndash;, 2018, &ldquo;Two early Arabic applications
-of model-theoretic consequence&rdquo;, <em>Logica Universalis</em>,
+<li>&ndash;&ndash;&ndash;, 2018, &ldquo;Two Early Arabic Applications
+of Model-theoretic Consequence&rdquo;, <em>Logica Universalis</em>,
 12: 37&ndash;54.</li>
 
-<li>Kreisel, G., 1969, &ldquo;Informal rigour and completeness
-proofs&rdquo;, in J. Hintikka (ed.), <em>The Philosophy of
+<li>Jevons, Stanley, 1869, <em>The Substitution of Similars: The True
+Principle of Reasoning, Derived from a Modification of Aristotle's
+Dictum</em>, London: Macmillan.</li>
+
+<li>Kreisel, G., 1969, &ldquo;Informal Rigour and Completeness
+Proofs&rdquo;, in J. Hintikka (ed.), <em>The Philosophy of
 Mathematics</em>, London: Oxford University Press, pp.
 78&ndash;94.</li>
 
-<li>Tarski, A., 1983, &ldquo;On the concept of logical
-consequence&rdquo;, translated in A. Tarski, <em>Logic, Semantics,
+<li>Tarski, A., 1983, &ldquo;On the Concept of Logical
+Consequence&rdquo;, translated in A. Tarski, <em>Logic, Semantics,
 Metamathematics</em>, J. Corcoran (ed.), Indianapolis: Hackett, pp.
 409&ndash;420.</li>
 
@@ -1184,10 +1348,10 @@ Springer, 1991.</li>
 <li>Cutland, N., 2009, <em>Nonstandard Analysis and its
 Applications</em>, Cambridge: Cambridge University Press.</li>
 
-<li>Ebbinghaus, H.-D., and Flum, J., 1999, <em>Finite Model
+<li>Ebbinghaus, H.-D., and J. Flum, 1999, <em>Finite Model
 Theory</em>, Berlin: Springer-Verlag.</li>
 
-<li>Ebbinghaus, H.-D., Flum, J. and Thomas, W., 1984, <em>Mathematical
+<li>Ebbinghaus, H.-D., J. Flum, and W. Thomas, 1984, <em>Mathematical
 Logic</em>, New York: Springer-Verlag.</li>
 
 <li>Fleuriot, J., 2001, <em>A Combination of Geometry Theorem Proving
@@ -1200,25 +1364,55 @@ Springer-Verlag.</li>
 <li>Libkin, L., 2004, <em>Elements of Finite Model Theory</em>,
 Berlin: Springer-Verlag.</li>
 
-<li>Lindstr&ouml;m, P., 1969, &ldquo;On extensions of elementary
-logic&rdquo;, <em>Theoria</em>, 35:1&ndash;11.</li>
+<li>Lindstr&ouml;m, P., 1969, &ldquo;On Extensions of Elementary
+logic&rdquo;, <em>Theoria</em>, 35: 1&ndash;11.</li>
 
-<li>Loeb, P. and Wolff, M. (eds.), 2000, <em>Nonstandard Analysis for
+<li>Loeb, P., and M. Wolff (eds.), 2000, <em>Nonstandard Analysis for
 the Working Mathematician</em>, Dordrecht: Kluwer.</li>
 
-<li>Robinson, A., 1967, &ldquo;The metaphysics of the calculus&rdquo;,
+<li>Robinson, A., 1967, &ldquo;The Metaphysics of the Calculus&rdquo;,
 in <em>Problems in the Philosophy of Mathematics</em>, I. Lakatos
-(ed.), Amsterdam : North-Holland, pp. 28&ndash;40.</li>
+(ed.), Amsterdam: North-Holland, pp. 28&ndash;40.</li>
+</ul>
+
+<h3>Continuous Model Theory</h3>
+
+<ul class="hanging">
+
+<li>Ben Yaacov, I., A. Berenstein, W. Henson, and A. Usvyatsov, 2008,
+&ldquo;Model Theory for Metric Structures&rdquo;, in <em>Model Theory
+with Applications to Algebra and Analysis</em> (Volume 2) (London
+Mathematical Society Lecture Notes 350), Cambridge: Cambridge
+University Press, pp. 315&ndash;427.</li>
+
+<li>Ben Yaacov, I., and A. Usvyatsov, 2010, &ldquo;Continuous
+First Order Logic and Local Stability&rdquo;, <em>Transactions of the
+American Mathematical Society</em>, 362(10): 5213&ndash;5259.</li>
+
+<li>Chang, C., and H. Keisler, 1966, <em>Continuous Model Theory</em>
+(Annals of Mathematical Studies: Number 58), Princeton: Princeton
+University Press.</li>
+
+<li>Farah, I., B. Hart, M. Lupino, L. Robert, A. Tikuisis,
+A. Vignati, and W. Winter, 2021, &ldquo;Model theory of
+<em>C</em>*-algebras&rdquo;, <em>Memoirs of the American Mathematical
+Society</em>, 271(1324): viii + 127pp.</li>
+
+<li>Hrushovski, E., 2024, &ldquo;Approximate equivalence
+relations&rdquo;, <em>Model Theory</em>, 3(2): 317&ndash;416.</li>
+
+<li>Pillay, A., 2024, <em>Topics in Model Theory</em>, Hackensack, NJ:
+World Scientific Publishing Co.</li>
 </ul>
 
 <h3>Models and modelling</h3>
 
 <ul class="hanging">
 
-<li>Allwein, G. and Barwise, J. (eds.), 1996, <em>Logical Reasoning
+<li>Allwein, G., and J. Barwise (eds.), 1996, <em>Logical Reasoning
 with Diagrams</em>, New York: Oxford University Press.</li>
 
-<li>B&ouml;rger, E. and St&auml;rk, R., 2003, <em>Abstract State
+<li>B&ouml;rger, E., and R. St&auml;rk, 2003, <em>Abstract State
 Machines: A Method for High-Level System Design and Analysis</em>,
 Berlin: Springer-Verlag.</li>
 
@@ -1228,15 +1422,15 @@ Addison-Wesley.</li>
 <li>Garnham, A., 2001, <em>Mental Models and the Interpretation of
 Anaphora</em>, Philadelphia: Taylor and Francis.</li>
 
-<li>Gentner, D. and Stevens, A. (eds.), 1983, <em>Mental Models</em>,
+<li>Gentner, D., and A. Stevens (eds.), 1983, <em>Mental Models</em>,
 Hillsdale, NJ: Lawrence Erlbaum.</li>
 
 <li>Gurevich, Yuri, 1993, &ldquo;Evolving Algebras: An Attempt to
 Discover Semantics&rdquo;, in E. B&ouml;rger (ed.), <em>Specification
-and Validation Methods</em>, pp. 9&ndash;36, Oxford: Oxford University
-Press.</li>
+and Validation Methods</em>, Oxford: Oxford University Press, pp.
+9&ndash;36.</li>
 
-<li>Hammer, E. and Danner, N., 1996, &ldquo;Towards a Model Theory of
+<li>Hammer, E., and N. Danner, 1996, &ldquo;Towards a Model Theory of
 Venn Diagrams&rdquo;, in Allwein and Barwise (eds.) 1996, pp.
 109&ndash;128.</li>
 
@@ -1247,19 +1441,19 @@ Cambridge University Press.</li>
 <li>Meijers, A. (ed.), 2009, <em>Philosophy of Technology and
 Engineering Sciences</em>, Amsterdam: Elsevier; see chapters W.
 Hodges, &ldquo;Functional modelling and mathematical models&rdquo;; R.
-M&uuml;ller, &ldquo;The notion of a model, theories of models and
-history&rdquo;; and N. Nersessian, &ldquo;Model based reasoning in
-interdisciplinary engineering&rdquo;.</li>
+M&uuml;ller, &ldquo;The Notion of a Model, Theories of Models and
+History&rdquo;; and N. Nersessian, &ldquo;Model Based Reasoning in
+Interdisciplinary Engineering&rdquo;.</li>
 
-<li>Moktefi, A. and Shin, S.-J. (eds.), 2013, <em>Visual Reasoning
+<li>Moktefi, A., and S.-J. Shin (eds.), 2013, <em>Visual Reasoning
 with Diagrams</em>, Basel: Birkh&auml;user.</li>
 
-<li>Morgan, M. S. and Morrison, M. (eds.), 1999, <em>Models as
+<li>Morgan, M. S., and M. Morrison (eds.), 1999, <em>Models as
 Mediators</em>, Cambridge: Cambridge University Press.</li>
 
-<li>Pullum, G. K. and Scholz, B. C., 2001, &ldquo;On the distinction
-between model-theoretic and generative-enumerative syntactic
-frameworks&rdquo;, in <em>Logical Aspects of Computational
+<li>Pullum, G. K., and B. C. Scholz, 2001, &ldquo;On the Distinction
+Between Model-theoretic and Generative-enumerative Syntactic
+Frameworks&rdquo;, in <em>Logical Aspects of Computational
 Linguistics</em> (Lecture Notes in Computer Science: Volume 2099), P.
 De Groote <em>et al</em>. (eds.), Berlin: Springer-Verlag, pp.
 17&ndash;43.</li>
@@ -1279,7 +1473,7 @@ of Science</em>, Dordrecht: Reidel.</li>
 Mathematical Practice: Formalization without Foundationalism</em>,
 Cambridge: Cambridge University Press.</li>
 
-<li>Button, T. and Walsh, S., 2018, <em>Philosophy and Model
+<li>Button, T., and W. Walsh, 2018, <em>Philosophy and Model
 Theory</em>, Oxford: Oxford University Press.</li>
 </ul>
 </div> 
@@ -1318,17 +1512,14 @@ at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links t
 
 <div id="other-internet-resources">
 
-<h2><a name="Oth">Other Internet Resources</a></h2>
+<h2 id="Oth">Other Internet Resources</h2>
 
 <ul>
-
  <li><a href="http://mentalmodelsblog.wordpress.com/" target="other">mentalmodelsblog: Mental Models in Human Thinking and Reasoning</a>,
  by Ruth Byrne.</li>
-
  <li><a href="https://logic.rwth-aachen.de/Research/AlMoTh/index.html.en" target="other">Algorithmic Model Theory</a>,
  by E. Graedel, D. Berwanger and M. Hoelzel (Mathematische Grundlagen
 der Informatik, RWTH Aachen)</li>
-
  <li><a href="http://www.eecs.umich.edu/gasm/intro.html" target="other">Abstract State Machines</a>,
  by Jim Huggins (no longer maintained)</li>
 </ul>
@@ -1336,7 +1527,7 @@ der Informatik, RWTH Aachen)</li>
 
 <div id="related-entries">
 
-<h2><a name="Rel">Related Entries</a></h2>
+<h2 id="Rel">Related Entries</h2>
 
 <p>
 
@@ -1353,13 +1544,11 @@ der Informatik, RWTH Aachen)</li>
  <a href="../tarski/">Tarski, Alfred</a> |
  <a href="../tarski-truth/">Tarski, Alfred: truth definitions</a>
 
-</p>
+ </p>
 </div>
-
-<p>
-&nbsp;</p>
 <script type="text/javascript" src="local.js"></script>
 <script type="text/javascript" src="../../MathJax/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+
 
 </div><!-- #aueditable --><!--DO NOT MODIFY THIS LINE AND BELOW-->
 
@@ -1369,11 +1558,13 @@ der Informatik, RWTH Aachen)</li>
 
   <div id="article-copyright">
     <p>
- <a href="../../info.html#c">Copyright &copy; 2020</a> by
+ <a href="../../info.html#c">Copyright &copy; 2026</a> by
 
 <br />
 <a href="http://wilfridhodges.co.uk/" target="other">Wilfrid Hodges</a>
-&lt;<a href="m&#97;ilto:wilfrid&#37;2ehodges&#37;40btinternet&#37;2ecom"><em>wilfrid<abbr title=" dot ">&#46;</abbr>hodges<abbr title=" at ">&#64;</abbr>btinternet<abbr title=" dot ">&#46;</abbr>com</em></a>&gt;
+<br />
+<a href="https://eps.leeds.ac.uk/maths/staff/4056/professor-dugald-macpherson" target="other">H. Dugald Macpherson</a>
+&lt;<a href="m&#97;ilto:h&#37;2ed&#37;2emacpherson&#37;40leeds&#37;2eac&#37;2euk"><em>h<abbr title=" dot ">&#46;</abbr>d<abbr title=" dot ">&#46;</abbr>macpherson<abbr title=" at ">&#64;</abbr>leeds<abbr title=" dot ">&#46;</abbr>ac<abbr title=" dot ">&#46;</abbr>uk</em></a>&gt;
     </p>
   </div>
 
@@ -1395,7 +1586,7 @@ der Informatik, RWTH Aachen)</li>
 
       <div id="footer-menu">
         <div class="menu-block">
-          <h4><i class="icon-book"></i> Browse</h4>
+          <span class="listheader"><i class="icon-book"></i> Browse</span>
           <ul role="menu">
             <li role="menuitem"><a href="../../contents.html">Table of Contents</a></li>
             <li role="menuitem"><a href="../../new.html">What's New</a></li>
@@ -1405,7 +1596,7 @@ der Informatik, RWTH Aachen)</li>
           </ul>
         </div>
         <div class="menu-block">
-          <h4><i class="icon-info-sign"></i> About</h4>
+          <span class="listheader"><i class="icon-info-sign"></i> About</span>
           <ul role="menu">
             <li role="menuitem"><a href="../../info.html">Editorial Information</a></li>
             <li role="menuitem"><a href="../../about.html">About the SEP</a></li>
@@ -1418,7 +1609,7 @@ der Informatik, RWTH Aachen)</li>
           </ul>
         </div>
         <div class="menu-block">
-          <h4><i class="icon-leaf"></i> Support SEP</h4>
+          <span class="listheader"><i class="icon-leaf"></i> Support SEP</span>
           <ul role="menu">
             <li role="menuitem"><a href="../../support/">Support the SEP</a></li>
             <li role="menuitem"><a href="../../support/friends.html">PDFs for SEP Friends</a></li>
@@ -1430,7 +1621,7 @@ der Informatik, RWTH Aachen)</li>
 
       <div id="mirrors">
         <div id="mirror-info">
-          <h4><i class="icon-globe"></i> Mirror Sites</h4>
+          <span class="listheader"><i class="icon-globe"></i> Mirror Sites</span>
           <p>View this site from another server:</p>
         </div>
         <div class="btn-group open">
@@ -1445,7 +1636,7 @@ der Informatik, RWTH Aachen)</li>
       </div> <!-- End mirrors -->
       
       <div id="site-credits">
-        <p>The Stanford Encyclopedia of Philosophy is <a href="../../info.html#c">copyright &copy; 2024</a> by <a href="https://mally.stanford.edu/">The Metaphysics Research Lab</a>, Department of Philosophy, Stanford University</p>
+        <p>The Stanford Encyclopedia of Philosophy is <a href="../../info.html#c">copyright &copy; 2026</a> by <a href="https://mally.stanford.edu/">The Metaphysics Research Lab</a>, Department of Philosophy, Stanford University</p>
         <p>Library of Congress Catalog Data: ISSN 1095-5054</p>
       </div> <!-- End site credits -->
 

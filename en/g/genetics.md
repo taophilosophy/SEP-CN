@@ -157,7 +157,6 @@ As the second century of genetics unfolds, there is little reason to think the i
 * National Human Genome Research Institute: [A Brief History and Timeline](https://www.genome.gov/10001763/about-nhgri-a-brief-history-and-timeline/)
 * Nature’s [What is DNA?](https://www.nature.com/scitable/topicpage/introduction-what-is-dna-6579978)
 * United States’ [All of Us Research Program](https://allofus.nih.gov/)
-* [celebration of the Human Genome Project](https://videocast.nih.gov/summary.asp?Live=2262&bhcp=1), 23 April 2003 (video, 03:26:30 runtime)
 * CBC Radio, 2019, “Scientists Have Put a Human Brain Gene into Monkeys. Have They Crossed the Line?”, *Quirks and Quarks*, 20 April 2019. Available online at: [https://www.cbc.ca/radio/quirks/scientists-have-put-a-human-brain-gene-into-monkeys-have-they-crossed-the-line-1.51 01890](https://www.cbc.ca/radio/quirks/scientists-have-put-a-human-brain-gene-into-monkeys-have-they-crossed-the-line-1.5101890).
 
 ## Related Entries

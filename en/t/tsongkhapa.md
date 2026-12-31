@@ -217,7 +217,6 @@ Collected Works
 
 * [Buddhist Digital Archives](https://library.bdrc.io/?uilang=en). A repository of digitally preserved works in Tibetan, including a number or editions of Tsongkhapa’s collected works.
 * [Tibetan and Himalayan Library](https://www.thlib.org/), University of Virginia. A hub resource for Tibetan studies in universities worldwide.
-* [Asian Classics Input Project](http://ace.asianclassics.org/). The ACE tool allows readers to browse and search a number of Tsongkhapa’s texts.
 * [The Tibet Album](https://web.prm.ox.ac.uk/tibet/), Collections of photographs of Tibet (British photography in Central Tibet 1920–1950). Excellent record of pre-1959 *dGe lugs* monasteries and other institutions influenced by Tsongkhapa.
 * [UMA Institute for Tibetan Studies](https://uma-tibet.org/). UMA = Union of the Modern and the Ancient Institute for Tibetan Studies. Contains audio-files of explanations of works of Tsongkhapa by traditional Tibetan teachers, translated by Jeffrey Hopkins.
 * [The Berzin Archives](https://studybuddhism.com/). The Buddhist Archives of Dr. Alexander Berzin. A non-academic, but sometimes informative site for *dGe lugs pa* explanations of Tsongkhapa’s ideas maintained by Alexander Berzin.

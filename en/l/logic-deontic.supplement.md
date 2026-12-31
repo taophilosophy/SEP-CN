@@ -259,6 +259,6 @@ and this is equivalent by definition to $\neg \mathord{\textbf{P}\mathrm{E}} \ne
 
 [^note-107]: 107\. However see Da Costa & Carnielli 1986 which develops a paraconsistent deontic logic.
 
-[^note-108]: 108\. Some early discussions and attempted solutions to this collapse can be found in Chellas 1980 and Schotch & Jennings 1981. They use non-normal modal logics for deontic logic. Brown 1996b uses a similar approach to Chellas’ for modeling conflicting obligations, but with the addition of an ordering relation on obligations to model the relative stringency of obligations, thus moving in the direction of a model addressing Plato’s Dilemma as well.
+[^note-108]: 108\. Some early discussions and attempted solutions to this collapse can be found in Chellas 1980 and Schotch & Jennings 1981. They use non-normal modal logics for deontic logic. Brown 1996b uses a similar approach to Chellas’ for modeling conflicting obligations, but with the addition of an ordering relation on obligations to model the relative stringency of obligations, thus moving in the direction of a model addressing Plato’s Dilemma as well.
 
-[^note-109]: 109\. Possibility is here interpreted as consistency with the implicit agent’s current abilities (and inabilities), so (2’) says it is consistent with her agential powers that she brings about *p.*
+[^note-109]: 109\. Possibility is here interpreted as consistency with the implicit agent’s current abilities (and inabilities), so (2′) says it is consistent with her agential powers that she brings about *p.*

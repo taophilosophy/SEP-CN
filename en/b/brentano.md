@@ -433,11 +433,11 @@ It is quite interesting to note, however, that in the last two decades the philo
 
 [^simons-2006]: –––, 2006, “Things and Truths: Brentano and Leśniewski, Ontology and Logic”, in A. Chrudzimski and Dariusz Łukasiewicz (eds.) *Actions, Products, and Things: Brentano and Polish Philosophy*, Frankfurt: Ontos, 83–105.
 
-[^smith-1987]: Smith, Barry, 1987, “The Substance of Brentano’s Ontology”, *Topoi*, 6: 39–49. [[Preprint available online](http://ontology.buffalo.edu/smith/articles/brentano/)]
+[^smith-1987]: Smith, Barry, 1987, “The Substance of Brentano’s Ontology”, *Topoi*, 6: 39–49.
 
-[^smith-1988]: –––, 1988, “The Soul and Its Parts”, *Brentano Studien*, I: 75–88. [[Preprint available online](http://ontology.buffalo.edu/smith/articles/brentano/)]
+[^smith-1988]: –––, 1988, “The Soul and Its Parts”, *Brentano Studien*, I: 75–88.
 
-[^smith-1994]: –––, 1994, *Austrian Philosophy. The Legacy of Franz Brentano*, Chicago: Open Court. [[Preprint available online](http://ontology.buffalo.edu/smith/book/austrian_philosophy/)]
+[^smith-1994]: –––, 1994, *Austrian Philosophy. The Legacy of Franz Brentano*, Chicago: Open Court.
 
 [^soldati-2005]: Soldati, Gianfranco, 2005, “Brentano on Inner Perception, Intrinsic Truth and Evidence”, in Maria Elisabeth Reicher and Johann Christian Marek (eds.), *Experience and Analysis*, Vienna: ÖBV & HPT, 63–73.
 

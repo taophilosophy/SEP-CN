@@ -104,7 +104,6 @@ In the Hebrew versions of his philosophical works, as well as in *Beḥinat ha-D
 ## Other Internet Resources
 
 * Ross, Jacob, “Elijah Delmedigo”, *Stanford Encyclopedia of Philosophy* (Winter 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2018/entries/delmedigo/](../d/delmedigo.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=delmedigo).]
-* [DARE: Digital Averroes Research Environment](https://dare.uni-koeln.de/), a database containing bibliographical data on works and translations of Averroes, including detailed information on translations made by Del Medigo from Hebrew into Latin.
 
 ## Related Entries
 

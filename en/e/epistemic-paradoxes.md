@@ -439,7 +439,6 @@ I cannot specifically anticipate the first acquisition of the true belief that $
 ## Other Internet Resources
 
 * [Epistemology Page](http://campuspress.yale.edu/keithderose/the-epistemology-page/), maintained by Keith De Rose (Yale University).
-* [The Epistemology Research Guide](http://www.ucs.louisiana.edu/~kak7409/EpistemologicalResearch.htm), maintained by Keith Korcz (University of Louisiana/Lafayette).
 * [The Sleeping Beauty Problem](http://barryispuzzled.com/zbeauty.htm), maintained by Barry R. Clarke.
 
 ## Related Entries

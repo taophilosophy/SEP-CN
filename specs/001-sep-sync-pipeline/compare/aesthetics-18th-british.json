@@ -1,0 +1,29 @@
+{
+  "slug": "aesthetics-18th-british",
+  "changed": true,
+  "changed_kind": "main",
+  "compared_at": "2026-12-30T23:19:33Z",
+  "new_snapshot": "script/tmp/compare-aesthetics-18th-british.html",
+  "sections_changed": 1,
+  "changes": [
+    {
+      "type": "removed",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "18th Century British Aesthetics First published Thu Jul 6, 2006; substantive revision Thu Oct 6, 2022 18 th -century British aesthetics addressed itself to a va",
+      "zh_doc": "zh/a/aesthetics-18th-british.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "18th Century British Aesthetics First published Thu Jul 6, 2006; substantive revision Sun Dec 20, 2026 18 th -century British aesthetics addressed itself to a v",
+      "zh_doc": "zh/a/aesthetics-18th-british.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    }
+  ],
+  "supplement_changes": []
+}

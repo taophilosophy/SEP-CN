@@ -1,22 +1,22 @@
 # Legal Probabilism
 
-**First published Tue Jun 8, 2021**
+**First published Tue Jun 8, 2021; substantive revision Thu Dec 10, 2026**
 
 *Urbaniak, Rafal, Di Bello, Marcello*
 
-Legal probabilism is a research program that relies on probability theory to analyze, model and improve the evaluation of evidence and the process of decision-making in trial proceedings. While the expression “legal probabilism” seems to have been coined by Haack (2014b)[^haack-2014b], the underlying idea can be traced back to the early days of probability theory (see, for example, Bernoulli 1713)[^bernoulli-1713]. Another term that is sometimes encountered in the literature is “trial by mathematics” coined by Tribe (1971)[^tribe-1971]. Legal probabilism remains a minority view among legal scholars, but attained greater popularity in the second half of the twentieth century in conjunction with the law and economics movement (Becker 1968; Calabresi 1961; Posner 1973)[^becker-1968][^calabresi-1961][^posner-1973].
+Legal probabilism is a research program that relies on probability theory to analyze, model and improve the evaluation of evidence and the process of decision-making in trial proceedings. While the expression “legal probabilism” seems to have been coined by Haack (2014)[^haack-2014], the underlying idea can be traced back to the early days of probability theory (see, for example, Bernoulli 1713)[^bernoulli-1713]. Another term that is sometimes encountered in the literature is “trial by mathematics” coined by Tribe (1971)[^tribe-1971]. Legal probabilism remains a minority view among legal scholars, but attained greater popularity in the second half of the twentieth century in conjunction with the law and economics movement (Becker 1968; Calabresi 1961; Posner 1973)[^becker-1968][^calabresi-1961][^posner-1973].
 
 To illustrate the range of applications of legal probabilism, consider a stylized case. Alice is charged with murder. Traces at the crime scene, which the perpetrator probably left, genetically match Alice. An eyewitness testifies that Alice ran away from the scene after the crime was committed. Another witness asserts that Alice had previously threatened the victim multiple times. Alice, however, has an alibi. Mark claims he was with her for the entire day. This case raises several questions. How should the evidence be evaluated? How to combine conflicting pieces of evidence, such as the incriminating DNA match and the alibi testimony? If the standard of decision in a murder case is proof beyond a reasonable doubt, how strong should the evidence be to meet this standard?
 
-Legal probabilism is a theoretical framework that helps to address these different questions. Finkelstein and Fairley (1970) gave one of the first systematic analyses of how probability theory, and Bayes’ theorem in particular, can help to evaluate evidence at trial (see Section 1). After the discovery of DNA fingerprinting, many legal probabilists focused on how probability theory could be used to quantify the strength of a DNA match (see Section 2). Recent work in Artificial Intelligence made it possible to use probability theory—in the form of Bayesian networks—to evaluate complex bodies of evidence consisting of multiple components (see Section 3). Following the work of Lempert (1977)[^lempert-1977], likelihood ratios are now commonly used as probabilistic measures of the relevance of the evidence presented at trial (see Section 4). Other authors, starting with seminal papers by Kaplan (1968)[^kaplan-1968] and Cullison (1969)[^cullison-1969], deployed probability theory and decision theory to model decision-making and standards of proof at trial (see Section 5).
+Legal probabilism is a theoretical framework that helps to address these different questions. Finkelstein and Fairley (1970) gave one of the first systematic analyses of how probability theory, and Bayes’ theorem in particular, can help to evaluate evidence at trial (see Section 1). After the discovery of DNA fingerprinting, many legal probabilists focused on how probability theory could be used to quantify the strength of a DNA match (see Section 2). Work in Artificial Intelligence made it possible to use probability theory—in the form of Bayesian networks—to evaluate complex bodies of evidence consisting of multiple components (see Section 3). Following the work of Lempert (1977)[^lempert-1977], likelihood ratios are now commonly used as probabilistic measures of the relevance of the evidence presented at trial (see Section 4). Other authors, starting with seminal papers by Kaplan (1968)[^kaplan-1968] and Cullison (1969)[^cullison-1969], deployed probability theory and decision theory to model decision-making and standards of proof at trial (see Section 5).
 
 Legal probabilism is no doubt controversial. Many legal theorists and philosophers, starting with Tribe (1971)[^tribe-1971], leveled several critiques against it. These critiques range from difficulties in assessing the probability of someone’s criminal or civil liability to the dehumanization of trial decisions to misconstruing how the process of evidence evaluation and decision-making takes place in trial proceedings.
 
 A key challenge for legal probabilism—one that has galvanized philosophical attention in recent years—comes from the paradoxes of legal proof or puzzles of naked statistical evidence. Nesson (1979)[^nesson-1979], Cohen (1977)[^cohen-1977] and Thomson (1986)[^thomson-1986] formulated scenarios in which, despite a high probability of guilt or civil liability based on the available evidence, a verdict against the defendant seems unwarranted (see Section 6). Other challenges for legal probabilism include the problem of conjunction and the reference class problem (see Section 7).
 
-Legal probabilism can also be understood as a far reaching research program that aims to analyze—by means of probability theory—the trial system as a whole, including institutions such as the jury system and trial procedure. Some early French probability theorists examined the relationship between jury size, jury voting rules and the risk of convicting an innocent (Condorcet 1785; Laplace 1814; Poisson 1837; for more recent discussions, see Kaye 1980; Nitzan 2009; Suzuki 2015)[^condorcet-1785][^kaye-1980][^laplace-1814][^nitzan-2009][^poisson-1837][^suzuki-2015].
+Legal probabilism can also be understood as a far reaching research program that aims to analyze—by means of probability theory—the trial system as a whole, including institutions such as the jury system and trial procedure. Some early French probability theorists examined the relationship between jury size, jury voting rules and the risk of convicting an innocent (Condorcet 1785; Laplace 1814; Poisson 1837; for more recent discussions, see Kaye 1980; Nitzan 2009; Suzuki 2015)[^condorcet-1785][^kaye-1980][^laplace-1814][^nitzan-2009][^poisson-1837][^suzuki-2015]. A more recent example in this vein applies probability theory to investigative procedure itself. By relying on Bayesian sequential experimental design, Zane, Cohen et al. (2025) study how to structure a series of lineups—police often conduct multiple lineups—and they show that configuring each lineup in light of what earlier lineups revealed can extract substantially more information about a suspect’s guilt or innocence than treating each lineup in isolation.
 
-At the root of this more radical version of legal probabilism lies the dream of discerning patterns in the behavior of individuals and improving legal institutions (Hacking 1990)[^hacking-1990]. Today’s rapid grow of data—paired with machine learning and the pervasiveness of cost-benefit analysis—has rendered this dream more alive than ever before (Ferguson 2020)[^ferguson-2020]. For a critique of mathematization, quantification and cost-benefit analysis applied to the justice system, see Allen (2013)[^allen-2013][^allen-2013-2] and Harcourt (2018)[^harcourt-2018]. This entry will not, however, discuss this far reaching version of legal probabilism.
+At the root of this more radical version of legal probabilism lies the dream of discerning patterns in the behavior of individuals and improving legal institutions (Hacking 1990)[^hacking-1990]. Today’s rapid grow of data—paired with large language models, machine learning and the pervasiveness of cost-benefit analysis—has rendered this dream more alive than ever before (Ferguson 2020)[^ferguson-2020]. For a critique of mathematization, quantification and cost-benefit analysis applied to the justice system, see Allen (2013)[^allen-2013][^allen-2013-2] and Harcourt (2018)[^harcourt-2018]. This entry will not, however, discuss this far reaching version of legal probabilism.
 
 ## 1. Probabilistic Toolkit
 
@@ -40,13 +40,13 @@ $$\textsf{Pr}(A \mid B)= \frac{\textsf{Pr}(A \wedge B)}{\textsf{Pr}(B)}\quad \te
 
 This notion is crucial in legal applications. The fact-finders at trial might want to know the probability of “The defendant was at the scene when the crime was committed” conditional on “Mrs. Dale asserts she saw the defendant run away from the scene”. Or they might want to know the probability of “The defendant is the source of the traces found at the crime scene” conditional on “The DNA expert asserts that the defendant’s DNA matches the traces at the scene.” In general, the fact-finders are interested in the probability of a given hypothesis $H$ about what happened conditional on the available evidence $E$, in symbols, $\textsf{Pr}(H \mid E)$.
 
-Most legal probabilists agree that the probabilities ascribed to statements that are disputed in a trial—such as “The defendant is the source of the crime traces” or “The defendant was at the crime scene when the crime was committed”—should be understood as evidence-based degrees of belief (see, for example, Cullison 1969; Kaye 1979b; Nance 2016)[^cullison-1969][^kaye-1979b][^nance-2016]. This interpretation addresses the worry that since past events did or did not happen, their probabilities should be 1 or 0. Even if the objective chances are 1 or 0, statements about past events could still be assigned different degrees of belief given the evidence available. In addition, degrees of belief are better suited than frequencies for applications to unrepeatable events, such as actions of individuals, which are often the focus of trial disputes Further engagement with these issues lies beyond the scope of this entry (for a more extensive discussion, see the entry on the [interpretations of probability](../p/probability-interpret.md) as well as Childers 2013; Gillies 2000; Mellor 2004; Skyrms 1966)[^childers-2013][^gillies-2000][^mellor-2004][^skyrms-1966].
+Most legal probabilists agree that the probabilities ascribed to statements that are disputed in a trial—such as “The defendant is the source of the crime traces” or “The defendant was at the crime scene when the crime was committed”—should be understood as evidence-based degrees of belief (see, for example, Cullison 1969; Kaye 1979b; Nance 2016)[^cullison-1969][^kaye-1979b][^nance-2016]. This interpretation addresses the worry that since past events did or did not happen, their probabilities should be 1 or 0. Even if the objective chances are 1 or 0, statements about past events could still be assigned different degrees of belief given the evidence available. In addition, degrees of belief are better suited than frequencies for applications to unrepeatable events, such as actions of individuals, which are often the focus of trial disputes. Further engagement with these issues lies beyond the scope of this entry (for a more extensive discussion, see the entry on the [interpretations of probability](../p/probability-interpret.md) as well as Childers 2013; Gillies 2000; Mellor 2004; Skyrms 1966)[^childers-2013][^gillies-2000][^mellor-2004][^skyrms-1966].
 
-Some worry that, except for obeying the axioms of probability, degrees of belief are in the end assigned in a subjective and arbitrary manner (Allen and Pardo 2019)[^allen-2019][^pardo-2019]. This worry can be alleviated by noting that degrees of belief should reflect a conscientious assessment of the evidence available which may also include empirical frequencies (see §1.2 below and the examples in ENFSI 2015)[^european-2015]. In some cases, however, the relevant empirical frequencies will not be available. When this happens, degrees of belief can still be assessed by relying on common sense and experience. Sometimes there will be no need to assign exact probabilities to every statement about the past. In such cases, the relevant probabilities can be expressed approximately with sets of probability measures (Shafer 1976; Walley 1991)[^shafer-1976][^walley-1991], probability distributions over parameter values, or intervals (see later in §1.4).
+Some worry that, except for obeying the axioms of probability, degrees of belief are ultimately assigned in a subjective and arbitrary manner (Allen and Pardo 2019)[^allen-2019][^pardo-2019]. This worry can be alleviated by noting that degrees of belief should reflect a conscientious assessment of the evidence available which may also rely on empirical frequencies (see §1.2 below and the examples in ENFSI 2015)[^european-2015]. In some cases, however, the relevant empirical frequencies will not be available. When this happens, degrees of belief can still be assessed by relying on common sense and experience. Sometimes there will be no need to assign exact probabilities to every statement about the past. In such cases, the relevant probabilities can be expressed approximately with sets of probability measures (Shafer 1976; Walley 1991)[^shafer-1976][^walley-1991], probability distributions over parameter values, or intervals (see later in §1.4).
 
 ### 1.2 Probabilistic fallacies
 
-Setting aside the practical difficulties of assigning probabilities to different statements, probability theory is a valuable analytical tool in detecting misinterpretations of the evidence and reasoning fallacies that may otherwise go unnoticed.
+Setting aside the practical difficulties of assigning probabilities to different statements, probability theory is a valuable analytical tool in detecting misinterpretations of the evidence and reasoning fallacies that may otherwise go unnoticed. For a taxonomy of probabilistic fallacies, see Dahlman (2024)[^dahlman-2024]. Below we discuss some of the most common.
 
 #### 1.2.1 Assuming independence
 
@@ -62,7 +62,7 @@ so
 
 $$\textsf{Pr}(A \wedge B)=\textsf{Pr}(A)\times \textsf{Pr}(B)$$
 
-provided $\textsf{Pr}(A)=\textsf{Pr}(A \mid B)$. The latter equality means that learning about $B$ does not change one's degree of belief about $A$.
+provided $\textsf{Pr}(A)=\textsf{Pr}(A \mid B)$. The latter equality means that learning about $B$ does not change one’s degree of belief about $A$.
 
 The trial of Janet and Malcolm Collins, a couple accused of robbery in 1964 Los Angeles, illustrates how the lack of independence between events can be overlooked. The couple was identified based on features at the time considered unusual. The prosecutor called an expert witness, a college mathematician, to the stand, and asked him to consider the following features and assume they had the following probabilities: black man with a beard (1 in 10), man with a mustache (1 in 4), white woman with blond hair (1 out of 3), woman with a ponytail (1 out of 10), interracial couple in a car (1 out of 1000), couple driving a yellow convertible (1 out of 10). The mathematician, correctly, calculated the probability of a random couple displaying all these features on the assumption of independence: 1 in 12 million (assuming the individual probability estimates were correct). Relying on this argument, the jury convicted the couple. If those features are so rare in Los Angeles and the robbers had them—the jury must have reasoned—the Collins must be the robbers.
 
@@ -96,11 +96,11 @@ The probability $\textsf{Pr}(H)$ is called the *prior* probability of $H$ (it is
 
 $$\frac{\textsf{Pr}(E \mid H)}{\textsf{Pr}(E)},$$
 
-sometimes called the *Bayes factor*.[^note-1] This is the ratio between the probability $\textsf{Pr}(E \mid H)$ of observing evidence $E$ assuming $H$ (often called the likelihood) and the probability $\textsf{Pr}(E)$ of observing $E$. By the *law of total probability*, $\textsf{Pr}(E)$ results from adding the probability of observing $E$ assuming $H$ and the probability of observing $E$ assuming $\neg H$, each weighted by the prior probabilities of $H$ and $\neg H$ respectively:
+which we shall call the *Bayesian update factor* (also referred to as the ratio measure of confirmation in the confirmation theory literature; see Fitelson 1999)[^fitelson-1999]. This is the ratio between the probability $\textsf{Pr}(E \mid H)$ of observing evidence $E$ assuming $H$ (often called the likelihood) and the probability $\textsf{Pr}(E)$ of observing $E$. By the *law of total probability*, $\textsf{Pr}(E)$ results from adding the probability of observing $E$ assuming $H$ and the probability of observing $E$ assuming $\neg H$, each weighted by the prior probabilities of $H$ and $\neg H$ respectively:
 
 $$\textsf{Pr}(E)= \textsf{Pr}(E \mid H)\times \textsf{Pr}(H)+\textsf{Pr}(E \mid \neg H)\times \textsf{Pr}(\neg H).$$
 
-As is apparent from Bayes’ theorem, multiplying the prior probability by the Bayes factor yields the posterior probability $\textsf{Pr}(H \mid E)$. Other things being equal, the lower the prior probability $\textsf{Pr}(H)$, the lower the posterior probability $\textsf{Pr}(H \mid E)$. The *base rate fallacy* consists in ignoring the effect of the prior probability on the posterior (Kahneman and Tversky 1973)[^kahneman-1973]. This leads to thinking that the posterior probability of a hypothesis given the evidence is different than it actually is (Koehler 1996)[^koehler-1996].
+As is apparent from Bayes’ theorem, multiplying the prior probability by the Bayesian update factor yields the posterior probability $\textsf{Pr}(H \mid E)$. Other things being equal, the lower the prior probability $\textsf{Pr}(H)$, the lower the posterior probability $\textsf{Pr}(H \mid E)$. The *base rate fallacy* consists in ignoring the effect of the prior probability on the posterior (Kahneman and Tversky 1973)[^kahneman-1973]. This leads to thinking that the posterior probability of a hypothesis given the evidence is different than it actually is (Koehler 1996)[^koehler-1996].
 
 Consider the blood evidence example discussed previously. By Bayes’ theorem, the two conditional probabilities $\textsf{Pr}(\neg \textsf{s} \mid \textsf{m})$ and $\textsf{Pr}(\textsf{m} \mid \neg \textsf{s})$ are related as follows:
 
@@ -122,7 +122,7 @@ This analysis portrays the prosecutor’s case as weaker than it need be. If the
 
 ### 1.3 Odds version of Bayes’ theorem
 
-The version of Bayes’ theorem considered so far is informationally demanding since the law of total probability—which spells out $\textsf{Pr}(E)$, the denominator in the Bayes factor $\textsf{Pr}(E \mid H)/\textsf{Pr}(E)$—requires one to consider $H$ and the catch-all alternative hypothesis $\neg H$, comprising all possible alternatives to $H$. A simpler version of Bayes’ theorem is the so-called odds formulation:
+The version of Bayes’ theorem considered so far is informationally demanding since the law of total probability—which spells out $\textsf{Pr}(E)$, the denominator in the Bayesian update factor $\textsf{Pr}(E \mid H)/\textsf{Pr}(E)$—requires one to consider $H$ and the catch-all alternative hypothesis $\neg H$, comprising all possible alternatives to $H$. A simpler version of Bayes’ theorem is the so-called odds formulation:
 
 $$ \frac{\textsf{Pr}(H \mid E)} {\textsf{Pr}(H' \mid E)} = \frac{\textsf{Pr}(E \mid H)}{\textsf{Pr}(E \mid H')} \times \frac{\textsf{Pr}(H)} {\textsf{Pr}(H')},$$
 
@@ -192,9 +192,9 @@ $$\textsf{Pr}(\textsf{m}\mid \neg \textsf{father})=\frac{1}{1121}.$$
 
 As explained earlier in §1.2.3, this probability cannot be easily translated into the probability that a person whose genetic profile matches is the father, or in symbols, $\textsf{Pr}(\textsf{father}\mid \textsf{m})$. The latter should be calculated using Bayes’ theorem:
 
-$$\begin{align} \textsf{Pr}(\textsf{father}\mid \textsf{m}) & = \frac{ \textsf{Pr}(\textsf{m}\mid \textsf{father}) \times \textsf{Pr}(\textsf{father}) } { \textsf{Pr}(\textsf{m} \mid \textsf{father}) \times \textsf{Pr}(\textsf{father}) + \textsf{Pr}(\textsf{m} \mid \textsf{not-father}) \times \textsf{Pr}(\textsf{not-father}) } \end{align}$$
+$$\begin{align} \textsf{Pr}(&\textsf{father}\mid \textsf{m}) = \\ &\frac{ \textsf{Pr}(\textsf{m}\mid \textsf{father}) \times \textsf{Pr}(\textsf{father}) } { \textsf{Pr}(\textsf{m} \mid \textsf{father}) \times \textsf{Pr}(\textsf{father}) + \textsf{Pr}(\textsf{m} \mid \textsf{not-father}) \times \textsf{Pr}(\textsf{not-father}) } \end{align}$$
 
-In actual practice, the formula to establish paternity is more complicated (Kaiser and Seber, 1983)[^kaiser-1983], but for the sake of illustration, we abstract away from this complexity. Suppose the prior probability that the defendant would be the father is as low as .01, or in symbols, $\textsf{Pr}(\textsf{father})=.01$. Plugging in this prior probability into Bayes theorem, along with $\textsf{Pr}(\textsf{m}\mid \textsf{father})=1$ and $\textsf{Pr}(\textsf{m}\mid \textsf{not-father})=1/1,121$, gives a probability of paternity $\textsf{Pr}(\textsf{father}\mid \textsf{m})$ that is equal to about .92.
+In actual practice, the formula to establish paternity is more complicated (Kaiser et al. 1983)[^kaiser-1983], but for the sake of illustration, we abstract away from this complexity. Suppose the prior probability that the defendant would be the father is as low as .01, or in symbols, $\textsf{Pr}(\textsf{father})=.01$. Plugging in this prior probability into Bayes theorem, along with $\textsf{Pr}(\textsf{m}\mid \textsf{father})=1$ and $\textsf{Pr}(\textsf{m}\mid \textsf{not-father})=1/1,121$, gives a probability of paternity $\textsf{Pr}(\textsf{father}\mid \textsf{m})$ that is equal to about .92.
 
 But why take the prior probability $\textsf{Pr}(\textsf{father})$ to be .01 and not something else? The idea in sensitivity analysis is to look at a range of plausible probability assignments and investigate the impact of such choices. In legal applications, the key question is whether assignments that are most favorable to the defendant would still return a strong evidentiary case against the defendant. In the case at hand, the expert testimony is so strong that for a wide spectrum of the prior probability $\textsf{Pr}(\textsf{father})$, the posterior probability $\textsf{Pr}(\textsf{father} \mid \textsf{m})$ remains high, as the plot in figure 1 shows.
 
@@ -208,27 +208,27 @@ The posterior surpasses .9 once the prior is above approximately .008. In a pate
 
 Difficulties in assessing probabilities go hand in hand with the choice of the hypotheses of interest. To some approximation, hypotheses can be divided into three levels: offence, activity, and source level hypotheses. At the offence level, the issue is whether the defendant is guilty, as in the statement “Smith is guilty of manslaughter”. At the activity level, hypotheses describe what happened and what those involved did or did not do. An example of activity level hypothesis is “Smith stabbed the victim”. Finally, source level hypotheses describe the source of the traces, such as “The victim left the stains at the scene”, without specifying how the traces got there. Overlooking differences in hypothesis level can lead to serious confusions.
 
-Consider a case in which a DNA match is the primary incriminating evidence. DNA evidence is one of the most widely used forms of quantitative evidence currently available, but it does not work much differently from blood evidence or other forms of trace evidence. In testifying about a DNA match, trial experts will often assess the probability that a random person, unrelated to the crime, would coincidentally match the crime stain profile (Foreman et al. 2003)[^foreman-2003]. This is called the Genotype Probability or Random Match Probability, which can be extremely low, in the order of 1 in 100 million or even lower (Donnelly 1995; Kaye and Sensabaugh 2011; Wasserman 2002)[^donnelly-1995][^kaye-2011][^wasserman-2002]. It is tempting to equate the random match probability to $\textsf{Pr}(\textsf{m} \mid \textsf{innocence})$ and together with the prior $\textsf{Pr}(\textsf{innocence})$ use Bayes’ theorem to calculate the posterior probability of innocence $\textsf{Pr}(\textsf{innocence} \mid \textsf{m})$. This would be a mistake. Applying Bayes’ theorem is of course recommended and helps to avoid the prosecutor’s fallacy, the conflation of $\textsf{Pr}(\textsf{innocence} \mid \textsf{m})$ and $\textsf{Pr}(\textsf{m} \mid \textsf{innocence})$. The problem here lies elsewhere. Equating the random match probability with $\textsf{Pr}(\textsf{m} \mid \textsf{innocence})$ overlooks the difference between offense, activity and source level hypotheses. A DNA match cannot speak directly to the question of guilt or innocence. Even if the suspect is the source of the genetic material at the scene, the match does not establish that the defendant did visit the scene and came into contact with the victim, and even if they did, it does not follow that they committed the crime they were accused of.
+Consider a case in which a DNA match is the primary incriminating evidence. DNA evidence is one of the most widely used forms of quantitative evidence currently available, but it does not work much differently from blood evidence or other forms of trace evidence. In testifying about a DNA match, trial experts will often assess the probability that a random person, unrelated to the crime, would coincidentally match the crime stain profile (Foreman et al. 2003)[^foreman-2003]. This is called the Genotype Probability or Random Match Probability, which can be extremely low, in the order of 1 in 100 million or even lower (Wasserman 2002)[^wasserman-2002]. It is tempting to equate the random match probability to $\textsf{Pr}(\textsf{m} \mid \textsf{innocence})$ and together with the prior $\textsf{Pr}(\textsf{innocence})$ use Bayes’ theorem to calculate the posterior probability of innocence $\textsf{Pr}(\textsf{innocence} \mid \textsf{m})$. This would be a mistake. Applying Bayes’ theorem is of course recommended and helps to avoid the prosecutor’s fallacy, the conflation of $\textsf{Pr}(\textsf{innocence} \mid \textsf{m})$ and $\textsf{Pr}(\textsf{m} \mid \textsf{innocence})$ (See §1.2.2). The mistake here lies elsewhere. Equating the random match probability with $\textsf{Pr}(\textsf{m} \mid \textsf{innocence})$ overlooks the difference between offense, activity and source level hypotheses. A DNA match cannot speak directly to the question of guilt or innocence. Even if the suspect is the source of the genetic material at the scene, the match does not establish that the defendant did visit the scene and came into contact with the victim, and even if they did, it does not follow that they committed the crime they were accused of.
 
-Few forms of evidence can speak directly to offense level hypotheses. Circumstantial evidence that is more amenable to a probabilistic quantification, such as DNA matches and other trace evidence, does not. Eyewitness testimony may speak more directly to offense level hypotheses, but it is also less easily amenable to a probabilistic quantification (see however Friedman 1987, recent results by Wixted and Wells 2017, and a survey of related issues by Urbaniak et al. 2020)[^friedman-1987][^urbaniak-2020][^urbaniak-2020-2][^wixted-2017]. This makes it difficult to assign probabilities to offense level hypotheses. Moving beyond source level hypotheses requires a close collaboration between scientists, investigators and attorneys (see Cook et al. 1998 for a discussion)[^cook-1998].
+Forensic experts are increasingly called to testify on activity-level propositions (Stacey, Opperman et al. 2025)[^stacey-2025]. In parallel, a robust methodological literature has developed in recent years on how to carry out evaluations at the activity level. Taylor et al. (2018) and Vink, de Koeijer, and Sjerps (2024), for example, propose templates for evaluating the probabilities of activity-level propositions. These templates rely on Bayesian networks (which we discuss in Section 3). On the other hand, few forms of evidence can speak to offense-level hypotheses. Circumstantial evidence that is more amenable to a probabilistic quantification, such as DNA matches and other trace evidence, often does not. Eyewitness testimony may speak more directly to offense level hypotheses, but it is also less easily amenable to a probabilistic quantification (see however Friedman 1987, recent results by Wixted and Wells 2017, and a survey of related issues by Urbaniak et al. 2020)[^friedman-1987][^urbaniak-2020][^urbaniak-2020-2][^wixted-2017]. This makes it difficult to assign probabilities to offense-level hypotheses. All in all, moving beyond source-level hypotheses to activity- or offense-level hypotheses requires a close collaboration between scientists, investigators and attorneys (see Cook et al. 1998 for a discussion)[^cook-1998].
 
 ## 2. The Strength of Evidence
 
-The posterior probability of a hypothesis given the evidence should not be confused with the strength (or probative value, weight) of the evidence in favor of the hypothesis. The strength of an item of evidence reflects its impact on the probability of the hypothesis. Suppose the prior probability of $H$ is extremely low, say $\textsf{Pr}(H)=.001$, but taking evidence $E$ into account brings this probability up to 35%, that is, $\textsf{Pr}(H \mid E)=.35$. This is a dramatic upward shift. Even though the posterior probability of $H$ given $E$ is not high, $E$ strongly favors $H$. This section examines how probability theory helps to assess the strength of evidence.
+The posterior probability of a hypothesis given the evidence should not be confused with the strength (or probative value) of the evidence in favor of the hypothesis. The strength of an item of evidence reflects its impact on the probability of the hypothesis. Suppose the prior probability of $H$ is extremely low, say $\textsf{Pr}(H)=.001$, but taking evidence $E$ into account brings this probability up to 35%, that is, $\textsf{Pr}(H \mid E)=.35$. This is a dramatic upward shift. Even though the posterior probability of $H$ given $E$ is not high, $E$ strongly favors $H$. This section examines how probability theory helps to assess the strength of evidence.
 
-### 2.1 Bayes factor v. likelihood ratio
+### 2.1 Bayesian update factor v. likelihood ratio
 
-The notion of strength of evidence—as distinct from prior and posterior probability—can be captured formally in a number of different ways (for a comprehensive discussion, see the entry on [confirmation theory](../c/confirmation.md)). One measure of the strength of evidence is the Bayes factor
+The notion of strength of evidence—as distinct from prior and posterior probability—can be captured formally in a number of different ways (for a comprehensive discussion, see the entry on [confirmation theory](../c/confirmation.md)). One measure of the strength of evidence is the Bayesian update factor
 
 $$\frac{\textsf{Pr}(E \mid H)}{\textsf{Pr}(E)}$$
 
 (already discussed in §1.2.3). This is an intuitively plausible measure of evidential strength. Note that by Bayes’ theorem
 
-$$ \textsf{Pr}(H \mid E) = \textit{BayesFactor}(H, E) \times \textsf{Pr}(H),$$
+$$ \textsf{Pr}(H \mid E) = \textit{BayesianUpdateFactor}(H, E) \times \textsf{Pr}(H),$$
 
-and thus the Bayes factor is greater than one if and only if the posterior probability $\textsf{Pr}(H \mid E)$ is higher than the prior probability $\textsf{Pr}(H)$. The greater the Bayes factor (for values above one), the greater the upward shift from prior to posterior probability, the more strongly $E$ positively supports $H$. Conversely, the smaller the Bayes factor (for values below one), the greater the downward shift from prior to posterior probability, the more strongly $E$ negatively supports $H$. If $\textsf{Pr}(H)=\textsf{Pr}(H\mid E)$ the evidence has no impact, upwards or downwards, on the prior probability of $H$.
+and thus the Bayesian update factor is greater than one if and only if the posterior probability $\textsf{Pr}(H \mid E)$ is higher than the prior probability $\textsf{Pr}(H)$. The greater the Bayesian update factor (for values above one), the greater the upward shift from prior to posterior probability, the more strongly $E$ positively supports $H$. Conversely, the smaller the Bayesian update factor (for values below one), the greater the downward shift from prior to posterior probability, the more strongly $E$ negatively supports $H$. If $\textsf{Pr}(H)=\textsf{Pr}(H\mid E)$ the evidence has no impact, upwards or downwards, on the prior probability of $H$.
 
-The Bayes factor is an absolute measure of evidence $E$’s support toward $H$ since it compares the probability of $E$ under hypothesis $H$ against the probability of $E$ in general. The denominator is calculated following the law of total probability:
+The Bayesian update factor is an absolute measure of evidence $E$’s support toward $H$ since it compares the probability of $E$ under hypothesis $H$ against the probability of $E$ in general. The denominator is calculated following the law of total probability:
 
 $$\textsf{Pr}(E)= \textsf{Pr}(E \mid H) \textsf{Pr}(H)+\textsf{Pr}(E \mid \neg H) \textsf{Pr}(\neg H).$$
 
@@ -236,11 +236,11 @@ The catch-all alternative hypothesis $\neg H$ can be replaced by a more fine-gra
 
 $$\textsf{Pr}(E) = \textsf{Pr}(E\mid H)\textsf{Pr}(H) +\sum_{i=1}^k \textsf{Pr}(E\mid H_i)\textsf{Pr}(H_i).$$
 
-Instead of Bayes factor, the strength of evidence can be assessed by means of the likelihood ratio, a comparative measure of whether evidence $E$ supports a hypothesis $H$ more than a competing hypothesis $H'$, in symbols,
+Instead of the Bayesian update factor, the strength of evidence can be assessed by means of the likelihood ratio, a comparative measure of whether evidence $E$ supports a hypothesis $H$ more than a competing hypothesis $H'$, in symbols,
 
 $$\frac{\textsf{Pr}(E \mid H)}{\textsf{Pr}(E \mid H')}.$$
 
-An expert, for instance, may testify that the blood-staining on the jacket of the defendant is ten times more likely to be seen if the wearer of the jacket hit the victim (hypothesis $H$) rather than if he did not (hypothesis $H'$) (Aitken, Roberts, & Jackson 2010, 38)[^aitken-2010]. If the evidence supports $H$ more than $H'$, the ratio would be above one, and if the evidence supports $H'$ more than $H$, the ratio would be below one. The greater the likelihood ratio (for values above one), the stronger the evidence in favor of $H$ as contrasted with $H'$. The smaller the likelihood ratio (for values below one), the stronger the evidence in favor of the competing hypothesis $H'$ as contrasted with $H$.
+An expert, for instance, may testify that the blood-staining on the jacket of the defendant is ten times more likely to be seen if the wearer of the jacket hit the victim (hypothesis $H$) rather than if he did not (hypothesis $H'$) (Aitken, Roberts, & Jackson 2010, 38)[^aitken-2010]. If the evidence supports $H$ more than $H'$, the ratio would be above one, and if the evidence supports $H'$ more than $H$, the ratio would be below one. The greater the likelihood ratio (for values above one), the stronger the evidence in favor of $H$ as contrasted with $H'$. The smaller the likelihood ratio (for values below one), the stronger the evidence in favor of the competing hypothesis $H'$ as contrasted with $H$. The likelihood ratio comparing prosecution-vs-defense hypotheses is sometimes also called the *Bayes factor.* In the legal probabilism literature, the two terms are sometimes used interchangeably (Aitken and Taroni 2004; ENFSI 2015)[^aitken-2004][^european-2015], but they can come apart in more general Bayesian statistics (Kass and Raftery 1995)[^kass-1995].
 
 The relationship between likelihood ratio
 
@@ -252,11 +252,13 @@ $$\frac{\textsf{Pr}(H \mid E)}{\textsf{Pr}(H' \mid E)}$$
 
 is apparent in the odds version of Bayes’ theorem (see earlier in §1.3). If the likelihood ratio is greater (lower) than one, the posterior odds will be greater (lower) than the prior odds of $H$. The likelihood ratio, then, is a measure of the upward or downward impact of the evidence on the odds of two hypotheses $H$ and $H'$.
 
-A competitor of the likelihood ratio as a measure of evidentiary strength is an even simpler notion, the probability $\textsf{Pr}(E \mid H)$. It is tempting to think that, whenever $\textsf{Pr}(E \mid H)$ is low, $E$ should be strong evidence against $H$. Consider an example by Triggs and Buckleton (2014). In a child abuse case, the prosecutor offers evidence that a couple’s child rocks (a movement pattern) and that only 3% of non-abused children rock, $\textsf{Pr}(\textsf{child rocks} \mid \textsf{no abuse})=.03$. If it is unlikely that a non-abused child would rock, the fact that this child rocks might seem strong evidence of abuse. But this reading of the 3% figure is mistaken. It could well be that 3% of abused children rock, $\textsf{Pr}(\textsf{child rocks} \mid \textsf{abuse})=.03$. If rocking is unlikely under either hypothesis—which means the likelihood ratio
+A competitor of the likelihood ratio as a measure of evidentiary strength is an even simpler notion, the probability $\textsf{Pr}(E \mid H)$. It is tempting to think that, whenever $\textsf{Pr}(E \mid H)$ is low, $E$ should be strong evidence against $H$. Consider an example by Triggs and Buckleton (2004). In a child abuse case, the prosecutor offers evidence that a couple’s child rocks (a movement pattern) and that only 3% of non-abused children rock, $\textsf{Pr}(\textsf{child rocks} \mid \textsf{no abuse})=.03$. If it is unlikely that a non-abused child would rock, the fact that this child rocks might seem strong evidence of abuse. But this reading of the 3% figure is mistaken. It could well be that 3% of abused children rock, $\textsf{Pr}(\textsf{child rocks} \mid \textsf{abuse})=.03$. If rocking is unlikely under either hypothesis—which means the likelihood ratio
 
 $$\frac{\textsf{Pr}(\textsf{child rocks} \mid \textsf{abuse})}{\textsf{Pr}(\textsf{child rocks} \mid \textsf{no abuse})}$$
 
 equals one—rocking cannot count as evidence of abuse. In order to avoid exaggerations of the evidence, it is best to assess it by means of the likelihood ratio rather the probability of the evidence given a hypothesis (ENFSI 2015; Royall 1997)[^european-2015][^royall-1997].
+
+A separate question is how the strength of evidence should be communicated to legal decision-makers. Morrison, Bali et al. (2025) review the empirical literature on lay comprehension of the main presentation formats: numerical likelihood ratios, random-match probabilities, verbal likelihood ratio scales, and verbal strength-of-support statements. They argue that no best format has been identified, and that verbal strength-of-support statements should not be conflated with numerical likelihood ratios since they do not express the probability of the evidence under the two competing hypotheses.
 
 ### 2.2 Cold-hit DNA matches
 
@@ -276,7 +278,7 @@ Barlow followed a 1996 report by the National Research Council, often referred t
 
 The aptness of the analogy has been challenged (Donnelly and Friedman 1999)[^donnelly-1999]. Searching a larger database no doubt increases the probability of finding a match at some point. But the relevant proposition here is not “At least one of the profiles in the database would randomly match the crime sample”. Rather, the relevant proposition is “The profile of the defendant on trial would randomly match the crime sample”. The probability of finding a match between the defendant and the crime sample does not increase because other people in the database are tested. In fact, suppose everyone in the world is recorded in the database. A unique cold-hit match would be extremely strong evidence of guilt since everybody would be excluded as a suspect except one matching individual. Instead, if the random match probability were multiplied by the size of the database, the probative value of the match should be quite low. This is counter-intuitive.
 
-Another analogy is sometimes used to argue that the evidentiary value of a cold-hit match should be weakened. The analogy is between searching for a match in a database and multiple hypothesis testing, an objectionable research practice. In classical hypothesis testing, if the probability of type I error in a single test of a hypothesis is .05, this probability will increase by testing the same hypothesis multiple times. The database match probability—the argument goes—would correct for the increased risk of type I error. However, as Balding (2002, 2005)[^balding-2002][^balding-2005] points out, multiple testing consists in testing the *same* hypothesis multiple times against new evidence. In cold-hit cases, multiple hypotheses—each concerning a different individual in the database—are tested only once and then excluded if a negative match occurs. From this perspective, the hypothesis that the defendant is the source is one of the many hypotheses subject to testing. The cold-hit match supports that hypothesis and rules out the others.
+Another analogy is sometimes used to argue that the evidentiary value of a cold-hit match should be weakened. The analogy is between searching for a match in a database and multiple hypothesis testing, an objectionable research practice. In classical hypothesis testing, if the probability of type I error in a single test of a hypothesis is .05, this probability will increase by testing the same hypothesis multiple times. The database match probability—the argument goes—would correct for the increased risk of type I error. However, as Balding (2002, 2005)[^balding-2002][^balding-2005] points out, multiple testing consists in testing the *same* hypothesis multiple times against new evidence. In cold-hit cases, multiple hypotheses—each concerning a different individual in the database—are tested only once and then excluded if a negative match occurs. From this perspective, the hypothesis that the defendant is the source is one of the many hypotheses subject to testing. The cold-hit match supports that hypothesis and rules out the others. Surveying this debate, Kaye (2025, 322)[^kaye-2025] observes that the consensus in the recent academic literature is that the random match probability for a DNA match in a cold-hit case “need not be inflated”; to protect the defendant by multiplying it by the size of the database.
 
 #### 2.2.2 The likelihood ratio of cold-hit matches
 
@@ -304,7 +306,7 @@ where $\textsf{Pr}(S \mid H_d)=\varphi$ and $S$ stands for the proposition that 
 
 Since the likelihood ratio $V$ of the cold-hit match results by multiplying the likelihood ratio of the DNA match and the database search ratio, $V$ will always be greater than the mere likelihood ratio of the match (except for the unrealistic case in which $\varphi=0$) . Thus, a cold-hit DNA match should count as stronger evidence than a DNA match of a previously identified suspect. Dawid and Mortera (1996) study different database search strategies and consider the possibility that information about the match is itself uncertain, but the general point remains. Under reasonable assumptions, ignoring the database search would give a conservative assessment of the evidentiary strength of the cold-hit match.
 
-There is intuitive resistance in basing a conviction on a cold-hit match, but this resistance is less strong in case of an ordinary match (more on this later in Section 6). This preference for convictions based on an ordinary DNA match seems in tension with the claim that a cold-hit match is stronger evidence of guilt than an ordinary match. There is a way to reconcile both sides, however. The key is to keep in mind that the evidentiary strength—measured by the likelihood ratio—should not be confused with the posterior probability of guilt given the evidence. If the cold-hit match is the only evidence of guilt, the posterior probability of guilt may well be lower compared to cases in which other evidence, such as investigative leads, supplements the DNA match. This lower posterior probability would justify the intuitive resistance towards convictions in cold-hit cases despite the stronger probative value of the cold-hit match.
+There is intuitive resistance in basing a conviction solely on a cold-hit match, but this resistance is less strong in case of an ordinary match (more on this later in Section 6). This preference for convictions based on an ordinary DNA match seems in tension with the claim that a cold-hit match is stronger evidence of guilt than an ordinary match. There is a way to reconcile both sides, however. The key is to keep in mind that the evidentiary strength—measured by the likelihood ratio—should not be confused with the posterior probability of guilt given the evidence. If the cold-hit match is the only evidence of guilt, the posterior probability of guilt may well be lower compared to cases in which other evidence, such as investigative leads, supplements the DNA match. This lower posterior probability would justify the intuitive resistance towards convictions in cold-hit cases despite the stronger probative value of the cold-hit match.
 
 ### 2.3 Choosing competing hypotheses
 
@@ -372,13 +374,13 @@ Meester and Sjerps (2004) recommend that each likelihood ratio should be accompa
 
 So far we examined how probability theory can help to assess single items of evidence such as a DNA match. But things are often more complicated. In legal cases, different lines of evidence may converge, such as two witnesses who testify that the defendant was seen at the crime scene, or they may diverge, such as a witness who asserts the defendant was seen at the crime scene while DNA testing shows no genetic match between the defendant and the scene. Another source of complexity is that the hypotheses put forward by the parties in a trial are often complex structures of statements. How can different statements, and their supporting evidence, be combined and the overall prosecutor’s case (or the defense’s case) be evaluated?
 
-The probability of a hypothesis given multiple pieces of evidence can, in principle, be assessed by sequential applications of Bayes’ theorem. Consider, for example, a case in which the defendant faces two pieces of incriminating evidence: a DNA match and hair evidence found at the scene matching the defendant’s hair color. Assume—as is often done—that someone’s hair color is independent of someone’s genetic profile. Say the likelihood ratio of hair evidence is 40 and the likelihood ratio of the DNA match is 200, that is, it is 40 times more likely (and 200 times more likely) to find the evidence given the guilt hypothesis than the innocence hypothesis. If the prior odds of guilt to innocence are $1/1000$, the posterior odds would be $1/1000\times 40\times 200=8$.
+The probability of a hypothesis given multiple pieces of evidence can, in principle, be assessed by sequential applications of Bayes’ theorem. Consider, for example, a case in which the defendant faces two pieces of incriminating evidence: a DNA match and hair evidence found at the scene matching the defendant’s hair color. Assume—as is often done—that someone’s hair color is independent of someone’s genetic profile. The likelihood ratios associated with the two pieces of evidence should then be multiplied. Say the likelihood ratio of hair evidence is 40 and the likelihood ratio of the DNA match is 200, that is, it is 40 times more likely (and 200 times more likely) to find the evidence given the guilt hypothesis than the innocence hypothesis. If the prior odds of guilt to innocence are $1/1000$, the posterior odds would be $1/1000\times 40\times 200=8$.
 
 These calculations are straightforward, but in more realistic cases, there will be complications. The parties at trial will often put forward several piecemeal claims that need to be combined together to form a theory of what happened. For example, the prosecutor may present eyewitness testimony to argue that the defendant ran away from the crime scene, along with documentary evidence as proof of a motive. The different piecemeal claims, each supported by distinct pieces of evidence, must be combined to form structured hypotheses about what happened. Since different claims and different pieces of evidence may depend on one another, direct calculations would soon become unmanageable. Fortunately, a tool exists to make the task easier: Bayesian networks. This section identifies guidelines for deploying Bayesian networks in the presentation, aggregation and evaluation of complex bodies of evidence and hypotheses.
 
 ### 3.1 Bayesian networks to the rescue
 
-The idea that Bayesian networks can be used for probabilistic reasoning in legal fact-finding started gaining traction in late eighties (Friedman 1986)[^friedman-1986] and early nineties (Edwards 1991)[^edwards-1991]. Two recent books on the topic with an emphasis on legal applications are Fenton and Neil 2013 [2018] and Taroni et al. 2014. A Bayesian network comprises two components: first, a directed acyclic graph of relations of dependence (represented by arrows) between variables (represented by nodes); second, conditional probability tables. Consider the graphical component first. The graph is acyclic because the arrows connecting the nodes do not form loops. As an illustration, let $H$ be the claim that the suspect committed the murder, *BT* the presence of a blood type B match with a crime scene stain, and $W$ the fact that an eyewitness observed the suspect near the scene around the time of the crime. The graphical component of the Bayesian network would look like this:
+The idea that Bayesian networks can be used for probabilistic reasoning in legal fact-finding started gaining traction in late eighties (Friedman 1986)[^friedman-1986] and early nineties (Edwards 1991)[^edwards-1991]. Two classic books on the topic with an emphasis on legal applications are Fenton and Neil 2013 [2018] and Taroni et al. 2014. A Bayesian network comprises two components: first, a directed acyclic graph of relations of dependence (represented by arrows) between variables (represented by nodes); second, conditional probability tables. Consider the graphical component first. The graph is acyclic because the arrows connecting the nodes do not form loops. As an illustration, let $H$ be the claim that the suspect committed the murder, *BT* the presence of a blood type B match with a crime scene stain, and $W$ the fact that an eyewitness observed the suspect near the scene around the time of the crime. The graphical component of the Bayesian network would look like this:
 
 ![three circles labeled 'H', 'BT', and 'W'; arrows go from 'H' to 'BT' and to 'W'](../assets/legal-probabilism/fig2.svg)
 
@@ -388,17 +390,17 @@ The *ancestors* of a node $X$ are all those nodes from which we can reach $X$ by
 
 The variables, which are represented by nodes and are connected by arrows, stand in relation of probabilistic dependence. To describe these relations, the graphical model is accompanied by conditional probability tables. For parentless nodes such as $H$, the tables specify the prior probabilities of all their possible states. Assuming $H$ stands for a binary random variable, with two possible states, the prior probabilities could be:
 
-<table class="centered cellpad-small cell-right shortcap hrulesTH"> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="1"></colgroup> <caption>Table 3</caption> <thead> <tr class="header"> <td></td> <th scope="col">Prior</th> </tr> </thead> <tbody> <tr> <th scope="row" style="border-top: 1px solid black">$H=\text{murderer}$</th> <td>.01</td> </tr> <tr> <th scope="row">$H=\text{not.murderer}$</th> <td>.99</td> </tr> </tbody> </table>
+<table class="cell-right cellpad-small centered hrulesTH shortcap avoid-break"> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="1"> </colgroup> <caption>Table 3</caption> <thead> <tr class="header"> <td>&nbsp;</td> <th scope="col">Prior</th> </tr> </thead> <tbody> <tr> <th scope="row" style="border-top: 1px solid black">$H=\text{murderer}$</th> <td>.01</td> </tr> <tr> <th scope="row">$H=\text{not.murderer}$</th> <td>.99</td> </tr> </tbody> </table>
 
 The .01 figure for $H=\text{murderer}$ rests on the assumption that, absent any incriminating evidence, the defendant is unlikely to be guilty. For children nodes, the tables specify their conditional probability given combinations of their parents’ states. If the variables are binary, an assignment of values for them could be:
 
-<table class="centered cellpad-small cell-center shortcap hrulesTH"> <caption>Table 4</caption> <thead> <tr class="header"> <td></td> <th scope="col">$H=\text{murderer}$</th> <th scope="col">$H=\text{not.murderer}$</th> </tr> </thead> <tbody> <tr> <th scope="row" style="border-top: 1px solid black;text-align:right">$W=\text{seen}$</th> <td>.7</td> <td>.4</td> </tr> <tr> <th scope="row" style="text-align:right">$W=\text{not.seen}$</th> <td>.3</td> <td>.6</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small centered hrulesTH shortcap"> <caption>Table 4</caption> <thead> <tr class="header"> <td>&nbsp;</td> <th scope="col">$H=\text{murderer}$</th> <th scope="col">$H=\text{not.murderer}$</th> </tr> </thead> <tbody> <tr> <th scope="row" style="border-top: 1px solid black;text-align:right">$W=\text{seen}$</th> <td>.7</td> <td>.4</td> </tr> <tr> <th scope="row" style="text-align:right">$W=\text{not.seen}$</th> <td>.3</td> <td>.6</td> </tr> </tbody> </table>
 
-<table class="centered cellpad-small cell-center shortcap hrulesTH"> <caption>Table 5</caption> <thead> <tr class="header"> <td></td> <th scope="col">$H=\text{murderer}$</th> <th scope="col">$H=\text{not.murderer}$</th> </tr> </thead> <tbody> <tr> <th scope="row" style="border-top: 1px solid black;text-align:right">$\textit{BT}=\text{match}$</th> <td>1</td> <td>.063</td> </tr> <tr> <th scope="row" style="text-align:right">$\textit{BT}=\text{no.match}$</th> <td>0</td> <td>.937</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small centered hrulesTH shortcap"> <caption>Table 5</caption> <thead> <tr class="header"> <td>&nbsp;</td> <th scope="col">$H=\text{murderer}$</th> <th scope="col">$H=\text{not.murderer}$</th> </tr> </thead> <tbody> <tr> <th scope="row" style="border-top: 1px solid black;text-align:right">$\textit{BT}=\text{match}$</th> <td>1</td> <td>.063</td> </tr> <tr> <th scope="row" style="text-align:right">$\textit{BT}=\text{no.match}$</th> <td>0</td> <td>.937</td> </tr> </tbody> </table>
 
-According to the tables above, even if the defendant is not the culprit, the eyewitness testimony would still incriminate him with probability of .4, while the blood evidence with probability equal to only .063. The blood type frequency estimate is realistic (Lucy 2013: 141)[^lucy-2013], and so are the conditional probabilities for the eyewitness identification. As expected, eyewitness testimony is assumed to be less trustworthy than blood match evidence (but for complications about assessing eyewitness testimony, see Wixted and Wells 2017; Urbaniak et al. 2020)[^urbaniak-2020][^urbaniak-2020-2][^wixted-2017].
+According to the tables above, even if the defendant is not the culprit, the eyewitness testimony would still incriminate him with probability of .4, while the blood evidence with probability equal to only .063. The blood type frequency estimate is realistic (Lucy 2005: 141)[^lucy-2005], and so are the conditional probabilities for the eyewitness identification. As expected, eyewitness testimony is assumed to be less trustworthy than blood match evidence (but for complications about assessing eyewitness testimony, see Wixted and Wells 2017; Urbaniak et al. 2020)[^urbaniak-2020][^urbaniak-2020-2][^wixted-2017].
 
-The three probability tables above are all that is needed to define the probability distribution. The tables do not specify probabilistic dependencies between nodes that are not in a relation of child/parent, such as *BT* and $W$. Since there is no arrow between them, nodes *BT* and $W$ are assumed to be independent conditional on $H$, that is, $\textsf{Pr}(W \mid H)=\textsf{Pr}(W \mid H \wedge \textit{BT})$. This fact represents, as part of the structure of the network, the independence between eyewitness testimony and blood evidence. A generalization of this fact is the so-called Markov condition (see the textbook by Neapolitan [2004] and the supplement on Bayesian networks of the entry on [artificial intelligence](../a/artificial-intelligence.md).)
+The three probability tables above are all that is needed to define the probability distribution. The tables do not specify probabilistic dependencies between nodes that are not in a relation of child/parent, such as *BT* and $W$. Since there is no arrow between them, nodes *BT* and $W$ are assumed to be independent conditional on $H$, that is, $\textsf{Pr}(W \mid H)=\textsf{Pr}(W \mid H \wedge \textit{BT})$. This fact represents, as part of the structure of the network, the independence between eyewitness testimony and blood evidence. A generalization of this fact is the so-called Markov condition (see the textbook by Neapolitan [2004] and the [supplement on Bayesian networks](https://plato.stanford.edu/entries/artificial-intelligence/bayesian-nets.html) of the entry on [artificial intelligence](../a/artificial-intelligence.md).)
 
 While the Bayesian network above—comprising a directed acyclic graph along with probability tables—is simple, a correct intuitive assessment of the probability of the hypothesis given the evidence is already challenging. Try to guess the probability that the defendant committed the murder ($H=\text{murderer}$) given the following states of the evidence:
 
@@ -408,7 +410,7 @@ While the Bayesian network above—comprising a directed acyclic graph along wit
 
 Already at this level of complexity, calculations by hand become cumbersome. In contrast, software for Bayesian networks (see, for example, the $\textsf{R}$ package $\textsf{bnlearn}$ developed by Marco Scutari and described in Scutari and Denis 2015)[^scutari-2015] will easily give the following results:
 
-<table class="centered cellpad-small cell-center shortcap hrulesTH"> <caption>Table 6</caption> <thead> <tr class="header"> <td></td> <th scope="col">$H=\text{murderer}$</th> </tr> </thead> <tbody> <tr> <th scope="row" style="border-top: 1px solid black;text-align:right">$\textit{BT}=\text{match},W=?$</th> <td>.138</td> </tr> <tr> <th scope="row" style="text-align:right">$\textit{BT}=\text{match},W=\text{not.seen}$</th> <td>.074</td> </tr> <tr> <th scope="row" style="text-align:right">$\textit{BT}=\text{match}, W=\text{seen}$</th> <td>.219</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small centered hrulesTH shortcap avoid-break"> <caption>Table 6</caption> <thead> <tr class="header"> <td>&nbsp;</td> <th scope="col">$H=\text{murderer}$</th> </tr> </thead> <tbody> <tr> <th scope="row" style="border-top: 1px solid black;text-align:right">$\textit{BT}=\text{match},W=?$</th> <td>.138</td> </tr> <tr> <th scope="row" style="text-align:right">$\textit{BT}=\text{match},W=\text{not.seen}$</th> <td>.074</td> </tr> <tr> <th scope="row" style="text-align:right">$\textit{BT}=\text{match}, W=\text{seen}$</th> <td>.219</td> </tr> </tbody> </table>
 
 Perhaps surprisingly the posterior probability of $H$ = murderer is about .22 even when both pieces of evidence are incriminating ($\textit{BT}=\text{match}, W=\text{seen}$).
 
@@ -455,11 +457,11 @@ Finally, the *scenario idiom* can model complex hypotheses, consisting of a sequ
 
 The scenario node unifies the different events and states. Because of this unifying role, increasing the probability of one part of the scenario (say State/event 2) will also increase the probability of the other parts (State/event 1 and State/event 3). This captures the fact that the different components of a scenario form an interconnected sequence of events.
 
-A discussion of modeling crime scenarios by means of other graphical devices (called structural scenario spaces) mixed with probabilities can be found in the work of Shen et al. (2007); Bex (2011, 2015)[^bex-2011][^bex-2015]; and Verheij (2017)[^verheij-2017]. See also the survey by Di Bello and Verheij (2018). Dawid and Mortera (2018) give a treatment of scenarios in terms of Bayesian networks. Lacave and Díez (2002) show how Bayesian Network can be used to construct explanations.
+A discussion of modeling crime scenarios by means of other graphical devices mixed with probabilities can be found in the work of Shen et al. (2006); Bex (2011, 2015)[^bex-2011][^bex-2015]; and Verheij (2017)[^verheij-2017]. See also the survey by Di Bello and Verheij (2018). Dawid and Mortera (2018) give a treatment of scenarios in terms of Bayesian networks. Lacave and Díez (2002) show how Bayesian Network can be used to construct explanations. A more recent graphical alternative is offered by *chain event graphs*, which represent storylines as paths through an event tree and can capture asymmetric or temporally ordered scenarios that standard Bayesian Networks handle awkwardly (Robertson, Wilson, and Smith 2024)[^robertson-2024]. A comparison of different graphical formalisms is offered by Dawid, Dotto et al. (2025), who model the evidence in the murder of Meredith Kercher using Wigmore charts, Bayesian networks, and chain event graphs. Their analysis suggests that the three methods are best understood as complementary tools aimed at different audiences rather than competing accounts.
 
 ### 3.3 Modeling an entire case
 
-Kadane and Schum (2011) made one of the first attempts to model an entire criminal case, Sacco and Vanzetti from 1920, using probabilistic graphs. More recently, Fenton and Neil (2013 [2018]) constructed a Bayesian network for the Sally Clark case (discussed earlier in §1.3), reproduced below:
+Kadane and Schum (1996) made one of the first attempts to model an entire criminal case, Sacco and Vanzetti from 1920, using probabilistic graphs. Another well-known example is the Dutch Simonshaven murder case. Fenton et al. (2020) build a Bayesian network that yields, under their assumptions, a posterior probability of guilt of about .74 once all evidence is entered. Another example we examine in more detail is from Fenton and Neil (2013 [2018]) who constructed a Bayesian network for the Sally Clark case (discussed earlier in §1.3), reproduced below:
 
 ![a diagram: link to extended description below](../assets/legal-probabilism/fig7.svg)
 
@@ -469,7 +471,7 @@ The arrows depict relationships of influence between variables. Whether Sally Cl
 
 According to the calculation by Fenton and Neil (2013 [2018]) (see their paper for details), the prior probability of Guilty = Yes should be .0789. After taking into account the incriminating evidence presented at trial, such as that there were signs of bruising but no signs of a preexisting disease affecting the children, the posterior probabilities are as follows:
 
-*Table 8*
+*Table 7*
 
 | Evidence (cumulative) | $\textsf{Pr}(\textrm{Clark guilty})$ |
 | --------------------- | ------------------------------------ |
@@ -479,6 +481,8 @@ According to the calculation by Fenton and Neil (2013 [2018]) (see their paper f
 | B no signs of disease | .7019 |
 
 The incriminating evidence, combined, brings the probability of guilt from .0789 to .7019. This is a significant increase, but not quite enough for a conviction. If one wishes to perform sensitivity analysis—see earlier discussion in §1.4—by modifying some of the probabilities, this can be easily done. During the appeal trial, new evidence was discovered, in particular, evidence that son $A$ was affected by a disease. Once this evidence is taken into account, the probability of guilt drops to .00459 (and if signs of disease were also present on $B$, the guilt probability would drop even further to .0009). For a general discussion on how to elicit probabilities, see Renooij (2001)[^renooij-2001] and Gaag et al. (1999).
+
+Whether probabilistic modeling of an entire case is appropriate at all is a topic of ongoing discussion in the literature. Mackor (2026)[^mackor-2026] shows that Dutch courts have accepted probabilistic analyses of individual items of forensic evidence, such as DNA matches, but have resisted probabilistic analyses of legal cases as a whole. One concern is that, when such whole-case analyses are performed by experts, the expert effectively occupies the role of the fact-finder, whether judge or juror. Mackor instead prefers a more modest approach: the fact-finders, assisted by a forensic advisor appointed by the court, construct a Bayesian network that can serve as a check on their ordinary, non-probabilistic assessment of the evidence. Another difficulty is that Bayesian network reconstructions of an entire case can be opaque to lay fact-finders. As a more transparent alternative, de Koeijer, Sjerps et al. (2020) propose simpler graphical templates for combining forensic evidence. Whether whole-case Bayesian networks can be communicated intelligibly to lay fact-finders is itself an empirical question.
 
 ## 4. Relevance
 
@@ -490,7 +494,7 @@ The U.S. Federal Rules of Evidence define relevant evidence as evidence that has
 
 > any tendency to make the existence of any fact that is of consequence to the determination of the action more probable or less probable than it would be without the evidence (rule 401).
 
-This definition is formulated in a probabilistic language. Legal probabilists interpret it using the likelihood ratio, a standard probabilistic measure of evidential relevance (Aitken et al. 2010; Aitken and Taroni 1995 [2004]; Lempert 1977; Lyon and Koehler 1996; Sullivan 2019)[^aitken-2010][^aitken-1995][^koehler-1996][^lempert-1977][^lyon-1996][^sullivan-2019]. The likelihood ratio (discussed in Section 2) is the probability of observing the evidence given the prosecutor’s or plaintiff’s hypothesis, divided by the probability of observing the same evidence given the defense’s hypothesis.
+This definition is formulated in a probabilistic language. Legal probabilists interpret it using the likelihood ratio, a standard probabilistic measure of evidential relevance (Aitken et al. 2010; Aitken and Taroni 1995 [2004]; Lempert 1977; Lyon and Koehler 1996; Sullivan 2019)[^aitken-2010][^koehler-1996][^lempert-1977][^lyon-1996][^sullivan-2019]. The likelihood ratio (discussed in Section 2) is the probability of observing the evidence given the prosecutor’s or plaintiff’s hypothesis, divided by the probability of observing the same evidence given the defense’s hypothesis.
 
 Let $E$ be the evidence, $H$ the prosecutor’s or plaintiff’s hypothesis, and $H'$ the defense’s hypothesis. The likelihood ratio is defined as follows:
 
@@ -558,19 +562,19 @@ This inequality serves to identify the probability threshold that should be met 
 
 *Figure 8* [An extended description of figure 8 is in the supplement.]
 
-This analysis only considers the costs of mistaken decisions, but leaves out the benefits associated with correct decisions. More comprehensive analyses would consider both (Lillquist 2002; Laudan and Saunders 2009)[^laudan-2009][^lillquist-2002], but the basic insight would remain the same. Trial decision-making is viewed as one instrument among others for maximizing overall social welfare (Posner 1973)[^posner-1973]. On this account of proof standards, the stringency of the threshold depends on costs and benefits, and thus different cases may require different thresholds. Cases in which the charge is more serious than others—say, murder compared to petty theft—may require higher thresholds so long as the cost of a mistaken decision against the defendant is more significant. Whether or not standards of proof should vary in this way is debated (Kaplow 2012; Picinali 2013; see also the entry on [the legal concept of evidence](../e/evidence-legal.md))[^kaplow-2012][^picinali-2013].
+This analysis only considers the costs of mistaken decisions, but leaves out the benefits associated with correct decisions. More comprehensive analyses would consider both (Lillquist 2002; Laudan and Saunders 2009)[^laudan-2009][^lillquist-2002], but the basic insight would remain the same. Still, even considering the costs and benefits of the four outcomes — correct convictions, correct acquittals, false convictions, and false acquittals — would not account for other effects of the standard of proof, such as deterrence at the population level or incentives to litigate or settle between the parties (Kotzen 2021)[^kotzen-2021]. Trial decision-making can be viewed as one instrument among others for maximizing overall social welfare (Posner 1973)[^posner-1973]. On this view of proof standards, the stringency of the threshold depends on costs and benefits, and thus different cases may require different thresholds. Cases in which the charge is more serious than others—say, murder compared to petty theft—may require higher thresholds so long as the cost of a mistaken decision against the defendant is more significant. Whether or not standards of proof should vary in this way is debated (Kaplow 2012; Picinali 2013; see also the entry on [the legal concept of evidence](../e/evidence-legal.md))[^kaplow-2012][^picinali-2013].
 
 The standard “proof beyond a reasonable doubt” is often paired with the Blackstone ratio, the principle that it is better that ten guilty defendants go free rather than even just one innocent be convicted. The exact ratio is in fact a matter of controversy (Volokh 1997)[^volokh-1997]. It is tempting to think that, say, the .9 threshold guarantees a 1:9 ratio between false convictions and false acquittals. But this would be hasty for at least two reasons. First, probabilistic thresholds affect the expected rate of mistaken decisions. The actual rate may deviate from its expected value (Kaye 1999)[^kaye-1999]. Second, if the threshold is .9, *at most* 10% of decision against defendants are expected to be mistaken (false convictions) and *at most* 90% of the decisions in favor of the defendant are expected to be mistaken (false acquittals). The exact ratio will depend on the probabilities assigned to defendants and how they are distributed (Allen 2014)[^allen-2014]. What can be said, in general, is that the threshold that minimizes the expected rate of incorrect decisions overall, no matter the underlying distribution, lies at .5 (see Kaye 1982, 1999; Cheng & Pardo 2015 for a proof)[^cheng-2015][^kaye-1982][^kaye-1999].
 
 ### 5.4 Alternatives to probabilistic thresholds
 
-There exist several theoretical alternatives to the probabilistic interpretation of proof standards in the scholarly literature. Pennington and Hastie (1991, 1993) have proposed the *story model* according to which judges and jurors first make sense of the evidence by constructing stories of what happened, and then select the best story on the basis of multiple criteria, such as coherence, fit with the evidence and completeness. Pardo and Allen (2008) argue that the version of the facts that best explains the evidence should prevail in a court of law. On the role of coherence and story construction in evidence assessment and decision-making at trial, see (Amaya 2015; Griffin 2013; Simon 2004)[^amaya-2015][^griffin-2013][^simon-2004].
+There exist several theoretical alternatives to the probabilistic interpretation of proof standards in the scholarly literature. Pennington and Hastie (1991, 1993) have proposed the *story model* according to which judges and jurors first make sense of the evidence by constructing stories of what happened, and then select the best story on the basis of multiple criteria, such as coherence, fit with the evidence and completeness. Along similar lines, Pardo and Allen (2008, 2019)[^allen-2019] argue that the version of the facts that best explains the evidence should prevail in a court of law. On their view, legal probabilism cannot accommodate the holistic process of evidence assessment and story construction in legal cases. Aitken, Taroni and Bozza (2022) respond that probabilistic models can capture the sequential nature of evidential assessment: evidence is considered item by item as a case develops. They also maintain that, once constructed, Bayesian networks can represent the holistic interaction among the different items of evidence in a legal case. Mackor and van Koppen (2021) further developed the story model under the name of *scenario approach*. On the role of coherence and story construction in evidence assessment and decision-making at trial, see (Amaya 2015; Griffin 2013; Simon 2004)[^amaya-2015][^griffin-2013][^simon-2004].
 
 Another approach is due to Gordon, Prakken, and Walton (2007) and Prakken and Sartor (2009) who view the trial as a place in which arguments and counterarguments confront one another. The party that has the best arguments, all things considered, should prevail. On this view, probability estimates can themselves be the target of objections and counterarguments. Along these lines, Stein (2008)[^stein-2008] argues that, in order to warrant a verdict against the defendant, the evidence should have survived individualized scrutiny, not merely support a high probability of liability.
 
-Philosophers and legal theorists have also leveled distinctively epistemological critiques. Ho (2008) and Haack (2014) hold that degrees of epistemic warrant for a claim, which depend on multiple factors—such as the extent to which the evidence supports the claim and it is comprehensive—cannot be equated to probabilities. Gardiner (2019)[^gardiner-2019] argues that standards of proof should rule out all error possibilities that are relevant and these need not coincide with error possibilities that are probable. Finally, some epistemologists argue that a belief that is assigned high probability, no matter how high, is not enough to warrant knowledge, and knowledge should be the standard for trial verdicts (Blome-Tillmann 2017; Duff et al. 2007; Levanon 2019; Littlejohn 2020; Moss forthcoming)[^blome-tillmann-2017][^duff-2007][^levanon-2019][^littlejohn-2020].
+Philosophers and legal theorists have also leveled distinctively epistemological critiques. Ho (2008) and Haack (2014)[^haack-2014] hold that degrees of epistemic warrant for a claim, which depend on multiple factors—such as the extent to which the evidence supports the claim and it is comprehensive—cannot be equated to probabilities. Gardiner (2019)[^gardiner-2019] argues that standards of proof should rule out all error possibilities that are relevant and these need not coincide with error possibilities that are probable. Finally, some epistemologists argue that a belief that is assigned high probability, no matter how high, is not enough to warrant knowledge, and knowledge should be the standard for trial verdicts (Blome-Tillmann 2017; Duff et al. 2007; Levanon 2019; Littlejohn 2020; Moss 2022)[^blome-tillmann-2017][^duff-2007][^levanon-2019][^littlejohn-2020][^moss-2022].
 
-Scholars and commentators have also voiced more specific objections that need not invalidate the probabilistic framework but rather call for refinements. Nance (2016)[^nance-2016] argues that the evidence on which to base a trial decision should be reasonably complete—it should be all the evidence that one would reasonably expect to see from a conscientious investigation of the facts. A similar argument can be found in Davidson and Pargetter (1987). Arguably, probability-based decision thresholds can accommodate these considerations, for example, by lowering the probability of civil or criminal liability whenever the body of evidence is one-sided or incomplete (Friedman 1996; Kaye 1979c, 1986)[^friedman-1996][^kaye-1979c][^kaye-1986]. Another strategy is to give a probability-based account of the notion of completeness of the evidence and other seemingly non-probabilistic criteria (Urbaniak 2018)[^urbaniak-2018].
+Scholars and commentators have also voiced more specific objections that need not invalidate the probabilistic framework but rather call for refinements. Nance (2016)[^nance-2016] argues that the evidence on which to base a trial decision should be reasonably complete—it should be all the evidence that one would reasonably expect to see from a conscientious investigation of the facts. A similar argument can be found in Davidson and Pargetter (1987). Arguably, probability-based decision thresholds can accommodate these considerations, for example, by lowering the probability of civil or criminal liability whenever the body of evidence is one-sided or incomplete (Friedman 1996; Kaye 1979c, 1986)[^friedman-1996][^kaye-1979c][^kaye-1986]. Another strategy is to give a probability-based account of the notion of completeness of the evidence (Urbaniak 2018)[^urbaniak-2018]. Jellema (2024)[^jellema-2024] develops a similar idea: proof beyond reasonable doubt requires *robust* evidential probability, a credence in guilt grounded in higher-order evidence that no exculpatory information has been overlooked. In a similar vein, Günther (2024)[^günther-2024] argues that legal proof requires a credence in civil or criminal liability that remains above the threshold after conditioning on any proposition the fact-finder considers a potential defeater.
 
 There are a plethora of other objections. The puzzles of naked statistical evidence and the conjunction paradox are two of the most widely debated in the literature. These and other objections are examined in the sections that follow.
 
@@ -582,15 +586,15 @@ The puzzles of naked statistical evidence consist of hypothetical scenarios in w
 
 > *Blue Bus* (Tribe 1971)[^tribe-1971]. Mrs. Brown is run down by a bus. It is common knowledge that 80% of the buses in town are owned by Blue Bus, and the remaining 20% by Red Bus. There was no witness to the accident except Brown who is, however, color-blind. Since Blue Bus owns 80% of the buses in town, it is 80% likely that Brown was run down by a bus operated by Blue Bus, well above the 50% threshold for civil liability. Yet, merely presenting the 80% naked statistics should not be sufficient for Brown to prevail in a civil lawsuit against Blue Bus.
 >
-> *Gatecrasher* (Cohen 1977)[^cohen-1977]. It is known that 499 people paid for admission to a rodeo, but the total number of spectators was 1000. Suppose no paper tickets were issued and no witness could identify those who paid. For any spectator picked at random, it is more than 50% likely that they did not pay for admission. But even if this probability is above the .5 threshold for civil liability, it would be odd that the rodeo organizers could win a lawsuit against any of the spectators simply by presenting the 449-out-of-1000 naked statistics.
+> *Gatecrasher* (Cohen 1977, 1981)[^cohen-1977][^cohen-1981]. It is known that 499 people paid for admission to a rodeo, but the total number of spectators was 1000. Suppose no paper tickets were issued and no witness could identify those who paid. For any spectator picked at random, it is more than 50% likely that they did not pay for admission. But even if this probability is above the .5 threshold for civil liability, it would be odd that the rodeo organizers could win a lawsuit against any of the spectators simply by presenting the 449-out-of-1000 naked statistics.
 >
 > *Prisoner* (Nesson 1979)[^nesson-1979]. 100 prisoners are exercising in a prison yard. Suddenly 99 of them attack and kill the only guard on duty. One prisoner played no role whatsoever in the assault. These are the undisputed facts in the case, and there is no further information about what happened. If a prisoner is picked at random, his probability of guilt would be as high as .99. Yet the intuition is that this cannot be enough to establish guilt beyond a reasonable doubt.
 
-These scenarios are like lottery cases in which the probability of a proposition such as “my ticket is a loser” is high, yet intuitively the proposition cannot count as knowledge (see, e.g., Harman 1968; Ebert, Smith, and Durbach 2018; Hawthorne 2004; Lawlor 2013; Nelkin 2000)[^ebert-2018][^harman-1968][^hawthorne-2004][^lawlor-2013][^nelkin-2000][^smith-2018]. The evidence in these scenarios—in particular, *Gatecrasher* and *Prisoner*—does not single out an individual specifically, but applies to any member of a group. Just as in lottery cases any ticket is very likely to lose, anyone who attended the rodeo or any prisoner in the yard is very likely to be liable. In this sense, naked statistical evidence is sometimes contrasted with individualized or case-specific evidence such as trace evidence or eyewitness testimony (Colyvan, Regan, and Ferson 2001; Stein 2005; Thomson 1986; Williams 1979)[^colyvan-2001][^stein-2005][^thomson-1986][^williams-1979]. The distinction is contested, however. Any form of evidence, after all, relies on a categorization that places the defendant in a class with others, being the class of those who have such-and-such facial features or were in such-and-such a place (Harcourt 2006; Saks and Kidd 1980; Schauer 2003; Schoeman 1987; Wright 1988)[^harcourt-2006][^saks-1980][^schoeman-1987][^schauer-2003][^wright-1988]. Tillers (1997, 2005)[^tillers-1997][^tillers-2005] notes that it is not always objectionable to base inferences about the behavior of an individual on the behavior of others, for example, membership in a gang or in the Ku Klux Klan can be indicative of someone’s beliefs.
+These scenarios are like lottery cases in which the probability of a proposition such as “my ticket is a loser” is high, yet intuitively the proposition cannot count as knowledge (see, e.g., Harman 1968; Ebert, Smith, and Durbach 2018; Hawthorne 2004; Lawlor 2013; Nelkin 2000)[^ebert-2018][^harman-1968][^hawthorne-2004][^lawlor-2013][^nelkin-2000][^smith-2018]. The evidence in these scenarios—in particular, *Gatecrasher* and *Prisoner*—does not single out an individual specifically, but applies to any member of a group. Just as in lottery cases any ticket is very likely to lose, anyone who attended the rodeo or any prisoner in the yard is very likely to be liable. In this sense, naked statistical evidence is sometimes contrasted with individualized or case-specific evidence such as trace evidence or eyewitness testimony (Colyvan, Regan, and Ferson 2001; Stein 2005; Thomson 1986; Williams 1979)[^colyvan-2001][^stein-2005][^thomson-1986][^williams-1979]. The distinction is contested, however. Any form of evidence, after all, relies on a categorization that places the defendant in a class with others, being the class of those who have such-and-such facial features or were in such-and-such a place (Harcourt 2006; Saks and Kidd 1980; Schauer 2003; Schoeman 1987; Wright 1988)[^harcourt-2006][^saks-1980][^schauer-2003][^schoeman-1987][^wright-1988]. Tillers (1997, 2005)[^tillers-1997][^tillers-2005] notes that it is not always objectionable to base inferences about the behavior of an individual on the behavior of others, for example, membership in a gang or in the Ku Klux Klan can be indicative of someone’s beliefs.
 
 Still, there is intuitive resistance against verdicts of liability based on naked statistics, but this resistance is less pronounced for verdicts based on more traditional forms of evidence, such as trace or eyewitness testimony. The asymmetry might just be an artifact of history, since the testimony of an honest witness has been the bedrock of the Anglo-American trial system. However, the resistance toward naked statistical evidence along with the preference for other forms of evidence has also been verified empirically (Arkes, Shoots-Reinhard, and Mayes 2012; Niedermeier, Kerr, and Messé 1999; Wells 1992)[^arkes-2012][^niedermeier-1999][^wells-1992] and is not limited to the legal context (Ebert et al. 2018; Friedman and Turri 2015; Sykes and Johnson 1999)[^ebert-2018][^friedman-2015][^sykes-1999].
 
-Some scholars have expressed reservations about the relevance of hypothetical scenarios featuring naked statistical evidence. Since these scenarios are removed from trial practice, they might be an unreliable guide for theorizing about the trial (Allen and Leiter 2001; Dant 1988; Schmalbeck 1986)[^allen-2001][^dant-1988][^schmalbeck-1986]. These scenarios, however, are partly modeled on real cases. For example, *Blue Bus* is modeled on Smith v. Rapid Transit, Inc. 317 Mas. 469 (1945). The hypothetical also bears a similarity with the landmark case Sindell v. Abbott Laboratories, 26 Cal. 3d 588 (1980) in which different companies marketed the same drug that was later shown to have caused cancer to a particular individual. Since the drug was sold by multiple companies, it was impossible to determine which company was responsible. Statistics about the market share of the two companies were used to attribute liability in absence of better, more individualized evidence.
+Some scholars have expressed reservations about the relevance of hypothetical scenarios featuring naked statistical evidence. Since these scenarios are removed from trial practice, they might be an unreliable guide for theorizing about the trial (Allen and Leiter 2001; Dant 1988; Schmalbeck 1986)[^allen-2001][^dant-1988][^schmalbeck-1986]. These scenarios, however, are partly modeled on real cases. For example, *Blue Bus* is modeled on Smith v. Rapid Transit, Inc. 317 Mas. 469 (1945). The hypothetical also bears a similarity with the landmark case Sindell v. Abbott Laboratories, 26 Cal. 3d 588 (1980) in which different companies marketed the same drug that was later shown to have caused cancer to a particular individual. Since the drug was sold by multiple companies, it was impossible to determine which company was responsible. Statistics about the market share of the two companies were used to attribute liability in absence of better, more individualized evidence. Still, a more extensive analysis of U.S. case law by Allen & Smiciklas (2022) demonstrates that courts often admit naked statistical evidence, so the assumption of an aversion to naked statistics in the philosophical literature likely misrepresents legal doctrine.
 
 ### 6.2 Cold-hits
 
@@ -604,7 +608,7 @@ Such pronouncements by appellate court lend support to the view that the statist
 
 ### 6.3 Revisionist responses
 
-The puzzles of naked naked statistical evidence are some of the most difficult for legal probabilism. They directly challenge the claim that a high probability should suffice for a judgment of criminal or civil liability. One line of response that legal probabilists can pursue is to recommend revising our intuitions in hypothetical cases and questioning their relevance as a guide for theorizing about standards of proof. Legal probabilists can argue that the preference for traditional forms of evidence over statistical evidence is an unwarranted bias (Laudan 2006; Papineau forthcoming)[^laudan-2006]. They can point out that research in psychology and cognitive science has shown that eyewitness testimony and fingerprint evidence are often unreliable (Simons and Chabris 1999)[^simons-1999], prone to manipulation (Loftus 1979 [1996])[^loftus-1979], and influenced by subjective considerations and matters of context (Dror, Charlton, and Péron 2006; Zabell 2005)[^dror-2006][^zabell-2005]. Relying on statistical evidence, on the other hand, should improve the overall accuracy of trial decisions (Koehler and Shaviro 1990)[^koehler-1990]. Legal probabilists can also argue that the puzzles of naked statistical evidence are confined to hypotheticals, and our judgments about statistical evidence may well differ in more realistic cases (Hedden and Colyvan 2019; Ross 2021)[^hedden-2019][^ross-2021].
+The puzzles of naked naked statistical evidence are some of the most difficult for legal probabilism. They directly challenge the claim that a high probability should suffice for a judgment of criminal or civil liability. One line of response that legal probabilists can pursue is to recommend revising our intuitions in hypothetical cases and questioning their relevance as a guide for theorizing about standards of proof. Legal probabilists can argue that the preference for traditional forms of evidence over statistical evidence is an unwarranted bias (Laudan 2006; Papineau 2021)[^laudan-2006][^papineau-2021]. They can point out that research in psychology and cognitive science has shown that eyewitness testimony and fingerprint evidence are often unreliable (Simons and Chabris 1999)[^simons-1999], prone to manipulation (Loftus 1979 [1996])[^loftus-1979], and influenced by subjective considerations and matters of context (Dror, Charlton, and Péron 2006; Zabell 2005)[^dror-2006][^zabell-2005]. Relying on statistical evidence, on the other hand, should improve the overall accuracy of trial decisions (Koehler and Shaviro 1990)[^koehler-1990]. Legal probabilists can also argue that the puzzles of naked statistical evidence are confined to hypotheticals, and our judgments about statistical evidence may well differ in more realistic cases (Hedden and Colyvan 2019; Ross 2021)[^hedden-2019][^ross-2021].
 
 Few have defended such revisionist views, however. The literature has predominantly tried to vindicate the intuitive difference between naked statistical evidence and other forms of evidence. What follows is a discussion of some of the proposals in the literature, focusing specifically on the probabilistic ones. An examination of the non-probabilistic solutions to the paradoxes of naked statistical evidence falls outside the scope of this entry (for critical surveys, see Redmayne 2008; Gardiner 2018; Pardo 2019)[^gardiner-2018][^pardo-2019][^redmayne-2008].
 
@@ -616,13 +620,13 @@ First, legal probabilists can deny that in scenarios such as *Gatecrasher* the p
 
 Second, legal probabilists can appeal to the reference class problem (Colyvan, Regan, and Ferson 2001; see also later Section 7)[^colyvan-2001]. An individual may fall under different reference classes. If 3% of those who smoke have lung cancer and 0.1% of those who exercise regularly have lung cancer, what about someone who smokes and exercises regularly? In *Gatecrasher*, it is arbitrary to single out the group of people at the stadium and not the group of people with a history of trespassing. There is no clear reason why one or the other reference class was chosen. The choice of another reference class could have led to a different conclusion about the defendant’s probability of liability. This approach has also been endorsed by scholars who are decidedly opposed to legal probabilism (Allen and Pardo 2007)[^allen-2007]. Critics of this approach note that the reference class problem affects any evidence-based judgment. In assessing the strength of any piece of evidence, different reference classes can be used, say the class of witnesses who give detailed descriptions of what they saw or the class of witnesses who are nervous (Redmayne 2008)[^redmayne-2008].
 
-Third, legal probabilists can observe that probabilistic claims based on naked statistical evidence are not resilient enough against possible countervailing evidence (on the notion of resilience and stability of belief, see Skyrms 1980; Leitgeb 2014)[^leitgeb-2014][^skyrms-1980]. If an eyewitness were to assert that the prisoner did not participate in the riot, the probability that he would be guilty of killing the guard should be lowered significantly. Presumably, trial verdicts cannot be so volatile. They should aim to some degree of stability even in light of possible further evidence (Bolinger 2021)[^bolinger-2021]. A problem with this approach is that more evidence could always be found that would change one’s probabilistic assessment. A further problem is that the puzzles of naked statistical evidence are cases in which no further evidence is—or could possibly be—available. But adding the assurance that the probabilistic claims could not be revised does not make the naked statistics less problematic.
+Third, legal probabilists can observe that probabilistic claims based on naked statistical evidence are not resilient enough against possible countervailing evidence (on the notion of resilience and stability of belief, see Skyrms 1980; Leitgeb 2014)[^leitgeb-2014][^skyrms-1980]. If an eyewitness were to assert that the prisoner did not participate in the riot, the probability that he would be guilty of killing the guard should be lowered significantly. Presumably, trial verdicts cannot be so volatile. They should aim to some degree of stability even in light of possible further evidence or potential defeaters (Bolinger 2021, Günther 2024)[^bolinger-2021][^günther-2024]. Much depends of course on what further evidence is allowed to change the guilt probability. In the widest possible sense, more evidence could always be found that could change one’s probabilistic assessment. In the strictest possible sense, the additional evidence to consider is just the evidence that could be practically found given what we know about a case, and the puzzles of naked statistical evidence are cases in which no further evidence could practically be found.
 
 Fourth, legal probabilists can insist that verdicts solely based on naked statistics do not promote the goal of expected utility maximization. This is not so much because the naked statistics are bad evidence, but rather, because reliance on them may have a number of unintended costs, such as suboptimal allocation of the burden of error or lack of deterrence. In *Blue Bus*, for example, a verdict against the company with the largest market share might create a perverse economic incentive against larger companies (Posner 1973)[^posner-1973]. It is unclear how this explanation could be extended to other cases such as *Gatecrasher* or *Prisoner*, and there are even variants of *Blue Bus* not susceptible to this objection (Wells 1992)[^wells-1992]. Alternatively, Dahlman (2020)[^dahlman-2020] argues that verdicts based on naked statistical evidence do not provide any added incentive for lawful conduct because they would not make a distinction between lawful and unlawful behavior. (On deterrence and naked statistics, see also Enoch, Spectre, and Fisher 2012; Enoch and Fisher 2015)[^enoch-2015][^enoch-2012].
 
-Fifth, another line of response for legal probabilists is to concede that the paradoxes of naked statistical evidence demonstrate the inadequacy of simple probabilistic thresholds as proof standards (Urbaniak 2019)[^urbaniak-2019]. Instead of the posterior probability of liability, a number of scholars have focused on the likelihood ratio $P(E\mid H)/P(E \mid H')$. Their argument is that, even though naked statistical evidence can support a high posterior probability of liability, the likelihood ratio of this evidence equals one because it could be presented against a defendant no matter what the defendant did. If so, naked statistical evidence should have no evidential value (Cheng 2012; Sullivan 2019)[^cheng-2012][^sullivan-2019]. However, Dahlman (2020)[^dahlman-2020] has criticized this argument noting that, under plausible assumptions, the likelihood ratio of naked statistical evidence is significantly greater than one. Di Bello (2019) argues that in cases such as *Prisoner* and *Gatecrasher* the likelihood ratio could take a range of different values depending on the background information that is taken into account. The likelihood ratio of naked statistical evidence in those scenarios is therefore neither one nor greater than one, but strictly speaking unknown (for a critique of this argument, see Urbaniak et al. 2020)[^urbaniak-2020][^urbaniak-2020-2].
+Fifth, another line of response for legal probabilists is to concede that the paradoxes of naked statistical evidence demonstrate the inadequacy of simple probabilistic thresholds as proof standards (Urbaniak 2019)[^urbaniak-2019]. Instead of the posterior probability of liability, a number of scholars have focused on the likelihood ratio $P(E\mid H)/P(E \mid H')$. Their argument is that, even though naked statistical evidence can support a high posterior probability of liability, the likelihood ratio of this evidence equals one because it could be presented against a defendant no matter what the defendant did. If so, naked statistical evidence should have no evidential value (Cheng 2013; Sullivan 2019)[^cheng-2013][^sullivan-2019]. However, Dahlman (2020)[^dahlman-2020] has criticized this argument noting that, under plausible assumptions, the likelihood ratio of naked statistical evidence is significantly greater than one. Di Bello (2019) argues that in cases such as *Prisoner* and *Gatecrasher* the likelihood ratio could take a range of different values depending on the background information that is taken into account. The likelihood ratio of naked statistical evidence in those scenarios is therefore neither one nor greater than one, but strictly speaking unknown (for a critique of this argument, see Urbaniak et al. 2020)[^urbaniak-2020][^urbaniak-2020-2].
 
-Finally, legal probabilists can reformulate probabilistic standards of proof using the concept of knowledge. Moss (2018)[^moss-2018] argues that a probabilistic belief, just like a full belief, can constitute knowledge. This notion of probabilistic knowledge can be used to formulate an account of standards of proof for trial decisions (Moss, 2018: ch. 10; Moss, forthcoming)[^moss-2018]. The preponderance standard for civil cases would be met if, based on the evidence presented at trial, judges or jurors have at least .5 credence that the defendant is liable, and this probabilistic belief constitutes knowledge. The standard in criminal cases—proof beyond a reasonable doubt—would instead require knowledge of the probabilistic belief that the defendant is extremely likely to be guilty or simply full-fledged knowledge of guilt. To the extent that naked statistical evidence does not warrant full-fledged knowledge or probabilistic knowledge, knowledge-based accounts offer a solution to the puzzles of naked statistical evidence. In addition, the probabilistic knowledge account of standards of proof promises to vindicate the intuition that probability alone is not enough for legal proof while also acknowledging the key role that probability plays in decision-making at trial (however, for a critique of knowledge-based accounts of legal proof from a legal standpoint, see Allen 2021)[^allen-2021].
+Finally, legal probabilists can reformulate probabilistic standards of proof using the concept of knowledge. Moss (2018)[^moss-2018] argues that a probabilistic belief, just like a full belief, can constitute knowledge. This notion of probabilistic knowledge can be used to formulate an account of standards of proof for trial decisions (Moss, 2018: ch. 10; Moss, 2022)[^moss-2018][^moss-2022]. The preponderance standard for civil cases would be met if, based on the evidence presented at trial, judges or jurors have at least .5 credence that the defendant is liable, and this probabilistic belief constitutes knowledge. The standard in criminal cases—proof beyond a reasonable doubt—would instead require knowledge of the probabilistic belief that the defendant is extremely likely to be guilty or simply full-fledged knowledge of guilt. To the extent that naked statistical evidence does not warrant full-fledged knowledge or probabilistic knowledge, knowledge-based accounts offer a solution to the puzzles of naked statistical evidence. In addition, the probabilistic knowledge account of standards of proof promises to vindicate the intuition that probability alone is not enough for legal proof while also acknowledging the key role that probability plays in decision-making at trial (however, for a critique of knowledge-based accounts of legal proof from a legal standpoint, see Allen 2021)[^allen-2021].
 
 ## 7. Further Objections
 
@@ -630,7 +634,7 @@ Aside from the paradoxes of naked statistical evidence, the conjunction paradox 
 
 ### 7.1 The difficulty about conjunction
 
-Suppose the plaintiff is to prove two separate claims, $A$ and $B$, according to the governing standard of proof, say, preponderance of the evidence (which the legal probabilist may interpret as the requirement that the facts be established with greater probability than .5). If the plaintiff has proven each claim with probability .7, the burden of proof should be met. And yet, if the two claims are independent, the probability of their conjunction is only $.7\times.7=.49$, below the required threshold. Arguably, common law systems subscribe to a conjunction principle which states that if $A$ and $B$ are established according to the governing standard of proof, so is their conjunction. Probability theory—the criticism goes—cannot capture this principle. This is the so-called conjunction paradox or difficulty about conjunction. It was originally formulated by Cohen (1977)[^cohen-1977] and has enjoyed great popularity every since (Allen 1986; Allen and Stein 2013; Allen and Pardo 2019; Haack 2014; Schwartz and Sober 2017; Stein 2005)[^allen-1986][^allen-2013][^allen-2013-2][^allen-2019][^pardo-2019][^schwartz-2017][^stein-2005].
+Suppose the plaintiff is to prove two separate claims, $A$ and $B$, according to the governing standard of proof, say, preponderance of the evidence (which the legal probabilist may interpret as the requirement that the facts be established with greater probability than .5). If the plaintiff has proven each claim with probability .7, the burden of proof should be met. And yet, if the two claims are independent, the probability of their conjunction is only $.7\times.7=.49$, below the required threshold. Arguably, common law systems subscribe to a conjunction principle which states that if $A$ and $B$ are established according to the governing standard of proof, so is their conjunction. Probability theory—the criticism goes—cannot capture this principle. This is the so-called conjunction paradox or difficulty about conjunction. It was originally formulated by Cohen (1977)[^cohen-1977] and has enjoyed great popularity every since (Allen 1986; Allen and Stein 2013; Allen and Pardo 2019; Haack 2014; Schwartz and Sober 2017; Spottswood 2016; Stein 2005)[^allen-1986][^allen-2013][^allen-2019][^allen-2013-2][^haack-2014][^pardo-2019][^schwartz-2017][^spottswood-2016][^stein-2005].
 
 Without rejecting the conjunction principle of the common law, legal probabilists can respond in a few different ways. Dawid (1987)[^dawid-1987] argues that the difficulty about conjunction disappears if evidential support is modeled probabilistically by likelihood ratios instead of posterior probabilities. He writes that
 
@@ -648,13 +652,13 @@ and
 
 $$\frac{\textsf{Pr}(b \mid B)}{\textsf{Pr}(b \mid \neg B)}.$$
 
-Cheng (2012)[^cheng-2012] provides another probability-based solution to the conjunction paradox. He argues that the standard of proof in civil cases should require that the plaintiff’s hypothesis be comparatively more probable on the evidence than the defendant’s hypothesis. On this account, the probability of $A\wedge B$ given the overall evidence in a case should be compared with the probability of the alternative hypotheses given the same evidence. The alternatives to be considered are as follows:
+Cheng (2013)[^cheng-2013] provides another probability-based solution to the conjunction paradox. He argues that the standard of proof in civil cases should require that the plaintiff’s hypothesis be comparatively more probable on the evidence than the defendant’s hypothesis. On this account, the probability of $A\wedge B$ given the overall evidence in a case should be compared with the probability of the alternative hypotheses given the same evidence. The alternatives to be considered are as follows:
 
 * $A\wedge \neg B$,
 * $\neg A \wedge B$, and
 * $\neg A \wedge \neg B$.
 
-Given suitable assumptions, the probabilities of these alternatives will fall below the probability of $A\wedge B$ provided $A$ and $B$, individually, are supported by the evidence. So whenever the standard of proof is met for individual claims $A$ and $B$, the standard should also be met for the composite claim $A \wedge B$. Kaplow (2014)[^kaplow-2014] advances a similar argument. Urbaniak (2019)[^urbaniak-2019] points out that Cheng splits the defense hypothesis into three sub-cases, $A\wedge \neg B$, $\neg A \wedge B$, and $\neg A \wedge \neg B$, but does not consider the alternative $\neg (A \wedge B)$. The probability of $\neg (A \wedge B)$ may actually exceed that of $A\wedge B$. If $\neg (A \wedge B)$ is the alternative hypothesis, the standard might not be met for the composite claim $A \wedge B$, even when the standard is met for individual claims $A$ and $B$ (for another critique of Cheng’s approach, see Allen & Stein 2013)[^allen-2013][^allen-2013-2].
+Given suitable assumptions, the probabilities of these alternatives will fall below the probability of $A\wedge B$ provided $A$ and $B$, individually, are supported by the evidence. So whenever the standard of proof is met for individual claims $A$ and $B$, the standard should also be met for the composite claim $A \wedge B$. Kaplow (2014)[^kaplow-2014] advances a similar argument. Urbaniak (2019)[^urbaniak-2019] points out that Cheng splits the defense hypothesis into three sub-cases, $A\wedge \neg B$, $\neg A \wedge B$, and $\neg A \wedge \neg B$, but does not consider the alternative $\neg (A \wedge B)$. The probability of $\neg (A \wedge B)$ may actually exceed that of $A\wedge B$. If $\neg (A \wedge B)$ is the alternative hypothesis, the standard might not be met for the composite claim $A \wedge B$, even when the standard is met for individual claims $A$ and $B$ (for another critique of Cheng’s approach, see Allen & Stein 2013)[^allen-2013][^allen-2013-2][^cheng-2013].
 
 Finally, legal probabilists can pursue a holistic approach in response to the conjunction paradox. This solution has been defended by opponents of legal probabilism (Allen 1986; Allen and Pardo 2019)[^allen-1986][^allen-2019][^pardo-2019], but can also be adopted by legal probabilists. Instead of assessing the posterior probabilities of individual claims given individual pieces of evidence, the holistic approach recommends assessing the probability of the overall composite claim, say $A \wedge B$, in light of all the evidence available (Hedden and Colyvan, 2019; see however the response by Allen 2020)[^allen-2020][^hedden-2019]. Bayesian networks (see earlier discussion in Section 3) can help to assess the evidence holistically (de Zoete, Sjerps, and Meester 2017; de Zoete and Sjerps 2018; Neil et al. 2019)[^zoete-2017][^zoete-2018][^neil-2019].
 
@@ -678,7 +682,7 @@ will be slightly below one.
 
 #### 7.2.2 Corroboration
 
-When two or more independent witnesses testify to the truth of the same proposition, and their stories are relatively unlikely, the probability of the proposition in question should increase significantly. This phenomenon of “confidence boost” is known as corroboration. In case of circumstantial evidence, the analogous phenomenon is called convergence. Cohen (1977)[^cohen-1977] argues that no probabilistic measure of evidential support captures this phenomenon. He examines different probabilistic proposals—Boole’s formula (Boole 1857)[^boole-1857], Ekelöf’s principle (Ekelöf 1964)[^ekelöf-1964], a formula due to Lambert and Kruskal (1988)[^kruskal-1988]—and finds them inadequate. He argues that the confidence boost that is expected from corroboration is not adequately captured by any of these proposals.
+When two or more independent witnesses testify to the truth of the same proposition, and their stories are relatively unlikely, the probability of the proposition in question should increase significantly. This phenomenon of “confidence boost” is known as corroboration. In case of circumstantial evidence, the analogous phenomenon is called convergence. Cohen (1977)[^cohen-1977] argues that no probabilistic measure of evidential support captures this phenomenon. He examines different probabilistic proposals—such as Boole’s formula (Boole 1857)[^boole-1857] and Ekelöf’s principle (Ekelöf 1964)[^ekelöf-1964]—and finds them inadequate. He argues that the confidence boost that is expected from corroboration is not adequately captured by any of these proposals.
 
 More recently, better probabilistic accounts of corroboration have been developed (Fenton and Neil 2013 [2018]; Robertson, Vignaux, and Berger 2016; Taroni et al. 2014)[^fenton-2013][^fenton-2013-2][^robertson-2016][^taroni-2014]. A recurrent theme in this line of work is that corroboration can be accounted for in probabilistic terms by multiplying the likelihood ratios of the individual pieces of evidence. The thought is that the result of multiplying the likelihood ratios of different pieces of evidence combined exceeds the likelihood ratios associated with the individual pieces of evidence (see general discussion in Bovens and Hartmann 2004: ch. 5)[^bovens-2004]. Cohen, however, insisted that the confidence boost due to corroboration should be large, and the large boost is not reflected as a result of multiplying the likelihood ratios. What needs further exploring is the size of the confidence boost and the features of the evidence that affect the boost. Urbaniak and Janda (2020) offer a detailed discussion of Cohen’s objections and candidates for a solution.
 
@@ -694,7 +698,7 @@ Alternatively, the prior probability can be equated to $1/n$ where $n$ is the nu
 
 To avoid some of the difficulties described above, other models rely on relevant background information, for example, geographical information about people’s opportunities to commit crimes (Fenton et al. 2019)[^fenton-2019]. But even if these models are successful in giving well-informed assessments of prior probabilities, a deeper difficulty lingers. That is, any assessment of prior probabilities, no matter how it is done, is likely to violate existing normative requirements of the trial system (Dahlman 2017; Engel 2012; Schweizer 2013)[^dahlman-2017][^engel-2012][^schweizer-2013]. If the assessment of prior probabilities relies on demographic information, people who belong to certain demographic groups will be regarded as having a higher prior probability of committing a wrong than others. But if some people’s priors are higher than other people’s priors, it will be easier to convict or find liable those who are assigned higher priors, even if the evidence against them is the same as the evidence against those assigned lower priors. This outcome can be seen as unfair, especially in criminal cases, since it exposes to a higher risk of conviction those innocents who are assigned a higher prior probability because of the demographic group they belong to (Di Bello and O’Neil 2020).
 
-Perhaps, as some have suggested, legal probabilists should do away with prior probabilities and rely on likelihood ratios instead as a guide for trial decisions (Sullivan 2019)[^sullivan-2019]. Another strategy for avoiding the problem of priors is to consider an interval of values and see the extent to which different possible priors affect the posterior probability (Finkelstein and Fairley 1970)[^finkelstein-1970], as discussed in Section 1.4.
+Perhaps, as some have suggested, legal probabilists should do away with prior probabilities and rely on likelihood ratios instead as a guide for trial decisions (Sullivan 2019)[^sullivan-2019]. Another strategy for avoiding the problem of priors is to consider an interval of values and see the extent to which different possible priors affect the posterior probability (Finkelstein and Fairley 1970)[^finkelstein-1970], as discussed in Section 1.4. A different strategy is to fix the prior *ex lege* at a low value, treating it as a presumed prior that the fact-finder is instructed to adopt before the evidence is considered (Dahlman and Kolflaath 2021)[^dahlman-2021]. Meester and Stevens (2024) push back on both proposals. They remind us that the likelihood ratio can vary greatly depending on the choice of the competing hypotheses (see also Section 2.3). Ther also argue that the presumed prior proposal fails because where to set the priors depends on the choice of the hypotheses and this choice in turn depends on the circumstances of each case.
 
 ### 7.4 The reference class problem
 
@@ -728,7 +732,7 @@ The reference class problem can be thought of as a particular case of the model 
 
 Colyvan and Regan (2007) argue that the reference class problem is a form of model uncertainty. For them, the reference class problem stems from uncertainty about the particular statistical model that should be employed. Model uncertainty is evident in the Shonubi case as alternative models were discussed. The first model consisted in multiplying the amount which Shonubi was found carrying when he was arrested by the number of trips he made between the Nigeria and New York. Admittedly, this model was too simplistic. The expert witness for the prosecution, Dr. Boyum, developed a second model. It was based on the DEA data and consisted in the simulation of 100,000 possible series of seven trips by re-sampling sets of seven net weights from the 117 known cases.
 
-Boyum’s model was criticized by another expert in the case, Dr. Finkelstein, who complained that the model did not take into consideration systematic differences between trips. Presumably, smugglers will tend to carry larger quantities as they become more experienced. When they carry larger quantities, it should be more likely they would be apprehended. If the trip effect holds, the data would mostly be about advanced smugglers who tend to carry more than beginners. No empirical evidence for or against the trip effect theory could be found. Information on the number of previous trips was missing from the data so an appropriate regression model for the trip effect could not be developed. On other other hand, Judge Weinstein argued that beginner smugglers do practice swallowing with grapes, and thus the learning curve should not be excessively steep. In addition, beginners are more likely to be apprehended than advanced smugglers. If so, the data would not be biased by the trip effect. Interestingly, information on Nigerian drug smuggling practices undermines the trip effect theory: the drug cartel did not waste money on sending half-filled drug mules, but rather made them practice swallowing balloons weeks prior to their first trip (Treaser 1992; Wren 1999)[^treaser-1992][^wren-1999].
+Boyum’s model was criticized by another expert in the case, Dr. Finkelstein, who complained that the model did not take into consideration systematic differences between trips. Presumably, smugglers will tend to carry larger quantities as they become more experienced. When they carry larger quantities, it should be more likely they would be apprehended. If the trip effect holds, the data would mostly be about advanced smugglers who tend to carry more than beginners. No empirical evidence for or against the trip effect theory could be found. Information on the number of previous trips was missing from the data so an appropriate regression model for the trip effect could not be developed. On other other hand, Judge Weinstein argued that beginner smugglers do practice swallowing with grapes, and thus the learning curve should not be excessively steep. In addition, beginners are more likely to be apprehended than advanced smugglers. If so, the data would not be biased by the trip effect. Interestingly, information on Nigerian drug smuggling practices undermines the trip effect theory: the drug cartel did not waste money on sending half-filled drug mules, but rather made them practice swallowing balloons weeks prior to their first trip (Treaser 1992; Wren 1999)[^wren-1999].
 
 Statistical analyses of the evidence in Shonubi were published after the case was decided. These analyses took into account other potential sources of error, such as outliers and biased data. Gastwirth, Freidlin, and Miao (2000) showed that, because of sensitivity to outliers, the inference that the total amount was above 3000 grams was unstable. However, even looking at the data in the light most favorable to the defendant, the total amount of drugs should be above the 1000 gram threshold (Gastwirth, Freidlin, and Miao 2000; Izenman 2000a,b)[^gastwirth-2000][^gastwirth-2000-2][^izenman-2000a].
 
@@ -774,69 +778,73 @@ For comments on an earlier version of this entry, many thanks to Ronald Allen, A
 
 [^note-1]: Some call it “normalized likelihood” and reserve the expression “Bayesian factor” for what later in §1.3 is called the “likelihood ratio”
 
-[^aitken-2010]: Aitken, Colin, Paul Roberts, and Graham Jackson, 2010, “Fundamentals of Probability and Statistical Evidence in Criminal Proceedings: Guidance for Judges, Lawyers, Forensic Scientists and Expert Witnesses” (Practitioners Guide No 1), Royal Statistical Society’s *Working Group on Statistics and the Law*. [[Aitken, Roberts, and Jackson 2010 available online](https://rss.org.uk/news-publication/publications/law-guides/)]
+[^aitken-2010]: Aitken, Colin, Paul Roberts, and Graham Jackson, 2010, *Fundamentals of Probability and Statistical Evidence in Criminal Proceedings: Guidance for Judges, Lawyers, Forensic Scientists and Expert Witnesses*, Practitioner Guide No. 1, Royal Statistical Society. [[Aitken et al. 2010 available online](https://rss.org.uk/news-publication/publications/law-guides/?utm_source=chatgpt.com)]
 
-[^aitken-1995]: Aitken, Colin G.G. and Franco Taroni, 1995 [2004], *Statistics and the Evaluation of Evidence for Forensic Scientists*, Chichester, UK: John Wiley & Sons. Second edition, 2004. doi:10.1002/0470011238
+[^aitken-2004]: Aitken, Colin G.G. and Franco Taroni, 2004, *Statistics and the Evaluation of Evidence for Forensic Scientists*, Second edition, Chichester, UK: John Wiley & Sons. doi:10.1002/0470011238
+
+[^aitken-2022]: Aitken, Colin G.G., Franco Taroni, and Silvia Bozza, 2022, “Evidence, Probability and Relative Plausibility”, *The International Journal of Evidence & Proof*, 26(4): 309–324. doi:10.1177/13657127221114508
 
 [^allen-1986]: Allen, Ronald J., 1986, “A Reconceptualization of Civil Trials”, *Boston University Law Review*, 66: 401–437.
 
-[^allen-2013]: –––, 2013, “Complexity, the Generation of Legal Knowledge, and the Future of Litigation”, *UCLA Law Review*, 60: 1384–1411.
+[^allen-2013]: –––, 2013, “Complexity, the Generation of Legal Knowledge, and the Future of Litigation”, *UCLA Law Review*, 60(6): 1384–1411.
 
 [^allen-2014]: –––, 2014, “Burdens of Proof”, *Law, Probability and Risk*, 13(3–4): 195–219. doi:10.1093/lpr/mgu005
 
-[^allen-2017]: –––, 2017, “The Nature of Juridical Proof: Probability as a Tool in Plausible Reasoning”. *International Journal of Evidence and Proof*, 21(2): 133-142.
+[^allen-2017]: –––, 2017, “The Nature of Juridical Proof: Probability as a Tool in Plausible Reasoning”, *International Journal of Evidence and Proof*, 21(1–2): 133–142. doi:10.1177/1365712716674794
 
-[^allen-2020]: –––, 2020, “Legal Probabilism–––A Qualified Rejection: A Response to Hedden and Colyvan”. *Journal of Political Philosophy*, 28(1): 117-128.
+[^allen-2020]: –––, 2020, “Debate: Legal Probabilism––A Qualified Rejection: A Response to Hedden and Colyvan”, *Journal of Political Philosophy*, 28(1): 117–128. doi:10.1111/jopp.12210
 
-[^allen-2021]: –––, 2021, “Naturalized Epistemology and the Law of Evidence Revisited”, *Quaestio Facti*, 2: 253–283.
+[^allen-2021]: –––, 2021, “Naturalized Epistemology and the Law of Evidence Revisited”, *Quaestio Facti*, 2: 253–284. doi:10.33115/udg_bib/qf.i2.22446
 
-[^allen-1995]: Allen, Ronald J., David J. Balding, Peter Donnelly, Richard Friedman, David H. Kaye, Lewis Henry LaRue, Roger C. Park, Bernard Robertson, and Alexander Stein, 1995, “Probability and Proof in State v. Skipper: An Internet Exchange”, *Jurimetrics*, 35(3): 277–310.
+[^allen-1995]: Allen, Ronald J., David J. Balding, Peter Donnelly, Richard D. Friedman, David H. Kaye, Lewis Henry LaRue, Roger C. Park, Bernard Robertson, and Alexander Stein, 1995, “Probability and Proof in State v. Skipper: An Internet Exchange”, *Jurimetrics*, 35(3): 277–310.
 
-[^allen-2001]: Allen, Ronald J. and Brian Leiter, 2001, “Naturalized Epistemology and the Law of Evidence”, *Virginia Law Review*, 87(8): 1491–1550.
-
-[^allen-2013-2]: Allen, Ronald J. and Alex Stein, 2013, “Evidence, Probability and the Burden of Proof”, *Arizona Law Journal*, 55(3): 557–602.
+[^allen-2001]: Allen, Ronald J. and Brian Leiter, 2001, “Naturalized Epistemology and the Law of Evidence”, *Virginia Law Review*, 87(8): 1491–1550. doi: 10.2307/1073901
 
 [^allen-2007]: Allen, Ronald J. and Michael S. Pardo, 2007, “The Problematic Value of Mathematical Models of Evidence”, *The Journal of Legal Studies*, 36(1): 107–140. doi:10.1086/508269
 
 [^allen-2019]: –––, 2019, “Relative Plausibility and Its Critics”, *The International Journal of Evidence & Proof*, 23(1–2): 5–59. doi:10.1177/1365712718813781
 
-[^amaya-2015]: Amaya, Amalia, 2015, *The Tapestry of Reason: An Inquiry into the Nature of Coherence and its Role in Legal Argument*, Oxford: Hart Publishing.
+[^allen-2022]: Allen, Ronald J. and Christopher K. Smiciklas, 2022, “The Law’s Aversion to Naked Statistics and Other Mistakes”, *Legal Theory*, 28(3): 179–209. doi:10.1017/S135232522200012X
+
+[^allen-2013-2]: Allen, Ronald J. and Alex Stein, 2013, “Evidence, Probability, and the Burden of Proof”, *Arizona Law Review*, 55(3): 557–602.
+
+[^amaya-2015]: Amaya, Amalia, 2015, *The Tapestry of Reason: An Inquiry into the Nature of Coherence and its Role in Legal Argument*, Oxford: Hart Publishing. doi: 10.5040/9781474200943
 
 [^arkes-2012]: Arkes, Hal R., Brittany Shoots-Reinhard, and Ryan S. Mayes, 2012, “Disjunction Between Probability and Verdict in Juror Decision Making”, *Journal of Behavioral Decision Making*, 25(3): 276–294. doi:10.1002/bdm.734
 
 [^balding-2002]: Balding, David J., 2002, “The DNA Database Search Controversy”, *Biometrics*, 58(1): 241–244. doi:10.1111/j.0006-341X.2002.00241.x
 
-[^balding-2005]: –––, 2005, *Weight-of-Evidence for Forensic DNA Profiles*, Hoboken, NJ: John Wiley & Sons.
+[^balding-2005]: –––, 2005, *Weight-of-Evidence for Forensic DNA Profiles*, Hoboken, NJ: John Wiley & Sons. doi:10.1002/9780470867693
 
-[^balding-1996]: Balding, David J. and Peter Donnelly, 1996, “Evaluating DNA Profile Evidence When the Suspect Is Identified Through a Database Search”, *Journal of Forensic Sciences*, 41(4): 13961J. doi:10.1520/JFS13961J
+[^balding-1996]: Balding, David J. and Peter Donnelly, 1996, “Evaluating DNA Profile Evidence When the Suspect Is Identified Through a Database Search”, *Journal of Forensic Sciences*, 41(4): 603–607. doi:10.1520/JFS13961J
 
 [^barker-2017]: Barker, Matthew J., 2017, “Connecting Applied and Theoretical Bayesian Epistemology: Data Relevance, Pragmatics, and the Legal Case of Sally Clark”, *Journal of Applied Philosophy*, 34(2): 242–262. doi:10.1111/japp.12181
 
 [^becker-1968]: Becker, Gary S., 1968, “Crime and Punishment: An Economic Approach”, *Journal of Political Economy*, 76(2): 169–217. doi:10.1086/259394
 
-[^bernoulli-1713]: Bernoulli, Jacobi, 1713, *Ars Conjectandi*, Basileae : Impensis Thurnisiorum, fratrum. Translated as *The Art of Conjecture*, 2005, Edith Dudley Sylla (trans), Baltimore: John Hopkins University Press.
+[^bernoulli-1713]: Bernoulli, Jacobi, 1713, *Ars Conjectandi*, Basileae : Impensis Thurnisiorum, fratrum. Translated as *The Art of Conjecture*, 2005, Edith Dudley Sylla (trans), Baltimore: Johns Hopkins University Press.
 
 [^bex-2011]: Bex, Floris J., 2011, *Arguments, Stories and Criminal Evidence: A Formal Hybrid Theory* (Law and Philosophy Library 92), Dordrecht: Springer Netherlands. doi:10.1007/978-94-007-0140-3
 
-[^bex-2015]: –––, 2015, “An Integrated Theory of Causal Stories and Evidential Arguments”, in *Proceedings of the 15th International Conference on Artificial Intelligence and Law (ICAIL ’15)*, San Diego CA: ACM Press, 13–22. doi:10.1145/2746090.2746094
+[^bex-2015]: –––, 2015, “An Integrated Theory of Causal Stories and Evidential Arguments”, in *Proceedings of the 15th International Conference on Artificial Intelligence and Law (ICAIL ’15)*, New York: Association for Computing Machinery, pp. 13–22. doi:10.1145/2746090.2746094
 
 [^biedermann-2014]: Biedermann, Alex, Tacha Hicks, Franco Taroni, Christophe Champod, and Colin Aitken, 2014, “On the Use of the Likelihood Ratio for Forensic Evaluation: Response to Fenton et al.”, *Science & Justice*, 54(4): 316–318. doi:10.1016/j.scijus.2014.04.001
 
-[^blome-tillmann-2017]: Blome-Tillmann, Michael, 2017, “‘More Likely Than Not’—Knowledge First and the Role of Bare Statistical Evidence in Courts of Law”, in Adam Carter, Emma Gordon, & Benjamin Jarvi (eds.), *Knowledge First—Approaches in Epistemology and Mind*, Oxford: Oxford University Press, pp. 278–292. doi:10.1093/oso/9780198716310.003.0014
+[^blome-tillmann-2017]: Blome-Tillmann, Michael, 2017, “‘More Likely Than Not’—Knowledge First and the Role of Bare Statistical Evidence in Courts of Law”, in J. Adam Carter, Emma C. Gordon, and Benjamin Jarvis (eds.), *Knowledge First: Approaches in Epistemology and Mind*, Oxford: Oxford University Press, pp. 278–292. doi:10.1093/oso/9780198716310.003.0014
 
-[^bolinger-2021]: Bolinger, Renèe Jorgensen, 2021, “Explaining the Justificatory Asymmetry Between Statistical and Individualized Evidence”, in *The Social Epistemology of Legal Trials*, Zachary Hoskins and Jon Robson (eds.), New York: Routledge, pages 60–76.
+[^bolinger-2021]: Bolinger, Renée Jorgensen, 2021, “Explaining the Justificatory Asymmetry Between Statistical and Individualized Evidence”, in *The Social Epistemology of Legal Trials*, Zachary Hoskins and Jon Robson (eds.), New York: Routledge, pp. 60–76. doi: 10.4324/9780429283123-4
 
 [^boole-1857]: Boole, George, 1857, “On the Application of the Theory of Probabilities to the Question of the Combination of Testimonies or Judgments”, *Transactions of the Royal Society of Edinburgh*, 21(4): 597–653. doi:10.1017/S0080456800032312
 
 [^bovens-2004]: Bovens, Luc and Stephan Hartmann, 2004, *Bayesian Epistemology*, Oxford: Oxford University Press. doi:10.1093/0199269750.001.0001
 
-[^bradley-2015]: Bradley, Darren, 2015, *A Critical Introduction to Formal Epistemology*, London: Bloomsbury Publishing.
+[^bradley-2015]: Bradley, Darren, 2015, *A Critical Introduction to Formal Epistemology*, London: Bloomsbury Publishing. doi: 10.5040/9781474217781
 
-[^calabresi-1961]: Calabresi, Guido, 1961, “Some Thoughts on Risk Distribution and the Law of Torts”, *Yale Law Journal*, 70(4): 499–553.
+[^calabresi-1961]: Calabresi, Guido, 1961, “Some Thoughts on Risk Distribution and the Law of Torts”, *Yale Law Journal*, 70(4): 499–553. doi: 10.2307/794261
 
-[^cheng-2009]: Cheng, Edward K., 2009, “A Practical Solution to the Reference Class Problem”, *Columbia Law Review*, 109: 2081–2105.
+[^cheng-2009]: Cheng, Edward K., 2009, “A Practical Solution to the Reference Class Problem”, *Columbia Law Review*, 109(8): 2081–2105.
 
-[^cheng-2012]: –––, 2012, “Reconceptualizing the Burden of Proof”, *Yale Law Journal*, 122(5): 1254–1279.
+[^cheng-2013]: –––, 2013, “Reconceptualizing the Burden of Proof”, *Yale Law Journal*, 122(5): 1254–1279.
 
 [^cheng-2016]: Cheng, Edward K. and G. Alexander Nunn, 2016, “DNA, Blue Bus, and Phase Changes”, *The International Journal of Evidence & Proof*, 20(2): 112–120. doi:10.1177/1365712715623556
 
@@ -850,13 +858,13 @@ For comments on an earlier version of this entry, many thanks to Ronald Allen, A
 
 [^colyvan-2007]: Colyvan, Mark and Helen M. Regan, 2007, “Legal Decisions and the Reference Class Problem”, *The International Journal of Evidence & Proof*, 11(4): 274–285. doi:10.1350/ijep.2007.11.4.274
 
-[^colyvan-2001]: Colyvan, Mark, Helen M. Regan, and Scott Ferson, 2001, “Is It a Crime to Belong to a Reference Class”, *Journal of Political Philosophy*, 9(2): 168–181. doi:10.1111/1467-9760.00123
+[^colyvan-2001]: Colyvan, Mark, Helen M. Regan, and Scott Ferson, 2001, “Is It a Crime to Belong to a Reference Class?”, *Journal of Political Philosophy*, 9(2): 168–181. doi:10.1111/1467-9760.00123
 
-[^condorcet-1785]: Condorcet, Marquis de, 1785, *Essai sur l’application de l’analyse à la probabilité des décisions rendues à la pluralité des voix*, Paris.
+[^condorcet-1785]: Condorcet, Marquis de, 1785, *Essai sur l’application de l’analyse à la probabilité des décisions rendues à la pluralité des voix*, Paris: Imprimerie royale.
 
 [^cook-1998]: Cook, R., I.W. Evett, G. Jackson, P.J. Jones, and J.A. Lambert, 1998, “A Hierarchy of Propositions: Deciding Which Level to Address in Casework”, *Science & Justice*, 38(4): 231–239. doi:10.1016/S1355-0306(98)72117-3
 
-[^cullison-1969]: Cullison, Alan D., 1969, “Probability Analysis of Judicial Fact-Finding: A Preliminary Outline of the Subjective Approach”, *Toledo Law Review*, 1: 538–598.
+[^cullison-1969]: Cullison, Alan D., 1969, “Probability Analysis of Judicial Fact-Finding: A Preliminary Outline of the Subjective Approach”, *University of Toledo Law Review*, 1: 538–598.
 
 [^dahlman-2017]: Dahlman, Christian, 2017, “Unacceptable Generalizations in Arguments on Legal Evidence”, *Argumentation*, 31(1): 83–99. doi:10.1007/s10503-016-9399-1
 
@@ -864,9 +872,13 @@ For comments on an earlier version of this entry, many thanks to Ronald Allen, A
 
 [^dahlman-2020]: –––, 2020, “Naked Statistical Evidence and Incentives for Lawful Conduct”, *The International Journal of Evidence & Proof*, 24(2): 162–179. doi:10.1177/1365712720913333
 
+[^dahlman-2024]: –––, 2024, “A Systematic Account of Probabilistic Fallacies in Legal Fact-Finding”, *The International Journal of Evidence & Proof*, 28(1): 45–64. doi:10.1177/13657127231209019
+
+[^dahlman-2021]: Dahlman, Christian and Eivind Kolflaath, 2021, “The Problem of the Prior in Criminal Trials”, in *Philosophical Foundations of Evidence Law*, Christian Dahlman, Alex Stein, and Giovanni Tuzet (eds.), Oxford: Oxford University Press, pp. 287–300.
+
 [^dant-1988]: Dant, Mary, 1988, “Gambling on the Truth: The Use of Purely Statistical Evidence as a Basis for Civil Liability”, *Columbia Journal of Law and Social Problems*, 22: 31–70.
 
-[^davidson-1987]: Davidson, Barbara and Robert Pargetter, 1987, “Guilt beyond Reasonable Doubt”, *Australasian Journal of Philosophy*, 65(2): 182–187. doi:10.1080/00048408712342861
+[^davidson-1987]: Davidson, Barbara and Robert Pargetter, 1987, “Guilt Beyond Reasonable Doubt”, *Australasian Journal of Philosophy*, 65(2): 182–187. doi:10.1080/00048408712342861
 
 [^dawid-1987]: Dawid, Alexander Philip, 1987, “The Difficulty About Conjunction”, *The Statistician*, 36(2/3): 91–97. doi:10.2307/2348501
 
@@ -878,11 +890,15 @@ For comments on an earlier version of this entry, many thanks to Ronald Allen, A
 
 [^dawid-2018]: –––, 2018, “Graphical Models for Forensic Analysis”, in *Handbook of Graphical Models*, Marloes Maathuis, Mathias Drton, Steffen Lauritzen, and Martin Wainwright (eds.), Boca Raton, FL: CRC Press, pp. 491–514.
 
+[^dawid-2025]: Dawid, A. Philip, Francesco Dotto, Maxine Graves, Joseph B. Kadane, Julia Mortera, Gail Robertson, Jim Q. Smith, and Amy L. Wilson, 2025, “A Comparison of Graphical Methods Using the Case of the Murder of Meredith Kercher as an Example”, *Law, Probability and Risk*, 24(1): mgaf002. doi:10.1093/lpr/mgaf002
+
 [^dekay-1996]: DeKay, Michael L., 1996, “The Difference between Blackstone-Like Error Ratios and Probabilistic Standards of Proof”, *Law & Social Inquiry*, 21(1): 95–132. doi:10.1111/j.1747-4469.1996.tb00013.x
+
+[^koeijer-2020]: de Koeijer, Jan A., Marjan J. Sjerps, Peter Vergeer, and Charles E.H. Berger, 2020, “Combining evidence in complex cases—a practical approach to interdisciplinary casework”, *Science & Justice*, 60(1): 20–29. doi:10.1016/j.scijus.2019.09.001
 
 [^dempster-1968]: Dempster, A. P., 1968, “A Generalization of Bayesian Inference”, *Journal of the Royal Statistical Society: Series B (Methodological)*, 30(2): 205–232. doi:10.1111/j.2517-6161.1968.tb00722.x
 
-[^devitt-1987]: Devitt, Edward J., Charles B. Blackmar and Michael A .Wolff, 1987, *Federal Jury Practice and Instructions*, (4th ed), St. Paul: West Publishing Company.
+[^devitt-1987]: Devitt, Edward J., Charles B. Blackmar and Michael A. Wolff, 1987, *Federal Jury Practice and Instructions*, (4th ed), St. Paul: West Publishing Company.
 
 [^zoete-2017]: de Zoete, Jacob, Marjan Sjerps, and Ronald Meester, 2017, “Evaluating Evidence in Linked Crimes with Multiple Offenders”, *Science & Justice*, 57(3): 228–238. doi:10.1016/j.scijus.2017.01.003
 
@@ -896,9 +912,7 @@ For comments on an earlier version of this entry, many thanks to Ronald Allen, A
 
 [^di-2020]: Di Bello, Marcello and Collin O’Neil, 2020, “Profile Evidence, Fairness, and the Risks of Mistaken Convictions”, *Ethics*, 130(2): 147–178. doi:10.1086/705764
 
-[^di-2018]: Di Bello, Marcello and Bart Verheij, 2018, “Evidential Reasoning”, in *Handbook of Legal Reasoning and Argumentation*, Giorgio Bongiovanni, Gerald Postema, Antonino Rotolo, Giovanni Sartor, Chiara Valentini, and Douglas Walton (eds.), Dordrecht: Springer Netherlands, 447–493. doi:10.1007/978-90-481-9452-0_16
-
-[^donnelly-1995]: Donnelly, Peter, 1995, “Nonindependence of Matches at Different Loci in DNA Profiles: Quantifying the Effect of Close Relatives on the Match Probability”, *Heredity*, 75(1): 26–34. doi:10.1038/hdy.1995.100
+[^di-2018]: Di Bello, Marcello and Bart Verheij, 2018, “Evidential Reasoning”, in *Handbook of Legal Reasoning and Argumentation*, Giorgio Bongiovanni, Gerald Postema, Antonino Rotolo, Giovanni Sartor, Chiara Valentini, and Douglas Walton (eds.), Dordrecht: Springer, pp. 447–493. doi:10.1007/978-90-481-9452-0_16
 
 [^donnelly-1999]: Donnelly, Peter and Richard D. Friedman, 1999, “DNA Database Searches and the Legal Consumption of Scientific Evidence”, *Michigan Law Review*, 97(4): 931–984. doi:10.2307/1290377
 
@@ -914,9 +928,9 @@ For comments on an earlier version of this entry, many thanks to Ronald Allen, A
 
 [^eggleston-1978]: Eggleston, Richard, 1978, *Evidence, Proof and Probability*, London: Weidenfeld and Nicolson.
 
-[^ekelöf-1964]: Ekelöf, Per Olof, 1964, “Free Evaluation of Evidence”, *Scandinavian Studies in Law*, 8: 47–66.
+[^ekelöf-1964]: Ekelöf, Per Olof, 1964, “Free Evaluation of Evidence”, *Scandinavian Studies in Law*, 8: 45–66.
 
-[^european-2015]: [ENFSI] European Network of Forensic Science Institutes, 2015, *ENFSI Guidelines for Evaluative Reporting in Forensic Sciences*. [[ENFSI 2015 available online](https://enfsi.eu/wp-content/uploads/2016/09/m1_guideline.pdf)]
+[^european-2015]: [ENFSI] European Network of Forensic Science Institutes, 2015, *ENFSI Guideline for Evaluative Reporting in Forensic Science*. [[ENFSI 2015 available online](https://enfsi.eu/wp-content/uploads/2016/09/m1_guideline.pdf)]
 
 [^engel-2012]: Engel, Christoph, 2012, “Neglect the Base Rate: It’s the Law!”, Max Planck Institute (MPI) for Research on Collective Goods Preprint, 2012/23. doi:10.2139/ssrn.2192423
 
@@ -930,11 +944,13 @@ For comments on an earlier version of this entry, many thanks to Ronald Allen, A
 
 [^fenton-2014]: Fenton, Norman, Daniel Berger, David Lagnado, Martin Neil, and Anne Hsu, 2014, “When ‘Neutral’ Evidence Still Has Probative Value (with Implications from the Barry George Case)”, *Science & Justice*, 54(4): 274–287. doi:10.1016/j.scijus.2013.07.002
 
-[^fenton-2019]: Fenton, Norman, David Lagnado, Christian Dahlman, and Martin Neil, 2019, “The Opportunity Prior: A Proof-Based Prior for Criminal Cases”, *Law, Probability and Risk*, 15(4): 237–253. doi:10.1093/lpr/mgz007
+[^fenton-2019]: Fenton, Norman, David Lagnado, Christian Dahlman, and Martin Neil, 2019, “The Opportunity Prior: A Proof-Based Prior for Criminal Cases”, *Law, Probability and Risk*, 18(4): 237–253. doi:10.1093/lpr/mgz007
 
 [^fenton-2013]: Fenton, Norman and Martin Neil, 2013 [2018], *Risk Assessment and Decision Analysis with Bayesian Networks*, Boca Raton, FL: Chapman and Hall/ CRC Press. Second edition, 2018.
 
 [^fenton-2013-2]: Fenton, Norman, Martin Neil, and David A. Lagnado, 2013, “A General Structure for Legal Arguments About Evidence Using Bayesian Networks”, *Cognitive Science*, 37(1): 61–102. doi:10.1111/cogs.12004
+
+[^fenton-2020]: Fenton, Norman, Martin Neil, Barbaros Yet, and David Lagnado, 2020, “Analyzing the Simonshaven Case Using Bayesian Networks”, *Topics in Cognitive Science*, 12(4): 1092–1114. doi:10.1111/tops.12417
 
 [^ferguson-2020]: Ferguson, Andrew Guthrie, 2020, “Big Data Prosecution and Brady”, *UCLA Law Review*, 67: 180–256.
 
@@ -944,21 +960,23 @@ For comments on an earlier version of this entry, many thanks to Ronald Allen, A
 
 [^finkelstein-1970]: Finkelstein, Michael O. and William B. Fairley, 1970, “A Bayesian Approach to Identification Evidence”, *Harvard Law Review*, 83(3): 489–517. doi:10.2307/1339656
 
+[^fitelson-1999]: Fitelson, Branden, 1999, “The Plurality of Bayesian Measures of Confirmation and the Problem of Measure Sensitivity”, *Philosophy of Science*, 66(Supplement 3): S362–S378. doi:10.1086/392738
+
 [^foreman-2003]: Foreman, L.A., C. Champod, I.W. Evett, J.A. Lambert, and S. Pope, 2003, “Interpreting DNA Evidence: A Review”, *International Statistical Review*, 71(3): 473–495. doi:10.1111/j.1751-5823.2003.tb00207.x
 
-[^franklin-2011]: Franklin, James, 2011, “Objective Bayesian Conceptualisation of Proof and Reference Class Problems”, *Sydney Law Review*, 33(3): 545–561.
+[^franklin-2011]: Franklin, James, 2011, “The Objective Bayesian Conceptualisation of Proof and Reference Class Problems”, *Sydney Law Review*, 33(3): 545–561.
 
 [^friedman-2015]: Friedman, Ori and John Turri, 2015, “Is Probabilistic Evidence a Source of Knowledge?”, *Cognitive Science*, 39(5): 1062–1080. doi:10.1111/cogs.12182
 
 [^friedman-1986]: Friedman, Richard D., 1986, “A Diagrammatic Approach to Evidence”, *Boston University Law Review*, 66(4): 571–622.
 
-[^friedman-1987]: –––, 1987, “Route Analysis of Credibility and Hearsay”, *The Yale Law Journal*, 97(4): 667–742.
+[^friedman-1987]: –––, 1987, “Route Analysis of Credibility and Hearsay”, *The Yale Law Journal*, 96(4): 667–742. doi:10.2307/796360
 
-[^friedman-1996]: –––, 1996, “Assessing Evidence”, (Review of Aitken & Taroni 1995 and Robertson & Vignaux 1995) *Michigan Law Review*, 94(6): 1810–1838.
+[^friedman-1996]: –––, 1996, “Assessing Evidence”, *Michigan Law Review*, 94(6): 1810–1838. doi:10.2307/1289972
 
 [^friedman-2000]: –––, 2000, “A Presumption of Innocence, Not of Even Odds”, *Stanford Law Review*, 52(4): 873–887.
 
-[^gaag-1999]: Gaag, Linda C. van der, Silja Renooij, Cilia L. M. Witteman, Berthe M. P. Aleman, and Babs G. Taal, 1999, “How to Elicit Many Probabilities”, *UAI'99: Proceedings of the Fifteenth conference on Uncertainty in artificial intelligence*, pp. 647–654. [[Gaag et al. 1999 available online](https://dl.acm.org/doi/pdf/10.5555/2073796.2073869)
+[^gaag-1999]: Gaag, Linda C. van der, Silja Renooij, Cilia L. M. Witteman, Berthe M. P. Aleman, and Babs G. Taal, 1999, “How to Elicit Many Probabilities”, *UAI’99: Proceedings of the Fifteenth conference on Uncertainty in artificial intelligence*, pp. 647–654. [[Gaag et al. 1999 available online](https://dl.acm.org/doi/pdf/10.5555/2073796.2073869)]
 
 [^garbolino-2014]: Garbolino, Paolo, 2014, *Probabilità e logica della prova*, Milan: Giuffrè Editore.
 
@@ -976,13 +994,13 @@ For comments on an earlier version of this entry, many thanks to Ronald Allen, A
 
 [^griffin-2013]: Griffin, Lisa, 2013, “Narrative, Truth, and Trial”, *Georgetown Law Journal*, 101: 281–335.
 
-[^haack-2014a]: Haack, Susan, 2014a, *Evidence Matters: Science, Proof, and Truth in the Law*, Cambridge: Cambridge University Press. doi:10.1017/CBO9781139626866
+[^günther-2024]: Günther, Mario, 2024, “Legal Proof Should Be Justified Belief of Guilt”, *Legal Theory*, 30(3): 129–141. doi:10.1017/S1352325224000089
 
-[^haack-2014b]: –––, 2014b, “Legal Probabilism: An Epistemological Dissent”, in Haack 2014a: 47–77.
+[^haack-2014]: Haack, Susan, 2014, *Evidence Matters: Science, Proof, and Truth in the Law*, Cambridge: Cambridge University Press. doi:10.1017/CBO9781139626866
 
 [^hacking-1990]: Hacking, Ian, 1990, *The Taming of Chance*, Cambridge: Cambridge University Press. doi:10.1017/CBO9780511819766
 
-[^hájek-2007]: Hájek, Alan, 2007, “The Reference Class Problem Is Your Problem Too”, *Synthese*, 156(3): 563–585.
+[^hájek-2007]: Hájek, Alan, 2007, “The Reference Class Problem Is Your Problem Too”, *Synthese*, 156(3): 563–585. doi:10.1007/s11229-006-9138-5
 
 [^hamer-2004]: Hamer, David, 2004, “Probabilistic Standards of Proof, Their Complements and the Errors That Are Expected to Flow from Them”, *University of New England Law Journal*, 1(1): 71–107.
 
@@ -990,7 +1008,7 @@ For comments on an earlier version of this entry, many thanks to Ronald Allen, A
 
 [^harcourt-2018]: –––, 2018, “The Systems Fallacy: A Genealogy and Critique of Public Policy and Cost-Benefit Analysis”, *The Journal of Legal Studies*, 47(2): 419–447. doi:10.1086/698135
 
-[^harman-1968]: Harman, Gilbert, 1968, “Knowledge, Inference, and Explanation”, *American Philosophical Quartely*, 5(3): 164–173.
+[^harman-1968]: Harman, Gilbert, 1968, “Knowledge, Inference, and Explanation”, *American Philosophical Quarterly*, 5(3): 164–173.
 
 [^hawthorne-2004]: Hawthorne, John, 2004, *Knowledge and Lotteries*, Oxford: Clarendon Press. doi:10.1093/0199269556.001.0001
 
@@ -1006,17 +1024,21 @@ For comments on an earlier version of this entry, many thanks to Ronald Allen, A
 
 [^izenman-2000b]: –––, 2000b, “Introduction to Two Views on the Shonubi Case”, in Gastwirth 2000: 393–403. doi:10.1007/978-1-4612-1216-4_20
 
-[^kadane-2011]: Kadane, Joseph B. and David A. Schum, 2011, *A Probabilistic Analysis of the Sacco and Vanzetti Evidence*, New York: John Wiley & Sons.
+[^jellema-2024]: Jellema, Hylke, 2024, “Reasonable Doubt, Robust Evidential Probability and the Unknown”, *Criminal Law and Philosophy*, 18: 451–470. doi:10.1007/s11572-023-09685-5
+
+[^kadane-1996]: Kadane, Joseph B. and David A. Schum, 1996, *A Probabilistic Analysis of the Sacco and Vanzetti Evidence*, New York: John Wiley & Sons.
 
 [^kahneman-1973]: Kahneman, Daniel and Amos Tversky, 1973, “On the Psychology of Prediction”, *Psychological Review*, 80(4): 237–251. doi:10.1037/h0034747
 
-[^kaiser-1983]: Kaiser L. and Seber, G.A., 1983, “Paternity testing: I. Calculation of paternity indexes”, *American Journal of Medical Genetics*, 15(2): 323–329. doi:10.1002/ajmg.1320150216
+[^kaiser-1983]: Kaiser, L., G.A.F. Seber, and J.M. Opitz, 1983, “Paternity testing: I. Calculation of paternity indexes”, *American Journal of Medical Genetics*, 15(2): 323–329. doi:10.1002/ajmg.1320150216
 
-[^kaplan-1968]: Kaplan, John, 1968, “Decision Theory and the Fact-Finding Process”, *Stanford Law Review*, 20(6): 1065–1092.
+[^kaplan-1968]: Kaplan, John, 1968, “Decision Theory and the Factfinding Process”, *Stanford Law Review*, 20(6): 1065–1092. doi:10.2307/1227491
 
-[^kaplow-2012]: Kaplow, Louis, 2012, “Burden of Proof”, *Yale Law Journal*, 121(4): 738–1013.
+[^kaplow-2012]: Kaplow, Louis, 2012, “Burden of Proof”, *Yale Law Journal*, 121(4): 738–859.
 
 [^kaplow-2014]: –––, 2014, “Likelihood Ratio Tests and Legal Decision Rules”, *American Law and Economics Review*, 16(1): 1–39. doi:10.1093/aler/aht020
+
+[^kass-1995]: Kass, Robert E. and Adrian E. Raftery, 1995, “Bayes Factors”, *Journal of the American Statistical Association*, 90(430): 773–795. doi:10.1080/01621459.1995.10476572
 
 [^kaye-1979a]: Kaye, David H., 1979a, “Probability Theory Meets Res Ipsa Loquitur”, *Michigan Law Review*, 77(6): 1456–1484.
 
@@ -1030,19 +1052,19 @@ For comments on an earlier version of this entry, many thanks to Ronald Allen, A
 
 [^kaye-1986]: –––, 1986, “Do We Need a Calculus of Weight to Understand Proof Beyond a Reasonable Doubt?” *Boston University Law Review*, 66: 657–672.
 
-[^kaye-1999]: –––, 1999, “Clarifying the Burden of Persuasion: What Bayesian Rules Do and Not Do”, *International Commentary on Evidence*, 3(1): 1–28. doi:10.1177/136571279900300101
+[^kaye-1999]: –––, 1999, “Clarifying the Burden of Persuasion: What Bayesian Decision Rules Do and Do Not Do”, *The International Journal of Evidence & Proof*, 3(1): 1–28. doi:10.1177/136571279900300101
 
-[^kaye-2011]: Kaye, David H. and George F. Sensabaugh, 2011, “Reference Guide on DNA Identification Evidence”, in *Reference Manual on Scientific Evidence*, third edition, Federal Judicial Center, 129–210.
+[^kaye-2025]: –––, 2025, “Reference Guide on Human DNA Identification Evidence”, in *Reference Manual on Scientific Evidence*, fourth edition, National Academies of Sciences, Engineering, and Medicine and Federal Judicial Center (eds.), Washington, DC: National Academies Press, pp. 207–360. doi:10.17226/26919.
 
 [^koehler-1996]: Koehler, Jonathan J., 1996, “The Base Rate Fallacy Reconsidered: Descriptive, Normative, and Methodological Challenges”, *Behavioral and Brain Sciences*, 19(1): 1–17. doi:10.1017/S0140525X00041157
 
 [^koehler-1990]: Koehler, Jonathan J. and Daniel N. Shaviro, 1990, “Veridical Verdicts: Increasing Verdict Accuracy Through the Use of Overtly Probabilistic Evidence and Methods”, *Cornell Law Review*, 75(2): 247–279.
 
-[^kruskal-1988]: Kruskal, William, 1988, “Miracles and Statistics: The Casual Assumption of Independence”, *Journal of the American Statistical Association*, 83(404): 929–940. doi:10.1080/01621459.1988.10478682
+[^kotzen-2021]: Kotzen, Matthew, 2021, “Standards and Values”, *Philosophical Issues*, 31(1): 167–187. doi:10.1111/phis.12208
 
-[^lacave-2002]: Lacave, Carmen and Francisco J Díez, 2002, “A Review of Explanation Methods for Bayesian Networks”, *The Knowledge Engineering Review*, 17(2): 107–127. doi:10.1017/S026988890200019X
+[^lacave-2002]: Lacave, Carmen and Francisco J. Díez, 2002, “A Review of Explanation Methods for Bayesian Networks”, *The Knowledge Engineering Review*, 17(2): 107–127. doi:10.1017/S026988890200019X
 
-[^laplace-1814]: Laplace, Pierre-Simon, 1814, *Essai Philosophique sur les Probabilités*, Paris. Translated as *A philosophical essay on probabilities*, Frederick Wilson Truscott and Frederick Lincoln Emory (trans), 1951, New York: Dover.
+[^laplace-1814]: Laplace, Pierre-Simon, 1814, *Essai Philosophique sur les Probabilités*, Paris. Translated as *A Philosophical Essay on Probabilities*, Frederick Wilson Truscott and Frederick Lincoln Emory (trans), 1951, New York: Dover.
 
 [^laudan-2006]: Laudan, Larry, 2006, *Truth, Error, and Criminal Law: An Essay in Legal Epistemology*, Cambridge: Cambridge University Press. doi:10.1017/CBO9780511617515
 
@@ -1060,27 +1082,35 @@ For comments on an earlier version of this entry, many thanks to Ronald Allen, A
 
 [^levanon-2019]: Levanon, Liat, 2019, “Statistical Evidence, Assertions and Responsibility”, *The Modern Law Review*, 82(2): 269–292. doi:10.1111/1468-2230.12404
 
-[^lillquist-2002]: Lillquist, Erik, 2002, “Recasting Reasonable Doubt: Decision Theory and the Virtues of Variability”, *University of California Davies Law Review*, 36(1): 85–197
+[^lillquist-2002]: Lillquist, Erik, 2002, “Recasting Reasonable Doubt: Decision Theory and the Virtues of Variability”, *University of California Davis Law Review*, 36(1): 85–198.
 
 [^littlejohn-2020]: Littlejohn, Clayton, 2020, “Truth, Knowledge, and the Standard of Proof in Criminal Law”, *Synthese*, 197(12): 5253–5286. doi:10.1007/s11229-017-1608-4
 
 [^loftus-1979]: Loftus, Elizabeth F., 1979 [1996], *Eyewitness Testimony*, Cambridge, MA: Harvard University Press. Revised edition, 1996.
 
-[^lucy-2013]: Lucy, David, 2013, *Introduction to Statistics for Forensic Scientists*, Chichester: John Wiley & Sons.
+[^lucy-2005]: Lucy, David, 2005, *Introduction to Statistics for Forensic Scientists*, Chichester: John Wiley & Sons.
 
-[^lyon-1996]: Lyon, Thomas D. and Jonathan J. Koehler, 1996, “Relevance Ratio: Evaluating the Probative Value of Expert Testimony in Child Sexual Abuse Cases”, *Cornell Law Review*, 82(1): 43–78.
+[^lyon-1996]: Lyon, Thomas D. and Jonathan J. Koehler, 1996, “The Relevance Ratio: Evaluating the Probative Value of Expert Testimony in Child Sexual Abuse Cases”, *Cornell Law Review*, 82(1): 43–78.
 
-[^malcom-2008]: Malcom, Brooke G., 2008, “Convictions Predicated on DNA Evidence Alone: How Reliable Evidence Became Infallible”, *Columbia Law Review*, 38(2): 313–338.
+[^mackor-2026]: Mackor, Anne Ruth, 2026, “Bayesian Modelling of Criminal Cases as a Whole: A Philosophical Reflection on Dutch Case Law”, *Quaestio Facti: Revista Internacional Sobre Razonamiento Probatorio*, 10: 363–384. doi:10.33115/udg_bib/qf.i10.23229
+
+[^mackor-2021]: Mackor, Anne Ruth and Peter J. van Koppen, 2021, “The Scenario Theory about Evidence in Criminal Law”, in *Philosophical Foundations of Evidence Law*, Christian Dahlman, Alex Stein, and Giovanni Tuzet (eds.), Oxford: Oxford University Press, pp. 215–230.
+
+[^malcom-2008]: Malcom, Brooke G., 2008, “Convictions Predicated on DNA Evidence Alone: How Reliable Evidence Became Infallible”, *Cumberland Law Review*, 38(2): 313–338.
 
 [^mayo-2018]: Mayo, Deborah G., 2018, *Statistical Inference as Severe Testing: How to Get Beyond the Statistics Wars*, Cambridge: Cambridge University Press. doi:10.1017/9781107286184
 
 [^meester-2004]: Meester, Ronald and Marjan Sjerps, 2004, “Why the Effect of Prior Odds Should Accompany the Likelihood Ratio When Reporting DNA Evidence”, *Law, Probability and Risk*, 3(1): 51–62. doi:10.1093/lpr/3.1.51
 
+[^meester-2024]: Meester, Ronald and Lonneke Stevens, 2024, “Bayesian Reasoning and the Prior in Court: Not Legally Normative but Unavoidable”, *Law, Probability and Risk*, 23(1): mgae001. doi:10.1093/lpr/mgae001
+
 [^mellor-2004]: Mellor, David Hugh, 2004, *Probability: A Philosophical Introduction*, London: Routledge.
+
+[^morrison-2025]: Morrison, Geoffrey Stewart, Agnes S. Bali, Kristy A. Martire, Rebecca Hofstein Grady, and William C. Thompson, 2025, “What Is the Best Way to Present Likelihood Ratios? A Review of Past Research and Recommendations for Future Research”, *Science & Justice*, 65(6): 101342. doi: 10.1016/j.scijus.2025.101342
 
 [^moss-2018]: Moss, Sarah, 2018, *Probabilistic Knowledge*, Oxford: Oxford University Press.
 
-[^moss-nd]: –––, forthcoming, “Knowledge and Legal Proof”, *Oxford Studies in Epistemology 7*, Oxford: Oxford University Press.
+[^moss-2022]: –––, 2022, “Knowledge and Legal Proof”, *Oxford Studies in Epistemology 7*, Tamar Szabó Gendler, John Hawthorne, and Julianne Chung (eds.), Oxford: Oxford University Press, pp. 176–213. doi:10.1093/oso/9780192868978.003.0006
 
 [^nance-2007]: Nance, Dale A., 2007, “The Reference Class Problem and Mathematical Models of Inference”, *The International Journal of Evidence & Proof*, 11(4): 259–273. doi:10.1350/ijep.2007.11.4.259
 
@@ -1098,13 +1128,13 @@ For comments on an earlier version of this entry, many thanks to Ronald Allen, A
 
 [^nesson-1979]: Nesson, Charles R., 1979, “Reasonable Doubt and Permissive Inferences: The Value of Complexity”, *Harvard Law Review*, 92(6): 1187–1225. doi:10.2307/1340444
 
-[^newman-1993]: Newman, Jon O., 1993, “Beyon ‘Reasonable Doub’”, *New York University Law Review*, 68(5): 979–1002.
+[^newman-1993]: Newman, Jon O., 1993, “Beyond ‘Reasonable Doubt’”, *New York University Law Review*, 68(5): 979–1002.
 
 [^niedermeier-1999]: Niedermeier, Keith E., Norbert L. Kerr, and Lawrence A. Messé, 1999, “Jurors’ Use of Naked Statistical Evidence: Exploring Bases and Implications of the Wells Effect.”, *Journal of Personality and Social Psychology*, 76(4): 533–542. doi:10.1037/0022-3514.76.4.533
 
 [^nitzan-2009]: Nitzan, Shmuel, 2009, *Collective Preference and Choice*, Cambridge: Cambridge University Press. doi:10.1017/CBO9780511803871
 
-[^papineau-2019]: Papineau, David, forthcoming, “The Disvalue of Knowledge”, *Synthese*, first online: 4 October 2019. doi:10.1007/s11229-019-02405-4
+[^papineau-2021]: Papineau, David, 2021, “The Disvalue of Knowledge”, *Synthese*, 198(6): 5311–5332. doi:10.1007/s11229-019-02405-4
 
 [^pardo-2013]: Pardo, Michael S., 2013, “The Nature and Purpose of Evidence Theory”, *Vanderbilt Law Review*, 66: 547–613.
 
@@ -1120,23 +1150,25 @@ For comments on an earlier version of this entry, many thanks to Ronald Allen, A
 
 [^picinali-2013]: Picinali, Federico, 2013, “Two Meanings of ‘Reasonableness’: Dispelling the ‘Floating’ Reasonable Doubt”, *The Modern Law Review*, 76(5): 845–875. doi:10.1111/1468-2230.12038
 
-[^picinali-2016]: –––, 2016, “Base-Rates of Negative Traits: Instructions for Use in Criminal Trials: Base-Rates of Negative Traits”, *Journal of Applied Philosophy*, 33(1): 69–87. doi:10.1111/japp.12109
+[^picinali-2016]: –––, 2016, “Base-Rates of Negative Traits: Instructions for Use in Criminal Trials”, *Journal of Applied Philosophy*, 33(1): 69–87. doi:10.1111/japp.12109
 
 [^poisson-1837]: Poisson, Siméon Denis, 1837, *Recherches sur la Probabilité des Jugements en Matière Criminelle et en Matière Civile*, Paris: Bachelier. Translated as *Researches into the Probabilities of Judgements in Criminal and Civil Cases*, 2013, Oscar Sheynin (trans), Berlin: NG-Verlag.
 
-[^posner-1973]: Posner, Richard, 1973, *The Economic Analysis of Law*, Boston: Brown & Company.
+[^posner-1973]: Posner, Richard A., 1973, *Economic Analysis of Law*, Boston: Little, Brown and Company.
 
-[^prakken-2009]: Prakken, Henry and Giovanni Sartor, 2009, “A Logical Analysis of Burdens of Proof”, in *Legal Evidence and Proof: Statistics, Stories, Logic*, Hendrik Kaptein, Henry Prakken, & Bart Verheij (eds.), London/New York: Routledge, pp. 223–253.
+[^prakken-2009]: Prakken, Henry and Giovanni Sartor, 2009, “A Logical Analysis of Burdens of Proof”, in *Legal Evidence and Proof: Statistics, Stories, Logic*, Hendrik Kaptein, Henry Prakken, & Bart Verheij (eds.), Farnham: Ashgate Publishing, pp. 223–253.
 
 [^redmayne-2008]: Redmayne, Mike, 2008, “Exploring the Proof Paradoxes”, *Legal Theory*, 14(4): 281–309. doi:10.1017/S1352325208080117
 
-[^reichenbach-1935]: Reichenbach, Hans, 1935 [1949], *Wahrscheinlichkeitslehre; eine untersuchung über die logischen und mathematischen grundlagen der wahrscheinlichkeitsrechnung*, Leiden: A. W. Sijthoff’s uitgeversmaatschappij. Translated as *The Theory of Probability: An Inquiry into the Logical and Mathematical Foundations of the Calculus of Probability*, second edition, Ernest H. Hutten and Maria Reichenbach (trans), Berkeley, CA: University of California Press.
+[^reichenbach-1935]: Reichenbach, Hans, 1935 [1949], *Wahrscheinlichkeitslehre; eine Untersuchung über die logischen und mathematischen Grundlagen der Wahrscheinlichkeitsrechnung*, Leiden: A. W. Sijthoff’s uitgeversmaatschappij. Translated as *The Theory of Probability: An Inquiry into the Logical and Mathematical Foundations of the Calculus of Probability*, second edition, Ernest H. Hutten and Maria Reichenbach (trans), Berkeley, CA: University of California Press.
 
 [^renooij-2001]: Renooij, Silja, 2001, “Probability Elicitation for Belief Networks: Issues to Consider”, *The Knowledge Engineering Review*, 16(3): 255–269. doi:10.1017/S0269888901000145
 
 [^robertson-1995]: Robertson, Bernard and G.A. Vignaux, 1995 [2016], *Interpreting Evidence: Evaluating Forensic Science in the Courtroom*, Chichester, UK: John Wiley & Sons. Second edition is Robertson, Vignaux, and Berger 2016.
 
 [^robertson-2016]: Robertson, Bernard, G.A. Vignaux, and Charles E.H. Berger, 2016, *Interpreting Evidence: Evaluating Forensic Science in the Courtroom*, second edition, Chichester, UK: John Wiley & Sons. First edition is Robertson and Vignaux 1995. doi:10.1002/9781118492475
+
+[^robertson-2024]: Robertson, Gail, Amy L. Wilson, and Jim Q. Smith, 2024, “Chain Event Graphs for Assessing Activity-level Propositions in Forensic Science in Relation to Drug Traces on Banknotes”, *Law, Probability and Risk*, 23(1): mgae013. doi:10.1093/lpr/mgae013
 
 [^ross-2021]: Ross, Lewis, 2021, “Rehabilitating Statistical Evidence”, *Philosophy and Phenomenological Research*, 102(1): 3–23. doi:10.1111/phpr.12622
 
@@ -1145,6 +1177,8 @@ For comments on an earlier version of this entry, many thanks to Ronald Allen, A
 [^royall-1997]: Royall, Richard M., 1997, *Statistical Evidence: A Likelihood Paradigm*, London/New York: Chapman & Hall.
 
 [^saks-1980]: Saks, Michael J. and Robert F. Kidd, 1980, “Human Information Processing and Adjudication: Trial by Heuristics”, *Law and Society Review*, 15(1): 123–160.
+
+[^schauer-2003]: Schauer, Frederick, 2003, *Profiles, Probabilities, and Stereotypes*, Cambridge, MA: Belknap Press.
 
 [^schmalbeck-1986]: Schmalbeck, Richard, 1986, “The Trouble with Statistical Evidence”, *Law and Contemporary Problems*, 49(3): 221–236.
 
@@ -1160,9 +1194,7 @@ For comments on an earlier version of this entry, many thanks to Ronald Allen, A
 
 [^shafer-1976]: Shafer, Glenn, 1976, *A Mathematical Theory of Evidence*, Princeton, NJ: Princeton University Press.
 
-[^schauer-2003]: Schauer, Frederick, 2003, *Profiles, Probabilities, and Stereotypes*, Cambridge, MA: Belknap Press.
-
-[^shen-2007]: Shen, Qiang, Jeroen Keppens, Colin Aitken, Burkhard Schafer, and Mark Lee, 2007, “A Scenario-Driven Decision Support System for Serious Crime Investigation”, *Law, Probability and Risk*, 5(2): 87–117. doi:10.1093/lpr/mgl014
+[^shen-2006]: Shen, Qiang, Jeroen Keppens, Colin Aitken, Burkhard Schafer, and Mark Lee, 2006, “A Scenario-Driven Decision Support System for Serious Crime Investigation”, *Law, Probability and Risk*, 5(2): 87–117. doi:10.1093/lpr/mgl014
 
 [^simon-2004]: Simon, Dan, 2004, “A Third View of the Black Box: Cognitive Coherence in Legal Decision Making”, *University of Chicago Law Review*, 71: 511–586.
 
@@ -1173,6 +1205,10 @@ For comments on an earlier version of this entry, many thanks to Ronald Allen, A
 [^skyrms-1980]: –––, 1980, *Causal Necessity: a Pragmatic Investigation of the Necessity of Laws*, New Haven, CT: Yale University Press.
 
 [^smith-2018]: Smith, Martin, 2018, “When Does Evidence Suffice for Conviction?”, *Mind*, 127(508): 1193–1218. doi:10.1093/mind/fzx026
+
+[^spottswood-2016]: Spottswood, Emily, 2016, “Unraveling the Conjunction Paradox”, *Law, Probability and Risk*, 15(4): 259–296. doi:10.1093/lpr/mgw009
+
+[^stacey-2025]: Stacey, Janet, Stephanie Opperman, James M. Curran, and Sally Ann Harbison, 2025, “Current State and Barriers to Global Adoption of Forensic Evaluative Reporting of Findings Given Activity-level Propositions”, *Science & Justice*, 65(6): 101336. doi:10.1016/j.scijus.2025.101336
 
 [^stein-2005]: Stein, Alex, 2005, *Foundations of Evidence Law*, Oxford: Oxford University Press. doi:10.1093/acprof:oso/9780198257363.001.0001
 
@@ -1186,15 +1222,17 @@ For comments on an earlier version of this entry, many thanks to Ronald Allen, A
 
 [^taroni-2014]: Taroni, Franco, Alex Biedermann, Silvia Bozza, Paolo Garbolino, and Colin Aitken, 2014, *Bayesian Networks for Probabilistic Inference and Decision Analysis in Forensic Science*, second edition, Chichester, UK: John Wiley & Sons, Ltd. doi:10.1002/9781118914762
 
+[^taylor-2018]: Taylor, Duncan, Alex Biedermann, Tacha Hicks, and Christophe Champod, 2018, “A Template for Constructing Bayesian Networks in Forensic Biology Cases When Considering Activity Level Propositions”, *Forensic Science International: Genetics*, 33: 136–146. doi:10.1016/j.fsigen.2017.12.006
+
 [^thompson-1987]: Thompson, William C. and Edward L. Schumann, 1987, “Interpretation of Statistical Evidence in Criminal Trials: The Prosecutor’s Fallacy and the Defense Attorney’s Fallacy.”, *Law and Human Behavior*, 11(3): 167–187. doi:10.1007/BF01044641
 
 [^thomson-1986]: Thomson, Judith Jarvis, 1986, “Liability and Individualized Evidence”, *Law and Contemporary Problems*, 49(3): 199–219.
 
-[^tillers-1997]: Tillers, Peter, 1997, “Introduction: Three Contributions to Three Important Problems in Evidence Scholarship”, *Cardozo Law Review*, 18: 1875–1889. [The portion of this article that discusses statistical evidence is often referred to as ‘United States v. Shonubi: A Statistical Oddity' [available](https://web.archive.org/web/20160310180053/http://tillers.net/shonubi.html).]
+[^tillers-1997]: Tillers, Peter, 1997, “Introduction: Three Contributions to Three Important Problems in Evidence Scholarship”, *Cardozo Law Review*, 18: 1875–1889. [The portion of this article that discusses statistical evidence is often referred to as ‘United States v. Shonubi: A Statistical Oddity’] [[Tillers 1997 available online](https://web.archive.org/web/20160310180053/http://tillers.net/shonubi.html)]
 
 [^tillers-2005]: –––, 2005, “If Wishes Were Horses: Discursive Comments on Attempts to Prevent Individuals from Being Unfairly Burdened by Their Reference Classes”, *Law, Probability and Risk*, 4(1–2): 33–49. doi:10.1093/lpr/mgi001
 
-[^treaser-1992]: Treaser, Joseph B., 1992, “Nigerian Connection Floods U.S. Airport with Asian Heroin”, *New York Times*, National edition, 15 February 1992, Section 1, Page 1.
+[^treaster-1992]: Treaster, Joseph B., 1992, “Nigerian Connection Floods U.S. Airport with Asian Heroin”, *The New York Times*, 15 February 1992.
 
 [^tribe-1971]: Tribe, Laurence H., 1971, “Trial by Mathematics: Precision and Ritual in the Legal Process”, *Harvard Law Review*, 84(6): 1329–1393. doi:10.2307/1339610
 
@@ -1212,15 +1250,17 @@ For comments on an earlier version of this entry, many thanks to Ronald Allen, A
 
 [^verheij-2017]: Verheij, Bart, 2017, “Proof with and without Probabilities: Correct Evidential Reasoning with Presumptive Arguments, Coherent Hypotheses and Degrees of Uncertainty”, *Artificial Intelligence and Law*, 25(1): 127–154. doi:10.1007/s10506-017-9199-4
 
+[^vink-2024]: Vink, M., J.A. de Koeijer, and M.J. Sjerps, 2024, “A Template Bayesian Network for Combining Forensic Evidence on an Item with an Uncertain Relation to the Disputed Activities”, *Forensic Science International: Synergy*, 9: 100546. doi:10.1016/j.fsisyn.2024.100546
+
 [^vlek-2014]: Vlek, Charlotte S., Henry Prakken, Silja Renooij, and Bart Verheij, 2014, “Building Bayesian Networks for Legal Evidence with Narratives: A Case Study Evaluation”, *Artificial Intelligence and Law*, 22(4): 375–421. doi:10.1007/s10506-014-9161-7
 
-[^volokh-1997]: Volokh, Alexander, 1997, “*n* Guilty Men”, *University of Pennsylvania Law Review*, 146(2): 173–216.
+[^volokh-1997]: Volokh, Alexander, 1997, “*n* Guilty Men”, *University of Pennsylvania Law Review*, 146(1): 173–216. doi:10.2307/3312707
 
 [^walen-2015]: Walen, Alec, 2015, “Proof Beyond a Reasonable Doubt: A Balanced Retributive Account”, *Louisiana Law Review*, 76(2): 355–446.
 
 [^walley-1991]: Walley, Peter, 1991, *Statistical Reasoning with Imprecise Probabilities*, London: Chapman and Hall.
 
-[^wasserman-2002]: Wasserman, David, 2002, “Forensic DNA Typing”, in *A Companion to Genethics*, Justine Burley and John Harris (eds.), Oxford, UK: Blackwell Publishing, 349–363. doi:10.1002/9780470756423.ch26
+[^wasserman-2002]: Wasserman, David, 2002, “Forensic DNA Typing”, in *A Companion to Genethics*, Justine Burley and John Harris (eds.), Oxford: Blackwell Publishing, pp. 349–363. doi:10.1002/9780470756423.ch26
 
 [^wells-1992]: Wells, Gary L., 1992, “Naked Statistical Evidence of Liability: Is Subjective Probability Enough?”, *Journal of Personality and Social Psychology*, 62(5): 739–752. doi:10.1037/0022-3514.62.5.739
 
@@ -1228,8 +1268,10 @@ For comments on an earlier version of this entry, many thanks to Ronald Allen, A
 
 [^wixted-2017]: Wixted, John T. and Gary L. Wells, 2017, “The Relationship Between Eyewitness Confidence and Identification Accuracy: A New Synthesis”, *Psychological Science in the Public Interest*, 18(1): 10–65. doi:10.1177/1529100616686966
 
-[^wren-1999]: Wren, Christopher S., 1999, “A Pipeline of the Poor Feeds the Flow of Heroin: Traffickers Field More ‘Swallowers’ To Evade Sophisticated Drug Crackdown”, *New York Times*, National Edition, 21 February 1998, section 1, page 37.
+[^wren-1999]: Wren, Christopher S., 1999, “A Pipeline of the Poor Feeds the Flow of Heroin: Traffickers Field More ‘Swallowers’ To Evade Sophisticated Drug Crackdown”, *New York Times*, 21 February 1999.
 
 [^wright-1988]: Wright, Richard W., 1988, “Causation, Responsibility, Risk, Probability, Naked Statistics, and Proof: Pruning the Bramble Bush by Clarifying the Concepts”, *Iowa Law Review*, 73: 1001–1077.
 
 [^zabell-2005]: Zabell, Sandy L., 2005, “Fingerprint Evidence”, *Journal of Law and Policy*, 13(1): 143–179.
+
+[^zane-2025]: Zane, Andy, Andrew Cohen, David Jensen, Jeffrey Starns, Michael Tuttle, and Sam Witty, 2025, “Bayesian Sequential Experimental Design for Planning Series of Police Lineups”, *Law, Probability and Risk*, 24(1): mgae017. doi:10.1093/lpr/mgae017

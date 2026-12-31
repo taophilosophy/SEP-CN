@@ -208,9 +208,8 @@ On one influential view that John Rawls attributes to Henry Sidgwick, justificat
 
 ## Other Internet Resources
 
-* [Henry Sidgwick’s *The Methods of Ethics*](http://www.angelfire.com/md2/timewarp/sidgwick.html) by Alex Scott.
 * [The Cyrenaics and the Origin of Hedonism](http://www.hedonism.org/hedonism/), on hedonism, introduced through key figures in the history of philosophy.
-* [“Hedonism”](http://www.iep.utm.edu/hedonism/), by Daniel Weijers in the [Internet Encyclopedia of Philosophy](http://www.iep.utm.edu).
+* [“Hedonism”](http://www.iep.utm.edu/hedonism/), by Daniel Weijers in the Internet Encyclopedia of Philosophy.
 
 ## Related Entries
 

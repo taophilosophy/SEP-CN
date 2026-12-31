@@ -304,7 +304,6 @@ Although not inherently culpable, the practice of dogwhistling has also recently
 
 * [Working Papers in Linguistics](http://www.ucl.ac.uk/pals/research/linguistics/publications), University College London.
 * [Question Under Discussion](http://www.ling.ohio-state.edu/~croberts/QUDbib/), collecting research germane to this approach to conversational kinematics. .
-* ‘[Toward a history of speech act theory](http://ontology.buffalo.edu/smith/articles/speechact.html),’ a paper by Barry Smith (SUNY/Buffalo).
 * ‘[J.L. Austin](http://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0191.xml?rskey=mBJQBh&result=5&q=speech+acts#firstMatch),’ an annotated bibliography by Guy Longworth, *Oxford Bibliographies Online*.
 * ‘[Pragmatics](http://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0146.xml?rskey=S8LJRN&result=1&q=pragmatics#firstMatch),’ an annotated bibliography by Mitchell S. Green, *Oxford Bibliographies Online*.
 

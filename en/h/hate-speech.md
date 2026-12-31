@@ -419,10 +419,9 @@ In each case, the aim of supported counterspeech is to empower the targets of ha
 * Swanson, Eric, 2015, “[Slurs and Ideology](http://www-personal.umich.edu/~ericsw/research/Swanson,%20Slurs%20and%20Ideologies%20November%202015.pdf),” unpublished manuscript
 * American Library Association, “[Hate Speech and Hate Crime](https://www.ala.org/advocacy/intfreedom/hate)”
 * [European Commission against Hate Speech and Violence](https://www.coe.int/en/web/european-commission-against-racism-and-intolerance/hate-speech-and-violence)
-* [UN Strategy and Plan of Action on Hate Speech](https://www.un.org/en/genocideprevention/documents/UN%20Strategy%20and%20Plan%20of%20Action%20on%20Hate%20Speech%2018%20June%20SYNOPSIS.pdf)
+* [UN Strategy and Plan of Action on Hate Speech](https://www.un.org/sites/un2.un.org/files/action_plan_on_hate_speech_en.pdf)
 * UNESCO, “[Countering Online Hate Speech](https://unesdoc.unesco.org/ark:/48223/pf0000233231)”
 * Rights for Peace, “[Hate Speech](https://www.rightsforpeace.org/hate-speech)”
-* Anti-Defamation Leage, “[Resources for Responding to Hate Speech in the Community](https://dc.adl.org/resources-for-responding-to-hate-in-the-community/)”
 * Library of Parliament Research Publication, “[Hate Speech and Freedom of Expression: Legal Boundaries in Canada](https://lop.parl.ca/sites/PublicWebsite/default/en_CA/ResearchPublications/201825E)”
 
 ## Related Entries

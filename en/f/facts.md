@@ -846,7 +846,7 @@ The authors are grateful for support from the Swiss FNS (research projects on �
 
 [^restall-2004]: Restall, Greg, 2004, “One Way to Face Facts”, *Philosophical Quarterly*, 54(216): 420–426. doi:10.1111/j.0031-8094.2004.00361.x
 
-[^reinach-1911]: Reinach, Adolf, 1911 [1982], “Zur Theorie des negativen Urteils”, in *Münchener Philosophische Abhandlungen*, A. Pfänder (ed.), Leipzig: Barth. Translated as “On the Theory of Negative Judgement” in Barry Smith (ed.), *Parts and Moments. Studies in Logic and Formal Ontology*, Munich: Philosophia Verlag, pp. 315–378. [Reinach 1911 [1982] available online](http://ontology.buffalo.edu/smith/book/P&M/)
+[^reinach-1911]: Reinach, Adolf, 1911 [1982], “Zur Theorie des negativen Urteils”, in *Münchener Philosophische Abhandlungen*, A. Pfänder (ed.), Leipzig: Barth. Translated as “On the Theory of Negative Judgement” in Barry Smith (ed.), *Parts and Moments. Studies in Logic and Formal Ontology*, Munich: Philosophia Verlag, pp. 315–378.
 
 [^rosen-2010]: Rosen, Gideon, 2010, “Metaphysical Dependence: Grounding and Reduction”, in B. Hale & A. Hoffmann (eds.), *Modality: Metaphysics, Logic, and Epistemology*, Oxford: Oxford University Press, 109–136.
 

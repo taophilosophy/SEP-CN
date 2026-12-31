@@ -285,7 +285,6 @@ Liberals who champion the orthodox interpretation of the First Amendment, yet in
 ## Other Internet Resources
 
 * [International Covenant on Civil and Political Rights (ICCPR)](https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights), adopted: 16 December 1966; Entry into force: 23 March 1976.
-* [Free Speech Debate](https://freespeechdebate.com/)
 * [Article 19](https://www.article19.org/)
 * [Knight First Amendment Institute at Columbia University](https://knightcolumbia.org/)
 * van Mill, David, “Freedom of Speech”, *Stanford Encyclopedia of Philosophy* (Winter 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2023/entries/freedom-speech/](../f/freedom-speech.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=freedom-speech).]

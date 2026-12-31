@@ -115,7 +115,7 @@ The most important editions of his writings are:
 ## Other Internet Resources
 
 * [Archivio Tommaso Campanella](https://www.iliesi.cnr.it/ATC/index_campanella.php), hosted by the Istituto per il Lessico Intellettuale Europeo e Storia delle Idee (ILIESI), CNR – Italian National Research Council. General editor: Eugenio Canone).
-* [The Correspondence of Tommaso Campanella](http://emlo-portal.bodleian.ox.ac.uk/collections/?catalogue=tommaso-campanella), ed. J.P. De Lucca, on *Early Modern Letters Online [EMLO]*, ed. H. Hotson and M. Lewis.
+* [The Correspondence of Tommaso Campanella](https://emlo-portal.bodleian.ox.ac.uk/collections/?catalogue=tommaso-campanella), ed. J.P. De Lucca, on *Early Modern Letters Online [EMLO]*, ed. H. Hotson and M. Lewis.
 
 ## Related Entries
 

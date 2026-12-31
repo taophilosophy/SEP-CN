@@ -225,7 +225,7 @@ Many other works are also relevant to Kant’s moral philosophy. We cite or disc
 ## Other Internet Resources
 
 * Wood, Allen W., 2005b, “[Kant’s History of Ethics](http://web.stanford.edu/~allenw/webpapers/KantsHistory.doc)”, available from the author’s Stanford University homepage (Word doc).
-* [Kant on the Web](http://www.hkbu.edu.hk/~ppp/Kant.html), maintained by Steve Palmquist.
+* [Kant on the Web](https://staffweb.hkbu.edu.hk/ppp/Kant.html), maintained by Steve Palmquist.
 * [Immanuel Kant Links](http://comp.uark.edu/~rlee/semiau96/kantlink.html), maintained by Richard Lee.
 * [David Hume Links](http://comp.uark.edu/~rlee/semiau98/humelink.html), maintained by Richard Lee.
 

@@ -1,10 +1,10 @@
 # Love
 
-**First published Fri Apr 8, 2005; substantive revision Wed Sep 1, 2021**
+**First published Fri Apr 8, 2005; substantive revision Thu Dec 24, 2026**
 
 *Helm, Bennett*
 
-This essay focuses on personal love, or the love of particular persons as such. Part of the philosophical task in understanding personal love is to distinguish the various kinds of personal love. For example, the way in which I love my wife is seemingly very different from the way I love my mother, my child, and my friend. This task has typically proceeded hand-in-hand with philosophical analyses of these kinds of personal love, analyses that in part respond to various puzzles about love. Can love be justified? If so, how? What is the value of personal love? What impact does love have on the autonomy of both the lover and the beloved?
+This entry focuses on personal love, or the love of particular persons as such. Part of the philosophical task in understanding personal love is to distinguish the various kinds of personal love. For example, the way in which I love my wife is seemingly very different from the way I love my mother, my child, and my friend. This task has typically proceeded hand-in-hand with philosophical analyses of these kinds of personal love, analyses that in part respond to various puzzles about love. Can love be justified? If so, how? What is the value of personal love? What impact does love have on the autonomy of both the lover and the beloved?
 
 ## 1. Preliminary Distinctions
 
@@ -15,7 +15,7 @@ In ordinary conversations, we often say things like the following:
 1. I love my dog (or cat).
 1. I love my wife (or mother or child or friend).
 
-However, what is meant by ‘love’ differs from case to case. (1) may be understood as meaning merely that I like this thing or activity very much. In (2) the implication is typically that I find engaging in a certain activity or being a certain kind of person to be a part of my identity and so what makes my life worth living; I might just as well say that I *value* these. By contrast, (3) and (4) seem to indicate a mode of concern that cannot be neatly assimilated to anything else. Thus, we might understand the sort of love at issue in (4) to be, roughly, a matter of caring about another person as the person she is, for her own sake. (Accordingly, (3) may be understood as a kind of deficient mode of the sort of love we typically reserve for persons.) Philosophical accounts of love have focused primarily on the sort of *personal* love at issue in (4); such personal love will be the focus here (though see Frankfurt (1999)[^frankfurt-1999] and Jaworska & Wonderly (2017)[^wonderly-2017] for attempts to provide a more general account that applies to non-persons as well).
+However, what is meant by ‘love’ differs from case to case. (1) may be understood as meaning merely that I like this thing or activity very much. In (2) the implication is typically that I find engaging in a certain activity or being a certain kind of person to be a part of my identity and so what makes my life worth living; I might just as well say that I *value* these. By contrast, (3) and (4) seem to indicate a mode of concern that cannot be neatly assimilated to anything else. Thus, we might understand the sort of love at issue in (4) to be, roughly, a matter of caring about another person as the person she is, for her own sake. (Accordingly, (3) may be understood as a kind of deficient mode of the sort of love we typically reserve for persons.) Philosophical accounts of love have focused primarily on the sort of *personal* love at issue in (4); such personal love will be the focus here (though see Frankfurt (1999)[^frankfurt-1999] and Jaworska & Wonderly (2024) for attempts to provide a more general account that applies to non-persons as well).
 
 Even within personal love, philosophers from the ancient Greeks on have traditionally distinguished three notions that can properly be called “love”: *eros*, *agape*, and *philia*. It will be useful to distinguish these three and say something about how contemporary discussions typically blur these distinctions (sometimes intentionally so) or use them for other purposes.
 
@@ -39,7 +39,7 @@ In what follows, theories of love are tentatively and hesitantly classified into
 
 ## 2. Love as Union
 
-The union view claims that love consists in the formation of (or the desire to form) some significant kind of union, a “we.” A central task for union theorists, therefore, is to spell out just what such a “we” comes to—whether it is literally a new entity in the world somehow composed of the lover and the beloved, or whether it is merely metaphorical. Variants of this view perhaps go back to Aristotle (cf. Sherman 1993)[^sherman-1993] and can also be found in Montaigne ([E]) and Hegel (1997)[^hegel-1997]; contemporary proponents include Solomon (1981, 1988)[^solomon-1981][^solomon-1988], Scruton (1986)[^scruton-1986], Nozick (1989)[^nozick-1989], Fisher (1990)[^fisher-1990], and Delaney (1996)[^delaney-1996].
+The union view claims that love consists in the formation of (or the desire to form) some significant kind of union, a “we.” A central task for union theorists, therefore, is to spell out just what such a “we” comes to—whether it is literally a new entity in the world somehow composed of the lover and the beloved, or whether it is merely metaphorical. Variants of this view perhaps go back to Aristotle (cf. Sherman 1993)[^sherman-1993] and can also be found in Montaigne ([E]) and Hegel (1997)[^hegel-1997]; contemporary proponents include Solomon (1981, 1988)[^solomon-1981][^solomon-1988], Scruton (1986)[^scruton-1986], Nozick (1989)[^nozick-1989], Fisher (1990)[^fisher-1990], Delaney (1996)[^delaney-1996].
 
 Scruton, writing in particular about romantic love, claims that love exists “just so soon as reciprocity becomes community: that is, just so soon as all distinction between my interests and your interests is overcome” (1986, p. 230). The idea is that the union is a union of concern, so that when I act out of that concern it is not for my sake alone or for your sake alone but for *our* sake. Fisher (1990)[^fisher-1990] holds a similar, but somewhat more moderate view, claiming that love is a *partial* fusion of the lovers’ cares, concerns, emotional responses, and actions. What is striking about both Scruton and Fisher is the claim that love requires the *actual* union of the lovers’ concerns, for it thus becomes clear that they conceive of love not so much as an attitude we take towards another but as a relationship: the distinction between your interests and mine genuinely disappears only when we together come to have shared cares, concerns, etc., and my merely having a certain attitude towards you is not enough for love. This provides content to the notion of a “we” as the (metaphorical?) subject of these shared cares and concerns, and as that for whose sake we act.
 
@@ -147,13 +147,13 @@ Perhaps there is room for an understanding of love and its relation to value tha
 
 One might object that this conception of love as silencing the special value of others or to negative interpretations of our beloveds is irrational in a way that love is not. For, it might seem, such “silencing” is merely a matter of our *blinding* ourselves to how things really are. Yet Jollimore claims that this sense in which love is blind is not objectionable, for (a) we can still intellectually recognize the things that love’s vision silences, and (b) there really is no impartial perspective we can take on the values things have, and love is one appropriate sort of partial perspective from which the value of persons can be manifest. Nonetheless, one might wonder about whether that perspective of love itself can be distorted and what the norms are in terms of which such distortions are intelligible. Furthermore, it may seem that Jollimore’s attempt to reconcile appraisal and bestowal fails to appreciate the underlying metaphysical difficulty: appraisal is a response to value that is antecedently there, whereas bestowal is the creation of value that was not antecedently there. Consequently, it might seem, appraisal and bestowal are mutually exclusive and cannot be reconciled in the way Jollimore hopes.
 
-Whereas Jollimore tries to combine separate elements of appraisal and of bestowal in a single account, Helm (2010)[^helm-2010] and Bagley (2015)[^bagley-2015] offer accounts that reject the metaphysical presupposition that values must be either prior to love (as with appraisal) or posterior to love (as with bestowal), instead understanding the love and the values to emerge simultaneously. Thus, Helm presents a detailed account of valuing in terms of the emotions, arguing that while we can understand individual emotions as *appraisals*, responding to values already their in their objects, these values are *bestowed* on those objects via broad, holistic patterns of emotions. How this amounts to an account of love will be discussed in Section 5.2, below. Bagley (2015)[^bagley-2015] instead appeals to a metaphor of improvisation, arguing that just as jazz musicians jointly make determinate the content of their musical ideas through on-going processes of their expression, so too lovers *jointly* engage in “deep improvisation”, thereby working out of their values and identities through the on-going process of living their lives together. These values are thus something the lovers jointly construct through the process of recognizing and responding to those very values. To love someone is thus to engage with them as partners in such “deep improvisation”. (This account is similar to Helm (2008, 2010)[^helm-2008][^helm-2010]’s account of plural agency, which he uses to provide an account of friendship and other loving relationships; see the discussion of shared activity in the entry on [friendship](../f/friendship.md).)
+Whereas Jollimore tries to combine separate elements of appraisal and of bestowal in a single account, Helm (2010)[^helm-2010] and Bagley (2015)[^bagley-2015] offer accounts that reject the metaphysical presupposition that values must be either prior to love (as with appraisal) or posterior to love (as with bestowal), instead understanding the love and the values to emerge simultaneously. Thus, Helm presents a detailed account of valuing in terms of the emotions, arguing that while we can understand individual emotions as *appraisals*, responding to values already their in their objects, these values are *bestowed* on those objects via broad, holistic patterns of emotions. How this amounts to an account of love will be discussed in Section 5.2, below. Bagley (2015)[^bagley-2015] instead appeals to a metaphor of improvisation, arguing that just as jazz musicians jointly make determinate the content of their musical ideas through on-going processes of their expression, so too lovers *jointly* engage in “deep improvisation”, thereby working out of their values and identities through the on-going process of living their lives together. These values are thus something the lovers jointly construct through the process of recognizing and responding to those very values. To love someone is thus to engage with them as partners in such “deep improvisation”. (This account is similar to Helm (2008, 2010)[^helm-2008][^helm-2010]’s account of plural agency, which he uses to provide an account of friendship and other loving relationships; see the discussion of [shared activity](https://plato.stanford.edu/entries/friendship/index.html#SharActi) in the entry on [friendship](../f/friendship.md).)
 
 ## 5. Emotion Views
 
 Given these problems with the accounts of love as valuing, perhaps we should turn to the emotions. For emotions just are responses to objects that combine evaluation, motivation, and a kind of phenomenology, all central features of the attitude of love.
 
-Many accounts of love claim that it is an emotion; these include: Wollheim 1984, Rorty 1986/1993, Brown 1987, Hamlyn 1989, Baier 1991, and Badhwar 2003.[^note-11] Thus, Hamlyn (1989, p. 219) says:
+Many accounts of love claim that it is an emotion; these include: Wollheim 1984, Rorty 1986/1993, Brown 1987, Hamlyn 1989, Baier 1991, Badhwar 2003, and Brogaard 2024.[^note-11] Thus, Hamlyn (1989, p. 219) says:
 
 > It would not be a plausible move to defend any theory of the emotions to which love and hate seemed exceptions by saying that love and hate are after all not emotions. I have heard this said, but it does seem to me a desperate move to make. If love and hate are not emotions what is?
 
@@ -199,7 +199,7 @@ Helm (2009, 2010)[^helm-2009][^helm-2010] tries to answer some of these question
 
 Helm identifies some emotions as *person-focused emotions*: emotions like pride and shame that essentially take persons as their focuses, for these emotions implicitly evaluate in terms of the target’s bearing on the quality of life of the person that is their focus. To exhibit a pattern of such emotions focused on oneself and subfocused on being a mother, for example, is to care about the place being a mother has in the kind of life you find worth living—in your identity as a person; to care in this way is to *value* being a mother as a part of your concern for your own identity. Likewise, to exhibit a projectible pattern of such emotions focused on someone else and subfocused on his being a father is to value this as a part of your concern for *his* identity—to value it for *his* sake. Such sharing of another’s values for his sake, which, Helm argues, essentially involves trust, respect, and affection, amounts to *intimate identification* with him, and such intimate identification just is love. Thus, Helm tries to provide an account of love that is grounded in an explicit account of caring (and caring about something for the sake of someone else) that makes room for the intuitive “depth” of love through intimate identification.
 
-Jaworska & Wonderly (2017)[^wonderly-2017] argue that Helm’s construal of intimacy as intimate identification is too demanding. Rather, they argue, the sort of intimacy that distinguishes love from mere caring is one that involves a kind of emotional vulnerability in which things going well or poorly for one’s beloved are directly connected not merely to one’s well-being, but to one’s ability to flourish. This connection, they argue, runs through the lover’s self-understanding and the place the beloved has in the lover’s sense of a meaningful life.
+Jaworska & Wonderly (2024) argue that Helm’s construal of intimacy as intimate identification is too demanding. Rather, they argue, the sort of intimacy that distinguishes love from mere caring is one that involves a kind of emotional vulnerability in which things going well or poorly for one’s beloved are directly connected not merely to one’s well-being, but to one’s ability to flourish. This connection, they argue, runs through the lover’s self-understanding and the place the beloved has in the lover’s sense of a meaningful life.
 
 ## 6. The Value and Justification of Love
 
@@ -217,9 +217,9 @@ This is because, Solomon suggests, in loving someone, I want myself to be better
 
 Each of these answers to the question of why we love understands it to be asking about love quite generally, abstracted away from details of particular relationships. It is also possible to understand the question as asking about particular loves. Here, there are several questions that are relevant:
 
-1. What, if anything, justifies my loving rather than not loving this particular person?
-1. What, if anything, justifies my coming to love this particular person rather than someone else?
-1. What, if anything, justifies my continuing to love this particular person given the changes—both in him and me and in the overall circumstances—that have occurred since I began loving him?
+1. Q1: What, if anything, justifies my loving rather than not loving this particular person?
+1. Q2: What, if anything, justifies my coming to love this particular person rather than someone else?
+1. Q3: What, if anything, justifies my continuing to love this particular person given the changes—both in him and me and in the overall circumstances—that have occurred since I began loving him?
 
 These are importantly different questions. Velleman (1999)[^velleman-1999], for example, thinks we can answer (1) by appealing to the fact that my beloved is a person and so has a rational nature, yet he thinks (2) and (3) have no answers: the best we can do is offer causal explanations for our loving particular people, a position echoed by Han (2021)[^han-2021]. Setiya (2014)[^setiya-2014] similarly thinks (1) has an answer, but points not to the rational nature of persons but rather to the other’s *humanity*, where such humanity differs from personhood in that not all humans need have the requisite rational nature for personhood, and not all persons need be humans. And, as will become clear below, the distinction between (2) and (3) will become important in resolving puzzles concerning whether our beloveds are fungible, though it should be clear that (3) potentially raises questions concerning [personal identity](../i/identity-personal.md) (which will not be addressed here).
 
@@ -231,9 +231,9 @@ However, as LaFollette (1996, p. 63) correctly points out,
 
 > reason is not some external power which dictates how we should behave, but an internal power, integral to who we are.… Reason does not command that we love anyone. Nonetheless, reason is vital in determining whom we love and why we love them.
 
-That is, reasons for love are *pro tanto*: they are a part of the overall reasons we have for acting, and it is up to us in exercising our capacity for agency to decide what on balance we have reason to do or even whether we shall act contrary to our reasons. To construe the notion of a reason for love as compelling us to love, as Thomas does, is to misconstrue the place such reasons have within our agency.[^note-17]
+That is, reasons for love are what Abramson and Leite (2024, 101) call “*warranting reasons*” or reasons that to some extent justify our adopting a particular attitude, rather than “*requiring reasons*” or reasons that require the attitude. As such, reasons for love are a part of the overall reasons we have for acting, and it is up to us in exercising our capacity for agency to decide what on balance we have reason to do or even whether we shall act contrary to our reasons. To construe the notion of a reason for love as compelling us to love, as Thomas does, is to misconstrue the place such reasons have within our agency.[^note-17]
 
-Most philosophical discussions of the justification of love focus on question (1), thinking that answering this question will also, to the extent that we can, answer question (2), which is typically not distinguished from (3). The answers given to these questions vary in a way that turns on how the kind of evaluation implicit in love is construed. On the one hand, those who understand the evaluation implicit in love to be a matter of the bestowal of value (such as Telfer 1970–71; Friedman 1993; Singer 1994)[^friedman-1993][^singer-1994][^telfer-1970] typically claim that no justification can be given (cf. Section 4.2). As indicated above, this seems problematic, especially given the importance love can have both in our lives and, especially, in shaping our identities as persons. To reject the idea that we can love for reasons may reduce the impact our agency can have in defining who we are.
+Most philosophical discussions of the justification of love focus on question (Q1), thinking that answering this question will also, to the extent that we can, answer question (Q2), which is typically not distinguished from (Q3). The answers given to these questions vary in a way that turns on how the kind of evaluation implicit in love is construed. On the one hand, those who understand the evaluation implicit in love to be a matter of the bestowal of value (such as Telfer 1970–71; Friedman 1993; Singer 1994)[^friedman-1993][^singer-1994][^telfer-1970] typically claim that no justification can be given (cf. Section 4.2). As indicated above, this seems problematic, especially given the importance love can have both in our lives and, especially, in shaping our identities as persons. To reject the idea that we can love for reasons may reduce the impact our agency can have in defining who we are.
 
 On the other hand, those who understand the evaluation implicit in love to be a matter of appraisal tend to answer the justificatory question by appeal to these valuable properties of the beloved. This acceptance of the idea that love can be justified leads to two further, related worries about the object of love.
 
@@ -255,9 +255,9 @@ A somewhat different approach is taken by Whiting (1991)[^whiting-1991]. In resp
 
 Of course, more needs to be said about what it is that makes a particular person be the object of love. Implicit in Whiting’s account is an understanding of the way in which the object of my love is determined in part by the history of interactions I have with her: it is she, and not merely her properties (which might be instantiated in many different people), that I want to be with; it is she, and not merely her properties, on whose behalf I am concerned when she suffers and whom I seek to comfort; etc. This addresses the first worry, but not the second worry about fungibility, for the question still remains whether she is the object of my love only as instantiating certain properties, and so whether or not I have reason to “trade up.”
 
-To respond to the fungibility worry, Whiting and Delaney appeal explicitly to the historical relationship.[^note-21] Thus, Whiting claims, although there may be a relatively large pool of people who have the kind of excellences of character that would justify my loving them, and so although there can be no answer to question (2) about why I come to love this rather than that person within this pool, once I have come to love this person and so have developed a historical relation with her, this history of concern justifies my continuing to love this person rather than someone else (1991, p. 7). Similarly, Delaney claims that love is grounded in “historical-relational properties” (1996, p. 346), so that I have reasons for continuing to love this person rather than switching allegiances and loving someone else. In each case, the appeal to both such historical relations and the excellences of character of my beloved is intended to provide an answer to question (3), and this explains why the objects of love are not fungible.
+To respond to the fungibility worry, Whiting and Delaney appeal explicitly to the historical relationship.[^note-21] Thus, Whiting claims, although there may be a relatively large pool of people who have the kind of excellences of character that would justify my loving them, and so although there can be no answer to question (Q2) about why I come to love this rather than that person within this pool, once I have come to love this person and so have developed a historical relation with her, this history of concern justifies my continuing to love this person rather than someone else (1991, p. 7). Similarly, Delaney claims that love is grounded in “historical-relational properties” (1996, p. 346), so that I have reasons for continuing to love this person rather than switching allegiances and loving someone else. In each case, the appeal to both such historical relations and the excellences of character of my beloved is intended to provide an answer to question (Q3), and this explains why the objects of love are not fungible.
 
-There seems to be something very much right with this response. Relationships grounded in love are essentially personal, and it would be odd to think of what justifies that love to be merely non-relational properties of the beloved. Nonetheless, it is still unclear how the historical-relational propreties can provide any additional justification for subsequent concern beyond that which is already provided (as an answer to question (1)) by appeal to the excellences of the beloved’s character (cf. Brink 1999)[^brink-1999]. The mere fact that I have loved someone in the past does not seem to *justify* my continuing to love him in the future. When we imagine that he is going through a rough time and begins to lose the virtues justifying my initial love for him, why shouldn’t I dump him and instead come to love someone new having all of those virtues more fully? Intuitively (unless the change she undergoes makes her in some important sense no longer the same person he was), we think I should not dump him, but the appeal to the mere fact that I loved him in the past is surely not enough. Yet what historical-relational properties could do the trick? (For an interesting attempt at an answer, see Kolodny 2003 and also Howard 2019.)[^howard-2019][^kolodny-2003]
+There seems to be something very much right with this response. Relationships grounded in love are essentially personal, and it would be odd to think of what justifies that love to be merely non-relational properties of the beloved. Nonetheless, it is still unclear how the historical-relational propreties can provide any additional justification for subsequent concern beyond that which is already provided (as an answer to question (Q1)) by appeal to the excellences of the beloved’s character (cf. Brink 1999)[^brink-1999]. The mere fact that I have loved someone in the past does not seem to *justify* my continuing to love him in the future. When we imagine that he is going through a rough time and begins to lose the virtues justifying my initial love for him, why shouldn’t I dump him and instead come to love someone new having all of those virtues more fully? Intuitively (unless the change she undergoes makes her in some important sense no longer the same person he was), we think I should not dump him, but the appeal to the mere fact that I loved him in the past is surely not enough. Yet what historical-relational properties could do the trick? (For an interesting attempt at an answer, see Kolodny 2003 and also Howard 2019.)[^howard-2019][^kolodny-2003]
 
 If we think that love can be justified, then it may seem that the appeal to particular historical facts about a loving relationship to justify that love is inadequate, for such idiosyncratic and subjective properties might *explain* but cannot *justify* love. Rather, it may seem, justification in general requires appealing to universal, objective properties. But such properties are ones that others might share, which leads to the problem of fungibility. Consequently it may seem that love cannot be justified. In the face of this predicament, accounts of love that understand love to be an attitude towards value that is intermediate between appraisal and bestowal, between recognizing already existing value and creating that value (see Section 4.3) might seem to offer a way out. For once we reject the thought that the value of our beloveds must be either the precondition or the consequence of our love, we have room to acknowledge that the deeply personal, historically grounded, creative nature of love (central to bestowal accounts) and the understanding of love as responsive to valuable properties of the beloved that can justify that love (central to appraisal accounts) are not mutually exclusive (Helm 2010; Bagley 2015)[^bagley-2015][^helm-2010].
 
@@ -322,6 +322,8 @@ If we think that love can be justified, then it may seem that the appeal to part
 
 [^note-21]: Bagley (2018, 462)[^bagley-2018] argues for a more pluralistic account of reasons for love that appeals not only to valuable historical relationships but also to “reasons for intimate gratitude, admiration, and trust” as well as “dynamically shared values”, both of which can help respond to the fungibility worry, as well as to one’s basic humanity and other properties like beauty. Bagley’s claim is that these provide distinctive kinds of justifications for love that should not be conflated.
 
+[^abramson-2024]: Abramson, K., and A. Leite, 2024, “Love, Value, and Reasons”, in Grau & Smuts (eds.) 2024, 99–117.
+
 [^annas-1977]: Annas, J., 1977, “Plato and Aristotle on Friendship and Altruism”, *Mind*, 86: 532–54.
 
 [^badhwar-1987]: Badhwar, N. K., 1987, “Friends as Ends in Themselves”, *Philosophy &* *Phenomenological Research*, 48: 1–23.
@@ -332,29 +334,31 @@ If we think that love can be justified, then it may seem that the appeal to part
 
 [^bagley-2015]: Bagley, B., 2015, “Loving Someone in Particular”, *Ethics*, 125: 477–507.
 
-[^bagley-2018]: –––, 2018. “(The Varieties of) Love in Contemporary Anglophone Philosophy”, in Adrienne M. Martin (ed.), *The Routledge Handbook of Love in Philosophy*, New York, NY: Routledge, 453–64.
+[^bagley-2018]: –––, 2018, “(The Varieties of) Love in Contemporary Anglophone Philosophy”, in Adrienne M. Martin (ed.), *The Routledge Handbook of Love in Philosophy*, New York: Routledge, 453–64.
 
-[^baier-1991]: Baier, A. C., 1991, “Unsafe Loves”, in Solomon & Higgins (1991), 433–50.
+[^baier-1991]: Baier, A. C., 1991, “Unsafe Loves”, in Solomon & Higgins (eds.) 1991, 433–50.
 
 [^blum-1980]: Blum, L. A., 1980, *Friendship, Altruism, and Morality*, London: Routledge & Kegan Paul.
 
-[^blum-1993]: –––, 1993, “Friendship as a Moral Phenomenon”, in Badhwar (1993), 192–210.
+[^blum-1993]: –––, 1993, “Friendship as a Moral Phenomenon”, in Badhwar (ed.) 1993, 192–210.
 
 [^bransen-2006]: Bransen, J., 2006, “Selfless Self-Love”, *Ethical Theory and Moral Practice*, 9: 3–25.
 
-[^bratman-1999]: Bratman, M. E., 1999, “Shared Intention”, in *Faces of Intention: Selected Essays* *on Intention and Agency*, Cambridge: Cambridge University Press, 109–29.
+[^bratman-1999]: Bratman, M. E., 1999, “Shared Intention”, in *Faces of Intention: Selected Essays on Intention and Agency*, Cambridge: Cambridge University Press, 109–29.
 
-[^brentlinger-1970]: Brentlinger, J., 1970/1989, “The Nature of Love”, in Soble (1989a), 136–48.
+[^brentlinger-1970]: Brentlinger, J., 1970/1989, “The Nature of Love”, in Soble 1989a, 136–48.
 
 [^brink-1999]: Brink, D. O., 1999, “Eudaimonism, Love and Friendship, and Political Community”, *Social Philosophy & Policy*, 16: 252–289.
+
+[^brogaard-2024]: Brogaard, B., 2024, “Romantic Love for a Reason”, in Grau & Smuts (eds.) 2024, 17–38.
 
 [^brown-1987]: Brown, R., 1987, *Analyzing Love*, Cambridge: Cambridge University Press.
 
 [^clausen-2019]: Clausen, G., 2019, “Love of Whole Persons”, *The Journal of Ethics*, 23 (4): 347–67.
 
-[^cocking-1998]: Cocking, D. & Kennett, J., 1998, “Friendship and the Self”, *Ethics*, 108: 502–27.
+[^cocking-1998]: Cocking, D. & J. Kennett, 1998, “Friendship and the Self”, *Ethics*, 108: 502–27.
 
-[^cooper-1977]: Cooper, J. M., 1977, “Aristotle on the Forms of Friendship”, *Review of* *Metaphysics*, 30: 619–48.
+[^cooper-1977]: Cooper, J. M., 1977, “Aristotle on the Forms of Friendship”, *Review of Metaphysics*, 30: 619–48.
 
 [^delaney-1996]: Delaney, N., 1996, “Romantic Love and Loving Commitment: Articulating a Modern Ideal”, *American Philosophical Quarterly*, 33: 375–405.
 
@@ -362,25 +366,25 @@ If we think that love can be justified, then it may seem that the appeal to part
 
 [^fisher-1990]: Fisher, M., 1990, *Personal Love*, London: Duckworth.
 
-[^frankfurt-1999]: Frankfurt, H., 1999, “Autonomy, Necessity, and Love”, in *Necessity, Volition, and* *Love*, Cambridge: Cambridge University Press, 129–41.
+[^frankfurt-1999]: Frankfurt, H., 1999, “Autonomy, Necessity, and Love”, in *Necessity, Volition, and Love*, Cambridge: Cambridge University Press, pp. 129–41.
 
-[^friedman-1993]: Friedman, M. A., 1993, *What Are Friends For? Feminist Perspectives on Personal* *Relationships and Moral Theory*, Ithaca, NY: Cornell University Press.
+[^friedman-1993]: Friedman, M. A., 1993, *What Are Friends For? Feminist Perspectives on Personal Relationships and Moral Theory*, Ithaca, NY: Cornell University Press.
 
 [^friedman-1998]: –––, 1998, “Romantic Love and Personal Autonomy”, *Midwest Studies in Philosophy*, 22: 162–81.
 
 [^gilbert-1989]: Gilbert, M., 1989, *On Social Facts*, Princeton, NJ: Princeton University Press.
 
-[^gilbert-1996]: –––, 1996, *Living Together: Rationality, Sociality, and Obligation*, Rowman & Littlefield.
+[^gilbert-1996]: –––, 1996, *Living Together: Rationality, Sociality, and Obligation*, Lanham, MD: Rowman & Littlefield.
 
 [^gilbert-2000]: –––, 2000, *Sociality and Responsibility: New Essays in Plural Subject Theory*, Lanham, MD: Rowman & Littlefield.
 
-[^grau-2017]: Grau, C. & Smuts, A., 2017, *Oxford Handbook of the Philosophy of Love*, Oxford: Oxford University Press.
+[^grau-2024]: Grau, C. & A. Smuts (eds.), 2024, *Oxford Handbook of the Philosophy of Love*, Oxford: Oxford University Press.
 
-[^hamlyn-1989]: Hamlyn, D. W., 1989, “The Phenomena of Love and Hate”, in Soble (1989a), 218–234.
+[^hamlyn-1989]: Hamlyn, D. W., 1989, “The Phenomena of Love and Hate”, in Soble (ed.) 1989a, 218–234.
 
 [^han-2021]: Han, Y., 2021, “Do We Love for Reasons?”, *Philosophy & Phenomenological Research*, 102: 106–126.
 
-[^hegel-1997]: Hegel, G. W. F., 1997, “A Fragment on Love”, in Solomon & Higgins (1991), 117–20.
+[^hegel-1997]: Hegel, G. W. F., 1997, “A Fragment on Love”, in Solomon & Higgins (eds.) 1991, 117–20.
 
 [^helm-2008]: Helm, B. W., 2008, “Plural Agents”, *Noûs*, 42: 17–49.
 
@@ -390,17 +394,17 @@ If we think that love can be justified, then it may seem that the appeal to part
 
 [^howard-2019]: Howard, C., 2019, “Fitting Love and Reasons for Loving” in M. Timmons (ed.), *Oxford Studies in Normative Ethics* (Volume 9). doi:10.1093/oso/9780198846253.001.0001
 
-[^jaworska-2017]: Jaworska, A. & Wonderly, M., 2017, “Love and Caring”, in C. Grau & A. Smuts (2020). doi:10.1093/oxfordhb/9780199395729.013.15
+[^jaworska-2024]: Jaworska, A. & M. Wonderly, 2024, “Love and Caring”, in C. Grau & A. Smuts (eds.) 2024, 251–69. doi:10.1093/oxfordhb/9780199395729.013.15
 
-[^jollimore-2011]: Jollimore, T, 2011, *Love’s Vision*, Princeton, NJ: Princeton University Press.
+[^jollimore-2011]: Jollimore, T., 2011, *Love’s Vision*, Princeton: Princeton University Press.
 
 [^kolodny-2003]: Kolodny, N., 2003, “Love as Valuing a Relationship”, *The Philosophical Review*, 112: 135–89.
 
-[^kraut-1986]: Kraut, Robert, 1986 “Love *De Re*”, *Midwest Studies in Philosophy*, 10: 413–30.
+[^kraut-1986]: Kraut, Robert, 1986, “Love *De Re*”, *Midwest Studies in Philosophy*, 10: 413–30.
 
 [^lafollette-1996]: LaFollette, H., 1996, *Personal Relationships: Love, Identity, and Morality*, Cambridge, MA: Blackwell Press.
 
-[^lamb-1997]: Lamb, R. E., (ed.), 1997, *Love Analyzed*, Westview Press.
+[^lamb-1997]: Lamb, R. E. (ed.), 1997, *Love Analyzed*, Boulder: Westview Press.
 
 [^liddell-1940]: Liddell, H. G., Scott, R., Jones, H. S., & McKenzie, R., 1940, *A Greek-English* *Lexicon*, Oxford: Clarendon Press, 9th edition.
 
@@ -410,25 +414,25 @@ If we think that love can be justified, then it may seem that the appeal to part
 
 [^naar-2013]: Naar, H., 2013, “A Dispositional Theory of Love”, *Pacific Philosophical Quarterly*, 94(3): 342–357.
 
-[^newton-smith-1989]: Newton-Smith, W., 1989, “A Conceptual Investigation of Love”, in Soble (1989a), 199–217.
+[^newton-smith-1989]: Newton-Smith, W., 1989, “A Conceptual Investigation of Love”, in Soble (ed.) 1989a, 199–217.
 
-[^nozick-1989]: Nozick, R., 1989, “Love’s Bond”, in *The Examined Life: Philosophical* *Meditations*, New York: Simon & Schuster, 68–86.
+[^nozick-1989]: Nozick, R., 1989, “Love’s Bond”, in *The Examined Life: Philosophical Meditations*, New York: Simon & Schuster, 68–86.
 
 [^nussbaum-1990]: Nussbaum, M., 1990, “Love and the Individual: Romantic Rightness and Platonic Aspiration”, in *Love’s Knowledge: Essays on Philosophy and Literature*, Oxford: Oxford University Press, 314–34.
 
 [^nygren-1953a]: Nygren, A., 1953a, *Agape and Eros*, Philadelphia, PA: Westminster Press.
 
-[^nygren-1953b]: –––, 1953b, “*Agape* and *Eros*”, in Soble (1989a), 85–95.
+[^nygren-1953b]: –––, 1953b, “*Agape* and *Eros*”, in Soble 1989a (ed.), 85–95.
 
 [^ortiz-millán-2007]: Ortiz-Millán, G., 2007, “Love and Rationality: On Some Possible Rational Effects of Love”, *Kriterion*, 48: 127–44.
 
-[^pismenny-2017]: Pismenny, A. & Prinz, J., 2017, “Is Love an Emotion?”, in C. Grau & A. Smuts (2017). doi:10.1093/oxfordhb/9780199395729.013.10
+[^pismenny-2017]: Pismenny, A. & J. Prinz, 2017, “Is Love an Emotion?”, in C. Grau & A. Smuts (eds.) 2024, 169–89. doi:10.1093/oxfordhb/9780199395729.013.10
 
-[^price-1989]: Price, A. W., 1989, *Love and Friendship in Plato and Arisotle*, New York: Clarendon Press.
+[^price-1989]: Price, A. W., 1989, *Love and Friendship in Plato and Aristotle*, New York: Clarendon Press.
 
 [^rorty-1980]: Rorty, A. O., 1980, “Introduction”, in A. O. Rorty (ed.), *Explaining Emotions*, Berkeley: University of California Press, 1–8.
 
-[^rorty-1986]: –––, 1986/1993, “The Historicity of Psychological Attitudes: Love is Not Love Which Alters Not When It Alteration Finds”, in Badhwar (1993), 73–88.
+[^rorty-1986]: –––, 1986/1993, “The Historicity of Psychological Attitudes: Love is Not Love Which Alters Not When It Alteration Finds”, in Badhwar (ed.) 1993, 73–88.
 
 [^scruton-1986]: Scruton, R., 1986, *Sexual Desire: A Moral Philosophy of the Erotic*, New York: Free Press.
 
@@ -436,27 +440,27 @@ If we think that love can be justified, then it may seem that the appeal to part
 
 [^setiya-2014]: Setiya, K., 2014, “Love and the Value of a Life”, *Philosophical Review*, 123: 251–80.
 
-[^sherman-1993]: Sherman, N., 1993, “Aristotle on the Shared Life”, in Badhwar (1993), 91–107.
+[^sherman-1993]: Sherman, N., 1993, “Aristotle on the Shared Life”, in Badhwar 1993, 91–107.
 
-[^singer-1984a]: Singer, I., 1984a, *The Nature of Love, Volume 1: Plato to Luther*, Chicago: University of Chicago Press, 2nd edition.
+[^singer-1984a]: Singer, I., 1984a, *The Nature of Love* (Volume 1: *Plato to Luther*), Chicago: University of Chicago Press, 2nd edition.
 
 [^singer-1984b]: –––, 1984b, *The Nature of Love, Volume 2: Courtly and Romantic*, Chicago: University of Chicago Press.
 
 [^singer-1989]: –––, 1989, *The Nature of Love, Volume 3: The Modern World*, Chicago: University of Chicago Press, 2nd edn.
 
-[^singer-1991]: –––, 1991, “From *The Nature of Love*”, in Solomon & Higgins (1991), 259–78.
+[^singer-1991]: –––, 1991, “From *The Nature of Love*”, in Solomon & Higgins (eds.) 1991, 259–78.
 
 [^singer-1994]: –––, 1994, *The Pursuit of Love*, Baltimore, MD: Johns Hopkins University Press.
 
 [^singer-2009]: –––, 2009, *Philosophy of Love: A Partial Summing-up*, Cambridge, MA: MIT Press.
 
-[^soble-1989a]: Soble, A. (ed.), 1989a, *Eros, Agape, and Philia: Readings in the Philosophy of Love*, New York, NY: Paragon House.
+[^soble-1989a]: Soble, A. (ed.), 1989a, *Eros, Agape, and Philia: Readings in the Philosophy of Love*, New York: Paragon House.
 
-[^soble-1989b]: –––, 1989b, “An Introduction to the Philosophy of Love”, in Soble (1989a), xi-xxv.
+[^soble-1989b]: –––, 1989b, “An Introduction to the Philosophy of Love”, in Soble 1989a (ed.), xi-xxv.
 
 [^soble-1990]: –––, 1990, *The Structure of Love*, New Haven: Yale University Press.
 
-[^soble-1997]: –––, 1997, “Union, Autonomy, and Concern”, in Lamb (1997), 65–92.
+[^soble-1997]: –––, 1997, “Union, Autonomy, and Concern”, in Lamb (ed.) 1997, 65–92.
 
 [^solomon-1976]: Solomon, R. C., 1976, *The Passions*, New York: Anchor Press.
 
@@ -464,7 +468,7 @@ If we think that love can be justified, then it may seem that the appeal to part
 
 [^solomon-1988]: –––, 1988, *About Love: Reinventing Romance for Our Times*, New York: Simon & Schuster.
 
-[^solomon-1991]: Solomon, R. C. & Higgins, K. M. (eds.), 1991, *The Philosophy of (Erotic) Love*, Lawrence: Kansas University Press.
+[^solomon-1991]: Solomon, R. C. & K. M. Higgins (eds.), 1991, *The Philosophy of (Erotic) Love*, Lawrence: Kansas University Press.
 
 [^stump-2006]: Stump, E., 2006, “Love by All Accounts”, Presidential Address to the Central APA, *Proceedings and Addresses of the American Philosophical Association*, 80: 25–43.
 
@@ -476,9 +480,9 @@ If we think that love can be justified, then it may seem that the appeal to part
 
 [^thomas-1989]: –––, 1989, “Friends and Lovers”, in G. Graham & H. La Follette (eds.), *Person to Person*, Philadelphia, PA: Temple University Press, 182–98.
 
-[^thomas-1991]: –––, 1991, “Reasons for Loving”, in Solomon & Higgins (1991), 467–476.
+[^thomas-1991]: –––, 1991, “Reasons for Loving”, in Solomon & Higgins (eds.) 1991, 467–476.
 
-[^thomas-1993]: –––, 1993, “Friendship and Other Loves”, in Badhwar (1993), 48–64.
+[^thomas-1993]: –––, 1993, “Friendship and Other Loves”, in Badhwar (ed.) 1993, 48–64.
 
 [^tuomela-1984]: Tuomela, R., 1984, *A Theory of Social Action*, Dordrecht: Reidel.
 

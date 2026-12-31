@@ -340,7 +340,7 @@ Nevertheless, would such a stance constitute a reversion to Nozick’s previous 
 
 * Raico, R., 2002, “[How Nozick Became a Libertarian](http://archive.lewrockwell.com/raico/raico15.html),” February 5, 2002, LewRockwell.com.
 * Sanchez, J., 2001, “[An Interview with Robert Nozick](http://www.juliansanchez.com/an-interview-with-robert-nozick-july-26-2001/),” July 26, 2001.
-* Zlabinger, A., 1997, “[Interview with Robert Nozick](https://www.libertarianism.org/publications/essays/interview-robert-nozick),” at libertarianism.org, December 1997.
+* Zlabinger, A., 1997, “[Interview with Robert Nozick](https://www.libertarianism.org/essays/interview-robert-nozick),” at libertarianism.org, December 1997.
 
 ## Related Entries
 

@@ -131,7 +131,7 @@ The quest for happiness in the intellectual life (see Endress 2014)[^endress-201
 * [Brief Bibliographical Guide for Islamic Philosophy and Theology](http://philosophy.cua.edu/faculty/druart/bibliographical-guide.cfm).
 * [Averroes Database](http://www.thomasinstitut.uni-koeln.de/averroes_db/), at the Thomas-Institut der Universität zu Köln
 * [IDEO](http://www.ideo-cairo.org), Dominican Institute for Oriental Studies, in Cairo
-* [The Learning Roads: Studia graeco-arabica](http://learningroads.cfs.unipi.it/sga/), features critical articles and reviews on the transmission of philosophical and scientific texts from and into various languages – Greek, Syriac, Arabic, and Latin – from late Antiquity to the Middle Ages and Renaissance.
+* [The Learning Roads: Studia graeco-arabica](https://studiagraecoarabica.cfs.unipi.it/), features critical articles and reviews on the transmission of philosophical and scientific texts from and into various languages – Greek, Syriac, Arabic, and Latin – from late Antiquity to the Middle Ages and Renaissance.
 * [Dictionnaire des Philosophes Antiques directed by R. Goulet. Online version.](https://www.brepols.net/series/dpha-o)
 * [Cristina D’Ancona, 2021, The Arabic “Theology of Aristotle”, Oxford Bibliographies entry](https://www.oxfordbibliographies.com/display/document/obo-9780195389661/obo-9780195389661-0360.xml)
 
@@ -465,7 +465,7 @@ My warmest thanks go to Deborah L. Black for her help with the English of this e
 
 [^arzhanov-2024]: –––, 2024, (ed.), *Sergius of Reshaina, Commentary on Aristotle’s Categories, Critical Edition and Translation*. De Guyter, Berlin–Boston.
 
-[^arzhanov-2014]: Arzhanov, Y., and Arnzen, R., 2014, “Die Glossen in Ms. Leyden *or*. 583 und die syrische Rezeption der aristotelischen *Physik*”, in E. Coda - C. Martini Bonadeo (eds.), *De l’Antiquité tardive au Moyen Age.* *Études de logique aristotélicienne et de philosophie grecque offertes à Henri Hugonnard-Roche*, Vrin, Paris, 415‐64.
+[^arzhanov-2014]: Arzhanov, Y., and Arnzen, R., 2014, “Die Glossen in Ms. Leyden *or*. 583 und die syrische Rezeption der aristotelischen *Physik*”, in E. Coda - C. Martini Bonadeo (eds.), *De l’Antiquité tardive au Moyen Age.* *Études de logique aristotélicienne et de philosophie grecque offertes à Henri Hugonnard-Roche*, Vrin, Paris, 415&dash;64.
 
 [^aydin-2016]: Aydin, S., 2016, *Sergius of Reshaina. Introduction to Aristotle and His Categories Addressed to Philotheos*, Brill, Leiden.
 

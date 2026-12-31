@@ -163,11 +163,9 @@ ELSI itself has become an object of research in science and technology studies (
 * Coop, Graham, 2022, “[Genetic Similarity versus Genetic Ancestry Groups as Sample Descriptors in Human Genetics](https://arxiv.org/abs/2207.11595v2),” manuscript at arXiv.org
 * [About | National Institutes of Health (NIH) — All of Us](https://allofus.nih.gov/about)
 * [Council for Responsible Genetics](http://www.gene-watch.org/)
-* [Department of Energy (DOE) Human Genome Project Information](http://www.ornl.gov/sci/techresources/Human_Genome/home.shtml)
 * [ELSIhub](https://elsihub.org/)
 * [Ensembl Human Genome Browser](http://www.ensembl.org/Homo_sapiens/index.html)
 * [Human Genome Organization (HUGO)](http://www.hugo-international.org/)
-* [*Human Genome News* (DOE/NHGRI publication)](http://www.ornl.gov/sci/techresources/Human_Genome/publicat/hgn/hgn.shtml)
 * [National Center for Biotechnology Information (NCBI) Human Genome Resources](http://www.ncbi.nlm.nih.gov/genome/guide/human/)
 * [National Human Genome Research Institute (NHGRI) All About the Human Genome Project (HGP)](http://www.genome.gov/10001772)
 * [Native BioData Consortium](https://nativebio.org/)

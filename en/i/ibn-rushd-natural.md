@@ -530,7 +530,6 @@ Arabic
 
 ## Other Internet Resources
 
-* [Digital Averroes Research Environment](http://dare.uni-koeln.de/), (Sources, Works, Bibliography), maintained at the University of Cologne.
 * [Aristotle: Motion and Its Place in Nature](https://www.iep.utm.edu/aris-mot/), entry by Joe Sachs in the *Internet Encyclopedia of Philosophy.*
 * Belo, Caterina, 2015, [The concept of ‘Nature’ in Aristotle, Avicenna, and Averroes](http://www.scielo.br/scielo.php?script=sci_arttext&pid=S0100-512X2015000100045), paper in *Kriterion: Revista de Filosofia*, 56(131) (January/June 2015).
 * Ramón Guerrero, Rafael, 2008, [Averroes: Explicación aristotélica del universo](http://revistas.unisinos.br/index.php/filosofia/article/view/5337/2582) paper in *Filosofia Unisinos*, 9(1): 25–42.

@@ -174,7 +174,6 @@ What do we make of an author who might have been an atheist or a Christian, depe
 
 ## Other Internet Resources
 
-* [Correspondance de Pierre Bayle](http://bayle-correspondance.univ-st-etienne.fr) [The richest source of information about Bayle and Bayle scholarship on the Internet. It includes a digital edition of Bayle’s active and passive correspondence up to 1693; numerous videos about Bayle’s life and works; a complete Bibliography of Bayle studies up to 2015 organized both by date and then again by author; and a variety of pdf documents aimed at introducing Bayle to non-specialists. All resources are available only in French.]
 * [Dictionnaire de Bayle](http://artfl-project.uchicago.edu/content/dictionnaire-de-bayle) (The University of Chicago ARTFL Project) [A searchable copy of the authoritative 1740 edition of Bayle’s *Dictionary*.]
 
 ## Related Entries

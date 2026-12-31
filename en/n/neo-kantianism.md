@@ -1,14 +1,18 @@
 # Neo-Kantianism
 
-**First published Fri May 18, 2018**
+**First published Fri May 18, 2018; substantive revision Fri Dec 11, 2026**
 
 *Heis, Jeremy*
 
-Neo-Kantianism was the dominant philosophical movement in Germany from roughly 1870 until the First World War. This movement drew inspiration from a diverse cast of philosophers—principally, Kuno Fischer (Fischer 1860)[^fischer-1860], Hermann von Helmholtz (Helmholtz 1867, 1878)[^helmholtz-1867][^helmholtz-1878], Friedrich Lange (Lange 1866)[^lange-1866], Otto Liebmann (Liebmann 1865)[^liebmann-1865], and Eduard Zeller (Zeller 1862)[^zeller-1862])—who in the middle of the nineteenth century were calling for a return to Kant’s philosophy as an alternative to both speculative metaphysics and materialism (Beiser 2014b)[^beiser-2014b]. During the 1870s, the movement formed into two schools, one based around Hermann Cohen at Marburg University and another based in southwest Germany (in the province of Baden) around Wilhelm Windelband. Later members of the Marburg School include Paul Natorp and Ernst Cassirer; later members of the Southwest School include Heinrich Rickert and Emil Lask.[^note-1]
+Neo-Kantianism was the dominant philosophical movement in Germany from roughly 1870 until the First World War. This movement drew inspiration from a diverse cast of philosophers—principally, Kuno Fischer (Fischer 1860)[^fischer-1860], Hermann von Helmholtz (Helmholtz 1867, 1878)[^helmholtz-1867][^helmholtz-1878], Friedrich Lange (Lange 1866)[^lange-1866], Otto Liebmann (Liebmann 1865)[^liebmann-1865], and Eduard Zeller (Zeller 1862)[^zeller-1862])—who in the middle of the nineteenth century were calling for a return to Kant’s philosophy as an alternative to both speculative metaphysics and materialism (Beiser 2014b)[^beiser-2014b]. During the 1870s and 1880s, the movement formed into two schools, one based around Hermann Cohen at Marburg University and another based in southwest Germany (in the province of Baden) around Wilhelm Windelband. Later members of the Marburg School include Paul Natorp and Ernst Cassirer; later members of the Southwest School include Heinrich Rickert and Emil Lask.[^note-1] For a further discussion of the sources and precursors of Neo-Kantianism, see the Supplement:
+
+> [On the Sources and Precursors of Neo-Kantianism](neo-kantianism.precursors.md)
 
 Neo-Kantians[^note-2] were not only intellectually influential, they were also great successes academically in Germany. They held prominent academic chairs, and were successful in placing their students, shaping curricula, and editing important journals and books. Most of the German philosophers who came to prominence in Germany after the First World War were educated by Neo-Kantians—an impressive and comprehensive list of students that includes Rudolf Carnap, Hans-Georg Gadamer, Martin Heidegger, and Hans Reichenbach.[^note-3] But the reputation of Neo-Kantianism shifted dramatically in the decades after 1918. Neo-Kantians were associated with the old order, and so became the primary targets of the many philosophers (including their own students) wanting to make a completely fresh start. The subsequent geopolitical upheavals, not the least of which was Hitler’s rise to power in 1933, nearly erased the institutional memory of Neo-Kantianism within the emerging analytic and continental traditions. However, in the last few decades, historians of philosophy of all stripes have begun to re-discover both the historical and philosophical significance of Neo-Kantianism.
 
-This article has three parts. After giving an overview of the common features of Neo-Kantians, section 2 is devoted to the Marburg School, and section 3 to the Southwest (SW) School. The Neo-Kantians were systematic and comprehensive philosophers, writing on nearly every area of philosophy. Instead of attempting to cover all areas of their thought, this article will focus on the areas of their philosophies that were most central to their thought, and that were most influential on their contemporaries and successors. Accordingly, each section begins with each school’s conception of philosophy (sections 2.1 and 3.1), moves on to their theory of knowledge (2.2 and 3.2), and ends with the philosophy of the special sciences most characteristic of each school (2.3 on Marburg philosophy of physics, and 3.3 on SW philosophy of history). (Three supplementary documents cover philosophies of logic, psychology, and mathematics in the Marburg School.)
+This article has three parts. After giving an overview of the common features of Neo-Kantians, section 2 is devoted to the Marburg School, and section 3 to the Southwest (SW) School. The Neo-Kantians were systematic and comprehensive philosophers, writing on nearly every area of philosophy. Instead of attempting to cover all areas of their thought, this article will focus on the areas of their philosophies that were most central to their thought, and that were most influential on their contemporaries and successors. Accordingly, each section begins with each school’s conception of philosophy (sections 2.1 and 3.1), moves on to their theory of knowledge (2.2 and 3.2), and ends with the philosophy of the special sciences most characteristic of each school (2.3 on Marburg philosophy of physics, and 3.3 on SW philosophy of history). (Four supplementary documents cover the precursors to the Neo-Kantians, philosophies of logic, psychology, and mathematics in the Marburg School.)
+
+In order to reduce the clutter and increase readability, I have avoided extensively citing the secondary literature in the text or footnotes. The bibliography includes works that have been helpful in writing this entry, and that are good resources for readers to consult (though of course the list is far short of exhaustive). Furthermore, there are now high quality and comprehensive SEP entries on all of the individual figures discussed in this entry. They are linked as related entires below; readers are encouraged to consult them for further study.
 
 ## 1. Common Features of Neo-Kantians
 
@@ -18,7 +22,7 @@ The Neo-Kantians did not always think of themselves as members of a common movem
 
 > it was never anyone’s wish nor intent to cling to Kant’s doctrines in an absolute way. Talk of an orthodox Kantianism within the Marburg School was never justified. (Natorp 1912a: 180)[^natorp-1912a]
 
-In fact, there were some core Kantian ideas that the Neo-Kantians self-consciously rejected. They rejected the doctrine of the thing-in-itself as incoherent and unnecessary (Windelband 1910: 323)[^windelband-1910], or radically reinterpreted talk of things-in-themselves as talk of a postulated final and complete theory of the world (Cohen 1885: 503ff.)[^cohen-1885]. Their rejection of Kant’s dualism of appearances and things-in-themselves was closely related to their rethinking of Kant’s distinction between two “stems” of cognition: sensibility and understanding. The Marburg philosophers came to fundamentally reject this distinction, while the Southwest Neo-Kantians (while maintaining the irreducibility of intuitions to concepts) still rejected the idea that intuitions are the result of a mind-independent thing-in-itself affecting sensibility. Though the Neo-Kantians took as fundamental to their philosophies the existence of substantive a priori concepts and principles that make knowledge possible, they did not accept that the categories and principles identified in the *Critique of Pure Reason* were complete or fixed for all time. In particular, Marburg Neo-Kantians believed that some of the categories and principles that Kant identified were relative to the scientific theories of Kant’s day, and that the categories and principles could change as scientists develop new empirical theories. Southwest Neo-Kantians, on the other hand, were keen to argue that history is just as much a science as mathematical physics, and they thought that Kant’s critical project had to be extended in order to identify the a priori elements in history. Last, the classical Neo-Kantians held that transcendental philosophy is distinct and independent of empirical psychology, even though (they argued) Kant himself was not always innocent of psychologism, despite the fact that Kant’s philosophy when rightly interpreted is the basis for a sound anti-psychologism (Cohen 1883: §8)[^cohen-1883].
+In fact, there were some core Kantian ideas that the Neo-Kantians self-consciously rejected. They rejected the doctrine of the thing-in-itself as incoherent and unnecessary (Windelband 1910: 323), or radically reinterpreted talk of things-in-themselves as talk of a postulated final and complete theory of the world (Cohen 1885: 503ff.)[^cohen-1885]. Their rejection of Kant’s dualism of appearances and things-in-themselves was closely related to their rethinking of Kant’s distinction between two “stems” of cognition: sensibility and understanding. The Marburg philosophers came to fundamentally reject this distinction, while the Southwest Neo-Kantians (while maintaining the irreducibility of intuitions to concepts) still rejected the idea that intuitions are the result of a mind-independent thing-in-itself affecting sensibility. Though the Neo-Kantians took as fundamental to their philosophies the existence of substantive a priori concepts and principles that make knowledge possible, they did not accept that the categories and principles identified in the *Critique of Pure Reason* were complete or fixed for all time. In particular, Marburg Neo-Kantians believed that some of the categories and principles that Kant identified were relative to the scientific theories of Kant’s day, and that the categories and principles could change as scientists develop new empirical theories. Southwest Neo-Kantians, on the other hand, were keen to argue that history is just as much a science as mathematical physics, and they thought that Kant’s critical project had to be extended in order to identify the a priori elements in history. Last, the classical Neo-Kantians held that transcendental philosophy is distinct and independent of empirical psychology, even though (they argued) Kant himself was not always innocent of psychologism, despite the fact that Kant’s philosophy when rightly interpreted is the basis for a sound anti-psychologism (Cohen 1883: §8)[^cohen-1883].
 
 **2.** The Neo-Kantians put forward a suite of arguments to show that philosophy is independent of psychology. Logic, or the theory of knowledge, concerns what is objective, not what is subjective, as psychology does (Cohen 1883: §6)[^cohen-1883]. It does not concern itself with the mental processes of subjects, with their cognitive apparatus, or with empirical results about human sense organs or nervous system. As Windelband 1883 put it, psychologistic philosophers employ the “genetic method” trying to find the justification of some part of our knowledge by tracing empirically its causal antecedents. The correct method, however, is the “critical method”, which distinguishes what he calls “factual” from “teleological” or normative validity. The critical method is the only correct method, because the fact that we do believe something, or even that all humans by some biological necessity have to believe it, does not yet solve the critical question: what we ought to believe.[^note-6] For these reasons, the Neo-Kantians sharply distinguished a priority from innateness—a distinction they claimed was obscured by philosophers such as Helmholtz and Lange.
 
@@ -36,9 +40,9 @@ For Cassirer, “critical philosophy … does not seek to direct the sciences bu
 
 **6.** Since the goal of transcendental philosophy, for the Neo-Kantians, is to identify those elements within some part of human culture that are necessary for its *objective validity*, they were also led to investigate the nature of objective validity itself (Natorp 1887, Rickert 1915)[^natorp-1887][^rickert-1915].[^note-8] The two schools construed the question of objective validity differently. The Marburg philosophers emphasized objectivity, and gave an account of *objectivity* in terms of constant laws (see section 2.2). The Southwest Neo-Kantians emphasized the question of *validity*—specifically the validity of values (section 3.2). For both schools, a central issue in the investigation of objective validity is the question of *transcendence*: what does it mean that the object is independent of our knowledge and provides the standard for its truth?
 
-There are four key ideas that are common to the Southwest and Marburg theories of objective validity. First, both schools emphasized the centrality of judgments (as opposed to concepts or intuitions), as the kind of representation that first makes objective validity possible (Rickert 1915: Ch.3; Cohen 1902: §10–11)[^cohen-1902][^rickert-1915]. Second, the Neo-Kantians were emphatic that the objective validity of knowledge does not consist in its being a copy (*Abbild*) or mirror of the object (Windelband 1910; Rickert 1934; Cassirer 1910: Ch.1; Rickert 1915: Ch.2)[^cassirer-1910][^rickert-1915][^rickert-1934][^windelband-1910]. This “copy theory” of knowledge is inconsistent with a third key idea, that the objective validity of every area of culture is made possible by substantive a priori principles. The a priori principles that make possible some part of human culture are again not interpreted psychologistically: they are not features of the minds of individual subjects, they are not discovered empirically, and their necessity is not grounded in the empirical fact that they are universally accepted. These a priori principles are parts of culture—they are its fundamental norms or laws. Fourth, the Neo-Kantians described themselves as “idealists”. Idealism meant different things to different Neo-Kantians (see section 2.2 and 3.2). But all Neo-Kantians shared the view that knowledge requires a priori elements that are not present in what is given in immediate intuition. Knowledge, then, requires a “reshaping” or “transformation” of what is given. The copy theory that they reject would in this sense be a kind of “realism”. Of course, Neo-Kantian idealism must be rigorously distinguished from other kinds of idealisms. As noted earlier, they reject Kant’s doctrine of the thing-in-itself, and they emphatically do not believe that objects are in any way subjective or dependent on the representations of individual psychological subjects.
+There are four key ideas that are common to the Southwest and Marburg theories of objective validity. First, both schools emphasized the centrality of judgments (as opposed to concepts or intuitions), as the kind of representation that first makes objective validity possible (Rickert 1915: Ch.3; Cohen 1902: §10–11)[^cohen-1902][^rickert-1915]. Second, the Neo-Kantians were emphatic that the objective validity of knowledge does not consist in its being a copy (*Abbild*) or mirror of the object (Windelband 1910; Rickert 1934; Cassirer 1910: Ch.1; Rickert 1915: Ch.2)[^cassirer-1910][^rickert-1915][^rickert-1934]. This “copy theory” of knowledge is inconsistent with a third key idea, that the objective validity of every area of culture is made possible by substantive a priori principles. The a priori principles that make possible some part of human culture are again not interpreted psychologistically: they are not features of the minds of individual subjects, they are not discovered empirically, and their necessity is not grounded in the empirical fact that they are universally accepted. These a priori principles are parts of culture—they are its fundamental norms or laws. Fourth, the Neo-Kantians described themselves as “idealists”. Idealism meant different things to different Neo-Kantians (see section 2.2 and 3.2). But all Neo-Kantians shared the view that knowledge requires a priori elements that are not present in what is given in immediate intuition. Knowledge, then, requires a “reshaping” or “transformation” of what is given. The copy theory that they reject would in this sense be a kind of “realism”. Of course, Neo-Kantian idealism must be rigorously distinguished from other kinds of idealisms. As noted earlier, they reject Kant’s doctrine of the thing-in-itself, and they emphatically do not believe that objects are in any way subjective or dependent on the representations of individual psychological subjects.
 
-**7.** There is one final common feature of Neo-Kantian philosophers that should not be overlooked: the Neo-Kantians were great historians of philosophy. It’s not surprising that the Neo-Kantians wrote extensively on Kant, producing commentaries (e.g., Cohen 1885; Cassirer 1918)[^cassirer-1918][^cohen-1885] and critical editions of his writing. But the Neo-Kantians also wrote extensively on other philosophers, ancient and modern, and on the history of science and mathematics (e.g., Windelband 1891; Cassirer 1906, 1907a)[^cassirer-1906][^cassirer-1907a][^windelband-1891]. These historical works were not thought of as side projects, but as essential aspects of their philosophy. Neo-Kantians did not sharply distinguish history of philosophy from philosophy (see Introduction to Windelband 1891; §I of the 1902 version of Cohen 1898)[^cohen-1898][^windelband-1891].
+**7.** There is one final common feature of Neo-Kantian philosophers that should not be overlooked: the Neo-Kantians were great historians of philosophy. It’s not surprising that the Neo-Kantians wrote extensively on Kant, producing commentaries (e.g., Cohen 1885; Cassirer 1918)[^cassirer-1918][^cohen-1885] and critical editions of his writing. But the Neo-Kantians also wrote extensively on other philosophers, ancient and modern, and on the history of science and mathematics (e.g., Windelband 1891; Cassirer 1906a, 1907a)[^cassirer-1906a][^cassirer-1907a][^windelband-1891]. These historical works were not thought of as side projects, but as essential aspects of their philosophy. Neo-Kantians did not sharply distinguish history of philosophy from philosophy (see Introduction to Windelband 1891; §I of the 1902 version of Cohen 1898)[^cohen-1898][^windelband-1891].
 
 ## 2. The Marburg School
 
@@ -48,7 +52,7 @@ Cohen’s work culminated in a three part system of philosophy, modeled after Ka
 
 Natorp’s most influential writings are in the interpretation of Plato, the philosophy of science, and in the philosophy of psychology. Starting with his habilitation (“Descartes’s Theory of Knowledge: A Study in the Pre-history of Criticism”) in 1881, Natorp extended the reach of the Marburg school as historians of philosophy beyond Kant to other philosophers who in various ways anticipated the Kantian themes important to the Marburgers. Natorp’s most significant work in this vein was his book *Plato’s Theory of Ideas* (1903), which gave a serious scholarly argument for the dating of Plato’s dialogues, in addition to a novel “critical” reading of Platonic ideas. In the philosophy of science, his systematic work *The Logical Foundations of the Exact Sciences* (1910) gives a systematic philosophy of logic, arithmetic, geometry, and physics that engages with contemporary science and mathematics in a more comprehensive and detailed way than any of Cohen’s works. Last, in a series of works in the philosophy of psychology (culminating in *General Psychology According to the Critical Method* (1912b)), Natorp defended a novel conception of psychology as the science of the subjective.
 
-Among the many students of Cohen and Natorp’s who identified themselves with the Marburg school, the most accomplished and influential was undoubtedly Ernst Cassirer (1874–1945). After writing his dissertation under Cohen in 1899 on Descartes’s philosophy of mathematics and science, Cassirer moved to Berlin, where he worked as a Privatdozent (though not a Professor, which was ruled out by institutional anti-Semitism[^note-10]). His most important works before 1914 are in the history of philosophy (especially the massive, two volume *Problem of Knowledge* (Cassirer 1906, 1907a)[^cassirer-1906][^cassirer-1907a], which follows the development of the philosophy of science from the late Renaissance to Kant), and the philosophy of the exact sciences (*Substance and Function*, 1910; *Einstein’s Theory of Relativity*, 1921). Starting in 1921, Cassirer’s philosophy broadened into a “philosophy of symbolic forms”, which differs in some fundamental ways from the classic works of his teachers.
+Among the many students of Cohen and Natorp’s who identified themselves with the Marburg school, the most accomplished and influential was undoubtedly Ernst Cassirer (1874–1945). After writing his dissertation under Cohen in 1899 on Descartes’s philosophy of mathematics and science, Cassirer moved to Berlin, where he worked as a Privatdozent (though not a Professor, which was ruled out by institutional anti-Semitism[^note-10]). His most important works before 1914 are in the history of philosophy (especially the massive, two volume *Problem of Knowledge* (Cassirer 1906a, 1907a)[^cassirer-1906a][^cassirer-1907a], which follows the development of the philosophy of science from the late Renaissance to Kant), and the philosophy of the exact sciences (*Substance and Function*, 1910; *Einstein’s Theory of Relativity*, 1921). Starting in 1921, Cassirer’s philosophy broadened into a “philosophy of symbolic forms”, which differs in some fundamental ways from the classic works of his teachers.
 
 ### 2.1 Conception of Philosophy: The Transcendental Method
 
@@ -98,13 +102,13 @@ The Marburg philosophers wrote several works that engaged in a detailed way with
 
 There are three themes that run through Marburg work in the philosophy of natural science: they argue that contemporary natural science supports philosophical idealism; they highlight radical conceptual changes in physics; and they philosophically interpret physics in the light of their conception of objective validity. Each of these themes is discussed in the rest of the section.
 
-#### Idealism in Natural Science
+#### 2.3.1 Idealism in Natural Science
 
 One of Cohen’s chief goals in Cohen 1898 is to show that recent work in electromagnetism undermines “sensualism” or “materialism”, and supports “idealism”, by transforming our conception of physical reality away from the “sensible” and “material” to the “ideal”. The physical world, according to the “sensible” conception of reality—the way the world appears to us to be through our senses—is composed of matter, conceived on the model of the roughly medium sized dry goods that our senses reveal to us. Physicists working in electromagnetism—Cohen points to Faraday especially—demonstrated the physical reality of electromagnetic fields. Following Faraday, Cohen applauds efforts to treat electromagnetic fields and forces as independent entities in their own right, not dependent on a “material” ether. Pure field theories thus vindicate idealism, by showing that our conception of the objects of physics should not be constrained by the picture of the world supplied by our senses; our conception of the world can only be supplied by thought, and not by the senses.
 
 Given Cohen’s opposition to ether theories, it is not surprising that he feels vindicated by Einstein’s special theory of relativity (Cohen 1898: 134; the passage appears in 1914–5 edition)[^cohen-1898]. In fact, Cassirer claims (1921: Ch.4) that Einstein’s general theory, which departs further from the “sensible” conception of matter by not separating matter from space and time, is a natural continuation of the idealism Cohen first articulated.
 
-#### Radical Conceptual Change in Natural Science
+#### 2.3.2 Radical Conceptual Change in Natural Science
 
 According to the Marburg transcendental method (section 2.1), the “fact” of science is not static, but dynamic. In advocating this method, the Marburg Neo-Kantians are thus claiming that the principles that are a priori for science will evolve as theories change, and the concepts that function as categories will be radically reconceived as science progresses. There is then a new task, to identify the principles that are a priori in a given physical theory, and to investigate how the categories—space, time, substance, magnitude—are being reconceived in our current best physical theories. The Marburgers are thus committed to a view of scientific progress that emphasizes conceptual shifts in science. Scientists don’t just discover new facts: they also develop new concepts, and radically revise their fundamental concepts.
 
@@ -112,7 +116,7 @@ Furthermore, according to the Marburg conception of objectivity and objecthood, 
 
 These themes are apparent already in Cohen’s introduction to Lange (Cohen 1898)[^cohen-1898]. Following Hertz, Cohen surveys three different proposals for the principles of mechanics: Newton’s view (which takes as fundamental space, time, mass, and force); an alternative that replaces the notion of force with energy; and Hertz’s own radical view, which uses only the notions of space, time, and mass. Cohen argues for Hertz’s view, emphasizing how it fundamentally reconceptualizes the traditional notion of “mass” (Cohen 1898: 128ff.)[^cohen-1898]. This same tendency is even more apparent in Cassirer’s writings on Einstein. He argues that Einstein introduces new a priori principles: the constancy of the speed of light (in the special theory), and the principles of general covariance and the equivalence of inertial and gravitational mass (in the general theory) (1921: 415, 428). And he emphasizes the transformations in the notions of substance, space, and time that the general theory requires (1921: Chs. 3–5).[^note-13]
 
-#### Objective Validity of Natural Science
+#### 2.3.3 Objective Validity of Natural Science
 
 For Marburg Neo-Kantianism, objectivity and objecthood are explained in terms of the unity of knowledge. Explaining the unity of scientific knowledge over time becomes especially pressing for them given their emphasis on radical conceptual change in natural science. If even the categories are shifting over time, in what sense is there unity to our knowledge?
 
@@ -144,13 +148,13 @@ The defining claim of SW Neo-Kantianism is that there are universally valid norm
 
 Lask agrees with his teachers in characterizing philosophy as the science of validity (Lask 1911: 401)[^lask-1911]. He recognizes, however, that the SW Neo-Kantian insistence on the objectivity of what is valid, along with their distinction between the factual and the normative, threatens to devolve into a “two world” metaphysics that is potentially incompatible with Kantianism. In fact, Lotze (Lask argues) opted precisely for such a two world theory, where what *is valid* is set over against what *is*, or *has being*. This dualism is unpalatable, since it would leave it unexplained how senses (i.e., the contents of our sentences) come to be true of what is, thus reigniting the question (famously posed by Kant in his 1772 letter to Herz) about how representations can relate to objects at all. Lask thus argued that Neo-Kantianism had to be completed by taking a Kantian “Copernican Turn”[^note-20] (Lask 1911: First Part, §1)[^lask-1911]. Just as Kant argued that the object must conform to our cognition of it, Lask holds that both the senses of our sentences and the objects that have being share a *form* (§2). The form of a sense is theoretical validity [*Gültigkeit*], and the form of an object is objectivity [*Gegenständlichkeit*]. The Copernican view, then, is that theoretical validity just is objectivity. The two world theory thus becomes a two element theory (§3). There is one realm (the realm of theoretical sense or being), within which we can distinguish a formal element and a material element. The formal element is validity, which is the subject matter of philosophy, while the material element is sensible. Validity, however, is not supersensible (such as the objects of dogmatic theology or cosmology would be), but rather “non-sensible”, since it is an element in the sensible objects of our experience.
 
-Last, it should be emphasized that for Windelband and the rest of the SW Neo-Kantians, the goal of the critical philosophy is to be an “all-encompassing philosophy of culture” (Windelband 1910)[^windelband-1910]. In particular, they wanted to expand Kant’s critical project to those areas of culture that Kant’s original draft of critical philosophy had neglected: the so-called “*Geisteswissenschaften*”, principally history.
+Last, it should be emphasized that for Windelband and the rest of the SW Neo-Kantians, the goal of the critical philosophy is to be an “all-encompassing philosophy of culture” (Windelband 1910). In particular, they wanted to expand Kant’s critical project to those areas of culture that Kant’s original draft of critical philosophy had neglected: the so-called “*Geisteswissenschaften*”, principally history.
 
 ### 3.2 Theory of Knowledge
 
 There are four fundamental features of the SW Neo-Kantians’ theory of knowledge: a normative theory of objectivity and objecthood; the act/content/object distinction; the rejection of the copy theory of knowledge; and a theory of what is given in perceptual experience. This section addresses each of these features in turn.
 
-#### Objectivity and Objecthood
+#### 3.2.1 Objectivity and Objecthood
 
 The central question that Rickert poses in his *The Object of Knowledge*, which is the most developed and thorough SW work in the theory of knowledge, is “What is the object of knowledge, which is independent of the subject, or in virtue of what does cognizing achieve objectivity?” (Rickert 1915: 1)[^rickert-1915]. In particular, Rickert is concerned with the “transcendence” of the object: that the object is an independent standard for knowledge, that it determines whether knowledge is true or objective. Rickert’s answer to these questions is that the object is a “transcendent ought” [*Sollen*], and not fundamentally a “transcendent being” [*Sein*] or “reality” [*Wirklichkeit*]. This is a distinctive view. It is, of course, a platitude that objects are normative in the sense that our beliefs about an object ought to be true of it. But a common view is that this normativity is derivative: our beliefs about an object *ought to be* a certain way, because the object itself *is* a certain way. On this common view, the object’s standing as a “transcendent ought” is grounded in its “transcendent being”. Rickert rejects this view. He argues that the only norms that can be derived from what is [*sein*], are conditional norms, to the effect that one ought to do such and such if one happens to will a certain thing—norms that are neither objective, nor independent of the subject. Such a view either undermines the theory of knowledge as a normative discipline (and truth as a value), or undermines objectivity (Rickert 1915: 281)[^rickert-1915]. Rickert therefore advocates upending the common view. He takes norms of cognition as basic and irreducible, and argues that the transcendent reality of objects is grounded in these irreducible cognitive norms.
 
@@ -160,13 +164,13 @@ In Lask 1911 and Lask 1912, Lask follows his teacher in talking of the object as
 
 The transcendent being of an object is no more derivative from the normativity of our claims about that object than the latter is on the former (Lask 1908)[^lask-1908]. Second, Lask argues that the object has a form and a matter, and that the form alone is what is valid. Thus the object is not itself a transcendent ought, but only its form is.[^note-21]
 
-#### Act, Content, and Object of Thinking
+#### 3.2.2 Act, Content, and Object of Thinking
 
 Lotze had distinguished psychology from the theory of knowledge (what Lotze calls “logic”) by distinguishing the acts of thinking, which are events and constitute the subject matter of psychology, from the contents of thinking, which are valid and constitute the subject matter of logic (Lotze 1874: §x; §332)[^lotze-1874]. This distinction was taken up and ramified by Rickert and Lask. Starting in the 1915 third edition of *The Object of Knowledge*, Rickert argued that the content [*Gehalt*] of a judgment had to be split up into two parts: the unreal [*unwirklich*], objective content [*Gehalt*], and the subjective, “immanent sense” [*Urteilssinn*] of the judgment. This immanent sense is distinct from the act of judging, which is “real” and the subject matter of psychology. Rickert calls the immanent sense “irreal” [*irreal*]. The immanent sense is the orienting of the subject toward the objective content (Rickert 1915: 164–167; Ch.3, §4)[^rickert-1915]. What Rickert means by this can be brought out by contrasting it with the objective content, which Rickert takes to be a whole composed of connected representations. For example, the three sentences “Is snow white?”, “Snow is white”, and “Snow is not white”, for Rickert all have the same objective content, since in all three the same representation (“white”) is predicated categorically of the same representation (“snow”). The difference is in the “immanent sense” of the sentences: the first sentence *questions* whether the content is true, the second *affirms* that the content is true, and the third *denies* that the content is true (Rickert 1915: 175; Ch.3, §6)[^rickert-1915]. Rickert’s distinction between immanent sense and objective content fits more naturally than does the simple act/content distinction with the SW conception of philosophy as the theory of values, and thus with their conception of the theory of knowledge as concerned with the *norm* of truth. After all, if theory of knowledge is concerned only with abstract, objective contents, then it is not clear why it would be any more normative than natural science. A science that isolates the laws of abstract things would seem just as descriptive as a science that isolates the laws of concrete things—as Husserl argued forcefully in *Logical Investigations* (Husserl 1900)[^husserl-1900]. Norms seem more suited for acts, not objective contents. But to swing in the opposite direction, and take theory of knowledge to concern acts of cognition wouldn’t help either, since the laws that govern the acts are just descriptive laws that predict what a psychophysical subject will think under certain circumstances. The theory of knowledge, however, can be normative if it concerns the element intermediate between acts and objective contents: it gives the norms for immanent senses, stances taken toward objective contents.
 
 A different kind of refinement of the act/content/object distinction appears in Lask’s 1912 *Die Lehre vom Urteil* (*The Doctrine of Judgment*).[^note-22] Lask wants a theory of judgment that recognizes that the object is the standard of truth; and that truth does not depend on the act of judging—just as anti-psychologism demands. Lask believes that the standard distinctions between act, content, and object do not fully recognize this. In particular, he rejects Rickert’s view that, in judging, a subject takes a stance with respect to the objective content. This is because Lask believes that the objective content is created by the act of judging, and so Rickert’s view has the unpalatable consequence that our acts of judging are about something that is created by our acts of judgment, thus violating the idea that our judgments answer to something prior to the act of judging. On the other hand, he cannot say that in judging, we judge the object itself, since all judgments have a structure (one thing is predicated of another), and the object, he argues, is an unstructured whole whose articulation into parts is a work of the mind. Lask therefore posits, in addition to the content of the judgment and the object itself, a third thing, which he calls the “primary object” (Lask 1912: Ch.1)[^lask-1912]. The primary object is a structured whole, which (as structured) is distinct from the object itself, but (as structured in a way that differs from the logical structures possessed by judgments) is distinct from the content of the judgment, as well. Judging is then a decision about whether the predication in the primary object is valid, and the content is the thought that the primary object is valid. The judgment thus aims to successfully “reproduce” or “rebuild” [*nachbilden*] in a structured form the originally unstructured object (Lask 1912: Ch.2, §1)[^lask-1912], and truth, as the adequate rebuilding of the object, becomes a kind of correspondence (Ch.2, §2).[^note-23]
 
-#### Rejection of the Copy Theory of Knowledge
+#### 3.2.3 Rejection of the Copy Theory of Knowledge
 
 Another idea, present in Lotze, though ultimately derived from Kant, is the rejection of the copy theory [*Abbildtheorie*] of knowledge. “Since the Critique of Pure Reason”, Windelband writes,
 
@@ -174,7 +178,7 @@ Another idea, present in Lotze, though ultimately derived from Kant, is the reje
 
 No knowledge, not even perceptual knowledge, is merely receptive, or a mirror, but is a product that results from the application of a priori forms to what is given. The explicit attack on the copy theory becomes more explicit in Windelband and Rickert’s writings over time: starting in the 1915 third edition of *The Object of Knowledge*, Rickert devotes a section (Chapter 2, section VI) explicitly to attacking the copy theory, and he devotes a late essay (Rickert 1934)[^rickert-1934] to what he sees as a revival of the errors of the copy theory in Heidegger. In the latter essay, Rickert attacks “theoretical intuitionism”, the idea that cognition [*Erkenntnis*] is no more than intuition [*Anschauung*], a passive reception of the object that is given to us. Such a view implies that cognition is simply a copy of the object, which resembles it. However, he argues that intuition, the passive reception of what is given, merely gives “*kennen*” (acquaintance with), and not true “*erkennen*” (cognizing). Cognition requires a “complete transformation of the given intuition through non-intuitive factors” (1934 [NKR: 391]).
 
-#### The Given
+#### 3.2.4 The Given
 
 Though the SW and Marburg school agree in their rejection of the copy theory, they take very different attitudes toward the distinction between intuitions and concepts, and toward the “given”. For the Marburg school, there is nothing given; the SW School argues only that knowledge is not a copy of the given, but requires a transformation of it. For the Marburg school, there is no distinction between intuitions and concepts; for the SW School, intuitions are irreducible to concepts. These two points are developed by Rickert. He holds that the content of a sensory consciousness, what is given in perception, is a “heterogeneous continuum” and an “unsurveyable manifold” (1915: 406–7; Ch.5, §5, “*Konstitutive Wirklichkeitsformen und Methodologische Erkenntnisformen*”). This multiplicity of content in perception can only be felt [*Erlebnis, Gefühl*], since it would be an infinite (and so impossible) task to express this content in conceptual form (1915: 139; Ch.3, section 1, “*Das Erkennen als Vorstellen*”). So cognition cannot be a reproduction, or mirror, of what is given; the concept cannot be a reproduction of the intuition. Rather, concepts are always general, and overcome the multiplicity of the content of sensory consciousness by leaving out content that is present in intuition (Rickert 1902: Ch.1, §1)[^rickert-1902]. This idea is further developed by Lask (1911)[^lask-1911]. He argues that a theoretical sense (e.g., the sense of this or that sentence) is composed of matter and form, that the form of the sense is validity, while the matter is the “non-valid sensible”, or “alogical content”. This material matter, though it can be taken up into a concept as its matter, is not itself conceptual, or reducible or transformable into what is conceptual. The sensible content (i.e., the content of a sensory consciousness) is “something irrational” or “foreign to meaning”, and can only be passively taken in, felt, and intuited (Lask 1911: 415–417; First Part, §3)[^lask-1911]. The sense of a sentence does not mirror or copy the sensory given: the sensory given is its matter. Lask summarizes the difference between the Marburg view and this conception as a distinction between “panlogicism” (the view that all content is conceptual content—the kind of content that is the subject matter of logic) and “panarchy of logos” (his view that all content, even sensory content, can be the matter for conceptual form, without being reduced to it) (Lask 1911: 426; Second Part, Ch.1, §3)[^lask-1911].
 
@@ -194,6 +198,80 @@ As Rickert’s title emphasizes, he conceived of history as a logical notion, as
 
 When Rickert insists that concepts of historical individuals are formed through employing principles of selection that are universally valid, he is bringing into the philosophy of history the characteristic SW distinction between fact and value. The principles of selection are given by values. The Koh-i-noor diamond is a historical individual because it is widely held to be uniquely beautiful, and it forms a central part of the crown jewels of the British monarch; it is thus related, say, to the values of beauty, social order, and national identity.[^note-31] Rickert therefore concludes that “the claim that historical concepts have an unconditionally general validity presupposes the acknowledgment of unconditionally general values” (Rickert 1902: 360)[^rickert-1902]. The SW view of history thus attempts to thread the needle between positivism and more radical forms of historicism: it makes history an autonomous science, without falling into relativism. (Clearly, in arguing that the concepts of history are objectively valid, despite the fact that history does not include universal laws, the SW Neo-Kantians are rejecting the Marburg view that objective validity depends on laws. This is a paradigm case where their differing conceptions of objective validity, as normative or nomological, are brought to bear.) Indeed, Rickert claims that there are certain a priori conditions of history, just as Kant had claimed in the first *Critique* that there are certain a priori conditions for natural science. It is a priori that every historical individual is value-relevant. It is also a priori that there are certain values, such as beauty or social order, that are universally valid. Inasmuch as a *culture* is a collection of values, or value-relevant individuals, the most apt way of characterizing the subject matter of a science like history is as a *science of culture*, as opposed to a science of mind (*Geisteswissenschaft*).[^note-32]
 
+## 4. Reception and Legacy
+
+### 4.1 Reception and Legacy of the Southwest School
+
+The SW Neo-Kantians’ chief contemporary rival was Wilhelm Dilthey. Already in 1883, in his *Introduction to the* Geisteswissenschaften, Dilthey had expressed the need for a Francis Bacon of the sciences of society and its history (Dilthey 1883, I.3)[^dilthey-1883]. His own work has as its task “developing an epistemological foundation of the human sciences… The accomplishment of these tasks could be designated the Critique of Historical Reason, i.e. a critique of the capacity of man to know himself and the society and history which he has produced” (I.116). As in Windelband 1894, Dilthey argues that these sciences differ fundamentally from natural sciences. However, from Windelband’s point of view, Dilthey’s way of drawing the distinction entails an objectionable foundation for the cultural sciences in psychology. As Dilthey wrote, the “central task of the *Geisteswissenschaften*” is the “analysis” of “facts of consciousness in inner experience” (I.xviii). The ground of the independent status of the sciences of human society and its history is the fact that “inner experience” is distinct and incommensurable with the sense experience that grounds the natural sciences (I.9). Indeed, the unique kind of certainty of inner experience makes it possible for the *Geisteswissenschaften* (the “mental” or “human sciences”) to achieve a certainty that the natural sciences cannot (I.119).
+
+As Dilthey’s thought develops in the coming decades, his conception of the foundations and distinctness of the human sciences evolves in ways that make it less susceptible to the SW Neo-Kantian critique that the cultural sciences cannot be grounded in psychology, since the latter is just as nomothetic as any other natural science. In Dilthey 1894, Dilthey presents a kind of psychology, which he calls “descriptive and analytic psychology,” which differs fundamentally from the natural sciences. Psychology done on the model of the natural sciences, which he calls “explanatory psychology,” seeks to explain facts of psychic life by placing them into a causal nexus, on the basis of experiment and the application of mathematics through measurement. For it, the psychological data are isolated representations, which then are connected together into a causal system through the addition of hypotheses. Descriptive and analytic psychology, on the other hand, has as its goal not explanation, but understanding (*verstehen*). It eschews experiment and the application of mathematics. For it, psychic life is given originally as a unity, without the superaddition of hypotheses. Just as mathematics is the foundation for the natural sciences, descriptive and analytic psychology is the foundation of the human sciences (Dilthey 1894, V.193)[^dilthey-1894].
+
+Once we have this distinction in kinds of psychology, Dilthey argues that the independence of the theory of knowledge from psychology — maintained by representatives of “the Kantian school” — dissolves. Theory of knowledge is independent of explanatory psychology, not of descriptive psychology (V.148). In Dilthey 1895-6, he gives an extended criticism of Windelband’s 1894 essay “History and Natural Science.” Among other criticisms, he draws on the holistic character of psychic life to question Windelband’s distinction between idiographic and non-idiographic sciences. Just as all of psychic life is given as a whole, and the atomistic representations of explanatory psychology are hypothetical abstractions, so too is the historical individual always part of a whole society, and an isolated individual just an abstraction. As he had put it in 1883: “man as a fact prior to history and society is a fiction of genetic explanation; the human being which a sound analytic science takes as its object is the individual as a component of society” (Dilthey 1883, I.31-2)[^dilthey-1883].
+
+In writings from the last years of his life, Dilthey’s account of the independence of the human sciences gives prominence to the triad: lived experience (Erlebnis) — expression —understanding (Dilthey 1910a, 1910b)[^dilthey-1910a][^dilthey-1910b]. *Lived experience* is what one “lives through”: it is the given connected whole of one’s thoughts, feelings, and actions. It is always connected through time and oriented toward the future through hopes, plans, and intentions. It is always of myself as part of a social whole — a society . My lived experience is then *expressed* in actions, writings, and material effects that others in my society (and historians and those studying society) can observe through their senses. *Understanding* is then the process, which may be slow and careful, whereby one comes to know another’s lived experience through what they express (in concert, of course, with additional supplemental knowledge from the sciences). The highest form of understanding, though not always obtainable, would be for the historian to “transpose” the psychic life of the historical subject — to “re-create” or “re-experience” their lived experience (1910b, VII.214).
+
+This mature account poses new challenges to Windelband and Rickert. *Erlebnis*, as an originally given sum total of thoughts, feelings, and actions, is neither an experience of facts nor of values, but a whole involving both. What is experienced in *Erlebnis* — Life (Leben) — is a foundational and given whole, more fundamental than the norms, values, and individuals of the Neo-Kantians. Furthermore, the process of *verstehen* typically requires drawing on prior knowledge of history and society — introducing an inescapable interpretive circle. Trying to escape this circle by invoking eternally valid norms, as the SW Neo-Kantians do, is futile (1910b, VII.262). This mature account of the human sciences, as grounded in understanding, is also less subject than Dilthey’s earlier view to the SW Neo-Kantian critique of psychologism. In fact, Dilthey came to deny that one’s knowledge of oneself differs in kind from the knowledge of others. Self-observation of my own mind is not sufficient: I come to know even myself only through *understanding* (Dilthey 1910a, VII.86-7)[^dilthey-1910a].
+
+Opposition to psychologism about logic became the near consensus among German philosophers after **Husserl**’s *Logical Investigations* (1900-1), the first volume of which contains his famous refutation of psychologism (Kusch 1995)[^kusch-1995]. The book’s polemic served as the locus of the debate over psychologism, much to the frustration of some of the Neo-Kantians, whose attacks on psychologism appeared two decades earlier. Natorp, in his review (Natorp 1901)[^natorp-1901], claimed that many of Husserl’s arguments had appeared already in Natorp 1887, and later said that the Neo-Kantians had nothing to learn from Husserl’s criticisms (Natorp 1912a, 183)[^natorp-1912a]. Indeed, many of Husserl’s arguments were in fact quite similar to arguments that had earlier appeared in Neo-Kantian papers such as Natorp 1887 and Windelband 1883: for instance, those that relied on an act/object distinction, the objectivity of logic (as opposed to the subjectivity of psychology), and the distinction between genetic accounts and justifications. Similar comments apply to Gottlob Frege’s famous arguments against psychologism in *Foundations of Arithmetic* (1884) and *Basic Laws of Arithmetic*, vol.1 (1893). Arguments now often associated with Frege had appeared in the Neo-Kantians: for instance, those that rely on the objectivity of contents, the normativity of logic, logic’s concern with truth (as opposed to psychology’s concern with taking-to-be-true), or the generality of logic. Despite the precedence of the Neo-Kantians, later philosophers tend to associate anti-psychologism with Husserl and Frege (e.g. Dummett 1993/6)[^dummett-1993]. There is, however, one divergence between SW Neo-Kantian anti-psychologism and Husserl’s and Frege’s: neither Frege (1893, xv) nor Husserl (1900-1, §16) considered the SW Neo-Kantian distinction between the normative and non-normative to be of fundamental importance in demarcating logic from psychology. Indeed, Husserl claimed that logical norms must be derived from logic as a non-normative theoretical science.
+
+The relation of Husserl’s phenomenology to Neo-Kantianism is complex, especially since Natorp, Rickert, and Cassirer’s views evolved after the Great War partly in response to Husserl’s views. (For overviews, see Luft 2009, Luft 2018, Staiti 2013)[^luft-2009][^luft-2018][^staiti-2013][^luft-2013]. Husserl presented an extended criticism of Rickert and Windelband in a lecture course from 1927 (Husserl 2001, §§15-16, 78-100)[^husserl-2001]. Similar to Dilthey’s criticism that Rickert and Windelband have no place for *Erlebnis* in their account of history, Husserl argues that Rickert’s conception of history comes too late: it passes over an investigation into the more fundamental lifeworld and “world-experience” [Welterfahrung] that are the basis for the valuing and conceptualizing that Rickert believes constitutes history.
+
+Heidegger completed his Habilitation, on “The Doctrine of Categories and Meaning in Duns Scotus”, under Rickert in 1915. He served as Husserl’s assistant from 1919-1923, which accelerated his drift away from Rickert’s philosophy. Already in 1919, Heidegger gave a lecture course (Heidegger 2000)[^heidegger-2000] on “a phenomenological critique of transcendental philosophy of value,” with detailed critical discussion of Rickert and Windelband, as well as Cohen. *Being and Time* (1927) presents a fundamental critique of the SW Neo-Kantian fact/value distinction. Entities that are ready-to-hand (as opposed to merely present-to-hand) have a kind of being that is prior to and more fundamental than the distinction between the value-free and the value-laden. Indeed, the very idea of Dasein as Being-in-the-world highlights a kind of being that is prior to the later abstractions that give rise to the distinction between a world of facts and a world of values. But Heidegger’s most fundamental objection is that the Neo-Kantians conception of philosophy is too narrow, and they never raise the question that matters most: the question of being.
+
+One of the most famous events in early twentieth century German philosophy was the debate between Cassirer and Heidegger in Davos. A widely-held subsequent narrative had it that Heidegger won the debate, marking the symbolic end of the Neo-Kantian era in German philosophy and the ascendancy of the new kinds of questions and methods posed by Heidegger (Gordon 2010; Safranski 1999, chapter 11)[^gordon-2010][^safranski-1999]. The topic of the symposium was the Kantian question "What is man?” The debate centered on the interpretation of Kant, and gave Heidegger the opportunity to challenge what he took to be the narrow Neo-Kantian conception of philosophy and the Kantian project. Heidegger’s Kant interpretation was presented systematically later that year in *Kant and the Problem of Metaphysics*. For Heidegger, the temporality of Dasein is different from, and more fundamental than, the kind of temporality studied in mathematical natural science. Heidegger reads Kant’s schematism as concerned with Dasein’s temporality, and not as concerned with the kind of temporality of Newton’s physics, as a Neo-Kantian’s reading of the chapter would have it (§§19-23); and he reads the imagination, concerned with transcendental time determination, as the “common root” of sensibility and understanding (§28-31). It does not take away from the historical importance of the Davos debate to point out that Cassirer, having developed earlier in the decade the project of the philosophy of the symbolic forms, did not then represent the kind of “Neo-Kantianism” that Heidegger was attacking (if ever he did).
+
+Michael Friedman’s book *A Parting of the Ways* (2000) locates the origin of the 20th century split between so-called “continental” and “analytic” philosophy in the Davos debate. In attendance was a young Rudolf Carnap, representing the emergent “analytic” tradition; Heidegger, the “continental”; and Cassirer, the representative of Neo-Kantianism, as the last common ancestor of the emerging rival traditions. This 1929 debate marked one of the last times that representatives of logical empiricism, phenomenology, and Neo-Kantianism could conceive of themselves as part of a common philosophical community.
+
+One core commitment of the members of the Vienna Circle was the unity of science (Carnap, Hahn, and Neurath 1929)[^carnap-1929], which was directly incompatible with the Southwest Neo-Kantian thesis that the natural and cultural sciences have opposed methodologies. According to Otto **Neurath**
+
+> The members of the Vienna Circle (Moritz Schlick, Rudolf Carnap, … , Otto Neurath and others) are working out a ‘Logical Empiricism’. … [A]ll the sciences are treated uniformly. … The task of this movement is unified science and nothing less. … There is only one kind of science; the separation into ‘natural sciences” and ‘mental (moral) sciences’, which in any case plays a minor role outside Germany, is not elicited by any practical or theoretical considerations within the framework of unified science. The demand for this separation comes mostly from metaphysical groups. (Neurath 1931b, 52, 56)[^neurath-1931b]
+
+In fact, Neurath explicitly criticized Rickert and the “Neo-Kantians of the Heidelberg school” for undermining unified science (1931a, 357; 1931c, 77; 1936, 508). For Neurath, the Neo-Kantian distinction between two kinds of sciences was an effect of a prior “metaphysical” (and so illegitimate) distinction between values and facts. The role of values in determining the subject matter of history is an irrelevant fact about the historian and “they enter the totality of scientific statements as little as does a good cup of coffee which also furthers a scholar in his work” (1931a, 357). Neurath’s alternative is “physicalism,” according to which the language of physics — the language that refers only to things in space and time — is the universal language of science (1931a, 1931b, 1931c; cf. Carnap 1932a)[^carnap-1932a]. Statements that are not expressible in the physical language, including those of the Neo-Kantians, are nonsense. For physicalism, psychology becomes behaviorism (cf. also Carnap 1932b)[^carnap-1932b]; “sociology,” which subsumes history, political economy, and all of the “cultural sciences,” is “social behaviorism.” Sociology, like any science, makes testable predictions, using sociological laws expressible in the universal physical language (1936). The best example of “empirical sociology” is Marxism (1931a, §IV, §VI), which is unmetaphysical and physicalist, and makes testable empirical predictions. Neurath recognized that the task of unifying the language of sociology with the physicalist language of unified science was incomplete and difficult. The execution of the task requires a “constitution theory,” such as the *Aufbau* theory that Rudolf **Carnap** sketched in Carnap 1928. The *Aufbau* project is in service to unified science (Carnap 1928, §179)[^carnap-1928] by providing a universal language and rules for translating every sentence of total science — including sentences about “cultural objects” (§§150-2) — into it.
+
+In Anglophone philosophy of history, a widely discussed defense of the Mill/Comte view that the natural and cultural sciences have a common methodology was given by Carl Hempel’s 1942 paper “The Function of General Laws in History.” The classic reply to Hempel is **Collingwood’**s 1946 *The Idea of History*, which in opposing positivism sounds a familiar Neo-Kantian theme. However, in its characterization of history as “the study of the mind” and its theory of historical “re-enactment,” Collingwood’s book is closer to Dilthey than to Neo-Kantianism, and not surprisingly the book contains sustained criticism of Windelband and Rickert. More sympathetic to Windelband and Rickert is another mid-century Anglophone classic in the philosophy of history, W. H. Walsh’s 1951 *Philosophy of History.*
+
+Perhaps the most significant influence of SW Neo-Kantianism on subsequent thought was indirect, through their influence on **Max Weber,** who in Fred Beiser’s words “combined the historical breadth of Dilthey with the philosophical depth of Rickert” (Beiser 2011, 514)[^beiser-2011]. Weber himself was close personally and intellectually with Rickert (Oakes 1988)[^oakes-1988], and though he was not a Neo-Kantian (as Rickert himself admits in the preface to the 3rd and 4th edition of Rickert 1902)[^rickert-1902], Weber himself emphasized the influence “particularly of Rickert” (1904/1949, 50). In his methodological writings he situated himself between positivists and intuitionists such as Croce in a Neo-Kantian way. Against positivism, he agreed with the SW Neo-Kantians that history and natural science differ fundamentally in their methods; against the intuitionists, he drew on Neo-Kantian epistemological theses, such as the rejection of the “copy theory” of knowledge (Weber 1903-6/1975, 168-9)[^weber-1903]. (The significance of the Neo-Kantian influence on Weber is controversial: for a defense see Beiser 2011, chapter 13)[^beiser-2011].
+
+### 4.2 Reception and Legacy of the Marburg School
+
+Among the sharpest contemporary critics of Marburg Neo-Kantianism was Leonard **Nelson** (1882-1927), who proposed reviving the philosophy of Jakob Fries (see the Supplement on Precursors). In his 1904 “The Critical Method and the Relation of Psychology to Philosophy” and related works, Nelson gives a fiery defense of Fries’s distinctive form of “psychologism” and a polemic against the anti-psychologistic turn that Cohen had initiated. According to Nelson’s “Neo-Friesianism,” the critical or “regressive method” is actually a psychological method that relies on empirical self-observation (Nelson 1904, §14)[^nelson-1904]. Starting from the everyday cognitions that we instinctively trust or take as reliable, the mind’s own (empirical) self-observation enables us to bring the synthetic a priori metaphysical principles to clear consciousness — to make them explicit to conscious awareness (§2). These metaphysical principles are the expressions of “immediate non-intuitive cognitions of reason” (§10). The psychological process of identifying them is their “deduction,” but not their justification. As immediate cognitions, they have no justification outside of themselves; the principle of “self-trust of reason” [Selbstvertrauen der Vernunft] tells us to believe these principles and not to seek a proof or demonstration of them. Clearly, the method of immediate self-observation and the positing of immediate non-intuitive cognitions of reason is diametrically opposed to Cohen’s idea that theoretical philosophy begins with the fact of science. But for Nelson, the Marburg transcendental method is itself dogmatic since it accepts mathematical natural science as an authority against our ordinary instinctive beliefs and psychological self-observations. Not surprisingly, this polemic occasioned responses: for example, Cassirer 1906b, one of his earliest published works.
+
+Though Nelson tried to keep its candle lit, the overwhelming majority of German philosophers and logicians considered psychologism about logic to have been effectively snuffed out after Husserl’s *Logical Investigations* (1900-1), the first volume of which contains his famous refutation of psychologism. (For more on **Husserl** and Neo-Kantianism see the above section on the reception and legacy of the SW Neo-Kantians.)
+
+The relationship between the Marburg Neo-Kantians and the logical empiricists is complex. Cassirer himself believed that he was closer to them intellectually than to any other contemporary philosophers:
+
+> In "worldview," in what I see as the ethos of philosophy, I believe that I stand closer to the thinkers of the Vienna Circle than to any other "school" – The striving for determinateness, for exactitude, for the elimination of the merely subjective and the "Philosophy of feeling"; the application of the analytic method, strict conceptual analysis – These are all demands that I recognize completely.
+
+Among the logical empiricists, Cassirer was closest personally to Hans **Reichenbach**, who was effectively Cassirer’s student in Berlin (though not officially, because anti-Semitism precluded Cassirer from a professorship). Their surviving correspondence shows a close personal and professional relationship from Reichenbach’s student days in 1913 up to their relocations to America in the 1940s, with Cassirer attempting repeatedly to find employment and publication venues for Reichenbach’s work (Heis 2013)[^heis-2013]. Their intellectual relations were equally close. In his 1936 paper “Logical Empiricism in Germany,” Reichenbach wrote:
+
+> The program for a philosophical method in the form of an analysis of science was first published, within the context of the movement under discussion, by the author in 1920. What he demanded was the introduction of a method of analysis of science (wissenschaftsanalytische Methode) into philosophy. This was opposed to the Kantian conception of philosophy as a method of establishing conclusions by an analysis of “reason.” It was maintained that the Kantian method at its best was nothing else than an analysis of Newtonian mechanics in the guise of a system of pure reason. According to the new view put forward, “reason” was to be grasped only in the concrete form of scientific statements […] Advancing immediately to realize this program, the present writer entered into a detailed analysis of Einstein’s theory. (Reichenbach 1936, 142–3)[^reichenbach-1936]
+
+Clearly the “Kantian method at its best” is just what the Marburg Neo-Kantians called the “transcendental method”! Not surprisingly, Reichenbach acknowledged his debt to Marburg Neo-Kantianism and Cassirer (e.g. Reichenbach 1920, 114; Neurath 1930, 312)[^neurath-1930][^reichenbach-1920].
+
+The influence of Marburg Neo-Kantianism is most apparent in Reichenbach’s first book on general relativity, *Relativity and A Priori Knowledge* (1920), which presents a conception of the a priori as relativized and constitutive. In agreement with the Marburg conception, the a priori is not apodictic, certain, or “eternally true,” — instead, a priori principles “constitute the world of experience” (Reichenbach 1920, 77)[^reichenbach-1920]. These principles can change as theories do; they make it possible to coordinate mathematics with what is empirically observable. It is then the task of “analysis of science” to identify these principles (the “axioms of coordination”) successfully.
+
+In his review of Reichenbach 1920 and Cassirer 1921, Moritz **Schlick** argued that Reichenbach’s "axioms of coordination" are better understood simply as conventions (in Poincaré’s sense), and thus as *analytic* a priori principles. “I see the essence of the critical viewpoint in the claim that these constitutive principles are synthetic a priori judgements, in which the concept of the a priori has the property of apodeicticity (of universal, necessary and inevitable validity) inseparably attached to it” (Schlick 1921, 323)[^schlick-1921]. Schlick argued that, as soon as the a priori is relativized and allowed to change over time, it ceases to differ in any interesting way from conventions. If Neo-Kantianism is to survive in the face of general relativity, it needs to identify “synthetic propositions of absolutely necessary validity for all experience” (Schlick 1921, 325)[^schlick-1921]. But what, Schlick asks, are these propositions? Of course, Schlick knew well that this is a demand that Marburg Neo-Kantianism, Cassirer, and Reichenbach rejected. But this just shows, Schlick argues, that Kantianism has been so watered down as to differ from conventionalism in name only. Reichenbach was persuaded, and his well known 1928 *Philosophy of Space and Time* is the classic defense of conventionalism. (Whether the Neo-Kantian character of the a priori survived the terminological switch to “conventions” is a topic of dispute: see e.g. Coffa 1991 and Friedman 1999.)[^coffa-1991][^friedman-1999] It was through Schlick’s influence that the philosophy of the Vienna Circle and of Logical Empiricism came to be understood as the rejection of “Kantianism,” of the possibility of the “synthetic a priori” (e.g. Carnap, Hahn, and Neurath 1929, 308)[^carnap-1929].
+
+**Carnap** took classes as a student with Rickert and Bruno Bauch (1877-1942), a Neo-Kantian who drew on ideas from both the SW and Marburg schools. He completed his dissertation, *Space: A Contribution to the Theory of Science*, in 1921 under Bauch. There are clear Neo-Kantian aspects in Carnap’s *Aufbau*, which Carnap published seven years after *Der Raum*. One of the goals of the book is to show how an intersubjective, objective world can emerge from the introduction of mathematical structure into experience (Carnap 1928, §2)[^carnap-1928]. In the quotation from Cassirer reproduced a few paragraphs earlier, Cassirer says that he and the members of the Vienna Circle share a striving for exactitude, for the elimination of the merely subjective, and the application of the “analytic” method. All of these features are present in the *Aufbau*, and it is not surprising that Carnap himself plays up the relationship between his project and Marburg Neo-Kantianism (e.g. §5, §75). (The depth of Neo-Kantian influence on the *Aufbau* is controversial: see e.g. Richardson 1998.)[^richardson-1998] This Neo-Kantian influence arguably continues to the later Carnap: the rules of his various linguistic frameworks, which make possible the meaningfulness of (“internal”) statements that would otherwise be meaningless, can be readily seen as the heir of the Marburg Neo-Kantians’ dynamic but relative a priori principles, which provide the semantic function of making our scientific representation of the natural world possible.
+
+However, a comparison of the *Aufbau* with Cassirer 1910 and Natorp 1910 demonstrates also the profound differences. Though Cassirer and Natorp strove for philosophical exactitude, and they spoke about modern mathematics and the new logic, they did not *use* it in their philosophical work, and there is nothing like a step-by-step construction of a physical object from a primitive relation using Russell’s type theory. As the notion of “exactitude” differs between them, so too does “analysis.” The “Vienna Circle” pamphlet points to Carnap’s constitution theory as a paradigm of “the method of logical analysis,” which is the distinguishing feature of their new empiricism (Carnap, Hahn, and Neurath 1929)[^carnap-1929]. Now, the *Aufbau* gives a “logical” analysis of science through the application of the new mathematical logic. The Marburg analytic method is an investigation of the “logic” of the sciences in the sense of Kant’s transcendental logic: it articulates the a priori conditions of the sciences. The largely historical method of argumentation in Cassirer, Natorp, and Cohen thus stands in strong contrast to the mathematical-logical style in the *Aufbau* and subsequent writings. Similar remarks apply to Reichenbach’s “method of the analysis of science,” which is an analysis that *uses* mathematics; it doesn’t just give an analysis *of* mathematics.
+
+In the 1920s, Cassirer broadened his philosophy into a philosophy of symbolic forms (Cassirer 1923-1929)[^cassirer-1923][^cassirer-1923-2][^cassirer-1929] in a three volume work on the symbolic forms of language, myth, and science. As Cassirer explained the project in the introduction to the first volume:
+
+> the critique of reason becomes a critique of culture. It seeks to understand and demonstrate how the content of culture, insofar as it is more than a merely individual content, insofar as it is grounded in a general principle of form, presupposes an original act of spirit. (Cassirer 1923/2019, 9)[^cassirer-1923][^cassirer-1923-2]
+
+The idea that philosophy should be a philosophy of culture is not new for the Neo-Kantians: that had been their view all along. But there are certainly novel aspects of the philosophy of symbolic forms. Cohen and Natorp tended to organize their reflections on culture around the tripartite Kantian division of theoretical cognition, ethics, and aesthetics. Cassirer’s list of symbolic forms is intentionally open-ended, including myth, language and natural science, but also religion, art, and whatever other symbolic form human culture may take on over time. What’s more, each of these symbolic forms has a structure akin to the form of experience from the first *Critique:* for each of the symbolic forms, there is a new kind of object, whose form depends on its respective symbolic form. Scientific objects, aesthetic objects, objects of myth, etc. are each formed through the acts of the human spirit that are distinctive of that form. Thus, the categories of space, time, number, cause, substance take different shapes in each of these areas of human culture: the time of myth is not the time of science; the causation in myth is not the causation in language, etc. Cassirer himself presents his philosophy of symbolic forms as a continuation and expansion of Neo-Kantianism (Cassirer 1929, Cassirer 1936b)[^cassirer-1929][^cassirer-1936b]. This continuity thesis has been controversial, with some commentators (e.g. Lofts 2000)[^lofts-2000] emphasizing the break with Marburg Neo-Kantianism, and others (e.g. Luft 2015, Matherne 2021)[^luft-2015][^luft-2015-2][^matherne-2021][^luft-2015-3][^luft-2015-4] emphasizing the continuities.
+
+For Cassirer, none of the symbolic forms are reducible or derivable from one another. This pluralism sits uneasily with the classic Marburg view that scientific cognition has a uniform character, and sits more easily with the SW Neo-Kantian idea that the natural and cultural sciences are distinct in kind. Cassirer came to grant that the Neo-Kantianism of Cohen and Natorp erred by presenting a theory of cognition that is true only of mathematical natural science as if it were true of the whole of science, and grants to Rickert and Windelband that the method of history differs fundamentally from mathematical natural science (Cassirer 1950, 11)[^cassirer-1950]. Elsewhere, Cassirer directs the same line of attack against the unified science of the Vienna Circle, specifically targeting the physicalism and behaviorism that Carnap briefly endorsed in the early 1930s (Carnap 1932a, 1932b)[^carnap-1932a][^carnap-1932b]. He rejects Carnap’s assertion that the only objects are objects of physics, and that the concepts of every science must conform to the model of scientific concepts from physics (Cassirer 1999, 6-7)[^cassirer-1999]. If in fact philosophy were nothing but critique of cognition, and if cognition were limited only to the cognitions of “exact” science, then in fact the language of physics would have to be the universal language of science, and anything not expressible in that language would be nonsense (Cassirer 1942, 41-2)[^cassirer-1942]. But it is the chief claim of the philosophy of symbolic forms that philosophy and cognition are not so limited.
+
+Cassirer developed these ideas systematically in his 1942 book *The Logic of the Cultural Sciences*. He argues against Carnap, and implicitly against his former teachers, that physicalist language could never express the “meaning” of historical actors, events, and objects. Drawing on ideas from Dilthey and Husserl, he denies that the only kind of perception is “thing-perception”: there is also “perception of expression” – perception of emotions or cultural meanings (1942, 34-55). This undermines the motivation for physicalism about psychology (e.g. the behaviorism of Neurath and Carnap 1932b)[^carnap-1932b] and physicalist models of the cultural sciences. Though he provides no single criterion to distinguish the cultural sciences from the natural sciences, Cassirer investigates various differences. For example, the cultural sciences develop concepts of style or form (for example the style of perspective painting), as opposed to the concepts of things or concepts of cause that predominate in the natural sciences.
+
+The Marburg Neo-Kantians were political liberals and socialists, proponents of liberal democracy in opposition to German conservatives, and (generally) cosmopolitans in opposition to nationalism. In a way reminiscent of Lange, they expressed an opposition to unfettered capitalism and a vision for the working class that served as an alternative to the Marxist vision (Widmer 2024)[^widmer-2024]. Marburg liberalism and socialism was not shared by all of the Neo-Kantians. Rickert later in life became a supporter of the Nazis (Fulda 2026)[^fulda-2026], as did Bruno Bauch. Bauch had been forced to resign from his editorship of *Kant-Studien* and his position in the Kant-Gesellschaft after writing the anti-semitic paper “On the Concept of the Nation” in *Kant-Studien* (Sluga 1993, pp.84-5)[^sluga-1993]. He then founded a rival philosophical society, the Deutsche Philosophische Gesellschaft, to promote German (as opposed to Jewish) philosophy, and he was an early and enthusiastic supporter of the Nazis. Rickert himself joined Bauch’s DPG, as did Bauch’s senior colleague at Jena, Gottlob Frege (Sluga 1993, chapter 4)[^sluga-1993]. Many Neo-Kantians, especially the Marburg Neo-Kantians, were Jewish. Cohen was a public opponent of anti-Semitism, from his earliest years (e.g. Cohen 1880)[^cohen-1880] until the end of his life (e.g. Cohen 1915)[^cohen-1915] – in addition to being one of the most important Jewish thinkers of the twentieth century (e.g. Cohen 1919)[^cohen-1919].
+
+Cassirer’s 1932 book *The Philosophy of the Enlightenment* was written in the face of the Nazis’ rapid rise to power. The book defends Enlightenment values such as the right and dignity of individuals, the authority of reason, and democratic governance, emphasizing the roots of these ideas in Kant – in opposition to the German nationalist criticism that these were not authentically German ideas. Famously, his late work *The Myth of the State* (1946), published posthumously in English, diagnosed the rise of Nazism partly in the historical return to dominance of the symbolic form of myth, which, as a symbolic form, is always present in the human being as an *animal symbolicum* (Cassirer 1944)[^cassirer-1944].
+
+As explained in the previous section, Heidegger’s Kant book (1929) was an influential interpretation of Kant sharply opposed to the Neo-Kantian reading. In the Anglophone literature, Neo-Kantian interpretations of Kant were ascendant in the mid-twentieth century. H.J. Paton’s 1936 *Kant’s Metaphysics of Experience* followed the Neo-Kantians in rejecting psychological readings of Kant, including psychological interpretations of Kantian a priority. Paton, who knew the German Neo-Kantian literature well, was thus opposed to standard early twentieth century Anglophone Kant commentators, who read Kant in a psychological and even phenomenalist way. Another anti-psychological and anti-metaphysical reading of the first *Critique* that focused, as the Neo-Kantians did, on Kant’s conception of experience is Strawson’s famous 1966 *Bounds of Sense.* Other mid-century readings of Kant that emphasized his conception of experience include that of Wilfrid Sellars, whose famous Kantian-inspired attack against the “given” is strikingly reminiscent of the Marburgers’ earlier polemic.
+
 ## References（引用注释）
 
 > 原文参考文献已转为脚注引用：文内“作者-年份”引用组后附 [^key] 标记，完整条目见本文末脚注定义。
@@ -208,7 +286,7 @@ When Rickert insists that concepts of historical individuals are formed through 
 
 ## Academic Tools
 
-> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=neo-kantianism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/neo-kantianism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=neo-kantianism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/neo-kantianism/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=neo-kantianism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/neo-kantianism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=neo-kantianism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/neo-kantianism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -219,11 +297,11 @@ When Rickert insists that concepts of historical individuals are formed through 
 * [The International Ernst Cassirer Society](http://www.ernst-cassirer.org/)
 * [Helmut Zenz’s collection: Heinrich Rickert im Internet](https://archive.fo/75Z2L)
 * [Heinrich Rickert: Sämtliche Werke](https://www.degruyter.com/view/serial/476909), from DeGruyter Press
-* [Vol 6.3 of *Journal for the History of Analytical Philosophy*](https://jhaponline.org/jhap/issue/view/345), dedicated to Neo-Kantianism and Analytic Philosophy
+* [Vol 6.3 of *Journal for the History of Analytical Philosophy*](https://jhaponline.org/jhap/issue/view/345), dedicated to Neo-Kantianism and Analytic Philosophy
 
 ## Related Entries
 
-[Cassirer, Ernst](../c/cassirer.md) | [Cohen, Hermann](../c/cohen.md) | [general relativity: early philosophical interpretations of](../g/genrel-early.md) | [idealism](../i/idealism.md) | [Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: transcendental arguments](../k/kant-transcendental.md) | [Lotze, Hermann](../h/hermann-lotze.md) | [Natorp, Paul](../n/natorp.md) | [psychologism](../p/psychologism.md) | [Rickert, Heinrich](../h/heinrich-rickert.md)
+[Cassirer, Ernst](../c/cassirer.md) | [Cohen, Hermann](../c/cohen.md) | [general relativity: early philosophical interpretations of](../g/genrel-early.md) | [idealism](../i/idealism.md) | [Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: transcendental arguments](../k/kant-transcendental.md) | [Lotze, Hermann](../h/hermann-lotze.md) | [Natorp, Paul](../n/natorp.md) | [psychologism](../p/psychologism.md) | [Rickert, Heinrich](../h/heinrich-rickert.md) [Windelband, Wilhelm](../w/wilhelm-windelband.md)
 
 ## Notes（原文脚注）
 
@@ -293,27 +371,53 @@ This defining claim can again be extracted from Kant’s discussion of “consci
 
 [^note-32]: Rickert believes that the notion of a value-relevant historical individual explains why it seems natural to distinguish history from natural science in terms of *Geist* or mind. Any historical individual (whether it be a particular human, like Caesar, or not) is part of a wider historical nexus, which inevitably will include human subjects. Since the values employed by the historian are universally valid, this means that any historical individual will be part of a historical nexus that includes humans who value that individual. But valuing can only be done by minds. This explains the sense in which history is about what is mental. Still, though, Rickert argues that the truly important aspect of an historical individual is not that it is thought about by a mind, but that it is valued.
 
-[^cassirer-1906]: Cassirer, Ernst, 1906, *Das Erkenntnisproblem in der Philosophie und Wissenschaft der neueren Zeit. Erster Band*, Berlin: Bruno Cassirer.
+[^cassirer-1906a]: Cassirer, Ernst, 1906a, *Das Erkenntnisproblem in der Philosophie und Wissenschaft der neueren Zeit. Erster Band*, Berlin: Bruno Cassirer.
+
+[^cassirer-1906b]: –––, 1906b, “Der kritische Idealismus und die Philosophie des ‘gesunden Menschenverstandes,’” in *Philosophische Arbeiten*, Hermann Cohen and Paul Natorp (eds.), Band I, Heft 1, Gießen: Alfred Töpelmann.
 
 [^cassirer-1907a]: –––, 1907a, *Das Erkenntnisproblem in der Philosophie und Wissenschaft der neueren Zeit. Zweiter Band*, Berlin: Bruno Cassirer.
 
-[^cassirer-1907b]: –––, 1907b, “Kant und die moderne Mathematik”, *Kant-Studien*, 12: 1–40.
+[^cassirer-1907b]: –––, 1907b, “Kant und die moderne Mathematik,” *Kant-Studien*, 12: 1–40.
 
-[^cassirer-1910]: –––, 1910, *Substanzbegriff und Funktionsbegriff. Untersuchungen über die Grundfragen der Erkenntniskritik*, Berlin: Bruno Cassirer. Translated in *Substance and Function & Einstein’s Theory of Relativity* by Swabey and Swabey, Chicago: Open Court, 1923.
+[^cassirer-1910]: –––, 1910, *Substanzbegriff und Funktionsbegriff. Untersuchungen über die Grundfragen der Erkenntniskritik*, Berlin: Bruno Cassirer; translated in *Substance and Function & Einstein’s Theory of Relativity* by Swabey and Swabey, Chicago: Open Court, 1923.
 
-[^cassirer-1912]: –––, 1912, “Hermann Cohen und die Erneuerung der Kantischen Philosophie”, *Kant-Studien* 17: 252–273. Translated as “Hermann Cohen and the Renewal of Kantian Philosophy” by Lydia Patton, in NKR, pp. 221–235.
+[^cassirer-1912]: –––, 1912, “Hermann Cohen und die Erneuerung der Kantischen Philosophie,” *Kant-Studien* 17: 252–273; translated as “Hermann Cohen and the Renewal of Kantian Philosophy” by Lydia Patton, in NKR, pp. 221–235.
 
-[^cassirer-1918]: –––, 1918, *Kants Leben und Lehre*, Berlin: Bruno Cassirer. Translated as *Kant’s Life and Thought* by James Haden, New Haven: Yale University Press, 1981.
+[^cassirer-1918]: –––, 1918, *Kants Leben und Lehre*, Berlin: Bruno Cassirer; translated as *Kant’s Life and Thought* by James Haden, New Haven: Yale University Press, 1981.
 
-[^cassirer-1921]: –––, 1921, *Zur Einstein’schen Relativitätstheorie*, Berlin: Bruno Cassirer. Translated in *Substance and Function & Einstein’s Theory of Relativity* by Swabey and Swabey, Chicago: Open Court, 1923.
+[^cassirer-1921]: –––, 1921, *Zur Einstein’schen Relativitätstheorie*, Berlin: Bruno Cassirer; translated in *Substance and Function & Einstein’s Theory of Relativity* by Swabey and Swabey, Chicago: Open Court, 1923.
 
-[^cassirer-1936]: –––, 1936, *Determinismus und Indeterminismus in der modernen Physik*, Göteborg: Göteborgs Högskolas Årsskrift 42. Translated as *Determinism and Indeterminism in Modern Physics* by O. Theodor Benfey, New Haven: Yale University Press, 1954.
+[^cassirer-1923]: –––, 1923, *Philosophie der Symbolischen Formen. Erster Teil: Die Sprache*, Berlin: Bruno Cassirer; translated as volume 1 of *The Philosophy of Symbolic Forms: Three Volume Set*.
 
-[^cohen-1883]: Cohen, Hermann, 1883, *Das Prinzip der Infinitesimal-Methode und seine Geschichte*, Berlin: Dümmler. Partially translated as *The Principle of the Infinitesimal Method and its History* by D. Hyder and L. Patton, in NKR, pp. 101–116.
+[^cassirer-1923-2]: –––, 1923-29, *The Philosophy of Symbolic Forms: Three Volume Set*, translated with an introduction and notes by Steve G. Lofts, with a foreword by Peter E. Gordon, New York and London: Routledge, 2019; the originals were published in 1923, 1925, 1929.
+
+[^cassirer-1929]: –––, 1929, “Neo-Kantianism,” in *Encyclopaedia Britannica* (Volume 16), 14th edition, London: Encyclopaedia Britannica, pp. 215–216.
+
+[^cassirer-1932]: –––, 1932, *Die Philosophie der Aufklärung*, Tübingen: Mohr; translated as *The Philosophy of the Enlightenment*, Princeton: Princeton University Press, 1951.
+
+[^cassirer-1936a]: –––, 1936a, *Determinismus und Indeterminismus in der modernen Physik*, Göteborg: Göteborgs Högskolas Årsskrift 42; translated as *Determinism and Indeterminism in Modern Physics* by O. Theodor Benfey, New Haven: Yale University Press, 1954.
+
+[^cassirer-1936b]: –––, 1936b, “Critical Idealism as a Philosophy of Culture,” translated in *Symbol, Myth, Culture*, Donald Phillip Verene (ed.), New Haven: Yale University Press, 1979, pp. 64–91.
+
+[^cassirer-1942]: –––, 1942, *Zur Logik der Kulturwissenschaften: Fünf Studien*, Göteborg: Wettergren & Kerbers Forlag; translated as *The Logic of the Cultural Sciences* by S.G. Lofts, New Haven: Yale University Press, 2000.
+
+[^cassirer-1943]: –––, 1943, “Hermann Cohen, 1842–1918,” *Social Research*, 10(1/4): 219–232.
+
+[^cassirer-1944]: –––, 1944, *An Essay on Man: An Introduction to a Philosophy of Human Culture*, New Haven: Yale University Press.
+
+[^cassirer-1946]: –––, 1946, *The Myth of the State*, New Haven: Yale University Press.
+
+[^cassirer-1950]: –––, 1950, *The Problem of Knowledge: Philosophy, Science, and History since Hegel*, translated by Woglom and Hendel, New Haven: Yale University Press.
+
+[^cassirer-1999]: –––, 1999, *Ziele und Wege der Wirklichkeitserkenntnis*, Klaus Christian Köhnke and John Michael Krois (eds.), *Nachgelassene Manuskripte und Texte* (Volume 2), Hamburg: Felix Meiner Verlag.
+
+[^cohen-1880]: Cohen, Hermann, 1880, “Ein Bekenntniß zur Judenfrage,” in *Der Berliner Antisemitismusstreit*, Walter Boehlich (ed.), Frankfurt am Main: Suhrkamp Insel, 1965, pp. 124–148.
+
+[^cohen-1883]: –––, 1883, *Das Prinzip der Infinitesimal-Methode und seine Geschichte*, Berlin: Dümmler. Partially translated as *The Principle of the Infinitesimal Method and its History* by D. Hyder and L. Patton, in NKR, pp. 101–116.
 
 [^cohen-1885]: –––, 1885, *Kants Theorie der Erfahrung*, 2ⁿᵈ ed., Berlin: Dümmler. 1ˢᵗ ed: 1871. Partially translated as *Kant’s Theory of Experience* by D. Hyder in NKR, pp. 107–116.
 
-[^cohen-1898]: –––, 1898, “Biographisches Vorwort und Einleitung mit kritischem Nachtrag”, in Friedrich Lange, *Geschichte des Materialismus und Kritik seiner Bedeutung in der Gegenwart*, 6ᵗʰ ed., Leipzig: Baedeker, pp. xv–lxxvi. Second, expanded revision of “Einleitung”, appears in the 7th ed. of Lange, *Geschichte*, 1902. Partially translated (from the 9ᵗʰ ed., Leipzig: F. Brandstetter, 1914–5) as “Introduction, with Critical Remarks” by Lydia Patton in NKR, pp. 117–136.
+[^cohen-1898]: –––, 1898, “Biographisches Vorwort und Einleitung mit kritischem Nachtrag,” in Friedrich Lange, *Geschichte des Materialismus und Kritik seiner Bedeutung in der Gegenwart*, 6ᵗʰ ed., Leipzig: Baedeker, pp. xv–lxxvi; second, expanded revision of “Einleitung,” appears in the 7th edition of Lange, *Geschichte*, 1902; partially translated (from the 9ᵗʰ ed., Leipzig: F. Brandstetter, 1914–5) as “Introduction, with Critical Remarks” by Lydia Patton in NKR, pp. 117–136.
 
 [^cohen-1902]: –––, 1902, *Logik der reinen Erkenntnis*. Berlin: Bruno Cassirer.
 
@@ -321,13 +425,17 @@ This defining claim can again be extracted from Kant’s discussion of “consci
 
 [^cohen-1912]: –––, 1912, *System der Philosophie, Dritter Teil: Ästhetik der reinen Gefühls*, Berlin: Bruno Cassirer.
 
-[^cohen-1919]: –––, 1919, *Die Religion der Vernunft aus den Quellen des Judentums*, Leipzig: Fock. Translated as *Religion of Reason: Out of the Sources of Judaism*, by Simon Kaplan, New York: Frederick Unger, 1972.
+[^cohen-1915]: –––, 1915, “Deutschtum und Judentum,” in *Kleinere Schriften 1913–1915*, Hartwig Wiedebach (ed.), Hildesheim: Olms, 1997, pp. 465–560.
+
+[^cohen-1919]: –––, 1919, *Die Religion der Vernunft aus den Quellen des Judentums*, Leipzig: Fock; translated as *Religion of Reason: Out of the Sources of Judaism*, by Simon Kaplan, New York: Frederick Unger, 1972.
+
+[^cohen-2021]: –––, 2021, *Hermann Cohen: Writings on Neo-Kantianism and Jewish Philosophy*, Samuel Moyn and Robert S. Schine (eds.), Waltham, MA: Brandeis University Press.
 
 [^lask-1902]: Lask, Emil, 1902, *Fichtes Idealismus und die Geschichte*, Tübingen und Leipzig: Mohr Siebeck.
 
 [^lask-1908]: –––, 1908, “Gibt es einen Primat der praktischen Vernunft in der Logik?”, in *Gesammelte Schriften* I, Eugen Herrigel (ed.), Tübingen: Mohr, 1923, pp. 347–56.
 
-[^lask-1911]: –––, 1911, *Die Logik der Philosophie und die Kategorienlehre. Eine Studie über den Herrschaftsbereich der logischen Form*, Tübingen: Mohr Siebeck. Translated as *The Logic of Philosophy and the Doctrine of Categories*, by Christian Braun, Free Association Books, 1999; partially translated by Arun Iyer in NKR, pp. 401–427.
+[^lask-1911]: –––, 1911, *Die Logik der Philosophie und die Kategorienlehre. Eine Studie über den Herrschaftsbereich der logischen Form*, Tübingen: Mohr Siebeck; translated as *The Logic of Philosophy and the Doctrine of Categories*, by Christian Braun, Free Association Books, 1999; partially translated by Arun Iyer in NKR, pp. 401–427.
 
 [^lask-1912]: –––, 1912, *Die Lehre vom Urteil*, Tübingen: Mohr Siebeck.
 
@@ -335,7 +443,9 @@ This defining claim can again be extracted from Kant’s discussion of “consci
 
 [^natorp-1881]: Natorp, Paul, 1881, *Descartes’ Erkenntnistheorie. Eine Studie zur Vorgeschichte des Kritizismus*, Marburg: Elwert.
 
-[^natorp-1887]: –––, 1887, “Ueber objektive und subjektive Begründung der Erkenntniss”, *Philosophische Monatshefte* 23: 257–286. Translated as “On the Objective and Subjective Grounding of Knowledge”, by Phillips, L., Kolb, D., *Journal of the British Society for Phenomenology* 12 (1981): 245–266. Reprinted in NKR, pp. 164–179.
+[^natorp-1887]: –––, 1887, “Ueber objektive und subjektive Begründung der Erkenntniss”, *Philosophische Monatshefte* 23: 257–286; translated as “On the Objective and Subjective Grounding of Knowledge”, by Phillips, L., Kolb, D., *Journal of the British Society for Phenomenology* 12 (1981): 245–266; reprinted in NKR, pp. 164–179.
+
+[^natorp-1901]: –––, 1901, “Zur Frage der logischen Methode. Mit Beziehung auf Edm. Husserls Prolegomena zur Logik,” *Kant-Studien* 6: 270–283.
 
 [^natorp-1903]: –––, 1903, *Platos Ideenlehre: Eine Einführung in den Idealismus*, Leipzig: Dürr.
 
@@ -345,47 +455,95 @@ This defining claim can again be extracted from Kant’s discussion of “consci
 
 [^natorp-1911]: –––, 1911, *Philosophie: Ihr Problem und ihre Probleme: Einführung in den kritischen Idealismus*, Göttingen: Vandenhoeck & Ruprecht.
 
-[^natorp-1912a]: –––, 1912a, “Kant und die Marburger Schule”, *Kant-Studien* 17: 193–221. Translated as “Kant and the Marburg School”, by Frances Bottenberg, in NKR, pp. 180–197.
+[^natorp-1912a]: –––, 1912a, “Kant und die Marburger Schule”, *Kant-Studien* 17: 193–221; translated as “Kant and the Marburg School”, by Frances Bottenberg, in NKR, pp. 180–197.
 
 [^natorp-1912b]: –––, 1912b, *Allgemeine Psychologie nach kritischer Methode*, Tübingen: Mohr Siebeck.
 
 [^rickert-1888]: Rickert, Heinrich, 1888, *Zur Lehre von der Definition*, 2nd ed., Tübingen: Mohr Siebeck, 1915. 1ˢᵗ ed: 1888.
 
-[^rickert-1902]: –––, 1902, *Die Grenzen der naturwissenschaftlichen Begriffsbildung. Eine logische Einleitung in die historischen Wissenschaften*, 6th improved ed., Tübingen: Mohr Siebeck, 1929. 1st ed: 1902. Translated (abridged) as *The Limits of Concept Formation in Natural Science*, by Guy Oakes, Cambridge University Press, 1986; partially excerpted in NKR, pp. 331–383. Page citations are to the excerpts in NKR.
+[^rickert-1902]: –––, 1902, *Die Grenzen der naturwissenschaftlichen Begriffsbildung. Eine logische Einleitung in die historischen Wissenschaften*, 6th improved ed., Tübingen: Mohr Siebeck, 1929. 1st ed: 1902; translated (abridged) as *The Limits of Concept Formation in Natural Science*, by Guy Oakes, Cambridge University Press, 1986; partially excerpted in NKR, pp. 331–383. Page citations are to the excerpts in NKR.
 
 [^rickert-1911]: –––, 1911, “Das Eine, die Einheit und die Eins. Bemerkungen zur Logik des Zahlbegriffs”, *Logos*, 2: 26–78.
 
 [^rickert-1915]: –––, 1915, *Der Gegenstand der Erkenntnis. Eine Einführung in die Transzendentalphilosophie*, 3ʳᵈ ed., Tübingen: Mohr Siebeck. 1ˢᵗ ed: 1892; 2ⁿᵈ ed: 1904; 4ᵗʰ and 5ᵗʰ: 1921.
 
-[^rickert-1934]: –––, 1934, “Kennen und Erkennen. Kritische Bemerkungen zum theoretischen Intuitionismus”, *Kant-Studien*, 39: 139–155. Translated as “Knowing and Cognizing” by Jon Burmeiser, in NKR, pp. 384–395.
+[^rickert-1934]: –––, 1934, “Kennen und Erkennen. Kritische Bemerkungen zum theoretischen Intuitionismus”, *Kant-Studien*, 39: 139–155; translated as “Knowing and Cognizing” by Jon Burmeiser, in NKR, pp. 384–395.
 
-[^windelband-1883]: Windelband, Wilhelm, 1883, “Kritische oder Genetische Methode?” in *Präludien*, vol.2, 5ᵗʰ ed., pp. 99–135. Translated as “Critical or Genetic Method?” by Alan Duncan, in NKR, pp. 271–286.
+[^windelband-1883]: Windelband, Wilhelm, 1883, “Kritische oder Genetische Methode?” in *Präludien* (Volume 2), 5ᵗʰ edition, pp. 99–135; translated as “Critical or Genetic Method?” by Alan Duncan, in NKR, pp. 271–286.
 
-[^windelband-1891]: –––, 1891, *Geschichte der Philosophie*. Translated as *A History of Philosophy: With Especial Reference to the Formation and Development of Its Problems and Conceptions*, by James H. Tufts, London: Macmillan, 1893.
+[^windelband-1891]: –––, 1891, *Geschichte der Philosophie*; translated as *A History of Philosophy: With Especial Reference to the Formation and Development of Its Problems and Conceptions*, by James H. Tufts, London: Macmillan, 1893.
 
-[^windelband-1894]: –––, 1894, “Geschichte und Naturwissenschaft”, in *Präludien*, vol.2, 5ᵗʰ ed., pp. 136–160. Translated as “History and Natural Science”, by Guy Oakes, in NKR, pp. 287–298.
+[^windelband-1894]: –––, 1894, “Geschichte und Naturwissenschaft”, in *Präludien* (Volume 2), 5ᵗʰ edition, pp. 136–160; translated as “History and Natural Science”, by Guy Oakes, in NKR, pp. 287–298.
 
-[^windelband-1910]: –––, 1910, “Kulturphilosophie und transzendentaler Idealismus”, in *Präludien*, vol.2, 5ᵗʰ ed., pp. 279–294. Translated as “Philosophy of Culture and Transcendental Idealism”, by Alan Duncan, in NKR, pp. 317–324.
+[^windelband-1910a]: –––, 1910a, “Kulturphilosophie und transzendentaler Idealismus,” in *Präludien* (Volume 2), 5ᵗʰ edition, pp. 279–294; translated as “Philosophy of Culture and Transcendental Idealism,” by Alan Duncan, in NKR, pp. 317–324.
+
+[^windelband-1910b]: –––, 1910b, *Über Gleichheit und Identität*, Heidelberg: Carl Winter.
 
 [^windelband-1915]: –––, 1915, *Präludien. Aufsätze und Reden zur Philosophie und ihrer Geschichte*, 2 Vols., 5th expanded edition, Tübingen: Mohr Siebeck. 1ˢᵗ ed.: 1883. 2ⁿᵈ ed.: 1902; 3ʳᵈ ed.: 1907; 4ᵗʰ ed.: 1911.
 
-[^dilthey-1883]: Dilthey, Wilhelm, 1883, *Einleitung in die Geisteswissenschaften*, Leipzig: Duncker & Humblot. Translated as *Introduction to the Human Sciences*, by R.A. Makkreel and F. Rodi, in *Selected Works*, vol. I, Princeton: Princeton University Press, 1989, pp. 47–242.
+[^bauch-1916]: Bauch, Bruno, 1916, “Vom Begriff der Nation,” *Kant-Studien* 21: 139–162.
 
-[^dilthey-1894]: –––, 1894, “Ideen über eine beschreibende und zergliedernde Psychologie”, reprinted in *Gesammelte Schriften*, vol.5, Göttingen: Vandenhoeck & Ruprecht, 1924, pp. 139–240. Translated as “Ideas for a Descriptive and Analytic Psychology”, by R.A. Makkreel and F. Rodi in *Selected Works*, vol. II, Princeton: Princeton University Press, 2010, pp. 115–210.
+[^bauch-1919]: –––, 1919, “Lotzes Logik und ihre Bedeutung im deutschen Idealismus,” *Beiträge zur Philosophie des deutschen Idealismus* 1: 45–58.
 
-[^fischer-1860]: Fischer, Kuno, 1860, *Kants Leben und die Grundlagen seiner Lehre*, Mannheim.
+[^carnap-1928]: Carnap, Rudolf, 1928, *Der logische Aufbau der Welt*, Berlin-Schlachtensee: Weltkreis-Verlag; translated as *The Logical Structure of the World: Pseudoproblems in Philosophy* by Rolf A. George, Berkeley: University of California Press, 1967.
 
-[^frege-1884]: Frege, Gottlob, 1884, *Die Grundlagen der Arithmetik. Eine logisch-mathematische Untersuchung über den Begriff der Zahl*, Breslau: Koebner. Translated as *The Foundations of Arithmetic*, by J.L. Austin, Oxford: Blackwell, 1955.
+[^carnap-1932a]: –––, 1932a, “Die physikalische Sprache als Universalsprache der Wissenschaft,” *Erkenntnis* 2(1): 432–465; translated as *The Unity of Science* by Max Black, London: Kegan Paul, Trench, Trubner & Co. Ltd, 1934.
 
-[^helmholtz-1867]: Helmholtz, Hermann, 1867, *Handbuch der physiologischen Optik*, Leipzig: Leopold Voss. Published in parts from 1856 to 1866, then published in toto in 1867 as Volume Nine of the *Allgemeinen Encyclopädie der Physik*, ed. Gustav Karsten.
+[^carnap-1932b]: –––, 1932b, “Psychologie in physikalischer Sprache,” *Erkenntnis* 3(1): 107–142; translated as “Psychology in Physical Language” by G. Schick, in *Logical Positivism*, A. J. Ayer (ed.), Glencoe, IL: The Free Press, 1959, pp. 165–198.
 
-[^helmholtz-1868]: –––, 1868, “Über die Thatsachen, welche der Geometrie zu Grunde liegen”, *Nachrichten von der Königl. Gesellschaft der Wissenschaft zu Göttingen*, 9: 193–221. Translated as “On the Facts Underlying Geometry”, by M.F. Lowe, in *Epistemological Writings*, Robert Cohen and Yehuda Elkana (eds.), Boston: Reidel, 1977, pp.39–58.
+[^carnap-1929]: Carnap, Rudolf, Hans Hahn and Otto Neurath, 1929, *Wissenschaftliche Weltauffassung – Der Wiener Kreis*, Vienna: Artur Wolf Verlag; translated as “The Scientific Conception of the World: The Vienna Circle” by Paul Foulkes and Marie Neurath, in Otto Neurath, *Empiricism and Sociology*, Marie Neurath and Robert S. Cohen (eds.), Dordrecht: Reidel, 1973, pp. 299–318.
 
-[^helmholtz-1878]: –––, 1878, “Die Thatsachen in der Wahrnehmung”, in *Vorträge und Reden*, 5ᵗʰ ed., vol.2, Braunschweig: Vieweg und Sohn, 1903. Translated as “The Facts of Perception”, in *Selected Writings of Hermann von Helmholtz*, edited, with an introduction, by Russell Kahl, Middletown, Connecticut: Wesleyan University Press, 1971.
+[^collingwood-1946]: Collingwood, R. G., 1946, *The Idea of History*, T. M. Knox (ed.), Oxford: Clarendon Press.
 
-[^hertz-1894]: Hertz, Heinrich, 1894, *Die Prinzipien der Mechanik in neuem Zusammenhange dargestellt*, Leipzig. Translated as *Principles of Mechanics*, by D.E. Jones and J.T. Walley, New York: Macmillan, 1899.
+[^dilthey-1883]: Dilthey, Wilhelm, 1883, *Einleitung in die Geisteswissenschaften*, Leipzig: Duncker & Humblot; translated as *Introduction to the Human Sciences*, by R.A. Makkreel and F. Rodi, in *Selected Works* (Volume I), Princeton: Princeton University Press, 1989, pp. 47–242.
 
-[^husserl-1900]: Husserl, Edmund, 1900, *Logical Investigations*, translated by J. N. Findlay, London: Routledge 1973.
+[^dilthey-1894]: –––, 1894, “Ideen über eine beschreibende und zergliedernde Psychologie,” reprinted in *Gesammelte Schriften* (Volume 5), Göttingen: Vandenhoeck & Ruprecht, 1924, pp. 139–240; translated as “Ideas for a Descriptive and Analytic Psychology,” by R.A. Makkreel and F. Rodi in *Selected Works* (Volume II), Princeton: Princeton University Press, 2010, pp. 115–210.
+
+[^dilthey-1895]: –––, 1895-6, “Beiträge zum Studium der Individualität,” in *Gesammelte Schriften* (Volume 5), Göttingen: Vandenhoeck & Ruprecht, 1924, pp. 241–316; translated as “Contributions to the Study of Individuality” in *Selected Works* (Volume II), Rudolf A. Makkreel and Frithjof Rodi (eds.), Princeton: Princeton University Press, 2010, pp. 211–284.
+
+[^dilthey-1910a]: –––, 1910a, *Der Aufbau der geschichtlichen Welt in den Geisteswissenschaften*, in *Gesammelte Schriften* (Volume 7), Leipzig and Berlin: B.G. Teubner, 1927, pp. 79–190; translated as *The Formation of the Historical World in the Human Sciences* in *Selected Works* (Volume III), Rudolf A. Makkreel and Frithjof Rodi (eds.), Princeton: Princeton University Press, 2002, pp. 101–212.
+
+[^dilthey-1910b]: –––, 1910b, “Entwürfe zur Kritik der historischen Vernunft,” in *Gesammelte Schriften* (Volume 7), Leipzig and Berlin: B.G. Teubner, 1927, pp. 191–294; translated as “Drafts for a Critique of Historical Reason” in *Selected Works* (Volume III), Princeton: Princeton University Press, 2002, pp. 213–314.
+
+[^drobisch-1836]: Drobisch, Moritz Wilhelm, 1836, *Neue Darstellung der Logik*, 1st ed., Leipzig: Leopold Voss.
+
+[^feuerbach-1841]: Feuerbach, Ludwig, 1841, *Das Wesen des Christentums*, Leipzig: O. Wigand; translated as *The Essence of Christianity* by G. Eliot, reprinted Amherst: Prometheus Books, 1989.
+
+[^fischer-1860]: Fischer, Kuno, 1860, *Kants Leben und die Grundlagen seiner Lehre*, Mannheim: Bassermann.
+
+[^fischer-1865]: –––, 1865, *System der Logik und Metaphysik oder Wissenschaftslehre*, 2nd ed., Heidelberg: Bassermann. 1st ed: 1852.
+
+[^frege-1884]: Frege, Gottlob, 1884, *Die Grundlagen der Arithmetik. Eine logisch-mathematische Untersuchung über den Begriff der Zahl*, Breslau: Koebner; translated as *The Foundations of Arithmetic*, by J.L. Austin, Oxford: Blackwell, 1955.
+
+[^frege-1893]: –––, 1893, *Grundgesetze der Arithmetik* (Volume 1), Jena: Hermann Pohle; translated as *Basic Laws of Arithmetic* by Philip A. Ebert and Marcus Rossberg, Oxford: Oxford University Press, 2013.
+
+[^fries-1828]: Fries, Jakob Friedrich, 1828, *Neue oder anthropologische Kritik der Vernunft* (Volume 1), 2nd edition, Heidelberg: C.F. Winter. 1st ed: 1807.
+
+[^heidegger-1927]: Heidegger, Martin, 1927, *Sein und Zeit*, Tübingen: Max Niemeyer; translated as *Being and Time* by John Macquarrie and Edward Robinson, New York: Harper & Row, 1962.
+
+[^heidegger-1929]: –––, 1929, *Kant und das Problem der Metaphysik*, Bonn: Friedrich Cohen; translated (together with a protocol of the Davos disputation with Cassirer) as *Kant and the Problem of Metaphysics* by Richard Taft, Bloomington: Indiana University Press, 1990.
+
+[^heidegger-2000]: –––, 2000, *Towards the Definition of Philosophy*, translated by Ted Sadler, London & New York: Continuum.
+
+[^helmholtz-1855]: Helmholtz, Hermann, 1855, “Über das Sehen des Menschen,” lecture delivered at the Kant Memorial in Königsberg; reprinted in *Philosophische Vorträge und Aufsätze*, H. Hörz and S. Wollgast (eds.), Berlin: Akademie-Verlag, 1971.
+
+[^helmholtz-1867]: –––, 1867, *Handbuch der physiologischen Optik*, Leipzig: Leopold Voss. Published in parts from 1856 to 1866, then published in toto in 1867 as Volume Nine of the *Allgemeinen Encyclopädie der Physik*, ed. Gustav Karsten.
+
+[^helmholtz-1868]: –––, 1868, “Über die Thatsachen, welche der Geometrie zu Grunde liegen,” *Nachrichten von der Königl. Gesellschaft der Wissenschaft zu Göttingen*, 9: 193–221; translated as “On the Facts Underlying Geometry,” by M.F. Lowe, in *Epistemological Writings*, Robert Cohen and Yehuda Elkana, (eds.), Boston: Reidel, 1977, pp. 39–58.
+
+[^helmholtz-1878]: –––, 1878, “Die Thatsachen in der Wahrnehmung,” in *Vorträge und Reden* (Volume 2), 5ᵗʰ edition, Braunschweig: Vieweg und Sohn, 1903; translated as “The Facts of Perception,” in *Selected Writings of Hermann von Helmholtz*, edited, with an introduction, by Russell Kahl, Middletown, Connecticut: Wesleyan University Press, 1971.
+
+[^hempel-1942]: Hempel, Carl G., 1942, “The Function of General Laws in History,” *The Journal of Philosophy* 39(2): 35–48.
+
+[^herbart-1808]: Herbart, Johann Friedrich, 1808, *Hauptpuncte der Logik*, Göttingen; reprinted in *Johann Friedrich Herbart’s Sämmtliche Werke*, Erster Band, Leipzig: Leopold Voss, 1850, pp. 465–478.
+
+[^herbart-1813]: –––, 1813, *Lehrbuch zur Einleitung in die Philosophie*, Königsberg: Unzer; reprinted in *Johann Friedrich Herbart’s Sämmtliche Werke*, Erster Band, Leipzig: Leopold Voss, 1850.
+
+[^hertz-1894]: Hertz, Heinrich, 1894, *Die Prinzipien der Mechanik in neuem Zusammenhange dargestellt*, Leipzig: Johann Ambrosius Barth; translated as *Principles of Mechanics*, by D.E. Jones and J.T. Walley, New York: Macmillan, 1899.
+
+[^husserl-1900]: Husserl, Edmund, 1900-1, *Logical Investigations*, translated by J. N. Findlay, London: Routledge 1973.
+
+[^husserl-2001]: ––– 2001, *Natur und Geist, Vorlesungen 1927*, Husserliana – Band XXXII, Dordrecht: Springer.
 
 [^kant-1781]: Kant, Immanuel, 1781/7, *Critique of Pure Reason*, translated by Paul Guyer and Allen Wood., Cambridge: Cambridge University Press, 1999.
 
@@ -393,86 +551,208 @@ This defining claim can again be extracted from Kant’s discussion of “consci
 
 [^kant-1786]: –––, 1786, *Metaphysical Foundations of Natural Science*, translated by Michael Friedman, in *Theoretical Philosophy after 1781*, Henry Allison and Peter Heath (eds.), Cambridge: Cambridge University Press, 2002, pp. 171–269.
 
-[^kant-1902]: –––, 1902– [Ak], *Gesammelte Schriften, ed. Königlich Preußischen Akademie der Wissenschaft*. 29 vols., Berlin: DeGruyter.
+[^kant-1902]: –––, 1902-, *Gesammelte Schriften, ed. Königlich Preußischen Akademie der Wissenschaft*. 29 vols., Berlin: DeGruyter.
 
-[^lange-1866]: Lange, Friedrich, 1866, *Geschichte der Materialismus*, Iserlohn: J. Baedeker. Expanded 2ⁿᵈ ed.: 1873–75. Translated as *History of Materialism and Crticism of Its Importance*, by Ernest Chester Thomas, London: Trübner and Co., 1880.
+[^lange-1866]: Lange, Friedrich, 1866, *Geschichte der Materialismus*, Iserlohn: J. Baedeker; expanded 2ⁿᵈ edition, 1873–75; translated as *History of Materialism and Crticism of Its Importance*, by Ernest Chester Thomas, London: Trübner and Co., 1880.
 
-[^liebmann-1865]: Liebmann, Otto, 1865, *Kant und die Epigonen. Eine kritische Abhandlung*, Stuttgart: C. Schober.
+[^langer-1942]: Langer, Susanne, 1942, *Philosophy in a New Key: A Study in the Symbolism of Reason, Rite and Art*, Cambridge, MA: Harvard University Press.
 
-[^lotze-1874]: Lotze, Hermann, 1874, *Logik. Drei Bücher vom Denken, vom Untersuchen und vom Erkennen*, 2ⁿᵈ ed., Leipzig: S. Hirze, 1880. Translated as *Logic*, under the editorship of Bernard Bosanquet, Oxford: Clarendon, 1888.
+[^liebmann-1865]: Liebmann, Otto, 1865*, Kant und die Epigonen. Eine kritische Abhandlung*, Stuttgart: C. Schober*.*
 
-[^lotze-1856]: –––, 1856–64, *Mikrokosmus: Ideen zur Naturgeschichte und Geschichte der Menschheit*, 3 vols., Leipzig: Hirzel. Translated as *Microcosmus: An Essay Concerning Man and His Relation to the World*, 2 vols., by E. Hamilton and E. E. C. Jones, Edinburgh: T. & T. Clark, 1885.
+[^lotze-1874]: Lotze, Hermann, 1874, *Logik. Drei Bücher vom Denken, vom Untersuchen und vom Erkennen*, 2ⁿᵈ ed., Leipzig: S. Hirze, 1880; translated as *Logic*, under the editorship of Bernard Bosanquet, Oxford: Clarendon, 1888.
+
+[^lotze-1856]: –––, 1856-64, *Mikrokosmus: Ideen zur Naturgeschichte und Geschichte der Menschheit*, 3 vols., Leipzig: Hirzel; translated as *Microcosmus: An Essay Concerning Man and His Relation to the World*, 2 vols., by E. Hamilton and E. E. C. Jones, Edinburgh: T. & T. Clark, 1885.
+
+[^meyer-1856]: Meyer, Jürgen Bona, 1856, *Zum Streit über Leib und Seele: Worte der Kritik*, Hamburg: Perthes-Besser & Mauke.
+
+[^meyer-1869]: –––, 1869, *Kant’s Psychologie dargestellt und erörtert*, Berlin: Wilhelm Hertz.
+
+[^nelson-1904]: Nelson, Leonard, 1904, *Die kritische Methode und das Verhältnis der Psychologie zur Philosophie: Ein Kapitel aus der Methodenlehre*, Sonderdruck aus den “Abhandlungen der Fries’schen Schule,” Neue Folge (Volume 1, Number 1), Göttingen: Vandenhoeck & Ruprecht, pp. 1–88.
+
+[^neurath-1930]: Neurath, Otto, 1930, “Historische Anmerkungen,” *Erkenntnis* 1: 311–314.
+
+[^neurath-1931a]: –––, 1931a, *Empirische Soziologie: Der wissenschaftliche Gehalt der Geschichte und Nationalökonomie*, Vienna: Springer; translated as *Empirical Sociology* by Paul Foulkes and Marie Neurath, in *Empiricism and Sociology*, Marie Neurath and Robert S. Cohen (eds.), Dordrecht: Reidel, 1973, pp. 319–421.
+
+[^neurath-1931b]: –––, 1931b, “Physicalism,” *The Monist* 41(4): 618–623.
+
+[^neurath-1931c]: –––, 1931c, “Soziologie im Physikalismus,” *Erkenntnis* 2: 393–431; translated as “Sociology in the Framework of Physicalism” in *Philosophical Papers 1913–1946*, Robert S. Cohen and Marie Neurath (eds.), Dordrecht: Reidel, 1983, pp. 58–90.
+
+[^neurath-1936]: –––, 1936, “Soziologische Prognosen,” *Erkenntnis* 6: 398–405; translated as “Sociological Predictions.”
+
+[^reichenbach-1920]: Reichenbach, Hans, 1920, *Relativitätstheorie und Erkenntnis apriori*, Berlin: Springer Verlag; translated and edited by Maria Reichenbach as *The Theory of Relativity and A Priori Knowledge*, Berkeley: University of California Press, 1965.
+
+[^reichenbach-1922]: –––, 1922, “The Present State of the Discussion of Relativity,” in *Modern Philosophy of Science: Selected Essays by Hans Reichenbach*, Routledge & Kegan Paul. Greenwood Press, 1981; the original German language essay appeared in 1922.
+
+[^reichenbach-1924]: –––, 1924, *Axiomatik der relativistischen Raum-Zeit-Lehre*, Braunschweig: Fried. Vieweg & Sohn; translated by M. Reichenbach as *Axiomatization of the Theory of Relativity*, Berkeley: University of California Press, 1969.
+
+[^reichenbach-1928]: –––, 1928, *Philosophie der Raum-Zeit-Lehre*, Berlin: Walter de Gruyter; translated by Maria Reichenbach and John Freund as *The Philosophy of Space and Time*, New York: Dover, 1957.
+
+[^reichenbach-1936]: –––, 1936, “Logical Empiricism in Germany and the Present State of its Problems,” *The Journal of Philosophy*, 33(6): 141–160.
 
 [^russell-1903]: Russell, Bertrand, 1903, *Principles of Mathematics*, Cambridge: Cambridge University Press.
 
-[^zeller-1862]: Zeller, Eduard, 1862, “Ueber Bedeutung und Aufgabe der Erkenntnistheorie”, Heidelberg: K. Groos. Reprinted in *Vorträge und Abhandlungen, Zweite Sammlung*, Leipzig: 1877, pp. 479–526. Translated as “The Theory of Cognition: Its Import and Problem”, *Journal of Speculative Philosophy* 9(1), 1875: 33–48.
+[^schlick-1921]: Schlick, Moritz, 1921, “Kritizistische oder empiristische Deutung der neuen Physik?” *Kant-Studien*, 26: 96–111; translated as “Critical or Empiricist Interpretation of Modern Physics?” in *Moritz Schlick: Philosophical Papers* (Volume 2), H. Mulder and B. van de Velde-Schlick (eds.), Dordrecht: Reidel, 1979.
 
-[^anderson-2005]: Anderson, R. Lanier, 2005, “Neo-Kantianism and the Roots of Anti-Psychologism”, *British Journal for the History of Philosophy*, 13(2): 287–323. doi:10.1080/09608780500069319
+[^sellars-1956]: Sellars, Wilfrid, 1956, “Empiricism and the Philosophy of Mind,” in *Foundations of Science and the Concepts of Psychology and Psychoanalysis*, Herbert Feigl and Michael Scriven (eds.), Minnesota Studies in the Philosophy of Science (Volume 1), Minneapolis: University of Minnesota Press, pp. 253–329.
 
-[^beiser-2011]: Beiser, Frederick C., 2011, *The German Historicist Tradition*, Oxford/New York: Oxford University Press. doi:10.1093/acprof:oso/9780199691555.001.0001
+[^strauss-1835]: Strauss, David Friedrich, 1835, *Das Leben Jesu, kritisch bearbeitet*, 2 vols., Tübingen: C. F. Osiander; translated as *The Life of Jesus Critically Examined* by G. Eliot, London: George Allen, 1913.
+
+[^trendelenburg-1862]: Trendelenburg, Adolf, 1862, *Logische Untersuchungen*, 2nd edition, 2 volumes, Leipzig: S. Hirzel; 1st edition, 1840.
+
+[^weber-1903]: Weber, Max, 1903-6, *Roscher und Knies und die logischen Probleme der historischen Nationalökonomie*; translated as *Roscher and Knies: The Logical Problems of Historical Economics* by Guy Oakes, New York: Free Press, 1975.
+
+[^weber-1904]: –––, 1904, “Die ‘Objektivität’ sozialwissenschaftlicher und sozialpolitischer Erkenntnis,” *Archiv für Sozialwissenschaft und Sozialpolitik*, 19(1): 22–87; translated as “‘Objectivity’ in Social Science and Social Policy,” in Weber 1949, pp. 50–112.
+
+[^weber-1949]: –––, 1949, *The Methodology of the Social Sciences*, translated and edited by Edward A. Shils and Henry A. Finch, New York: Free Press.
+
+[^zeller-1862]: Zeller, Eduard, 1862, “Ueber Bedeutung und Aufgabe der Erkenntnistheorie,” Heidelberg: K. Groos; reprinted in *Vorträge und Abhandlungen, Zweite Sammlung*, Leipzig: 1877, pp. 479–526.
+
+[^anderson-2005]: Anderson, R. Lanier, 2005, “Neo-Kantianism and the Roots of Anti-Psychologism,” *British Journal for the History of Philosophy*, 13(2): 287–323.
+
+[^beiser-2011]: Beiser, Frederick, 2011, *The German Historicist Tradition*, Oxford/New York: Oxford University Press.
 
 [^beiser-2014a]: –––, 2014a, *After Hegel. German Philosophy 1840–1900*, Princeton & Oxford: Princeton University Press.
 
-[^beiser-2014b]: –––, 2014b, *The Genesis of Neo-Kantianism, 1796–1880*, Oxford: Oxford University Press. doi:10.1093/acprof:oso/9780198722205.001.0001
+[^beiser-2014b]: –––, 2014b, *The Genesis of Neo-Kantianism, 1796–1880*, Oxford: Oxford University Press.
 
-[^emundts-2008]: Emundts, Dina, 2008, “Emil Lask on Judgment and Truth”, *Philosophical Forum* 39(2): 263–281. doi:10.1111/j.1467-9191.2007.00295.x
+[^coffa-1991]: Coffa, J. Alberto, 1991, *The Semantic Tradition from Kant to Carnap*, Cambridge: Cambridge University Press.
 
-[^friedman-2000]: Friedman, Michael, 2000, *A Parting of the Ways: Carnap, Cassirer, and Heidegger*, Chicago/La Salle: Open Court.
+[^dummett-1993]: Dummett, Michael, 1993/6, *Origins of Analytical Philosophy*, Cambridge, MA: Harvard University Press.
 
-[^heis-2010]: Heis, Jeremy, 2010, “‘Critical Philosophy Begins at the Very Point Where Logistic Leaves Off’: Cassirer’s Response to Frege and Russell”, *Perspectives on Science* 18(4): 383–408. doi:10.1162/POSC_a_00015
+[^emundts-2008]: Emundts, Dina, 2008, “Emil Lask on Judgment and Truth,” *Philosophical Forum* 39 (2): 263-281.
 
-[^heis-2014]: –––, 2014, “Realism, Functions, and the A Priori: Ernst Cassirer’s Philosophy of Science” *Studies in History and Philosophy of Science Part A*, 48: 10–19. doi:10.1016/j.shpsa.2014.08.003
+[^friedman-1999]: Friedman, Michael, 1999, *Reconsidering Logical Positivism*, Cambridge: Cambridge University Press.
 
-[^makkreel-2010]: Makkreel, Rudolf, 2010, “Wilhelm Dilthey and the Neo-Kantians: On the conceptual distinction between Geisteswissenschaften and Kulturwissenschaften”, in *Neo-Kantianism in Contemporary Philosophy*, Rudolf Makkreel and Sebastian Luft (eds.), Bloomington/Indianapolis: Indiana University Press, pp. 253–271.
+[^friedman-2000]: –––, 2000, *A Parting of the Ways: Carnap, Cassirer, and Heidegger*, Chicago/La Salle: Open Court.
 
-[^makkreel-2010-2]: Makkreel, Rudolf and Luft, Sebastian, 2010, “Dilthey and the Neo-Kantians: the dispute over the status of the human and cultural sciences”, in *Routledge Companion to Nineteenth Century Philosophy*, Dean Moyar (ed.), New York: Routledge, pp. 554–597.
+[^gordon-2010]: Gordon, Peter E., 2010, *Continental Divide: Heidegger, Cassirer, Davos*, Cambridge, MA: Harvard University Press.
 
-[^richardson-2006]: Richardson, Alan, 2006, “‘The Fact of Science’ and Critique of Knowledge: Exact Science as Problem and Resource in Marburg Neo-Kantianism”, in *The Kantian Legacy in Nineteenth-century Science*, Michael Friedman and Alfred Nordmann (eds.), Cambridge, MA: MIT Press, pp. 211–226.
+[^heis-2010]: Heis, Jeremy, 2010, “‘Critical Philosophy Begins at the Very Point Where Logistic Leaves Off’: Cassirer’s Response to Frege and Russell,” *Perspectives on Science* 18: 383–408.
 
-[^ryckman-2005]: Ryckman, Thomas, 2005, *The Reign of Relativity: Philosophy in Physics, 1915–1925*, New York: Oxford University Press. doi:10.1093/0195177177.001.0001
+[^heis-2013]: –––, 2013, “Ernst Cassirer, Kurt Lewin, and Hans Reichenbach,” in *The Berlin Group and the Philosophy of Logical Empiricism*, Nikolay Milkov and Volker Peckhaus (eds.), Dordrecht: Springer, pp. 67–94.
+
+[^heis-2014]: –––, 2014, “Realism, Functions, and the A Priori: Ernst Cassirer’s Philosophy of Science” *Studies in History and Philosophy of Science Part A*, 48:10-19.
+
+[^krois-2000]: Krois, John Michael, 2000, “Ernst Cassirer und der Wiener Kreis,” in *Elemente moderner Wissenschaftstheorie: Zur Interaktion von Philosophie, Geschichte und Theorie der Wissenschaften*, Friedrich Stadler (ed.), Veröffentlichungen des Instituts Wiener Kreis 8, Vienna: Springer, pp. 105–121.
+
+[^kusch-1995]: Kusch, Martin, 1995, *Psychologism: A Case Study in the Sociology of Philosophical Knowledge*, London: Routledge.
+
+[^lofts-2000]: Lofts, Steve G., 2000, *Ernst Cassirer: A “Repetition” of Modernity*, Albany: State University of New York Press.
+
+[^luft-2009]: Luft, Sebastian, 2009, “Reconstruction and Reduction: Natorp and Husserl on Method and the Question of Subjectivity,” in *Neo-Kantianism in Contemporary Philosophy*, Rudolf A. Makkreel and Sebastian Luft (eds.), Bloomington: Indiana University Press, pp. 59–91.
+
+[^luft-2015-2]: –––, 2015, *The Space of Culture: Towards a Neo-Kantian Philosophy of Culture (Cohen, Natorp, & Cassirer)*, Oxford: Oxford University Press.
+
+[^luft-2018]: –––, 2018, “Kant, Neo-Kantianism, and Phenomenology,” in *The Oxford Handbook of the History of Phenomenology*, Dan Zahavi (ed.), Oxford: Oxford University Press, pp. 45–67.
+
+[^makkreel-2010]: Makkreel, Rudolf, 2010, “Wilhelm Dilthey and the Neo-Kantians: On the conceptual distinction between Geisteswissenschaften and Kulturwissenschaften,” in *Neo-Kantianism in Contemporary Philosophy*, Rudolf Makkreel and Sebastian Luft (eds.), Bloomington/Indianapolis: Indiana University Press, pp. 253–271.
+
+[^makkreel-2010-2]: Makkreel, Rudolf and Luft, Sebastian, 2010. “Dilthey and the Neo-Kantians: the dispute over the status of the human and cultural sciences,” in *Routledge Companion to Nineteenth Century Philosophy*, Dean Moyar (ed.), New York: Routledge, pp. 554–597.
+
+[^matherne-2021]: Matherne, Samantha, 2021, *Ernst Cassirer*, Abingdon-on-Thames: Routledge.
+
+[^oakes-1988]: Oakes, Guy, 1988, *Weber and Rickert: Concept Formation in the Cultural Sciences*, Cambridge, MA: MIT Press.
+
+[^paton-1936]: Paton, Herbert James, 1936, *Kant’s Metaphysic of Experience: A Commentary on the First Half of the Kritik der reinen Vernunft*, London: G. Allen & Unwin.
+
+[^richardson-1998]: Richardson, Alan, 1998, *Carnap’s Construction of the World: The Aufbau and the Emergence of Logical Empiricism*, Cambridge: Cambridge University Press.
+
+[^richardson-2006]: –––, 2006, "‘The Fact of Science’ and Critique of Knowledge: Exact Science as Problem and Resource in Marburg Neo-Kantianism," in *The Kantian Legacy in Nineteenth-century Science*, Michael Friedman and Alfred Nordmann (eds.), Cambridge, MA: MIT Press, pp. 211-226.
+
+[^ryckman-2005]: Ryckman, Thomas, 2005, *The Reign of Relativity: Philosophy in Physics, 1915-1925*, New York: Oxford University Press.
+
+[^safranski-1999]: Safranski, Rüdiger, 1999, *Heidegger: Between Good and Evil*, translated by Ewald Osers, Cambridge, MA: Harvard University Press.
 
 [^schnädelbach-1984]: Schnädelbach, Herbert, 1984, *Philosophy in Germany: 1831–1933*, translated by Eric Matthews, Cambridge: Cambridge University Press.
 
-[^beiser-2013]: Beiser, Frederick C., 2013, *Late German Idealism. Trendelenburg & Lotze*, Oxford: Oxford University Press. doi:10.1093/acprof:oso/9780199682959.001.0001
+[^sluga-1993]: Sluga, Hans, 1993, *Heidegger’s Crisis: Philosophy and Politics in Nazi Germany*, Cambridge, MA: Harvard University Press.
+
+[^staiti-2013]: Staiti, Andrea, 2013, “The *Ideen* and Neo-Kantianism,” in *Husserl’s Ideen*, Lester Embree and Tom Nenon (eds.), Dordrecht: Springer, pp. 71–90.
+
+[^strawson-1966]: Strawson, P. F., 1966, *The Bounds of Sense: An Essay on Kant’s Critique of Pure Reason*, London: Methuen & Co. Ltd.
+
+[^walsh-1951]: Walsh, W. H., 1951, *Philosophy of History: An Introduction*, London: Hutchinson’s University Library.
+
+[^widmer-2024]: Widmer, Elisabeth Theresia, 2024, *Left-Kantianism in the Marburg School*, New Studies in the History and Historiography of Philosophy (Volume 13), Berlin: de Gruyter.
+
+[^baumann-2019]: Baumann, C., 2019, “Hermann Cohen on Kant, Sensations, and Nature in Science,” *Journal of the History of Philosophy*, 57(4): 647–674.
+
+[^beiser-2013]: Beiser, Frederick, 2013, *Late German Idealism. Trendelenburg & Lotze*, Oxford: Oxford University Press.
+
+[^beiser-2018]: –––, 2018, *Hermann Cohen: An Intellectual Biography*, Oxford: Oxford University Press.
+
+[^biagioli-2014]: Biagioli, Francesca, 2014, “Hermann Cohen and Alois Riehl on Geometrical Empiricism,” *HOPOS*, 4(1): 83-105.
+
+[^carus-2008]: Carus, André W., 2008, *Carnap and Twentieth Century Thought: Explication as Enlightenment*, Cambridge: Cambridge University Press.
 
 [^chignell-2008]: Chignell, Andrew (ed.), 2008, *Philosophical Forum* 39:2. Special Issue on Neo-Kantianism.
 
-[^biagioli-2014]: Biagioli, Francesca, 2014, “Hermann Cohen and Alois Riehl on Geometrical Empiricism”, *HOPOS*, 4(1): 83–105. doi:10.1086/675400
+[^damböck-2017]: Damböck, Christian, 2017, *Deutscher Empirismus: Studien zur Philosophie im deutschsprachigen Raum 1830–1930*, Cham: Springer.
 
-[^friedman-2005]: Friedman, Michael, 2005, “Ernst Cassirer and the Philosophy of Science”, in *Continental Philosophy of Science*, Gary Gutting (ed.), Oxford: Blackwell, pp.71–83.
+[^damböck-2018]: –––, (ed.), 2018, *Philosophie und Wissenschaft bei Hermann Cohen/Philosophy and Science in Hermann Cohen*, Veröffentlichungen des Instituts Wiener Kreis (Volume 28), Cham: Springer.
 
-[^gabriel-1989]: Gabriel, Gottfried, 1989, “Einleitung”, in Rudolf Hermann Lotze, *Logik. Drittes Buch. Vom Erkennen*. Hamburg: Meiner, pp. ix–xxvii
+[^edgar-2013]: Edgar, Scott, 2013, “The Limits of Experience and Explanation: F. A. Lange and Ernst Mach on Things in Themselves,” *British Journal for the History of Philosophy*, 21(1): 100–121.
 
-[^holzhey-1986]: Holzhey, Helmut, 1986, *Cohen und Natorp*, Basel/Stuttgart: Schwabe.
+[^edgar-2015]: –––, 2015, “The Physiology of the Sense Organs and Early Neo-Kantian Conceptions of Objectivity: Helmholtz, Lange, Liebmann,” chapter 6 in *Objectivity in Science: New Perspectives from Science and Technology Studies*, Flavia Padovani, Alan Richardson, and Jonathan Y. Tsou (eds.), Boston Studies in the Philosophy and History of Science, Cham: Springer.
 
-[^vol-nd]: Vol. I: *Ursprung und Einheit. Die Geschichte der ‚Marburger Schule’ als Auseinandersetzung um die Logik des Denkens*;
+[^edgar-2020]: –––, 2020, “Hermann Cohen’s Principle of the Infinitesimal Method: A Defense,” *HOPOS: The Journal of the International Society for the History of Philosophy of Science*, 10(2): 440–470.
 
-[^vol-nd-2]: Vol. 2: *Der Marburger Neukantianismus in Quellen. Zeugnisse kritischer Lektüre. Briefe der Marburger. Dokumente zur Philosophiepolitik der Schule*.
+[^friedman-1992]: Friedman, Michael, 1992, *Kant and the Exact Sciences*, Cambridge, MA: Harvard University Press.
+
+[^friedman-2005]: –––, 2005, “Ernst Cassirer and the Philosophy of Science,” in *Continental Philosophy of Science*, Gary Gutting (ed.), Oxford: Blackwell, pp.71-83.
+
+[^friedman-2010]: –––, 2010, “Ernst Cassirer and Thomas Kuhn: The Neo-Kantian Tradition in the History and Philosophy of Science,” in *Neo-Kantianism in Contemporary Philosophy*, Rudolf Makkreel and Sebastian Luft (eds.), Bloomington/Indianapolis: Indiana University Press, pp. 177–191.
+
+[^fulda-2026]: Fulda, Hans Friedrich, 2026, “L’adeguamento di Heinrich Rickert al nazionalsocialismo,” *Materialismo storico. Rivista di Filosofia, Storia e Scienze umane*, 19(2): 18–40.
+
+[^gabriel-1989]: Gabriel, Gottfried, 1989, “Einleitung,” in Rudolf Hermann Lotze, *Logik. Drittes Buch. Vom Erkennen*. Hamburg: Meiner, pp. ix-xxvii
+
+[^giovanelli-2016]: Giovanelli, Marco, 2016, “Hermann Cohen’s *Das Princip der Infinitesimal-Methode*: The History of an Unsuccessful Book,” *Studies in History and Philosophy of Science*, 58: 9–23.
+
+[^giovanelli-2018]: –––, 2018, “‘Zwei Bedeutungen des Apriori’. Hermann Cohens Unterscheidung zwischen metaphysischem und transzendentalem a priori und die Vorgeschichte des relativierten a priori,” in *Philosophie und Wissenschaft bei Hermann Cohen/Philosophy and Science in Hermann Cohen*, Christian Damböck (ed.), Veröffentlichungen des Instituts Wiener Kreis (Volume 28), Cham: Springer, pp. 177–203.
+
+[^holzhey-1986]: Holzhey, Helmut, 1986, *Cohen und Natorp*, Volume I: *Ursprung und Einheit. Die Geschichte der ‚Marburger Schule’ als Auseinandersetzung um die Logik des Denkens*; Volume II: *Der Marburger Neukantianismus in Quellen. Zeugnisse kritischer Lektüre. Briefe der Marburger. Dokumente zur Philosophiepolitik der Schule*, Basel/Stuttgart: Schwabe.
+
+[^kim-2015]: Kim, Alan, 2015, “Neo-Kantian Ideas of History,” in *New Approaches to Neo-Kantianism*, Andrea Staiti and Nicolas De Warren (eds.), Cambridge: Cambridge University Press, pp. 39–58.
+
+[^kinzel-2017]: Kinzel, Katherina, 2017, “Wilhelm Windelband and the Problem of Relativism,” *British Journal for the History of Philosophy*, 25(1): 84–107.
 
 [^köhnke-1991]: Köhnke, Klaus Christian, 1991, *The Rise of Neo-Kantianism: German Academic Philosophy between Idealism and Positivism*, translated by R.J. Hollingdale, Cambridge: Cambridge University Press.
 
-[^luft-2013]: Luft, Sebastian, 2013, “Einleitung des Herausgebers”, in Paul Natorp, *Allgemeine Psychologie nach kritischer Methode*, Darmstadt: Wissenschaftliche Buchgesellschaft, pp. xi–xl
+[^krijnen-2012]: Krijnen, Christian and Andrzej Noras, (eds.), 2012, *Marburg versus Südwestdeutschland: philosophische Differenzen zwischen den beiden Hauptschulen des Neukantianismus*, Würzburg: Königshausen & Neumann.
 
-[^luft-2015-2]: –––, 2015, *The Space of Culture: Towards a Neo-Kantian Philosophy of Culture (Cohen, Natorp, & Cassirer)*, Oxford: Oxford University Press. doi:10.1093/acprof:oso/9780198738848.001.0001
+[^luft-2013]: Luft, Sebastian, 2013, “Einleitung des Herausgebers,” in Paul Natorp, *Allgemeine Psychologie nach kritischer Methode*, Darmstadt: Wissenschaftliche Buchgesellschaft, pp. xi–xl
 
 [^luft-2015-3]: –––, 2015, “Editor’s Introduction” in *The Neo-Kantian Reader*, Oxford: Routledge, pp. xx–xxxi.
 
-[^luft-2015-4]: Luft, Sebastian and Tyler Friedman (eds.), 2015, *The Philosophy of Ernst Cassirer: A Novel Assessment*, De Gruyter.
+[^luft-2015-4]: Luft, Sebastian and Tyler Friedman, (eds.), 2015, *The Philosophy of Ernst Cassirer: A Novel Assessment*, Berlin: De Gruyter.
 
-[^makkreel-2010-3]: Makkreel, Rudolf and Sebastian Luft (eds.), 2010, *Neo-Kantianism in Contemporary Philosophy*, Bloomington/Indianapolis: Indiana University Press.
+[^makkreel-2010-3]: Makkreel, Rudolf and Sebastian Luft, (eds.), 2010, *Neo-Kantianism in Contemporary Philosophy*, Bloomington/Indianapolis: Indiana University Press.
 
-[^munk-2005]: Munk, Reinier (ed.), 2005, *Hermann Cohen’s Critical Idealism*. Dordrecht: Springer.
+[^munk-2005]: Munk, Reinier, (ed.), 2005, *Hermann Cohen’s Critical Idealism*. Dordrecht: Springer.
 
 [^ollig-1979]: Ollig, Hans-Ludwig, 1979, *Der Neukantianismus*. Stuttgart: Metzler.
 
-[^patton-2005]: Patton, Lydia, 2005, “The Critical Philosophy Renewed”, *Angelaki*, 10(1): 109–118.
+[^patton-2005]: Patton, Lydia, 2005, “The Critical Philosophy Renewed,” *Angelaki*, 10(1): 109–118.
 
-[^pollok-2010]: Pollok, Konstantin, 2010, “The ‘Transcendental Method’: On the Reception of the *Critique of Pure Reason* in Neo-Kantianism”, in *Cambridge Companion to Kant’s Critique of Pure Reason*, Paul Guyer (ed.), Cambridge: Cambridge UP, pp. 346–379. doi:10.1017/CCOL9780521883863.016
+[^peckhaus-1990]: Peckhaus, Volker, 1990, *Hilbertprogramm und Kritische Philosophie*, Göttingen: Vandenhoeck und Ruprecht.
 
-[^poma-1988]: Poma, Andrea, 1988 [1997], *The Critical Philosophy of Hermann Cohen* (*Filosofia critica di Hermann Cohen*), translated by John Denton, Albany, NY: SUNY Press.
+[^pollok-2010]: Pollok, Konstantin, 2010, “The ‘Transcendental Method’: On the Reception of the *Critique of Pure Reason* in Neo-Kantianism,” in *Cambridge Companion to Kant’s Critique of Pure Reason*, Paul Guyer (ed.), Cambridge: Cambridge UP, pp. 346–379.
+
+[^poma-1997]: Poma, Andrea, 1997, *The Critical Philosophy of Hermann Cohen*, translated by John Denton, Albany: SUNY Press.
+
+[^rendl-2018]: Rendl, Lois Marie, 2018, “Zu Hermann Cohens Reduktion der ‘transzendentalen Methode’ auf die ‘regressive Lehrart’ der Prolegomena,” in *Philosophie und Wissenschaft bei Hermann Cohen/Philosophy and Science in Hermann Cohen*, Christian Damböck (ed.), Veröffentlichungen des Instituts Wiener Kreis (Volumes 28), Cham: Springer.
 
 [^sieg-1994]: Sieg, Ulrich, 1994, *Aufstieg und Niedergang des Marburger Neukantianismus. Die Geschichte einer philosophischen Schulgemeinschaft*, Würzburg: K & N.
 
-[^staiti-2015]: Staiti, Andrea and Nicolas De Warren (eds.), 2015, *New Approaches to Neo-Kantianism*, Cambridge: Cambridge University Press. doi:10.1017/CBO9781139506717
+[^staiti-2015]: Staiti, Andrea and Nicolas De Warren, (eds.), 2015, *New Approaches to Neo-Kantianism*, Cambridge: Cambridge University Press.
+
+[^stang-2018]: Stang, Nicholas F., 2018, “Hermann Cohen and Kant’s Concept of Experience,” in *Philosophie und Wissenschaft bei Hermann Cohen/Philosophy and Science in Hermann Cohen*, Christian Damböck (ed.), Veröffentlichungen des Instituts Wiener Kreis (Volume 28), Cham: Springer, pp. 13–40.
+
+[^uebel-2007]: Uebel, Thomas, 2007, “Philosophy of Social Science in Early Logical Empiricism: The Case of Radical Physicalism,” in *Cambridge Companion to Logical Empiricism*, Alan Richardson and Thomas Uebel (eds.), Cambridge: Cambridge University Press.
+
+[^wagner-2015]: Wagner, Gerhard and Claudius Härpfer, 2015, “Neo-Kantianism and the Social Sciences: From Rickert to Weber,” in *New Approaches to Neo-Kantianism*, Andrea Staiti and Nicolas De Warren (eds.), Cambridge: Cambridge University Press, pp. 171–185.
 
 [^willey-1978]: Willey, Thomas A, 1978, *Back to Kant. The Revival of Kantianism in German Social and Historical Thought, 1860–1914*, Detroit: Wayne State University Press.
+
+[^woodward-2015]: Woodward, William R., 2015, *Hermann Lotze: An Intellectual Biography*, New York: Cambridge University Press.

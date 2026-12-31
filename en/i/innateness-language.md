@@ -377,7 +377,6 @@ As noted above, while most research into questions of linguistic nativism has fo
 
 ## Other Internet Resources
 
-* Cowie, Fiona, “Innateness and Language”, *Stanford Encyclopedia of Philosophy* (Summer 2006 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2006/entries/innateness-language/](../i/innateness-language.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=innateness-language).]
 * Goldberg, Yoav, 2019, “[Assessing BERT’s Syntactic Abilities](https://arxiv.org/abs/1901.05287)”, arXiv:1901.05287. doi:10.48550/ARXIV.1901.05287
 * Idsardi, William J., 2005, “[Poverty of the Stimulus Arguments in Phonology](https://scispace.com/pdf/poverty-of-the-stimulus-arguments-in-phonology-qubvoeru7z.pdf)”
 * [Papers on linguistic innateness](https://philpapers.org/browse/linguistic-innateness), compiled at PhilPapers.org.

@@ -252,11 +252,9 @@ Clearly, close study of the logical accomplishments of Peirce’s notable studen
 
 ## Other Internet Resources
 
-* [The Peirce Edition Project](http://www.iupui.edu/~peirce/)
-* [The Peirce Organization Website](http://www.peirce.org)
-* [The Peirce Studies Group at the University of Navarra](http://www.unav.es/gep/english/index-en.html)
-* [VINITI: The All-Russian Institute for Scientific and Technical Information](http://www2.viniti.ru)
-* [Virtual Centre for Peirce Studies](http://www.helsinki.fi/science/commens/index.html)
+* [Charles S. Peirce Papers](https://library.harvard.edu/collections/charles-s-peirce-papers), Harvard University Library
+* [The Peirce Organization](https://www.peirce.org/)
+* [The Peirce Studies Group at the University of Navarra](https://www.unav.es/gep/english/index-en.html)
 
 ## Related Entries
 

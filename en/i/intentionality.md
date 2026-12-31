@@ -551,7 +551,7 @@ Thanks to David Chalmers, Steven Davis and Edward N. Zalta for penetrating comme
 
 [^siewert-1998]: Siewert, C., 1998, *The Significance of Consciousness*, Princeton: Princeton University Press.
 
-[^smith-1994]: Smith, B., 1994, *Austrian Philosophy, the Legacy of Franz Brentano*, Chicago and La Salle, Ill.: Open Court. [[Preprint available online](http://ontology.buffalo.edu/smith/book/austrian_philosophy/)]
+[^smith-1994]: Smith, B., 1994, *Austrian Philosophy, the Legacy of Franz Brentano*, Chicago and La Salle, Ill.: Open Court.
 
 [^stich-1983]: Stich, S., 1983, *From Folk Psychology to Cognitive Science, the Case Against Belief*, Cambridge, Mass.: MIT Press.
 

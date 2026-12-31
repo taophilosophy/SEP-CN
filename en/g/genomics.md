@@ -239,7 +239,7 @@ As so often, an interesting and even pressing question is where all of this is g
 * [Genome Information by organism](http://www.ncbi.nlm.nih.gov/genome/browse), National Center for Biotechnology Information (NCBI)
 * [Animal Genome Size Database](http://www.genomesize.com/), maintained by T. Ryan Gregory, University of Guelph, Canada.
 * -omes and -omics lists
-* [-Omes and -omics glossary & taxonomy](http://www.genomicglossaries.com/content/omes.asp), Cambridge Healthtech Institute,
+
 * [A video explaining the Sanger method of DNA sequencing](https://www.youtube.com/watch?v=vK-HlMaitnE)
 * [The International Sheep HapMap](http://www.sheephapmap.org/hapmap.php)
 * [*Nature* magazine ENCODE publications explorer](http://www.nature.com/encode/#/threads)

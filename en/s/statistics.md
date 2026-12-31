@@ -870,7 +870,7 @@ And there is so much more. Several specific statistical techniques, like factor 
 
 [^kyburg-2001]: Kyburg, H.E. Jr. and C.M. Teng, 2001, *Uncertain Inference*, Cambridge: Cambridge University Press.
 
-[^lambalgen-1987]: van Lambalgen, M., 1987, *Random Sequences*, Ph.D. dissertation, Department of Mathematics and Computer Science, University of Amsterdam, [van Lambalgen 1987 available online](https://www.illc.uva.nl/Research/Publications/Dissertations/HDS-08-Michiel-van-Lambalgen.text.pdf).
+[^lambalgen-1987]: van Lambalgen, M., 1987, *Random Sequences*, Ph.D. dissertation, Department of Mathematics and Computer Science, University of Amsterdam, [van Lambalgen 1987 available online](https://eprints.illc.uva.nl/id/eprint/1840/).
 
 [^leitgeb-2010a]: Leitgeb, H. and Pettigrew, R., 2010a, “An Objective Justification of Bayesianism I: Measuring Inaccuracy”, *Philosophy of Science*, 77(2): 201–235.
 

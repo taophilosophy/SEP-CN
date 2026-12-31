@@ -257,7 +257,6 @@ The citations in this guide and in the text above can all be found in the list b
 * Cheng, E. & Lauda, A., 2004, [*Higher-Dimensional Categories: an illustrated guide book*](http://eugeniacheng.com/wp-content/uploads/2017/02/cheng-lauda-guidebook.pdf).
 * Fong, B. and Spivak, D., 2019, “[Graphical Regular Logic](https://arxiv.org/pdf/1812.05765v2.pdf)”, available at arXiv.org.
 * [The category theory mailing list](http://www.mta.ca/~cat-dist/) (with many links and useful information)
-* [The n-category Cafe, A blog on higher-dimensional categories, physics and philosophy](http://golem.ph.utexas.edu/category/)
 * [The nLab](https://ncatlab.org/nlab/show/HomePage/) (an open access resource on categories and higher-dimensional categories)
 * [Logic Matters](https://www.logicmatters.net/categories/) Peter Smith’s blog on logic. It contains a page on category theory with many references and discussions.
 * [The Catsters’ Category Theory Videos, introducing the basic concepts of category theory](https://www.youtube.com/watch?v=yeQcmxM2e5I&list=PLlGXNwjYhXYxKVa67r0pKuYufECy713bv/)

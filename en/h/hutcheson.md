@@ -332,7 +332,6 @@ On a quantitative reading of Hutcheson’s hedonism, rather than being an axiolo
 
 * [Francis Hutcheson](https://iep.utm.edu/hutcheso/), entry in the *Internet Encyclopedia of Philosophy*.
 * [Francis Hutcheson page](https://oll.libertyfund.org/person/francis-hutcheson), at the Online Library of Liberty.
-* [Francis Hutcheson](http://www.scottishphilosophy.org/philosophers/francis-hutcheson/), short entry at the Institute for the Study of Scottish Philosophy (University of Sioux Falls) website.
 
 ## Related Entries
 

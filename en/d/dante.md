@@ -306,7 +306,6 @@ However, even if these two complications both hinder any straightforward assessm
 
 Excellent resources for further study of Dante include the following:
 
-* [The Dante Dartmouth Project](https://dante.dartmouth.edu/) offers a searchable full-text database containing more than seventy commentaries on the *Divine Comedy*.
 * The Dante Society of America’s [Dante Resources](https://www.dantesociety.org/what-we-do/dante-resources) page.
 * [Digital Dante](https://digitaldante.columbia.edu/) hosted by Columbia University’s Department of Italian includes an online commentary by Teodolinda Barolini, a tool for visualizing intertextual references in the *Divine Comedy*, image and sound galleries, and a variety of primary sources, translations, and secondary sources.
 * [The Princeton Dante Project](https://dante.princeton.edu/index.html) offers searchable primary texts and translations of most of the texts of Dante’s corpus of writings as well as a multimedia gallery and a variety of secondary sources.

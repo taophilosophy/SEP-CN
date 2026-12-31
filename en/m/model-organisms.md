@@ -211,7 +211,7 @@ The goal of replacing animal models may be admired and even mandated, but the su
 ### Cited Resources
 
 * Lauer, Michael, 2016, “[Model Organisms, Part 3: A Look at All RPGs for Six Models](https://web.archive.org/web/20161220025927/https://nexus.od.nih.gov/all/2016/08/24/model-organisms-part-3-a-look-at-all-rpgs-for-six-models/)”, *Open Mike Blog*, August 24, 2016.
-* Lindsey, Jack, Samuel A. Ocko, Surya Ganguli, and Stephane Deny, 2019, “[A Unified Theory of Early Visual Representations from Retina to Cortex through Anatomically Constrained Deep CNNs](https://doi.org/10.48550/arXiv.1901.0094)”, arXiv:1901.00945
+* Lindsey, Jack, Samuel A. Ocko, Surya Ganguli, and Stephane Deny, 2019, “[A Unified Theory of Early Visual Representations from Retina to Cortex through Anatomically Constrained Deep CNNs](https://arxiv.org/abs/1901.00945)”, arXiv:1901.00945
 * Millière, Raphaël and Cameron Buckner, 2024, “[A Philosophical Introduction to Language Models – Part II: The Way Forward](https://doi.org/10.48550/arXiv.2405.03207)”, arXiv:2405.03207
 * National Institutes of Health, 2000a, “[Model Organisms for Biomedical Research](https://web.archive.org/web/20000815070936/http://www.nih.gov/science/models/)”, February 1, 2000.
 * National Institutes of Health, 2000b, “[Currently Funded Activities and Resources Responsive to the Non-Mammalian Models Workshop Recommendations, February 1999](https://web.archive.org/web/20000818150329/http://www.nih.gov/science/models/activities/)”, August 18, 2000.
@@ -220,7 +220,6 @@ The goal of replacing animal models may be admired and even mandated, but the su
 
 ### Other Resources
 
-* [Model Organisms](https://public.csr.nih.gov/FAQs/ReviewersFAQs/ModelOrganisms), FAQ for Reviewers, Center for Scientific Review (NIH)
 * [Model Organism Sharing Policy](https://grants.nih.gov/policy-and-compliance/policy-topics/sharing-policies/other/model-organism), Policy and Compliance (NIH)
 * [The Natural History of Model Organisms](https://elifesciences.org/collections/8de90445/the-natural-history-of-model-organisms) edited by Ian Baldwin et al. (eLife Collection)
 * [What is a mouse model?](https://www.jax.org/why-the-mouse/model), (The Jackson Laboratory)

@@ -323,7 +323,7 @@ The legacy of the arguments such as the Transcendental Deduction and the Refutat
 
 ## Other Internet Resources
 
-* [Kant on the Web](http://www.hkbu.edu.hk/~ppp/Kant.html), including many links to other sites and e-texts, maintained by Stephen Palmquist.
+* [Kant on the Web](https://staffweb.hkbu.edu.hk/ppp/Kant.html), including many links to other sites and e-texts, maintained by Stephen Palmquist.
 
 ## Related Entries
 

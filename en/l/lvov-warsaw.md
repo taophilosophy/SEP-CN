@@ -210,7 +210,7 @@ The bibliography is divided into two sections. The first contains writings of th
 ## Other Internet Resources
 
 * [Archiwum Cyfrowe](https://www.nac.gov.pl/) (National Digital Archives).
-* [The Lvov-Warsaw School Research Center](https://slw.uw.edu.pl/), University of Warsaw.
+* [Centrum Badań nad Tradycją Szkoły Lwowsko-Warszawskiej](https://filozofia.uw.edu.pl/pracownia-strona/centrum-badan-nad-tradycja-szkoly-lwowsko-warszawskiej/), (The Lvov-Warsaw Schoo Research Center), University of Warsaw.
 
 ## Related Entries
 

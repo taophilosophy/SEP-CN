@@ -1,0 +1,29 @@
+{
+  "slug": "digital-art",
+  "changed": true,
+  "changed_kind": "main",
+  "compared_at": "2026-12-30T23:19:39Z",
+  "new_snapshot": "script/tmp/compare-digital-art.html",
+  "sections_changed": 1,
+  "changes": [
+    {
+      "type": "removed",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "The Philosophy of Digital Art First published Mon Feb 23, 2015; substantive revision Fri Dec 15, 2023 The philosophy of digital art is the philosophical study o",
+      "zh_doc": "zh/d/digital-art.md",
+      "zh_section": "节未找到（标题待人工对照）",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "The Philosophy of Digital Art First published Mon Feb 23, 2015; substantive revision Fri Dec 15, 2023 The philosophy of digital art is the philosophical study o",
+      "zh_doc": "zh/d/digital-art.md",
+      "zh_section": "节未找到（标题待人工对照）",
+      "zh_line": null
+    }
+  ],
+  "supplement_changes": []
+}

@@ -230,7 +230,6 @@ With the many conceptions of logic and the many different philosophical projects
 
 ## Other Internet Resources
 
-* [Buffalo Ontology Site](http://ontology.buffalo.edu/).
 * [Empiricism, semantics and ontology](http://www.ditext.com/carnap/carnap.html). Online version of Carnap’s famous essay, formatted in HTML by Andrew Chrucky
 * [Rudolf Carnap](http://www.utm.edu/research/iep/c/carnap.htm), *Internet Encyclopedia of Philosophy* article on Carnap.
 * Frege, Gottlob, [Grundlagen der Arithmetik](https://web.archive.org/web/20110410095113/http://www.ac-nancy-metz.fr/enseign/philo/textesph/Frege.pdf) (in German) (PDF), the original of what is translated as the *Foundations of Arithmetic*.

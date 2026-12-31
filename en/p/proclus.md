@@ -272,7 +272,7 @@ and
 * [Editions and Translations of Proclus](http://hiw.kuleuven.be/dwmc/ancientphilosophy/proclus/proclused.html), DWMC, University of Leuven.
 * [History of Philosophy without any gaps](http://www.historyofphilosophy.net/proclus), by Peter Adamson (LMU Munich).
 * [Répertoire des sources philosophiques antiques](https://rspa.ups2259.vjf.cnrs.fr/00/References/References_P.html#P_544), Centre Jean Pépin, CNRS – Paris.
-* W.J. Hankey, [French Neoplatonism in the 20ᵗʰ Century](http://www2.swgc.mun.ca/animus/Articles/Volume%204/hankey4.pdf), in *Animus* 4 (1999).
+* W.J. Hankey, [French Neoplatonism in the 20ᵗʰ Century](https://www.academia.edu/11650814/French_Neoplatonism_in_the_20th_century), in *Animus* 4 (1999).
 * [Search on Proclus at the Open Library](https://openlibrary.org/search?q=Proclus&mode=everything).
 
 ## Related Entries

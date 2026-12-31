@@ -1,8 +1,8 @@
 # Model Theory
 
-**First published Sat Nov 10, 2001; substantive revision Fri Oct 16, 2020**
+**First published Sat Nov 10, 2001; substantive revision Mon Dec 14, 2026**
 
-*Hodges, Wilfrid*
+*Hodges, Wilfrid, Macpherson, H. Dugald*
 
 Model theory began with the study of formal languages and their interpretations, and of the kinds of classification that a particular formal language can make. Mainstream model theory is now a sophisticated branch of mathematics (see the entry on [first-order model theory](../m/modeltheory-fo.md)). But in a broader sense, model theory is the study of the interpretation of any language, formal or natural, by means of set-theoretic structures, with Alfred Tarski’s [truth definition](../t/tarski-truth.md) as a paradigm. In this broader sense, model theory meets philosophy at several points, for example in the theory of logical consequence and in the semantics of natural languages.
 
@@ -129,7 +129,7 @@ Then he would point out that the original argument paraphrases into a set-theore
 
 $$ (P \subseteq Q), (Q \cap R = 0) \vDash(R \cap P = 0) $$
 
-(This example is from Stanley Jevons, 1869. Boole’s own account is idiosyncratic, but I believe Jevons’ example represents Boole’s intentions accurately.) Today we would write $\forall x(Px \rightarrow Qx)$ rather than $P \subseteq Q$, but this is essentially the standard definition of $P \subseteq Q$, so the difference between us and Boole is slight.
+(This example is from Stanley Jevons, 1869. Boole’s own account is idiosyncratic, but I believe Jevons’ example represents Boole’s intentions accurately.)[^jevons-1869] Today we would write $\forall x(Px \rightarrow Qx)$ rather than $P \subseteq Q$, but this is essentially the standard definition of $P \subseteq Q$, so the difference between us and Boole is slight.
 
 Insofar as they follow Boole, modern textbooks of logic establish that English arguments are valid by reducing them to model-theoretic consequences. Since the class of model-theoretic consequences, at least in first-order logic, has none of the vaguenesses of the old argument forms, textbooks of logic in this style have long since ceased to have a chapter on fallacies.
 
@@ -175,7 +175,25 @@ These two properties (1) and (2) are just the properties of first-order logic th
 
 Since arguments using infinitesimals are usually easier to visualise than arguments using limits, nonstandard analysis is a helpful tool for mathematical analysts. Jacques Fleuriot in his Ph.D. thesis (2001) automated the proof theory of nonstandard analysis and used it to mechanise some of the proofs in Newton’s *Principia*.
 
-## 5. Models and modelling
+## 5. Continuous Model Theory
+
+Continuous model theory, or continuous logic, has developed prominence since around 2005 as a variant of first-order model theory particularly well-suited for the logic of functional analysis, when dealing with the logic of objects such as Banach spaces, Hilbert spaces, and $C^*$-algebras. However it is a flexible tool, with an important place in general model theory. A key feature is that the Compactness Theorem holds in continuous model theory. The theory builds on earlier work of Chang and Keisler, Henson, and others, and can be viewed as part of a broader tradition on many-valued logics, that is, logic where $\{{\rm True}, {\rm False}\}$ (or $\{0,1\}$) is replaced by a possibly-infinite set of truth values. There are several closely-related presentations of the theory, with the connections well-summarised in a 2024 book by Pillay. Below, an overview is given of the presentation of continuous logic for example in a 2008 survey by Ben Yaacov, Berenstein, Henson, and Usvyatsov, but there are several variants.
+
+The set of truth values will be the interval $[0,1]$ in the real numbers, with 0 corresponding to ‘True’ and 1 to ‘False’. Analogously to first-order logic, a ‘language’ $L$ of continuous logic consists of logical symbols and non-logical symbols. The logical symbols are again parentheses, commas, variable symbols, propositional connectives, and quantifiers, but in continuous model theory, propositional connectives correspond to continuous functions $[0,1]^n \to [0,1]$ (for all $n$), and quantifiers take the form ${\rm inf}$ and ${\rm sup}$ (corresponding respectively to the existential quantifier $\exists$ and the universal quantifier $\forall$ of first-order logic). In principle, we here have as propositional connectives *all* continuous functions $[0,1]^n \to [0,1]$ for all $n$, so there are uncountably many ‘propositional connectives’. However, for most purposes one can make do with a finite carefully chosen set of such continuous functions, and, after closing under projections and compositions, approximate arbitrarily well any continuous function $[0,1]^n\to [0,1]$. This is analogous to the fact that in ordinary propositional logic, *any* propositional function $\{T,F\}\to \{T,F\}$ can be built from the connectives $\wedge, \neg$.
+
+As with first-order logic, the non-logical symbols consist of predicate symbols, function symbols each equipped as in first-order logic with an ‘arity’ (the number of arguments), and also equipped with a ‘modulus of uniform continuity’; we may also have some constant symbols. In place of = in classical first order logic, we also have a symbol $d$, intended to denote a real-valued metric, or concept of distance, taking values in $[0,1]$. This is viewed as a privileged binary predicate symbol.
+
+Given such a language $L$, an *$L$-structure* will consist of a set $M$ equipped with a metric $d^M$ (interpreting the above special predicate symbol $d$), taking values in the interval $[0,1]$, such that $(M,d^M)$ is *complete*, that is, every Cauchy sequence in $M$ converges to an element of $M$. Each predicate symbol $P$ of arity $n$ is interpreted by a function $P^M:M^n\to [0,1]$ which is uniformly continuous with the appropriate modulus of continuity; this is a natural extension of first-order logic, in which the interpretation in $M$ of an $n$-ary predicate $P$ could be viewed as a function $P^M:M^n \to \{0,1\}$. Likewise, every function symbol $F$ of arity $n$ will be interpreted by a uniformly continuous function (with the appropriate modulus of continuity) $F^M:M^n \to M$, and every constant symbol $c$ will be interpreted by some $c^M\in M$.
+
+In classical first-order logic, we build inductively *terms* and *formulas*. We do the same here. So variable symbols and constant symbols are terms, and if $t_1,\ldots,t_n$ are terms and $f$ is an $n$-ary function symbol, then $f(t_1,\ldots, t_n)$ is a term. For formulas, an atomic formula (the base case of the inductive definition) is one of the form $P(t_1,\ldots,t_n)$ where $P$ is an $n$-ary predicate (which might be the binary metric symbol $d$) and $t_1,\ldots,t_n$ are terms. As the inductive step, if $\phi_1,\ldots,\phi_n$ are formulas and $F:[0,1]^n \to [0,1]$ is a propositional connective, then $F(\phi_1,\ldots,\phi_n)$ is a formula. Likewise, for the quantifier step, if *φ* is a formula and $x$ is a variable, then ${\rm sup}_x\phi$ and ${\rm inf}_x\phi$ are formulas. We define free variables in analogy with first order logic, and a *sentence* is a formula with no free variables.
+
+The above summarises the syntax. For the semantics, given an $L$-structure $M$ and elements $a_1,\ldots,a_m\in M$, and variables $x_1,\ldots,x_m$, if $t$ is a term with variables from $x_1,\ldots,x_m$, then the interpretation of $t$ in $M$ under the assignment of the $a_i$ to the $x_i$ is an element of $M$, defined inductively as for first order logic; intuitively, the $a_i$ are substituted for the $x_i$ and the term evaluated, rather like evaluating a polynomial when values are substituted for the variables. The interpretation of the formula $\phi(x_1,\ldots,x_m)$ in $M$, under the interpretation of the $x_i$ by elements $a_i\in M$, will be an element $\phi(M)(a_1,\ldots,a_m)$ of $[0,1]$. This is defined inductively, and as a base case, if *φ* is the atomic formula $P(t_1,\ldots,t_n)$ where the variables for $t_1,\ldots,t_n$ are from $x_1,\ldots,x_m$, then $\phi(M)(a_1,\ldots,a_m)$ is the element $P^M(t_1^M(a_1,\ldots,a_m),\ldots, t_n^M(a_1,\ldots,a_m))$. We omit the details for the inductive step. Thus a formula *φ* in free variables $x_1,\ldots,x_m$ will determine a function $M^m\to [0,1]$, and if *σ* is a sentence, then $\sigma^M$ is just a value in $[0,1]$; this is just as in first-order logic, where for a sentence *σ*, the value of $\sigma^M$ would be $0$ or $1$ (‘True’ or ‘False’, respectively).
+
+An important further concept is that of a *condition*, that is, an expression of the form $\phi=0$ where *φ* is a formula. If *φ* is a sentence, we call the expression $\phi=0$ a *closed condition*. If *φ* has free variables $x_1,\ldots,x_m$, and $a_1,\ldots,a_m\in M$, then we say $\phi=0$ is *true* of $a_1,\ldots,a_m$ in $M$ and write $M\models \phi[a_1,\ldots,a_m]=0$ if the element $\phi^M(a_1,\ldots,a_m)$ of $[0,1]$ is 0. We can now define the *theory* of $M$ to be the set of closed conditions which are true in $M$; we say that $M$ *is a model* of these closed conditions.
+
+Many of the tools and concepts of first-order logic have versions that can be developed in this framework too, though there are often subtleties. For example, there is a notion of *metric ultraproduct* in continuous logic, a version of Łos’s Theorem, and hence a Compactness Theorem: namely, if a set of closed conditions is finitely satisfiable (that is, every finite subset has a model), then it has a model. Other concepts such as that of *stable* formula and stable theory can also be developed. There is a rich supply of important examples often from functional analysis, hard to treat in first-order logic, whose model theory can be smoothly developed in this setting. For example, in continuous logic there is a complete and stable theory of real infinite-dimensional Hilbert spaces, and likewise a complete stable theory of atomless probability spaces. A rich model theory of $C^*$-algebras has been developed in continuous logic, and the framework also has strong interactions with descriptive set theory and topological dynamics. Continuous logic is another flexible tool and, for example, leads to the treatment of ‘probability logic’ adopted by Hrushovski to develop the model theory of ‘approximate equivalence relations’. The latter builds on the theory of ‘approximate subgroups’ in additive combinatorics, and yields many results, such as measure-theoretic statements about the amalgamation of families of sets in a structure.
+
+## 6. Models and modelling
 
 To *model* a phenomenon is to construct a formal theory that describes and explains it. In a closely related sense, you *model* a system or structure that you plan to build, by writing a description of it. These are very different senses of ‘model’ from that in model theory: the ‘model’ of the phenomenon or the system is not a structure but a theory, often in a formal language. The *Unified Modeling Language*, UML for short, is a formal language designed for just this purpose. It’s reported that the Australian Navy once hired a model theorist for a job ‘modelling hydrodynamic phenomena’. (Please don’t enlighten them!)
 
@@ -197,7 +215,7 @@ The book of Börger and Stärk cited below is an authoritative account of ASMs a
 
 Today you can make your name and fortune by finding a good representation system. There is no reason to expect that every such system will fit neatly into the syntax/semantics framework of model theory, but it will be surprising if model-theoretic ideas don’t continue to make a major contribution in this area.
 
-## 6. Model theory as a source of philosophical questions
+## 7. Model theory as a source of philosophical questions
 
 The sections above considered some of the basic ideas that fed into the creation of model theory, noting some ways in which these ideas appeared either in mathematical model theory or in other disciplines that made use of model theory. None of this is particularly philosophical, except in the broad sense that philosophers work with ideas. But as mathematical model theory has become more familiar to philosophers, it has increasingly become a source of material for philosophical questions. In 2018 two books appeared that directly addressed this philosophical use of model theory, though in very different ways.
 
@@ -216,6 +234,8 @@ The second book, Baldwin 2018, presents mathematical model theory of the period 
 ### Model-theoretic consequence
 
 ### Expressive strength
+
+### Continuous Model Theory
 
 ### Models and modelling
 
@@ -239,6 +259,8 @@ The second book, Baldwin 2018, presents mathematical model theory of the period 
 
 [^hodges-1997]: Hodges, W., 1997, *A Shorter Model Theory*, Cambridge: Cambridge University Press.
 
+[^kirby-2019]: Kirby, J., 2019, *An Invitation to Model Theory*, Cambridge: Cambridge University Press.
+
 [^manzano-1999]: Manzano, M., 1999, *Model Theory*, Oxford: Oxford University Press.
 
 [^rothmaler-2000]: Rothmaler, P., 2000, *Introduction to Model Theory*, Amsterdam: Gordon and Breach.
@@ -249,23 +271,27 @@ The second book, Baldwin 2018, presents mathematical model theory of the period 
 
 [^hilbert-1899]: Hilbert, D., 1899, *Grundlagen der Geometrie*, Leipzig: Teubner.
 
-[^hodges-2008]: Hodges, W., 2008, “Tarski’s theory of definition”, in Patterson, D. *New Essays on Tarski and Philosophy*, Oxford: Oxford University Press, pp. 94–132.
+[^hodges-2008]: Hodges, W., 2008, “Tarski’s Theory of Definition”, in D. Patterson (ed.), *New Essays on Tarski and Philosophy*, Oxford: Oxford University Press, pp. 94–132.
 
-[^lascar-1998]: Lascar, D., 1998, “Perspective historique sur les rapports entre la théorie des modèles et l’algèbre”, *Revue d’histoire des mathématiques*, 4: 237–260.
+[^lascar-1998]: Lascar, D., 1998, “Perspective Historique sur les Rapports entre la Théorie des Modèles et L’algèbre”, *Revue d’histoire des mathématiques*, 4: 237–260.
 
-[^mancosu-2009]: Mancosu, P., Zach, R. and Badesa, C., 2009, “The development of mathematical logic from Russell to Tarski”, in L. Haaparanta (ed.), *The Development of Modern Logic*, Oxford: Oxford University Press, pp. 318–470.
+[^mancosu-2009]: Mancosu, P., R. Zach, and C. Badesa, 2009, “The Development of Mathematical Logic from Russell to Tarski”, in L. Haaparanta (ed.), *The Development of Modern Logic*, Oxford: Oxford University Press, pp. 318–470.
 
 [^pasch-1882]: Pasch, M., 1882, *Vorlesungen über Neuere Geometrie*, Berlin: Springer-Verlag.
 
-[^robinson-1952]: Robinson, A., 1952, “On the application of symbolic logic to algebra”, *Proceedings of the International Congress of Mathematicians* (Cambridge, MA, 1950, Volume 1), Providence, RI: American Mathematical Society, pp. 686–694.
+[^robinson-1952]: Robinson, A., 1952, “On the Application of Symbolic Logic to Algebra”, *Proceedings of the International Congress of Mathematicians* (Cambridge, MA, 1950, Volume 1), Providence, RI: American Mathematical Society, pp. 686–694.
 
-[^suppes-1957]: Suppes, P., 1957, “Theory of definition” in *Introduction to Logic* (Chapter 8), Princeton, NJ: Van Nostrand.
+[^russell-1903]: Russell, B., 1903, *Principles of Mathematics*, first edition, London: George Allen & Unwin.
 
-[^tarski-1954]: Tarski, A., 1954, “Contributions to the theory of models, I”, *Indagationes Mathematicae*, 16: 572–581.
+[^suppes-1957]: Suppes, P., 1957, “Theory of Definition” in *Introduction to Logic* (Chapter 8), Princeton, NJ: Van Nostrand.
 
-[^blanchette-1996]: Blanchette, P., 1996, “Frege and Hilbert on consistency”, *The Journal of Philosophy*, 93: 317–336.
+[^tarski-1954]: Tarski, A., 1954, “Contributions to the Theory of Models, I”, *Indagationes Mathematicae*, 16: 572–581.
+
+[^blanchette-1996]: Blanchette, P., 1996, “Frege and Hilbert on Consistency”, *The Journal of Philosophy*, 93: 317–336.
 
 [^blanchette-2012]: –––, 2012, *Frege’s Conception of Logic*, New York: Oxford University Press.
+
+[^bolzano-1837]: Bolzano, B., 1837, *Wissenschaftslehre*. *Versuch einer ausführlichen und grösstentheils neuen Darstellung der Logik mit steter Rücksicht auf deren bisherige Bearbeiter*, 4 volumes, Sulzbach: J. E. v. Seidel.
 
 [^boole-1847]: Boole, G., 1847, *The Mathematical Analysis of Logic*, Cambridge: Macmillan, Barclay and Macmillan.
 
@@ -273,23 +299,25 @@ The second book, Baldwin 2018, presents mathematical model theory of the period 
 
 [^frege-1971]: Frege, G., 1971, *On the Foundations of Geometry, and Formal Theories of Arithmetic*, E. Kluge (trans.), New Haven: Yale University Press.
 
-[^gómez-torrente-1996]: Gómez-Torrente, M., 1996, “Tarski on logical consequence”, *Notre Dame Journal of Formal Logic*, 37: 125–151.
+[^gómez-torrente-1996]: Gómez-Torrente, M., 1996, “Tarski on Logical Consequence”, *Notre Dame Journal of Formal Logic*, 37: 125–151.
 
-[^hodges-2004]: Hodges, W. 2004, “The importance and neglect of conceptual analysis: Hilbert-Ackermann iii.3”, in V. Hendricks *et al*. (eds.), *First-Order Logic Revisited*, Berlin: Logos, pp. 129–153.
+[^hodges-2004]: Hodges, W., 2004, “The Importance and Neglect of Conceptual Analysis: Hilbert-Ackermann iii.3”, in V. Hendricks *et al*. (eds.), *First-Order Logic Revisited*, Berlin: Logos, pp. 129–153.
 
-[^hodges-2018]: –––, 2018, “Two early Arabic applications of model-theoretic consequence”, *Logica Universalis*, 12: 37–54.
+[^hodges-2018]: –––, 2018, “Two Early Arabic Applications of Model-theoretic Consequence”, *Logica Universalis*, 12: 37–54.
 
-[^kreisel-1969]: Kreisel, G., 1969, “Informal rigour and completeness proofs”, in J. Hintikka (ed.), *The Philosophy of Mathematics*, London: Oxford University Press, pp. 78–94.
+[^jevons-1869]: Jevons, Stanley, 1869, *The Substitution of Similars: The True Principle of Reasoning, Derived from a Modification of Aristotle's Dictum*, London: Macmillan.
 
-[^tarski-1983]: Tarski, A., 1983, “On the concept of logical consequence”, translated in A. Tarski, *Logic, Semantics, Metamathematics*, J. Corcoran (ed.), Indianapolis: Hackett, pp. 409–420.
+[^kreisel-1969]: Kreisel, G., 1969, “Informal Rigour and Completeness Proofs”, in J. Hintikka (ed.), *The Philosophy of Mathematics*, London: Oxford University Press, pp. 78–94.
+
+[^tarski-1983]: Tarski, A., 1983, “On the Concept of Logical Consequence”, translated in A. Tarski, *Logic, Semantics, Metamathematics*, J. Corcoran (ed.), Indianapolis: Hackett, pp. 409–420.
 
 [^benthem-1991]: van Benthem, J., 1991 [1983], *The Logic of Time: A Model-Theoretic Investigation into the Varieties of Temporal Ontology and Temporal Discourse*, Dordrecht: Reidel, 1983; second edition, Springer, 1991.
 
 [^cutland-2009]: Cutland, N., 2009, *Nonstandard Analysis and its Applications*, Cambridge: Cambridge University Press.
 
-[^ebbinghaus-1999]: Ebbinghaus, H.-D., and Flum, J., 1999, *Finite Model Theory*, Berlin: Springer-Verlag.
+[^ebbinghaus-1999]: Ebbinghaus, H.-D., and J. Flum, 1999, *Finite Model Theory*, Berlin: Springer-Verlag.
 
-[^ebbinghaus-1984]: Ebbinghaus, H.-D., Flum, J. and Thomas, W., 1984, *Mathematical Logic*, New York: Springer-Verlag.
+[^ebbinghaus-1984]: Ebbinghaus, H.-D., J. Flum, and W. Thomas, 1984, *Mathematical Logic*, New York: Springer-Verlag.
 
 [^fleuriot-2001]: Fleuriot, J., 2001, *A Combination of Geometry Theorem Proving and Nonstandard Analysis, with Application to Newton’s Principia*, New York: Springer-Verlag.
 
@@ -297,35 +325,47 @@ The second book, Baldwin 2018, presents mathematical model theory of the period 
 
 [^libkin-2004]: Libkin, L., 2004, *Elements of Finite Model Theory*, Berlin: Springer-Verlag.
 
-[^lindström-1969]: Lindström, P., 1969, “On extensions of elementary logic”, *Theoria*, 35:1–11.
+[^lindström-1969]: Lindström, P., 1969, “On Extensions of Elementary logic”, *Theoria*, 35: 1–11.
 
-[^loeb-2000]: Loeb, P. and Wolff, M. (eds.), 2000, *Nonstandard Analysis for the Working Mathematician*, Dordrecht: Kluwer.
+[^loeb-2000]: Loeb, P., and M. Wolff (eds.), 2000, *Nonstandard Analysis for the Working Mathematician*, Dordrecht: Kluwer.
 
-[^robinson-1967]: Robinson, A., 1967, “The metaphysics of the calculus”, in *Problems in the Philosophy of Mathematics*, I. Lakatos (ed.), Amsterdam : North-Holland, pp. 28–40.
+[^robinson-1967]: Robinson, A., 1967, “The Metaphysics of the Calculus”, in *Problems in the Philosophy of Mathematics*, I. Lakatos (ed.), Amsterdam: North-Holland, pp. 28–40.
 
-[^allwein-1996]: Allwein, G. and Barwise, J. (eds.), 1996, *Logical Reasoning with Diagrams*, New York: Oxford University Press.
+[^ben-2008]: Ben Yaacov, I., A. Berenstein, W. Henson, and A. Usvyatsov, 2008, “Model Theory for Metric Structures”, in *Model Theory with Applications to Algebra and Analysis* (Volume 2) (London Mathematical Society Lecture Notes 350), Cambridge: Cambridge University Press, pp. 315–427.
 
-[^börger-2003]: Börger, E. and Stärk, R., 2003, *Abstract State Machines: A Method for High-Level System Design and Analysis*, Berlin: Springer-Verlag.
+[^ben-2010]: Ben Yaacov, I., and A. Usvyatsov, 2010, “Continuous First Order Logic and Local Stability”, *Transactions of the American Mathematical Society*, 362(10): 5213–5259.
+
+[^chang-1966]: Chang, C., and H. Keisler, 1966, *Continuous Model Theory* (Annals of Mathematical Studies: Number 58), Princeton: Princeton University Press.
+
+[^farah-2021]: Farah, I., B. Hart, M. Lupino, L. Robert, A. Tikuisis, A. Vignati, and W. Winter, 2021, “Model theory of *C*\*-algebras”, *Memoirs of the American Mathematical Society*, 271(1324): viii + 127pp.
+
+[^hrushovski-2024]: Hrushovski, E., 2024, “Approximate equivalence relations”, *Model Theory*, 3(2): 317–416.
+
+[^pillay-2024]: Pillay, A., 2024, *Topics in Model Theory*, Hackensack, NJ: World Scientific Publishing Co.
+
+[^allwein-1996]: Allwein, G., and J. Barwise (eds.), 1996, *Logical Reasoning with Diagrams*, New York: Oxford University Press.
+
+[^börger-2003]: Börger, E., and R. Stärk, 2003, *Abstract State Machines: A Method for High-Level System Design and Analysis*, Berlin: Springer-Verlag.
 
 [^fowler-2000]: Fowler, M., 2000, *UML Distilled*, Boston: Addison-Wesley.
 
 [^garnham-2001]: Garnham, A., 2001, *Mental Models and the Interpretation of Anaphora*, Philadelphia: Taylor and Francis.
 
-[^gentner-1983]: Gentner, D. and Stevens, A. (eds.), 1983, *Mental Models*, Hillsdale, NJ: Lawrence Erlbaum.
+[^gentner-1983]: Gentner, D., and A. Stevens (eds.), 1983, *Mental Models*, Hillsdale, NJ: Lawrence Erlbaum.
 
-[^gurevich-1993]: Gurevich, Yuri, 1993, “Evolving Algebras: An Attempt to Discover Semantics”, in E. Börger (ed.), *Specification and Validation Methods*, pp. 9–36, Oxford: Oxford University Press.
+[^gurevich-1993]: Gurevich, Yuri, 1993, “Evolving Algebras: An Attempt to Discover Semantics”, in E. Börger (ed.), *Specification and Validation Methods*, Oxford: Oxford University Press, pp. 9–36.
 
-[^hammer-1996]: Hammer, E. and Danner, N., 1996, “Towards a Model Theory of Venn Diagrams”, in Allwein and Barwise (eds.) 1996, pp. 109–128.
+[^hammer-1996]: Hammer, E., and N. Danner, 1996, “Towards a Model Theory of Venn Diagrams”, in Allwein and Barwise (eds.) 1996, pp. 109–128.
 
 [^johnson-laird-1983]: Johnson-Laird, P., 1983, *Mental Models: Towards a cognitive science of language, inference, and consciousness*, Cambridge: Cambridge University Press.
 
-[^meijers-2009]: Meijers, A. (ed.), 2009, *Philosophy of Technology and Engineering Sciences*, Amsterdam: Elsevier; see chapters W. Hodges, “Functional modelling and mathematical models”; R. Müller, “The notion of a model, theories of models and history”; and N. Nersessian, “Model based reasoning in interdisciplinary engineering”.
+[^meijers-2009]: Meijers, A. (ed.), 2009, *Philosophy of Technology and Engineering Sciences*, Amsterdam: Elsevier; see chapters W. Hodges, “Functional modelling and mathematical models”; R. Müller, “The Notion of a Model, Theories of Models and History”; and N. Nersessian, “Model Based Reasoning in Interdisciplinary Engineering”.
 
-[^moktefi-2013]: Moktefi, A. and Shin, S.-J. (eds.), 2013, *Visual Reasoning with Diagrams*, Basel: Birkhäuser.
+[^moktefi-2013]: Moktefi, A., and S.-J. Shin (eds.), 2013, *Visual Reasoning with Diagrams*, Basel: Birkhäuser.
 
-[^morgan-1999]: Morgan, M. S. and Morrison, M. (eds.), 1999, *Models as Mediators*, Cambridge: Cambridge University Press.
+[^morgan-1999]: Morgan, M. S., and M. Morrison (eds.), 1999, *Models as Mediators*, Cambridge: Cambridge University Press.
 
-[^pullum-2001]: Pullum, G. K. and Scholz, B. C., 2001, “On the distinction between model-theoretic and generative-enumerative syntactic frameworks”, in *Logical Aspects of Computational Linguistics* (Lecture Notes in Computer Science: Volume 2099), P. De Groote *et al*. (eds.), Berlin: Springer-Verlag, pp. 17–43.
+[^pullum-2001]: Pullum, G. K., and B. C. Scholz, 2001, “On the Distinction Between Model-theoretic and Generative-enumerative Syntactic Frameworks”, in *Logical Aspects of Computational Linguistics* (Lecture Notes in Computer Science: Volume 2099), P. De Groote *et al*. (eds.), Berlin: Springer-Verlag, pp. 17–43.
 
 [^stenning-2002]: Stenning, K., 2002, *Seeing Reason*, Oxford: Oxford University Press.
 
@@ -333,4 +373,4 @@ The second book, Baldwin 2018, presents mathematical model theory of the period 
 
 [^baldwin-2018]: Baldwin, J., 2018, *Model Theory and the Philosophy of Mathematical Practice: Formalization without Foundationalism*, Cambridge: Cambridge University Press.
 
-[^button-2018]: Button, T. and Walsh, S., 2018, *Philosophy and Model Theory*, Oxford: Oxford University Press.
+[^button-2018]: Button, T., and W. Walsh, 2018, *Philosophy and Model Theory*, Oxford: Oxford University Press.

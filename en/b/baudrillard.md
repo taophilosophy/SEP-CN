@@ -225,7 +225,6 @@ Major Theoretical Works by Baudrillard:
 * Goldblatt, M., 2001, [America *wanted* Sept. 11.](http://www.nationalreview.com/article/220366/french-toast-mark-goldblatt), French Toast column, *National Review Online*, (December 13, 2001).
 * [Jean Baudrillard Bibliography](https://egs.edu/faculty/jean-baudrillard/bibliography), maintained at the European Graduate School.
 * [Postmodern Theory](https://pages.gseis.ucla.edu/faculty/kellner/pomo/index.html), maintained by Douglas Kellner (UCLA).
-* [Situationist International](http://library.nothingness.org/articles/SI/), maintained by A.H.S. Boy.
 
 ## Related Entries
 

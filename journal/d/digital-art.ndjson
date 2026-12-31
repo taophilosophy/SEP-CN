@@ -16,3 +16,4 @@
 {"type": "pass", "node": "sg-03", "gate": [], "at": "2026-11-28T07:10:43Z", "actor": "user", "attempt": "main", "seq": 16}
 {"type": "pass", "node": "sg-01", "gate": [], "at": "2026-11-28T12:44:56Z", "actor": "glm-main", "attempt": "main", "seq": 17}
 {"type": "pass", "node": "sg-02", "gate": [], "at": "2026-11-28T17:43:24Z", "actor": "deepseek-sg02", "attempt": "main", "seq": 18}
+{"type":"lock","at":"2026-12-30T23:27:39Z","actor":"fetch_entry","sha256":"dc76dc647a339c8dc05cf058e1e4ea16add3a977ba46096ea932c9fe6363d16e","pubinfo_date":"Dec 15, 2023","source_url":"https://plato.stanford.edu/entries/digital-art/","seq":19}

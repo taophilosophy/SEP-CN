@@ -1,0 +1,38 @@
+{
+  "slug": "william-champeaux",
+  "changed": true,
+  "changed_kind": "main",
+  "compared_at": "2026-12-30T23:19:35Z",
+  "new_snapshot": "script/tmp/compare-william-champeaux.html",
+  "sections_changed": 2,
+  "changes": [
+    {
+      "type": "removed",
+      "anchor": "Aca",
+      "title": "Academic Tools",
+      "excerpt": "[Please contact the author with suggestions.]",
+      "zh_doc": "zh/w/william-champeaux.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "removed",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "William of Champeaux First published Mon Oct 3, 2005 Born in Champeaux, William (ca. 1070-1122) taught at the cathedral school of Notre Dame in Paris and the mo",
+      "zh_doc": "zh/w/william-champeaux.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "William of Champeaux First published Tue Dec 15, 2026 [ Editor&rsquo;s Note: The following new entry by Irene Binini and Charles Girard replaces the former entr",
+      "zh_doc": "zh/w/william-champeaux.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    }
+  ],
+  "supplement_changes": []
+}

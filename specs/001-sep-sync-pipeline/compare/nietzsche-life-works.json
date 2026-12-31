@@ -1,0 +1,29 @@
+{
+  "slug": "nietzsche-life-works",
+  "changed": true,
+  "changed_kind": "main",
+  "compared_at": "2026-12-30T23:19:32Z",
+  "new_snapshot": "script/tmp/compare-nietzsche-life-works.html",
+  "sections_changed": 1,
+  "changes": [
+    {
+      "type": "removed",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Nietzsche&rsquo;s Life and Works First published Fri May 30, 1997; substantive revision Fri Sep 10, 2021 Friedrich Nietzsche (1844&ndash;1900) was a German phil",
+      "zh_doc": "zh/n/nietzsche-life-works.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Nietzsche&rsquo;s Life and Works First published Fri May 30, 1997; substantive revision Wed Dec 23, 2026 Friedrich Nietzsche (1844&ndash;1900) was a German phil",
+      "zh_doc": "zh/n/nietzsche-life-works.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    }
+  ],
+  "supplement_changes": []
+}

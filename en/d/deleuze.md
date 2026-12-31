@@ -263,7 +263,6 @@ Finally, while it’s certainly the case that Whitehead has garnered continuous 
 * [The Deleuze Seminars](http://deleuze.cla.purdue.edu) (includes transcripts and English translations of the seminars Deleuze gave at the University of Paris, Saint-Denis between 1971 and 1987)
 * [Course page on Deleuze and Guattari](http://www.protevi.com/john/DG/index.html), including lectures and outlines of texts by Deleuze and Deleuze and Guattari (John Protevi)
 * [Entry on Deleuze](http://www.iep.utm.edu/d/deleuze.htm), Internet Encyclopedia of Philosophy
-* [La voix de Gilles Deleuze](http://www2.univ-paris8.fr/deleuze), Transcripts and sound files (MP3) of Deleuze lectures
 
 ## Related Entries
 

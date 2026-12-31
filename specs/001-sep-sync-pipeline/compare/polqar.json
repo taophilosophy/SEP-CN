@@ -1,0 +1,29 @@
+{
+  "slug": "polqar",
+  "changed": true,
+  "changed_kind": "main",
+  "compared_at": "2026-12-30T23:19:33Z",
+  "new_snapshot": "script/tmp/compare-polqar.html",
+  "sections_changed": 1,
+  "changes": [
+    {
+      "type": "removed",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Isaac Polqar First published Thu Aug 10, 2017; substantive revision Fri Nov 11, 2022 Isaac (Yitz&#7717;ak) Polqar was a Jewish Averroist who was active in north",
+      "zh_doc": "zh/p/polqar.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Isaac Polqar First published Thu Aug 10, 2017; substantive revision Sun Dec 20, 2026 Isaac (Yitz&#7717;ak) Polqar was a Jewish Averroist who was active in north",
+      "zh_doc": "zh/p/polqar.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    }
+  ],
+  "supplement_changes": []
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "legal-probabilism",
+  "changed": true,
+  "changed_kind": "main",
+  "compared_at": "2026-12-30T23:19:38Z",
+  "new_snapshot": "script/tmp/compare-legal-probabilism.html",
+  "sections_changed": 1,
+  "changes": [
+    {
+      "type": "removed",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Legal Probabilism First published Tue Jun 8, 2021 Legal probabilism is a research program that relies on probability theory to analyze, model and improve the ev",
+      "zh_doc": "zh/l/legal-probabilism.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Legal Probabilism First published Tue Jun 8, 2021; substantive revision Thu Dec 10, 2026 Legal probabilism is a research program that relies on probability theo",
+      "zh_doc": "zh/l/legal-probabilism.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    }
+  ],
+  "supplement_changes": []
+}

@@ -578,8 +578,8 @@ Field (2025)[^field-2025] formulates two desiderata for a successful universalit
 * –––, 2018, “[A Strengthened Zeroth Law for Black-Hole Thermodynamics](https://www.youtube.com/watch?v=KbqdL5gMyuM)”, colloquium given at the Black Hole Initiative, Harvard University, 27 February 2018, youtube video available online (talk begins at 41:30 of the video)
 * Carter, Brandon, 1997, “[Has the Black Hole Equilibrium Problem Been Solved?](https://arxiv.org/abs/gr-qc/9712038)”, invited contribution to the Eighth Marcel Grossman Meeting, Jerusalem, 1997.
 * Hayward, Sean A., 2006, “[Conservation Laws for Dynamical Black Holes](https://arxiv.org/abs/gr-qc/0607081)”, unpublished manuscript.
-* ’t Hooft, Gerard, 1993, “[Dimensional Reduction in Quantum Gravity](http://xxx.lanl.gov/abs/gr-qc/9310026)”, unpublished manuscript.
-* Jacobson, Ted,, 2003, “[Introduction to Quantum Fields in Curved Spacetime and the Hawking Effect](http://xxx.lanl.gov/abs/gr-qc/0308048)”, unpublished manuscript.
+* ’t Hooft, Gerard, 1993, “[Dimensional Reduction in Quantum Gravity](https://arxiv.org/abs/gr-qc/9310026)”, unpublished manuscript.
+* Jacobson, Ted,, 2003, “[Introduction to Quantum Fields in Curved Spacetime and the Hawking Effect](https://arxiv.org/abs/gr-qc/0308048)”, unpublished manuscript.
 * Norton, John D., 2008, [*Einstein for Everyone*](http://www.pitt.edu/~jdnorton/teaching/HPS_0410/chapters/index.html), online manuscript.
 * Rovelli, Carlo, 2001, “[A Note on the Foundation of Relativistic Mechanics. I: Relativistic Observables and Relativistic States](https://arxiv.org/abs/gr-qc/0111037)”, unpublished manuscript.
 * [The Gravitational-wave Transient Catalog](https://gwosc.org/eventapi/html/GWTC/).
@@ -837,19 +837,19 @@ Finally, there is another remarkable phenomenon of seemingly anomalous radiance 
 
 [^bertotti-1962]: Bertotti, B., 1962, “The Theory of Measurement in General Relativity”, in Møller 1962: 174–201.
 
-[^bousso-1999a]: Bousso, Raphael, 1999a, “A Covariant Entropy Conjecture”, *Journal of High Energy Physics*, 1999(7): 004. doi:10.1088/1126-6708/1999/07/004 [[Bousso 1999a preprint available online](http://xxx.lanl.gov/abs/hep-th/9905177)].
+[^bousso-1999a]: Bousso, Raphael, 1999a, “A Covariant Entropy Conjecture”, *Journal of High Energy Physics*, 1999(7): 004. doi:10.1088/1126-6708/1999/07/004 [[Bousso 1999a preprint available online](https://arxiv.org/abs/hep-th/9905177)].
 
-[^bousso-1999b]: –––, 1999b, “Holography in General Spacetimes”, *Journal of High Energy Physics*, 1999(6): 028. doi:10.1088/1126-6708/1999/06/028 [[Bousso 1999b preprint available online](http://xxx.lanl.gov/abs/hep-th/9906022)].
+[^bousso-1999b]: –––, 1999b, “Holography in General Spacetimes”, *Journal of High Energy Physics*, 1999(6): 028. doi:10.1088/1126-6708/1999/06/028 [[Bousso 1999b preprint available online](https://arxiv.org/abs/hep-th/9906022)].
 
-[^bousso-2006]: –––, 2006, “The Holographic Principle for General Backgrounds”, *Classical and Quantum Gravity*, 17(5): 997. doi:10.1088/0264-9381/17/5/309 [[Bousso 2006 preprint available online](http://xxx.lanl.gov/abs/hep-th/9911002)].
+[^bousso-2006]: –––, 2006, “The Holographic Principle for General Backgrounds”, *Classical and Quantum Gravity*, 17(5): 997. doi:10.1088/0264-9381/17/5/309 [[Bousso 2006 preprint available online](https://arxiv.org/abs/hep-th/9911002)].
 
 [^bousso-2016]: Bousso, Raphael, Zachary Fisher, Stefan Leichenauer, and Aron C. Wall, 2016, “A Quantum Focusing Conjecture”, *Physics Review D*, 92(6): 064044. doi:10.1103/PhysRevD.93.064044 [[Bousso et al. 2016 preprint available online](https://arxiv.org/abs/1506.02669)].
 
 [^bryan-2002]: Bryan, K.L.H. and A.J.M. Medved, 2002, “Black Holes and Information: A New Take on an Old Paradox”, *Advances in High Energy Physics*, 2017: 7578462. doi:10.1155/2017/7578462 [[Bryan and Medved 2002 preprint available online](https://arxiv.org/abs/1603.07569)].
 
-[^caldwell-2002]: Caldwell, Robert R., 2002, “A Phantom Menace? Cosmological Consequences of a Dark Energy Component with Super-Negative Equation of State”, *Physics Letters B*, 545(1–2): 23–29. doi:10.1016/S0370-2693(02)02589-3 [[Caldwell 2002 preprint available online](http://xxx.lanl.gov/abs/astro-ph/9908168)].
+[^caldwell-2002]: Caldwell, Robert R., 2002, “A Phantom Menace? Cosmological Consequences of a Dark Energy Component with Super-Negative Equation of State”, *Physics Letters B*, 545(1–2): 23–29. doi:10.1016/S0370-2693(02)02589-3 [[Caldwell 2002 preprint available online](https://arxiv.org/abs/astro-ph/9908168)].
 
-[^caldwell-2003]: Caldwell, Robert R., Marc Kamionkowski, and Nevin N. Weinberg, 2003, “Phantom Energy: Dark Energy with Causes a Cosmic Doomsday”, *Physical Review Letters*, 91(7): 071301. doi:10.1103/PhysRevLett.91.071301 [[Caldwell, Kamionkowski, and Weinberg 2003 preprint available online](http://xxx.lanl.gov/abs/astro-ph/0302506)].
+[^caldwell-2003]: Caldwell, Robert R., Marc Kamionkowski, and Nevin N. Weinberg, 2003, “Phantom Energy: Dark Energy with Causes a Cosmic Doomsday”, *Physical Review Letters*, 91(7): 071301. doi:10.1103/PhysRevLett.91.071301 [[Caldwell, Kamionkowski, and Weinberg 2003 preprint available online](https://arxiv.org/abs/astro-ph/0302506)].
 
 [^cardoso-2018]: Cardoso, Vitor, João L. Costa, Kyriakos Destounis, Peter Hintz and Aron Jansen, 2018, “Quasinormal modes and Strong Cosmic Censorship”, *Physical Review Letters*, 120 3, 031103, doi:10.1103/PhysRevLett.120.031103 [[Cardoso et al. 2018 preprint available online](https://arxiv.org/abs/1711.10502)].
 
@@ -865,7 +865,7 @@ Finally, there is another remarkable phenomenon of seemingly anomalous radiance 
 
 [^chen-2015]: Chen, P., Y. Ong, and D.-H. Yeom, 2015, “Black Hole Remnants and the Information Loss Paradox”, *Physics Reports*, 603(November): 1–45. doi:10.1016/j.physrep.2015.10.007 [[Chen, Ong, and Yeom 2015 preprint available online](https://arxiv.org/abs/1412.8366)].
 
-[^chimento-2004]: Chimento, L.P. and Ruth Lazkoz, 2004, “On Big Rip Singularities”, *Modern Physics Letters A*, 19(33): 2479–2485. doi:10.1142/S0217732304015646 [[Chimento and Lazkoz 2004 preprint available online](http://xxx.lanl.gov/abs/gr-qc/0405020)].
+[^chimento-2004]: Chimento, L.P. and Ruth Lazkoz, 2004, “On Big Rip Singularities”, *Modern Physics Letters A*, 19(33): 2479–2485. doi:10.1142/S0217732304015646 [[Chimento and Lazkoz 2004 preprint available online](https://arxiv.org/abs/gr-qc/0405020)].
 
 [^christodoulou-1994]: Christodoulou, Demetrios, 1994, Examples of Naked Singularity Formation in the Gravitational Collapse of a Scalar Field, *Annals of Mathematics*, 140(3), doi:10.2307/2118619.
 
@@ -921,7 +921,7 @@ Finally, there is another remarkable phenomenon of seemingly anomalous radiance 
 
 [^fernández-jambrina-2007]: –––, 2007, “Geodesic Behavior around Cosmological Milestones”, *Journal of Physics: Conference Series*, 66(May): 012015. Proceedings of the 29th Spanish Relativity Meeting (ERE 2006). doi:10.1088/1742-6596/66/1/012015
 
-[^flanagan-2000]: Flanagan, Éanna É., Donald Marolf, and Robert M. Wald, 2000, “Proof of Classical Versions of the Bousso Entropy Bound and of the Generalized Second Law”, *Physical Review D*, 62(8): 084035. doi:10.1103/PhysRevD.62.084035 [[Flanagan, Marolf, and Wald 2000 preprint available online](http://xxx.lanl.gov/abs/hep-th/9908070)].
+[^flanagan-2000]: Flanagan, Éanna É., Donald Marolf, and Robert M. Wald, 2000, “Proof of Classical Versions of the Bousso Entropy Bound and of the Generalized Second Law”, *Physical Review D*, 62(8): 084035. doi:10.1103/PhysRevD.62.084035 [[Flanagan, Marolf, and Wald 2000 preprint available online](https://arxiv.org/abs/hep-th/9908070)].
 
 [^flores-2016]: Flores, J. L., J. Herrera, and M. Sánchez, 2016, “Hausdorff separability of the boundaries for spacetimes and sequential spaces”, *Journal of Mathematical Physics*, 57, 022503. doi:10.1063/1.4939485 [[Flores, Herrera, and Sánchez 2016 preprint available online](https://arxiv.org/abs/1501.00689)].
 
@@ -1025,9 +1025,9 @@ Finally, there is another remarkable phenomenon of seemingly anomalous radiance 
 
 [^jacobson-2016]: –––, 2016, “Entanglement Equilibrium and the Einstein Equation”, *Physical Review Letters*, 116(20): 201101. doi:10.1103/PhysRevLett.116.201101 [[Jacobson 2016 preprint available online](https://arxiv.org/abs/1505.04753)].
 
-[^jacobson-2005]: Jacobson, Ted, Donald Marolf, and Carlo Rovelli, 2005, “Black Hole Entropy: Inside or Out?”, *International Journal of Theoretical Physics*, 44(10): 1807–1837. doi:10.1007/s10773-005-8896-z [[Jacobson, Marolf, and Rovelli 2005 preprint available online](http://xxx.lanl.gov/abs/hep-th/0501103)].
+[^jacobson-2005]: Jacobson, Ted, Donald Marolf, and Carlo Rovelli, 2005, “Black Hole Entropy: Inside or Out?”, *International Journal of Theoretical Physics*, 44(10): 1807–1837. doi:10.1007/s10773-005-8896-z [[Jacobson, Marolf, and Rovelli 2005 preprint available online](https://arxiv.org/abs/hep-th/0501103)].
 
-[^jacobson-2003]: Jacobson, Ted and Renaud Parentani, 2003, “Horizon Entropy”, *Foundations of Physics*, 33(2): 323–348. doi:10.1023/A:1023785123428 [[Jacobson and Parentani 2003 preprint available online](http://xxx.lanl.gov/abs/gr-qc/0302099)].
+[^jacobson-2003]: Jacobson, Ted and Renaud Parentani, 2003, “Horizon Entropy”, *Foundations of Physics*, 33(2): 323–348. doi:10.1023/A:1023785123428 [[Jacobson and Parentani 2003 preprint available online](https://arxiv.org/abs/gr-qc/0302099)].
 
 [^jiménez-2016]: Jiménez, Jose, Ruth Lazkoz, Diego Sáez-Gómez, and Vincenzo Salzano, 2016, “ Observational Constraints on Cosmological Future Singularities”, *The European Physical Journal C*, 76(11), doi:10.1140/epjc/s10052-016-4470-5 [[Jiménez et al. 2016 preprint available online](https://arxiv.org/abs/1602.06211)].
 
@@ -1151,9 +1151,9 @@ Finally, there is another remarkable phenomenon of seemingly anomalous radiance 
 
 [^strominger-1996]: Strominger, Andrew and Cumrun Vafa, 1996, “Microscopic Origin of the Bekenstein-Hawking Entropy”, *Physical Letters B*, 379(1–4): 99–104. doi:10.1016/0370-2693(96)00345-0
 
-[^susskind-1995]: Susskind, Leonard, 1995, “The World as a Hologram”, *Journal of Mathematical Physics*, 36(11): 6377–6396. doi:10.1063/1.531249 [[Susskind 1995 preprint available online](http://xxx.lanl.gov/abs/hep-th/9409089)].
+[^susskind-1995]: Susskind, Leonard, 1995, “The World as a Hologram”, *Journal of Mathematical Physics*, 36(11): 6377–6396. doi:10.1063/1.531249 [[Susskind 1995 preprint available online](https://arxiv.org/abs/hep-th/9409089)].
 
-[^susskind-1993]: Susskind, Leonard, Lars Thorlacius and John Uglum, 1993, “The Stretched Horizon and Black Hole Complementarity”, *Physical Review D*, 48(11): 3743–3761. doi:10.1103/PhysRevD.48.3743 [[Susskind, Thorlacius, and Uglum 1993 preprint available online](http://xxx.lanl.gov/abs/hep-th/9306069)].
+[^susskind-1993]: Susskind, Leonard, Lars Thorlacius and John Uglum, 1993, “The Stretched Horizon and Black Hole Complementarity”, *Physical Review D*, 48(11): 3743–3761. doi:10.1103/PhysRevD.48.3743 [[Susskind, Thorlacius, and Uglum 1993 preprint available online](https://arxiv.org/abs/hep-th/9306069)].
 
 [^tod-2002]: Tod, K. Paul, 2002, “Isotropic Cosmological Singularities”, in Frauendiener & Friedrich 2002: 123–134 (ch. 6). doi:10.1007/3-540-45818-2_6
 
@@ -1185,11 +1185,11 @@ Finally, there is another remarkable phenomenon of seemingly anomalous radiance 
 
 [^wald-1975]: Wald, Robert M., 1975, “On Particle Creation by Black Holes”, *Communications in Mathematical Physics* 45(1):9–34. doi:10.1007/BF01609863
 
-[^wald-1997]: –––, 1997, “‘Nernst Theorem’ and Black Hole Thermodynamics”, *Physical Review D*, 56(10): 6467–6474. doi:10.1103/PhysRevD.56.6467 [[Wald 1997 preprint available online](http://xxx.lanl.gov/abs/gr-qc/9704008)].
+[^wald-1997]: –––, 1997, “‘Nernst Theorem’ and Black Hole Thermodynamics”, *Physical Review D*, 56(10): 6467–6474. doi:10.1103/PhysRevD.56.6467 [[Wald 1997 preprint available online](https://arxiv.org/abs/gr-qc/9704008)].
 
-[^wald-1999]: –––, 1999, “Gravitation, Thermodynamics and Quantum Theory”, *Classical and Quantum Gravity*, 16(12A): A177–A190. doi:10.1088/0264-9381/16/12A/309 [[Wald 1999 preprint available online](http://xxx.lanl.gov/abs/gr-qc/9901033)].
+[^wald-1999]: –––, 1999, “Gravitation, Thermodynamics and Quantum Theory”, *Classical and Quantum Gravity*, 16(12A): A177–A190. doi:10.1088/0264-9381/16/12A/309 [[Wald 1999 preprint available online](https://arxiv.org/abs/gr-qc/9901033)].
 
-[^wald-2001]: –––, 2001, “The Thermodynamics of Black Holes”, *Living Reviews in Relativity*, 4(1): 6. doi:10.12942/lrr-2001-6 [[Wald 2001 preprint available online](http://xxx.lanl.gov/abs/gr-qc/9912119)].
+[^wald-2001]: –––, 2001, “The Thermodynamics of Black Holes”, *Living Reviews in Relativity*, 4(1): 6. doi:10.12942/lrr-2001-6 [[Wald 2001 preprint available online](https://arxiv.org/abs/gr-qc/9912119)].
 
 [^wall-2009]: Wall, Aron C., 2009, “Ten Proofs of the Generalized Second Law”, *Journal of High Energy Physics*, JHEP06: 021. doi:10.1088/1126-6708/2009/06/021 [[Wall 2009 preprint available online](https://arxiv.org/abs/0901.3865)].
 

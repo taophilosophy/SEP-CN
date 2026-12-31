@@ -183,7 +183,7 @@ As pragmatist feminist philosophy continues to develop, more voices that had bee
 * Rogers, Dorothy, 2020, “[Pedagogical Theory & Diversity in the U.S. and Mexico](http://conf.american-philosophy.org/saap2020/modules/request.php?module=oc_program&action=summary.php&id=57)” (abstract), presentation at the *47th Annual Meeting of the Society for the Advancement of American Philosophy Annual Conference*, 5–7 March 2020.
 * Varner, Tess, 2020, “[Transformative Hospitality: A Pragmatist-Feminist Perspective On Radical Welcome As Resistance](http://conf.american-philosophy.org/saap2019/modules/request.php?module=oc_program&action=program.php&p=program)” (abstract), presentation at the *47th Annual Meeting of the Society for the Advancement of American Philosophy Annual Conference*, 5–7 March 2020.
 * [Jane Addams Hull-House Museum](http://www.uic.edu/jaddams/hull/), College of Architecture and the Arts, University of Illinois/Chicago
-* [Jane Addams Biography](http://www.nobel.se/peace/laureates/1931/addams-bio.html), Nobel e-Museum
+* [Jane Addams Biography](https://www.nobelprize.org/prizes/peace/1931/addams/biographical/), Nobel e-Museum
 * [Web Companion to Pragmatism](http://www.pragmatism.org/companion/), The Pragmatism Cybrary, maintained by John Shook.
 * [The Society for the Advancement of American Philosophy](http://www.american-philosophy.org/).
 * [Scan of *The History of Woman Suffrage*](https://archive.org/details/historyofwomansu05stanuoft), 1922, Ida Husted Harper (ed.).

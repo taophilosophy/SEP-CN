@@ -1,0 +1,29 @@
+{
+  "slug": "skepticism-ancient",
+  "changed": true,
+  "changed_kind": "main",
+  "compared_at": "2026-12-30T23:19:31Z",
+  "new_snapshot": "script/tmp/compare-skepticism-ancient.html",
+  "sections_changed": 1,
+  "changes": [
+    {
+      "type": "removed",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Ancient Skepticism First published Wed Feb 24, 2010; substantive revision Wed Sep 21, 2022 The Greek word skepsis means investigation. Literally, a &ldquo;skept",
+      "zh_doc": "zh/s/skepticism-ancient.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Ancient Skepticism First published Wed Feb 24, 2010; substantive revision Mon Dec 28, 2026 The Greek word skepsis means investigation. Literally, a &ldquo;skept",
+      "zh_doc": "zh/s/skepticism-ancient.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    }
+  ],
+  "supplement_changes": []
+}

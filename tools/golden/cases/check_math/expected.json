@@ -3,7 +3,7 @@
  "stderr_text": "",
  "stdout_json": {
   "checked": 1877,
-  "formulas": 131055,
+  "formulas": 131387,
   "missing": [
    {
     "kind": "inline-\\()",
@@ -21142,7 +21142,7 @@
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr( A\\pmid B)",
+    "excerpt": "\\Pr( A\\mid B)",
     "slug": "legal-probabilism"
    },
    {
@@ -21157,12 +21157,12 @@
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\Pr(A \\pmid B)= \\frac{\\Pr(A \\wedge B)}{\\Pr(B)}\\quad \\text{ assuming \\(\\Pr(B)\\neq",
+    "excerpt": "\\Pr(A \\mid B)= \\frac{\\Pr(A \\wedge B)}{\\Pr(B)}\\quad \\text{ assuming \\(\\Pr(B)\\neq ",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(H \\pmid E)",
+    "excerpt": "\\Pr(H \\mid E)",
     "slug": "legal-probabilism"
    },
    {
@@ -21172,7 +21172,7 @@
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(A \\pmid B)",
+    "excerpt": "\\Pr(A \\mid B)",
     "slug": "legal-probabilism"
    },
    {
@@ -21182,7 +21182,7 @@
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\Pr(A \\pmid B)=\\frac{\\Pr(A \\wedge B)}{\\Pr(B)},",
+    "excerpt": "\\Pr(A \\mid B)=\\frac{\\Pr(A \\wedge B)}{\\Pr(B)},",
     "slug": "legal-probabilism"
    },
    {
@@ -21192,7 +21192,7 @@
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(A)=\\Pr(A \\pmid B)",
+    "excerpt": "\\Pr(A)=\\Pr(A \\mid B)",
     "slug": "legal-probabilism"
    },
    {
@@ -21202,12 +21202,12 @@
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(A\\pmid B)",
+    "excerpt": "\\Pr(A\\mid B)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(B \\pmid A)",
+    "excerpt": "\\Pr(B \\mid A)",
     "slug": "legal-probabilism"
    },
    {
@@ -21217,7 +21217,7 @@
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\match \\pmid \\neg \\source)",
+    "excerpt": "\\Pr(\\match \\mid \\neg \\source)",
     "slug": "legal-probabilism"
    },
    {
@@ -21232,7 +21232,7 @@
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\neg \\source \\pmid \\match)",
+    "excerpt": "\\Pr(\\neg \\source \\mid \\match)",
     "slug": "legal-probabilism"
    },
    {
@@ -21247,37 +21247,27 @@
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\Pr(\\neg \\source \\pmid \\match)=\\Pr(\\match \\pmid \\neg \\source)=5\\%,",
+    "excerpt": "\\Pr(\\neg \\source \\mid \\match)=\\Pr(\\match \\mid \\neg \\source)=5\\%,",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\source \\pmid \\match)=95\\%",
+    "excerpt": "\\Pr(\\source \\mid \\match)=95\\%",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\match\\pmid \\textsf{innocent})",
+    "excerpt": "\\Pr(\\match\\mid \\textsf{innocent})",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\textsf{innocent}\\pmid \\match)",
+    "excerpt": "\\Pr(\\textsf{innocent}\\mid \\match)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\match\\pmid \\textsf{innocent})",
-    "slug": "legal-probabilism"
-   },
-   {
-    "kind": "inline-\\()",
-    "excerpt": "\\slashfrac{1}{(12\\times 10^6)}",
-    "slug": "legal-probabilism"
-   },
-   {
-    "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\textsf{innocent}\\pmid \\match)",
+    "excerpt": "\\Pr(\\match\\mid \\textsf{innocent})",
     "slug": "legal-probabilism"
    },
    {
@@ -21287,17 +21277,27 @@
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(H \\pmid E)",
+    "excerpt": "\\Pr(\\textsf{innocent}\\mid \\match)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(E \\pmid H)",
+    "excerpt": "\\slashfrac{1}{(12\\times 10^6)}",
+    "slug": "legal-probabilism"
+   },
+   {
+    "kind": "inline-\\()",
+    "excerpt": "\\Pr(H \\mid E)",
+    "slug": "legal-probabilism"
+   },
+   {
+    "kind": "inline-\\()",
+    "excerpt": "\\Pr(E \\mid H)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\Pr(H \\pmid E) = \\frac{\\Pr(E \\pmid H)}{\\Pr(E)} \\times \\Pr(H),\\quad\\text{ assumin",
+    "excerpt": "\\Pr(H \\mid E) = \\frac{\\Pr(E \\mid H)}{\\Pr(E)} \\times \\Pr(H),\\quad\\text{ assuming ",
     "slug": "legal-probabilism"
    },
    {
@@ -21307,17 +21307,17 @@
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(H\\pmid E)",
+    "excerpt": "\\Pr(H\\mid E)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(E \\pmid H)}{\\Pr(E)},",
+    "excerpt": "\\frac{\\Pr(E \\mid H)}{\\Pr(E)},",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(E \\pmid H)",
+    "excerpt": "\\Pr(E \\mid H)",
     "slug": "legal-probabilism"
    },
    {
@@ -21332,12 +21332,12 @@
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\Pr(E)= \\Pr(E \\pmid H)\\times \\Pr(H)+\\Pr(E \\pmid \\neg H)\\times \\Pr(\\neg H).",
+    "excerpt": "\\Pr(E)= \\Pr(E \\mid H)\\times \\Pr(H)+\\Pr(E \\mid \\neg H)\\times \\Pr(\\neg H).",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(H \\pmid E)",
+    "excerpt": "\\Pr(H \\mid E)",
     "slug": "legal-probabilism"
    },
    {
@@ -21347,22 +21347,22 @@
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(H \\pmid E)",
+    "excerpt": "\\Pr(H \\mid E)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\neg \\source \\pmid \\match)",
+    "excerpt": "\\Pr(\\neg \\source \\mid \\match)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\match \\pmid \\neg \\source)",
+    "excerpt": "\\Pr(\\match \\mid \\neg \\source)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\Pr(\\neg \\source \\pmid \\match) = \\\\ \\frac{\\Pr(\\match \\pmid \\neg \\source)\\times \\",
+    "excerpt": "\\Pr(\\neg \\source \\mid \\match) = \\\\ \\frac{\\Pr(\\match \\mid \\neg \\source)\\times \\Pr",
     "slug": "legal-probabilism"
    },
    {
@@ -21377,32 +21377,32 @@
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\match \\pmid \\source)",
+    "excerpt": "\\Pr(\\match \\mid \\source)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\match \\pmid \\neg \\source)",
+    "excerpt": "\\Pr(\\match \\mid \\neg \\source)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\Pr(\\neg \\source \\pmid \\match) = \\frac{.05}{(.05 \\times .99)+ (1 \\times .01)} \\t",
+    "excerpt": "\\Pr(\\neg \\source \\mid \\match) = \\frac{.05}{(.05 \\times .99)+ (1 \\times .01)} \\ti",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\source\\pmid \\match)",
+    "excerpt": "\\Pr(\\source\\mid \\match)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\match\\pmid \\neg\\source)=.05",
+    "excerpt": "\\Pr(\\match\\mid \\neg\\source)=.05",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\source\\pmid \\textsf{ match})=.95",
+    "excerpt": "\\Pr(\\source\\mid \\textsf{ match})=.95",
     "slug": "legal-probabilism"
    },
    {
@@ -21437,12 +21437,12 @@
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\slashfrac{\\Pr(E \\pmid H)}{\\Pr(E)}",
+    "excerpt": "\\slashfrac{\\Pr(E \\mid H)}{\\Pr(E)}",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(H \\pmid E)} {\\Pr(H' \\pmid E)} = \\frac{\\Pr(E \\pmid H)}{\\Pr(E \\pmid H')}",
+    "excerpt": "\\frac{\\Pr(H \\mid E)} {\\Pr(H' \\mid E)} = \\frac{\\Pr(E \\mid H)}{\\Pr(E \\mid H')} \\ti",
     "slug": "legal-probabilism"
    },
    {
@@ -21452,27 +21452,27 @@
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(E \\pmid H)}{\\Pr(E \\pmid H')}",
+    "excerpt": "\\frac{\\Pr(E \\mid H)}{\\Pr(E \\mid H')}",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(H \\pmid E)}{\\Pr(H' \\pmid E)}",
+    "excerpt": "\\frac{\\Pr(H \\mid E)}{\\Pr(H' \\mid E)}",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(H \\pmid E)",
+    "excerpt": "\\Pr(H \\mid E)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(\\textsf{kill} \\pmid \\textsf{two deaths})}{\\Pr(\\textsf{natural} \\pmid \\",
+    "excerpt": "\\frac{\\Pr(\\textsf{kill} \\mid \\textsf{two deaths})}{\\Pr(\\textsf{natural} \\mid \\te",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(\\textsf{two deaths} \\pmid \\textsf{kill})}{\\Pr(\\textsf{two deaths} \\pmi",
+    "excerpt": "\\frac{\\Pr(\\textsf{two deaths} \\mid \\textsf{kill})}{\\Pr(\\textsf{two deaths} \\mid ",
     "slug": "legal-probabilism"
    },
    {
@@ -21497,27 +21497,22 @@
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "PO=\\frac{P(H \\pmid E)}{ P(H' \\pmid E)}",
+    "excerpt": "\\Pr(H\\mid E)= \\frac{PO}{1+PO}.",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\Pr(H\\pmid E)= \\frac{PO}{1+PO}.",
-    "slug": "legal-probabilism"
-   },
-   {
-    "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(\\textsf{kill} \\pmid \\textsf{two deaths})}{\\Pr(\\textsf{natural} \\pmid \\",
+    "excerpt": "\\frac{\\Pr(\\textsf{kill} \\mid \\textsf{two deaths})}{\\Pr(\\textsf{natural} \\mid \\te",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\match \\pmid \\neg \\source)=.05",
+    "excerpt": "\\Pr(\\match \\mid \\neg \\source)=.05",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\match \\pmid \\source)",
+    "excerpt": "\\Pr(\\match \\mid \\source)",
     "slug": "legal-probabilism"
    },
    {
@@ -21527,17 +21522,17 @@
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\Pr(\\match\\pmid \\neg \\textsf{father})=\\frac{1}{1121}.",
+    "excerpt": "\\Pr(\\match\\mid \\neg \\textsf{father})=\\frac{1}{1121}.",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\textsf{father}\\pmid \\match)",
+    "excerpt": "\\Pr(\\textsf{father}\\mid \\match)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\begin{align} \\Pr(\\textsf{father}\\pmid \\match) & = \\frac{ \\Pr(\\match\\pmid \\texts",
+    "excerpt": "\\begin{align} \\Pr(&\\textsf{father}\\mid \\match) = \\\\ &\\frac{ \\Pr(\\match\\mid \\text",
     "slug": "legal-probabilism"
    },
    {
@@ -21547,22 +21542,17 @@
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\textsf{m}\\pmid \\textsf{father})=1",
+    "excerpt": "\\Pr(\\textsf{m}\\mid \\textsf{father})=1",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\textsf{m}\\pmid \\textsf{not-father})=1/1,121",
+    "excerpt": "\\Pr(\\textsf{m}\\mid \\textsf{not-father})=1/1,121",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\textsf{father}\\pmid \\textsf{m})",
-    "slug": "legal-probabilism"
-   },
-   {
-    "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\textsf{father})",
+    "excerpt": "\\Pr(\\textsf{father}\\mid \\textsf{m})",
     "slug": "legal-probabilism"
    },
    {
@@ -21572,12 +21562,17 @@
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\textsf{father} \\pmid \\match)",
+    "excerpt": "\\Pr(\\textsf{father})",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\match \\pmid \\textsf{innocence})",
+    "excerpt": "\\Pr(\\textsf{father} \\mid \\match)",
+    "slug": "legal-probabilism"
+   },
+   {
+    "kind": "inline-\\()",
+    "excerpt": "\\Pr(\\match \\mid \\textsf{innocence})",
     "slug": "legal-probabilism"
    },
    {
@@ -21587,22 +21582,22 @@
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\textsf{innocence} \\pmid \\match)",
+    "excerpt": "\\Pr(\\textsf{innocence} \\mid \\match)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\textsf{innocence} \\pmid \\match)",
+    "excerpt": "\\Pr(\\textsf{innocence} \\mid \\match)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\match \\pmid \\textsf{innocence})",
+    "excerpt": "\\Pr(\\match \\mid \\textsf{innocence})",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\match \\pmid \\textsf{innocence})",
+    "excerpt": "\\Pr(\\match \\mid \\textsf{innocence})",
     "slug": "legal-probabilism"
    },
    {
@@ -21612,22 +21607,22 @@
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(H \\pmid E)=.35",
+    "excerpt": "\\Pr(H \\mid E)=.35",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(E \\pmid H)}{\\Pr(E)}",
+    "excerpt": "\\frac{\\Pr(E \\mid H)}{\\Pr(E)}",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\Pr(H \\pmid E) = \\textit{BayesFactor}(H, E) \\times \\Pr(H),",
+    "excerpt": "\\Pr(H \\mid E) = \\textit{BayesianUpdateFactor}(H, E) \\times \\Pr(H),",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(H \\pmid E)",
+    "excerpt": "\\Pr(H \\mid E)",
     "slug": "legal-probabilism"
    },
    {
@@ -21637,97 +21632,97 @@
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(H)=\\Pr(H\\pmid E)",
+    "excerpt": "\\Pr(H)=\\Pr(H\\mid E)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\Pr(E)= \\Pr(E \\pmid H) \\Pr(H)+\\Pr(E \\pmid \\neg H) \\Pr(\\neg H).",
+    "excerpt": "\\Pr(E)= \\Pr(E \\mid H) \\Pr(H)+\\Pr(E \\mid \\neg H) \\Pr(\\neg H).",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\Pr(E) = \\Pr(E\\pmid H)\\Pr(H) +\\sum_{i=1}^k \\Pr(E\\pmid H_i)\\Pr(H_i).",
+    "excerpt": "\\Pr(E) = \\Pr(E\\mid H)\\Pr(H) +\\sum_{i=1}^k \\Pr(E\\mid H_i)\\Pr(H_i).",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(E \\pmid H)}{\\Pr(E \\pmid H')}.",
+    "excerpt": "\\frac{\\Pr(E \\mid H)}{\\Pr(E \\mid H')}.",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(E \\pmid H)}{\\Pr(E \\pmid H')}",
+    "excerpt": "\\frac{\\Pr(E \\mid H)}{\\Pr(E \\mid H')}",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(H \\pmid E)}{\\Pr(H' \\pmid E)}",
+    "excerpt": "\\frac{\\Pr(H \\mid E)}{\\Pr(H' \\mid E)}",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(E \\pmid H)",
+    "excerpt": "\\Pr(E \\mid H)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(E \\pmid H)",
+    "excerpt": "\\Pr(E \\mid H)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\textsf{child rocks} \\pmid \\textsf{no abuse})=.03",
+    "excerpt": "\\Pr(\\textsf{child rocks} \\mid \\textsf{no abuse})=.03",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\textsf{child rocks} \\pmid \\textsf{abuse})=.03",
+    "excerpt": "\\Pr(\\textsf{child rocks} \\mid \\textsf{abuse})=.03",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(\\textsf{child rocks} \\pmid \\textsf{abuse})}{\\Pr(\\textsf{child rocks} \\",
+    "excerpt": "\\frac{\\Pr(\\textsf{child rocks} \\mid \\textsf{abuse})}{\\Pr(\\textsf{child rocks} \\m",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\match \\pmid \\neg \\source)",
+    "excerpt": "\\Pr(\\match \\mid \\neg \\source)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(\\textsf{DNA match} \\pmid \\source)}{\\Pr(\\textsf{DNA match} \\pmid \\neg \\",
+    "excerpt": "\\frac{\\Pr(\\textsf{DNA match} \\mid \\source)}{\\Pr(\\textsf{DNA match} \\mid \\neg \\so",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\match \\pmid \\neg \\source)",
+    "excerpt": "\\Pr(\\match \\mid \\neg \\source)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\match \\pmid \\source)",
+    "excerpt": "\\Pr(\\match \\mid \\source)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "V = \\frac{\\Pr(M,D\\pmid H_p)}{\\Pr(M,D\\pmid H_d)}.",
+    "excerpt": "V = \\frac{\\Pr(M,D\\mid H_p)}{\\Pr(M,D\\mid H_d)}.",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(A\\wedge B)=\\Pr(A\\pmid B)\\times \\Pr(B)",
+    "excerpt": "\\Pr(A\\wedge B)=\\Pr(A\\mid B)\\times \\Pr(B)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "V = \\frac{\\Pr(M\\pmid H_p,D)}{\\Pr(M\\pmid H_d,D)} \\times \\frac{\\Pr(D\\pmid H_p)}{\\P",
+    "excerpt": "V = \\frac{\\Pr(M\\mid H_p,D)}{\\Pr(M\\mid H_d,D)} \\times \\frac{\\Pr(D\\mid H_p)}{\\Pr(D",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(M\\pmid H_p,D)}{\\Pr(M\\pmid H_d,D)}",
+    "excerpt": "\\frac{\\Pr(M\\mid H_p,D)}{\\Pr(M\\mid H_d,D)}",
     "slug": "legal-probabilism"
    },
    {
@@ -21737,22 +21732,22 @@
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(D\\pmid H_p)}{\\Pr(D\\pmid H_d)}",
+    "excerpt": "\\frac{\\Pr(D\\mid H_p)}{\\Pr(D\\mid H_d)}",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(D\\pmid H_p)}{\\Pr(D\\pmid H_d)} = \\frac{1}{1-\\varphi},",
+    "excerpt": "\\frac{\\Pr(D\\mid H_p)}{\\Pr(D\\mid H_d)} = \\frac{1}{1-\\varphi},",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(S \\pmid H_d)=\\varphi",
+    "excerpt": "\\Pr(S \\mid H_d)=\\varphi",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(E \\pmid H)}{\\Pr(E \\pmid H^*)}=1.",
+    "excerpt": "\\frac{\\Pr(E \\mid H)}{\\Pr(E \\mid H^*)}=1.",
     "slug": "legal-probabilism"
    },
    {
@@ -21762,12 +21757,12 @@
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(E \\pmid H_p)}{\\Pr(E \\pmid H_d)}",
+    "excerpt": "\\frac{\\Pr(E \\mid H_p)}{\\Pr(E \\mid H_d)}",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\Pr(E\\pmid H_p)=\\Pr(E\\pmid H_d).",
+    "excerpt": "\\Pr(E\\mid H_p)=\\Pr(E\\mid H_d).",
     "slug": "legal-probabilism"
    },
    {
@@ -21817,7 +21812,7 @@
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(W \\pmid H)=\\Pr(W \\pmid H \\wedge \\BT)",
+    "excerpt": "\\Pr(W \\mid H)=\\Pr(W \\mid H \\wedge \\BT)",
     "slug": "legal-probabilism"
    },
    {
@@ -21846,28 +21841,18 @@
     "slug": "legal-probabilism"
    },
    {
-    "kind": "display-\\[]",
-    "excerpt": "LR(E,H,H') = \\frac{P(E\\pmid H)}{P(E\\pmid H')}",
+    "kind": "inline-\\()",
+    "excerpt": "[1-\\Pr(G\\mid E)]",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "P(E\\pmid H)=P(E\\pmid H')",
-    "slug": "legal-probabilism"
-   },
-   {
-    "kind": "inline-\\()",
-    "excerpt": "[1-\\Pr(G\\pmid E)]",
-    "slug": "legal-probabilism"
-   },
-   {
-    "kind": "inline-\\()",
-    "excerpt": "\\Pr(G\\pmid E)",
+    "excerpt": "\\Pr(G\\mid E)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(G\\pmid E)}{1- \\Pr(G\\pmid E)} > \\frac{c(CI)}{c(AG)}.",
+    "excerpt": "\\frac{\\Pr(G\\mid E)}{1- \\Pr(G\\mid E)} > \\frac{c(CI)}{c(AG)}.",
     "slug": "legal-probabilism"
    },
    {
@@ -21877,62 +21862,57 @@
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(G \\pmid E)",
-    "slug": "legal-probabilism"
-   },
-   {
-    "kind": "inline-\\()",
-    "excerpt": "P(E\\pmid H)/P(E \\pmid H')",
+    "excerpt": "\\Pr(G \\mid E)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(a \\wedge b \\pmid A\\wedge B)}{\\Pr(a\\wedge b \\pmid \\neg (A \\wedge B))}",
+    "excerpt": "\\frac{\\Pr(a \\wedge b \\mid A\\wedge B)}{\\Pr(a\\wedge b \\mid \\neg (A \\wedge B))}",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(a \\pmid A)}{\\Pr(a \\pmid \\neg A)}",
+    "excerpt": "\\frac{\\Pr(a \\mid A)}{\\Pr(a \\mid \\neg A)}",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(b \\pmid B)}{\\Pr(b \\pmid \\neg B)}.",
+    "excerpt": "\\frac{\\Pr(b \\mid B)}{\\Pr(b \\mid \\neg B)}.",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\neg H\\pmid E) = 1-\\Pr(H\\pmid E)",
+    "excerpt": "\\Pr(\\neg H\\mid E) = 1-\\Pr(H\\mid E)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(H \\pmid E)",
+    "excerpt": "\\Pr(H \\mid E)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(\\neg H \\pmid E)",
+    "excerpt": "\\Pr(\\neg H \\mid E)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(H \\pmid E)",
+    "excerpt": "\\Pr(H \\mid E)",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(E \\pmid H)}{\\Pr(E \\pmid \\neg H)}",
+    "excerpt": "\\frac{\\Pr(E \\mid H)}{\\Pr(E \\mid \\neg H)}",
     "slug": "legal-probabilism"
    },
    {
     "kind": "display-\\[]",
-    "excerpt": "\\frac{\\Pr(E \\pmid \\neg H)}{\\Pr(E \\pmid H)}",
+    "excerpt": "\\frac{\\Pr(E \\mid \\neg H)}{\\Pr(E \\mid H)}",
     "slug": "legal-probabilism"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\Pr(H \\pmid E)",
+    "excerpt": "\\Pr(H \\mid E)",
     "slug": "legal-probabilism"
    },
    {
@@ -67317,12 +67297,12 @@
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "P(\\textrm{you observe that the constants are right} | h_{\\textrm{design}} \\amp \\",
+    "excerpt": "P(\\textrm{you observe that the constants are right} \\mid h_{\\textrm{design}} \\am",
     "slug": "teleological-arguments"
    },
    {
     "kind": "inline-\\()",
-    "excerpt": "\\;\\; P(\\textrm{you observe that the constants are right} | h_{\\textrm{chance}} \\",
+    "excerpt": "\\;\\; P(\\textrm{you observe that the constants are right} \\mid h_{\\textrm{chance}",
     "slug": "teleological-arguments"
    },
    {
@@ -75059,6 +75039,11 @@
     "kind": "inline-\\()",
     "excerpt": "\\diag(- 1,- 1,- 1, 1)",
     "slug": "weyl"
+   },
+   {
+    "kind": "inline-\\()",
+    "excerpt": "((p \\rightarrow q) \\amp \\diamond p) \\rightarrow \\diamond q",
+    "slug": "william-champeaux"
    },
    {
     "kind": "inline-\\()",

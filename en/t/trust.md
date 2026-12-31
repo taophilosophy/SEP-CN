@@ -315,7 +315,6 @@ Since one can respond to the question, “When is trust warranted?” by referri
 * “[Building Trust](https://oecdobserver.org/news/archivestory.php/aid/1151/Building_trust.html)”, by Donald J. Johnston, *OECD Observer*, December 2003, 240/241.
 * “[Trust and Mistrust](https://www.philosophytalk.org/shows/trust-and-mistrust)”, with Jorah Dannenberg, *Philosophy Talk*, 29 December 2013.
 * “[On Trust and Philosophy](https://www.open.edu/openlearn/history-the-arts/culture/philosophy/on-trust-and-philosophy)”, OpenLearn, The Open University.
-* “[The Philosophy of Trust: Key Findings](https://www.kellogg.northwestern.edu/trust-project/videos/goldberg-ep-2.aspx)”, The Trust Project at Northwestern University.
 
 ## Related Entries
 

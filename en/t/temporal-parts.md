@@ -267,7 +267,6 @@ Dodd (2004)[^dodd-2004], Thomasson (2004)[^thomasson-2004], Caplan and Matheson 
 
 ## Other Internet Resources
 
-* [Buffalo Ontology Site](http://ontology.buffalo.edu/).
 * [PhilPapers bibliographical index for ‘identity through time’](http://philpapers.org/browse/identity-through-time) includes subcategories for ‘endurance’, ‘perdurance’ etc.
 * [PhilPapers bibliographical index for ‘three- and four-dimensionalism’](http://philpapers.org/browse/three--and-four-dimensionalism).
 

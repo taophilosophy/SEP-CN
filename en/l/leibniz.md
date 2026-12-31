@@ -338,7 +338,6 @@ But what are the criteria by which one can say that this world is the *best*? It
 * [Gallica](https://gallica.bnf.fr/) (Contains searchable texts from Leibniz)
 * [Gottfried-Wilhelm-Leibniz-Gesellschaft](http://www.gottfried-wilhelm-leibniz-gesellschaft.de/)
 * [Leibnitiana](http://www.gwleibniz.com/)
-* [Leibniz-Edition](http://www.leibniz-edition.de/)
 * [Leibniz-Forschungsstelle](http://www.uni-muenster.de/Leibniz/Welcome.html)
 * [Leibniz – online texts](http://philosophyfaculty.ucsd.edu/faculty/ctolley/texts/leibniz.html), links to a variety of online texts by Leibniz, maintained by Clinton Tolley (Philosophy, UCSD).
 * [MacTutor page on Leibniz](https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/), including a [picture of a model of Leibniz's calculating machine](https://web.archive.org/web/20160305103908/http://www-groups.dcs.st-and.ac.uk/~history/Bookpages/Leibniz_machine.jpeg)

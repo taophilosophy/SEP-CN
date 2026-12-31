@@ -389,7 +389,7 @@ Like pragmatic encroachment, contextualism is deeply controversial. Critics have
 
 ## Other Internet Resources
 
-* [The Epistemology Research Guide](http://www.ucs.louisiana.edu/~kak7409/EpistemologicalResearch.htm)
+[Please contact the author with suggestions.]
 
 ## Related Entries
 

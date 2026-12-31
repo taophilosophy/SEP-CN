@@ -86,7 +86,6 @@ There is a great deal of new work being in done in the philosophy of biology. As
 
 * [International Society for the History, Philosophy and Social Studies of Biology](http://www.ishpssb.org/)
 * [The Complete Works of Charles Darwin Online](http://darwin-online.org.uk/)
-* [Online resources for Scott Gilbert’s *Developmental Biology*](http://8e.devbio.com/), contains fascinating essays on the history and philosophy of biology and bioethics.
 
 ## Related Entries
 

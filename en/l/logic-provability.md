@@ -393,7 +393,7 @@ All in all, formal provability is a precisely defined concept, much more so than
 
 ### Acknowledgments
 
-I would like to express my immense gratitude to Lev Beklemishev, who was so kind as to write me a long letter in 2017, including many literature references to developments in provability logic as seen from his perspective. Thanks are also due to Albert Visser, Sara Uckelman, Rajeev Goré, Giovanni Sambin, Vítězslav Švejdar, Sara Negri, Joost Joosten, Ian Shillito, Wesley Holliday, Revantha Ramanayake, Anupam Das, Shawn Standefer, Toby Meadows, Edson Bezerra, Nils Kürbis, and Tadeusz Litak for their suggestions of improvements and additions to the 2017 and/or 2024 versions of this article.
+I would like to express my immense gratitude to Lev Beklemishev, who was so kind as to write me a long letter in 2017, including many literature references to developments in provability logic as seen from his perspective. Thanks are also due to Albert Visser, Sara Uckelman, Rajeev Goré, Giovanni Sambin, Vít&ecaron;zslav Švejdar, Sara Negri, Joost Joosten, Ian Shillito, Wesley Holliday, Revantha Ramanayake, Anupam Das, Shawn Standefer, Toby Meadows, Edson Bezerra, Nils Kürbis, and Tadeusz Litak for their suggestions of improvements and additions to the 2017 and/or 2024 versions of this article.
 
 This 2024 version of the article on provability logic is dedicated to the memory of three Nestors of provability logic and the meta-mathematics of first-order arithmetic: Franco Montagna (1948–2015), Sol Feferman (1928–2016), and Petr Hájek (1940–2016).
 
@@ -581,9 +581,9 @@ Note that semantically, it is easy to see that the formula $\Box\unicode{x2B26} 
 
 [^joosten-2000]: Joosten, J.J., and Visser, A., 2000, “The Interpretability Logic of All Reasonable Arithmetical Theories,” *Erkenntnis*, 53(1-2): 3–26.
 
-[^joosten-nd]: Joosten, J.J., Mas Rovira, J., Mikec, L., and Vuković, M., forthcoming, “An Overview of Verbrugge Semantics, a.k.a. Generalised Veltman Semantics,” in N. Bezhanishvili, R. Iemhoff and F. Yang (eds.), *Dick de Jongh on Intuitionistic and Provability Logic*, Cham: Springer.
+[^joosten-nd]: Joosten, J.J., Mas Rovira, J., Mikec, L., and Vukovi&cacute;, M., forthcoming, “An Overview of Verbrugge Semantics, a.k.a. Generalised Veltman Semantics,” in N. Bezhanishvili, R. Iemhoff and F. Yang (eds.), *Dick de Jongh on Intuitionistic and Provability Logic*, Cham: Springer.
 
-[^mikec-2020]: Mikec, L. and Vuković, M., 2020, “Interpretability Logics and Generalised Veltman Semantics,” *The Journal of Symbolic Logic*, 85(2): 749–772.
+[^mikec-2020]: Mikec, L. and Vukovi&cacute;, M., 2020, “Interpretability Logics and Generalised Veltman Semantics,” *The Journal of Symbolic Logic*, 85(2): 749–772.
 
 [^montagna-1987]: Montagna, F., 1987, “Provability in Finite Subtheories of PA,” *Journal of Symbolic Logic*, 52(2): 494–511.
 

@@ -370,9 +370,7 @@ For a state-of-the-art recent study, in Italian, see
 ## Other Internet Resources
 
 * The Thomas-Institute at Cologne’s comprehensive digital catalog of Ibn Rushd’s work—the Digital Averroes Research Environment. Particularly useful are:
-* the [list of printed texts](https://dare.uni-koeln.de/project/dare-publications/) currently available online;
-* a [web reader](https://dare.uni-koeln.de/app/works) that allows the comparison of printed texts and manuscripts;
-* an extensive [bibliography](http://dare.uni-koeln.de/app/bib) of secondary sources.
+
 * Thérèse-Anne Druart’s annual [bibliographical guide to medieval Islamic philosophy and theology](https://philosophy.catholic.edu/faculty-and-research/publications/dr.-druarts-bibliographic-guide.html).
 * *History of Philosophy without Any Gaps*, a podcast series hosted by Peter Adamson, with [a series of entries regarding Ibn Rushd](https://historyofphilosophy.net/islamic-world), including an interview with Richard Taylor.
 * [“The Commentator,”](https://www.npr.org/2019/10/09/768651310/the-commentator) featuring Robert Pasnau, a podcast on National Public Radio’s *Throughlines* (October 10, 2019)

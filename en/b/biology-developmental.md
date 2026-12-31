@@ -287,7 +287,6 @@ This entry has only sampled a small portion of work relevant to the import and p
 ## Other Internet Resources
 
 * [Embryo Project](http://embryo.asu.edu/)
-* [Visible Embryo (Human Development)](http://www.visembryo.com/)
 * [Society for Developmental Biology](http://www.sdbonline.org/)
 * [Model Organisms for Biological Research](http://www.nih.gov/science/models/)
 * [Normal Stages for Model Organisms Used in Developmental Biology](http://onlinelibrary.wiley.com/journal/10.1002/%28ISSN%291097-0177/homepage/custom_designed_page_a3.htm)

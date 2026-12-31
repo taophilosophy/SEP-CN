@@ -418,7 +418,6 @@ A final topic of interest is the relation between knowledge-how and faith. While
 * [Links in Phil Papers to recent work on knowledge-how](https://philpapers.org/browse/knowledge-how), edited by John Bengson.
 * “[Know-how](https://sites.google.com/site/minddict/know-how),’ by Charles Wallis in *Dictionary of Philosophy of Mind*.
 * “[Knowledge](https://iep.utm.edu/knowledg/#SH1d),” by Stephen Hetherington in *Internet Encyclopedia of Philosophy*.
-* Pavese, Carlotta, 2016, “Comments on “[Knowledge-How, Abilities, and Questions](https://mindsonline.philosophyofbrains.com/2016/2016-1/knowledge-how-abilities-and-questions/)” by Joshua Habgood-Coote”, *Minds Online* (blog), 5 September 2016.
 * Fantl, Jeremy, “Knowledge How”, *Stanford Encyclopedia of Philosophy* (Spring 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/knowledge-how/](../k/knowledge-how.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=knowledge-how).]
 
 ## Related Entries

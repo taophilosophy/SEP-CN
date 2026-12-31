@@ -532,7 +532,6 @@ Other works by Reid include:
 
 ## Other Internet Resources
 
-* [The International Association for Scottish Philosophy](http://www.scottishphilosophy.org/).
 * [Center for the Study of Scottish Philosophy](http://www.ptsem.edu/library/cssp/), at the Princeton Theological Seminary.
 
 ## Related Entries

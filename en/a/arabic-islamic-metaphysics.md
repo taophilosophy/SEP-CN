@@ -139,13 +139,10 @@ The study of Arabic metaphysics can be approached from a variety of interconnect
 * [Islamic Philosophy Online](https://muslimphilosophy.org)
 * [Brief Bibliographic Guides in Medieval Islamic Philosophy and Theology](https://philosophy.catholic.edu/faculty-and-research/publications/dr.-druarts-bibliographic-guide.html), Thérèse Anne Druart.
 * [Philosophy in Context: Arabic and Syriac manuscripts in the Mediterranean (PhiC)](http://phic-project.org/), Maroun Aouad.
-* [Greek into Arabic. Philosophical Concepts and Linguistic Bridges](http://www.greekintoarabic.eu/)
 * [Philosophy on the Border of Civilizations and Intellectual Endeavours: Towards a Critical Edition of the Metaphysics (Ilâhiyyât of Kitâb al-Šifâʾ) of Avicenna (Ibn Sînâ)](https://www.avicennaproject.eu/), Amos Bertolacci.
 * [SPACE: The System of Philosophy in Arabic: Charting the Encyclopaedias](https://space-project.imtlucca.it/), Amos Bertolacci, Marco Signori.
 * [Avicenna Live (ALIVE) The Immediate Context of Avicenna’s Intellectual Formation](https://www.ru.nl/en/research/research-projects/avicenna-live-alive), Andreas Lammer.
 * [The Heirs of Avicenna: Philosophy in the Islamic East from the 12th to the 13th Century](http://www.philosophie.uni-muenchen.de/lehreinheiten/philosophie_6/dfg-funded-project_-2016-19/), Peter Adamson.
-* [Digital Averroes Research Environment](http://dare.uni-koeln.de/), Thomas-Institute of the University of Cologne.
-* [Online Arabic and Latin Glossary](http://www.arabic-latin-glossary.philosophie.uni-wuerzburg.de/), Dag Nikolaus Hasse.
 * [Medieval Digital Resources](http://mdr-maa.org/), The Medieval Academy of America.
 
 ## Related Entries

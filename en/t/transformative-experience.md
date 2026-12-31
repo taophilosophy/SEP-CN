@@ -199,7 +199,6 @@ Finally, we’ve structured our society in many unfortunate ways. This goes beyo
 ## Other Internet Resources
 
 * Chung, Ken, 2017, “[Is Dying a Transformative Experience?](https://professorkenchung.wordpress.com/2017/08/23/is-dying-a-transformative-experience/)”, Ken Chung’s blog, 23 August 2017,
-* Paul, L.A., “[Teaching Guide for Transformative Experience](https://lapaul.org/papers/teaching-guide-for-transformative-experience.pdf)”
 * “[L.A. Paul on Transformative Experience](https://philosophybites.libsyn.com/la-paul-on-transformative-experience)”, *Philosophy Bites Podcast*, 8 October, 2022
 * “[Transformative Experiences](https://www.philosophytalk.org/shows/transformative-experiences)”, *Philosophy Talk Podcast*, 16 November 2014
 

@@ -236,9 +236,7 @@ Following is a general bibliography listing histories of philosophy and referenc
 
 * [Christian-Wolff-Gesellschaft für die Philosophie der Aufklärung](https://www.christian-wolff-gesellschaft.de/)
 * [Extending New Narratives in the History of Philosophy](https://www.newnarrativesinphilosophy.net/)
-* [International Society for Eighteenth Century Studies](https://www.c18.org/)
 * [Interdisziplinäres Zentrum für die Erforschung der Europäischen Aufklärung](https://www.izea.uni-halle.de/)
-* [Project Vox](https://projectvox.library.duke.edu/)
 * [Women Intellectuals of 18ᵗʰ-Century Germany](https://publish.uwo.ca/~cdyck5/UWOKRG/women.html)
 
 ## Related Entries

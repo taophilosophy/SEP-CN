@@ -253,7 +253,6 @@ Since this entry has examined the philosophical implications of both systems bio
 * [Open WetWare](http://www.openwetware.org/wiki/Main_Page)
 * [Physiome Project](http://physiomeproject.org/)
 * [Virtual Cell](http://vcell.org/)
-* [VPH Institute](http://www.vph-institute.org/what-is-vph-institute.html) (Virtual Physiological Human)
 
 ## Related Entries
 

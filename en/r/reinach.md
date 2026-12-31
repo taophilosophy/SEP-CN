@@ -153,7 +153,6 @@ Reinach’s historical role in forming and propelling the phenomenological movem
 
 * Adolf Reinach, 1914, “[Concerning Phenomenology](https://dwillard.org/articles/concerning-phenomenology-trans-of-adolf-reinachs-ueber-phaenomenologie)”, translation of “Über Phänomenologie” by Dallas Willard, 1969.
 * [Adolf Reinach on States of Affairs and Negative Judgments](https://www.ontology.co/reinacha.htm), includes an annotated bibliography of writing by and on Reinach, edited by Raul Corazzon.
-* Barry Smith, [Papers on Adolf Reinach](https://ontology.buffalo.edu/smith/reinach_papers.html), including an on-line version of the 1987 intellectual biography with Karl Schuhmann.
 * [Bavarian State Library](https://www.bsb-muenchen.de/en/) (*Bayerische Staatsbibliothek*, English pages). The site provides information about the inheritances (*Nachlässe*) of early phenomenologists.
 * [Jahrbuch für Philosophie und phänomenologische Forschung](https://www.ophen.org/series-327) (Yearbook for Philosophy and Phenomenological Research), hosted at The Open Commons of Phenomenology.
 * [The Open Commons of Phenomenology](https://ophen.org/). The website includes a database of early phenomenologists and makes available some of their publications.

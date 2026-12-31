@@ -96,7 +96,7 @@ By convention Origen is a “Christian Platonist of Alexandria”. In fact, his 
 
 ## Other Internet Resources
 
-* [Links to the Works of Origen in English, Greek and Latin](http://www.john-uebersax.com/plato/origen2.htm).
+[Please contact the author with suggestions.]
 
 ## Related Entries
 

@@ -205,7 +205,6 @@ Alchemy and its false presumptions must be distinguished from scientific knowled
 
 * [Brief Bibliographical Guides in Medieval Islamic Philosophy and Theology](http://philosophy.cua.edu/faculty/druart/bibliographical-guide.cfm), by Thérèse-Anne Druart
 * [IDEO: Dominican Institute for Oriental Studies](http://www.ideo-cairo.org/), Cairo.
-* [Greek into Arabic: Philosophical Concepts and Linguistic Bridges](http://www.greekintoarabic.eu/)
 
 ## Related Entries
 

@@ -206,7 +206,6 @@ There are numerous political and economic factors affecting access to local and 
 ## Other Internet Resources
 
 * Thomson-Jones, Katherine, 2014, [Philosophy of Film](http://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0071.xml), in *Oxford Bibliographies Online*.
-* Enlighten, “WhatWasThere” (2010–2023) [[WhatWasThere available online](https://www.whatwasthere.com/)] [[archive link](https://web.archive.org/web/20231210223133/https://www.whatwasthere.com/)]
 * [Gottfried Michael Koenig Project](http://www.koenigproject.nl/indexe.htm)
 * [Austin Museum of Digital Art](https://www.nowplayingaustin.com/organization/austin-museum-of-digital-art/)
 * [Digital Art Museum](http://www.dam.org)
@@ -326,7 +325,7 @@ There are numerous political and economic factors affecting access to local and 
 
 [^tavinor-2019]: –––, 2019, “On Virtual Transparency”. *The Journal of Aesthetics and Art Criticism*, 77(2): 145–156.
 
-[^teamlab-2008]: TeamLab, 2008, “Universe of Water Particles on a Rock where People Gather” [website description], Tokyo: Japan. [[available online](https://borderless.teamlab.art/ew/iwa-waterparticles/)].
+[^teamlab-2008]: TeamLab, 2008, “Universe of Water Particles on a Rock where People Gather” [website description], Tokyo: Japan. [[available online](https://www.teamlab.art/ew/iwa-waterparticles/)].
 
 [^thomasson-2010]: Thomasson, Amie L., 2010, “Ontological Innovation in Art”, *Journal of Aesthetics and Art Criticism*, 68(2): 119–30.
 

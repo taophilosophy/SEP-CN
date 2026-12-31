@@ -598,15 +598,15 @@ The *truth of an arbitrary formula \(\varphi\) of FOTL at a given time instant $
 * $\mathcal{M},t\models_{v} \varphi \land \psi$   iff   $\mathcal{M},t\models_{v} \varphi$ and $\mathcal{M},t\models_{v} \psi$;
 * $\mathcal{M},t\models_{v} P \varphi$   iff   $\mathcal{M},t'\models_{v} \varphi$ for some $t'\in T$ such that $t' \prec t$;
 * $\mathcal{M},t\models_{v} F \varphi$   iff   $\mathcal{M},t'\models_{v} \varphi$ for some $t'\in T$ such that $t \prec t'$;
-* $\mathcal{M},t\models_{v} \forall x \varphi$   iff   …
-* *presentist quantification*: …$\mathcal{M},t\models_{v[a/x]} \varphi$ for every $a\in D_{t}$;
-* *eternalist quantification*: …$\mathcal{M},t\models_{v[a/x]} \varphi$ for every $a\in \mathcal{U}$, where $v[a/x]$ is the variant of the variable assignment $v$ that assigns to the variable $x$ the object $a$, i.e. $v[a/x](x) = a$.
+* $\mathcal{M},t\models_{v} \forall x \varphi$   iff   &mldr;
+* *presentist quantification*: &mldr;$\mathcal{M},t\models_{v[a/x]} \varphi$ for every $a\in D_{t}$;
+* *eternalist quantification*: &mldr;$\mathcal{M},t\models_{v[a/x]} \varphi$ for every $a\in \mathcal{U}$, where $v[a/x]$ is the variant of the variable assignment $v$ that assigns to the variable $x$ the object $a$, i.e. $v[a/x](x) = a$.
 
 As we mentioned earlier, there are two natural approaches to quantification in temporal logic: *presentist quantification* and *eternalist quantification*. Technically, presentist quantification amounts to quantification over the *local* domain at the given time instant, whereas eternalist quantification is construed as quantification over the *global* domain. The respective semantic clauses for the dual $\exists$ of $\forall$ accordingly read as follows:
 
-* $\mathcal{M},t\models_{v} \exists x \varphi$ iff …
-* *presentist quantification*: …$\mathcal{M},t\models_{v[a/x]} \varphi$ for some $a\in D_t$;
-* *eternalist quantification*: …$\mathcal{M},t\models_{v[a/x]} \varphi$ for some $a\in \mathcal{U}$.
+* $\mathcal{M},t\models_{v} \exists x \varphi$ iff &mldr;
+* *presentist quantification*: &mldr;$\mathcal{M},t\models_{v[a/x]} \varphi$ for some $a\in D_t$;
+* *eternalist quantification*: &mldr;$\mathcal{M},t\models_{v[a/x]} \varphi$ for some $a\in \mathcal{U}$.
 
 Note that presentist quantification naturally suggests first-order temporal models with varying domains. In the semantics based on eternalist quantification the local domains do not play any essential role. In fact, eternalist quantification is tantamount to the assumption that the model has a constant domain, i.e., all local domains equal the global domain. In what follows, we often refer to the semantics with presentist quantification as *varying domain semantics* and to the semantics with eternalist quantification as *constant domain semantics*.
 
@@ -785,7 +785,7 @@ For further references on temporal logics, see the overviews in Venema (2001)[^v
 
 ## Other Internet Resources
 
-* [A Research Site for Prior Studies and Temporal Logic](https://research.prior.aau.dk/priorstudies/)
+* [Arthur Prior Research Center](https://www.dcc.aau.dk/research/research-projects/arthur-prior-research-center)
 * [TIME International Symposium on Temporal Representation and Reasoning](http://time.di.unimi.it/TIME_Home.html)
 * [The Temporal Logic of Actions (TLA) Home Page](http://research.microsoft.com/en-us/um/people/lamport/tla/tla.html)
 * [Galton, A., “Temporal Logic”, *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition).](../l/logic-temporal.md)

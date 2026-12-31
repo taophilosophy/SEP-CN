@@ -170,7 +170,6 @@ The spread of Marsilius’ ideas was considerable, especially during the age of 
 * Entry on Marsilius of Padua (in French), [Arlima](https://www.arlima.net/mp/marsilio_da_padova.html).
 * Entry on Marsilius of Padua (in Italian), [Treccani](https://www.treccani.it/enciclopedia/marsilio-da-padova_(Il-Contributo-italiano-alla-storia-del-Pensiero:-Filosofia)/).
 * Text of *The Defender of Peace* (in Italian translation, *Il difensore della pace*), [full online text](https://archive.org/details/marsilio-da-padova.-il-difensore-della-pace-1960/mode/2up), trans. Cesare Vasoli (archived on the Internet Archive).
-* Marsilius of Padua, *The Defender of Peace*, vol. I: “Marsilius of Padua and Medieval Political Philosophy”, [full online text of the introductory study by Alan Gewirth](https://ia804507.us.archive.org/27/items/in.ernet.dli.2015.229130/2015.229130.Marsilius-Of_text.pdf) (archived on the Internet Archive).
 
 ## Related Entries
 

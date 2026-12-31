@@ -136,7 +136,6 @@ Theoretical and empirical debates about the relation of women to class and work,
 
 * Ferguson, Ann, 2004, [Can Development Create Empowerment and Women’s Liberation](https://www.globaljusticecenter.org/sites/default/files/pdfs/dev1.pdf), presented at *Another World is Possible: Workshop on AlterGlobalizations*, San Miguel de Allende, Guanajuato, Mexico, August 5–12, 2004.
 * [Basic Income Earth network](http://basicincome.org) (BIEN).
-* [Center for Women and Work](https://www.uml.edu/research/cww/)
 * [Coalition of Labor Union Women](http://www.cluw.org/).
 * [Combahee River Collective](https://combaheerivercollective.weebly.com/the-combahee-river-collective-statement.html), The Combahee River Collective Statement.
 * [Committee on the Elimination of Discrimination against Women](http://www.ohchr.org/EN/HRBodies/CEDAW/Pages/CEDAWIndex.aspx).

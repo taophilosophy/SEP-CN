@@ -526,7 +526,6 @@ Popper’s account appears to be incomplete in an important way. There are alway
 
 * Vickers, John, “The Problem of Induction,” *Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/induction-problem/](../i/induction-problem.md)>. [This was the previous entry on the problem of induction in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=induction-problem).]
 * [Teaching Theory of Knowledge: Probability and Induction](http://www.ditext.com/clay/armendt2.html), organization of topics and bibliography by Brad Armendt (Arizona State University) and Martin Curd (Purdue).
-* [Forecasting Principles](http://www.forecastingprinciples.com/), A brief survey of prediction markets.
 
 ## Related Entries
 

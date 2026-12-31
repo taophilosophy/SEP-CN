@@ -294,7 +294,6 @@ In addition to being an excellent summary of Poulain’s argument, this passage 
 
 * Clarke, Desmond, “François Poulain de la Barre,” *Stanford Encyclopedia of Philosophy* (Fall 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/francois-barre/](../f/francois-barre.md)>. [This was the previous entry on François Barre in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=francois-barre).]
 * [Querelle](https://querelle.ca/).
-* [Project Vox](https://projectvox.library.duke.edu/)
 * [New Narratives in the History of Philosophy](http://www.newnarrativesinphilosophy.net/)
 
 ## Related Entries

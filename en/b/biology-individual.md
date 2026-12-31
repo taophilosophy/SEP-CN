@@ -349,7 +349,6 @@ Fifth, many authors have recognized that whatever trends or tendencies there are
 * [Philosophy, Theory, and Practice in Biology](https://www.ptpbio.org/), edited by Chris Elliott, Jonathan Kaplan, Joanna Masel, and Roberta Millstein.
 * [Biology and Philosophy](https://link.springer.com/journal/10539), Editor-in-chief Michael Weisberg.
 * [Studies in the History and Philosophy of Science Part C](https://www.journals.elsevier.com/studies-in-history-and-philosophy-of-science-part-c-studies-in-history-and-philosophy-of-biological-and-biomedical-sciences), general editor Rachel Ankeny.
-* [Philosophy of Biology Graduate Programs](http://philbio.net/Main_Page), an editable wiki by Shawn Miller.
 
 ## Related Entries
 

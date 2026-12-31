@@ -596,12 +596,10 @@ Since several sections in the main text mention software projects, we provide li
 
 * 4.2 Proof Assistants
 * [HOL](http://www.cl.cam.ac.uk/Research/HVG/HOL/)
-* [TPS](http://gtps.math.cmu.edu/tps.html)
 * [Isabelle/HOL](https://isabelle.in.tum.de)
 * [PVS](http://www.csl.sri.com/projects/pvs/)
 * [IMPS](https://github.com/theoremprover-museum/imps)
 * [OMEGA](https://github.com/theoremprover-museum/OMEGA/blob/master/prog/top/omega-top.lisp)
-* [λClam](http://dream.inf.ed.ac.uk/software/lambda-clam/)
 * [HOL light](https://www.cl.cam.ac.uk/~jrh13/hol-light/)
 * [Coq](https://coq.inria.fr)
 * [Lean](https://lean-lang.org/)

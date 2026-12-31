@@ -333,7 +333,6 @@ But perhaps the most fitting way to conclude is with a different kind of questio
 * Council of Europe, 1997, “[Convention for the Protection of Human Rights and Dignity of the Human Being with Regard to the Application of Biology and Medicine: Convention on Human Rights and Biomedicine](https://www.coe.int/en/web/conventions/full-list?module=treaty-detail&treatynum=164)” (ETS No. 164), Oviedo.
 * 1689, “[English Bill of Rights](https://avalon.law.yale.edu/17th_century/england.asp)”
 * 1789, *[Déclaration des Droits de l’Homme et du Citoyen](https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789)*.
-* NHS Confederation, Local Government Association, Age UK, 2012, “[Delivering Dignity: Securing Dignity in Care for Older People in Hospitals and Care](https://www.nhsconfed.org/publications/delivering-dignity)”.
 * [The Geneva Conventions of 12 August 1949](https://ihl-databases.icrc.org/en/ihl-treaties/geneva-conventions-1949additional-protocols-and-their-commentaries)
 * UNESCO, 2005, [Universal Declaration on Bioethics and Human Rights](https://en.unesco.org/themes/ethics-science-and-technology/bioethics-and-human-rights), 19 October 2005, Paris.
 

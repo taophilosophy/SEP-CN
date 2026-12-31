@@ -297,7 +297,6 @@ Rather few contemporary philosophers could accept all of Reid’s central commit
 ## Other Internet Resources
 
 * [Center for the Study of Scottish Philosophy](https://www.fordham.edu/academics/departments/philosophy/department-life/center-for-the-study-of-scottish-philosophy/), Fordham University
-* [Institute for the Study of Scottish Philosophy](http://www.scottishphilosophy.org/about/), Edinburgh University Press and the Institute for the Study of Scottish Philosophy at the University of Sioux Falls, South Dakota.
 * [The Papers of Thomas Reid](http://www.abdn.ac.uk/diss/historic/Thomas_Reid/), University of Aberdeen
 
 ## Related Entries

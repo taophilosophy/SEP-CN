@@ -154,7 +154,7 @@ Suppose that the moral case for legalizing voluntary euthanasia and physician-as
 ## Other Internet Resources
 
 * [Medically Assisted Dying](http://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0042.xml), an annotated bibliography authored by Robert Young (La Trobe University)
-* [Eight Reasons Not to Legalize Physician Assisted Suicide](http://bioethics.org.uk/EightReasonsNottoLegalizePAS.pdf), by David Albert Jones, online resource at the Anscombe Bioethics Centre website.
+* [Eight Reasons Not to Legalize Physician Assisted Suicide](https://abnethics.org/eight-reasons-why-we-must-not-legalise-assisted-dying/), by David Albert Jones, online resource at the Augustine Bioethics Network website.
 
 ## Related Entries
 

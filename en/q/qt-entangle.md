@@ -114,8 +114,6 @@ There has been considerable research in the framework of so-called ‘generalize
 
 ## Other Internet Resources
 
-* [arXiv E-print Archive for Quantum Physics](http://arxiv.org/find/quant-ph).
-* [Todd Brun’s Lecture Notes on Quantum Information Processing](http://www-bcf.usc.edu/~tbrun/Course/index.html).
 * [John Preskill’s Course on Quantum Information and Computation](http://www.theory.caltech.edu/~preskill/ph219/ph219_2018-19).
 * [Oxford Quantum](http://oxfordquantum.org), Oxford University.
 * [Institute for Quantum Optics and Quantum Information](http://www.iqoqi-vienna.at), Austrian Academy of Sciences.

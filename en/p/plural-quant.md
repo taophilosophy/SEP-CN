@@ -672,7 +672,7 @@ can be seen to be true in all and only non-standard models of arithmetic, by let
 
 [^shapiro-1993]: –––, 1993, “Modality and Ontology”, *Mind*, 102(407): 455–481. doi:10.1093/mind/102.407.455
 
-[^simons-1982]: Simons, Peter, 1982, “Plural Reference and Set Theory”, in Barry Smith (ed.), *Parts and Moments: Studies in Logic and Formal Ontology*, Munich: Philosophia Verlag, pp. 199–260. [[Simons 1982 available online](http://ontology.buffalo.edu/smith/book/P&M/)]
+[^simons-1982]: Simons, Peter, 1982, “Plural Reference and Set Theory”, in Barry Smith (ed.), *Parts and Moments: Studies in Logic and Formal Ontology*, Munich: Philosophia Verlag, pp. 199–260.
 
 [^simons-1997]: –––, 1997, “Higher-Order Quantification and Ontological Commitment”, *Dialectica*, 51(4): 255–271. doi:10.1111/j.1746-8361.1997.tb00032.x
 

@@ -136,7 +136,7 @@ Similarly:
 
 The multiplicity of interpretation in these modals is pretty clear. One particularly controversial case involves imperative vs epistemic interpretations of ‘must’ as in ‘He must be here’. However, whether or not it is a lexical or structural ambiguity (or best treated as a case of univocality with indexicality) is a source of some controversy (see Drubig 2001). In the semantics literature, views on which modalities are treated indexically rather than as cases of ambiguity pretty much dominate all contemporary thinking, as we shall see in section 6.3.
 
-#### 3.2.1 Quantifier and Operator Scope
+#### 3.2.2 Quantifier and Operator Scope
 
 Finally, and of much interest to philosophers and logicians, there are scopal ambiguities involving operators and quantifiers. For example:
 
@@ -206,7 +206,7 @@ Long story short, of great interest to philosophers are these sorts of scope wor
 
 One final note: even in the domain of scopal ambiguities, there are controversies about whether to treat (some of) these apparent ambiguities as ambiguities. Pietroski and Hornstein (2002) argue that many of these cases aren’t ambiguities at all and prefer a pragmatic explanation of the multiple readings.
 
-#### 3.2.2 Pronouns
+#### 3.2.3 Pronouns
 
 Bound and unbound readings of pronouns give rise to similar problems, though whether this is a semantic, syntactic or pragmatic ambiguity has been the source of heated debate. If I tell you ‘everyone loves his mother’, the sentence may be interpreted with ‘his’ being co-indexed with ‘everyone’ and yielding different mothers (potentially) for different values of ‘everyone’ or it could be interpreted deictically saying that everyone loves that [appropriate demonstration] guy’s mother. Static semantics usually treats the distinction between bound and free pronouns as a fundamental ambiguity; dynamic semantics relegates the distinction to an ambiguity in variable choice (see Heim 1982, 1983, and Kamp 1981)[^heim-1983][^kamp-1981].
 
@@ -633,7 +633,7 @@ The non-bracketed sentence, absent an utterance of the bracketed content, will t
 
 ## Other Internet Resources
 
-* Drubig, H. B., 2001, [*On the Syntactic Form of Epistemic Modality*](http://www.lingexp.uni-tuebingen.de/sfb441/b2/papers/DrubigModality.pdf), unpublished manuscript, University of Tübingen.
+* Drubig, H. B., 2001, [*On the Syntactic Form of Epistemic Modality*](https://web.archive.org/web/20260101232237/https://www.lingexp.uni-tuebingen.de/sfb441/b2/papers/DrubigModality.pdf), unpublished manuscript, University of Tübingen.
 
 ## Related Entries
 

@@ -404,7 +404,7 @@ How are these three views ultimately related? A standard philosophical move is t
 * [Browse Philpapers on The Nature of Theories](http://philpapers.org/browse/the-nature-of-theories)
 * [Browse Philpapers on Theoretical Virtues](http://philpapers.org/browse/theoretical-virtues)
 * [Browser Philpapers on Models and Idealization](http://philpapers.org/browse/models-and-idealization)
-* [Evolution Resources from the National Academies](http://nationalacademies.org/evolution/index.html)
+* [Evolution Resources from the National Academies](https://www.nationalacademies.org/evolution-resources)
 * [Definitions of Fact, Theory, and Law in Scientific Work](http://ncse.com/evolution/education/definitions-fact-theory-law-scientific-work), National Center for Science Education (NCSE).
 
 ## Related Entries

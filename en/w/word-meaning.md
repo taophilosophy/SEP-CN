@@ -323,7 +323,6 @@ Much research on the brain’s processing of words has been carried out within t
 
 ## Other Internet Resources
 
-* [ConceptNet](http://conceptnet5.media.mit.edu/)
 * [FrameNet](http://berkeleyfn.framenetbr.ufjf.br/)
 * [Google Ngram Viewer](https://books.google.com/ngrams/)
 * [Philpapers: Philosophy of Language](http://philpapers.org/browse/philosophy-of-language)

@@ -446,7 +446,7 @@ However, the core idea of adapting our desires is useful, if not taken to an ext
 
 [^bodnar-1998]: Bodnar, A.G., et al., 1998. “Extension of Life-Span by Introduction of Telomerase into Normal Human Cells,” *Science*, 279: 349–352.
 
-[^bortolotti-2009]: Bortolotti, L., and Y. Nagasawa, 2009, “Immortality Without Boredom,” *Ratio*, 22(3): 261–277.
+[^bortolotti-2009]: Bortolotti, L., and Y. Nagasawa, 2009. “Immortality Without Boredom,” *Ratio*, 22(3): 261–277.
 
 [^braddock-2000]: Braddock, G., 2000. “Epicureanism, Death, and the Good Life,” *Philosophical Inquiry*, 22 (1–2): 47–66.
 
@@ -554,13 +554,11 @@ However, the core idea of adapting our desires is useful, if not taken to an ext
 
 [^luper-2012]: –––, 2012. “Retroactive Harms and Wrongs,” in Fred Feldman, Ben Bradley, and Jens Johansson (eds.), *Oxford Handbook of Philosophy of Death*, Oxford: Oxford University Press, 317–336.
 
-[^luper-2012b]: –––, 2012b, “Exhausting Life,” *The Journal of Ethics: An International Philosophical Review*, 16 (3): 1–21.
+[^luper-2012b]: –––, 2012b. “Exhausting Life,” *The Journal of Ethics: An International Philosophical Review*, 16 (3): 1–21.
 
 [^luper-2013]: –––, 2013. “Adaptation” in J.S. Taylor (ed.), *The Metaphysics and Ethics of Death*, Oxford: Oxford University Press.
 
 [^luper-2014]: ––– (ed.), 2014. *The Cambridge Companion to Life and Death*, Cambridge: Cambridge University Press.
-
-[^marshall-2021]: Marshall, W.F., 2021. “Regeneration in Stentor Coeruleus,” *Frontiers in Cell and Developmental Biology*, 9: 753625.
 
 [^martínez-1998]: Martínez, D.E., 1998. “Mortality Patterns Suggest Lack of Senescence in Hydra,” *Experimental Gerontology*, 33: 217–225.
 

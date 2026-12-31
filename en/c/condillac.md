@@ -203,7 +203,7 @@ These views of memory and will are not necessarily inconsistent with Condillacâ€
 
 ## Other Internet Resources
 
-* [c18: International Society for Eighteenth Century Studies.](http://www.c18.org/)
+[Please contact the author with suggestions.]
 
 ## Related Entries
 

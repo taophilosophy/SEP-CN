@@ -208,7 +208,6 @@ Fortunately, the internet makes it possible to keep up reasonably well with the 
 
 * Sutcliffe, Roger, 2019, “[No Philosophy–No Humanity](https://www.youtube.com/watch?v=I6_Nqf8eo-Q),” TEDx Warwick, March 2019, video available at youtube.com.
 * [ICPIC: International Council for Philosophical Inquiry with Children](http://www.icpic.org/).
-* [IAPC: Institute for the Advancement of Philosophy for Children](https://www.montclair.edu/cehs/academics/centers-and-institutes/iapc/).
 * [SAPERE: Society for the Advancement of Philosophical Enquiry and Reflection in Education](http://www.sapere.org.uk/).
 * [Uehiro Academy for Philosophy and Ethics in Education](http://www.p4chawaii.org/), University of Hawai‘i.
 * [PLATO: Philosophy, Learning and Teaching Organization](http://plato-philosophy.org/).

@@ -1,0 +1,29 @@
+{
+  "slug": "content-teleological",
+  "changed": true,
+  "changed_kind": "main",
+  "compared_at": "2026-12-30T23:19:38Z",
+  "new_snapshot": "script/tmp/compare-content-teleological.html",
+  "sections_changed": 1,
+  "changes": [
+    {
+      "type": "removed",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Teleological Theories of Mental Content First published Fri Jun 18, 2004; substantive revision Thu May 26, 2022 Consider, for example, the thought that blossoms",
+      "zh_doc": "zh/c/content-teleological.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Teleological Theories of Mental Content First published Fri Jun 18, 2004; substantive revision Thu Dec 10, 2026 Consider, for example, the thought that blossoms",
+      "zh_doc": "zh/c/content-teleological.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    }
+  ],
+  "supplement_changes": []
+}

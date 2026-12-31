@@ -767,7 +767,7 @@ Thanks to Ross Brady, Naoya Fujikawa, Roger Lamb, Graham Priest, and the referee
 
 [^mares-2019]: –––, 2019, “The Universality of Relevance”, in Weber (ed.) 2019, pp. 135–160.
 
-[^meyer-1996]: Meyer, B., 1996, “Sylvan, Richard (1935–1996)”, *Obituaries Australia* (National Centre of Biography), Australian National University, [available online](http://oa.anu.edu.au/obituary/sylvan-richard-1393/text1392), originally published in *ANU Reporter*, 17 July 1996, p. 11 [original available online](http://oa.anu.edu.au/uploads/obituaries/1393/sylvan_richard_obit_1996.pdf).
+[^meyer-1996]: Meyer, B., 1996, “Sylvan, Richard (1935–1996)”, *Obituaries Australia* (National Centre of Biography), Australian National University, [available online](https://web.archive.org/web/20191210070807/http://oa.anu.edu.au/obituary/sylvan-richard-1393/text1392), originally published in *ANU Reporter*, 17 July 1996, p. 11 [original available online](https://web.archive.org/web/20191210070746/http://oa.anu.edu.au/uploads/obituaries/1393/sylvan_richard_obit_1996.pdf).
 
 [^mortensen-1995]: Mortensen, C., 1995, *Inconsistent Mathematics* (Kluwer Mathematics and Its Applications Series), Dordrecht: Kluwer.
 

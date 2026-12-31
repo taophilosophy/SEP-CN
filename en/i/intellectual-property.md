@@ -269,7 +269,6 @@ A second reply is that rights of all sorts restrict what individuals can do with
 ## Other Internet Resources
 
 * [Intellectual Property](https://www.eff.org/issues/intellectual-property/the-term), Electronic Frontier Foundation.
-* [The Intellectual Property Law Server](http://www.intelproplaw.com), iKnight Technologies Inc.
 * [Creative Commons](http://creativecommons.org/).
 
 ## Related Entries

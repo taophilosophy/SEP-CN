@@ -387,7 +387,7 @@ As stated earlier, civic education in a democracy must prepare citizens to parti
 * [CIRCLE or the Center for Information and Research on Civic Learning and Engagement](http://www.civicyouth.org/), based in Tufts University’s Jonathan M. Tisch College of Citizenship and Public Service, this center promotes research and projects on civic and political engagement of the young.
 * [Close Up Foundation](http://www.closeup.org/), which runs a Washington DC experiential learning program for middle-school and high-school students.
 * [Constitutional Rights Foundation](http://crf-usa.org/), which focuses on educating America’s youth about the importance of democratic participation.
-* [Sabo Center for Democracy and Citizenship](https://www.augsburg.edu/sabo/about/), affiliated with Augsburg University and engaged in activist democracy through projects involving public work.
+* [Sabo Center for Democracy and Citizenship](https://www.augsburg.edu/sabo/), affiliated with Augsburg University and engaged in activist democracy through projects involving public work.
 * [Public Achievement](https://sites.augsburg.edu/publicachievement/background/), a civic engagement initiative that seeks to involve the young in learning lessons of democracy by doing public work.
 
 ## Related Entries

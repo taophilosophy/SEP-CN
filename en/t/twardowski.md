@@ -357,7 +357,7 @@ Many thanks to Lieven Decock, Wim de Jong, Iris Loeb, Venanzio Raspa, Stefan Ros
 
 [^simons-2003]: Simons, P., 2003, “Absolute truth in a changing world”, in J. Hintikka, T. Czarnecki, K. Kijania-Placek, T. Placek, A. Rojszczak (eds.), *In Search of the Polish Tradition—Essays in Honour of Jan Woleński on the Occasion of his 60th Birthday*, Dordrecht: Kluwer, pp. 37–54.
 
-[^smith-1988]: Smith, B., 1988, “Kasimir Twardowski: an essay on the borderlines of ontology, psychology and logic”, in Szaniawski, K., *The Vienna Circle and the Lvov-Warsaw School*, Dordrecht: Kluwer, pp. 313–373. Parts of this article are reprinted in *Austrian Philosophy: The Legacy of Franz Brentano*, Chicago/LaSalle: Open Court, 1994. [[Smith 1988 preprint available from the author](http://ontology.buffalo.edu/smith/book/austrian_philosophy/)]
+[^smith-1988]: Smith, B., 1988, “Kasimir Twardowski: an essay on the borderlines of ontology, psychology and logic”, in Szaniawski, K., *The Vienna Circle and the Lvov-Warsaw School*, Dordrecht: Kluwer, pp. 313–373. Parts of this article are reprinted in *Austrian Philosophy: The Legacy of Franz Brentano*, Chicago/LaSalle: Open Court, 1994.
 
 [^winter-1975]: Winter, E., 1975, *Robert Zimmermanns Philosophische Propädeutik und die Vorlagen aus der Wissenschaftslehre Bernard Bolzanos—Eine Dokumentation zur Geschichte des Denkens und der Erziehung in der Donaumonarchie*, Wien: Verlag der Österreichischen Akademie der Wissenschaften.
 

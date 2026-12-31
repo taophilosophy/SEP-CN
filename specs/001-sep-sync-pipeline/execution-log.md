@@ -249,3 +249,14 @@ python tools/rebuild_dir.py check     # 断链/镜像覆盖核验
 * **en**：32 件 `convert entry --write --normalize` 再生，33 个 md lint 0；12 件良性重建 en 从 HEAD 恢复并补回 `yuanwen` 账；`check fidelity --gate` 2,421／0。
 * **缺陷**：`fetch --all` 默认仍走 Python yuanwen（回退 ADR-0121 归一化，且转换 unchanged 件）；`fetch catalog` 丢 `items[].bundle`；`compare` supplement-only 不落变更文件；`normalize` 方括号内裸 URL 包裹（已修＋单测 `bare_url_in_brackets_untouched`）。
 * **证据**：`results/sync-2026-12-09.md`。
+
+## 2026-12-31（上游同步：目录 cusanus 作者变更＋全量 html 187 件漂移）
+
+* **目录**：快照 `20261230T222040Z-contents.html`，1,877 条／653 别名，added／removed／renamed／alias_changed 全空；作者变更 `cusanus`（Clyde Lee Miller → Clyde Lee Miller and Francesco Bossoletti）已随 `5f2aa0c8` 落地（SUMMARY／mu-lu-s／H1 三处同步）。
+* **抓取**：`sep fetch --all --no-convert --config B`，1,877 件，unchanged 1,673，changed 204（190 件包件变更＋14 件良性重建），失败 0（232.2 s）。
+* **账本**：189 件 `cleared` 不迁移；`done` 件 `action`／`digital-art` 判 R4（数学标记／链接级，文字未变，不 reopen，登记备查）；11 件任务 `version_pin.archive_edition` 由 `null` 回填 `Winter 2026`。
+* **补丁**：P-005 随上游去空格迁 find 行（2794 行），INDEX 刷新，`check en-patches --strict` 绿；勘误表 §十二 凭证补记。
+* **en**：189 件 `convert entry --write --normalize` 再生（170 md 改＋1 新 supplement＋2 svg）；12 件良性重建重转、2 件（albo-joseph／geometry-19th，vita.html 缺 BEGIN ARTICLE HTML 标记）从 HEAD 补回 `yuanwen` 账；`check fidelity --gate` 2,425／0。
+* **门禁**：`check --all` 31/31；`golden --all` 49/49（重录 10 例）；`catalog-network --gate` 五门绿。
+* **缺陷**：`compare` 分节正则不匹配 SEP 现行 h2 标记（`<a name>` 与 `<h2 id>` 都不匹配）→ 变更文件退化为单节；`fetch --all` 重写 entries.json 丢 `yuanwen`（14 件）；`convert entry` 对缺 BEGIN ARTICLE HTML 的补充件硬失败。
+* **证据**：`results/sync-2026-12-31.md`、`results/drift-scan-20261230T213554Z.json`、`compare/*.json`（19 件）。

@@ -195,7 +195,6 @@ Finally, novel arguments for various forms of skepticism about justification can
 
 ## Other Internet Resources
 
-* [*The Epistemology Research Guide*](http://www.ucs.louisiana.edu/~kak7409/EpistemologicalResearch.htm), Subject Index, contains a section on the basing relation.
 * [*PhilPapers*](https://philpapers.org/browse/the-basing-relation) contains a section on the basing relation.
 
 ## Related Entries

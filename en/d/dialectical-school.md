@@ -257,7 +257,7 @@ The Reaper Argument certainly originated from within the Dialectical School and 
 
 ## Other Internet Resources
 
-* Uckelman, Sara L., 2023, [*What Is Logic?*](https://sluckelman.webspace.durham.ac.uk/wp-content/uploads/sites/218/2025/05/logicbook20250519.pdf), unpublished manuscript, draft of May 5, 2023.
+[Please contact the author with suggestions.]
 
 ## Related Entries
 

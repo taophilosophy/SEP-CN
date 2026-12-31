@@ -246,7 +246,6 @@ How far the textual evidence on the matter will prove decisive is unclear, espec
 
 ## Other Internet Resources
 
-* [The Peirce Edition Project](https://peirce.iupui.edu)
 * [Arisbe: The Peirce Gateway](http://www.cspeirce.com/)
 * [Dictionary of Peirce’s Terminology](http://www.helsinki.fi/science/commens/dictionary.html)
 

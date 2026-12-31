@@ -312,7 +312,6 @@ In the early days, Latin American analytic philosophers were mostly interested i
 * [Asociación Filosófica de la República Argentina](https://www.afra.org.ar) (AFRA).
 * [Associação Nacional de Pós-Graduação em Filosofia](http://www.anpof.org/portal/index.php/es-ES/) (ANPOF).
 * [Centro de Investigaciones Filosóficas](http://cifnet.org.ar) (CIF).
-* [Centro de Lógica, Epistemologia e História da Ciência](http://www.cle.unicamp.br/) (CLE-Unicamp).
 * [Instituto de Investigaciones Filosóficas](http://www.filosoficas.unam.mx) (IIFs-UNAM).
 * [Instituto de Investigaciones Filosóficas](https://iif.conicet.gov.ar) (IIF-SADAF-CONICET).
 * [Sociedad Colombiana de Filosofía](https://socolfil.org) (SCF).
@@ -349,8 +348,6 @@ In the early days, Latin American analytic philosophers were mostly interested i
 * [Diánoia](http://dianoia.filosoficas.unam.mx)
 * [Estudios de Filosofía](https://revistas.udea.edu.co/index.php/estudios_de_filosofia)
 * [Filosofia Unisinos](https://revistas.unisinos.br/index.php/filosofia)
-* [Ideas y Valores](http://www.revistas.unal.edu.co/index.php/idval)
-* [Isonomía. Revista de teoría y filosofía del derecho](http://www.isonomia.itam.mx)
 * [Kriterion](https://periodicos.ufmg.br/index.php/kriterion/index)
 * [Manuscrito](http://www.scielo.br/scielo.php?script=sci_serial&pid=0100-6045&lng=en&nrm=iso)
 * [O Que Nos Faz Pensar](http://oquenosfazpensar.fil.puc-rio.br/index.php/oqnfp)

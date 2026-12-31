@@ -156,8 +156,7 @@ For Hume the chief point about the similarity between ourselves and our ancestor
 
 ## Other Internet Resources
 
-* [Institute for the Study of Scottish Philosophy](http://www.scottishphilosophy.org/)
-* [The Journal of Scottish Philosophy](http://www.scottishphilosophy.org/journal/)
+* [Center for the Study of Scottish Philosophy](https://www.fordham.edu/academics/departments/philosophy/department-life/center-for-the-study-of-scottish-philosophy/)
 * [The Eighteenth Century Scottish Studies Society](https://www.ecsss.org/eighteenth-century-scotland/)
 * [Adam Smith Works](https://www.adamsmithworks.org/)
 

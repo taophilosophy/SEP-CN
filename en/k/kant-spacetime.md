@@ -289,7 +289,7 @@ Finally, transcendental idealism, in so far as it concerns space and time, has t
 ## Other Internet Resources
 
 * [Kant’s gesammelte Schriften](http://www.bbaw.de/bbaw/Forschung/Forschungsprojekte/kant/de/Startseite/).
-* [North American Kant Society](http://www.sandiego.edu/naks/).
+* [North American Kant Society](https://northamericankantsociety.org).
 
 ## Related Entries
 

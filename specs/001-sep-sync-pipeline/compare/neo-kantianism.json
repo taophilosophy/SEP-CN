@@ -1,0 +1,29 @@
+{
+  "slug": "neo-kantianism",
+  "changed": true,
+  "changed_kind": "main",
+  "compared_at": "2026-12-30T23:19:37Z",
+  "new_snapshot": "script/tmp/compare-neo-kantianism.html",
+  "sections_changed": 1,
+  "changes": [
+    {
+      "type": "removed",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Neo-Kantianism First published Fri May 18, 2018 Neo-Kantianism was the dominant philosophical movement in Germany from roughly 1870 until the First World War. T",
+      "zh_doc": "zh/n/neo-kantianism.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Neo-Kantianism First published Fri May 18, 2018; substantive revision Fri Dec 11, 2026 Neo-Kantianism was the dominant philosophical movement in Germany from ro",
+      "zh_doc": "zh/n/neo-kantianism.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    }
+  ],
+  "supplement_changes": []
+}

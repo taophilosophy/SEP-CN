@@ -1,0 +1,29 @@
+{
+  "slug": "action",
+  "changed": true,
+  "changed_kind": "main",
+  "compared_at": "2026-12-30T23:19:38Z",
+  "new_snapshot": "script/tmp/compare-action.html",
+  "sections_changed": 1,
+  "changes": [
+    {
+      "type": "removed",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Action First published Wed Jan 11, 2023 There is an important difference between activity and passivity: the fire is active with respect to the log when it burn",
+      "zh_doc": "zh/a/action.md",
+      "zh_section": "节未找到（标题待人工对照）",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Action First published Wed Jan 11, 2023 There is an important difference between activity and passivity: the fire is active with respect to the log when it burn",
+      "zh_doc": "zh/a/action.md",
+      "zh_section": "节未找到（标题待人工对照）",
+      "zh_line": null
+    }
+  ],
+  "supplement_changes": []
+}

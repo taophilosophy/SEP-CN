@@ -364,7 +364,6 @@ The two major collections of Carnap papers are at the Archive of Scientific Phil
 ## Other Internet Resources
 
 * [Collection Guide for the Carnap papers at UCLA Special Collections Library](https://oac.cdlib.org/findaid/ark:/13030/tf7q2nb520/), Online Archive of California.
-* [Finding Aid for the Rudolf Carnap papers, 1920–1968](https://oac.cdlib.org/findaid/ark:/13030/tf7q2nb520/entire_text/?query=Carnap), Online Archive of California.
 * [Rudolf Carnap Papers](https://digital.library.pitt.edu/islandora/object/pitt:US-PPiU-asp197401/viewer), ULS Archives, University of Pittsburgh.
 * [Collected Works of Rudolf Carnap](http://www.phil.cmu.edu/projects/carnap/), projected site.
 

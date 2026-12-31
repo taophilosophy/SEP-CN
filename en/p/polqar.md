@@ -1,6 +1,6 @@
 # Isaac Polqar
 
-**First published Thu Aug 10, 2017; substantive revision Fri Nov 11, 2022**
+**First published Thu Aug 10, 2017; substantive revision Sun Dec 20, 2026**
 
 *Haliva, Racheli*
 
@@ -177,12 +177,12 @@ Polqar’s philosophy should thus be seen as part of the Jewish Averroist school
 ## Other Internet Resources
 
 * Lasker, Daniel, [Christian Concepts/Hebrew Terminology: Medieval Hebrew Philosophical Terminology in the Making](https://www.peshat.org/content/documents/christian-concepts-article-eng.original.pdf), talk at the PESHAT conference, Jerusalem 2011.
-* Seligsohn, Richard Gottheil, M., [Ibn Pulgar, Isaac Ben Joseph](http://www.jewishencyclopedia.com/articles/8011-ibn-pulgar-isaac-ben-joseph), brief article in the *Jewish Encyclopedia*.
-* Belasco, G., 1904, [Isaac Pugar’s “Support of the Religion”](http://www.jstor.org/stable/pdf/1450876.pdf?refreqid=excelsior%3A2abdf40be91cdc2d5cf8ced7886eae24), paper in *The Jewish Quarterly Review*, 17(1): 26–56.
+* Seligsohn, Richard Gottheil, M., [Ibn Pulgar, Isaac Ben Joseph](https://www.jewishencyclopedia.com/articles/8011-ibn-pulgar-isaac-ben-joseph), brief article in the *Jewish Encyclopedia*.
+* Belasco, G., 1904, [Isaac Pugar’s “Support of the Religion”](https://www.jstor.org/stable/pdf/1450876.pdf), paper in *The Jewish Quarterly Review*, 17(1): 26–56.
 
 ## Related Entries
 
-[Abner of Burgos](../a/abner-burgos.md) | [al-Ghazali](../a/al-ghazali.md) | [Aristotle](../a/aristotle.md) | [free will](../f/freewill.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [Maimonides](../m/maimonides.md) Narboni, Moses
+[Abner of Burgos](../a/abner-burgos.md) | [al-Ghazali](../a/al-ghazali.md) | [Aristotle](../a/aristotle.md) | [free will](../f/freewill.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [Maimonides](../m/maimonides.md)
 
 ## Notes（原文脚注）
 
@@ -270,15 +270,17 @@ Polqar’s philosophy should thus be seen as part of the Jewish Averroist school
 
 [^guttmann-1951]: Guttmann, Julius, [1951] 1964, *Philosophies of Judaism: The History of Jewish Philosophy from Biblical Times to Franz Rosenzweig* (*Filosofyah shel ha-Yahadut*), David W. Silverman (trans.), New York: Holt, Rinehart, and Winston. The Hebrew version: Bialik Institute, Jerusalem (1951) which is a revised and enlarged version of *Philosophie des Judentums* (1933).
 
-[^haliva-2020]: Haliva, Racheli. 2020, *Isaac Polqar – A Jewish Philosopher or a Philosopher and a Jew*? Philosophy and Religion in Isaac Polqar’s ʿEzer ha-Dat and Teshuvat Apikoros, Berlin & Boston: De Gruyter.
+[^haliva-2020]: Haliva, Racheli, 2020, *Isaac Polqar – A Jewish Philosopher or a Philosopher and a Jew*? Philosophy and Religion in Isaac Polqar’s ʿEzer ha-Dat and Teshuvat Apikoros, Berlin & Boston: De Gruyter.
 
-[^haliva-2019]: –––, 2019, “The Mosaic Commandments—an Anti-Skeptical Approach in Jewish Averroism,” in: *Falsafa. Yearbook for Islamic Philosophy of Religion*<strong>,</strong> Ahmad Milad Karimi (ed.), pp. 36–55.
+[^haliva-2019]: –––, 2019, “The Mosaic Commandments—an Anti-Skeptical Approach in Jewish Averroism,” in: *Falsafa. Yearbook for Islamic Philosophy of Religion***,** Ahmad Milad Karimi (ed.), pp. 36–55.
 
 [^haliva-2018]: –––, 2018, The Origin of the World – An Anti-Sceptical Approach in Medieval Jewish Averroism, in: *Scepticism and Anti-Scepticism in Jewish Philosophy and Thought*, Racheli Haliva (ed.), Berlin & Boston: De Gruyter, pp. 130–145.
 
+[^harvey-2026]: Harvey, Warren Zev, 2026, *Spinoza and Medieval Jewish Philosophers*, Cambridge Elements: The Philosophy of Benedict de Spinoza, Cambridge: Cambridge University Press.
+
 [^hecht-1993]: Hecht, Jonathan L., 1993, *The Polemical Exchange between Isaac Pollegar and Abner of Burgos/Alfonso of Valladolid according to Parma MS 2440*, Ph.D. dissertation, Skirbal Department of Hebrew and Judaic Studies, New York University.
 
-[^horbury-2001]: Horbury, William, 2001, “Hebrew Apologetic and Polemical Literature”, *Hebrew Scholarship and the Medieval World*, Nicholas De Lange (ed.), Cambridge, Cambridge University Press, pp. 189–209.
+[^horbury-2001]: Horbury, William, 2001, “Hebrew Apologetic and Polemical Literature”, *Hebrew Scholarship and the Medieval World*, Nicholas De Lange (ed.), Cambridge: Cambridge University Press, pp. 189–209.
 
 [^hughes-2008]: Hughes, Aaron W., 2008, *The Art of Dialogue in Jewish Philosophy*, Bloomington, IN: Indiana University Press.
 
@@ -292,11 +294,11 @@ Polqar’s philosophy should thus be seen as part of the Jewish Averroist school
 
 [^kreisel-1994]: –––, 1994, “Maimonides’s Approach to Astrology”, *World Congress of Jewish Studies*, 11(2): 25–32. [Hebrew]
 
-[^lasker-1977]: Lasker, Daniel J., 1977, *Jewish Philosophical Polemics Against Christianity in the Middle Ages*, New York: Ktav Publishing Housre. Second edition, Oxford; Portland, OR: Littman Library of Jewish Civilization, 2007.
+[^lasker-1977]: Lasker, Daniel J., 1977, *Jewish Philosophical Polemics Against Christianity in the Middle Ages*, New York: Ktav Publishing House. Second edition, Oxford; Portland, OR: Littman Library of Jewish Civilization, 2007.
 
 [^lasker-1984]: –––, 1984, “Transubstantiation, Elijah’s Chair, Plato, and the Jewish-Christian Debate”, *Revue des Etudes Juives*, 143(1/2): 31–58.
 
-[^loeb-1889]: Loeb, Isadore, 1889, “Polémistes Chrétiens et Juifs en France et en Espagne”, *Revue des Etudes Juives*, 18: 43–70, 219–242.
+[^loeb-1889]: Loeb, Isadore, 1889, “Polémistes Chrétiens et Juifs en France et en Espagne”, *Revue des Etudes Juives*, 18: 43–70, 219–242 (published in two parts).
 
 [^manekin-1997]: Manekin, Charles H. (ed.), 1997, *Freedom and Moral Responsibility: General and Jewish Perspective*, Bethesda, MD: University Press of Maryland.
 
@@ -310,7 +312,7 @@ Polqar’s philosophy should thus be seen as part of the Jewish Averroist school
 
 [^nadler-2014]: Nadler, Steven (ed.), 2014, *Spinoza and Medieval Jewish Philosophy*, Cambridge: Cambridge University Press.
 
-[^pines-1986]: Pines, Shlomo, 1986, “Some Topics on Polqar’s Treatise *ʿEzerha-Dat* and their parallels in Spinoza’s view”, in *Studies in Jewish Mysticism, Philosophy and Ethical Literature, Presented to Isaiah Tishby on his Seventy-Five Birthday*, Joseph Dan and Joseph Hacker (eds.) Jerusalem: Hotsaʼat Sefarim ʻa. sh. Y.L. Magnes, ha-Universiṭah ha-ʻIvrit, pp. 395–457. [Hebrew]
+[^pines-1986]: Pines, Shlomo, 1986, “Some Topics on Polqar’s Treatise *ʿEzerha-Dat* and Their Parallels in Spinoza’s View”, in *Studies in Jewish Mysticism, Philosophy and Ethical Literature, Presented to Isaiah Tishby on his Seventy-Five Birthday*, Joseph Dan and Joseph Hacker (eds.) Jerusalem: Hotsaʼat Sefarim ʻa. sh. Y.L. Magnes, ha-Universiṭah ha-ʻIvrit, pp. 395–457. [Hebrew]
 
 [^pines-1987]: –––, 1987, “Spinoza’s *Tractatus Theologico-Politicus* and the Jewish Philosophical Tradition”, *Jewish Thought in the Seventeenth Century*, Isadore Twersky and Bernard Septimus (eds.), Cambridge, MA: Harvard University Press, pp. 499–521.
 
@@ -322,7 +324,7 @@ Polqar’s philosophy should thus be seen as part of the Jewish Averroist school
 
 [^roth-1992]: –––, 1992, “Isaac Polgar y su Libro Contra un Converso”, in Del Valle 1992: 67–73.
 
-[^sadik-2015]: Sadik, Shalom, 2015, “Negation of Political Success in the Thought of Rabbi Isaac Pulgar,” *AJS* 39:1, 1–13. [Hebrew]
+[^sadik-2015]: Sadik, Shalom, 2015, “Negation of Political Success in the Thought of Rabbi Isaac Pulgar,” *AJS*, 39:1, 1–13. [Hebrew]
 
 [^sadik-2014]: –––, 2014, “God’s Will, God’s Knowledge and Human’s Will in the Thought of Rabbi Isaac Polqar”, *Daʿat* 76: 147–172. [Hebrew]
 
@@ -346,7 +348,7 @@ Polqar’s philosophy should thus be seen as part of the Jewish Averroist school
 
 [^steinschneider-1931]: Steinschneider, Moritz, 1931, *Catalogus librorum hebraeorum in bibliotheca Bodleiana*, Berlin: Welt-Verlag.
 
-[^steinschneider-1857]: –––, 1857, *Jewish Literature from the Eighth to the Eighteenth Century*, William Spottiswoode (trans.), New York: Hermon Press. Translated, with alterations, from the author’s “Jüdische Literatur” in Ersch & Gruber’s *Allgemeine Encyklopädie der Wissenschaften und Künste*, Leipzig, 1850, 2d section, v. 27, p. 357–471.
+[^steinschneider-1857]: –––, 1857, *Jewish Literature from the Eighth to the Eighteenth Century*, William Spottiswoode (trans.), New York: Hermon Press. Translated, with alterations, from the author’s “Jüdische Literatur” in Ersch & Gruber’s *Allgemeine Encyklopädie der Wissenschaften und Künste*, Leipzig, 1850, 2d section, v. 27, pp. 357–471.
 
 [^szpiech-2006]: Szpiech, Ryan Wesley, 2006, *From “Testimonia” to Testimony: Thirteenth-Century Anti-Jewish Polemic and the “Mostrador de Justicia” of Abner of Burgos/Alfonso de Valladolid*, Doctoral dissertation, Yale University, May. [[Szpiech 2006 available online](http://hdl.handle.net/2027.42/64011)]
 

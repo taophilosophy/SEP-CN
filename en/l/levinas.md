@@ -1049,11 +1049,12 @@ Sartre, Jean-Paul, 1943 [1992], *L’être et le néant: essai d’ontologie ph�
 ### Personal Websites
 
 * [Mythos and Logos—Levinas](https://www.mythosandlogos.com/Levinas.html), Brent Dean Robbins.
-* [Espacethique: l’aventure éthique de la responsabilité](http://espacethique.free.fr), Gérard Schaefer (In French).
+* [Espacethique: Emmanuel Levinas](https://web.archive.org/web/20250909012740/http://espacethique.free.fr/) (in French), Gérard Schaefer.
 
 ### Video and Sound Documents
 
 * [*Absent God—Emmanuel Levinas and the Humanism of the Other*](https://www.youtube.com/watch?v=qbGaXEqxSvU), Director Yoram Ron. Israel: Noprocess films and Arnavaz Productions, 2015.
+* [Emmanuel Levinas et l’incondition d’étranger](https://www.centrepompidou.fr/fr/ressources/media/DZMSqMB), audio recordings of a 2006 colloquium about Levinas, hosted at Centre Pompidou.
 * [*Interview Levinas*](https://www.youtube.com/watch?v=tQPjVT3WU5I). Director Deodaat Visser. Netherlands: IKON/Levinas Studiekring, 1986 (Dutch and French).
 
 ## Related Entries

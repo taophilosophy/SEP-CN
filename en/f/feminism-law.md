@@ -201,7 +201,7 @@ Law furthers social stability but may entrench norms of oppression. Law can also
 ## Other Internet Resources
 
 * Anukriti, Dinarte-Diaz, Montoya-Aguirre & Sakhonchik, [Childcare Regulation and Women’s Participation in the Labor Force](https://blogs.worldbank.org/en/impactevaluations/childcare-regulation-and-womens-participation-labor-force), 21 June 2023.
-* Human Rights Campaign, [Marriage Equality around the world](https://assets2.hrc.org/files/assets/resources/WorldMarriageMap.pdf) [PDF]
+* Human Rights Campaign, [Marriage Equality around the world](https://www.cfr.org/education/learn/reading/marriage-equality-around-world/) [PDF]
 * [SisterSong: Reproductive Justice](https://www.sistersong.net/reproductive-justice)
 * UN Women, 2022, [Poverty deepens for women and girls, according to latest projections](https://data.unwomen.org/features/poverty-deepens-women-and-girls-according-latest-projections), 01 February 2022.
 * World Bank, 2022, [“Female Labor Force Participation: World Bank Gender Data Portal”](https://genderdata.worldbank.org/data-stories/flfp-data-story/), 10 January 2022.
@@ -213,7 +213,6 @@ Law furthers social stability but may entrench norms of oppression. Law can also
 * [Gendercide Watch](https://www.gendercide.org/)
 * [Human Rights Watch](https://www.hrw.org/)
 * [National Network to End Domestic Violence](https://nnedv.org/)
-* [WILD for Human Rights](https://library.law.utoronto.ca/corporate-author/wild-human-rights)
 * [UNWomen](http://www.unwomen.org/en/)
 * [Women’s Institute for Leadership Development (WILD)](https://www.wildlabor.org/)
 * [Me Too Movement](https://metoomvmt.org)

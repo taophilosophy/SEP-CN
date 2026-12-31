@@ -280,7 +280,7 @@ The author would like to acknowledge the research assistance of Yaning Chen for 
 
 [^aharoni-2013]: Aharoni, E., G. Vincent, C. Harenski, V. Calhoun, W. Sinnott-Armstrong, M. Gazzaniga, and K. Kiehl, 2013, “Neuroprediction of Future Rearrest,” *Proceedings of the National Academy of Sciences*, 110(15): 6223–28. doi:10.1073/pnas.1219302110
 
-[^appel-2010]: Appel, Jacob, 2010 [2011], “Beyond Fluoride: Pharmaceuticals, Drinking Water and the Public Health,” *The Huffington Post*, 18 March 2010, updated 25 May 2011; [available online](https://www.huffpost.com/entry/beyond-fluoride-pharmaceu_b_398874?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAAMj36UEG9RQBA_uv7HR7WIA2LsV6a4nt3uLtvGfsWXfb283Fh4lpZbY7RBhIkRYTHNbqfRItunX8t8vrRFYoWzRfDqrjb1pzpsHCx1nUeLuL6XGR0g1ENYdZ7tP0iLypkWbSsKZp5yFkMFZITIYrYfaKmN0XFx52d9Ru7gVpcGTI).
+[^appel-2010]: Appel, Jacob, 2010 [2011], “Beyond Fluoride: Pharmaceuticals, Drinking Water and the Public Health,” *The Huffington Post*, 18 March 2010, updated 25 May 2011; [available online](https://www.huffpost.com/entry/beyond-fluoride-pharmaceu_b_398874).
 
 [^aydin-2019]: Aydin, O., P. Aydin, and A. Arslan, 2019, “Development of Neuroimaging-Based Biomarkers in Psychiatry,” *Advances in Experimental Medicine and Biology*, 1192: 159–95. doi:10.1007/978-981-32-9721-0_9
 

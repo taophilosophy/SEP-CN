@@ -330,8 +330,7 @@ References to Kant’s texts follow the Academy edition (*Gesammelte Schriften*,
 ## Other Internet Resources
 
 * [Kant-Forschungsstelle Mainz](https://www.philosophie.fb05.uni-mainz.de/forschungsstellen-und-weitere-einrichtungen/fs_kant/).
-* [Marburg Kant-Archiv](http://www.online.uni-marburg.de/kant/webseitn/archiv.htm).
-* [Kant on the Web](http://www.hkbu.edu.hk/~ppp/Kant.html), maintained by Steve Palmquist.
+* [Kant on the Web](https://staffweb.hkbu.edu.hk/ppp/Kant.html), maintained by Steve Palmquist.
 
 ## Related Entries
 

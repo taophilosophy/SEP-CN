@@ -131,7 +131,7 @@ Ingarden was also a significant influence on the life and work of Pope John Paul
 
 ## Other Internet Resources
 
-* [The Roman Ingarden Digital Archive](https://ingarden.archive.uj.edu.pl/en/home/), Jagiellonian University, Poland.
+* [The Roman Ingarden Digital Archive](https://www.behance.net/gallery/59653301/The-Roman-Ingarden-Digital-Archive/modules/619774741), Jagiellonian University, Poland.
 * [Roman Ingarden and the Realism/Idealism Debate](https://www.ontology.co/ingardenr.htm), (maintained by Raul Corazzon)
 * [Roman Ingarden](http://www.newworldencyclopedia.org/entry/Roman_Ingarden), in *New World Encyclopedia*.
 * [Roman Witold Ingarden](https://www.porta-polonica.de/en/atlas-of-remembrance-places/roman-witold-ingarden), in *Porta Polonica*.

@@ -216,7 +216,6 @@ While early (nontrans) feminist perspectives on trans issues were marked by host
 
 ## Other Internet Resources
 
-* [“The death of the transgender umbrella”, *The Bilerico Project*](http://www.bilerico.com/2011/06/the_death_of_transgender.php)
 * [Eminism.org](http://eminism.org/)
 * [“Exploring Transgender Law and Politics”](https://signsjournal.org/exploring-transgender-law-and-politics/)
 * [Feminists Fighting Transphobia](http://feministsfightingtransphobia.wordpress.com/)

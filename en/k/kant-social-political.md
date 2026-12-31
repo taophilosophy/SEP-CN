@@ -140,7 +140,7 @@ English translations of Kant’s primary works are numerous. *The Cambridge Edit
 
 ## Other Internet Resources
 
-* [North American Kant Society](http://www.sandiego.edu/naks/)
+* [North American Kant Society](https://northamericankantsociety.org)
 
 ## Related Entries
 

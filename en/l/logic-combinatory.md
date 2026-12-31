@@ -652,7 +652,7 @@ Alonzo Church proved the *undecidability of classical first-order logic* relying
 * Wolfram S combinator challenge (and \$20,000 prize) [problem description](https://writings.stephenwolfram.com/2021/06/1920-2020-and-a-20000-prize-announcing-the-s-combinator-challenge/)
 * [Combinatory Logic page](http://softoption.us/content/node/45) at *Software and Tutorials for Instruction in Symbolic Logic* in New Zealand.
 * Roger B. Jones’s [*λ*-calculus website](http://www.rbjones.com/rbjpub/logic/cl/index.htm)
-* Chris Rathman’s [List of combinatory definitions](http://www.angelfire.com/tx4/cus/combinator/birds.html)
+* Chris Rathman’s [List of combinatory definitions](https://combinatorylogic.com/table.html)
 
 ## Related Entries
 

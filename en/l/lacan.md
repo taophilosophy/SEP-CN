@@ -183,7 +183,6 @@ As regards secondary sources, I have been highly selective in compiling the list
 * [Lacanian Ink](http://lacan.com/).
 * [LACK](https://lackorg.wordpress.com/conferences/), website of an organization devoted to the promotion and development of thought in the tradition of Lacanian psychoanalytic theory and German Idealism.
 * [London Society of the New Lacanian School](http://www.londonsociety-nls.org.uk/).
-* [Philadelphia Lacan Study Group](http://lacangroup.org/).
 * [San Francisco Society for Lacanian Studies](http://lacan.org/).
 * [World Association of Psychoanalysis](http://www.wapol.org/).
 

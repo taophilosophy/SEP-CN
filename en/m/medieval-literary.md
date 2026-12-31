@@ -178,13 +178,10 @@ These are in English translation where available; see individual author entries 
 * Alan of Lille, [*De Planctu Naturae (Complaint of Nature)*](http://www.fordham.edu/halsall/basis/alain-deplanctu.asp), translated by Douglas M. Moffat. Yale Studies in English, v. 36 (1908), [*Internet Medieval Sourcebook*](http://www.fordham.edu/Halsall/sbook.asp), Fordham University Libraries
 * Augustine, [Selected texts in English translation](http://www.ccel.org/fathers.html), *The Christian Classics Ethereal Library*
 * Bonaventure, [biographies and selected writings](http://www.franciscan-archive.org/bonaventura/), some in English and Latin, some in Latin only
-* Database of Quodlibetal Questions, 1230–1350, [*Quodlibase*](http://quodlibase.ehess.fr/), based on the materials in Glorieux, 1925–35.
 * St. Thomas Aquinas, [*Summa Theologiae*](http://www.newadvent.org/summa/), translated by Fathers of the English Dominican Province; [*Summa Contra Gentiles*](http://www3.nd.edu/Departments/Maritain/etext/gc.htm), translated by Joseph Rickaby, S.J. London: Burns and Oates, 1905
 * William of Ockham, [*Dialogus*](http://www.britac.ac.uk/pubs/dialogus/ockdial.html), translation at the British Academy site
 
 ### Online Papers
-
-* [Leo Strauss’s Platonism](http://www2.swgc.mun.ca/animus/articles/volume%204/roberts4.pdf), by Neil Robertson, in *Animus* (online journal), volume 4, 1999
 
 ## Related Entries
 

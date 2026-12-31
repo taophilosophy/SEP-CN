@@ -1,12 +1,12 @@
 # Teleological Arguments for God’s Existence
 
-**First published Fri Jun 10, 2005; substantive revision Wed Apr 5, 2023**
+**First published Fri Jun 10, 2005; substantive revision Wed Dec 16, 2026**
 
 *Ratzsch, Del, Koperski, Jeffrey*
 
 Some phenomena within nature exhibit such exquisiteness of structure, function or interconnectedness that many people have found it natural to see a deliberative and directive mind behind those phenomena. The mind in question is typically taken to be supernatural. Philosophically inclined thinkers have both historically and at present labored to shape the relevant intuition into a more formal, logically rigorous inference. The resultant theistic arguments, in their various logical forms, share a focus on plan, purpose, intention, and design, and are thus classified as teleological arguments (or, frequently, as arguments from or to design).
 
-Although enjoying some prominent defenders over the centuries, such arguments have also attracted serious criticisms from major historical and contemporary thinkers. Critics and advocates include not only philosophers but also scientists and thinkers from other disciplines as well. In the following discussion, major variant forms of teleological arguments will be distinguished and explored, traditional philosophical and other criticisms will be discussed, and the most prominent contemporary turns (cosmic fine tuning arguments, many-worlds theories, and the Intelligent Design debate) will be tracked. Discussion will conclude with a brief look at one historically important non-inferential approach to the issue.
+Although enjoying some prominent defenders over the centuries, such arguments have also attracted serious criticisms from major historical and contemporary thinkers. Critics and advocates include not only philosophers but also scientists and thinkers from other disciplines as well. In the following discussion, major variant forms of teleological arguments will be distinguished and explored, traditional philosophical and other criticisms will be discussed, and the most prominent contemporary turns (cosmic fine-tuning arguments, the nomological argument, and the Intelligent Design debate) will be tracked. Discussion will conclude with a brief look at one historically important non-inferential approach to the issue.
 
 ## 1. Introduction
 
@@ -42,7 +42,7 @@ Design arguments are routinely classed as *analogical* arguments—various paral
 
 This general argument form was criticized quite vigorously by Hume, at several key steps. Against (1), Hume argued that the analogy is not very good—that nature and the various things in it are not *very* like human artifacts and exhibit substantial differences from them—e.g., living vs. not, self-sustaining vs. not. Indeed, whereas advocates of design arguments frequently cited similarities between the cosmos on the one hand and human machines on the other, Hume suggested that the cosmos much more closely resembled a living organism than a machine. (Contemporary cosmology strengthens Hume’s point, given the radical changes that have taken place since the Big Bang. The universe looks less stable and “machine-like” than when the design argument was at the height of its popularity.) But if the alleged resemblance is in relevant respects distant, then the inference in question will be logically fragile. And while (2) may be true in specific cases of human artifacts *a*, that fact is only made relevant to natural phenomena *e* via (3), which underpins the transfer of the key attribution. Against (3), Hume argued that any number of alternative possible explanations could be given of allegedly designed entities in nature—chance, for instance. Thus, even *were* (1) true and even were there important resemblances, the argument might confer little probabilistic force onto the conclusion.
 
-More generally, Hume also argued that even if something like the stated conclusion (4) were established, that left the arguer far from anything like a traditional conception of God. For instance, natural evils or apparently suboptimal designs might suggest e.g., an amateur designer or a committee of designers. And if phenomena instrumental to the production of natural evils (e.g., disease microorganisms) exhibited various of the *R*s, then they would presumably have to be laid at the designer’s door, further eroding the designer’s resemblance to the wholly good deity of tradition. And even the most impressive empirical data could properly establish only finite (although perhaps enormous) power and wisdom, rather than the infinite power and wisdom usually associated with divinity. But even were one to concede some substance to the design argument’s conclusion, that would, Hume suggested, merely set up a regress. The designing agent would itself demand explanation, requiring ultimately a sequence of prior analogous intelligences producing intelligences. And even were the existence of a *designer* of material things established, that did not yet automatically establish the existence of a *creator* of the matter so shaped. And since analogical arguments are a type of induction (see the entry on [analogy and analogical reasoning](../r/reasoning-analogy.md#Cha)), the conclusion even if established would be established only to some, perhaps insignificant, degree of probability. Furthermore, we could not ground any induction concerning the cosmos itself upon a requisite fund of experiences of other cosmoi found to be both deliberately designed *and* very like ours in relevant respects—for the simple reason that this universe is our only sample. And finally the fraction of this one cosmos (both spatially and temporally) available to our inspection is extraordinarily small—not a promising basis for a cosmically general conclusion. Hume concluded that while the argument might constitute some limited grounds for thinking that “*the cause or causes of order in the universe probably bear some remote analogy to human intelligence*” (1779 [1998], 88) Hume’s emphasis)—and that is not a trivial implication—it established nothing else whatever.
+More generally, Hume also argued that even if something like the stated conclusion (4) were established, that left the arguer far from anything like a traditional conception of God. For instance, natural evils or apparently suboptimal designs might suggest e.g., an amateur designer or a committee of designers. And if phenomena instrumental to the production of natural evils (e.g., disease microorganisms) exhibited various of the *R*s, then they would presumably have to be laid at the designer’s door, further eroding the designer’s resemblance to the wholly good deity of tradition. And even the most impressive empirical data could properly establish only finite (although perhaps enormous) power and wisdom, rather than the infinite power and wisdom usually associated with divinity. But even were one to concede some substance to the design argument’s conclusion, that would, Hume suggested, merely set up a regress. The designing agent would itself demand explanation, requiring ultimately a sequence of prior analogous intelligences producing intelligences. And even were the existence of a *designer* of material things established, that did not yet automatically establish the existence of a *creator* of the matter so shaped. And since analogical arguments are a type of induction (see the entry on [analogy and analogical reasoning](../r/reasoning-analogy.md#Cha)), the conclusion even if established would be established only to some, perhaps insignificant, degree of probability. Furthermore, we could not ground any induction concerning the cosmos itself upon a requisite fund of experiences of other cosmoi found to be both deliberately designed *and* very like ours in relevant respects—for the simple reason that this universe is our only sample. And finally the fraction of this one cosmos (both spatially and temporally) available to our inspection is extraordinarily small—not a promising basis for a cosmically general conclusion. Hume concluded that while the argument might constitute some limited grounds for thinking that “*the cause or causes of order in the universe probably bear some remote analogy to human intelligence*” (1779 [1998], 88, Hume’s emphasis)—and that is not a trivial implication—it established nothing else whatever.
 
 Historically, not everyone agreed that Hume had fatally damaged the argument. It is simply not true that explanatory inferences cannot properly extend beyond merely what is required for known effects. As a very general example, based on the few observations which humans had made during a cosmically brief period in a spatially tiny part of the cosmos, Newton theorized that *all* bits of matter at *all* times and in *all* places attracted *all* other bits of matter. There was nothing logically suspect here. Indeed, simplicity and uniformity considerations—which have considerable well-earned scientific clout—push in the direction of such generalizations.
 
@@ -89,7 +89,7 @@ But the instances are instances of the *same* inferential move:
 
 The watch does play an obvious and crucial role—but as a paradigmatic instance of design inferences rather than as the analogical foundation for an inferential comparison.
 
-Schema 2, not being analogically structured, would not be vulnerable to the ills of analogy,[^note-3] and not being inductive would claim more than mere probability for its conclusion. That is not accidental. Indeed, it has been argued that Paley was aware of Hume’s earlier attacks on analogical design arguments, and deliberately structured his argument to avoid the relevant pitfalls (Gillispie 1990, 214–229)[^gillispie-1990].
+Schema 2, not being analogically structured, would not be vulnerable to the ills of analogy,[^note-3] and not being inductive would claim more than mere probability for its conclusion. That is not accidental. Indeed, it has been argued that Paley was aware of Hume’s earlier attacks on analogical design arguments, and deliberately structured his argument to avoid the relevant pitfalls (Gillespie 1990, 214–229)[^gillespie-1990].
 
 #### 2.2.1 Assessing the Schema 2 argument
 
@@ -101,7 +101,7 @@ Day-to-day contemporary biology is rife with terms like ‘design’, ‘machine
 
 > Teleological thinking has been steadfastly resisted by modern biology. And yet, in nearly every area of research biologists are hard pressed to find language that does not impute purposiveness to living forms. (Lenoir 1982, ix)[^lenoir-1982]
 
-Whether or not particular biological phenomena are designed, they are frequently enough design-*like* to make design language not only fit living systems extraordinarily well, but to undergird the generation of fruitful theoretical conceptions.[^note-4] Advocates of design arguments claim that the reason why theorizing *as if* organisms are designed meets with such success is that organisms are *in fact* designed. Those opposed would say that all teleological concepts in biology must, in one way or another, be reduced to natural selection.
+Whether or not particular biological phenomena are designed, they are frequently enough design-*like* to make design language not only fit living systems extraordinarily well, but to undergird the generation of fruitful theoretical conceptions.[^note-4] Advocates of design arguments claim that the reason why theorizing *as if* organisms are designed meets with such success is that organisms are *in fact* designed. Those opposed would say that teleological concepts in biology can be given a naturalistic analysis, whether in terms of natural selection or in terms of the roles that parts play in an organism’s self-maintaining organization.
 
 However, principle (6) (that the relevant design-like properties are not producible by unguided natural means) will be more problematic in evolutionary biology. What might be the rational justification for (6)? There are two broad possibilities.
 
@@ -151,10 +151,8 @@ There are, of course, multitudes of purported explanatory, epistemic virtues, in
 
 #### 2.3.1 IBE, Likelihood and Bayes
 
-One key underlying structure in this context is typically traced to Peirce’s notion of *abduction*. Suppose that some otherwise surprising fact *e* would be a reasonably expectable occurrence *were* hypothesis *h* true. That, Peirce argued, would constitute at least some provisional reason for thinking that *h* might be true. Peirce’s own characterization was as follows (Peirce 1955, 151)[^peirce-1955]:
+One key underlying structure in this context is typically traced to Peirce’s notion of *abduction*. Suppose that some otherwise surprising fact *e* would be a reasonably expectable occurrence *were* hypothesis *h* true. That, Peirce argued, would constitute at least some provisional reason for thinking that *h* might be true. Peirce’s own characterization was as follows (Peirce c1901 [1955, 151]):
 
-> *Schema 3:*
->
 > * The surprising fact, *C*, is observed.
 > * But if *A* were true, *C* would be a matter of course.
 >
@@ -164,16 +162,22 @@ One key underlying structure in this context is typically traced to Peirce’s n
 
 The measure of *C* being a ‘matter of course’ given *A* is frequently described as the degree to which *C* could be expected were *A* true. This intuition is sometimes—though explicitly not by Peirce himself—formalized in terms of likelihood, defined as follows:
 
-> The likelihood of hypothesis $h$ (given evidence $e$) = $P(e | h)$
+> The likelihood of hypothesis $h$ (given evidence $e$) = $P(e \mid h)$
 
-The likelihood of *h* is the probability of finding evidence *e* given that the hypothesis *h* is true. In cases of competing explanatory hypotheses $h_1$ and $h_2$ the comparative likelihoods on specified evidence can be taken to indicate which of the competitors the evidence better supports, i.e.:
+That is, the likelihood of $h$ is the probability of finding evidence $e$ given that the hypothesis $h$ is true. In cases of competing explanatory hypotheses $h_1$ and $h_2$ the comparative likelihoods on specified evidence can be taken to indicate which of the competitors the evidence favors, i.e.:
 
-> *Likelihood Principle*:
-> $[P(e| h_1) > P(e|h_2)] \leftrightarrow$ ($e$ supports $h_1$ more than it does $h_2$)
+> *Law of Likelihood*:
+> $[P(e\mid h_1) > P(e\mid h_2)] \leftrightarrow$ ($e$ favors $h_1$ over $h_2$)
 
-Higher likelihood of $h_1$ than $h_2$ on specific evidence does not automatically imply that $h_1$ is likely to be true, or is better in some overall sense than is $h_2$. $h_1$ might, in fact, be a completely lunatic theory which nonetheless entails *e*, giving $h_1$ as high a likelihood as possible. Such maximal likelihood relative to *e* would not necessarily alter $h_1$’s lunacy. Likelihood thus does not automatically translate into a measure of how strongly some specific evidence *e* supports the hypothesis $h_1$ in question (Jantzen 2014a, Chap. 11)[^jantzen-2014a]. Given this limitation, some argue that only a full-blown Bayesian analysis should be used to assess competing hypotheses. For a contrast between IBE and Bayesianism, see the entry on abduction. For an important recent critique of theistic design arguments in Bayesian terms, see Sober 2009, the reply in Kotzen 2012, and the response in Jantzen 2014b.
+Here “$e$ favors $h_1$ over $h_2$” means that $e$ raises the ratio of the probability of $h_1$ to the probability of $h_2$: the ratio after $e$ (the posterior ratio) is higher than the ratio before (the prior ratio). By Bayes’ theorem, the posterior ratio equals the prior ratio multiplied by the likelihood ratio:
 
-There are other potential issues here as well. Sober argues that without additional very specific assumptions about the putative designer we could specify no particular value for $P(e | h)$ — e.g., the likelihood that a designer would produce vertebrate eyes with the specific features we observe. Depending on the specific assumptions made we could come up with any value from 0 to 1 (e.g., Sober 2003, 38)[^sober-2003]. Jantzen argues that the same problem applies to any likelihood involving chance as an alternative hypothesis to design. Chance is equally vague. If we allow the naturalist to fill it out in ways that reduce this vagueness, the design theorist should be accorded the same benefit (Jantzen 2014a, 184)[^jantzen-2014a].
+$$ \frac{P(h_1\mid e)}{P(h_2\mid e)} = \frac{P(h_1)}{P(h_2)} \times \frac{P(e\mid h_1)}{P(e\mid h_2)}. $$
+
+So $e$ raises the ratio exactly when the likelihood ratio is greater than one. On this definition, the Law of Likelihood follows from Bayes’ theorem.
+
+Higher likelihood of $h_1$ than $h_2$ on specific evidence does not automatically imply that $h_1$ is likely to be true, or is better in some overall sense than is $h_2$. $h_1$ might, in fact, be a completely lunatic theory which nonetheless entails $e$, giving $h_1$ as high a likelihood as possible. Such maximal likelihood relative to $e$ would not necessarily alter $h_1$’s lunacy. Likelihood thus does not automatically translate into a measure of how strongly some specific evidence $e$ supports the hypothesis $h_1$ in question (Jantzen 2014a, Chap. 11)[^jantzen-2014a]. Nor does higher likelihood show that $e$ is evidence for $h_1$ in the sense of raising its probability. When $h_1$ and $h_2$ are not the only live options, $e$ can favor $h_1$ over $h_2$ and still lower the probability of $h_1$. Given these limitations, some argue that only a full-blown Bayesian analysis should be used to assess competing hypotheses. For a contrast between IBE and Bayesianism, see the entry on [abduction](../a/abduction.md#AbdVerBayConThe). For an important recent critique of theistic design arguments in Bayesian terms, see Sober 2009, the reply in Kotzen 2012, and the response in Jantzen 2014b.
+
+There are other potential issues here as well. Sober argues that without additional very specific assumptions about the putative designer we could specify no particular value for $P(e \mid h)$ — e.g., the likelihood that a designer would produce vertebrate eyes with the specific features we observe. Depending on the specific assumptions made we could come up with any value from 0 to 1 (e.g., Sober 2003, 38)[^sober-2003]. Jantzen argues that the same problem applies to any likelihood involving chance as an alternative hypothesis to design. Chance is equally vague. If we allow the naturalist to fill it out in ways that reduce this vagueness, the design theorist should be accorded the same benefit (Jantzen 2014a, 184)[^jantzen-2014a].
 
 There is also the potential problem of new, previously unconsidered hypotheses all lumped together in the catch-all basket. Without knowing the details of what specific unconsidered hypotheses might look like, there is simply no plausible way to anticipate the apparent likelihood of a novel new hypothesis. This, on some views, is essentially what happened with traditional design arguments. Such arguments were the most reasonable available until Darwinian evolution provided a plausible (or better) alternative the details and likelihood of which were not previously anticipatable. We should note that the problem of unconsidered hypotheses is an issue for all likelihood arguments, not merely those involving design.
 
@@ -196,7 +200,7 @@ That an alleged explanatory factor α is provisionally explained away requires t
 1. Σ is relevantly superior to the original in terms either of adequacy or support
 1. Σ requires no essential reference to α
 
-However, (a) – (d) are incomplete in a way directly relevant to the present discussion. Here is a very simple case. Suppose that an elderly uncle dies in suspicious circumstances, and a number of the relatives believe that the correct explanation is the direct agency of a niece who is primary heir, via deliberately and directly administering poison. However, forensic investigation establishes that the cause of death was a mix-up among medications the uncle was taking—an unfortunate confusion. The suspicious relatives, however, without missing an explanatory beat shift the niece’s agency back one level, proposing that the mix-up itself was orchestrated by the niece—switching contents of prescription bottles, no doubt. And that might very well turn out to be the truth.
+However, (a)–(d) are incomplete in a way directly relevant to the present discussion. Here is a very simple case. Suppose that an elderly uncle dies in suspicious circumstances, and a number of the relatives believe that the correct explanation is the direct agency of a niece who is primary heir, via deliberately and directly administering poison. However, forensic investigation establishes that the cause of death was a mix-up among medications the uncle was taking—an unfortunate confusion. The suspicious relatives, however, without missing an explanatory beat shift the niece’s agency back one level, proposing that the mix-up itself was orchestrated by the niece—switching contents of prescription bottles, no doubt. And that might very well turn out to be the truth.
 
 In that sort of case, the α in question (e.g., niecely agency) is no longer directly appealed to in the relevant initial explanatory level, but is not removed from all explanatory relevance to the phenomenon in question. In general, then, for α to be explained away in the sense of banished from all explanatory relevance the following condition must also be met:
 
@@ -224,7 +228,7 @@ Purported explanations can be informally divided into two broad categories—tho
 
 There are some instructive patterns that emerge in explanatory level-shifting attempts, and in what immediately follows some of the more basic patterns will be identified.
 
-##### (a) Agent explanations
+##### 3.1.1.1 Agent explanations
 
 Intention, intervention, and other agency components of explanations can very frequently be pushed back to prior levels—much as many defenders of teleological arguments claim. The earlier case of the alleged poisoning of the rich uncle by the niece is a simple example of this.
 
@@ -232,11 +236,11 @@ But in some cases, the specifics of the agent explanation in question may appeal
 
 Still the level-changing possibility is as a general rule available with proposed agent explanations.
 
-##### (b) Mechanical explanations
+##### 3.1.1.2 Mechanical explanations
 
 Pushing specific explanatory factors back to a prior level often works less smoothly in cases of purely mechanical/physical explanations than in intentional/agency explanations. In many attempted mechanistic relocation cases, it is difficult to see how the specific relocated explanatory factor is even supposed to work, much less generate any new explanatory traction. Exactly what would caloric do if pushed back one level, for instance?
 
-Although level shifting of specific explanatory factors seems to work less easily within purely physical explanations, relocation attempts involving broad physical principles can sometimes avoid such difficulties. For instance, for centuries determinism was a basic background component of scientific explanations (apparently stochastic processes being explained away epistemically). Then, early in the 20th century physics was largely converted to a quantum mechanical picture of nature as involving an irreducible indeterminism at a fundamental level—apparently deterministic phenomena now being what was explained away. However, DeBroglie, Bohm and others (even for a time Einstein) tried to reinstate determinism by moving it back to an even deeper fundamental level via hidden variable theories. Although the hidden variable attempt is generally thought not to be successful, its failure is not a failure of principle.
+Although level shifting of specific explanatory factors seems to work less easily within purely physical explanations, relocation attempts involving broad physical principles can sometimes avoid such difficulties. For instance, for centuries determinism was a basic background component of scientific explanations (apparently stochastic processes being explained away epistemically). Then, early in the 20th century physics was largely converted to a quantum mechanical picture of nature as involving an irreducible indeterminism at a fundamental level—apparently deterministic phenomena now being what was explained away. However, DeBroglie, Bohm and others (even for a time Einstein) tried to reinstate determinism by moving it back to an even deeper fundamental level via hidden variable theories. Whether it is the correct account remains contested, but it shows that determinism can, in principle, be relocated to a deeper level.
 
 #### 3.1.2 Possible disputes
 
@@ -244,7 +248,7 @@ How one assesses the legitimacy, plausibility, or likelihood of the specific cou
 
 Tilting the conceptual landscape via prior commitments is both an equal opportunity epistemic necessity *and* a potential pitfall here. Insisting on pushing an explanatory factor back a level is often an indication of a strong prior commitment of some sort. Disagreement over deeper philosophical or other principles will frequently generate divergence over when something has or has not been explained away. One side, committed to the principle, will accept a level change as embodying a deeper insight into the relevant phenomenon. The other, rejecting the principle, will see an ad hoc retreat to defend an α which has in fact been explained away.
 
-Returning to the present issue, design argument advocates will of course reject the claim that design, teleology, agency and the like have been explained away either by science generally or by Darwinian evolution in particular. Reasons will vary. Some will see any science—Darwinian evolution included—as incompetent to say anything of *ultimate* design relevance, pro or con. (Many on both sides of the design issue fit here.) Some will see Darwinian evolution as failing condition (a), (b) and/or (c), claiming that Darwinian evolution is not explanatorily adequate to selected α’s, is inadequately supported by the evidence, and is far from superior to agency explanations of relevant phenomena. (Creationists and some—not all—‘intelligent design’ advocates fit here.) Some will argue that a Darwinian failure occurs at (d), citing e.g., a concept of *information* claimed to be both essential to evolution and freighted with agency. (Some intelligent design advocates fit here; see Dembski 2002 and Meyer 1998.)[^dembski-1998][^meyer-1998] However, the major contention of present interest involves (e).
+Returning to the present issue, design argument advocates will of course reject the claim that design, teleology, agency and the like have been explained away either by science generally or by Darwinian evolution in particular. Reasons will vary. Some will see any science—Darwinian evolution included—as incompetent to say anything of *ultimate* design relevance, pro or con. (Many on both sides of the design issue fit here.) Some will see Darwinian evolution as failing condition (a), (b) and/or (c), claiming that Darwinian evolution is not explanatorily adequate to selected α’s, is inadequately supported by the evidence, and is far from superior to agency explanations of relevant phenomena. (Creationists and some—not all—‘intelligent design’ advocates fit here.) Some will argue that a Darwinian failure occurs at (d), citing e.g., a concept of *information* claimed to be both essential to evolution and freighted with agency. (Some intelligent design advocates fit here; see Dembski 2002 and Meyer 1998.)[^dembski-1998][^dembski-2002][^meyer-1998] However, the major contention of present interest involves (e).
 
 ### 3.2 Indirect Causation, Design and Evidences
 
@@ -258,7 +262,7 @@ However, if *R*s result from gapless chains of natural causal processes, the evi
 
 But any gap-free argument will depend crucially upon the *R*s in question being *ultimately* dependent for their eventual occurrence upon agent activity. That issue could be integrated back into an altered Schema 2 by replacing (6) with:
 
-> (6a) Design-like properties (*R*) are (most probably) not producible by means *ultimately* devoid of mind/intention—i.e., any phenomena exhibiting such *R*s must be a product (at least indirectly) of intentional design.
+> (6a) Design-like properties (*R*) are not producible by means *ultimately* devoid of mind/intention—i.e., any phenomena exhibiting such *R*s must be a product (at least indirectly) of intentional design.
 
 The focus must now become whether or not the laws and conditions required for the indirect production of life, intelligent life, etc., could themselves be independent of intention, design, and mind at some deep (perhaps primordial, pre-cosmic) point. In recent decades, exactly that question has arisen increasingly insistently from within the scientific community.
 
@@ -268,10 +272,10 @@ The focus must now become whether or not the laws and conditions required for th
 
 Intuitively, if the laws of physics were different, the evolution of life would not have taken the same path. If gravity were stronger, for example, then flying insects and giraffes would most likely not exist. Contemporary physics provides significantly more drama to the story. Even an extraordinarily small change in one of many key parameters in the laws of physics would have made life impossible anywhere in the universe. Consider two examples:
 
-1. The expansion rate of the universe is represented by the cosmological constant Λ. If Λ were slighter greater, there would be no energy sources, such as stars. If it were slightly less, the Big Bang would have quickly led to a Big Crunch in which the universe collapsed back onto itself. For life to be possible, Λ cannot vary more than one part in 10⁵³ (Collins 2003)[^collins-2003]
-1. Life depends on, among other things, a balance of carbon and oxygen in the universe. If the strong nuclear force were different by 0.4%, there would not be enough of one or the other for life to exist (Oberhummer, Csótó, and Schlattl 2000)[^oberhummer-2000]. Varying this constant either way “would destroy almost all carbon or almost all oxygen in every star” (Barrow 2002, 155)[^barrow-2002].
+1. The cosmological constant Λ describes the expansion of the universe. If Λ were slightly greater, expansion would have been too rapid for galaxies and stars to form. If it were small and negative, the Big Bang would have led to a Big Crunch in which the universe collapsed back onto itself. For life to be possible, Λ must fall within a range of roughly one part in 10⁵³ (Collins 2003)[^collins-2003].
+1. Life depends on, among other things, a balance of carbon and oxygen in the universe. Outside a narrow window of about 0.5% in the strength of the strong force (and 4% in the Coulomb force), there would not be enough of one or the other for life to exist (Oberhummer, Csótó, and Schlattl 2000)[^oberhummer-2000]. Varying this constant either way “would destroy almost all carbon or almost all oxygen in every star” (Barrow 2002, 155)[^barrow-2002].
 
-Many examples of fine-tuning have to do with star formation. Stars are important since life requires a variety of elements: oxygen, carbon, hydrogen, nitrogen, calcium, and phosphorus. Stars contain the only known mechanism for producing large quantities of these elements and are therefore necessary for life. Lee Smolin estimates that when all of the fine-tuning examples are considered, the chance of stars existing in the universe is 1 in 10²²⁹. “In my opinion, a probability this tiny is not something we can let go unexplained. Luck will certainly not do here; we need some rational explanation of how something this unlikely turned out to be the case” (Smolin 1999, 45)[^smolin-1999]. Smolin is not merely claiming that all improbable events require an explanation, but some improbable events are special. (In poker, every set of five cards dealt to the dealer has the same probability, assuming that the cards are shuffled sufficiently. If the dealer is dealt a pair on three successive hands, no special explanation is required. If the dealer is dealt a royal flush on three successive hands, an explanation would rightly be demanded, and the improbability of this case isn’t even close to the magnitude of the improbability that Smolin mentioned.) Physicists who have written on fine-tuning agree with Smolin that it cries out for an explanation. (What physicists in general think is, of course, harder to determine.) One explanation is that the universe appears to be fine-tuned for the existence of life because it literally has been constructed for life by an intelligent agent.
+Many examples of fine-tuning have to do with star formation. Stars are important since life requires a variety of elements: oxygen, carbon, hydrogen, nitrogen, calcium, and phosphorus. Other than hydrogen, stars contain the only known mechanism for producing large quantities of these elements and are therefore necessary for life. Lee Smolin estimates that when all of the fine-tuning examples are considered, the chance of stars existing in the universe is 1 in 10²²⁹. “In my opinion, a probability this tiny is not something we can let go unexplained. Luck will certainly not do here; we need some rational explanation of how something this unlikely turned out to be the case” (Smolin 1999, 45)[^smolin-1999]. Smolin is not merely claiming that all improbable events require an explanation, but some improbable events are special. (In poker, every set of five cards dealt to the dealer has the same probability, assuming that the cards are shuffled sufficiently. If the dealer is dealt a pair on three successive hands, no special explanation is required. If the dealer is dealt a royal flush on three successive hands, an explanation would rightly be demanded, and the improbability of this case isn’t even close to the magnitude of the improbability that Smolin mentioned.) Many physicists who have written on fine-tuning agree with Smolin that it cries out for an explanation. One explanation is that the universe appears to be fine-tuned for the existence of life because it literally has been constructed for life by an intelligent agent.
 
 There are two other types of responses to fine-tuning: (i) it does not, in fact, require a special explanation, and (ii) there are alternative explanations to theistic design. Let’s briefly consider these (also see the entry on [fine-tuning](../f/fine-tuning.md)).
 
@@ -285,17 +289,17 @@ In a sense, it is necessary for the fine-tuned constants to have values in the l
 
 ##### 4.1.1.2 Observational selection effect
 
-Sober gives a related but stronger argument based on observational selection effects (Sober 2009, 77–80)[^sober-2009]. Say that Jones nets a large number of fish from a local lake, all of which are over 10 inches long. Let $h_{\textrm{all}}$ = ‘all of the fish in the lake are over 10 inches long’ and $h_{1/2}$ = ‘Half of the fish in the lake are over 10 inches long’. The evidence $e$ is such that $P(e|h_{\textrm{all}}) > P(e | h_{1/2})$. Now say that Jones discovers that his net is covered with 10 inch holes, preventing him from capturing any smaller fish. In that case, $e$ does not favor one hypothesis over the other. The evidence $e$ is an artifact of the net itself, not a random sample of the fish in the lake.
+Sober gives a related but stronger argument based on observational selection effects (Sober 2009, 77–80)[^sober-2009]. Say that Jones nets a large number of fish from a local lake, all of which are over 10 inches long. Let $h_{\textrm{all}}$ = ‘all of the fish in the lake are over 10 inches long’ and $h_{1/2}$ = ‘Half of the fish in the lake are over 10 inches long’. The evidence $e$ is such that $P(e\mid h_{\textrm{all}}) > P(e \mid h_{1/2})$. Now say that Jones discovers that his net is covered with 10 inch holes, preventing him from capturing any smaller fish. In that case, $e$ does not favor one hypothesis over the other. The evidence $e$ is an artifact of the net itself, not a random sample of the fish in the lake.
 
 When it comes to fine-tuning, Sober considers $h_{\textrm{design}}$ = ‘the constants have been set in place by an intelligence, specifically God’, and $h_{\textrm{chance}}$ = ‘the constants are what they are as a matter of mindless random chance’. While intuitively
 
-> $P(\textrm{constants are just right for life} | h_{\textrm{design}}) >$
-> $\;\; P(\textrm{constants are just right for life} | h_{\textrm{chance}})$
+> $P(\textrm{constants are just right for life} \mid h_{\textrm{design}}) >$
+> $\;\; P(\textrm{constants are just right for life} \mid h_{\textrm{chance}})$
 
 one has to consider the role of the observer, who is analogous to the net in the fishing example. Since human observers could only detect constants in the life-permitting range, Sober argues, the correct probabilities are
 
-> $P(\textrm{you observe that the constants are right} | h_{\textrm{design}} \mathbin{\&} \textrm{you exist}) =$
-> $\;\; P(\textrm{you observe that the constants are right} | h_{\textrm{chance}} \mathbin{\&} \textrm{you exist})$
+> $P(\textrm{you observe that the constants are right} \mid h_{\textrm{design}} \mathbin{\&} \textrm{you exist}) =$
+> $\;\; P(\textrm{you observe that the constants are right} \mid h_{\textrm{chance}} \mathbin{\&} \textrm{you exist})$
 
 Given this equality, fine-tuning does not favor $h_{\textrm{design}}$ over $h_{\textrm{chance}}$. The selection effect prevents any confirmation of design.
 
@@ -305,11 +309,13 @@ Sober’s analysis is critiqued in Monton 2006 and Kotzen 2012. Also see Jantzen
 
 Let *C* stand for a fine-tuned parameter with physically possible values in the range [0, ∞). If we assume that nature is not biased toward one value of *C* rather than another, then each unit subinterval in this range should be assigned equal probability. Fine-tuning is surprising insofar as the life-permitting range of *C* is tiny compared to the full interval, which corresponds to a very small probability.
 
-As McGrew, McGrew & Vestrup argue (2001), there is a problem here in that, strictly speaking, mathematical probabilities do not apply in these circumstances. When a probability distribution is defined over a space of possible outcomes, it must add up to exactly 1. But for any uniform distribution over an infinitely large space, the sum of the probabilities will grow arbitrarily large as each unit interval is added up. Since the range of *C* is infinite, McGrew *et al*. conclude that there is no sense in which life-friendly universes are improbable; the probabilities are mathematically undefined.
+As McGrew, McGrew & Vestrup argue (2001), there is a problem here in that, strictly speaking, mathematical probabilities do not apply in these circumstances. (Also see Colyvan, Garfield, and Priest 2005, 329–30 and Smeenk 2025, 1180.)[^colyvan-2005][^smeenk-2025] When a probability distribution is defined over a space of possible outcomes, it must add up to exactly 1. But for any uniform distribution over an infinitely large space, the sum of the probabilities will grow arbitrarily large as each unit interval is added up. Since the range of *C* is infinite, McGrew *et al*. conclude that there is no sense in which life-friendly universes are improbable; the probabilities are mathematically undefined.
 
-One solution to this problem is to truncate the interval of possible values. Instead of allowing *C* to range from [0, ∞), one could form a finite interval [0, *N*], where *N* is very large relative to the life-permitting range of *C*. A probability distribution could then be defined over the truncated range.
+One solution to this problem is to truncate the interval of possible values. Instead of allowing *C* to range from [0, ∞), one could form a finite interval [0, *N*], where *N* is very large relative to the life-permitting range of *C*. A probability distribution could then be defined over the truncated range. (For an alternative way to limit the range of possibilities, see Barnes 2018.)[^barnes-2018]
 
-A more rigorous account employs measure theory. Measure is sometimes used in physics as a surrogate for probability. For example, there are many more irrational numbers than rational ones. In measure theoretic terms, *almost all* real numbers are irrational, where “almost all” means all but a set of zero measure. In physics, a property found for almost all of the solutions to an equation requires no explanation; it’s what one should expect. It’s not unusual, for instance, for a pin balancing on its tip to fall over. Falling over is to be expected. In contrast, if a property that has zero measure in the relevant space were actually observed to be the case, like the pin continuing to balance on its tip, that would demand a special explanation (Earman 1987, 315)[^earman-1987]. Assuming one’s model for the system is correct, nature appears to be strongly biased against such behavior (Gibbons, Hawking & Stewart 1987, 736)[^gibbons-1987]. The argument for fine-tuning can thus be recast such that almost all values of *C* are outside of the life-permitting range. The fact that our universe is life-permitting is therefore in need of explanation.
+A more rigorous account employs measure theory. Measure is sometimes used in physics as a surrogate for probability. For example, there are many more irrational numbers than rational ones. In measure theoretic terms, *almost all* real numbers are irrational, where “almost all” means all but a set of zero measure. In physics, a property found for almost all of the solutions to an equation requires no explanation; it’s what one should expect. It’s not unusual, for instance, for a pin balancing on its tip to fall over. Falling over is to be expected. In contrast, if a property that has zero measure in the relevant space were actually observed to be the case, like the pin continuing to balance on its tip, that would demand a special explanation (Earman 1987, 315)[^earman-1987]. Assuming one’s model for the system is correct, nature appears to be strongly biased against such behavior (Gibbons, Hawking & Stewart 1987, 736)[^gibbons-1987].
+
+In the cosmology literature, “almost all” is sometimes extended to spaces of infinite measure: all but a set of finite measure (Earman and Mosterin 1999, 31)[^earman-1999]. The life-permitting range of *C* is such a set. The argument for fine-tuning can thus be recast such that almost all values of *C* are outside of the life-permitting range. The fact that our universe is life-permitting is therefore in need of explanation.
 
 The question of whether probabilities either do not apply or have been improperly applied to cosmological fine-tuning continues to draw interest. For more, see Davies 1992, Callender 2004, Holder 2004, Koperski 2005, Manson 2009, Jantzen 2014a (sec. 18.3), and Sober 2019 (sec. 5.1). Manson (2018)[^manson-2018] argues that neither theism nor naturalism provides a better explanation for fine-tuning.
 
@@ -327,7 +333,7 @@ While this is a popular stance, it is a promissory note rather than an explanati
 
 It’s conceivable that life could exist in a universe with parameter values that we do not typically believe are life-permitting. In other words, there may be exotic forms of life that could survive in a very different sort of universe. If so, then perhaps the parameter intervals that are in fact life-permitting are not fine-tuned after all.
 
-The main difficulty with this suggestion is that all life requires a means for overcoming the second law of thermodynamics. Life requires the extraction of energy from the environment. Any life-form imaginable must therefore have systems that allow for something like metabolism and respiration, which in turn require a minimal amount of complexity (e.g., there can be no single-molecule life forms). Many examples of fine-tuning do not allow for such complexity, however. If there were no stars, for example, then there would be no stable sources of energy and no mechanism for producing the heavier elements in the periodic table. Such a universe would lack the chemical building blocks needed for a living entity to extract energy from the environment and thereby resist the pull of entropy.
+The main difficulty with this suggestion is that all life must maintain its internal order against the second law of thermodynamics, which it does by exporting entropy to its surroundings. To do so, life requires the extraction of usable energy from the environment. Any life-form imaginable must therefore have systems that allow for something like metabolism and respiration, which in turn require a minimal amount of complexity (e.g., there can be no single-molecule life forms). Many examples of fine-tuning do not allow for such complexity, however. If there were no stars, for example, then there would be no stable sources of energy and no mechanism for producing the heavier elements in the periodic table. Such a universe would lack the chemical building blocks needed for a living entity to extract energy from the environment and thereby resist the pull of entropy.
 
 ##### 4.1.2.3 Multiverse
 
@@ -335,13 +341,29 @@ While the odds of winning a national lottery are low, your odds would obviously 
 
 While the philosophical literature on the multiverse continues to grow (see Collins 2009, 2012, and Kraay 2014)[^collins-2009][^collins-2012][^kraay-2014], many of the arguments against it share a common premise: a multiverse would not, by itself, be a sufficient explanation of fine-tuning. More would have to be known about the way in which universes are produced. By analogy, just because a roulette wheel has 38 spaces does not guarantee that the probability of Red 25 is 1/38. If the wheel is rigged in some way—by using magnets for example—to prevent that outcome, then the probability might be extremely small. If the table were rigged and yet Red 25 was the actual winner, *that* would require a special explanation. Likewise, one would have to know whether universe production within the multiverse is biased for, against, or is indifferent to the life-permitting values of the relevant constants. Depending on the outcome, the existence of a multiverse might or might not explain fine-tuning.
 
-A more pressing problem would be the proliferation of “Boltzmann brains” (BB) in a multiverse (Carroll 2020)[^carroll-2020]. BBs are intelligent beings produced by quantum fluctuations. The beliefs of such nonstandard observers are formed by random processes and therefore lack rational support. Since there would be many orders of magnitude more BBs than standard observers in a multiverse, it is statistically likely that you are not, in fact, a standard observer after all. This fact serves as a defeater for most of your beliefs, including your belief in a multiverse. Belief in a multiverse is therefore self-defeating.
+A more pressing problem would be the proliferation of “Boltzmann brains” (BB) in a multiverse (Carroll 2020)[^carroll-2020]. BBs are intelligent beings produced by thermal or quantum fluctuations. The beliefs of such nonstandard observers are formed by random processes and therefore unreliable. The difficulty is in finding a mechanism that produces universes but that does not result in the proliferation of BBs. In many cases, there are orders of magnitude more BBs than standard observers in a multiverse. In such models, it is statistically unlikely that you are, in fact, a standard observer rather than a BB. That would serve as a defeater for most of your beliefs, including your belief in a multiverse.
 
-### 4.2 Biological: Intelligent Design
+### 4.2 Nomological: Regularity
 
-A high-profile development in design arguments over the past 20 years or so involves what has come to be known as Intelligent Design (ID). Although there are variants, it generally involves efforts to construct design arguments taking cognizance of various contemporary scientific developments (primarily in biology, biochemistry, and cosmology)—developments which, as most ID advocates see it, both reveal the inadequacy of mainstream explanatory accounts (condition (a)) and offer compelling evidence for design in nature at some level (condition (e) again).
+While fine-tuning focuses on the details of the known laws of physics, another argument considers the existence of mathematically sophisticated, lawlike regularities themselves (Foster 2004; Hildebrand and Metcalf 2021)[^foster-2004][^hildebrand-2021]. According to its proponents, the fact that nature contains such regularities itself requires an explanation. Among the leading philosophical accounts, the best according to Hildebrand and Metcalf is divine voluntarism: the hypothesis that there is a divine being with the power to intentionally bring about regularities in nature. Such a being need not be the God of classical theism.
 
-ID advocates propose two specialized *R*s—*irreducible complexity* (Behe 1996)[^behe-1996] and *specified complex information* (Dembski 1998, 2002)[^dembski-1998].[^note-11] Although distinctions are sometimes blurred and while ID arguments involving each of those *R*s *tend* to be gap arguments, an additional focus on mind-reflective aspects of nature is typically more visible in ID arguments citing specified complexity than in arguments citing irreducible complexity.
+The main rival accounts of the laws are dispositionalism (Mumford 2004, Bird 2007)[^bird-2007][^mumford-2004], Humean laws of nature (Lewis 1994, Loewer 1996)[^lewis-1994][^loewer-1996], and primitivism (Maudlin 2007)[^maudlin-2007]. Dispositionalism takes laws to be grounded in the essential powers or dispositions of properties themselves (e.g., charge essentially disposes its bearers to attract and repel). Laws on this account describe what those properties do rather than guiding or governing nature. According to Hildebrand and Metcalf, the main limitation of such a view is that, while it can explain order, it struggles to explain the more sophisticated lawlike regularities of modern science, such as conservation laws and idealized laws. They raise a similar objection against two other accounts that ground laws in natural properties: laws as relations between universals (Dretske 1977; Tooley 1977; Armstrong 1983)[^armstrong-1983][^dretske-1977][^tooley-1977] and natural kind essentialism (Ellis 2001)[^ellis-2001]. It is also unclear how dispositions could ground principles of least action. Such principles select the actual path of a system from among all possible paths between two endpoints. Dispositions, in contrast, are manifested locally, moment by moment, in response to present conditions.
+
+The Humean account takes laws as descriptions of regularities among actual events. Such laws are merely statements or propositions. They do not guide or govern anything in nature. Most recent versions begin with the “Humean mosaic”: the totality of particular facts across the expanse of time. Hildebrand and Metcalf argue that there need not be any regularities in the mosaic to be found and that the vast majority of Humean worlds are irregular. Since nothing in the Humean ontology favors one world over another, regularity on the Humean view is exceedingly improbable. Its existence would then require an explanation.
+
+Maudlin’s primitivism takes the laws of nature to be fundamental, irreducible, and unanalyzable in terms of regularities, dispositions, etc. Laws are basic ingredients of reality that govern how physical states evolve. Hildebrand and Metcalf argue that this account does not explain regularity so much as move it back one step. If laws are primitive, nothing about them favors regularity. A primitive law is a priori much more likely to make the world less regular than more. While Maudlin himself restricts laws to those that produce regularities, this raises the probability of regularities only by lowering the prior probability of the theory.
+
+Hildebrand and Metcalf argue that the prior probability of divine voluntarism is not significantly lower than that of its competitors. Since regularities are far more likely under divine voluntarism than under its rivals, they conclude that there is a strong prima facie case that it explains regularities better than its leading competitors.
+
+Among its strengths is that it is much less sensitive to changes in science than the argument from fine-tuning. Moreover, it provides one reply to the problem of the inscrutability of a designer’s goals (2.3.1). They argue that the vast majority of higher-order goals a mind could have require regularities. Hence, ignorance of God’s specific aims does not leave the probability of a world with regularities inscrutable.
+
+The most direct objection denies the argument’s starting point. Science explains phenomena by showing that they fall under lawlike regularities. If the regularities needed explanation as much as the phenomena they explain, appealing to them would not be explanatory progress. A fundamental regularity is then just the sort of fact that might be brute. Hildebrand and Metcalf’s reply is the argument against Humeanism given above: on the brute-fact view, regularity is improbable. That reply relies on a principle of indifference over Humean worlds, which they grant is open to well-known objections. More generally, they assume rather than argue that objections to explanatory arguments of this kind fail. They suggest that readers who doubt such explanations take their conclusion as a conditional: if any non-Humean account of laws explains regularities better than Humeanism, we should accept divine voluntarism.
+
+### 4.3 Biological: Intelligent Design
+
+A high-profile development in design arguments over the past 30 years or so involves what has come to be known as Intelligent Design (ID). Although there are variants, it generally involves efforts to construct design arguments taking cognizance of various contemporary scientific developments (primarily in biology, biochemistry, and cosmology)—developments which, as most ID advocates see it, both reveal the inadequacy of mainstream explanatory accounts (condition (a)) and offer compelling evidence for design in nature at some level (condition (e) again).
+
+ID advocates propose two specialized *R*s—*irreducible complexity* (Behe 1996)[^behe-1996] and *complex specified information* (Dembski 1998, 2002)[^dembski-1998][^dembski-2002].[^note-11] Although distinctions are sometimes blurred and while ID arguments involving each of those *R*s *tend* to be gap arguments, an additional focus on mind-reflective aspects of nature is typically more visible in ID arguments citing specified complexity than in arguments citing irreducible complexity.
 
 The movement has elicited vociferous criticism and opposition (Pennock 2000)[^pennock-2000]. Opponents have pressed a number of objections against ID including, *inter alia* contentions that ID advocates have simply gotten the relevant science wrong, that even where the science is right the empirical evidences cited by design advocates do not constitute substantive grounds for design conclusions, that the existence of demonstrably superior alternative explanations for the phenomena cited undercuts the cogency of ID cases, and that design theories are not legitimate *science*, but are just disguised creationism, God-of-the-gaps arguments, religiously motivated, etc.
 
@@ -349,7 +371,7 @@ We will not pursue that dispute here except to note that even if the case is mad
 
 ## 5. The Persistence of Design Thinking
 
-That question is: why do design arguments remain so durable if empirical evidence is inferentially ambiguous, the arguments logically controversial, and the conclusions vociferously disputed? One possibility is that they really are better arguments than most philosophical critics concede. Another possibility is that design intuitions do not rest upon *inferences* at all. The situation may parallel that of the existence of an external world, the existence of other minds, and a number of other familiar matters. The 18th century Scottish Common Sense philosopher Thomas Reid (and his contemporary followers) argued that we are simply so constructed that in certain normally-realized experiential circumstances we simply *find* that we in fact have involuntary convictions about such a world, about other minds, and so forth. That would explain why historical philosophical attempts to *reconstruct* the arguments by which such beliefs either arose or were justified were such notorious failures—failures in the face of which ordinary belief nonetheless proceeded happily and helplessly onward. If a similar involuntary belief-producing mechanism operated with respect to intuitions of design, that would similarly explain why argumentative attempts have been less than universally compelling but yet why design ideas fail to disappear despite the purported failure of such arguments.
+Why do design arguments remain so durable if empirical evidence is inferentially ambiguous, the arguments logically controversial, and the conclusions vociferously disputed? One possibility is that they really are better arguments than most philosophical critics concede. Another possibility is that design intuitions do not rest upon *inferences* at all. The situation may parallel that of the existence of an external world, the existence of other minds, and a number of other familiar matters. The 18th century Scottish Common Sense philosopher Thomas Reid (and his contemporary followers) argued that we are simply so constructed that in certain normally-realized experiential circumstances we simply *find* that we in fact have involuntary convictions about such a world, about other minds, and so forth. That would explain why historical philosophical attempts to *reconstruct* the arguments by which such beliefs either arose or were justified were such notorious failures—failures in the face of which ordinary belief nonetheless proceeded happily and helplessly onward. If a similar involuntary belief-producing mechanism operated with respect to intuitions of design, that would similarly explain why argumentative attempts have been less than universally compelling but yet why design ideas fail to disappear despite the purported failure of such arguments.
 
 A number of prominent figures historically in fact held that we could determine more or less perceptually that various things in nature were candidates for design attributions—that they were in the requisite respects design-*like*. Some, like William Whewell, held that we could perceptually identify some things as more than mere candidates for design (1834, 344). Thomas Reid also held a view in this region,[^note-13] as did Hume’s Cleanthes, and, more recently, Alvin Plantinga (2011, 263–264)[^plantinga-2011].
 
@@ -417,11 +439,17 @@ Jeffrey Koperski would like to thank Hans Halvorson, Rodney Holder, and Thomas T
 
 [^note-13]: See Ratzsch 2003, for more detailed discussion of Reid.
 
+[^armstrong-1983]: Armstrong, D. M., 1983. *What is a Law of Nature?*, Cambridge: Cambridge University Press.
+
 [^babbage-1838]: Babbage, Charles, 1838. *Ninth Bridgewater Treatise: A Fragment*, London: J. Murray.
 
-[^barrow-2002]: Barrow, John D. 2002. *The Constants of Nature*, New York: Pantheon Books.
+[^barnes-2018]: Barnes, Luke A., 2018. “Fine-Tuning in the Context of Bayesian Theory Testing,” *European Journal for Philosophy of Science*, 8(2): 253–69.
+
+[^barrow-2002]: Barrow, John D., 2002. *The Constants of Nature*, New York: Pantheon Books.
 
 [^behe-1996]: Behe, Michael, 1996. *Darwin’s Black Box*, New York: Free Press.
+
+[^bird-2007]: Bird, Alexander, 2007. *Nature’s Metaphysics: Laws and Properties*, Oxford: Oxford University Press.
 
 [^boyle-1685]: Boyle, Robert, 1685–6. *Free Inquiry into the Vulgarly Receiv’d Notions of Nature*, in Hall 1965, pp. 150–153.
 
@@ -441,6 +469,8 @@ Jeffrey Koperski would like to thank Hans Halvorson, Rodney Holder, and Thomas T
 
 [^collins-2012]: –––, 2012. “Modern Cosmology and Anthropic Fine-Tuning: Three Approaches,” in *Georges Lemaître: Life, Science and Legacy*, edited by Rodney D. Holder and Simon Mitton. Berlin; Heidelberg: Springer.
 
+[^colyvan-2005]: Colyvan, Mark, Jay L. Garfield, and Graham Priest, 2005. “Problems With the Argument From Fine Tuning,” *Synthese*, 145(3): 325–38.
+
 [^crick-1988]: Crick, Francis, 1988. *What Mad Pursuit*, New York: Basic.
 
 [^darwin-1859]: Darwin, Charles, 1859 [1966]. *On the Origin of Species*, Facsimile first edition, Cambridge, MA: Harvard University Press.
@@ -459,27 +489,41 @@ Jeffrey Koperski would like to thank Hans Halvorson, Rodney Holder, and Thomas T
 
 [^dembski-1998]: Dembski, William, 1998. *The Design Inference*, Cambridge: Cambridge University Press.
 
-[^earman-1987]: Earman, John. 1987. “The SAP Also Rises: A Critical Examination of the Anthropic Principle,” *American Philosophical Quarterly*, 24(4): 307–17.
+[^dembski-2002]: –––, 2002. *No Free Lunch: Why Specified Complexity Cannot Be Purchased without Intelligence*, Lanham, MD: Rowman & Littlefield.
+
+[^dretske-1977]: Dretske, Fred I., 1977. “Laws of Nature,” *Philosophy of Science*, 44: 248–268.
+
+[^earman-1987]: Earman, John, 1987. “The SAP Also Rises: A Critical Examination of the Anthropic Principle,” *American Philosophical Quarterly*, 24(4): 307–17.
+
+[^earman-1999]: Earman, John and Jesús Mosterín, 1999. “A Critical Look at Inflationary Cosmology,” *Philosophy of Science*, 66(1): 1–49.
 
 [^edwards-1980]: Edwards, Jonathan, 1980. *The Works of Jonathan Edwards* Wallace Anderson (ed.), Volume 6: *Scientific and Philosophical Writings*, New Haven: Yale University Press.
+
+[^ellis-2001]: Ellis, Brian, 2001. *Scientific Essentialism*, Cambridge: Cambridge University Press.
 
 [^fitelson-2007]: Fitelson, Brandon, 2007. “Likelihood, Bayesianism, and Relational Confirmation,” *Synthese*, 156: 473–489.
 
 [^foster-1982]: Foster, John, 1982–3. “Induction, Explanation and Natural Necessity,” *Proceedings of the Aristotelian Society*, 83: 87–101.
 
-[^foster-1985]: Foster, John, 1985. *A. J. Ayer*, London: Routledge & Kegan Paul.
+[^foster-1985]: –––, 1985. *A. J. Ayer*, London: Routledge & Kegan Paul.
 
-[^gillispie-1990]: Gillispie, Neal C., 1990. “Divine Design and the Industrial Revolution: William Paley’s Abortive Reform of Natural Theology,” *Isis*, 81: 213–229.
-
-[^glass-1986]: Glass, Marvin and Julian Wolfe, 1986. “Paley’s Design Argument for God,” *Sophia*, 25(2): 17–19.
+[^foster-2004]: –––, 2004. *The Divine Lawmaker: Lectures on Induction, Laws of Nature, and the Existence of God*, Oxford: Clarendon Press.
 
 [^gibbons-1987]: Gibbons, G. W., S. W. Hawking, and J. M. Stewart, 1987. “A Natural Measure on the Set of All Universes,” *Nuclear Physics B*, 281(3–4): 736–51.
+
+[^gillespie-1990]: Gillespie, Neal C., 1990. “Divine Design and the Industrial Revolution: William Paley’s Abortive Reform of Natural Theology,” *Isis*, 81: 213–229.
+
+[^glass-2012]: Glass, David H., 2012. “Can Evidence for Design Be Explained Away?,” in *Probability in the Philosophy of Religion*, Jake Chandler and Victoria S. Harrison (eds.), Oxford: Oxford University Press, pp. 79–102.
+
+[^glass-1986]: Glass, Marvin and Julian Wolfe, 1986. “Paley’s Design Argument for God,” *Sophia*, 25(2): 17–19.
 
 [^hall-1965]: Hall, Marie Boas, 1965. *Robert Boyle on Natural Philosophy*, Bloomington: Indiana University.
 
 [^harnik-2006]: Harnik, Roni, Graham Kribs, and Gilad Perez, 2006. “A Universe without Weak Interactions,” *Physical Review D*, 74(3), doi:10.1103/PhysRevD.74.035006
 
 [^harrison-1985]: Harrison, Edward, 1985. *Masks of the Universe*, New York: Macmillan.
+
+[^hildebrand-2021]: Hildebrand, Tyler and Thomas Metcalf, 2021. “The Nomological Argument for the Existence of God,” *Noûs*, 56(2): 443–472.
 
 [^holder-2004]: Holder, Rodney D., 2004. *God, the Multiverse, and Everything: Modern Cosmology and the Argument from Design*, Aldershot: Ashgate.
 
@@ -495,25 +539,31 @@ Jeffrey Koperski would like to thank Hans Halvorson, Rodney Holder, and Thomas T
 
 [^kingsley-1890]: Kingsley, Charles, 1890. *Water Babies*, London: Macmillan.
 
-[^koperski-2005]: Koperski, Jeffrey. 2005. “Should We Care about Fine-Tuning?” *British Journal for the Philosophy of Science*, 56(2): 303–19.
+[^koperski-2005]: Koperski, Jeffrey, 2005. “Should We Care about Fine-Tuning?” *British Journal for the Philosophy of Science*, 56(2): 303–19.
 
 [^koperski-2015]: –––, 2015. *The Physics of Theism: God, Physics, and the Philosophy of Science*. Malden, MA: Wiley-Blackwell.
 
 [^kotzen-2012]: Kotzen, Matthew, 2012. “Selection Biases in Likelihood Arguments,” *British Journal for the Philosophy of Science*, 63(4): 825–39.
 
-[^kraay-2014]: Kraay, Klaas. 2014. *God and the Multiverse: Scientific, Philosophical, and Theological Perspectives*. Routledge.
+[^kraay-2014]: Kraay, Klaas, 2014. *God and the Multiverse: Scientific, Philosophical, and Theological Perspectives*, London: Routledge.
 
 [^lenoir-1982]: Lenoir, Timothy, 1982. *Strategy of Life*, Chicago: University of Chicago Press.
+
+[^lewis-1994]: Lewis, David, 1994. “Humean Supervenience Debugged,” *Mind*, 103(412): 473–490.
 
 [^lipton-1991]: Lipton, Peter, 1991. *Inference to the Best Explanation*. 1st Edition. London: Routledge.
 
 [^loeb-2014]: Loeb, Abraham, 2014. “The Habitable Epoch of the Early Universe,” *International Journal of Astrobiology*, 13(4): 337–339.
+
+[^loewer-1996]: Loewer, Barry, 1996. “Humean Supervenience,” *Philosophical Topics*, 24(1): 101–127.
 
 [^manson-2003]: Manson, Neil (ed.), 2003. *God and Design: The teleological argument and modern science*, New York: Routledge.
 
 [^manson-2009]: –––, 2009. “The Fine-Tuning Argument,” *Philosophy Compass*, 4(1): 271–86.
 
 [^manson-2018]: –––, 2018. “How Not to Be Generous to Fine-Tuning Sceptics,” *Religious Studies*, first online 21 September 2018, doi:10.1017/S0034412518000586
+
+[^maudlin-2007]: Maudlin, Tim, 2007. *The Metaphysics Within Physics*, Oxford: Oxford University Press.
 
 [^mcgrew-2001]: McGrew, Timothy, Lydia McGrew, and Eric Vestrup, 2001. “Probabilities and the Fine-Tuning Argument: A Sceptical View,” *Mind*, 110(440): 1027–38.
 
@@ -523,15 +573,17 @@ Jeffrey Koperski would like to thank Hans Halvorson, Rodney Holder, and Thomas T
 
 [^meyer-2009]: –––, 2009. *Signature in the Cell: DNA and the Evidence for Intelligent Design*, New York: HarperOne.
 
-[^monton-2006]: Monton, Bradley. 2006. “God, Fine-Tuning, and the Problem of Old Evidence,” *British Journal for the Philosophy of Science*, 57: 405–24.
+[^monton-2006]: Monton, Bradley, 2006. “God, Fine-Tuning, and the Problem of Old Evidence,” *British Journal for the Philosophy of Science*, 57: 405–24.
+
+[^mumford-2004]: Mumford, Stephen, 2004. *Laws in Nature*, London: Routledge.
 
 [^murray-1999]: Murray, Michael (ed.), 1999. *Reason for the Hope Within*, Grand Rapids: Eerdmans.
 
-[^oberhummer-2000]: Oberhummer, H.H., A. Csótó, and H. Schlattl. 2000. “Fine-Tuning of Carbon Based Life in the Universe by Triple-Alpha Process in Red Giants,” *Science*, 289: 88–90.
+[^oberhummer-2000]: Oberhummer, H.H., A. Csótó, and H. Schlattl, 2000. “Fine-Tuning of Carbon Based Life in the Universe by Triple-Alpha Process in Red Giants,” *Science*, 289: 88–90.
 
 [^paley-1802]: Paley, William, 1802. *Natural Theology*, Indianapolis: Bobbs-Merrill, 1963.
 
-[^peirce-1955]: Peirce, Charles S., 1955. *Philosophical Writings of Peirce*, Justus Buchler (ed.), New York: Dover.
+[^peirce-1955]: Peirce, Charles S., c1901 [1955]. “Abduction and Induction,” in *Philosophical Writings of Peirce*, Justus Buchler (ed.), New York: Dover, 150–156.
 
 [^pennock-2000]: Pennock, Robert T., 2000. *Tower of Babel: The Evidence against the New Creationism*, Cambridge: MIT Press.
 
@@ -541,11 +593,15 @@ Jeffrey Koperski would like to thank Hans Halvorson, Rodney Holder, and Thomas T
 
 [^ratzsch-2001]: Ratzsch, Del, 2001. *Nature, Design and Science*, Albany: SUNY Press.
 
+[^ratzsch-2003]: –––, 2003. “Perceiving Design,” in Manson 2003, pp. 124–144.
+
+[^ratzsch-2005]: –––, 2005. “Saturation, World Ensembles and Design,” *Faith and Philosophy*, 22(5): 667–686.
+
 [^rott-2010]: Rott, Hans, 2010. “Idealizations, Intertheory Explanations and Conditionals,” in *Belief Revision Meets Philosophy of Science* (Logic, Epistemology, and the Unity of Science, Volume 21), edited by E. J. Olsson and S. Enqvist, 59–76, New York: Springer.
 
-[^rott-2003]: –––, 2003. “Perceiving Design,” in Manson 2003, pp. 124–144.
+[^smeenk-2025]: Smeenk, Chris, 2025. “Fine-Tuning and the Scope of Physical Laws,” *Zygon*, 60(4): 1168–94.
 
-[^smolin-1999]: Smolin, Lee. 1999. *The Life of the Cosmos*, New York: Oxford University Press.
+[^smolin-1999]: Smolin, Lee, 1999. *The Life of the Cosmos*, New York: Oxford University Press.
 
 [^sober-1993]: Sober, Elliott, 1993. *Philosophy of Biology*, Boulder: Westview.
 
@@ -554,5 +610,7 @@ Jeffrey Koperski would like to thank Hans Halvorson, Rodney Holder, and Thomas T
 [^sober-2009]: –––, 2009. “Absence of Evidence and Evidence of Absence: Evidential Transitivity in Connection with Fossils, Fishing, Fine-Tuning, and Firing Squads,” *Philosophical Studies*, 143(1): 63–90.
 
 [^sober-2019]: –––, 2019. *The Design Argument. Elements in the Philosophy of Religion*, Cambridge: Cambridge University Press. doi: 10.1017/9781108558068
+
+[^tooley-1977]: Tooley, Michael, 1977. “The Nature of Laws,” *Canadian Journal of Philosophy*, 7: 667–698.
 
 [^whewell-1834]: Whewell, William, 1834. *Astronomy and General Physics Considered with Reference to Natural Theology*, London: William Pickering.

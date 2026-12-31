@@ -485,7 +485,7 @@ The recent epistemic achievements due to AI are likely to impact other debates i
 
 [^freiesleben-2023]: Freiesleben, Timo, and Thomas Grote, 2023, “Beyond Generalization: A Theory of Robustness in Machine Learning”, *Synthese*, 202: 109.
 
-[^freiman-2024]: Freiman, Oren, 2024, “AI-Testimony, Conversational AIs and Our Anthropocentric Theory of Testimony”, *Social Epistemology*, 38(4): 476–490.
+[^freiman-2024]: Freiman, Ori, 2024, “AI-Testimony, Conversational AIs and Our Anthropocentric Theory of Testimony”, *Social Epistemology*, 38(4): 476–490.
 
 [^french-1999]: French, Robert M., 1999, “Catastrophic Forgetting in Connectionist Networks”, *Trends in Cognitive Sciences*, 3.4: 128–135.
 

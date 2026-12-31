@@ -413,7 +413,6 @@ When all is said and done, it appears that the main difference between the domes
 * [The International Journal of Transitional Justice](http://ijtj.oxfordjournals.org/)
 * [Essex Transitional Justice Network](http://www.essex.ac.uk/tjn/)
 * [United State Institute of Peace](http://www.usip.org/), an “independent, federally-funded national security institution devoted to the nonviolent prevention and mitigation of deadly conflict abroad”.
-* [Beyond Intractability](http://BeyondIntractability.org/), at the University of Colorado Conflict Information Consortium
 
 ## Related Entries
 

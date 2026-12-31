@@ -214,9 +214,7 @@ Other texts can be found here:
 
 ### Other Online Resources
 
-* [Positivist e-texts](http://confucius.chez.com/essai/etexts.xml), a very useful inventory, which gives easy access to 1087 e-texts by Comte and positivists, in nine languages .
 * [Association Internationale Maison d’Auguste Comte](http://www.augustecomte.org/), rich documentation on Comte and the positivists.
-* [Association Positiviste Internationale](http://confucius.chez.com/clotilde/index.xml), not regularly maintained, but presents some useful information.
 * [Les Classiques des Sciences Sociales](https://classiques.uqam.ca/), has many texts by Comte, in French.
 
 ## Related Entries

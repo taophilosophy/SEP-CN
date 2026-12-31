@@ -1,6 +1,6 @@
 {
   "schema": "sep-cn-en-patches-dir/1",
-  "generated_at": "2026-12-17T02:02:32Z",
+  "generated_at": "2026-12-30T23:53:27Z",
   "note": "生成物，禁手改；正本为同目录 *.patch（ADR-0063 补丁池目录化）。",
   "count": 4,
   "patches": [
@@ -46,7 +46,7 @@
       "origin": "upstream-typo",
       "expect": 1,
       "patch": "baseline/en-patches/P-005.patch",
-      "sha256": "ced6a4bfb9559bef5a1678bb6fa590d94d496f832404e01cb505eca96e5f0a36"
+      "sha256": "610f60aae7867425a540789fda9f870e05d6666178c3820110147ceddf8cb6a1"
     }
   ]
 }

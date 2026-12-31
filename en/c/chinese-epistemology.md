@@ -279,7 +279,8 @@ In the above, “CTP” refers to the Chinese Text Project.
 ## Other Internet Resources
 
 * [Chinese Philosophical Etext Archive](http://sangle.web.wesleyan.edu/etext/), an excellent collection of original Chinese texts on classical Chinese philosophy from the pre-Qin till the Republican era, mostly containing Confucian or Confucian-inspired texts.]
-* [Internet Guide for Chinese Studies](http://www.sino.uni-heidelberg.de/igcs/), (Philosophy and Religion), edited by Hanno E. Lecher (Leiden University); a list of websites on Chinese and East Asian thought and literature.
+* [Selected Internet Resources for Chinese Studies](https://libguides.brown.edu/chinese/internetresources), Brown University.
+* [Research Guide for Chinese Studies](https://guides.library.harvard.edu/c.php?g=310134&p=2071029), Harvard University.
 * [Chinese Classics](http://www.cnd.org/Classics/), a collection of classical Chinese literature, including pre-Qin philosophy.
 * [Chad Hansen’s Chinese philosophy pages](http://www.philosophy.hku.hk/ch/), edited by Chad Hansen (University of Hong Kong); contains segments of an interpretive theory of Classical Chinese philosophy that takes Daoism as the philosophical center, but also including the Mohist and Legalist school and the School of Names.
 * [Chinese philosophy links](http://cjfraser.net/links/), edited by Chris Fraser (University of Hong Kong); selected links pertaining to Chinese philosophy.

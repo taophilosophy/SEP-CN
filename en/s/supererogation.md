@@ -186,7 +186,7 @@ These complications and possible extensions of the category of the supererogator
 
 ## Other Internet Resources
 
-* [Church of England, Articles of 1571](http://members.tripod.com/~gavvie/39articles/articles.html) (mark-up in HTML by Gavin Koh) [Article XIV relates to work of supererogation. These articles formed the basis of the Articles of the Protestant Episcopal Church of America and were also adapted by John Wesley to form the Twenty-five Articles of the Methodist Church]
+* [Article XIV: Of Works of Supererogation](https://www.eskimo.com/~lhowell/bcp1662/articles/articles.html#14), from the Church of England, Articles of 1571. [These articles formed the basis of the Articles of the Protestant Episcopal Church of America and were also adapted by John Wesley to form the Twenty-five Articles of the Methodist Church].
 
 ## Related Entries
 

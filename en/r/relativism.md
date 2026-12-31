@@ -644,7 +644,7 @@ Relativism comes in a plethora of forms that are themselves grounded in disparat
 
 * Swoyer, Chris, “Relativism”, *Stanford Encyclopedia of Philosophy* (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/relativism/](../r/relativism.md)>. [This was the previous entry on relativism in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=relativism).]
 * Carter, J. Adam, “[Epistemology and Relativism](https://www.iep.utm.edu/epis-rel/)”, *Internet Encyclopedia of Philosophy*.
-* [Epistemic Relativism](http://philpapers.org/browse/epistemic-relativism), edited bibliography at PhilPapers.
+* [Epistemic Relativism](https://philpapers.org/browse/epistemic-relativism), edited bibliography at PhilPapers.
 
 ## Related Entries
 
@@ -730,7 +730,7 @@ We would like to thank Paul Boghossian, Annalisa Coliva, Steven Hales, Max Kölb
 
 [^burnyeat-1976b]: –––, 1976b, “Protagoras and Self-refutation in Plato’s *Theaetetus*”, *The Philosophical Review*, 172–195.
 
-[^callon-1992]: Callon, M., and B. Latour, 1992, “Don’t Throw the Baby Out with the Bath School! A Reply to Collins and Yearley”, in Andrew Pickering (ed.), *Science as Practice and Culture*, University of Chicago Press. [[Callon & Latour 1992 available online](http://philpapers.org/rec/PICSAP)]
+[^callon-1992]: Callon, M., and B. Latour, 1992, “Don’t Throw the Baby Out with the Bath School! A Reply to Collins and Yearley”, in Andrew Pickering (ed.), *Science as Practice and Culture*, University of Chicago Press. [[Callon & Latour 1992 available online](https://philpapers.org/rec/PICSAP)]
 
 [^cappelen-2008]: Cappelen, H., 2008, “Content Relativism and Semantic Blindness”, in M. García-Carpintero & Max Kölbel (eds) *Relative Truth*: Oxford: Oxford University Press.
 
@@ -806,7 +806,7 @@ We would like to thank Paul Boghossian, Annalisa Coliva, Steven Hales, Max Kölb
 
 [^foot-1982]: Foot, P., 1982, “Moral Relativism”, in Michael Krausz & Jack Meiland (eds), *Relativism: Cognitive and Moral*, Notre Dame, IN: University of Notre Dame Press, pp. 152–166.
 
-[^fricker-2013]: Fricker, M., 2013, “Styles of Moral Relativism : a Critical Family Tree”, in Roger Crisp (ed.),*The Oxford Handbook of the History of Ethics*, Oxford: Oxford University Press. [[Fricker 2013 available online](http://philpapers.org/rec/CRITOH)]
+[^fricker-2013]: Fricker, M., 2013, “Styles of Moral Relativism : a Critical Family Tree”, in Roger Crisp (ed.),*The Oxford Handbook of the History of Ethics*, Oxford: Oxford University Press. [[Fricker 2013 available online](https://philpapers.org/rec/FRISOM)]
 
 [^gardiner-1981]: Gardiner, P., 1981, “German Philosophy and the Rise of Relativism”, *The Monist*, 64(2): 138–154.
 
@@ -828,7 +828,7 @@ We would like to thank Paul Boghossian, Annalisa Coliva, Steven Hales, Max Kölb
 
 [^haack-1996]: Haack, S., 1996, “Reflections on Relativism: From Momentous Tautology to Seductive Contradiction”, *Philosophical Perspectives*, 10: 297–315.
 
-[^hacking-1982]: Hacking, I., 1982, “Language, Truth and Reason”, in Hollis & Lukes 1982: 48–66. [[Hacking 1982 available online](http://philpapers.org/rec/HOLRAR)]
+[^hacking-1982]: Hacking, I., 1982, “Language, Truth and Reason”, in Hollis & Lukes 1982: 48–66. [[Hacking 1982 available online](https://philpapers.org/rec/HOLRAR)]
 
 [^hales-1997]: Hales, S.D., 1997, “A Consistent Relativism”, *Mind*, 106(421): 33–52.
 
@@ -1034,7 +1034,7 @@ We would like to thank Paul Boghossian, Annalisa Coliva, Steven Hales, Max Kölb
 
 [^quine-1992]: –––, 1992, *Pursuit of Truth*, Revised edition, Cambridge, MA: Harvard University Press.
 
-[^rachels-2009]: Rachels, J., 2009, “The Challenge of Cultural Relativism”, in Steven M. Cahn (ed.), *Exploring Philosophy: An Introductory Anthology*, Oxford: Oxford University Press. [[Rachels 2009 available online](http://philpapers.org/rec/CAHEPA)]
+[^rachels-2009]: Rachels, J., 2009, “The Challenge of Cultural Relativism”, in Steven M. Cahn (ed.), *Exploring Philosophy: An Introductory Anthology*, Oxford: Oxford University Press. [[Rachels 2009 available online](https://philpapers.org/rec/RACTCO)]
 
 [^ranalli-2020]: Ranalli, C., 2020, “Deep Disagreement and Hinge Epistemology”, *Synthese*, 197(11): 4975–5007.
 

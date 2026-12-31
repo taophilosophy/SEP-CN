@@ -23,6 +23,12 @@
     "detail": "节标题数 zh 0 vs en 12（容差 2）"
    },
    {
+    "path": "zh/a/abduction.md",
+    "line": 0,
+    "rule": "count-vs-source",
+    "detail": "书目条数 zh 0 vs en 125（容差 2）"
+   },
+   {
     "path": "zh/a/abelard.md",
     "line": 0,
     "rule": "count-vs-source",
@@ -69,6 +75,12 @@
     "line": 0,
     "rule": "count-vs-source",
     "detail": "节标题数 zh 0 vs en 21（容差 2）"
+   },
+   {
+    "path": "zh/a/abrabanel.md",
+    "line": 0,
+    "rule": "count-vs-source",
+    "detail": "书目条数 zh 0 vs en 48（容差 2）"
    },
    {
     "path": "zh/a/abraham-daud.md",
@@ -167,6 +179,12 @@
     "detail": "节标题数 zh 0 vs en 17（容差 2）"
    },
    {
+    "path": "zh/a/adaptationism.md",
+    "line": 0,
+    "rule": "count-vs-source",
+    "detail": "书目条数 zh 0 vs en 119（容差 2）"
+   },
+   {
     "path": "zh/a/addams-jane.md",
     "line": 0,
     "rule": "count-vs-source",
@@ -189,6 +207,12 @@
     "line": 0,
     "rule": "count-vs-source",
     "detail": "节标题数 zh 0 vs en 13（容差 2）"
+   },
+   {
+    "path": "zh/a/advance-directives.md",
+    "line": 0,
+    "rule": "count-vs-source",
+    "detail": "书目条数 zh 0 vs en 12（容差 2）"
    },
    {
     "path": "zh/a/aesthetic-concept.md",
@@ -237,6 +261,12 @@
     "line": 0,
     "rule": "count-vs-source",
     "detail": "节标题数 zh 0 vs en 17（容差 2）"
+   },
+   {
+    "path": "zh/a/aesthetics-18th-british.md",
+    "line": 0,
+    "rule": "count-vs-source",
+    "detail": "书目条数 zh 0 vs en 81（容差 2）"
    },
    {
     "path": "zh/a/aesthetics-18th-french.md",
@@ -1640,7 +1670,7 @@
     "path": "zh/a/augustine.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "书目条数 zh 0 vs en 302（容差 2）"
+    "detail": "书目条数 zh 0 vs en 306（容差 2）"
    },
    {
     "path": "zh/a/auriol.md",
@@ -2150,7 +2180,7 @@
     "path": "zh/b/bolzano.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 606（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 605（偏差超 10%）"
    },
    {
     "path": "zh/b/bonaventure.md",
@@ -2289,6 +2319,12 @@
     "line": 0,
     "rule": "count-vs-source",
     "detail": "节标题数 zh 0 vs en 12（容差 2）"
+   },
+   {
+    "path": "zh/b/bradley.md",
+    "line": 0,
+    "rule": "count-vs-source",
+    "detail": "书目条数 zh 0 vs en 52（容差 2）"
    },
    {
     "path": "zh/b/branching-time.figdesc.md",
@@ -3254,7 +3290,13 @@
     "path": "zh/c/civil-disobedience.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "节标题数 zh 0 vs en 26（容差 2）"
+    "detail": "节标题数 zh 0 vs en 27（容差 2）"
+   },
+   {
+    "path": "zh/c/civil-disobedience.md",
+    "line": 0,
+    "rule": "count-vs-source",
+    "detail": "书目条数 zh 0 vs en 164（容差 2）"
    },
    {
     "path": "zh/c/civil-rights.md",
@@ -3512,7 +3554,13 @@
     "path": "zh/c/common-knowledge.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 1133（偏差超 10%）"
+    "detail": "书目条数 zh 0 vs en 115（容差 2）"
+   },
+   {
+    "path": "zh/c/common-knowledge.md",
+    "line": 0,
+    "rule": "count-vs-source",
+    "detail": "公式数 zh 0 vs yuanwen 1127（偏差超 10%）"
    },
    {
     "path": "zh/c/common-knowledge.proof2-08.md",
@@ -4142,7 +4190,13 @@
     "path": "zh/c/content-teleological.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "书目条数 zh 0 vs en 160（容差 2）"
+    "detail": "书目条数 zh 0 vs en 197（容差 2）"
+   },
+   {
+    "path": "zh/c/content-teleological.md",
+    "line": 0,
+    "rule": "count-vs-source",
+    "detail": "公式数 zh 0 vs yuanwen 197（偏差超 10%）"
    },
    {
     "path": "zh/c/contextualism-epistemology.md",
@@ -4563,6 +4617,12 @@
     "line": 0,
     "rule": "count-vs-source",
     "detail": "节标题数 zh 0 vs en 13（容差 2）"
+   },
+   {
+    "path": "zh/c/cusanus.md",
+    "line": 0,
+    "rule": "count-vs-source",
+    "detail": "书目条数 zh 0 vs en 227（容差 2）"
    },
    {
     "path": "zh/c/cyrenaics.md",
@@ -6830,13 +6890,13 @@
     "path": "zh/e/existentialism.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "节标题数 zh 0 vs en 32（容差 2）"
+    "detail": "节标题数 zh 0 vs en 35（容差 2）"
    },
    {
     "path": "zh/e/existentialism.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "书目条数 zh 0 vs en 99（容差 2）"
+    "detail": "书目条数 zh 0 vs en 191（容差 2）"
    },
    {
     "path": "zh/e/experimental-aesthetics.md",
@@ -7227,6 +7287,12 @@
     "line": 0,
     "rule": "count-vs-source",
     "detail": "节标题数 zh 0 vs en 11（容差 2）"
+   },
+   {
+    "path": "zh/f/feminism-objectification.md",
+    "line": 0,
+    "rule": "count-vs-source",
+    "detail": "书目条数 zh 0 vs en 82（容差 2）"
    },
    {
     "path": "zh/f/feminism-political.md",
@@ -11450,7 +11516,7 @@
     "path": "zh/l/legal-probabilism.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "书目条数 zh 0 vs en 230（容差 2）"
+    "detail": "书目条数 zh 0 vs en 249（容差 2）"
    },
    {
     "path": "zh/l/legal-probabilism.md",
@@ -12080,7 +12146,7 @@
     "path": "zh/l/logic-deontic.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "书目条数 zh 0 vs en 256（容差 2）"
+    "detail": "书目条数 zh 0 vs en 255（容差 2）"
    },
    {
     "path": "zh/l/logic-deontic.md",
@@ -12872,7 +12938,7 @@
     "path": "zh/l/love.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "书目条数 zh 0 vs en 91（容差 2）"
+    "detail": "书目条数 zh 0 vs en 93（容差 2）"
    },
    {
     "path": "zh/l/loyalty.md",
@@ -13196,13 +13262,13 @@
     "path": "zh/m/maritain.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "节标题数 zh 0 vs en 17（容差 2）"
+    "detail": "节标题数 zh 0 vs en 18（容差 2）"
    },
    {
     "path": "zh/m/maritain.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "书目条数 zh 0 vs en 192（容差 2）"
+    "detail": "书目条数 zh 0 vs en 212（容差 2）"
    },
    {
     "path": "zh/m/markets.md",
@@ -13946,13 +14012,19 @@
     "path": "zh/m/model-theory.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "节标题数 zh 0 vs en 16（容差 2）"
+    "detail": "节标题数 zh 0 vs en 18（容差 2）"
    },
    {
     "path": "zh/m/model-theory.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 226（偏差超 10%）"
+    "detail": "书目条数 zh 0 vs en 60（容差 2）"
+   },
+   {
+    "path": "zh/m/model-theory.md",
+    "line": 0,
+    "rule": "count-vs-source",
+    "detail": "公式数 zh 0 vs yuanwen 325（偏差超 10%）"
    },
    {
     "path": "zh/m/models-science.md",
@@ -14420,7 +14492,7 @@
     "path": "zh/m/moral-sentimentalism.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "书目条数 zh 0 vs en 180（容差 2）"
+    "detail": "书目条数 zh 0 vs en 210（容差 2）"
    },
    {
     "path": "zh/m/moral-theory.md",
@@ -14774,13 +14846,13 @@
     "path": "zh/n/neo-kantianism.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "节标题数 zh 0 vs en 17（容差 2）"
+    "detail": "节标题数 zh 0 vs en 20（容差 2）"
    },
    {
     "path": "zh/n/neo-kantianism.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "书目条数 zh 0 vs en 92（容差 2）"
+    "detail": "书目条数 zh 0 vs en 193（容差 2）"
    },
    {
     "path": "zh/n/neoliberalism.md",
@@ -14912,7 +14984,7 @@
     "path": "zh/n/nietzsche-life-works.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "书目条数 zh 0 vs en 179（容差 2）"
+    "detail": "书目条数 zh 0 vs en 205（容差 2）"
    },
    {
     "path": "zh/n/nietzsche-moral-political.md",
@@ -15278,7 +15350,7 @@
     "path": "zh/o/original-position.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "书目条数 zh 0 vs en 87（容差 2）"
+    "detail": "书目条数 zh 0 vs en 88（容差 2）"
    },
    {
     "path": "zh/o/other-minds.md",
@@ -16400,7 +16472,7 @@
     "path": "zh/p/polqar.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "书目条数 zh 0 vs en 69（容差 2）"
+    "detail": "书目条数 zh 0 vs en 70（容差 2）"
    },
    {
     "path": "zh/p/pomponazzi.md",
@@ -19283,6 +19355,12 @@
     "detail": "节标题数 zh 0 vs en 13（容差 2）"
    },
    {
+    "path": "zh/s/scottish-19th.md",
+    "line": 0,
+    "rule": "count-vs-source",
+    "detail": "书目条数 zh 0 vs en 35（容差 2）"
+   },
+   {
     "path": "zh/s/scottus-eriugena.md",
     "line": 0,
     "rule": "count-vs-source",
@@ -19803,6 +19881,12 @@
     "line": 0,
     "rule": "count-vs-source",
     "detail": "节标题数 zh 0 vs en 26（容差 2）"
+   },
+   {
+    "path": "zh/s/skepticism-ancient.md",
+    "line": 0,
+    "rule": "count-vs-source",
+    "detail": "书目条数 zh 0 vs en 286（容差 2）"
    },
    {
     "path": "zh/s/skepticism-content-externalism.md",
@@ -20786,13 +20870,19 @@
     "path": "zh/t/teleological-arguments.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "节标题数 zh 0 vs en 18（容差 2）"
+    "detail": "节标题数 zh 0 vs en 19（容差 2）"
    },
    {
     "path": "zh/t/teleological-arguments.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 32（偏差超 10%）"
+    "detail": "书目条数 zh 0 vs en 88（容差 2）"
+   },
+   {
+    "path": "zh/t/teleological-arguments.md",
+    "line": 0,
+    "rule": "count-vs-source",
+    "detail": "公式数 zh 0 vs yuanwen 55（偏差超 10%）"
    },
    {
     "path": "zh/t/teleology-biology.md",
@@ -22028,7 +22118,13 @@
     "path": "zh/w/william-champeaux.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "节标题数 zh 0 vs en 15（容差 2）"
+    "detail": "节标题数 zh 0 vs en 25（容差 2）"
+   },
+   {
+    "path": "zh/w/william-champeaux.md",
+    "line": 0,
+    "rule": "count-vs-source",
+    "detail": "书目条数 zh 0 vs en 105（容差 2）"
    },
    {
     "path": "zh/w/william-david-ross.md",

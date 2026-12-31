@@ -1,0 +1,29 @@
+{
+  "slug": "maritain",
+  "changed": true,
+  "changed_kind": "main",
+  "compared_at": "2026-12-30T23:19:36Z",
+  "new_snapshot": "script/tmp/compare-maritain.html",
+  "sections_changed": 1,
+  "changes": [
+    {
+      "type": "removed",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Jacques Maritain First published Fri Dec 5, 1997; substantive revision Wed May 1, 2019 Jacques Maritain (1882&ndash;1973), French philosopher and political thin",
+      "zh_doc": "zh/m/maritain.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Jacques Maritain First published Fri Dec 5, 1997; substantive revision Tue Dec 15, 2026 Jacques Maritain (1882&ndash;1973), French philosopher and political thi",
+      "zh_doc": "zh/m/maritain.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    }
+  ],
+  "supplement_changes": []
+}

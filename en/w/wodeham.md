@@ -239,7 +239,6 @@ With this distinction in place, Wodeham uses his moral theory to show that the a
 * [Lombard Press editions of Wodeham’s works](https://reader.lombardpress.org/):
 * [*Abbreviatio*](https://reader.lombardpress.org/text/GHYaf3)
 * [*Lectura Secunda*](https://reader.lombardpress.org/text/wodehamlectura)
-* [*Ordinatio*](https://reader.lombardpress.org/text/wodehamordinatio)
 * [Wodeham's *Ordinatio* at the SCTA Reading Room](https://scta.lombardpress.org/res?resourceid=http://scta.info/resource/aw98wa/critical/transcription)
 
 ## Related Entries

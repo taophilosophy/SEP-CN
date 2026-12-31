@@ -272,7 +272,6 @@ Interest in modularity is not confined to cognitive science and the philosophy o
 ## Other Internet Resources
 
 * [Modularity in Cognitive Science](https://philpapers.org/browse/modularity-in-cognitive-science), bibliography category at philpapers.org.
-* [The Modularity Home Page](http://gral.ip.rm.cnr.it/rcalabretta/modularity.html), maintained by Raffaele Calabretta (Institute of Cognitive Sciences and Technologies, Italian National Research Council).
 
 ## Related Entries
 

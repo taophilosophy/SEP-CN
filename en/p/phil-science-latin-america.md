@@ -395,7 +395,6 @@ Finally, it is worth stressing that the area has strongly progressed despite the
 * [Instituto de Investigaciones Filosóficas UNAM (IIF)](http://www.filosoficas.unam.mx/)
 * [Sociedad Argentina de Análisis Filosófico (SADAF)](https://www.sadaf.org.ar/es/)
 * [Asociación de Filosofía e Historia de la Ciencia del Cono Sur (AFHIC)](http://www.afhic.com/es/)
-* [Grupo de Filosofía de las Ciencias UBA (GFC)](http://www.filoexactas.exactas.uba.ar/index.htm)
 
 ## Related Entries
 

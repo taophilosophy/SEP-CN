@@ -234,9 +234,9 @@ The editors would like to thank Maria Reicher-Marek for providing useful comment
 
 [^gestalt-1890]: “On ‘Gestalt Qualities’”, translation of Ehrenfels 1890, Barry Smith (trans.), in B. Smith (ed.) 1988: 82–117.
 
-[^gestalt-1916]: “Gestalt Level and Purity”, translation of pp. 93–96 in Ehrenfels 1916, Barry Smith (trans.), in Smith (ed.) 1988: 118–120, [von Ehrenfels 1916 available online](http://ontology.buffalo.edu/smith/book/FoGT/Ehrenfels_Purity.pdf).
+[^gestalt-1916]: “Gestalt Level and Purity”, translation of pp. 93–96 in Ehrenfels 1916, Barry Smith (trans.), in Smith (ed.) 1988: 118–120, [von Ehrenfels 1916 available online](https://web.archive.org/web/20120303180144/http://ontology.buffalo.edu/smith/book/FoGT/Ehrenfels_Purity.pdf).
 
-[^gestalt-1932]: “On ‘Gestalt Qualities’, translation of Ehrenfels 1932, Mildred Focht (trans.), revised and corrected by Barry Smith, in Smith (ed.) 1988: 121–123, [von Ehrenfels 1932 available online](http://ontology.buffalo.edu/smith/book/FoGT/Ehrenfels_Gestalt_1932.pdf).
+[^gestalt-1932]: “On ‘Gestalt Qualities’, translation of Ehrenfels 1932, Mildred Focht (trans.), revised and corrected by Barry Smith, in Smith (ed.) 1988: 121–123, [von Ehrenfels 1932 available online](https://web.archive.org/web/20120303174323/http://ontology.buffalo.edu/smith/book/FoGT/Ehrenfels_Gestalt_1932.pdf).
 
 [^brentano-1874]: Brentano, Franz, 1874, *Psychologie vom empirischen Standpunkte* I. Leipzig: Duncker & Humblot. [[Brentano 1874 available online](https://archive.org/details/psychologievome00kraugoog)]
 

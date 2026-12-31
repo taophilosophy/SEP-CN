@@ -261,7 +261,6 @@ Thus, the question whether the revolution in our views about space and time in t
 * [The Newton Project — Canada](http://www.isaacnewton.ca/)
 * [The Isaac Newton Institute for Mathematical Sciences](https://www.newton.ac.uk)
 * [Biographical Sketch of Newton](https://mathshistory.st-andrews.ac.uk/Biographies/Newton/) (School of Mathematics and Statistics, University of St Andrews, Scotland)
-* [Fontenelle's Biographical Sketch of Newton (1728)](http://www.maths.tcd.ie/pub/HistMath/People/Newton/Fontenelle/Fonten.html) (David R. Wilkins, Trinity College, Dublin)
 * [Papers of Isaac Newton](https://www.lib.cam.ac.uk/collections/departments/manuscripts-university-archives/significant-archival-collections/papers-sir) (Cambridge University Library)
 * [Andrew Motte's 1729 translation of the *Principia*](https://web.archive.org/web/20220123023730/https://gravitee.tripod.com/)
 * [Voltaire on Descartes and Newton](http://www.fordham.edu/halsall/mod/1778voltaire-newton.html)

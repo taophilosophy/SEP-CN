@@ -231,7 +231,6 @@ This entry has provided analysis of key positions in debates about equality of e
 * [2022 US Bureau of Labor Statistics](https://www.bls.gov/emp/chart-unemployment-earnings-education.htm)
 * Online Profiles of the recent Freshman Class at Some Selective American Universities
 * [Harvard](https://features.thecrimson.com/2018/freshman-survey/makeup/)
-* [Yale](https://admissions.yale.edu/sites/default/files/2026profileweb.pdf)
 
 ## Related Entries
 

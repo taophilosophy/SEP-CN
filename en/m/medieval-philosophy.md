@@ -652,7 +652,7 @@ and so maybe the suggestion is no longer *too* radical.
 
 [^marenbon-2005]: –––, 2005, *Le temps, l’éternité et la prescience de Boèce à Thomas d’Aquin*, Paris: Vrin
 
-[^marenbon-2011]: –––, 2011, “When Was Medieval Philosophy?” Inaugural lecture as Honorary Professor of Medieval Philosophy, Faculty of Philosophy, University of Cambridge. [M[arenbon 2011 available online](https://www.repository.cam.ac.uk/handle/1810/240658)]
+[^marenbon-2011]: –––, 2011, “When Was Medieval Philosophy?” Inaugural lecture as Honorary Professor of Medieval Philosophy, Faculty of Philosophy, University of Cambridge. [[Marenbon 2011 available online](https://www.repository.cam.ac.uk/handle/1810/240658)]
 
 [^marenbon-2012b]: –––, 2012b, “Introduction”, in *Oxford Handbook of Medieval Philosophy*, John Marenbon (ed.), Oxford/New York: Oxford University Press, 3–14.
 

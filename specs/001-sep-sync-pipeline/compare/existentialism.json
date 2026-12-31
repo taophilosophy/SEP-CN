@@ -1,0 +1,29 @@
+{
+  "slug": "existentialism",
+  "changed": true,
+  "changed_kind": "main",
+  "compared_at": "2026-12-30T23:19:34Z",
+  "new_snapshot": "script/tmp/compare-existentialism.html",
+  "sections_changed": 1,
+  "changes": [
+    {
+      "type": "removed",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Existentialism First published Fri Jan 6, 2023 As an intellectual movement that exploded on the scene in mid-twentieth-century France, &ldquo;existentialism&rdq",
+      "zh_doc": "zh/e/existentialism.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Existentialism First published Fri Jan 6, 2023; substantive revision Tue Dec 15, 2026 As an intellectual movement that exploded on the scene in mid-twentieth-ce",
+      "zh_doc": "zh/e/existentialism.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    }
+  ],
+  "supplement_changes": []
+}

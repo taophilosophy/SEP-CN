@@ -297,10 +297,7 @@ Dummett’s way of understanding categories of objects also opens the way for a 
 ## Other Internet Resources
 
 * [“Recent Advances in Metaphysics”](http://www.cs.vassar.edu/~weltyc/fois/fois-2001/keynote) by E. J. Lowe, Durham University.
-* [“Ontological Categories and How to Use Them”](http://ejap.louisiana.edu/EJAP/1997.spring/thomasson976.html) by Amie L. Thomasson
 * [Descriptive and Formal Ontology: A Resource Guide to Contemporary Research](http://www.formalontology.it) by Raul Corazzon.
-* [The Buffalo Ontology Site](http://ontology.buffalo.edu), State University of New York, Buffalo.
-* [John Bateman’s Ontology Portal](http://www.fb10.uni-bremen.de/anglistik/langpro/webspace/jb/info-pages/ontology/ontology-root.htm).
 
 ## Related Entries
 

@@ -145,7 +145,6 @@ The texts are ordered according to the Pali/Sanskrit alphabet. References to Pal
 Abhidharma translations, information, and lectures:
 
 * [Access to Insight](http://www.accesstoinsight.org) [Theravāda only]
-* [BuddhaNet](http://www.buddhanet.net/)
 
 Abhidhamma/Abhidharma canonical and exegetical texts in digital Pali and Sanskrit Buddhist canons:
 

@@ -314,7 +314,6 @@ The subject of reproducibility is associated with a turbulent period in contempo
 
 * Barba, Lorena A., 2017, “[Science Reproducibility Taxonomy](https://figshare.com/articles/Science_Reproducibility_Taxonomy/5248273)”, Presentation slides for the *2017 Workshop on Reproducibility Taxonomies for Computing and Computational Science*.
 * McShane, Blakeley B., David Gal, Andrew Gelman, Christian Robert, and Jennifer L. Tackett, 2018, “[Abandon Statistical Significance](http://arxiv.org/abs/1709.07588)”, arXiv.org, first version 22 September 2017; latest revision, 8 September 2018.
-* Schnall, Simone, 2014, “[Social Media and the Crowd-Sourcing of Social Psychology](https://www.psychol.cam.ac.uk/cece/blog)”, Blog *Department of Psychology, Cambridge University*, November 18.
 * [Tilburg University Meta-Research Center](https://metaresearch.nl/)
 * [Meta-Research Innovation Center at Stanford (METRICS)](https://metrics.stanford.edu/)
 * [The saga of the summer 2017, a.k.a. ‘the alpha wars’](http://www.barelysignificant.com/post/summersaga/), Barely Significant blog by Ladislas Nalborczyk.

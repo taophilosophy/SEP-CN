@@ -428,7 +428,7 @@ This bibliography is divided into two parts: Bolzano’s writings and Secondary 
 | (1841) | [anonymous] *Bolzano’s Wissenschaftslehre und Religionswissenschaft in einer beurtheilenden Uebersicht*, Sulzbach: J. E. v. Seidel. |
 | (1842) | *Versuch einer objectiven Begründung der Lehre von der Zusammensetzung der Kräfte*, Prague: Kronberger and Řivnáč; BGA I, 18: 9–60. |
 | (1843a) | “Ein Paar Bemerkungen über die neue Theorie in Herrn Professor Chr. Doppler’s Schrift: ‘Ueber das farbige Licht der Doppelsterne und einiger anderer Gestirne des Himmels’”, *Annalen der Physik und Chemie*, 60: 83–88; BGA I, 18: 77–85. |
-| (1843b) | *Abhandlungen zur Ästhetik. Über den Begriff des Schönen. Eine phi*$loso$*phische Abhandlung*, Prague: Borrosch et André; BGA I, 18: 87–238. |
+| (1843b) | *Abhandlungen zur Ästhetik. Über den Begriff des Schönen. Eine philosophische Abhandlung*, Prague: Borrosch et André; BGA I, 18: 87–238. |
 | (1843c) | *Versuch einer objectiven Begründung der Lehre von den drei Dimensionen des Raumes*, Prague: Kronberger & Řiwnač; BGA I, 18: 219–238. |
 | (1845) | [anonymous] *Ueber die Perfectibilität des Katholicismus. Streitschriften zweier katholischer Theologen; zugleich ein Beitrag zur Aufhellung einiger wichtigen Begriffe aus Bolzano’s Religionswissenschaft*, Leipsic: Leopold Voss [Bolzano’s contributions: pp. 50–117 and 247–399]; BGA I, 19/1–2. |
 | (1847) | “Christ. Doppler’s neueste Leistungen auf dem Gebiete der physikalischen Apparatenlehre, Akustik, Optik und optischen Astronomie”, *Annalen der Physik und Chemie*, 72: 530–555. |

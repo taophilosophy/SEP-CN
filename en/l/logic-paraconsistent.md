@@ -48,7 +48,7 @@ Paraconsistent logics were developed independently in South America by Florencio
 
 Paraconsistent logics in the forms of relevant logics were proposed in England by Smiley in 1959 and also at about the same time, in a much more developed form, in the United States by Anderson and Belnap. An active group of relevant logicians grew up in Pittsburgh including Dunn, Meyer, and Urquhart. The development of paraconsistent logics (in the form of relevant logics) was transported to Australia. R. Routley (later Sylvan) and V. Routley (later Plumwood) discovered an intensional semantics for some of Anderson-Belnap relevant logics. A school developed around them in Canberra which included Brady and Mortensen, and later Priest who, together with R. Routley, incorporated dialetheism into the development.
 
-Since the 1970s, the development of paraconsistent logic has been international. Some of the major schools of thought are canvassed below, including adaptive logic (as in Batens 2001)[^batens-2001] and preservationism (as in Schotch, Brown, & Jennings 2009)[^schotch-2009]. There is work being done in Argentina, Australia, Belgium, Brazil, Canada, China, Czechia, England, Germany, India, Israel, Italy, Japan, Mexico, New Zealand, Poland, Scotland, Spain, the United States, and more. There has been a series of major international conferences about paraconsistent logic. In 1997, the First World Congress on Paraconsistency was held at the University of Ghent in Belgium. The Second World Congress was held in São Sebastião (São Paulo, Brazil) in 2000, the Third in Toulous in France in 2003 and the Fourth in Melbourne (Australia) in 2008. A Fifth World Congress was held in Kolkata, India in 2013. Another major paraconsistency conference in 2014 was held in Munich (Andreas & Verdée 2016)[^andreas-2016]. In 2022 the Sixth World Congress was in Toruń, Poland, and in 2024 the Seventh World Congress was in Oaxaca, Mexico. See the bibliography section on World Congress Proceedings and links in other internet resources below.
+Since the 1970s, the development of paraconsistent logic has been international. Some of the major schools of thought are canvassed below, including adaptive logic (as in Batens 2001)[^batens-2001] and preservationism (as in Schotch, Brown, & Jennings 2009)[^schotch-2009]. There is work being done in Argentina, Australia, Belgium, Brazil, Canada, China, Czechia, England, Germany, India, Israel, Italy, Japan, Mexico, New Zealand, Poland, Scotland, Spain, the United States, and more. There has been a series of major international conferences about paraconsistent logic. In 1997, the First World Congress on Paraconsistency was held at the University of Ghent in Belgium. The Second World Congress was held in São Sebastião (São Paulo, Brazil) in 2000, the Third in Toulous in France in 2003 and the Fourth in Melbourne (Australia) in 2008. A Fifth World Congress was held in Kolkata, India in 2013. Another major paraconsistency conference in 2014 was held in Munich (Andreas & Verdée 2016)[^andreas-2016]. In 2022 the Sixth World Congress was in Toruń, Poland, and in 2024 the Seventh World Congress was in Oaxaca, Mexico.
 
 ## 2. Motivations
 
@@ -318,13 +318,7 @@ Further work is actively underway.
 
 ## Other Internet Resources
 
-* [First World Congress on Paraconsistency](http://logica.ugent.be/centrum/events/WCP97/)
-* [Second World Congress on Paraconsistency](http://www.cle.unicamp.br/index.php/?q=node/335)
-* [Third World Congress on Paraconsistency](http://www.cle.unicamp.br/wcp3/index.htm)
-* [Fourth World Congress on Paraconsistency](http://citeseerx.ist.psu.edu/viewdoc/download?rep=rep1&type=pdf&doi=10.1.1.183.3575)
-* [Fifth World Congress on Paraconsistency](http://www.paraconsistency.org/wcp5.html)
-* [Sixth World Congress of Paraconsistency](http://wcp6.umk.pl)
-* [Seventh World Congress of Paraconsistency](https://sites.google.com/view/wcp7)
+* [Please contact the authors with suggestions.]
 
 ## Related Entries
 

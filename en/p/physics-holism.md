@@ -266,7 +266,6 @@ The status of nonseparability within a quantized string field theory is not so e
 
 ## Other Internet Resources
 
-* Grangier, Philippe, “[Contextual Objectivity and Quantum Holism](https://arxiv.org/PS_cache/quant-ph/pdf/0301/0301001v2.pdf)”, manuscript at arXiv.org.
 * Krause, Décio, “[Separability and Non-Individuality](https://philsci-archive.pitt.edu/archive/00002431/)”, manuscript at PhiSci archive.
 
 ## Related Entries

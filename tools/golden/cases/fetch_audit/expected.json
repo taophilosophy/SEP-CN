@@ -1,12 +1,12 @@
 {
- "exit_code": 1,
+ "exit_code": 0,
  "stderr_text": "",
  "stdout_json": {
   "audited": 1877,
-  "ran_at": "2026-12-28T13:31:44Z",
-  "complete": 1876,
+  "ran_at": "2026-12-31T00:40:52Z",
+  "complete": 1877,
   "missing_default_total": 0,
-  "missing_fetchable_total": 2,
+  "missing_fetchable_total": 0,
   "fixed_total": 0,
   "errors": [],
   "results": [
@@ -2525,7 +2525,7 @@
    },
    {
     "slug": "content-teleological",
-    "assets": 1,
+    "assets": 2,
     "fixed": [],
     "missing_default": [],
     "missing_fetchable": []
@@ -6830,7 +6830,7 @@
    },
    {
     "slug": "legal-probabilism",
-    "assets": 12,
+    "assets": 11,
     "fixed": [],
     "missing_default": [],
     "missing_fetchable": []
@@ -8755,7 +8755,7 @@
    },
    {
     "slug": "neo-kantianism",
-    "assets": 4,
+    "assets": 5,
     "fixed": [],
     "missing_default": [],
     "missing_fetchable": []
@@ -12615,16 +12615,7 @@
     "assets": 25,
     "fixed": [],
     "missing_default": [],
-    "missing_fetchable": [
-     {
-      "asset": "Sall-jessy.svg",
-      "http": null
-     },
-     {
-      "asset": "tmall-jessy.svg",
-      "http": null
-     }
-    ]
+    "missing_fetchable": []
    },
    {
     "slug": "turing-test",
@@ -12943,7 +12934,7 @@
    },
    {
     "slug": "william-champeaux",
-    "assets": 0,
+    "assets": 2,
     "fixed": [],
     "missing_default": [],
     "missing_fetchable": []

@@ -473,7 +473,6 @@ Other useful editions include:
 ## Other Internet Resources
 
 * [International Berkeley Society](https://internationalberkeleysociety.org)
-* [George Berkeley](http://www.maths.tcd.ie/~dwilkins/Berkeley/), maintained by David R. Wilkins, School of Mathematics, Trinity College, Dublin (especially useful on the Analyst controversy, but good general information also).
 
 ## Related Entries
 

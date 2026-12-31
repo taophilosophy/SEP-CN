@@ -199,7 +199,7 @@ For an important discussion on the “unity” of theoretical and practical reas
 ## Other Internet Resources
 
 * [Mainz Kant Site](http://www.kant.uni-mainz.de/)
-* [Steve Palmquist’s Kant Site](http://www.hkbu.edu.hk/~ppp/Kant.html)
+* [Steve Palmquist’s Kant Site](https://staffweb.hkbu.edu.hk/ppp/Kant.html)
 * [Society of German Idealism](https://sites.google.com/a/lclark.edu/idealism/sgi)
 
 ## Related Entries

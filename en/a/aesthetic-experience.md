@@ -416,7 +416,6 @@ There is a new efflorescence of philosophical research into aesthetic normativit
 * [Aesthetics for Birds blog](https://aestheticsforbirds.com/tag/aesthetic-experience/), list of articles related to Aesthetic Experience, also managed by Alex King.
 * [The Aesthetic Experience](https://www.britannica.com/topic/aesthetics/The-aesthetic-experience), section of an *Encyclopaedia Britannica* article on aesthetics.
 * [American Society for Aesthetics](https://aesthetics-online.org/).
-* [British Society of Aesthetics](https://british-aesthetics.org/events/).
 
 ## Related Entries
 

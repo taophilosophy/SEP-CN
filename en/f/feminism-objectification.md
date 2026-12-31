@@ -195,8 +195,6 @@ Undoubtedly, objectification is a concept difficult to define, as Nussbaum also 
 
 ## Other Internet Resources
 
-* [Feminists Against Censorship](http://future-nonstop.org/c/96c6222b48b5888cd1684421a744224d), by Cherie Matrix, at Future Non Stop: A Living Archive for Digital Culture in Theory and Practice.
-* [Feminists Against Censorship](http://future-nonstop.org/c/96c6222b48b5888cd1684421a744224d/), maintained by Cherie Matrix.
 * [Feminist Philosophers](http://feministphilosophers.wordpress.com/category/objectification/), blog.
 * [Ms. Blog, Sexual Objectification, Part I: What is it?](http://msmagazine.com/blog/2012/07/03/sexual-objectification-part-1-what-is-it/), maintained by Caroline Heldman.
 * [Ms. Blog, Sexual Objectification, Part II: The harm](http://msmagazine.com/blog/2012/07/06/sexual-objectification-part-2-the-harm/), maintained by Caroline Heldman.

@@ -6,7 +6,7 @@
 
 Philosophical debate in 19ᵗʰ century Scotland was very vigorous, its agenda being set in large part by the impact of Kant and German Idealism on the philosophical tradition of the Scottish Enlightenment. The principal figures are Thomas Brown, Sir William Hamilton, James Frederick Ferrier and Alexander Bain, and later in the century, the so-called “Scottish Idealists” notably James Hutchison Stirling, Edward Caird, and D.G. Ritchie.
 
-The self-conscious identity of the Scottish philosophical tradition owes much to James McCosh, a Scottish born and educated philosopher who became President of the College of New Jersey, later Princeton University. McCosh’s book *The Scottish Philosophy, Biographical, Expository, Critical, From Hutcheson to Hamilton* (1875) recounts the ideas and reception of a long line of Scottish writers, but does not include philosophers in the United States who also worked within the Scottish philosophical tradition,. Among the most notable were Samuel Stanhope Smith at Princeton, Noah Porter at Yale and Francis Bowen at Harvard. Arguably, a distinctively Scottish philosophy culminated in Andrew Seth Pringle Pattison whose work straddled the 19th and 20th centuries
+The self-conscious identity of the Scottish philosophical tradition owes much to James McCosh, a Scottish born and educated philosopher who became President of the College of New Jersey, later Princeton University. McCosh’s book *The Scottish Philosophy, Biographical, Expository, Critical, From Hutcheson to Hamilton* (1875) recounts the ideas and reception of a long line of Scottish writers, but does not include philosophers in the United States who also worked within the Scottish philosophical tradition,. Among the most notable were Samuel Stanhope Smith at Princeton, Noah Porter at Yale and Francis Bowen at Harvard. Arguably, a distinctively Scottish philosophy culminated in Andrew Seth Pringle Pattison whose work straddled the 19th and 20th centuries.
 
 ## 1. The Enlightenment Background
 
@@ -188,7 +188,7 @@ McCosh was correct in claiming that neither the empirical psychology of Bain, no
 * [Frederick Ferrier](http://www.iep.utm.edu/ferrier/), entry in *Internet Encyclopedia of Philosophy*.
 * [Edward Caird](http://www.iep.utm.edu/caird/), entry in *Internet Encyclopedia of Philosophy*.
 * [Alexander Bain](http://www.human-nature.com/mba/chap3.html), chapter in *Mind, Brain and Adaptation in the Nineteenth Century*, by Robert M. Young.
-* [International Association for Scottish Philosophy](http://www.scottishphilosophy.org), offers information about the general historical context.
+* [Center for the Study of Scottish Philosophy](https://www.fordham.edu/academics/departments/philosophy/department-life/center-for-the-study-of-scottish-philosophy/).
 
 ## Related Entries
 

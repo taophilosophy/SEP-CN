@@ -1,0 +1,29 @@
+{
+  "slug": "teleological-arguments",
+  "changed": true,
+  "changed_kind": "main",
+  "compared_at": "2026-12-30T23:19:34Z",
+  "new_snapshot": "script/tmp/compare-teleological-arguments.html",
+  "sections_changed": 1,
+  "changes": [
+    {
+      "type": "removed",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Teleological Arguments for God&rsquo;s Existence First published Fri Jun 10, 2005; substantive revision Wed Apr 5, 2023 Some phenomena within nature exhibit suc",
+      "zh_doc": "zh/t/teleological-arguments.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Teleological Arguments for God&rsquo;s Existence First published Fri Jun 10, 2005; substantive revision Wed Dec 16, 2026 Some phenomena within nature exhibit su",
+      "zh_doc": "zh/t/teleological-arguments.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    }
+  ],
+  "supplement_changes": []
+}

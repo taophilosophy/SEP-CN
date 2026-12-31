@@ -337,7 +337,7 @@ When they think they’ve hit on such a possible adjustment, listeners promptly 
 
 This account of how similes differ from more routine literal comparisons predicts that similes exhibit the same kind of reversibility failure as their literal counterparts and do so for fundamentally the same reason. And this prediction seems to be correct. Witness this observation from the novelist William H. Gass:
 
-> [In the Song of Solomon, we read] “Thy teeth are like a flock of sheep that are even shorn, which come up from the washing; whereof every one bears twins, and none is barren among them.” … May I comfortably think of those sheep as wandering teeth? (Gass 1995, 40)
+> [In the Song of Solomon, we read] “Thy teeth are like a flock of sheep that are even shorn, which come up from the washing; whereof every one bears twins, and none is barren among them.” … May I comfortably think of those sheep as wandering teeth? (Gass 1975, 40)[^gass-1975]
 
 As with comparisons generally, our interest in a simile usually isn’t an interest in the bare fact of likeness; it’s an interest in the specific features of (an) *A* in virtue of which it’s figuratively like (a) *B*. So: ordinarily a listener is expected to infer for himself or notice for himself what it is about (an) *A* that’s supposed to make it count as like (a) *B* by these newly prevailing, adjusted standards:
 

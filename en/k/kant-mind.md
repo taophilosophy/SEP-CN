@@ -397,8 +397,8 @@ In the past two decades alone, of the order of 45,000 new books and new editions
 
 *Kant on the Web* and the *NAKS* site listed below contain links to many other sites.
 
-* [Kant on the Web](http://www.hkbu.edu.hk/~ppp/Kant.html), maintained by Steve Palmquist, Hong Kong Baptist University. Contains a bibliography of translations of Kant up to 2011 and much else.
-* [North American Kant Society (NAKS)](http://www.sandiego.edu/naks/).
+* [Kant on the Web](https://staffweb.hkbu.edu.hk/ppp/Kant.html), maintained by Steve Palmquist, Hong Kong Baptist University. Contains a bibliography of translations of Kant up to 2011 and much else.
+* [North American Kant Society (NAKS)](https://northamericankantsociety.org).
 
 ## Related Entries
 

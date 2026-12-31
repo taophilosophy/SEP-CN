@@ -345,7 +345,7 @@ Ultimately, Internet research ethics is not a static set of rules but a dynamic,
 ### Cited in Entry
 
 * Dittrich, David and Erin Kenneally, 2012, [The Menlo Report: Ethical Principles Guiding Information and Communication Technology Research](https://www.caida.org/publications/papers/2012/menlo_report_actual_formatted/), Homeland Security, United States Government.
-* Hoofnagle, Chris Jay and Jennifer King, 2008, “What Californians Understand About Privacy Online”, Research Report from Samuelson Law Technology & Public Policy Clinic, UC Berkeley Law: Berkeley, CA. doi:10.2139/ssrn.1262130 [[Hoofnagle and King 2008 available online](https://www.law.berkeley.edu/wp-content/uploads/2016/06/Californians.pdf)]
+* Hoofnagle, Chris Jay and Jennifer King, 2008, “What Californians Understand About Privacy Online”, Research Report from Samuelson Law Technology & Public Policy Clinic, UC Berkeley Law: Berkeley, CA. doi:10.2139/ssrn.1262130 [[Hoofnagle and King 2008 available online](https://www.law.berkeley.edu/wp-content/uploads/archive/2016/06/Californians.pdf)]
 * Matias, J. Nathan, Susan Benesch, Rebekah Tromble, Alex Abdo, J. Bob Alotta, David Karpf, David Lazer, Nathalie Maréchal, Nabiha Syed, and Ethan Zuckerman, 2022, “Manifesto: The Coalition for Independent Technology Research”, Coalition for Independent Technology Research. [[CITR 2022 available online](https://independenttechresearch.org/manifesto-the-coalition-for-independent-technology-research/)]
 * [NASEM] National Academies of Sciences, Engineering, and Medicine, 2022, “Fostering Responsible Computing Research: Foundations and Practices”. Washington, DC: The National Academies Press. [[https://doi.org/10.17226/26507](https://doi.org/10.17226/26507)]
 * [NHRPAC] National Human Subjects Protection Advisory Committee, 2002, p “[Recommendations on Public Use Data Files](https://web.archive.org/web/20161221060957/http://archive.hhs.gov/ohrp/nhrpac/documents/dataltr.pdf)”.
@@ -367,7 +367,7 @@ Ultimately, Internet research ethics is not a static set of rules but a dynamic,
 * [45 C.F.R. § 46, “Protection of Human Subjects”,](https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/) and in particular the Common Rule, [45 C.F.R. 46 Subpart A](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-46)
 * [45 C.F.R. § 164.514, “Other requirements relating to uses and disclosures of protected health information”](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.514)
 * [OHRP] U.S Department of Health and Human Services, 2008, “Office for Human Research Protections”, [[Office for Human Research Protection](https://www.hhs.gov/ohrp/)]
-* [The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research](https://videocast.nih.gov/pdf/ohrp_belmont_report.pdf)
+* [The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research](https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html)
 
 #### Elsewhere
 

@@ -383,7 +383,6 @@ Page numbers in the citations are to the translation unless otherwise stated.
 * [Internet Islamic History Sourcebook](https://sourcebooks.fordham.edu/islam/islamsbook.asp), Paul Halsall (ed.), includes many online primary sources (including online texts by Islamic philosophers and political writers) and fundamental texts on the history of Islam.
 * [Islamic Philosophy Online](https://muslimphilosophy.org/), includes primary sources and bibliography on medieval Islamic philosophy as well.
 * Al-Fārābī, some of his works are available at [Muslim Philosophy](https://www.muslimphilosophy.com/farabi/).
-* Ibn Rushd/Averroes, [Digital Averroes Research Environment (DARE)](https://dare.uni-koeln.de/) A digital collection of editions, manuscripts, prints (by the Thomas Institute of the University of Cologne).
 * Ibn Khaldūn, [The Muqaddimah](https://web.archive.org/web/20110822074740/http:/www.muslimphilosophy.com/ik/Muqaddimah/index.htm), full online text, trans. by Franz Rosenthal. (archived on the Internet Archive)
 * Texts and Translations (Jewish)
 * [Internet Jewish History Sourcebook](https://sourcebooks.fordham.edu/jewish/jewishsbook.asp), Paul Halsall (ed.), includes many online primary sources (including online texts by some Jewish philosophers) and fundamental texts on the history of Judaism.
