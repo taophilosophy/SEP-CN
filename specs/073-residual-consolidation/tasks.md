@@ -1,4 +1,4 @@
-# 073 任务清单（勾选摘要，rev 111）
+# 073 任务清单（勾选摘要，rev 112）
 
 > 本文件只存勾选与计数，不复制任务正文；任务定义、验收与证据以 `ren-wu-shu-073.md` 为准；I 组执行面见 `i-az-sweep.md`；补遗分析见 `specs/076-073-supplement/`。
 > 状态词：待执行／部分／待裁／留项／完成。
@@ -10,6 +10,8 @@
 > **rev 110（2026-12-30 用户指令交付 L 组）**：壳仓修正 en 扫描策略（zh 硬门／en 报告不阻断，`757943e`）后，全部 en 文本错误交付 073 执行，立 L 组 L1（关联任务，不计入 124 单元；计数仍 124／82／42）；全量清单与验收 `results/en-render-artifacts-handover-2026-12-30.md`，任务定义任务书 §15。
 
 > **rev 111（2026-12-31 子代理治理修订，ADR-0153）**：用户批准全部修订建议并解除子代理个数限制；规则单源化为 `rules/06-governance.md` §子代理禁用，新增切片契约 `rules/05/subagent-slice-contract.md`、门禁 `sep check subagent-policy` 与工具 `sep slice verify-az|verify-xref|snapshot|audit`；两处常设例外仍有效至 073 关闭，草稿只写 `state/`。计数不变 124／82／42。
+
+> **rev 112（2026-12-31 方法论补遗后续移交）**：用户指令“后续任务全部移交 073 任务书”；立 M 组（关联任务，不计入 124 单元）：M1 `variant` 14 条统一主形、M2 `title-punctuation` 10 条书名标点、M3 `polysemy` 4 条语境分流；定义见任务书 §16，裁定表 `results/az/c/p13-adjudication-2026-12-31.tsv`。计数 124／82／42 不变。
 
 ## 首个待办：壳站 CI 全绿（2026-12-08）
 
@@ -250,6 +252,12 @@
 
 - [ ] L1 en 渲染残留清零（89 页：`literal**` 72／`raw[^` 13／`md-link](` 5，`kant-transcendental-idealism` 重叠 1）；验收：`public/en` 扫描退出 0（`pages_with_artifacts = 0`）
 
+## M 组：方法论 v3.0.0 补遗后续（2026-12-31 移交；关联任务，不计入 124 单元）
+
+- [ ] M1 `variant` 14 条统一主形（逐条按 ADR-0048 定性并更新 TBX／D1／判例；验收：0 未裁，`termbase check/render/check-md` 绿）
+- [ ] M2 `title-punctuation` 10 条书名标点（`；` 改 `、`／`：`／`，`；验收：0 残留，重渲染与 `check-md` 绿）
+- [ ] M3 `polysemy` 4 条语境分流（`Constitution`／`development`／`disability`／`empirical`；每条附语境证与结论）
+
 ## 计数
 
 | 组 | 单元 | 已完成 | 剩余 |
@@ -271,6 +279,7 @@
 | K | 3 | 3 | 0 |
 | 合计（含 K） | 124 | 82 | 42 |
 | J（083 并入执行；不计入执行单元） | 195 | 4 | 191 |
+| M（方法论补遗后续；不计入执行单元） | 3 | 0 | 3 |
 
 >
 

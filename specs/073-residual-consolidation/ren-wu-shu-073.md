@@ -744,3 +744,14 @@ I 组不是“拿到就能跑”；前置分四层，**硬门是 A0，A0 的硬�
 - 任务（L1）：逐页修复上述 89 页的渲染残留并重生成／校验关联合规；保留 0 信任与转换链约束（`en/` 行使 ADR-0045／0062／0120 等；批量写回另行遵守写前门与记录）。
 - 验收：新部署的 `public/en` 上 `cargo run --locked -q -p sep-core -- check render-artifacts --dir public/en` 退出 0（`pages_with_artifacts = 0`）；证据落 `results/`；壳仓已把 en 设为硬门（`7763bee`），L1 清零前部署保持阻断，清零后部署恢复成功。
 - 计数：L 组为关联任务，不计入 073 的 124 单元（同 J 组口径）；状态词按 §0.1。
+
+## 16 M 组：方法论 v3.0.0 补遗后续（2026-12-31 用户指令全部移交 073）
+
+- 来源：2026-12-31 多义发现器复核（ADR-0152；裁定表 `results/az/c/p13-adjudication-2026-12-31.tsv`）与 `state/p13-classification.tsv`（`pending=0`；`variant=14`／`title-punctuation=10`／`polysemy=4`／`collision=6`）。
+- 边界：只改术语／译名与书名标点；不机械批量替换（ADR-0048）；写 TBX 走 `sep termbase set|rename|merge` 并重渲染两表；不手改 `zh/` 译文正文；规则与 ADR 只追加。
+- 单元：
+  - **M1 `variant` 14 条统一主形**：按 ADR-0048 差异五分类与回源证据逐条裁定，更新 TBX 与 D1／判例表；验收：14 条 0 未裁，`sep termbase check --kind terms --idempotent`、`render --kind terms --check`、`check-md --kind terms` 全绿。
+  - **M2 `title-punctuation` 10 条**：书名分列 `；` 按中文书名体例改为 `、`／`：`／`，`，更新 TBX `target` 及相关登记；验收：10 条 0 残留，重渲染与 `check-md` 绿。
+  - **M3 `polysemy` 4 条**（`Constitution`／`development`／`disability`／`empirical`）：按语境分流登记（TBX／D1／判例表），每条附语境证与结论；验收：4 条均有结论，`sep termbase check` 与相关门禁绿。
+- 证据：`results/az/c/p13-adjudication-2026-12-31.tsv`、`state/p13-classification.tsv`、`results/az/c/date-correction-b8-2026-12-31.md`。
+- 计数：M 组为关联任务，不计入 073 的 124 单元（同 J／L 组口径）；状态词按 §0.1。
