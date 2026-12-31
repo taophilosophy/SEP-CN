@@ -40,7 +40,7 @@ Z1 ─> Z2 ─> Z3 ─> Z4 ─> Z5 ─> Z6 ─> Z7 ─> Z8
 **并行安全线**：
 - 同一文件域只允许一个写者：`baseline/termbase/*.tbx`（A5／B／D／E／I）、`sep-core`（A2／A3／A4）、`zh/SUMMARY.md` 与 `sep check toc-titles` 复算面（原 `specs/059/recheck.py`，已迁 Rust；H）、CI（A3.4）。
 - 读取可并行；写回必须经 manifest／写锁；同树串行提交。
-- 不调用子代理（ADR-0034）；I 组交外部模型时仍守此约束。
+- 子代理依 ADR-0034、ADR-0136、ADR-0153：仅常设例外只读切片或用户当轮显式批准并写明范围；I 组交外部模型时仍守此约束。
 
 ## 3 批次
 

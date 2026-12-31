@@ -16,7 +16,7 @@
 目录 `state/<批次>/sq<N>/`（例如 `state/b7/sq1/`），必需六件：
 
 | 文件 | 说明 |
-| --- | --- |
+| ---- | ---- |
 | `adjudication-sq<N>.tsv` | 逐条裁定 |
 | `concepts-sq<N>.tsv` | 概念行草稿 |
 | `persons-sq<N>.tsv` | 人名草稿 |
