@@ -71,13 +71,13 @@ pub enum SliceCommand {
     VerifyAz {
         /// 切片目录，如 state/b7/sq1
         dir: String,
-        /// 输入队列 TSV（缺省尝试 <批次>/queue-<N>.tsv）
+        /// 输入队列 TSV（缺省尝试 `state/<批次>/queue-<N>.tsv`）
         #[arg(long)]
         input: Option<String>,
     },
     /// 校验 XREF 只读通读切片草稿（ADR-0138／0153）
     VerifyXref {
-        /// 草稿目录，如 state/xref-readthrough/<item_id>
+        /// 草稿目录，如 `state/xref-readthrough/<item_id>`
         dir: String,
         /// 条目 id（缺省取 state.json 的 item_id）
         #[arg(long = "item-id")]
