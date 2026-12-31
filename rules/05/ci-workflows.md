@@ -20,6 +20,34 @@
 | `netbuild-weekly.yml` | **ADR-0147／R5.3 周净构复验**：无任何缓存、独立 `CARGO_TARGET_DIR=target-netbuild`，跑 fmt／clippy／release 净构／全量 test／golden --all／doc／deny（`--locked`），再清空目标做第二次净构并比对 SHA-256（不一致出 warning），run URL 与 rustc/lock/commit 写入 step summary；连续 4 周通过才可宣称缓存治理稳定 | 周一定时（03:17 UTC）/ 手动 |
 | `pins.yml` | **2026-12-21 增补**（与壳仓同构）：每周核对 `.github/` 的 action 钉版（40 位小写 hex）与注释所标上游 tag／stable 是否仍对应；tag 漂移即红，`stable` 只记 note（Q5 C 滚动口径）；**2026-12-31（089 SEP-048）** 注释标签不是 `v*`／`stable` 由跳过改为 FAIL；不进 PR 门禁 | 周一定时（04:43 UTC）/ 手动 |
 
+### Action 白名单逐项理由与替代（D09；2027-01-01）
+
+下表覆盖 `.github/workflows/*.yml` 中全部 20 个 action 仓库、21 个钉版（`pins.yml` 校验 40 位 SHA 与注释标签）。逐项列出使用面、采用理由与替代表；替代表未采用不等于永久排除，停止维护或安全复核时按表迁移并同步 R7.1 与本表。
+
+| Action（钉版） | 使用处 | 采用理由 | 替代方案与裁定 |
+| ---- | ---- | ---- | ---- |
+| `actions/checkout`（v7） | 全部工作流取源码（含子模块与外部 PDF 工具仓） | 平台标准 action；子模块、浅克隆/补全、`persist-credentials: false` 语义完整；pins 周检钉版 | 手写 `git clone` 丢失子模块与凭据收敛语义；保留官方 action，不承载门禁判据 |
+| `actions/cache`（v6.1.0） | `checks.yml` plan、`rust.yml` 测试 | 仅缓存 `~/.cargo/registry`，键含 OS、rustc/host、`Cargo.lock` 与 Cargo 配置指纹，缩短矩阵依赖下载 | 缓存 `target` 或整仓 target 已被 ADR-0147/T066 判否（污染与可复现风险）；`netbuild-weekly.yml` 无缓存净构作对照；保留 registry-only |
+| `actions/upload-artifact`（v7） | `checks.yml`、`rust.yml`、`links.yml`、`scorecard.yml`、`en-roundtrip.yml`、`catalog-drift.yml`、`upstream-drift-scan.yml`、`create-pdf.yml` | 平台标准；上传矩阵 `sep` 二进制、门禁与巡检报告、SARIF、覆盖率、PDF 产物，保留短期证据 | 外部对象存储需额外凭据与保留策略；仅保留必要产物与保留期（SARIF 14 天），不替代门禁判据 |
+| `actions/download-artifact`（v8.0.2） | `checks.yml` gates 矩阵取 `sep-bin` | 平台标准；避免每个门禁作业重复构建二进制，保证矩阵用同一构建产物 | 每作业重编浪费且可能不一致；本地共享 runner 不可用；保留 |
+| `actions/setup-python`（v7） | 仅 `create-pdf.yml` | 唯一 Python 豁免线（ADR-0107 §5）：`gitbook-pdf-export` 需 Python 3.15 与 pango/weasyprint；工作流仍不调用 `tools/` Python | 迁移 PDF 导出链到 Rust 未立项且上游工具为 Python；若未来替换导出链则同步移除并收紧 R7.2；现按豁免保留 |
+| `anchore/sbom-action/download-syft`（v0.24.4） | `release.yml` 安装 Syft v1.57.2 | Syft 官方发布安装器，按 `syft-version` 下载并校验可执行文件，产出 SPDX 3.0.1 SBOM | 直接 `curl` 发布包须自管平台选择与校验；`taiki-e/install-action` 可装 syft，但需验证同版本与校验语义；保留官方安装器，SBOM 生成仍由 `syft` CLI 直跑 |
+| `actions/attest-build-provenance`（v4.2.2） | `release.yml` 对二进制/SBOM/SHA256SUMS 出 SLSA provenance | GitHub 官方 OIDC 签名与 attestation API 集成，满足供应链出处要求 | 自建 cosign/sigstore 需密钥与 OIDC 流程及额外基础设施；`gh attestation` 共用同一平台后端；保留官方 action |
+| `dtolnay/rust-toolchain`（`stable` 分支 SHA） | `rust.yml` 覆盖率作业安装 stable＋`llvm-tools-preview` | 单处声明式工具链与组件安装，供 `cargo-llvm-cov` 行覆盖门使用；SHA 由 pins 周检跟踪 `stable` | `rustup toolchain install` 脚本可替代，但需自行组合组件与日志；简单作业继续用脚本，复杂组件处保留该 action，不承载门禁判据 |
+| `github/codeql-action/init`（v4.39.7） | `codeql.yml` 初始化 CodeQL（actions／javascript-typescript／自动追加 Rust） | GitHub 官方 SAST 初始化，支持 Rust `build-mode: none` 与语言矩阵 | 直跑 CodeQL CLI 需自管数据库创建、规则包同步与上传；不采用；分析类只产报告不阻断 |
+| `github/codeql-action/analyze`（v4.39.7） | `codeql.yml` 执行分析并上传 SARIF | 与 init 配套的平台标准分析器，直接接入 code scanning | 同 init：不手写 CLI/API 上传；保留官方配套 |
+| `github/codeql-action/upload-sarif`（v4.39.7） | `scorecard.yml` 上传 Scorecard SARIF（category `scorecard`） | 平台标准 SARIF 上传，处理权限、格式与 category 归类 | 不用 `gh api` 手写上传（schema/权限易错）；保留 |
+| `kentaro-m/auto-assign-action`（v2.0.2） | `Auto-Assign.yml` PR 自动分配 | 按 `.github/auto_assign.yml` 指派审查者，补 GitHub 无内置 PR 自动分配规则 | `gh`/GraphQL 脚本可实现但需维护去重与权限；保留小范围分配，不承载门禁 |
+| `lycheeverse/lychee-action`（v2） | `links.yml` 链接检查 | 封装钉版 lychee，生成报告并保留真实退出码供 issue 步骤消费（`fail: true`＋`continue-on-error` 口径） | 可用 `taiki-e/install-action` 装 lychee CLI 直跑，但须复现输出文件与退出码语义；暂保留，停止维护或安全复核时迁直跑 CLI |
+| `ossf/scorecard-action`（v2.6.0） | `scorecard.yml` 仓库安全基线 | OpenSSF 官方 Scorecard，处理 OIDC、`publish_results` 与 SARIF 输出 | Scorecard CLI 直跑需自配 OIDC 与发布 API；保留官方 action，只产报告不阻断 |
+| `oven-sh/setup-bun`（v2） | `format.yml` 三个作业 | 官方 Bun 安装器，供 `bunx markdownlint-cli2@…`／autocorrect／md-padding 固定工具版本；仓内无 `package.json`，只作一次性 lint 运行时 | 改用 Node/npm 会引入第二运行时；直接下载二进制需自管版本与 PATH；保留且仅限 lint 工具，不用于站点运行时 |
+| `peter-evans/create-issue-from-file`（v6） | `links.yml` 死链报告开 issue | 读取 `lychee/issue.md` 建 issue 并附标签，处理正文长度与 GitHub API 细节 | `gh issue create --body-file` 可替代，但标签/更新语义需重写；保留；若迁移到 `gh` 需保留同样报告口径 |
+| `peter-evans/create-pull-request`（v8.1.5） | `format.yml` `fix` 作业开格式化 PR | 幂等提交改动、创建/更新分支与 PR、`delete-branch` 与 `add-paths`，合并前人工核 diff | `git push`＋`gh pr create` 手写脚本需处理并发与既有 PR 更新；保留官方自动化 action |
+| `pozil/auto-assign-issue`（v4.1.0） | `Auto-Assign.yml` 新 issue 自动指派 | 新 issue 指派 `ykla`，补 GitHub 无内置 issue 分配规则 | `gh issue edit --add-assignee` 可替代但需脚本与并发去重；保留小范围分配，不承载门禁 |
+| `SonarSource/sonarqube-scan-action`（v9.0.0） | `sonar.yml` SonarQube Cloud 扫描 | Sonar 官方 scanner 安装与封装；分析参数单源在 `args`，只产报告不等待 QG | 手工下载 `sonar-scanner` 须自管版本/缓存与参数转义；保留；若改直跑 CLI 须保持同一 `args` 单源 |
+| `taiki-e/install-action`（v2.91.7） | `rust.yml`（cargo-deny@0.22.2、cargo-llvm-cov@0.9.4）、`netbuild-weekly.yml`（cargo-deny@0.22.2） | 固定版本下载并校验二进制，只作安装器；判据由 `cargo deny --locked check`、`cargo llvm-cov` 直跑承担（R7.3） | `cargo install` 编译慢且版本易漂移；`curl` 脚本需自管校验；保留安装器，不承载门禁判据 |
+| `tj-actions/changed-files`（v47.0.6） | `format.yml` `lint-pr` 取改动 Markdown | 处理 PR base/merge-base、改名与空格文件名，输出改动列表供过滤步骤使用 | `git diff --name-only origin/${{ github.base_ref }}...HEAD` 可覆盖常见场景，但改名/删除/分页需自写；保留，若简化触发面可迁回 git |
+
 ### 2026-12-31 复核整改（089 SEP-047／048，随 090 后续批）
 
 * `sonar.yml`：分析参数全部内联在 `args`，不再声称与不存在的 `state/sonar-project.properties` 同步；job 级 `continue-on-error: true`（R7.4 分析类不阻断，fork PR／secret 缺失不推红）；`PR_BRANCH`／`PR_BASE` 经 `tr -cd 'A-Za-z0-9._/-'` 白名单清洗；`rust:S4790` 排除路径更新至 090 模块拆分后的 `reassemble/{mod,part_1,part_2}.rs`、`article_ledger_extract/part_1.rs`（另 `page_layout.rs`、`pool.rs` 保持）。

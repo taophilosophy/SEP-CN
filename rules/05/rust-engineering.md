@@ -61,7 +61,7 @@
 
 ## 7 CI 第三方白名单
 
-**R7.1** 白名单允许以下类别：格式（markdownlint-cli2／autocorrect／md-padding）、分析（lychee／CodeQL／Sonar／Scorecard）、PDF（weasyprint／mdconv）、工具安装器与运行时设置（taiki-e/install-action、dtolnay/rust-toolchain、oven-sh/setup-bun）、发布与 PR 自动化（peter-evans/create-pull-request、peter-evans/create-issue-from-file、tj-actions/changed-files、Auto-Assign 两件）、SBOM 与 provenance（anchore/sbom-action/download-syft、actions/attest-build-provenance）与平台标准 action（actions/checkout、cache、upload-artifact、upload-sarif、github/codeql-action）。每项应在 `rules/05/ci-workflows.md` 注明理由与替代方案；全部应钉 40 位 SHA，工具安装器不应承载门禁判据。
+**R7.1** 白名单允许以下类别：格式（markdownlint-cli2／autocorrect／md-padding）、分析（lychee／CodeQL／Sonar／Scorecard）、PDF（weasyprint／mdconv）、工具安装器与运行时设置（taiki-e/install-action、dtolnay/rust-toolchain、oven-sh/setup-bun）、发布与 PR 自动化（peter-evans/create-pull-request、peter-evans/create-issue-from-file、tj-actions/changed-files、Auto-Assign 两件）、SBOM 与 provenance（anchore/sbom-action/download-syft、actions/attest-build-provenance）与平台标准 action（actions/checkout、actions/cache、actions/upload-artifact、actions/download-artifact、github/codeql-action〔init／analyze／upload-sarif〕）。每项应在 `rules/05/ci-workflows.md` 的“Action 白名单逐项理由与替代”表注明理由与替代方案（含 `setup-python` 的 PDF 豁免项）；全部应钉 40 位 SHA，工具安装器不应承载门禁判据。
 **R7.2** 白名单外不应出现 `setup-python`、以 `python` 直接调用 `tools/` 下脚本或内联 Python；`create-pdf.yml` 按 2026-12-03 裁定豁免。
 **R7.3** `Auto-Assign` 与 GitHub 平台 action 不占白名单名额，但不应承载门禁判据；`cargo-deny-action` 应改直跑 `cargo deny` 或显式钉版并说明。
 **R7.4** 新增第三方 action 应钉 SHA；分析类只产报告，不阻断，除非另立 ADR。
