@@ -31,6 +31,8 @@ static P_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?is)<p[^>]*>(.*?)<
 static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").unwrap());
 static HEADING_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^##\s+(.*)$").unwrap());
 static NORM_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[\s（）()]+").unwrap());
+static TOKEN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[\p{L}\p{N}]+").unwrap());
+static HREF_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?is)href\s*=\s*"([^"]*)""#).unwrap());
 
 const SPECIAL: [&str; 4] = [
     "References",
@@ -259,6 +261,119 @@ pub(crate) fn opcodes_autojunk(a: &[String], b: &[String]) -> Vec<(&'static str,
 
 fn excerpt(s: &str, n: usize) -> String {
     s.chars().take(n).collect()
+}
+
+fn tokenize(s: &str) -> Vec<String> {
+    TOKEN_RE.find_iter(s).map(|m| m.as_str().to_string()).collect()
+}
+
+/// 元数据指纹（ADR-0151 T2）：题名／作者／pubinfo 三处。
+fn metadata_fingerprint(html: &str) -> Value {
+    let e = crate::parser::parse_entry(html);
+    let pubinfo = e["blocks"]
+        .as_array()
+        .and_then(|a| a.iter().find(|b| b["type"] == "pubinfo"))
+        .cloned()
+        .unwrap_or(Value::Null);
+    json!({"title": e["title"], "authors": e["authors"], "pubinfo": pubinfo})
+}
+
+fn link_targets(html: &str) -> std::collections::BTreeSet<String> {
+    HREF_RE.captures_iter(html).map(|c| c[1].to_string()).collect()
+}
+
+/// 变更摘要与建议级（ADR-0151 §2 阈值：T4 词元 ≤5 同段；T5 ≤5 段且 ≤15% 词元；其余 T6）。
+/// 建议级为人审裁定的起点，不是裁定；机检不可得时从重。
+fn change_summary(
+    old_secs: &[Section],
+    new_secs: &[Section],
+    old_html: &str,
+    new_html: &str,
+    changes: &[Value],
+) -> Value {
+    let old_by: HashMap<&str, &Section> = old_secs.iter().map(|s| (s.anchor.as_str(), s)).collect();
+    let new_by: HashMap<&str, &Section> = new_secs.iter().map(|s| (s.anchor.as_str(), s)).collect();
+    let sections_added = new_secs
+        .iter()
+        .filter(|s| !old_by.contains_key(s.anchor.as_str()))
+        .count();
+    let sections_removed = old_secs
+        .iter()
+        .filter(|s| !new_by.contains_key(s.anchor.as_str()))
+        .count();
+    let mut changed_paragraphs = 0usize;
+    let mut changed_tokens = 0usize;
+    for s in new_secs {
+        let Some(o) = old_by.get(s.anchor.as_str()) else {
+            continue;
+        };
+        for (tag, i1, i2, j1, j2) in opcodes(&o.paras, &s.paras) {
+            if tag == "equal" {
+                continue;
+            }
+            changed_paragraphs += (i2 - i1).max(j2 - j1);
+            let a = tokenize(&o.paras[i1..i2].join(" "));
+            let b = tokenize(&s.paras[j1..j2].join(" "));
+            for (t, a1, a2, b1, b2) in opcodes_autojunk(&a, &b) {
+                if t != "equal" {
+                    changed_tokens += (a2 - a1).max(b2 - b1);
+                }
+            }
+        }
+    }
+    let total_tokens: usize = new_secs
+        .iter()
+        .flat_map(|s| s.paras.iter())
+        .map(|p| TOKEN_RE.find_iter(p).count())
+        .sum();
+    let token_ratio = if total_tokens == 0 {
+        0.0
+    } else {
+        changed_tokens as f64 / total_tokens as f64
+    };
+    let metadata_changed = metadata_fingerprint(old_html) != metadata_fingerprint(new_html);
+    let links_changed = link_targets(old_html) != link_targets(new_html);
+    let changed_anchors: std::collections::BTreeSet<&str> =
+        changes.iter().filter_map(|c| c["anchor"].as_str()).collect();
+    let titles_all_oir = !changes.is_empty()
+        && changes.iter().all(|c| {
+            c["title"]
+                .as_str()
+                .is_some_and(|t| t.starts_with("Other Internet Resources"))
+        });
+    let suggested = if changes.is_empty() {
+        if metadata_changed {
+            "T2"
+        } else if links_changed {
+            "T3"
+        } else {
+            "T1"
+        }
+    } else if sections_added > 0 || sections_removed > 0 {
+        "T6"
+    } else if titles_all_oir {
+        "T3"
+    } else if metadata_changed && changed_paragraphs <= 1 && changed_tokens <= 20 {
+        "T2"
+    } else if changed_tokens <= 5 && changed_paragraphs <= 1 {
+        "T4"
+    } else if changed_paragraphs <= 5 && token_ratio <= 0.15 {
+        "T5"
+    } else {
+        "T6"
+    };
+    json!({
+        "sections_added": sections_added,
+        "sections_removed": sections_removed,
+        "changed_sections": changed_anchors.len(),
+        "changed_paragraphs": changed_paragraphs,
+        "changed_tokens": changed_tokens,
+        "total_tokens": total_tokens,
+        "token_ratio": (token_ratio * 10000.0).round() / 10000.0,
+        "metadata_changed": metadata_changed,
+        "links_changed": links_changed,
+        "suggested_tier": suggested,
+    })
 }
 
 fn diff_sections(old: &[Section], new: &[Section]) -> Vec<Value> {
@@ -682,7 +797,12 @@ fn compare_slug(root: &Path, slug: &str, new_html: Option<&str>, bundle_dir: Opt
     let main_changed = !changes.is_empty();
     let changed = main_changed || !supplement_changes.is_empty();
     let anchors: std::collections::HashSet<&str> = changes.iter().filter_map(|c| c["anchor"].as_str()).collect();
-    eprintln!("[compare] {slug}: {} 处变更", changes.len());
+    let summary = change_summary(&old_secs, &new_secs, &pristine, &new_text, &changes);
+    eprintln!(
+        "[compare] {slug}: {} 处变更（建议级 {}）",
+        changes.len(),
+        summary["suggested_tier"].as_str().unwrap_or("—")
+    );
     let mut result = json!({
         "slug": slug,
         "changed": changed,
@@ -690,6 +810,7 @@ fn compare_slug(root: &Path, slug: &str, new_html: Option<&str>, bundle_dir: Opt
         "compared_at": crate::summary_sync::utcnow_iso(),
         "new_snapshot": relpath(root, &tmp),
         "sections_changed": anchors.len(),
+        "summary": summary,
         "changes": changes,
         "supplement_changes": supplement_changes,
     });
@@ -837,6 +958,40 @@ mod tests {
         assert_eq!(secs.len(), 2);
         assert_eq!(secs[1].anchor, "s1");
         assert_eq!(secs[1].title, "One");
+    }
+
+    #[test]
+    fn change_summary_suggested_tiers() {
+        let old = "<html><head><meta name=\"citation_author\" content=\"A\" /></head><body><!-- BEGIN ARTICLE HTML -->\n<h2 id=\"s1\">One</h2><p>alpha beta gamma delta epsilon zeta eta theta iota kappa <a href=\"https://example.com/old\">link</a></p>\n<h2 id=\"s2\">Two</h2><p>lambda mu nu xi omicron pi rho sigma tau upsilon</p>\n<!-- END ARTICLE HTML --></body></html>";
+        let old_secs = parse_sections(old);
+        let tier = |new: &str| -> Value {
+            let ns = parse_sections(new);
+            let ch = diff_sections(&old_secs, &ns);
+            change_summary(&old_secs, &ns, old, new, &ch)
+        };
+        // T1 格式层：仅标记变（文本流相同）
+        let s = tier(&old.replace("<h2 id=\"s1\">", "<h2 class=\"x\" id=\"s1\">"));
+        assert_eq!(s["suggested_tier"], "T1", "{s}");
+        // T3 链接层：仅 href 变
+        let s = tier(&old.replace("https://example.com/old", "https://example.com/new"));
+        assert_eq!(s["suggested_tier"], "T3", "{s}");
+        // T2 元数据层：仅作者变
+        let s = tier(&old.replace("content=\"A\"", "content=\"B\""));
+        assert_eq!(s["suggested_tier"], "T2", "{s}");
+        // T4 字词层：同段一词之改
+        let s = tier(&old.replace("alpha", "alfa"));
+        assert_eq!(s["suggested_tier"], "T4", "{s}");
+        assert_eq!(s["changed_tokens"], 1, "{s}");
+        // T5 段节层：两段各一词之改
+        let s = tier(&old.replace("alpha", "alfa").replace("lambda", "lamda"));
+        assert_eq!(s["suggested_tier"], "T5", "{s}");
+        // T6 全量层：新增一节
+        let s = tier(&old.replace(
+            "<!-- END ARTICLE HTML -->",
+            "<h2 id=\"s3\">Three</h2><p>new section</p>\n<!-- END ARTICLE HTML -->",
+        ));
+        assert_eq!(s["suggested_tier"], "T6", "{s}");
+        assert_eq!(s["sections_added"], 1, "{s}");
     }
 
     #[test]

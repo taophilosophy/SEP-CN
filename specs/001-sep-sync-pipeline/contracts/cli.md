@@ -93,6 +93,10 @@
                                             # --upstream-sync 在途件（drafted…r3_reviewed）绕过“仅 done”
                                             # 打回（ADR-0051 R3 四闸：显式声明+凭证+blocked 拒+状态限定；
                                             # 无 flag 维持仅 done；pending/cleared/done 不适用）
+      revise <slug> --tier T3|T4|T5 --scope <节锚/段 id/链接行> --reason <因> --evidence <证> --actor <名>
+                                            # 局部修订登记（ADR-0151 T3 链接／T4 字词／T5 段节）：
+                                            # 追加 task.revisions[] 与 journal {"type":"revise"} 事件；
+                                            # 不改 state、不重走 r 链；pending/cleared 无正文拒
 输出: 操作后的任务 JSON 全文
 行为: 任务文件 tasks/<首字母>/<slug>.json；状态迁移合法性由本工具校验，
       禁止跳步（上游修订件（--from 建账）的 s0/s1/s2/s24/s25 证据约定以

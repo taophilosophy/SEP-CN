@@ -208,7 +208,6 @@ ASCII 艺术示例：
 ## 其他网络资源
 
 * Thomson-Jones, Katherine，2014，[电影哲学](http://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0071.xml)，载 *Oxford Bibliographies Online*。
-* Enlighten，“WhatWasThere”（2010—2023）[[WhatWasThere 在线可用](https://www.whatwasthere.com/)] [[存档链接](https://web.archive.org/web/20231210223133/https://www.whatwasthere.com/)]
 * [戈特弗里德·米夏埃尔·柯尼希项目](http://www.koenigproject.nl/indexe.htm)
 * [奥斯汀数字艺术博物馆](https://www.nowplayingaustin.com/organization/austin-museum-of-digital-art/)
 * [数字艺术博物馆](http://www.dam.org)
@@ -328,7 +327,7 @@ ASCII 艺术示例：
 
 [^tavinor-2019]: –––, 2019, “On Virtual Transparency”. *The Journal of Aesthetics and Art Criticism*, 77(2): 145–156.
 
-[^teamlab-2008]: TeamLab, 2008, “Universe of Water Particles on a Rock where People Gather” [website description], Tokyo: Japan. [[available online](https://borderless.teamlab.art/ew/iwa-waterparticles/)].
+[^teamlab-2008]: TeamLab, 2008, “Universe of Water Particles on a Rock where People Gather” [website description], Tokyo: Japan. [[available online](https://www.teamlab.art/ew/iwa-waterparticles/)].
 
 [^thomasson-2010]: Thomasson, Amie L., 2010, “Ontological Innovation in Art”, *Journal of Aesthetics and Art Criticism*, 68(2): 119–30.
 

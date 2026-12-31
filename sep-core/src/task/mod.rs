@@ -457,6 +457,44 @@ mod tests {
     }
 
     #[test]
+    fn revise_records_revisions_and_journal_without_state_change() {
+        let _b = Bypass::new();
+        let root = setup_full("revise");
+        let ctx = Ctx::new(&root);
+        fs::write(root.join("zh/a/rv.md"), "# 测试标题\n\n旧译文。\n").unwrap();
+        new_task(&ctx, &root, "rv", "zh/a/rv.md");
+        // pending 无正文 → 拒
+        let err = revise(&ctx, "rv", "T4", "s1", "上游 typo", "t", "e").unwrap_err();
+        assert!(err.message.contains("无正文"), "{}", err.message);
+        to_s3(&ctx, "rv", "t");
+        review(&ctx, "rv", "t", "rev1", "rev2");
+        advance(&ctx, "rv", "r3", "rev3", "冷置重读", false, MANDATE).unwrap();
+        advance(&ctx, "rv", "done", "t", "e", false, "").unwrap();
+        // 非法 tier
+        assert!(revise(&ctx, "rv", "T6", "s1", "x", "t", "e").is_err());
+        let t = revise(
+            &ctx,
+            "rv",
+            "T4",
+            "s1",
+            "上游 typo：though→through",
+            "t",
+            "compare/rv.json",
+        )
+        .unwrap();
+        assert_eq!(t["state"], "done");
+        let revs = t["revisions"].as_array().unwrap();
+        assert_eq!(revs.len(), 1);
+        assert_eq!(revs[0]["tier"], "T4");
+        assert_eq!(revs[0]["scope"], "s1");
+        let evs = crate::journal::read_events(&root, "rv").unwrap();
+        let last = evs.last().unwrap();
+        assert_eq!(last["type"], "revise");
+        assert_eq!(last["tier"], "T4");
+        fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
     fn journal_double_write_consistency() {
         let _b = Bypass::new();
         let root = setup_full("journal");

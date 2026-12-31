@@ -105,6 +105,23 @@ jobs:
             echo "上游正文变更检测中断，queue.json 未生成（见上方日志）"
           fi
 
+      - name: 变更分级建议（ADR-0151；sep compare summary.suggested_tier）
+        id: triage
+        if: always() && steps.updates.outputs.has_queue == '1'
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          SLUGS=$(jq -r '.queue[].slug' "$RUNNER_TEMP/queue.json" | sort -u | tr '\n' ' ')
+          if [ -n "$SLUGS" ]; then
+            ./sep-core/target/release/sep --json compare $SLUGS > "$RUNNER_TEMP/triage.json" 2>"$RUNNER_TEMP/triage.err" || true
+            if jq -e '.data.results | type == "array"' "$RUNNER_TEMP/triage.json" >/dev/null 2>&1; then
+              jq -r '[.data.results[] | {key: .slug, value: (.summary.suggested_tier // "—")}] | from_entries' "$RUNNER_TEMP/triage.json" > "$RUNNER_TEMP/tiers.json"
+              jq -r '"变更分级建议（ADR-0151）：" + ([to_entries[] | "\(.key)=\(.value)"] | join("，"))' "$RUNNER_TEMP/tiers.json"
+            else
+              echo "变更分级建议：compare 输出不可解析（见 triage.json／triage.err）"
+            fi
+          fi
+
       - name: 正文比较跳过标记（抓取失败或目录比较未得出结论）
         id: updates-skip
         if: always() && steps.fetch.outputs.snapshot == ''
@@ -134,12 +151,18 @@ jobs:
             echo
             echo "队列条目：$(jq -r '.queue|length' "$RUNNER_TEMP/queue.json")"
             echo
-            echo "| slug | 动作 | 理由 | 变更 |"
-            echo "| --- | --- | --- | --- |"
-            jq -r '.queue[] | "| \(.slug) | \(.action) | \(.reason) | \(.changes // "" | gsub("\\|"; "\\|")) |"' "$RUNNER_TEMP/queue.json"
+            if [ -f "$RUNNER_TEMP/tiers.json" ]; then
+              echo "| slug | 动作 | 理由 | 变更 | 建议级（ADR-0151） |"
+              echo "| --- | --- | --- | --- | --- |"
+              jq -r --slurpfile tiers "$RUNNER_TEMP/tiers.json" '.queue[] | "| \(.slug) | \(.action) | \(.reason) | \(.changes // "" | gsub("\\|"; "\\|")) | \(($tiers[0][.slug]) // "—") |"' "$RUNNER_TEMP/queue.json"
+            else
+              echo "| slug | 动作 | 理由 | 变更 |"
+              echo "| --- | --- | --- | --- |"
+              jq -r '.queue[] | "| \(.slug) | \(.action) | \(.reason) | \(.changes // "" | gsub("\\|"; "\\|")) |"' "$RUNNER_TEMP/queue.json"
+            fi
             echo
             echo "---"
-            echo "**落地**：按 ADR-0151 变更分级处置（T1 格式／T2 元数据／T3 链接／T4 字词／T5 段节／T6 全量）：cleared 件同步新源；T6 done 件 reopen --clear、在途件 reopen --upstream-sync；T1–T5 按 ADR-0151 对应档处置（见 rules/04 上游更新处置表）。"
+            echo "**落地**：按 ADR-0151 变更分级处置（T1 格式／T2 元数据／T3 链接／T4 字词／T5 段节／T6 全量）；建议级由 sep compare summary.suggested_tier 机检给出，人审裁定。cleared 件同步新源；T6 done 件 reopen --clear、在途件 reopen --upstream-sync；T1–T5 按 ADR-0151 对应档处置（见 rules/04 上游更新处置表）。"
             echo "**关闭**：下一班巡检队列为空时，本 issue 由工作流自动关闭。"
           } > "$RUNNER_TEMP/queue-issue-body.md"
           if [ -n "$NUM" ]; then
@@ -198,6 +221,9 @@ jobs:
             ${{ runner.temp }}/queue.json
             ${{ runner.temp }}/snapshot-meta.json
             ${{ runner.temp }}/net.json
+            ${{ runner.temp }}/triage.json
+            ${{ runner.temp }}/triage.err
+            ${{ runner.temp }}/tiers.json
           if-no-files-found: ignore
 
       - name: 有目录漂移时创建或更新 Issue

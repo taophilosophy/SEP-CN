@@ -69,6 +69,23 @@ jobs:
             echo "drift-scan 输出不可解析（rc=$rc，见工件 scan.json／scan.err）"
           fi
 
+      - name: 变更分级建议（ADR-0151；sep compare summary.suggested_tier）
+        id: triage
+        if: always() && steps.scan.outputs.ok == '1' && steps.scan.outputs.changed != '0'
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          SLUGS=$(jq -r '.changed[0:80][].slug' "$RUNNER_TEMP/scan-data.json" | sort -u | tr '\n' ' ')
+          if [ -n "$SLUGS" ]; then
+            ./sep-core/target/release/sep --json compare $SLUGS > "$RUNNER_TEMP/triage.json" 2>"$RUNNER_TEMP/triage.err" || true
+            if jq -e '.data.results | type == "array"' "$RUNNER_TEMP/triage.json" >/dev/null 2>&1; then
+              jq -r '[.data.results[] | {key: .slug, value: (.summary.suggested_tier // "—")}] | from_entries' "$RUNNER_TEMP/triage.json" > "$RUNNER_TEMP/tiers.json"
+              jq -r '"变更分级建议（ADR-0151，前 80 条）：" + ([to_entries[] | "\(.key)=\(.value)"] | join("，"))' "$RUNNER_TEMP/tiers.json"
+            else
+              echo "变更分级建议：compare 输出不可解析（见 triage.json／triage.err）"
+            fi
+          fi
+
       - name: 归档报告
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7
@@ -78,6 +95,9 @@ jobs:
             ${{ runner.temp }}/scan.json
             ${{ runner.temp }}/scan-data.json
             ${{ runner.temp }}/scan.err
+            ${{ runner.temp }}/triage.json
+            ${{ runner.temp }}/triage.err
+            ${{ runner.temp }}/tiers.json
           if-no-files-found: ignore
 
       - name: 有漂移时创建或更新 Issue
@@ -98,7 +118,11 @@ jobs:
             echo "范围：$(jq -r '.total' "$RUNNER_TEMP/scan-data.json") 词条；未变 $(jq -r '.unchanged' "$RUNNER_TEMP/scan-data.json")；变 $(jq -r '.changed | length' "$RUNNER_TEMP/scan-data.json")；软 404 $(jq -r '.soft404 | length' "$RUNNER_TEMP/scan-data.json")；404 $(jq -r '.http_404 | length' "$RUNNER_TEMP/scan-data.json")；错误 $(jq -r '.http_error | length' "$RUNNER_TEMP/scan-data.json")；抓取失败 $(jq -r '.failure' "$RUNNER_TEMP/scan-data.json")"
             echo
             echo "### 漂移词条"
-            jq -r '.changed[0:80][] | "- \(.slug)（pin \(.pin_sha256[0:12]) → live \(.live_sha256[0:12])）"' "$RUNNER_TEMP/scan-data.json"
+            if [ -f "$RUNNER_TEMP/tiers.json" ]; then
+              jq -r --slurpfile tiers "$RUNNER_TEMP/tiers.json" '.changed[0:80][] | "- \(.slug)（pin \(.pin_sha256[0:12]) → live \(.live_sha256[0:12])）建议级 \(($tiers[0][.slug]) // "—")"' "$RUNNER_TEMP/scan-data.json"
+            else
+              jq -r '.changed[0:80][] | "- \(.slug)（pin \(.pin_sha256[0:12]) → live \(.live_sha256[0:12])）"' "$RUNNER_TEMP/scan-data.json"
+            fi
             N=$(jq -r '.changed | length' "$RUNNER_TEMP/scan-data.json")
             if [ "$N" -gt 80 ]; then
               echo "- …… 余 $((N-80)) 条，见运行工件 scan-data.json"

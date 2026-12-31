@@ -121,6 +121,84 @@ pub(crate) fn source_audit(ctx: &Ctx, slug: &str, actor: &str, evidence: &str) -
     Ok(task)
 }
 
+/// 局部修订登记（ADR-0151 T3／T4／T5：轻量 revise 事件；状态不变）。
+///
+/// 记录 `task.revisions[]`（tier／scope／reason／evidence／actor／at）并向 journal
+/// 追加 `{"type":"revise",…}` 事件；不改 state、不重走 r 链（区别于 reopen/clear）。
+pub(crate) fn revise(
+    ctx: &Ctx,
+    slug: &str,
+    tier: &str,
+    scope: &str,
+    reason: &str,
+    actor: &str,
+    evidence: &str,
+) -> TaskResult<Value> {
+    let mut task = ctx
+        .load_task(slug)?
+        .ok_or_else(|| TaskError::not_found(format!("任务不存在: {slug}")))?;
+    if task["kind"].as_str() != Some("retranslate") {
+        return Err(TaskError::precondition("revise 仅适用于 retranslate 任务"));
+    }
+    let state = task["state"].as_str().unwrap_or("?").to_string();
+    if matches!(state.as_str(), "pending" | "cleared") {
+        return Err(TaskError::precondition(format!(
+            "状态 {state} 无正文，不适用局部修订（cleared/pending 直接同步新源）"
+        )));
+    }
+    let tier = tier.trim().to_ascii_uppercase();
+    if !matches!(tier.as_str(), "T3" | "T4" | "T5") {
+        return Err(TaskError::usage("tier 须为 T3／T4／T5（ADR-0151 局部修订档）"));
+    }
+    if scope.trim().is_empty() {
+        return Err(TaskError::usage("scope 必填（受影响的节锚／段 id／链接行）"));
+    }
+    if reason.trim().is_empty() {
+        return Err(TaskError::usage("reason 必填（上游变更依据）"));
+    }
+    if evidence.trim().is_empty() {
+        return Err(TaskError::usage("evidence 必填（FR-017：哈希/diff/对照记录/检查输出）"));
+    }
+    if actor.trim().is_empty() {
+        return Err(TaskError::usage("actor 必填（写入路径追责字段）"));
+    }
+    if task["blockers"].as_array().is_some_and(|a| !a.is_empty()) {
+        return Err(TaskError::precondition("任务被阻塞；先 advance --unblock"));
+    }
+    let at = now_iso();
+    let previous = task.clone();
+    let rec = json!({
+        "tier": tier,
+        "scope": scope.trim(),
+        "reason": reason.trim(),
+        "evidence": evidence.trim(),
+        "actor": actor,
+        "at": at,
+    });
+    let mut revisions = task
+        .get("revisions")
+        .and_then(|v| v.as_array())
+        .cloned()
+        .unwrap_or_default();
+    revisions.push(rec);
+    task["revisions"] = json!(revisions);
+    let ev = json!({
+        "type": "revise",
+        "tier": tier,
+        "scope": scope.trim(),
+        "reason": reason.trim(),
+        "evidence": evidence.trim(),
+        "at": at,
+        "actor": actor,
+    });
+    ctx.save_task(&task)?;
+    if let Err(e) = journal::append_event(&ctx.root, slug, ev) {
+        let _ = ctx.save_task(&previous);
+        return Err(TaskError::precondition(format!("journal 追加失败，已回滚任务：{e}")));
+    }
+    Ok(task)
+}
+
 /// task_plan 只读决策面：ORDER／STEPS／expected_prev（T034 验收对拍用）。
 pub(crate) fn plan(ctx: &Ctx) -> TaskResult<Value> {
     let order = ctx.order()?;

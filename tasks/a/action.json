@@ -200,5 +200,15 @@
   ],
   "scope_files": [
     "en/a/action.md"
+  ],
+  "revisions": [
+    {
+      "tier": "T3",
+      "scope": "Oth（其他网络资源）",
+      "reason": "ADR-0151 T3：上游 2026-12-31 同步删 OIR Buckareff/angelfire 条目（en 已删），zh 对应链接行定点删",
+      "evidence": "changes: compare/action.json；en/a/action.md 删 Oth 一行；sync-2026-12-31.md §7",
+      "actor": "zcode-main",
+      "at": "2026-12-31T09:17:03Z"
+    }
   ]
 }

@@ -34,6 +34,20 @@ pub enum TaskCommand {
         #[arg(long = "en-lint-gate")]
         en_lint_gate: bool,
     },
+    /// 局部修订登记（ADR-0151 T3／T4／T5；轻量 revise 事件，不改状态）
+    Revise {
+        slug: String,
+        #[arg(long)]
+        tier: String,
+        #[arg(long)]
+        scope: String,
+        #[arg(long)]
+        reason: String,
+        #[arg(long, default_value = "?")]
+        actor: String,
+        #[arg(long)]
+        evidence: String,
+    },
     /// 建账（1.3.1；kind 仅 retranslate）
     Create {
         slug: String,
@@ -359,6 +373,14 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                     upstream_sync,
                     ..
                 } => crate::task::reopen(&ctx, &slug, &reason, &actor, upstream_sync),
+                TaskCommand::Revise {
+                    slug,
+                    tier,
+                    scope,
+                    reason,
+                    actor,
+                    evidence,
+                } => crate::task::revise(&ctx, &slug, &tier, &scope, &reason, &actor, &evidence),
                 TaskCommand::Advance {
                     slug,
                     step,
