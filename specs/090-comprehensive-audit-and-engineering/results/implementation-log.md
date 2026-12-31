@@ -93,3 +93,20 @@
 - 基点：`origin/main`＝`7dd5e171`（隔离工作树 `SEP-CN-wt3`）；对照 089 64 条与 090 85 条逐条复核当前代码／规则／工作流，并在隔离树复跑 `cargo test --locked`（库 1658 通过、0 失败，集成套件全过）。
 - 产物：`results/recheck-addendum-2026-12-31.md`（总账、089 逐条最终状态、090 状态勘误、补遗新增发现 N0–N4、待批准事项）。N0：`7dd5e171` 新增 `rules/reference/translation-methodology/` 后 `sep check python-zero` 命中 14 处 Python 调用，本地 rc=1、远端矩阵 run `52903206942` 的“零 Python 防复发”作业失败，main 当前红。N4：`release.yml` 的 ref／tag 校验步骤排在 Checkout 之前，无 `.git` 时 `git ls-remote` 必失败，会阻断全部 tag 发布（D01 回归）。两项均需先修。
 - 结论：089 已修 15／部分修 30／开放 10／设计裁定·环境·合规记录 9；090 已修 28／部分修 23／开放 31／记录 2／完成 1。090 台账 A11、B03、B06、B19、C14、D01、D11、D12、D13、D15、E01 状态已按补遗 §3.1 勘误；实施记录 §5 的中危汇总已加更正注（SEP-045 改部分修，12／11／3）。
+
+## 7 补遗批准项落地（2026-12-31，用户“复核后全部批准”）
+
+- 工作树：隔离 `C:/Users/ykla/Documents/SEP-CN-wt3`（分支 `wp/audit-full-fix`）；上游并行会话在期间持续推进 `origin/main`（`c658a38f`、`33e7f870`、`81226c75`、`c54bfc21`、`8b7c7707` 等），每批推送前 `fetch/rebase`；原工作区未触碰。
+- 提交序列（均已推送 `origin/main`，当前 HEAD 见 git log）：
+  * `54c727d0`：N0（`python-zero` 豁免第三方 `rules/reference/**`，补规则例外与回归测试）与 N4（`release.yml` 校验步骤移到 Checkout 之后，恢复 tag 发布链）；落盘 `recheck-addendum-2026-12-31.md`、090 状态勘误与 089 指针说明。
+  * `426609ed`：一批检查器——SEP-016 golden 退役缺理由判失败／回放比对 warnings／shape 数组路径全元素；SEP-017 term-anchor 忽略环境变量、阈值 0 合法仅拒负值、有效解析数实算；SEP-019/040 doc-size 扫描目录与精确豁免／rules 编号阈值；junk 覆盖未跟踪；layout IO 失败 exit 3；citation/divergence/phase12/style 崩溃与 fail-closed 修补；SEP-009/039 term-concepts `--strict`、style 键改名 pairs 与参数等价测试。
+  * `3ce46dfd`：二批——images 报告与 golden 回放隔离／写错、golden 回放命令白名单与 RAII、python-zero 未跟踪扫描、terms 显式 `--write-reports`、`termbase-parity` 入门禁、TBX 写库改 `File::try_lock` OS 句柄锁。
+  * `608d2351`：SEP-010/011 fidelity——baseline↔en 双向缺失阻断、html 源缺失硬阻断、正文词元序列比对（脚注/参考文献按词元多重集，兼容转换搬移）、数学不对称转软告警；同步 `check_fidelity_deep` 金样。`cargo test --locked --lib` 1668 passed。
+  * `2b3313b2`：SEP-022/023 与 N3——`images`／`qchain` 默认只读（仅显式 `--out` 落盘）、divergence carry 冲突件/快照/回滚全原子写并显式 `E_WRITE`/`E_ROLLBACK`；规则文档同步。
+  * `618d865f`：SEP-018/062——`python-zero` 活跃面纳入 `specs/<NNN>-*/{spec,plan,tasks}.md`、支持 `python -c` 与 Windows `py` 启动器、新增历史规格冻结清单 `results/legacy-spec-python-docs.tsv`（36 件，未登记新规格不豁免）；R8.4 同步。
+  * `761c338d`：SEP-030／D15／SEP-036——停用归档 `p02_apply_blank.js`（执行即退出 2，禁止写库；JS 冻结清单 sha256 同步）；`CITATION.cff` 改多许可数组、`REUSE.toml` 拆分 `public/symbols/**` 第三方图标、新增 `LICENSES/LicenseRef-ThirdParty-Icons.txt` 与 NOTICE/README 归属说明。
+  * `a861c2f0`：090 B04/B07/B14/B15——空 SUMMARY／mulu／空候选池拒绿（数据错误）、`adopted` 缺 id 判失败、doc_shape 目录读取错误入硬问题。
+  * `7d92d6dd`：090 C01——`termbase::write::save` 写后自检失败自动回滚原快照（失败并入 `E_ROLLBACK`）；SEP-028 文档侧将术语登记流程统一为 TBX 唯一机器载体＋`sep termbase render` 视图。
+- 本批新增/修正后的关键判定：089 SEP-009、010、011、014、015、016、017、018、019、021、022、023、025、030、036、040、062 与 SEP-012 部分、SEP-013 部分、SEP-020 部分、SEP-028 部分（代码默认源与 `source_desc` 尚未切换，留待单列）；090 A11、B03、B06、B07、B13、B14、B15、B19、C01、C12、C14、D15 已修，B04 仍余 summary 目录读取错误吞并、D01 已修（N4）。
+- 残余（未在本轮完成，保留为开放/部分修）：SEP-013 引用式图片／srcset 与 link 远端口径；SEP-028 代码默认源与 `source_desc` 切 TBX（涉 TBX 字节与金样）；SEP-005／D06 发布物裁剪或预算裁定；SEP-006／D04 每日 job 缓存；D02 Windows gnullvm 发布腿；D09 逐 action 理由表；D12 `with.ref` 钉版校验；D18/D19；090 其余 A/B/C/D 开放项（A02 事务回滚、A04/A06/A09/A12/A13/A15/A16/A17/A18/A19/A20、B01/B05/B08…B12/B16/B17、C03/C05/C07/C08/C09/C11/C13/C15/C20/C21、D16 等）；C01 已补写后自检回滚（`check_after` 重复调用保持幂等）。
+- 回归：各批均通过 `cargo fmt --all -- --check`、`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code`（pre-push 钩子）；`cargo test --locked --lib` 最新 1668 passed／0 failed；fidelity／images／qchain／python-zero／standards／summary／mulu／doc_shape 等相关 golden 与单元测试通过；Python 环境仅用于作者本机查询，不进入仓内工具链。
