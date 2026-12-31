@@ -1,6 +1,6 @@
 # 学术翻译方法论
 
-**版本**：3.0.0｜**状态**：稳定参考基线（Agent Skill 形态）｜**日期**：2026-12-31｜**许可**：BSD-2-Clause；引用标准不复制标准原文
+**版本**：3.1.0｜**状态**：稳定参考基线（Agent Skill 形态）｜**日期**：2027-01-01｜**许可**：BSD-2-Clause；引用标准条款须逐字照录并注明出处（降级办法见 [CONTRIBUTING.md](../CONTRIBUTING.md) 第 1 节）
 
 本方法论是一套**可迁移的学术文档翻译方法论**：把 SEP-CN 项目在实践中形成的翻译哲学、流程、规范、质量监测与工程纪律，提炼为不依赖具体项目的参考基线。它面向的典型任务是：源文件为 PDF、AsciiDoc、PO/gettext 或其他结构化文本，最终交付中文 Markdown；文本类型为学术论文、专著章节、百科全书词条、研究报告与学术出版配套材料。
 
@@ -42,7 +42,11 @@
 1. **过程架构对齐 ISO 17100**：译前（项目规格、资源、准备）—译中（翻译、检查、修订、审阅、校对、最终验证）—译后（反馈、交付、维护）。
 2. **质量架构对齐 ISO 5060／MQM Core**：术语、准确性、语言规范、风格、地区惯例、受众适切、设计与标记七维；错误分 Critical／Major／Minor。
 3. **信息架构对齐 Diátaxis**：解释（为什么）、操作（怎么做）、参考（是什么）、模板（照着填）四类内容分开放置，避免把教程、规范和模板混写在同一文件。
-4. **打包对齐 Agent Skills 开放规范**：根目录只放 `SKILL.md`、人类说明、变更记录与许可；方法论分册统一放 `references/`，可填写模板放 `assets/templates/`；`SKILL.md` 只做触发、方向声明、任务路由与质量门摘要，细节按需加载，避免一次占用全部上下文。
+4. **打包对齐 Agent Skills 开放规范**：根目录只放 `SKILL.md`、人类说明、治理文档、变更记录、引用元数据、审计台账与许可文件；方法论分册统一放 `references/`，可填写模板放 `assets/templates/`，版本化提示词模板放 `assets/prompts/`，词表放 `assets/lexicon/`。
+
+   根目录现有 `README.md`、`CONTRIBUTING.md`、`RELEASING.md`、`SECURITY.md`、`CODE_OF_CONDUCT.md`、`CHANGELOG.md`、`CITATION.cff`、`REUSE.toml`、`AUDIT-*.md`、`LICENSE` 与 `LICENSES/`。
+
+   `SKILL.md` 只做触发、方向声明、任务路由与质量门摘要，细节按需加载，避免一次占用全部上下文。
 
 目录采用**数字前缀＋ASCII 短横线命名**，保证跨平台、可排序、可复制；正文一律中文。每个目录只承担一类职责，规则只在一处定义，其他文件引用而不复述。
 
@@ -50,20 +54,23 @@
 
 | 目录 | 职责 | 主要读者 | 对应 Diátaxis |
 | ---- | ---- | -------- | ------------- |
-| `references/00-guide/` | 阅读路径、适用范围、规范层级、快速起步 | 所有人 | 教程／解释 |
+| `references/00-guide/` | 阅读路径、适用范围、规范层级、快速起步、工作区与清理 | 所有人 | 教程／解释 |
 | `references/01-principles/` | 翻译哲学、指导原则、伦理与学术诚信 | 所有人，尤其项目负责人 | 解释 |
 | `references/02-project/` | 项目规格、角色、能力、风险 | 项目经理、项目负责人 | 操作／参考 |
 | `references/03-process/` | 端到端流程、接稿、准备、初译、审校、质评、定稿与维护 | 译者、审校者、项目经理 | 操作 |
-| `references/04-standards/` | 中文学术语体、语法句法、去欧化十六轴、多语互译、术语、人名、引文、标点数字、Markdown | 译者、审校者、编辑 | 参考 |
+| `references/04-standards/` | 中文学术语体、语法句法、去欧化十六轴、多语互译、术语、人名、引文、标点数字、Markdown、交换格式 | 译者、审校者、编辑 | 参考 |
 | `references/05-source-formats/` | 源格式保真总则与 PDF／AsciiDoc／PO 专章 | 译者、工程师 | 参考／操作 |
-| `references/06-quality/` | 质量模型、错误分类、度量阈值、一致性、稳定性、完备性 | 审校者、QA、项目经理 | 参考／操作 |
-| `references/07-tooling/` | 工具链、AI／机器翻译、检查与门禁 | 工程师、译者 | 操作／参考 |
+| `references/06-quality/` | 质量模型、错误分类、度量阈值、一致性、稳定性、完备性、统计与 MQM、LLM 评判与 QE | 审校者、QA、项目经理 | 参考／操作 |
+| `references/07-tooling/` | 工具链、AI／机器翻译、检查与门禁、LLM 工程治理、威胁模型 | 工程师、译者 | 操作／参考 |
+| `references/09-appendix/` | 术语表、检查清单、标准登记册、判例库、许可证矩阵、证据登记册 | 所有人 | 参考 |
 | `assets/templates/` | 翻译简报、询问记录、术语条目、风格决策、审校报告、评分卡、缺陷日志、签收单、任务书、四件套、去欧化核对单、JSONL 账本、交换导出记录 | 所有人 | 模板 |
-| `references/09-appendix/` | 术语表、检查清单、标准登记册、判例库 | 所有人 | 参考 |
+| `assets/prompts/` | 6 件版本化提示词模板：前置调研、step1 忠实初译、step2 语言优化、review 锚定核对、QA 检查、评判错误跨度 | 译者、工程师 | 模板 |
+| `assets/lexicon/` | 中文 AI 味词表与去欧化模式词表（TSV） | 译者、审校者 | 参考 |
+| `scripts/` | 只读检查脚本与检查器参考：错误码、级别、退出码、JSON 结构、参数 | 工具维护者、工程师 | 参考 |
 
 ### 4.1 文件索引
 
-以下路径相对本文件所在的 `references/` 目录；模板以 `../assets/templates/` 的相对形式给出。
+以下路径相对本文件所在的 `references/` 目录；模板、提示词与词表以 `../assets/`、脚本以 `../scripts/` 的相对形式给出。
 
 **总览与指南**
 
@@ -77,7 +84,7 @@
 
 * [01-principles/00-translation-philosophy.md](01-principles/00-translation-philosophy.md)：翻译哲学与忠实度模型。
 * [01-principles/01-guiding-principles.md](01-principles/01-guiding-principles.md)：十二项指导原则。
-* [01-principles/02-ethics-and-integrity.md](01-principles/02-ethics-and-integrity.md)：伦理、版权、AI 披露与学术诚信。
+* [01-principles/02-ethics-and-integrity.md](01-principles/02-ethics-and-integrity.md)：伦理、版权与学术诚信。
 
 **项目**
 
@@ -123,6 +130,7 @@
 * [06-quality/04-stability-and-reproducibility.md](06-quality/04-stability-and-reproducibility.md)：稳定性与可复现。
 * [06-quality/05-completeness-and-closure.md](06-quality/05-completeness-and-closure.md)：完备性与闭合。
 * [06-quality/06-statistics-and-mqm.md](06-quality/06-statistics-and-mqm.md)：抽样置信区间、样本量、评分者间信度与 MQM 公式对齐。
+* [06-quality/07-llm-judge-and-qe.md](06-quality/07-llm-judge-and-qe.md)：LLM 评判与 QE（质量估计）的使用规范。
 
 **工具**
 
@@ -148,6 +156,24 @@
 * [../assets/templates/11-inquiry-record.md](../assets/templates/11-inquiry-record.md)：第 0 步开工询问记录。
 * [../assets/templates/12-exchange-export.md](../assets/templates/12-exchange-export.md)：TBX／XLIFF／TMX 导出、校验与回写记录。
 
+**提示词与词表**（版本化，随方法论一同维护）
+
+* [../assets/prompts/01-pre-research.md](../assets/prompts/01-pre-research.md)：前置调研提示词。
+* [../assets/prompts/02-step1-faithful-draft.md](../assets/prompts/02-step1-faithful-draft.md)：step1 忠实初译提示词。
+* [../assets/prompts/03-step2-language-optimization.md](../assets/prompts/03-step2-language-optimization.md)：step2 语言优化提示词。
+* [../assets/prompts/04-review-anchored-check.md](../assets/prompts/04-review-anchored-check.md)：review 锚定核对提示词。
+* [../assets/prompts/05-qa-check.md](../assets/prompts/05-qa-check.md)：QA 检查提示词。
+* [../assets/prompts/06-judge-error-spans.md](../assets/prompts/06-judge-error-spans.md)：评判错误跨度提示词。
+* [../assets/lexicon/ai-flavor-zh.tsv](../assets/lexicon/ai-flavor-zh.tsv)：中文 AI 味词表（TSV）。
+* [../assets/lexicon/deeuro-patterns-zh.tsv](../assets/lexicon/deeuro-patterns-zh.tsv)：中文去欧化模式词表（TSV）。
+
+**脚本**（全部只读、离线）
+
+* 源仓 `scripts/README.md`：检查器参考：错误码、级别、退出码、JSON 结构、参数。
+* 源仓 `scripts/validate_skill.py`：只读校验 skill 结构、frontmatter、链接闭包、版本一致性与卫生。
+* 源仓 `scripts/check_output.py`：只读检查交付物 Markdown。
+* 源仓 `scripts/check_ledger.py`：只读校验 LLM 账本与去欧化核对单。
+
 **附录**
 
 * [09-appendix/00-glossary.md](09-appendix/00-glossary.md)：本方法论使用的术语。
@@ -155,15 +181,16 @@
 * [09-appendix/02-standards-register.md](09-appendix/02-standards-register.md)：外部标准登记与版本状态。
 * [09-appendix/03-casebook.md](09-appendix/03-casebook.md)：常见失败模式与判例。
 * [09-appendix/04-license-matrix.md](09-appendix/04-license-matrix.md)：工具与模型许可证矩阵、交付合规。
+* [09-appendix/05-evidence-register.md](09-appendix/05-evidence-register.md)：证据登记册。
 
 ## 5. 如何采用
 
 ### 5.1 最小采用（单篇论文或短文档）
 
-1. 先向委托方逐项询问读者、用途、范围、质量等级、语域、术语与专名、引文与译注、交付格式、审校配置、验收判据，并写询问记录；未答项标 `[待确认]`，不得默认。
+1. 先向委托方逐项询问读者、用途、范围、质量等级、语域、许可、保密、AI、署名、术语与专名、引文与译注、交付格式、审校配置、验收判据，并写询问记录；未答项标 `[待确认]`，不得默认。
 2. 复制 `../assets/templates/00-translation-brief.md`，按询问记录填写读者、用途、范围、验收判据、质量等级。
 3. 读 `00-guide/03-quickstart.md`，按其中的步骤跑一遍。
-4. 至少执行：源审计、初译自检、双语修订、Markdown 检查、交付签收。
+4. 至少执行：源审计、初译自检、双语修订、P8 放行（可简化评分）、Markdown 检查、交付签收。
 5. 一切中间产物放 `.work/`，按 [00-guide/04-workspace-and-cleanup.md](00-guide/04-workspace-and-cleanup.md) 管理；完成后清理，只保留最终中文 Markdown 与可选的完成报告。
 
 ### 5.2 完整采用（专著、词条库、长期项目）
@@ -182,14 +209,14 @@
 本 skill 根目录的 `.gitignore` 已排除 `.work/`、源文件副本、提取物、分段表、草稿、审校记录、日志与缓存。规则正文见 [00-guide/04-workspace-and-cleanup.md](00-guide/04-workspace-and-cleanup.md)。核心口径：
 
 * 中间产物只进 `.work/`，不进 Git；不得 `git add -f`。
-* 完成后按任务书与四件套判定，标记 `done`，删除 `.work/` 与一切非交付物。
+* 完成后按任务书与四件套判定，在进度板标记 12 态之一：交付签收后为 `delivered`；删除 `.work/` 与一切非交付物，进入维护后为 `maintained`。
 * 默认只保留 `output/` 中的最终中文 Markdown；需要审计时保留一页 `COMPLETION.md`。
 * 法律、许可、合同、作者确认等文件存项目档案，不存 `.work/`，也不随临时区删除。
 
 ### 5.4 采用后的版本管理
 
 * 复制本 skill 时保留 `SKILL.md`、`README.md` 与版本号；项目内修改写入项目自己的 `.work/decisions/`，不要静默改方法论文本。
-* 项目简报应写明“采用本方法论 vX.Y，裁剪项见附录 A，偏离项见附录 B”。
+* 项目简报应写明“采用本方法论 vX.Y，裁剪项与偏离项见简报第 7 节”。
 * 方法论升级时，项目按 `06-quality/04-stability-and-reproducibility.md` 做影响分析，不自动追随最新版。
 
 ## 6. 规范用语与“符合”的含义
@@ -205,13 +232,9 @@
 
 ## 7. 版本与变更
 
-本方法论采用语义化版本：
+本方法论采用语义化版本（SemVer 2.0.0）。升版条件以根目录 [CONTRIBUTING.md](../CONTRIBUTING.md) 第 2 节第 4 条为准，要点：主版本对应方法论结构或对译者硬性要求的不兼容变更；次版本对应新增章节、模板、指标、工具能力，以及工具契约的向后不兼容变更（须写明迁移办法）；修订号对应文字澄清、链接修复与判例补充。
 
-* **主版本**：规范层级、错误分类、质量模型、放行规则或目录结构发生不兼容变更。
-* **次版本**：新增章节、模板字段或指标，向后兼容。
-* **修订号**：文字澄清、链接修复、判例补充，不改变要求。
-
-变更记录见 skill 根目录的 [CHANGELOG.md](../CHANGELOG.md)；本文件不再复制变更表，避免两处漂移。当前版本为 3.0.0（2026-12-31），主要变更：新增交换格式与翻译记忆、LLM 工程治理、统计与 MQM 对齐、许可证矩阵、威胁模型五章；脚本加固与测试；文档一致性修订；标准登记册更新。
+变更记录见 skill 根目录的 [CHANGELOG.md](../CHANGELOG.md)；本文件不再复制变更表，避免两处漂移。当前版本为 3.1.0（2027-01-01），主要变更：新增 LLM 评判与 QE 规范、证据登记册、标准条款照录、六件提示词模板与两份词表；检查器扩展（体例硬判、守恒、双语、术语、密度、词表）；退出码与 JSON 对齐；账本升级 v3 与校验器；错误分类与指标扩充（M-34…M-41）；全部 AI 披露与登记条款移除。
 
 变更控制遵循 `00-guide/02-normative-hierarchy.md`：影响要求的修改应留下决策记录；仅文字修订可直接提交，但须在提交信息中说明。
 

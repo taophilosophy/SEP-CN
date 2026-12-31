@@ -26,7 +26,7 @@
 | RedPen | Apache-2.0 | 保留声明 | Java |
 | alex／write-good／cspell | MIT | 保留声明 | Node |
 | typos | MIT／Apache-2.0 | 保留声明 | Rust |
-| autocorrect | MIT | 保留声明 | Rust；CJK 空格与标点 |
+| autocorrect | MIT | 保留声明 | Rust；CJK 空格与标点；**含 1 处 unsafe（halfwidth.rs），未声明 forbid(unsafe_code)** |
 | OmegaT | GPL-3.0 | 分发衍生作品须 GPL | CAT；TMX／XLIFF／TBX |
 | Weblate | GPL-3.0 | 分发衍生作品须 GPL | 自托管平台 |
 | Translate Toolkit | GPL-2.0-or-later | 分发衍生作品须 GPL | 格式转换 |
@@ -34,13 +34,18 @@
 | LibreTranslate | AGPL-3.0 | 网络服务也触发开源义务 | 自托管 MT |
 | Argos Translate | MIT 或 CC0 | 保留声明 | 离线 MT |
 | CTranslate2 | MIT | 保留声明 | 推理引擎 |
-| BabelDOC／PDFMathTranslate | AGPL-3.0 | 网络服务触发开源义务 | PDF 翻译；商用评估 |
+| BabelDOC／PDFMathTranslate | AGPL-3.0 | 网络服务触发开源义务 | PDF 翻译；BabelDOC 主语言已为 Rust；只宜作独立外部进程 |
 | Docling | MIT | 保留声明 | 文档解析 |
 | MinerU | Apache-2.0＋附加条款 | 超规模商用需单独许可 | 注意附加条款 |
 | Marker | 代码 Apache-2.0；权重 OpenRAIL-M | 模型许可单独评估 | 权重限制 |
-| COMET／MetricX | 代码许可证与模型许可证可能不同 | 按模型核验 | 评估指标；不作发布门 |
+| COMET | 代码 Apache-2.0；wmt22-comet-da 权重 Apache-2.0；CometKiwi／XCOMET 权重 CC-BY-NC-SA-4.0 | 非商业权重不得商用；XCOMET 商用须联系 Unbabel 授权 | 评估指标；不作发布门 |
+| MetricX-24 | 代码 Apache-2.0；权重模型卡标注 Apache-2.0 | 保留声明 | 评估指标 |
+| sacreBLEU | Apache-2.0 | 保留声明 | 评估；含显著性检验 |
+| GEMBA | CC-BY-SA-4.0 | 保留声明；需 API | LLM 评判 |
+| OpenXLIFF | EPL-1.0 | 保留声明 | XLIFF 1.2／2.0／2.1／2.2 校验 |
+| Weblate／Translate Toolkit | GPL-3.0 | 分发衍生作品须 GPL | QA 检查项与 pofilter 规则可借鉴 |
 
-> 以上为常见项目的公开许可证概览，检索日 2026-12-31；使用前须核对具体版本与 LICENSE 文件。
+> 以上为常见项目的公开许可证概览，检索日 2027-01-01；使用前须核对具体版本与 LICENSE 文件。
 
 ## 3. 模型许可证风险
 
@@ -50,6 +55,7 @@
 | 非商业 | CC-BY-NC | 不得商用、不得用于付费出版 | 仅内部研究；或换模型 |
 | OpenRAIL | 带使用限制 | 用途限制、下游义务 | 逐条核对允许用途 |
 | 自定义／研究许可 | 仅研究、仅非商业 | 高风险 | 法务确认；默认不用 |
+| 地域与月活限制 | Hunyuan-MT（Tencent Hunyuan Community License）；Hy-MT（TENCENT HY COMMUNITY LICENSE，须分别登记） | 排除欧盟、英国、韩国；月活超 1 亿须另行许可；输出不得用于训练其他模型 | 逐项登记；不得混用两仓条款 |
 | 商业 API | 服务条款 | 数据保留、训练使用、输出归属 | 评估 DPA；保密材料不上传 |
 
 ## 4. 交付合规
@@ -69,3 +75,13 @@
 * [ ] 交付物保留署名、许可与出处。
 * [ ] 第三方声明与 SBOM（如适用）已生成。
 * [ ] 许可证结论有凭证（许可全文、检索日期、法务意见）。
+
+## 6. 许可证警示表
+
+| 警示 | 对象 | 规则 |
+| ---- | ---- | ---- |
+| 网络服务触发开源义务 | AGPL 工具（BabelDOC、PDFMathTranslate、LibreTranslate） | 只作独立外部进程调用，不链接、不改写；评估商用影响 |
+| 非商业权重 | COMET 的 CometKiwi／XCOMET 权重（CC-BY-NC-SA-4.0） | 学术非商用；商用前取得授权或换权重；wmt22-comet-da 为 Apache-2.0 |
+| 地域与月活限制 | Hunyuan-MT 与 Hy-MT（两份不同的自定义许可） | 分别登记；确认使用地域与规模；输出不得训练其他模型 |
+| 含 unsafe 的 Rust 工具 | autocorrect（MIT，含 1 处 unsafe） | 只作外部 CLI 调用；若宿主项目禁用 unsafe，不得直接链接其 crate |
+| 无许可证文件 | immersive-translate/prompts、LTAC-Global/TBX-Basic_dialect | 只可参考做法，不得复制代码或数据 |

@@ -182,7 +182,7 @@
 
 * 翻译记忆（TM）只能作**候选**，不能作权威底稿。
 * 使用 TM 时，逐段核对源文与语境；不得因为“匹配度高”就直接采用。
-* 既往译文同样只能作参考；不得把旧译文当修改底稿。**例外**：仅当任务书明确为“修订旧译”而非“重新翻译”，且已登记底稿版本、授权与修订范围时，旧译方可作为修订底稿；仍须逐段对照源文，旧译中的错误不得沿袭。
+* 既往译文同样只能作参考；不得把旧译文当修改底稿。**例外**：仅当翻译简报明确登记为“修订旧译”而非“重新翻译”，并写明底稿版本、授权与修订范围时，旧译方可作为修订底稿；仍须逐段对照源文，旧译中的错误不得沿袭。
 * 若项目是修订旧译，应在简报中写明“底稿版本、修订范围、谁授权”，并仍然逐段对照源文。
 
 零信任原则不反对利用 TM，反对的是“因为以前这么译，所以现在也这么译”而不核对。
@@ -194,7 +194,7 @@
 * **PDF**：提取文本与版面；判断是否需要 OCR；重建阅读顺序；处理连字、软连字符、页眉页脚、脚注、表格、公式。见 [05-source-formats/01-pdf.md](../05-source-formats/01-pdf.md)。
 * **AsciiDoc**：展开 include；解析 document header、attributes、条件指令；映射节、列表、提示块、表格、脚注、xref。见 [05-source-formats/02-asciidoc.md](../05-source-formats/02-asciidoc.md)。
 * **PO**：读取 header、msgctxt、plural、placeholder；标记 fuzzy、obsolete、untranslated；建立 key map。见 [05-source-formats/03-po-gettext.md](../05-source-formats/03-po-gettext.md)。
-* **其他**：DOCX、HTML、EPUB、LaTeX 按结构解析；保留标题、列表、表格、脚注、链接、公式。各格式的最小处理规则与已知风险见 [05-source-formats/00-general-and-fidelity.md](../05-source-formats/00-general-and-fidelity.md) §6。
+* **其他**：DOCX、HTML、EPUB、LaTeX 按结构解析；保留标题、列表、表格、脚注、链接、公式。各格式的最小处理规则与已知风险见 [05-source-formats/00-general-and-fidelity.md](../05-source-formats/00-general-and-fidelity.md) §8.1。
 
 预加工产物应可复算：同一源文件、同一工具版本、同一配置，产生同一输出。预加工脚本与配置应记录版本。
 

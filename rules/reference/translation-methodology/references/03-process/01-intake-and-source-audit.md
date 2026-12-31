@@ -19,7 +19,7 @@
 11. **质量等级与验收判据**：Q-A／Q-B／Q-C；Critical、Major、术语一致率、完备性等可执行判据。
 12. **语域与风格**：R1 严格学术／R2 学术／R3 半通俗／R4 政策／R5 内部；称谓、人称、句长、译注密度。
 13. **审校配置与独立性**：谁初译、谁修订、谁审阅、是否独立、单人项目如何补偿。
-14. **交付格式、AI 使用与署名**：Markdown 方言、PDF／AsciiDoc／PO 处理、AI 披露与署名方式；既有译文是否只作译后对照。
+14. **交付格式、AI 使用与署名**：Markdown 方言、PDF／AsciiDoc／PO 处理、是否允许使用 AI 及数据边界、署名方式；既有译文是否只作译后对照。
 
 任何一项无法回答，先问，不猜；未回答项标 `[待确认]` 并阻塞，不得用“业界惯例”或默认值代填。回答写入 `.work/brief/inquiry.md`（模板见 [assets/templates/11-inquiry-record.md](../../assets/templates/11-inquiry-record.md)），作为简报附件。
 
@@ -161,7 +161,7 @@
 
 ## 6. 源审计记录
 
-源审计记录存放在 `.work/source/`，是中间产物，**不入 Git**；完成后按 [00-guide/04-workspace-and-cleanup.md](../00-guide/04-workspace-and-cleanup.md) 压缩进完成报告或随临时区删除。记录至少含：
+源审计记录存放在 `.work/brief/`（`.work/source/` 只放原始物），是中间产物，**不入 Git**；完成后按 [00-guide/04-workspace-and-cleanup.md](../00-guide/04-workspace-and-cleanup.md) 压缩进完成报告或随临时区删除。记录至少含：
 
 ```text
 项目：<名称>

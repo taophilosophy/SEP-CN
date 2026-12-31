@@ -16,6 +16,10 @@
 
 不需要每层都用“专业工具”。小项目可以用文本编辑器＋表格＋脚本完成；关键是每层有记录、可复核。
 
+CJK 排版只作外部 CLI 调用的备选：autocorrect（Rust，MIT，含 1 处 unsafe）、zhlint（MIT）、pangu.js（MIT）、OpenCC（Apache-2.0，繁简）、jieba-rs（MIT，分词）
+
+。评估工具：sacreBLEU（Apache-2.0）、COMET（权重许可分化）、MetricX-24（Apache-2.0）、GEMBA（CC-BY-SA-4.0）。交换格式校验：OpenXLIFF（EPL-1.0）、Okapi、Translate Toolkit。许可证与警示见 [09-appendix/04-license-matrix.md](../09-appendix/04-license-matrix.md)。
+
 ## 2. 选型判据
 
 按以下顺序评估：

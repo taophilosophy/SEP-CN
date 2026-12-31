@@ -1,17 +1,17 @@
-# 去欧化语义轴核对单（模板）
+# 去欧化十六轴核对单（模板）
 
-> 复制到项目 `.work/` 填写，与译文正文同批存档。正文改动后须重填并更新 `text_sha256`。
+> 复制到项目 `.work/` 填写，与译文正文同批存档。正文改动后须重填并更新 `text_sha256`。字段名与 [04-standards/07-deeuropeanization-axis.md](../../references/04-standards/07-deeuropeanization-axis.md) §6 的 JSON 同名；校验运行 `scripts/check_ledger.py --kind checklist`。
 
 ## 基本信息
 
 | 字段 | 填写 |
 | ---- | ---- |
+| `schema` | `deeuropeanization-checklist/v1` |
 | 文档路径 `doc` | `output/…` |
 | 正文 `text_sha256` | UTF-8，去掉 BOM 与末尾换行后计算 |
-| 审校者（reviewer） | |
-| 核对日期 `reviewed_at` | YYYY-MM-DD |
 | 源语 → 目标语 | 如 en → zh-Hans（`source_lang`／`target_lang`） |
 | 提示词版本／哈希 | `prompt_version`／`prompt_sha256`（可选） |
+| 核对日期 `reviewed_at` | YYYY-MM-DD |
 
 ## 逐轴核对（D-1…D-16）
 

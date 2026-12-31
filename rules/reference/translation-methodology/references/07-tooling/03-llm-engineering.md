@@ -1,6 +1,6 @@
 # LLM 工程治理：内容寻址账本、重试、预算与注入
 
-**定位**：本文件规定 LLM 辅助初译的工程机制：内容寻址账本、失败语义、重试与幂等、令牌／成本预算、上下文注入预算。使用边界与披露见 [AI 与机器翻译](01-ai-and-machine-translation.md)；账本模板见 [assets/templates/10-llm-jsonl-ledger.md](../../assets/templates/10-llm-jsonl-ledger.md)。
+**定位**：本文件规定 LLM 辅助初译的工程机制：内容寻址账本（v3）、失败语义、重试与幂等、令牌／成本预算、上下文注入预算。使用边界与流程纪律见 [AI 与机器翻译](01-ai-and-machine-translation.md)；账本模板见 [assets/templates/10-llm-jsonl-ledger.md](../../assets/templates/10-llm-jsonl-ledger.md)；校验器见 `scripts/check_ledger.py`。
 
 ## 1. 设计原则
 
@@ -10,8 +10,9 @@
 4. **成本可控**：项目级与章节级令牌／费用预算；超预算硬停，需批准后继续。
 5. **注入有界**：术语、上下文、TM 命中都有条数／token 上限；超预算截断并记录。
 6. **可复现**：源段、提示词、模型、参数、术语快照均有哈希；同输入同配置产生同输出。
+7. **一行一段**：同一段只占一行，重试在原行递增 `attempt` 并更新 `error_class`，历史写入批次日志，不新增重复行。
 
-## 2. 内容寻址账本
+## 2. 内容寻址账本（`llm-ledger/v3`）
 
 ### 2.1 主键
 
@@ -30,40 +31,47 @@ key = SHA-256(canonical_json({
 }))
 ```
 
-同一 `key` 只允许一条成功记录；重复运行命中缓存时复用 `output_sha256`，不重复调用模型。
+同一 `key` 只允许一条成功记录；重复运行命中缓存时复用 `output_sha256`，不重复调用模型。记录中必须写入 `params`、`target_lang`、`context_sha256`，否则 `key` 不可复算，校验器判为失败。
 
 ### 2.2 段落对象字段
 
 | 字段 | 类型 | 说明 |
 | ---- | ---- | ---- |
-| `schema` | 字符串 | `llm-ledger/v2` |
+| `schema` | 字符串 | `llm-ledger/v3` |
 | `key` | 字符串 | 内容寻址主键（见 §2.1） |
 | `id` | 整数 | 连续段落编号，从 1 开始 |
-| `kind` | 字符串 | `heading`／`body`／`quote`／`list`／`table`／`formula`／`code`／`note`／`bib`／`link` |
+| `kind` | 字符串 | 封闭枚举：`heading`／`body`／`quote`／`list`／`table`／`formula`／`code`／`note`／`bib`／`link` |
 | `mechanical` | 布尔 | 机械段为 true（可 `step1 = step2`）；正文段为 false |
 | `source` | 对象 | `path`／`lines`／`sha256`／`lang` |
+| `target_lang` | 字符串 | 目标语言 BCP 47 标签（如 `zh-Hans`） |
 | `step1` | 字符串 | 忠实初译 |
 | `step2` | 字符串 | 语言优化稿 |
-| `review` | 对象 | `verdict`／`issues`／`reviewer`／`evidence` |
+| `review` | 对象 | `verdict`（`pass`／`issues`）／`issues`／`reviewer`／`evidence` |
 | `status` | 字符串 | `pending`／`ok`／`failed`／`skipped` |
-| `attempt` | 整数 | 尝试次数；从 1 开始 |
+| `attempt` | 整数 | 尝试次数；从 1 开始；重试原地递增 |
 | `error_class` | 字符串 | `none`／`timeout`／`rate_limit`／`server`／`invalid_output`／`schema`／`budget` |
+| `skip_reason` | 字符串 | `status = skipped` 时必填理由；否则为空 |
 | `output_sha256` | 字符串 | `step2` 规范化文本哈希 |
 | `prompt_sha256` | 字符串 | 本批提示词模板哈希 |
 | `model` | 字符串 | 模型标识与版本 |
+| `params` | 对象 | `temperature`／`top_p`／`max_tokens` |
 | `terms_sha256` | 字符串 | 术语快照哈希 |
+| `context_sha256` | 字符串 | 注入上下文哈希 |
 | `cost` | 对象 | `input_tokens`／`output_tokens`／`currency`／`amount`（可选） |
 
-`source_en` 为旧字段名，v3 起改为 `source` + `source.lang`；读取旧账本时兼容映射，写新账本只用新字段。
+`source_en` 为 v2 旧字段名，读取时映射为 `source`＋`source.lang`；v2 记录缺 `params`、`target_lang`、`context_sha256`，读取时按 `null` 处理但不参与主键复算；写新账本只用 v3 字段。
 
 ### 2.3 守恒与校验
 
-* 段落数等于源段数；`id` 连续；`key` 与 `source.sha256` 可复算。
+* 段落数等于源段数；`id` 连续；`key` 可按 §2.1 复算。
 * 标记守恒：强调、链接、脚注键、数学定界符在 `step1`／`step2`／成稿间计数与位置守恒。
-* 正文段 `step2` 与 `step1` 的规范化编辑距离达到项目阈值（由试金石定）；机械段可相等。
+* 正文段 `step2` 与 `step1` 的规范化编辑距离应在项目阈值区间（默认 ≥ 0.02 且 ≤ 0.6）；低于下限视为未实质优化，高于上限须复核是否改写过度；机械段可相等。
 * `review.verdict` 为 `pass`，或 `issues` 全部处置并留痕。
 * `compose` 连续两次运行结果逐字节相同；二次运行空 diff。
-* `status = failed` 的段落不得进入 compose；必须重试成功或标记跳过并说明。
+* `status = failed` 的段落不得进入 compose；必须重试成功，或改为 `skipped` 并写明 `skip_reason`。
+* `status = skipped` 的段落必须含非空 `skip_reason`。
+
+`scripts/check_ledger.py` 只读校验上述结构与哈希（字段、枚举、连续性、主键复算、守恒计数），不替人判断语义。
 
 ## 3. 失败语义、重试与幂等
 
@@ -82,7 +90,7 @@ key = SHA-256(canonical_json({
 
 * 仅对 `timeout`／`rate_limit`／`server` 自动重试；最大次数（默认 3）与退避上限（默认 60 秒）写入批次配置。
 * 指数退避＋抖动；不得固定间隔狂刷。
-* 每次重试写入账本 `attempt` 与 `error_class`；不得覆盖历史。
+* 每次重试原地递增 `attempt` 并更新 `error_class`，历史写入批次日志；一行一段，不新增重复行，不覆盖成功记录。
 * `invalid_output`／`schema` 不得原样重试；须先修提示词或解析器，并升提示词版本。
 * 失败段落隔离：不影响同批其他段落；批次结束时汇总失败清单。
 
@@ -119,6 +127,7 @@ key = SHA-256(canonical_json({
 ## 5. 上下文注入预算
 
 * 每段只注入：当前节相关术语（默认 ≤30 条）、专名（默认 ≤20 条）、前后各 1 段上下文、TM 命中（默认 ≤3 条）。
+* 每次调用最多约 5 段；先给全文或全文摘要，再分块。
 * 注入内容哈希写入 `context_sha256`；变更注入即变更账本主键。
 * 超预算时按优先级截断：必需术语 > 专名 > 当前段上下文 > TM 候选；截断记录写入批次报告。
 * 不注入：第三方全文摘要、未核对旧译文、无关章节、含保密信息的材料。
@@ -132,7 +141,7 @@ key = SHA-256(canonical_json({
 
 ## 7. 检查清单
 
-* [ ] 账本 `schema`、`key`、`source`、`status`、`attempt`、`error_class`、`output_sha256` 字段齐全。
+* [ ] 账本 `schema`、`key`、`source`、`target_lang`、`params`、`status`、`attempt`、`error_class`、`skip_reason`、`output_sha256`、`context_sha256`、`terms_sha256` 字段齐全。
 * [ ] 同一 `key` 无重复成功记录；缓存命中可复算。
 * [ ] 失败段已分类、重试或跳过并留痕；未进入 compose。
 * [ ] 重试策略、最大次数、退避上限已写入批次配置。
@@ -141,3 +150,4 @@ key = SHA-256(canonical_json({
 * [ ] 注入内容有哈希与条数上限；截断已记录。
 * [ ] `compose` 二次运行空 diff；正文手改已重建账本。
 * [ ] 试金石与固定样本回归通过。
+* [ ] `scripts/check_ledger.py` 校验通过。

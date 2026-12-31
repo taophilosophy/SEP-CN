@@ -1,6 +1,8 @@
 # 质量评分卡模板
 
-**说明**：用于按七维记录错误、计算加权密度并判定 pass／conditional／fail。错误分类见 [06-quality/01-error-typology.md](../../references/06-quality/01-error-typology.md)；公式与阈值见 [06-quality/02-metrics-and-thresholds.md](../../references/06-quality/02-metrics-and-thresholds.md)。执行期间放 `.work/qa/`，**不入 Git**；完成后清理或压缩。
+**说明**：用于按七维记录错误、计算加权密度并判定 pass／conditional／fail。错误分类见 [06-quality/01-error-typology.md](../../references/06-quality/01-error-typology.md)。
+
+公式与阈值见 [06-quality/02-metrics-and-thresholds.md](../../references/06-quality/02-metrics-and-thresholds.md)；执行期间放 `.work/qa/`，**不入 Git**，完成后清理或压缩。
 
 ## 1. 基本信息
 
@@ -36,10 +38,12 @@
 | 地区惯例 Locale | 1 | | | | |
 | 合计 | — | | | | |
 
+维度权重抄自指标表 §4.1；项目调整权重须在简报写明，不得在评估后临时调整。
+
 ## 4. 加权扣分
 
 ```text
-严重度乘数：Critical 10；Major 3；Minor 1
+严重度乘数（抄自指标表 §4.2）：Critical 10；Major 3；Minor 1
 P = Σ (错误数 × 维度权重 × 严重度乘数)
 D = P / (N / 1000)
 ```
@@ -60,7 +64,7 @@ D = P / (N / 1000)
 
 | ID | 位置 | 描述 | 维度 | 处置 |
 | -- | ---- | ---- | ---- | ---- |
-| C-001 | | | | |
+| CRT-001 | | | | |
 
 Critical 必须逐条列出；数量不为 0 时，结论直接 fail，不论 D 多少。
 
@@ -77,7 +81,7 @@ Critical 必须逐条列出；数量不为 0 时，结论直接 fail，不论 D 
 | Markdown 检查 | | 按指标表 | |
 | 出版编校差错率 | | 按指标表 | |
 
-默认阈值见 [06-quality/02-metrics-and-thresholds.md](../../references/06-quality/02-metrics-and-thresholds.md) §2；本表不复制数字，避免漂移。
+第 3、4 节的权重与乘数抄自 [06-quality/02-metrics-and-thresholds.md](../../references/06-quality/02-metrics-and-thresholds.md) §4，冲突时以指标表为准；第 6 节阈值不复制数字，按指标表 §2 填写。
 
 ## 7. 结论
 

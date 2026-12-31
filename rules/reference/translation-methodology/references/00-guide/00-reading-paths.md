@@ -18,7 +18,7 @@
 4. [02-project/00-project-specification.md](../02-project/00-project-specification.md)：翻译简报。
 5. [02-project/01-roles-and-risk.md](../02-project/01-roles-and-risk.md)：角色与风险。
 6. [06-quality/02-metrics-and-thresholds.md](../06-quality/02-metrics-and-thresholds.md)：质量等级与放行线。
-7. [assets/templates/00-translation-brief.md](../../assets/templates/00-translation-brief.md)、[assets/templates/06-delivery-signoff.md](../../assets/templates/06-delivery-signoff.md)：两张必须填的表。
+7. [assets/templates/00-translation-brief.md](../../assets/templates/00-translation-brief.md)、[assets/templates/06-delivery-signoff.md](../../assets/templates/06-delivery-signoff.md)：首先必填的两张表（其余三项见 [01-scope-and-tailoring.md](01-scope-and-tailoring.md) §6）。
 
 ### 2.2 译者
 
@@ -27,7 +27,7 @@
 3. [03-process/00-workflow.md](../03-process/00-workflow.md)：自己在流程中的位置。
 4. [03-process/01-intake-and-source-audit.md](../03-process/01-intake-and-source-audit.md) 与 [03-process/02-preparation.md](../03-process/02-preparation.md)：开工前必须做的事。
 5. [03-process/03-drafting.md](../03-process/03-drafting.md)：初译与自检。
-6. [04-standards/00-register.md](../04-standards/00-register.md) 至 [04-standards/08-target-language-and-chinglish.md](../04-standards/08-target-language-and-chinglish.md)：写作、去欧化与交付规范（目标语非汉语时重点读 08）。
+6. [04-standards/00-register.md](../04-standards/00-register.md) 至 [04-standards/09-exchange-formats.md](../04-standards/09-exchange-formats.md)：写作、去欧化与交付规范（目标语非汉语时重点读 08）。
 7. [05-source-formats/](../05-source-formats/) 中与源格式对应的那一章。
 8. [09-appendix/01-checklists.md](../09-appendix/01-checklists.md)：初译自检清单。
 
@@ -51,7 +51,7 @@
 ### 2.5 单人项目（一人兼任全部角色）
 
 1. 先读 2.1 与 2.2 的路径。
-2. 必读 [02-project/01-roles-and-risk.md](../02-project/01-roles-and-risk.md) 第 4 节“独立性与单人项目的补偿”。
+2. 必读 [02-project/01-roles-and-risk.md](../02-project/01-roles-and-risk.md) 第 4 节“审校独立性”（单人项目的补偿见同节）。
 3. 必读 [03-process/04-review.md](../03-process/04-review.md) 第 6 节“同人复核的限制”。
 4. 在简报中如实登记“单人项目”，不得在交付物中声称“独立双审”。
 
@@ -75,7 +75,7 @@
 | Markdown 格式问题 | [04-standards/06-markdown-output.md](../04-standards/06-markdown-output.md) | [07-tooling/02-checks-and-gates.md](../07-tooling/02-checks-and-gates.md) |
 | 质量评估与放行 | [06-quality/02-metrics-and-thresholds.md](../06-quality/02-metrics-and-thresholds.md) | [03-process/05-quality-evaluation.md](../03-process/05-quality-evaluation.md) |
 | 用 AI 辅助翻译 | [07-tooling/01-ai-and-machine-translation.md](../07-tooling/01-ai-and-machine-translation.md) | [01-principles/02-ethics-and-integrity.md](../01-principles/02-ethics-and-integrity.md) |
-| 交付后被指出错误 | [06-quality/05-completeness-and-closure.md](../06-quality/05-completeness-and-closure.md) | [09-appendix/03-casebook.md](../09-appendix/03-casebook.md) |
+| 交付后被指出错误 | [06-finalization-and-maintenance.md](../03-process/06-finalization-and-maintenance.md) | [09-appendix/03-casebook.md](../09-appendix/03-casebook.md) |
 
 ## 4. 三种时间预算的读法
 
@@ -84,7 +84,7 @@
 * 读 [README](../README.md) 第 1、2、5 节。
 * 读 [03-quickstart.md](03-quickstart.md)。
 * 填一张最小翻译简报（[assets/templates/00-translation-brief.md](../../assets/templates/00-translation-brief.md)）。
-* 读 [09-appendix/01-checklists.md](../09-appendix/01-checklists.md) 的“开工前”与“交付前”两节。
+* 读 [09-appendix/01-checklists.md](../09-appendix/01-checklists.md) 的“开工前”与“10. 交付与清理”两节。
 
 ### 4.2 两小时：能独立完成一篇短文档
 
@@ -110,7 +110,8 @@
 * [06-quality/04-stability-and-reproducibility.md](../06-quality/04-stability-and-reproducibility.md)：只有做批量或长期维护时才需要。
 * [07-tooling/00-toolchain.md](../07-tooling/00-toolchain.md)：工具选型时再读。
 * [04-standards/07-deeuropeanization-axis.md](../04-standards/07-deeuropeanization-axis.md) 与 [04-standards/08-target-language-and-chinglish.md](../04-standards/08-target-language-and-chinglish.md)：做去欧化审校或目标语非汉语时再逐轴读。
-* [04-standards/09-exchange-formats.md](../04-standards/09-exchange-formats.md)、[07-tooling/03-llm-engineering.md](../07-tooling/03-llm-engineering.md)、[06-quality/06-statistics-and-mqm.md](../06-quality/06-statistics-and-mqm.md)、[09-appendix/04-license-matrix.md](../09-appendix/04-license-matrix.md)、[07-tooling/04-threat-model.md](../07-tooling/04-threat-model.md)：涉及交换格式、LLM 工程、统计推断、许可证或安全威胁时再读。
+* 涉及交换格式、LLM 工程、统计推断、许可证或安全威胁时再读：[04-standards/09-exchange-formats.md](../04-standards/09-exchange-formats.md)、[07-tooling/03-llm-engineering.md](../07-tooling/03-llm-engineering.md)。
+* 同上，按需再读：[06-quality/06-statistics-and-mqm.md](../06-quality/06-statistics-and-mqm.md)、[09-appendix/04-license-matrix.md](../09-appendix/04-license-matrix.md)、[07-tooling/04-threat-model.md](../07-tooling/04-threat-model.md)。
 * [09-appendix/02-standards-register.md](../09-appendix/02-standards-register.md)：写项目规则或对外声明时再逐条核对。
 
 ## 6. 读完之后的自检

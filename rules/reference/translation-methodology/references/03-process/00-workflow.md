@@ -274,7 +274,7 @@ P10 维护与更新
 5. **回归**：重跑术语、结构、引文、Markdown 检查；更新评分卡。
 6. **记录**：旧版与新版的差异、重译范围、旧审校失效声明。
 
-更新流程的详细要求见 [03-process/06-finalization-and-maintenance.md](06-finalization-and-maintenance.md) 第 5 节。
+更新流程的详细要求见 [03-process/06-finalization-and-maintenance.md](06-finalization-and-maintenance.md) §8.3。
 
 ## 8. 流程裁剪
 
@@ -288,7 +288,7 @@ P10 维护与更新
 
 裁剪方案写入简报；合并后的阶段仍按原阶段的检查项执行。不得以“项目小”为由跳过 Critical 检查、引文核对或结构对账。
 
-以上证据在项目执行期间放在 `.work/`，**不入 Git**；完成后按 [00-guide/04-workspace-and-cleanup.md](../00-guide/04-workspace-and-cleanup.md) 判定四件套、标记 `done`、清理临时区。只有最终中文 Markdown 与可选完成报告留在 `output/`。
+以上证据在项目执行期间放在 `.work/`，**不入 Git**；完成后按 [00-guide/04-workspace-and-cleanup.md](../00-guide/04-workspace-and-cleanup.md) 判定四件套、标记 `delivered`（清理后转 `maintained`）、清理临时区。只有最终中文 Markdown 与可选完成报告留在 `output/`。
 
 ## 9. 流程失败的常见信号
 

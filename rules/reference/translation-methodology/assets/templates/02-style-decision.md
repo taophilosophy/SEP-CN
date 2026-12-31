@@ -1,6 +1,8 @@
 # 风格／术语决策记录模板
 
-**说明**：用于记录会反复影响译文的风格、术语、格式决策。规则见 [00-guide/02-normative-hierarchy.md](../../references/00-guide/02-normative-hierarchy.md) 与 [04-standards/00-register.md](../../references/04-standards/00-register.md)。执行期间放 `.work/decisions/`，**不入 Git**；长期项目可迁入受控决策库。
+**说明**：用于记录会反复影响译文的风格、术语、格式决策。规则见 [00-guide/02-normative-hierarchy.md](../../references/00-guide/02-normative-hierarchy.md)。
+
+语域规则见 [04-standards/00-register.md](../../references/04-standards/00-register.md)；执行期间放 `.work/decisions/`，**不入 Git**；长期项目可迁入受控决策库。
 
 ## 1. 记录格式
 

@@ -8,6 +8,45 @@
 
 * 年度标准复核；根据项目反馈校准默认阈值与指标权重。
 
+## 3.1.0 - 2027-01-01
+
+### 新增
+
+* **LLM 评判与 QE 使用规范**：`references/06-quality/07-llm-judge-and-qe.md`，覆盖 QE 只排序不放行、GEMBA 系评判协议、ESA 错误片段标注、偏差控制、统计与报告。
+* **证据登记册**：`references/09-appendix/05-evidence-register.md`，逐条记录规则、证据、出处、核实程度与适用范围；附季度标准复核清单。
+* **标准条款照录**：`references/09-appendix/06-standard-clauses.md`，逐字照录 GB/T 15834—2011、GB/T 15835—2011、两部差错率法规、《国家通用语言文字法》、GB/T 19363.1—2022、ISO 5060 与 ISO 18587 预览、MQM（CC BY 4.0）、CY/T 154 与 CY/T 266 所依据的条款。
+* **提示词模板**：`assets/prompts/` 六件（译前研究、step1 忠实初译、step2 语言优化、锚定评审、问答核对、错误片段评判），带版本与 SHA-256 清单。
+* **词表**：`assets/lexicon/ai-flavor-zh.tsv`、`deeuro-patterns-zh.tsv`（未校准，提示级；可覆盖或停用）。
+* **账本与核对单校验器**：`scripts/check_ledger.py`（`llm-ledger/v3` 字段、枚举、主键复算、守恒；`deeuropeanization-checklist/v1` 字段与枚举）。
+* **指标 M-34…M-41**：破折号密度、AI 腔套话密度、数字守恒率、长度比异常段数、元话语与未译段数、灾难性译文数、评判者异构性、评判者与人工一致度。
+* **脚本参考**：`scripts/README.md`（错误码、级别、退出码、JSON 结构、参数）。
+
+### 变更
+
+* **检查器扩展**：分列如下。
+
+* 体例硬判：`check_output.py` 增加 GB/T 15834—2011 可机检条款（省略号、连接号、半角标点、冒号套用、标点旁空格）、元话语与振荡检测、`--source` 双语对账（数字、年份、URL、占位符、标记、段落长度比）、`--terms` 术语表、`--thresholds`、`--baseline`、`--lexicon`／`--no-lexicon` 与密度报告；`--dir` 可重复；默认链接检查根改为当前目录或输入公共祖先。
+* **脚本修复**：`check_output.py` 不再探测根目录以外路径（新增 `E_LINK_ESCAPE`），front matter 不再误判，行内代码等长匹配，引用式链接目标可达性，表格空表体与孤立行提示，零宽字符与私用区字符检查，脚注孤立定义升为错误（`E_FOOTNOTE_UNUSED_DEF`）；`validate_skill.py` 补 `io.open`／`Path.open`／`os.open` 等写盘检测、导入白名单按完整模块名匹配、读失败显式报错、版本一致性补 CITATION.cff 与 `TOOL_VERSION`。
+* **退出码与 JSON 契约**：三个脚本统一为 0 成功、1 判据违例、2 输入缺失或参数错误、3 数据或实现错误；JSON 信封改为 `{schema,tool,command,tool_version,ok,exit_code,errors,warnings,infos,data}`，诊断为 `{level,code,kind,message,path,line}`。**迁移**：旧版 `E_*`／`W_*` 名称多数保持不变；`W_FOOTNOTE_UNUSED` 改为 `E_FOOTNOTE_UNUSED_DEF`；参数错误由返回 1 改为 2。
+* **运行环境**：脚本下限升为 Python 3.11；CI 矩阵改为 3.11、3.12、3.14、3.15，并设 `PYTHONDONTWRITEBYTECODE=1`；文档中的测试命令一律加 `-B`。
+* **账本升级 `llm-ledger/v3`**：补 `params`、`target_lang`、`context_sha256` 使 `key` 可复算；新增 `skip_reason`；`kind` 改为封闭枚举；重试改为原地递增 `attempt`；正文段差异度给出默认区间（≥0.02 且 ≤0.6）。v2 记录读取时兼容映射。
+* **LLM 流程纪律**（`07-tooling/01-ai-and-machine-translation.md`）：只做一轮反思；评审锚定源文与 step1 并换用不同家族模型；无错不改、最小必要修改并列出改动位置；译前研究为 P2 必产物；段落为单元、先全文后分块、每次不超过约 5 段；温度 0；常规句段不开长思考；术语锁定且首现人工确认；问答式核对优先于回译；限定语清单；提示注入预扫描；QE 只排序不放行；未发表稿件只用本地或契约服务。
+* **错误分类**：补机器幻觉、过度直译、假朋友、限定语抹除、完整性缺失、保留源文事实错误、不当委婉、歧义未消、未配对引号或括号等子类，并标注 MQM-Full 对应；套话型增译归 Accuracy 主类；引文编造与抄错、整条脚注与句内漏译的分级澄清。
+* **标准登记册更新**：GB 3100-2026（2026-12-28 发布，2028-05-20 实施）、GB/T 3102 七个 2026 版分册、GB/T 7408.2-2025、T/TAC 8–18.1 与《微短剧出海智能译制》系列、各 ISO 标准阶段码与日期、GB/T 15834 修订计划暂缓、CY/T 118–124 范围更正、Keep a Changelog 1.1.1；删除 COPE／ICMJE 行。。
+
+* 标准登记册更新（续）：
+* **工具链与许可证矩阵**：补 AutoCorrect（含 unsafe）、sacreBLEU、COMET（权重许可分化）、MetricX-24、GEMBA、OpenXLIFF、Weblate／Translate Toolkit；新增许可证警示表（AGPL 只作独立进程、非商业权重、Hunyuan 与 Hy-MT 分别登记、含 unsafe 工具、无许可证项目）。
+* **威胁模型**：补浏览器翻译扩展与 AI 插件风险、提示注入预扫描与元话语检测、单测覆盖声明。
+* **编号**：缺陷 DEF-、审校问题 REV-、Critical 条目 CRT-、核心询问项 CORE-1…CORE-6、译后差异 DIFF-；根因改为 RC-1…RC-8。
+* **状态名**：统一 12 态，删除旧 `done`／`in_progress`；交付为 `delivered`，清理后转 `maintained`。
+* **版本规则**（CONTRIBUTING）：工具契约的向后不兼容变更（退出码、JSON 结构、schema、运行环境下限）随次版本发布并写明迁移办法。
+
+### 移除
+
+* **全部 AI 披露与登记条款**：删除按出版方／期刊／机构政策披露 AI 的要求、AI 使用登记（`.work/ai/` 及清单项）与“不得声称纯人工”“隐瞒 AI”等条款；保留数据边界与安全条款。`SECURITY.md`、`07-tooling/01-ai-and-machine-translation.md`、`01-principles/` 等相关表述同步改写。
+* **“不复制标准原文”规则**：`CONTRIBUTING.md`、`README.md`、`references/README.md`、标准登记册检查项删除该规则，改为“规则依赖的条款必须逐字照录并注明出处”。
+* **重复的完成报告模板正文**：`06-finalization-and-maintenance.md` §10 改为引用唯一模板。
+
 ## 3.0.0 - 2026-12-31
 
 ### 新增
@@ -24,7 +63,11 @@
 ### 变更
 
 * **单一事实源修复**：核心 6 项、状态机（12 态＋blocked／cancelled 标志）、翻译简报与任务书关系、`.work/` 目录布局、七维分类、指标编号（M-01…M-33）与责任人、根因 R1–R8、去欧化 D-1…D-16 所有权、CommonMark 0.31.2、代码围栏 `text` 规则、Unicode 规范化（默认 NFC，禁止整体 NFKC）、PO 复数示例、GB/T 15835 小数点、模板数量与索引。
-* **标准登记册更新**：补 ISO 21720:2024、ISO 639:2023、ISO 15836、ISO 8601、GB/T 7408.1-2023、GB/T 40035-2021、GB/T 42092-2022、GB/T 30539-2025、CY/T 118-125、CY/T 170-174、T/TAC 10-2024、SemVer、Keep a Changelog、REUSE、SPDX、SLSA、WCAG 等；更正 ISO 17100 条款映射、ISO 18587 修订方向、ISO 5060 归属与 ISO 25964 表述；注明 GB/T 35364 与翻译无关。
+* **标准登记册更新**：补 ISO 21720:2024、ISO 639:2023、ISO 15836、ISO 8601、GB/T 7408.1-2023、GB/T 40035-2021、GB/T 42092-2022、GB/T 30539-2025、CY/T 118-125、CY/T 170-174、T/TAC 10-2024、SemVer、Keep a Changelog、REUSE、SPDX、SLSA、WCAG 等。
+
+* 更正 ISO 17100 条款映射、ISO 18587 修订方向、ISO 5060 归属与 ISO 25964 表述。
+
+* 标准登记册更新（续）：注明 GB/T 35364 与翻译无关。
 * **安全边界**：校验脚本不再探测 skill 根以外路径；`SECURITY.md` 补 `check_output.py`、审计记录与 CI 说明；检查器明确“硬门与证据，不是质量裁判”。
 * **版本号 2.1.0 → 3.0.0**：目录、脚本行为、账本 schema 与文档要求发生不兼容变更；四处副本同源升级。
 

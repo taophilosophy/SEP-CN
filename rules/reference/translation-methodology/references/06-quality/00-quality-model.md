@@ -48,7 +48,7 @@
 * 译文能否承担预期功能（学习、研究、引用、决策、传播）。
 * 错误是否影响主要论点、关键事实、法律后果、安全。
 * 格式是否支持预期使用（检索、引用、打印、屏幕阅读）。
-* 许可、署名、AI 披露是否合规。
+* 许可、署名是否合规。
 
 一份“文采很好但引文造假”的译文，质量为负；一份“语言朴素但准确、完整、可追溯”的译文，可能是高质量。
 
@@ -93,7 +93,7 @@
 | F5 语用保真 | Style；Audience appropriateness |
 | F6 形式保真 | Design and markup；Locale conventions |
 
-注：本表为 F 维与七维映射的唯一权威；[01-principles/00-translation-philosophy.md](../01-principles/00-translation-philosophy.md) 只引用本表，不另列。
+注：本表为 F 维与七维映射的唯一权威；F 维与七维的对应关系以本表为准。
 
 评估时用七维分类与计分；判断“是否忠实”时用 F1–F6 排序。两者冲突时，以七维的严重度规则为准（见 [01-error-typology.md](01-error-typology.md) §4）。
 

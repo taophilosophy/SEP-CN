@@ -92,12 +92,13 @@ D̂ = P / (N / 1000)
 | ---- | ---- | ------------ |
 | EWC | 评估字数／单位数 | 用 N（汉字＋西文词＋数字串）或按项目声明的字数口径 |
 | RWC | 参考字数 | 默认 1000 |
-| ETW | 错误类型权重 | 默认 1；或按 §4.1 权重表归一化 |
-| SPM | 严重度乘数 | MQM 示例 0/1/5/25；本方法论默认 10/3/1（Critical/Major/Minor） |
+| ETW | 错误类型权重 | 默认 1；或按 [06-quality/02-metrics-and-thresholds.md](02-metrics-and-thresholds.md) §4.1 权重表归一化 |
+| SPM | 严重度乘数 | MQM 示例 0/1/5/25（含 Neutral 级）；本方法论默认 10/3/1（Critical/Major/Minor） |
+| SP | 比例系数 | 默认 1 |
 | ETPT | 错误类型罚分合计 | `(Σ 该类型各严重度错误数 × SPM) × ETW` |
 | APT | 绝对罚分合计 | `Σ ETPT` |
 | PWPT | 每单位罚分 | `APT / EWC` |
-| NPT／ONPT | 归一化罚分 | `PWPT × RWC × SP`（SP 默认 1） |
+| NPT／ONPT | 归一化罚分 | `PWPT × RWC × SP` |
 | OQF | 质量分数 | `1 − (ONPT / RWC)` |
 | OQS | 质量得分 | `OQF × MSV`（MSV 默认 100） |
 

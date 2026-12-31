@@ -1,6 +1,6 @@
 # AsciiDoc 处理
 
-**定位**：本文件规定 AsciiDoc 源文件的结构解析、include／attribute／条件指令处理、到 Markdown 的映射与校验。通用保真不变量见 [00-general-and-fidelity.md](00-general-and-fidelity.md)。AsciiDoc 目前以 Asciidoctor 实现为准（官方语言规范尚未最终批准），因此必须记录工具版本。
+**定位**：本文件规定 AsciiDoc 源文件的结构解析、include／attribute／条件指令处理、到 Markdown 的映射与校验。通用保真不变量见 [00-general-and-fidelity.md](00-general-and-fidelity.md)。AsciiDoc 目前以 Asciidoctor 实现与官方文档为准，因此必须记录工具版本。
 
 ## 1. 文档头
 

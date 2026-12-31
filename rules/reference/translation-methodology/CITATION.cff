@@ -7,6 +7,8 @@ authors:
   - name: "SEP-CN contributors"
 repository-code: "https://github.com/FreeBSD-Ask/translation-methodology"
 license: BSD-2-Clause
+version: 3.1.0
+date-released: 2027-01-01
 keywords:
   - academic translation
   - translation quality assessment

@@ -1,6 +1,8 @@
 # 任务书模板
 
-**定位**：本模板是项目的执行任务书，引用 [00-translation-brief.md](00-translation-brief.md)（L2 唯一权威）的内容参数；本模板补齐执行所需的范围、里程碑、角色、交付、验收、进度标记与变更控制，不得另设与简报冲突的字段。规则见 [02-project/00-project-specification.md](../../references/02-project/00-project-specification.md) 与 [03-process/00-workflow.md](../../references/03-process/00-workflow.md)。
+**定位**：翻译简报（[00-translation-brief.md](00-translation-brief.md)）是 L2 唯一权威，任务书（本模板）是执行派生表。本模板引用简报的内容参数，补齐执行所需的范围、里程碑、角色、交付、验收、进度标记与变更控制，不得另设与简报冲突的字段；两者冲突以简报为准。
+
+规则见 [02-project/00-project-specification.md](../../references/02-project/00-project-specification.md) 与 [03-process/00-workflow.md](../../references/03-process/00-workflow.md)。
 
 **使用方式**：复制到项目 `.work/` 下填写，**不入 Git**；完成后按 [00-guide/04-workspace-and-cleanup.md](../../references/00-guide/04-workspace-and-cleanup.md) 压缩为完成报告并删除。若项目已有自己的任务书模板，以其为准；本模板是可迁移基线。
 
@@ -136,14 +138,13 @@
 
 | 字段 | 填写 |
 | ---- | ---- |
-| 翻译方式 | human／llm-pe／mt-pe／mt-light |
-| PE 级别 | full／light／n/a |
+| 翻译方式 | raw MT／light PE／full PE／human（四级封闭枚举，与简报一致；见 [07-tooling/01-ai-and-machine-translation.md](../../references/07-tooling/01-ai-and-machine-translation.md) §4） |
+| PE 级别 | raw MT／light PE／full PE／human（出版件须 full PE；未使用 MT／AI 填 `human`，即“不适用”，不填 `n/a`） |
 | 工具与版本 | |
 | 数据是否离开本地 | |
 | 保密要求 | |
 | 版权／许可 | 翻译权、出版权、图片许可、许可证据 |
 | 署名要求 | |
-| AI 披露 | 按出版方／机构政策 |
 | 风险等级 | A／B／C |
 
 ## 10. 裁剪与偏离
@@ -155,7 +156,7 @@
 ## 11. 进度标记
 
 ```text
-状态：in_progress
+状态：revised（取值为 03-process/00-workflow.md §2 的 12 态之一；blocked／cancelled 为独立标志）
 四件套：
 - [ ] A 源审计与版本钉
 - [ ] B 术语与风格基线
@@ -166,7 +167,9 @@
 - [ ] 无中间产物入库
 ```
 
-状态取值与完成判定见 [00-guide/04-workspace-and-cleanup.md](../../references/00-guide/04-workspace-and-cleanup.md) §4–§5。四件套填报表见 [08-four-piece-set.md](08-four-piece-set.md)。
+状态取值为 [03-process/00-workflow.md](../../references/03-process/00-workflow.md) §2 的 12 态之一（`proposed`…`maintained`）。
+
+进度板写法与完成判定见 [00-guide/04-workspace-and-cleanup.md](../../references/00-guide/04-workspace-and-cleanup.md) §4–§5。四件套填报表见 [08-four-piece-set.md](08-four-piece-set.md)。
 
 ## 12. 变更控制
 
@@ -195,6 +198,6 @@
 * [ ] 里程碑有完成判据。
 * [ ] 术语、风格、引文策略已定。
 * [ ] 验收判据引用指标表，未另造数字。
-* [ ] AI、保密、许可、署名、披露已确认。
+* [ ] AI 使用、保密、许可、署名已确认。
 * [ ] 裁剪与偏离已登记。
 * [ ] 四件套与清理检查已写入进度板。

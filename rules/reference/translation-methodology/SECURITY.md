@@ -4,7 +4,7 @@
 
 ## 1. 支持范围
 
-* 版本：3.0.0 及之后。
+* 版本：3.1.0 及之后。
 * 组件：`SKILL.md`、`references/`、`assets/templates/`、`scripts/validate_skill.py`、`scripts/check_output.py`、`tests/`、CI 配置。
 * 不覆盖：第三方工具（PDF 提取、OCR、gettext、Markdown lint、AI 服务）自身的安全问题；这些工具由使用者按项目规则评估与登记。
 
@@ -33,7 +33,8 @@
 
 * 2026-12-11：对 skill 全部文档、模板、脚本与仓库结构做只读审计；检查项包括 frontmatter 规范、链接闭包、版本一致性、文件预算、秘密模式、绝对路径、脚本导入／调用、危险命令示例与运行态残留。
 * 2026-12-31（v3.0.0）：全量逐文件复审，修复路径穿越、检查器死代码、链接锚点、脚本写入检测、表格／脚注／围栏边界等；新增 `tests/` 回归与 CI 矩阵；审计台账见 `AUDIT-2026-12-31.md`。
-* 审计工具（源仓运行）：`scripts/validate_skill.py --strict --audit`、`scripts/check_output.py --strict`、`tests/` 下 unittest；官方规范校验：`agentskills validate translation-methodology`。
+* 2027-01-01（v3.1.0）：第二轮全量核查，修复 `check_output.py` 根外路径探测、front matter 误判、行内代码与表格边界；加固 `validate_skill.py` 写盘检测；新增 `check_ledger.py`；审计台账见 `AUDIT-2027-01-01.md`。
+* 审计工具：`源仓 scripts/validate_skill.py --strict --audit`、`源仓 scripts/check_output.py --strict`、`源仓 tests/ 下 unittest`；官方规范校验：`agentskills validate translation-methodology`。
 * 审计结论以工具输出为准；发现的问题在修复前不得发布。审计不构成对第三方工具或使用者环境的保证。
 
 ## 5. 报告漏洞

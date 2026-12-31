@@ -1,8 +1,14 @@
 # 四件套填报表
 
-**定位**：本文件是“四件套”的合并填报表，也是完成判定的证据包。四件套为：A 源审计与版本钉、B 术语与风格基线、C 审校与质量评估、D 交付签收。规则见 [00-guide/04-workspace-and-cleanup.md](../../references/00-guide/04-workspace-and-cleanup.md) §5；错误分类与阈值见 [06-quality/01-error-typology.md](../../references/06-quality/01-error-typology.md) 与 [06-quality/02-metrics-and-thresholds.md](../../references/06-quality/02-metrics-and-thresholds.md)。
+**定位**：本文件是“四件套”的合并填报表，也是完成判定的证据包。四件套为：A 源审计与版本钉、B 术语与风格基线、C 审校与质量评估、D 交付签收。
 
-**使用方式**：复制到 `.work/` 下填写，**不入 Git**。四部分全部成立后，方可对照任务书判定 `done`；随后把结论压缩为 `output/COMPLETION.md`（如任务书要求审计），删除 `.work/` 与一切非交付物。若任务书对四件套另有定义，以任务书为准。
+* 规则见 [00-guide/04-workspace-and-cleanup.md](../../references/00-guide/04-workspace-and-cleanup.md) §5。
+* 错误分类见 [06-quality/01-error-typology.md](../../references/06-quality/01-error-typology.md)。
+* 阈值见 [06-quality/02-metrics-and-thresholds.md](../../references/06-quality/02-metrics-and-thresholds.md)。
+
+**使用方式**：复制到 `.work/` 下填写，**不入 Git**。四部分全部成立后，方可对照翻译简报与任务书判定 `qa_passed`（交付签收后为 `delivered`）；随后把结论压缩为 `output/COMPLETION.md`（如任务书要求审计），删除 `.work/` 与一切非交付物。
+
+裁剪／偏离以翻译简报登记为准，且不得删减源审计与 Critical 清零判据。
 
 ## A. 源审计与版本钉
 
@@ -35,7 +41,9 @@
 
 | ID | 位置 | 类型 | 描述 | 处置 | 状态 |
 | -- | ---- | ---- | ---- | ---- | ---- |
-| S-001 | | 文字层／格式层／资源／结构 | | 译注／补丁／登记／回源 | open／fixed／closed |
+| DEF-001 | | 文字层／格式层／资源／结构 | | 译注／补丁／登记／回源 | open／fixed／closed |
+
+源文缺陷与译文缺陷共用 `DEF-` 编号空间，项目内唯一；源文缺陷不计为译文错误（见 01-error-typology.md §3.3）。
 
 处置口径：
 
@@ -143,7 +151,7 @@
 
 | ID | 位置 | 描述 | 处置 | 状态 |
 | -- | ---- | ---- | ---- | ---- |
-| C-001 | | | | fixed／verified |
+| CRT-001 | | | | fixed／verified |
 
 Critical 必须为 0 才可放行；任一未关闭，结论直接 fail。
 
@@ -203,7 +211,6 @@ QA 结论：pass／conditional／fail
 未核对项：<...>
 源文缺陷：<已登记项；对译文的影响>
 许可限制：<...>
-AI 使用：<工具、范围、PE 级别、披露>
 审校局限：<同人／抽样／未覆盖部分>
 使用限制：<不得引用／不得出版／仅内部／其他>
 ```
@@ -231,11 +238,11 @@ AI 使用：<工具、范围、PE 级别、披露>
 
 按顺序执行：
 
-1. 对照任务书逐项核对验收判据。
+1. 对照翻译简报（L2 唯一权威）与任务书（执行派生表）逐项核对验收判据；冲突以简报为准。
 2. 对照 A–D 四部分逐项核对证据。
 3. 检查 Critical 是否为零。
 4. 检查交付物是否可读、可渲染、哈希一致。
-5. 在进度板标记 `maintained`。
+5. 在进度板标记 `maintained`（12 态之一；其进入条件“清理完成”由下一步满足，见 03-process/00-workflow.md §2）。
 6. 执行 D.4 清理。
 7. 清理完成，交付才算完成。
 

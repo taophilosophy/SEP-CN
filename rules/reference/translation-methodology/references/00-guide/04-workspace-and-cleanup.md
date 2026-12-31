@@ -53,11 +53,11 @@
 * `source/` 默认未跟踪。源文件可能受版权、保密或个人信息约束，不入库；源文身份通过哈希、题录与获取日期记录在完成报告中。
 * `output/` 只放最终交付物。是否跟踪由项目任务书决定；默认只保留最终中文 Markdown 与可选的一页完成报告。
 * `.work/` 整个目录被忽略；项目结束后删除。不得在 `.work/` 内初始化独立 Git 仓库，也不得把 `.work/` 作为子模块。
-* 不在本文件夹根目录散放中间文件；所有临时物归入 `.work/` 对应子目录。
+* 不在项目工作目录根目录散放中间文件；所有临时物归入 `.work/` 对应子目录。
 
 ## 3. `.gitignore` 约定
 
-本文件夹的 `.gitignore` 至少包含：
+项目工作目录的 `.gitignore` 至少包含：
 
 ```gitignore
 # 临时工作区：一切中间产物
@@ -114,7 +114,7 @@ Thumbs.db
 
 ### 4.1 位置
 
-进度板放在 `.work/TASK.md`，是临时文件，不写入 `output/`，不提交。任务书（翻译简报）仍是项目要求的权威来源；进度板只记录执行状态。
+进度板放在 `.work/TASK.md`，是临时文件，不写入 `output/`，不提交。翻译简报（L2 唯一权威）与任务书（执行派生表）仍是项目要求的来源，冲突以简报为准；进度板只记录执行状态。
 
 ### 4.2 最小字段
 
@@ -191,7 +191,7 @@ Thumbs.db
 
 四件套的填报表见 [assets/templates/08-four-piece-set.md](../../assets/templates/08-four-piece-set.md)；可执行任务书见 [assets/templates/07-task-book.md](../../assets/templates/07-task-book.md)。两表都放 `.work/`，不入 Git；完成后按本文件清理或压缩。
 
-若项目任务书对“四件套”另有定义，以任务书为准；任务书未定义时，按本节执行。
+裁剪或偏离以翻译简报登记的为准，且不得删减四件套中的源审计与 Critical 清零判据。
 
 ### 5.3 完成判定的顺序
 
@@ -199,9 +199,9 @@ Thumbs.db
 2. 对照四件套逐项核对证据。
 3. 检查 Critical 是否为零；任一 Critical 存在，判未完成。
 4. 检查交付物是否可读、可渲染、可复算。
-5. 在进度板标记 `done`；如任务书要求，更新任务书状态。
+5. 交付签收后在进度板标记 `delivered`；如任务书要求，更新任务书状态。
 6. 执行清理（第 6 节）。
-7. 清理完成后，状态才最终生效；清理未完成，不得宣布交付完成。
+7. 清理完成后状态转为 `maintained`；清理未完成，不得宣布交付完成。
 
 ## 6. 清理规程
 
@@ -220,14 +220,14 @@ Thumbs.db
 删除：
 
 * `.work/` 整个目录。
-* 本文件夹内的 `.cache/`、`.tmp/`、`tmp/`。
+* 项目工作目录内的 `.cache/`、`.tmp/`、`tmp/`。
 * 日志、备份、交换文件、临时下载文件。
 * 提取物、分段表、账本、术语候选、草稿、审校意见、评分卡、抽样记录。
 * 任何未跟踪且非交付物的临时文件。
 
 保留：
 
-* 本 skill 的文档（`SKILL.md`、`README.md`、`CHANGELOG.md`、`LICENSE`、`SECURITY.md`、`CONTRIBUTING.md`、`references/`、`assets/`、`scripts/`）。
+* 项目自己的已跟踪文件（如 `.gitignore` 与项目规则）。
 * `output/` 中的最终中文 Markdown。
 * 可选的一页完成报告 `output/COMPLETION.md`（仅当任务书要求审计留档）。
 * 项目自己的 `.gitignore`。
@@ -320,7 +320,7 @@ git status --short
 * [ ] `.cache/`、`.tmp/`、日志、备份已删除。
 * [ ] `git status --short` 无意外文件。
 * [ ] `git status --ignored --short` 无 `.work/` 残留。
-* [ ] 进度板已标记 `maintained`（删除前）或完成报告已记录。
+* [ ] 进度板已标记 `delivered`，并在清理完成后转为 `maintained`；或在完成报告中记录。
 * [ ] 没有把临时物 `git add -f`。
 
 ## 11. 与质量体系的关系

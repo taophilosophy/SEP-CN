@@ -1,6 +1,10 @@
 # 翻译简报模板
 
-**说明**：本模板是项目级 L2 文件，承载任务书的内容参数。字段定义见 [02-project/00-project-specification.md](../../references/02-project/00-project-specification.md)；质量等级与阈值见 [06-quality/02-metrics-and-thresholds.md](../../references/06-quality/02-metrics-and-thresholds.md)。完整任务书执行版见 [07-task-book.md](07-task-book.md)。执行期间放 `.work/`，完成后按 [00-guide/04-workspace-and-cleanup.md](../../references/00-guide/04-workspace-and-cleanup.md) 清理或压缩。
+**说明**：本模板即翻译简报，是项目级 L2 文件与唯一权威，规定内容参数、过程参数、其他参数与验收判据；任务书（[07-task-book.md](07-task-book.md)）是执行派生表，冲突以本简报为准。
+
+* 字段定义见 [02-project/00-project-specification.md](../../references/02-project/00-project-specification.md)。
+* 质量等级与阈值见 [06-quality/02-metrics-and-thresholds.md](../../references/06-quality/02-metrics-and-thresholds.md)。
+* 执行期间放 `.work/`，完成后按 [00-guide/04-workspace-and-cleanup.md](../../references/00-guide/04-workspace-and-cleanup.md) 清理或压缩。
 
 ## 1. 基本信息
 
@@ -71,8 +75,8 @@
 | ---- | ---- | ---- |
 | 流程 | 源审计→准备→初译→自检→修订→审阅→校对→QA→交付 | 可合并，不可跳证据 |
 | 预加工 | PDF 提取／OCR／AsciiDoc include／PO 合并 | |
-| 翻译方式 | human／llm-pe／mt-pe／mt-light | |
-| PE 级别 | full／light／n/a | 出版件须 full |
+| 翻译方式 | raw MT／light PE／full PE／human | 四级封闭枚举，见 [07-tooling/01-ai-and-machine-translation.md](../../references/07-tooling/01-ai-and-machine-translation.md) §4 |
+| PE 级别 | raw MT／light PE／full PE／human | 出版件须 full PE；未使用 MT／AI 填 `human`（即“不适用”），不填 `n/a` |
 | 质量等级 | Q-A／Q-B／Q-C | |
 | 审校配置 | 独立双语修订＋领域审阅＋校对 | 同人须声明 |
 | 工具 | | 版本 |

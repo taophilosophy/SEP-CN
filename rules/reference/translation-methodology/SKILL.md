@@ -2,11 +2,11 @@
 name: translation-methodology
 description: "学术文本翻译方法论（源语 X → 目标语 Y 可参数化）：覆盖立项、源审计、术语与风格准备、初译、双语修订、审阅、质量评估、交付与维护全流程，附 ISO 17100／ISO 5060 条款级对标、七维错误分类与放行阈值、PDF／AsciiDoc／PO 处理规范、去欧化汉语十六轴（D-1…D-16）、中译英与多语互译要点、TBX／XLIFF／TMX 交换与翻译记忆、LLM 初译 JSONL 分治账本与工程治理、抽样统计与 MQM 对齐、许可证矩阵与威胁模型、可填写模板与检查清单。当用户要翻译学术论文、专著章节、百科词条、研究报告或课程材料，或要审校、评估、改进既有译文，或要制定翻译项目规格、术语表、质量门槛时使用；即使用户没有明确说“方法论”，只要任务涉及学术翻译的质量、流程、术语一致性、源文保真、去欧化、交换格式或交付验收，也应加载本技能。Keywords: academic translation, translation quality assessment, terminology management, source fidelity, de-Europeanization, Chinese-English translation, TBX, XLIFF, TMX, MQM, ISO 17100, ISO 5060."
 license: BSD-2-Clause
-compatibility: "无需网络或第三方运行时；自带校验脚本需 Python 3.8+，官方 skills-ref 校验器需 Python 3.11+。"
+compatibility: "无需网络或第三方运行时；自带校验脚本需 Python 3.11+，官方 skills-ref 校验器需 Python 3.11+。"
 metadata:
-  version: "3.0.0"
+  version: "3.1.0"
   author: "SEP-CN contributors"
-  updated: "2026-12-31"
+  updated: "2027-01-01"
   status: "reference"
   standards: "ISO 17100:2015; ISO 5060:2024; ISO 11669:2024; ISO 18587:2017; ISO 30042:2019; ISO 21720:2024"
 ---
@@ -48,7 +48,7 @@ metadata:
    * 术语与专名政策：是否沿用既有术语表、是否允许参考既有译本、人名保留原文还是通行汉译、著作名如何处理。
    * 引文与译注政策：通行译本优先还是自译、译注承载方式、源文错误如何标注。
    * 格式与技术处理：交付格式、Markdown 方言、PDF／AsciiDoc／PO 处理方式、图表与代码是否翻译。
-   * **许可、保密、AI、署名（核心）**：翻译权与传播权、保密级别、AI 使用与披露、署名方式。
+   * **许可、保密、AI、署名（核心）**：翻译权与传播权、保密级别、是否允许使用 AI 及其数据边界、署名方式。
    * **审校配置与独立性（核心）**：谁初译、谁修订、谁审阅、是否独立、单人项目如何补偿。
    * 样本与批次：本次译多少、先做哪一段、是否分批验收。
    * 既有中文译文的使用边界：是否只作译后对照，是否禁止作底稿。
@@ -80,12 +80,14 @@ metadata:
 | PO／gettext 处理 | [PO 专章](references/05-source-formats/03-po-gettext.md) | [源格式总则](references/05-source-formats/00-general-and-fidelity.md) |
 | 术语提取、查证、登记与一致性 | [术语治理](references/04-standards/02-terminology.md) | [术语条目模板](assets/templates/01-terminology-record.md)、[一致性控制](references/06-quality/03-consistency-control.md) |
 | 语体、语法、反欧化 | [语体总则](references/04-standards/00-register.md) | [语法与句法](references/04-standards/01-grammar-and-syntax.md)、[去欧化十六轴](references/04-standards/07-deeuropeanization-axis.md) |
-| 去欧化逐轴核对与误报治理 | [去欧化十六轴](references/04-standards/07-deeuropeanization-axis.md) | [核对单模板](assets/templates/09-deeuropeanization-checklist.md)、[检查与门禁](references/07-tooling/02-checks-and-gates.md) |
+| 去欧化逐轴核对与误报治理 | [去欧化十六轴](references/04-standards/07-deeuropeanization-axis.md) | [核对单模板](assets/templates/09-deeuropeanization-checklist.md)、[检查与门禁](references/07-tooling/02-checks-and-gates.md)、[词表](assets/lexicon/README.md) |
 | 中译英、多语互译、混语拼写检查 | [目标语言参数化与多语互译](references/04-standards/08-target-language-and-chinglish.md) | [专名与转写](references/04-standards/03-names-and-proper-nouns.md)、[标点数字规范](references/04-standards/05-punctuation-numbers-units.md) |
-| LLM 初译账本、反思三段与守恒校验 | [JSONL 账本模板](assets/templates/10-llm-jsonl-ledger.md) | [AI 与机器翻译](references/07-tooling/01-ai-and-machine-translation.md)、[LLM 工程治理](references/07-tooling/03-llm-engineering.md)、[初译与自检](references/03-process/03-drafting.md) |
+| LLM 初译账本、反思三段与守恒校验 | [JSONL 账本模板](assets/templates/10-llm-jsonl-ledger.md) | [AI 与机器翻译](references/07-tooling/01-ai-and-machine-translation.md)、[LLM 工程治理](references/07-tooling/03-llm-engineering.md)、[提示词模板](assets/prompts/README.md)、[初译与自检](references/03-process/03-drafting.md) |
 | TBX／XLIFF／TMX 交换与翻译记忆 | [交换格式与翻译记忆](references/04-standards/09-exchange-formats.md) | [术语治理](references/04-standards/02-terminology.md)、[交换导出模板](assets/templates/12-exchange-export.md) |
 | LLM 账本内容寻址、重试、成本预算 | [LLM 工程治理](references/07-tooling/03-llm-engineering.md) | [JSONL 账本模板](assets/templates/10-llm-jsonl-ledger.md)、[AI 与机器翻译](references/07-tooling/01-ai-and-machine-translation.md) |
 | 抽样置信区间、评分者间信度、MQM 对齐 | [统计与 MQM 对齐](references/06-quality/06-statistics-and-mqm.md) | [指标与阈值](references/06-quality/02-metrics-and-thresholds.md)、[质量评分卡](assets/templates/04-quality-scorecard.md) |
+| LLM 评判、QE 使用、错误片段标注 | [LLM 评判与 QE 使用规范](references/06-quality/07-llm-judge-and-qe.md) | [错误分类](references/06-quality/01-error-typology.md)、[证据登记册](references/09-appendix/05-evidence-register.md) |
+| 标准条款原文、规则证据与复核 | [标准条款照录](references/09-appendix/06-standard-clauses.md)、[证据登记册](references/09-appendix/05-evidence-register.md) | [标准登记册](references/09-appendix/02-standards-register.md) |
 | 工具与模型许可证、供应链与 SBOM | [许可证矩阵](references/09-appendix/04-license-matrix.md) | [威胁模型](references/07-tooling/04-threat-model.md)、[工具链](references/07-tooling/00-toolchain.md) |
 | 提示注入、数据外泄、路径穿越防护 | [威胁模型](references/07-tooling/04-threat-model.md) | [安全边界](SECURITY.md)、[AI 与机器翻译](references/07-tooling/01-ai-and-machine-translation.md) |
 | 人名、地名、著作名 | [专名规范](references/04-standards/03-names-and-proper-nouns.md) | [术语治理](references/04-standards/02-terminology.md) |
@@ -166,6 +168,8 @@ P0 立项 → P1 源获取与源审计 → P2 准备 → P3 初译 → P4 自检
 | [开工询问记录](assets/templates/11-inquiry-record.md) | 第 0 步逐项询问、回答、日期、确认人与未答项 |
 | [交换导出记录](assets/templates/12-exchange-export.md) | TBX／XLIFF／TMX 导出、校验、回写与哈希比对 |
 
+提示词模板在 `assets/prompts/`（六件，含 SHA-256 清单）；词表在 `assets/lexicon/`（两份 TSV，未校准）；脚本参考见 `scripts/README.md`。
+
 ## 目录地图
 
 | 位置 | 职责 |
@@ -179,8 +183,10 @@ P0 立项 → P1 源获取与源审计 → P2 准备 → P3 初译 → P4 自检
 | `references/06-quality/` | 质量模型、错误分类、阈值、一致性、稳定性、完备性、统计与 MQM 对齐 |
 | `references/07-tooling/` | 工具链、AI／机器翻译、LLM 工程治理、威胁模型、检查与门禁 |
 | `references/09-appendix/` | 术语表、检查清单、标准登记册、判例库、许可证矩阵 |
-| `assets/templates/` | 可填写模板 |
-| `scripts/` | 只读校验脚本：`validate_skill.py`（技能本体）、`check_output.py`（交付物） |
+| `assets/templates/` | 可填写模板（13 件） |
+| `assets/prompts/` | 版本化提示词模板（6 件） |
+| `assets/lexicon/` | 未校准词表（AI 味、欧化模式） |
+| `scripts/` | 只读校验脚本：`validate_skill.py`（技能本体）、`check_output.py`（交付物）、`check_ledger.py`（账本与核对单）；参考见 `scripts/README.md` |
 | `tests/` | 校验脚本的 unittest 回归测试与夹具 |
 | `SECURITY.md` | 安全边界与漏洞报告 |
 | `CONTRIBUTING.md` | 贡献与版本规则 |
@@ -198,8 +204,8 @@ P0 立项 → P1 源获取与源审计 → P2 准备 → P3 初译 → P4 自检
 
 ## 版本与维护
 
-* 版本：3.0.0（Agent Skill 形态；2026-12-31）。
+* 版本：3.1.0（Agent Skill 形态；2027-01-01）。
 * 变更记录：[CHANGELOG.md](CHANGELOG.md)。
 * 许可：BSD-2-Clause，全文见 [LICENSE](LICENSE)。
-* 规范：符合 [Agent Skills 规范](https://agentskills.io/specification) 的目录与 frontmatter 要求；官方校验在父目录运行 `uvx --from skills-ref agentskills validate translation-methodology`，技能自带校验运行 `scripts/validate_skill.py --strict --audit`，交付物检查运行 `scripts/check_output.py <文件>`，脚本回归测试运行 `tests/` 下的 unittest（本参考副本不含 `scripts/` 与 `tests/`）。
+* 规范：符合 [Agent Skills 规范](https://agentskills.io/specification) 的目录与 frontmatter 要求；官方校验在父目录运行 `uvx --from skills-ref==0.1.1 agentskills validate translation-methodology`，技能自带校验运行 `源仓 scripts/validate_skill.py --strict --audit`，交付物检查运行 `源仓 scripts/check_output.py <文件>`，账本与核对单校验运行 `源仓 scripts/check_ledger.py <文件>`，脚本回归测试运行 `源仓 tests/ 下 unittest`。
 * 维护：至少每年复核外部标准、判例与阈值；复核结论写入变更记录，不以“没有发现问题”代替复核。
