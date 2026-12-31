@@ -11,13 +11,20 @@ const LIMIT_LINES: usize = 1000;
 const LIMIT_BYTES: usize = 100 * 1024;
 const RULE_LIMIT_LINES: usize = 300;
 const RULE_LIMIT_BYTES: usize = 30 * 1024;
-const SCAN_DIRS: [&str; 6] = ["rules", "specs", "qian-yan", "guan-yu", "fang-fa-lun", ".specify"];
+const SCAN_DIRS: [&str; 6] = [
+    "rules",
+    "specs",
+    "zh/qian-yan",
+    "zh/guan-yu",
+    "zh/fang-fa-lun",
+    ".specify",
+];
 const EXEMPT: [&str; 5] = [
-    "SUMMARY.md",
-    "mu-lu-s.md",
-    "shu-yu-biao.md",
-    "ren-ming-biao.md",
-    "PROGRESS.md",
+    "zh/SUMMARY.md",
+    "zh/mu-lu-s.md",
+    "zh/shu-yu-biao.md",
+    "zh/ren-ming-biao.md",
+    "zh/PROGRESS.md",
 ];
 
 #[derive(Debug, Serialize)]
@@ -53,8 +60,7 @@ fn rel(root: &Path, path: &Path) -> String {
 }
 
 fn is_exempt(rel: &str) -> bool {
-    let name = rel.rsplit('/').next().unwrap_or(rel);
-    if EXEMPT.contains(&name) {
+    if EXEMPT.contains(&rel) {
         return true;
     }
     if rel.starts_with("specs/008-terminology-campaign/results/audit-") && rel.ends_with(".md") {
@@ -73,14 +79,13 @@ fn is_exempt(rel: &str) -> bool {
 }
 
 fn limits_for(rel: &str) -> (usize, usize) {
-    if let Some(rest) = rel.strip_prefix("rules/") {
+    // 规则文本专用阈值：`rules/<两位数字>-*.md`（顶层规则文件），与 `rules/01` 表一致。
+    if let Some(rest) = rel.strip_prefix("rules/")
+        && !rest.contains('/')
+        && rest.ends_with(".md")
+    {
         let bytes = rest.as_bytes();
-        if bytes.len() >= 3
-            && bytes[0] == b'0'
-            && (b'1'..=b'9').contains(&bytes[1])
-            && !rest.contains('/')
-            && rel.ends_with(".md")
-        {
+        if bytes.len() >= 4 && bytes[0].is_ascii_digit() && bytes[1].is_ascii_digit() && bytes[2] == b'-' {
             return (RULE_LIMIT_LINES, RULE_LIMIT_BYTES);
         }
     }
@@ -110,7 +115,9 @@ fn walk_md(dir: &Path, out: &mut Vec<PathBuf>) {
 /// 口径一致；仅用于过滤 `git ls-files` 的候选集）。
 fn in_scan_scope(rel: &str) -> bool {
     match rel.split_once('/') {
-        Some((top, _)) => SCAN_DIRS.contains(&top),
+        Some(_) => SCAN_DIRS
+            .iter()
+            .any(|dir| rel == *dir || rel.starts_with(&format!("{dir}/"))),
         None => true,
     }
 }
@@ -314,6 +321,8 @@ mod tests {
         assert_eq!(limits_for("rules/01-repository-structure.md"), (300, 30 * 1024));
         assert_eq!(limits_for("rules/05-ci-and-tools.md"), (300, 30 * 1024));
         assert_eq!(limits_for("rules/README.md"), (1000, 102400));
+        assert_eq!(limits_for("rules/10-foo.md"), (RULE_LIMIT_LINES, RULE_LIMIT_BYTES));
+        assert_eq!(limits_for("rules/05/sub.md"), (LIMIT_LINES, LIMIT_BYTES));
         assert_eq!(limits_for("rules/adr/0005-目录重建.md"), (1000, 102400));
         assert_eq!(limits_for("specs/064/tasks.md"), (1000, 102400));
     }
@@ -322,6 +331,9 @@ mod tests {
     fn registry_and_daily_reports_are_exempt() {
         assert!(is_exempt("zh/PROGRESS.md"));
         assert!(is_exempt("zh/shu-yu-biao.md"));
+        assert!(is_exempt("zh/SUMMARY.md"));
+        assert!(!is_exempt("rules/SUMMARY.md"));
+        assert!(!is_exempt("rules/PROGRESS.md"));
         assert!(is_exempt("specs/008-terminology-campaign/results/audit-2026-11-18.md"));
         assert!(is_exempt(
             "specs/016-mulu-history-recategorize/results/mu-lu-s.preview.md"

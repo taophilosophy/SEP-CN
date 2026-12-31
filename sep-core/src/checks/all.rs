@@ -45,7 +45,7 @@ fn jobs() -> Vec<Job> {
         ("en-patches", |root| {
             crate::yuanwen::patches::check(root, None, None, true, true, false)
         }),
-        ("style", |root| crate::checks::pairs::run(root, true, true, &[])),
+        ("pairs", |root| crate::checks::pairs::run(root, true, true, &[])),
         ("ledger", |root| crate::checks::taskfile::run(root, true)),
         ("catalog-net", |root| crate::checks::catalog_network::run(root, true)),
         ("standards", |root| crate::checks::standards::run(root)),
@@ -107,7 +107,11 @@ pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
             "补丁池合法性（命中/准入/INDEX/公共性）",
             "state/sep check en-patches --strict",
         ),
-        ("style", "中文体例归一", "state/sep check pairs --gate --all"),
+        (
+            "pairs",
+            "中文体例归一（pairs，不含 style）",
+            "state/sep check pairs --gate --all",
+        ),
         ("ledger", "账实一致性", "state/sep check taskfile --strict"),
         (
             "catalog-net",
@@ -124,7 +128,7 @@ pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
         (
             "term-concepts",
             "术语概念层（ADR-0084 D5=B）",
-            "state/sep check term-concepts",
+            "state/sep check term-concepts --strict",
         ),
         (
             "term-anchor",
@@ -262,6 +266,31 @@ mod tests {
         let gate = items.iter().find(|it| it["key"] == "golden").expect("含 golden 门");
         assert_eq!(gate["name"], "黄金回放（--all）");
         assert_eq!(gate["run"], "state/sep check golden");
+    }
+
+    #[test]
+    fn gate_run_arguments_match_job_parameters() {
+        // 089 SEP-009／SEP-039：敏感门的 CI 运行字符串必须与本地 jobs() 参数同口径。
+        let items = list_gates();
+        let items = items.data["include"].as_array().expect("include 数组");
+        let find = |key: &str| {
+            items
+                .iter()
+                .find(|it| it["key"] == key)
+                .unwrap_or_else(|| panic!("缺门 {key}"))
+        };
+        assert_eq!(find("term-concepts")["run"], "state/sep check term-concepts --strict");
+        assert_eq!(find("pairs")["run"], "state/sep check pairs --gate --all");
+        assert_eq!(
+            find("term-anchor")["run"],
+            "state/sep check term-anchor --threshold 2.0"
+        );
+        assert!(find("fidelity")["run"].as_str().unwrap_or("").ends_with("--gate"));
+        assert!(
+            items
+                .iter()
+                .all(|it| it["run"].as_str().unwrap_or("").starts_with("state/sep "))
+        );
     }
 
     #[test]

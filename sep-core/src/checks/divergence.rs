@@ -35,7 +35,11 @@ fn ledger_index(root: &Path) -> Option<Vec<(String, Rec)>> {
     let mut pos: HashMap<String, usize> = HashMap::new();
     for r in base.get("entries")?.as_array()? {
         let slug = r.get("slug").and_then(|x| x.as_str()).unwrap_or("");
-        for f in r.get("files").and_then(|x| x.as_array()).into_iter().flatten() {
+        let Some(files) = r.get("files").and_then(|x| x.as_array()) else {
+            // entry 缺 files 键或 files 非数组同样不得静默跳过（B06 补遗）。
+            return None;
+        };
+        for f in files {
             let (Some(path), Some(sha)) = (
                 f.get("path").and_then(|x| x.as_str()),
                 f.get("sha256").and_then(|x| x.as_str()),

@@ -89,7 +89,7 @@ fn root_allow(root: &Path) -> Result<(HashSet<String>, String), String> {
 
 fn git_tracked(root: &Path) -> Result<Vec<String>, String> {
     let out = Command::new("git")
-        .args(["ls-files", "-z"])
+        .args(["ls-files", "-z", "--cached", "--others", "--exclude-standard"])
         .current_dir(root)
         .output()
         .map_err(|e| format!("git 不可用：{e}"))?;

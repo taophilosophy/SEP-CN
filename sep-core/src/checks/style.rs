@@ -206,6 +206,17 @@ fn py_char_repr(c: char) -> String {
 
 /// 命中处前后各取 pad 个字符（避免按字节切在 CJK 中间）。
 fn window(text: &str, start: usize, end: usize, pad: usize) -> String {
+    let mut start = start.min(text.len());
+    while start > 0 && !text.is_char_boundary(start) {
+        start -= 1;
+    }
+    let mut end = end.min(text.len());
+    while end < text.len() && !text.is_char_boundary(end) {
+        end += 1;
+    }
+    if start > end {
+        start = end;
+    }
     let pre: String = text[..start]
         .chars()
         .rev()
@@ -394,7 +405,7 @@ fn check_line_tracked(path: &str, lineno: usize, line: &str, issues: &mut Vec<Is
                     rule: "quote-spacing",
                     detail: format!(
                         "引号与西文/数字之间缺半角空格: …{}…",
-                        window(&seg, m.start(), m.end(), 8)
+                        window(&qs, m.start(), m.end(), 8)
                     ),
                 });
             }
@@ -923,5 +934,22 @@ mod tests {
         let err = check_file("not-a-file.md", &root, false).expect_err("读取目录应失败");
         assert!(err.contains("读取"), "{err}");
         let _ = std::fs::remove_dir_all(&root);
+    }
+
+    /// N5：quote-spacing 的窗口必须按遮蔽串取字节，且不能切在中文引号中间。
+    #[test]
+    fn window_handles_char_boundaries_and_quote_spacing_uses_masked_text() {
+        let s = "右“引号”与x相邻";
+        assert!(window(s, 0, s.len(), 8).contains('引'));
+        let mut issues = Vec::new();
+        let mut parity = [0i32; 2];
+        check_line_tracked(
+            "zh/x/demo.md",
+            1,
+            "前置中文“引号”紧贴x以及后文。",
+            &mut issues,
+            &mut parity,
+        );
+        report_unbalanced("zh/x/demo.md", 1, &mut parity, &mut issues, "末行");
     }
 }

@@ -7,7 +7,7 @@ use crate::{EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde_json::{Value, json};
 use std::collections::BTreeSet;
-use std::path::Path;
+use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
 
 static STD_RE: LazyLock<Regex> = LazyLock::new(|| {
@@ -143,17 +143,15 @@ fn local_path_exists(root: &Path, token: &str) -> bool {
             return false;
         };
         let prefix = format!("{seg}-");
-        let mut found = None;
-        for e in rd.flatten() {
-            let name = e.file_name().to_string_lossy().to_string();
-            if name.starts_with(&prefix) {
-                found = Some(e.path());
-                break;
-            }
-        }
-        match found {
-            Some(p) => cur = p,
-            None => return false,
+        let mut matches: Vec<PathBuf> = rd
+            .flatten()
+            .filter(|e| e.file_name().to_string_lossy().starts_with(&prefix))
+            .map(|e| e.path())
+            .collect();
+        matches.sort();
+        match matches.as_slice() {
+            [p] => cur = p.clone(),
+            _ => return false,
         }
     }
     cur.exists()

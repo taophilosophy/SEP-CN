@@ -55,6 +55,12 @@ pub fn run(root: &Path) -> Envelope {
     };
     let mut q_layer: Vec<(String, String, String, String)> = Vec::new();
     for e in &entries {
+        if !e.is_object() {
+            return Envelope::new("check.citation-overlap", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "citation-overlap",
+                "Q 台账 citations 条目必须是对象",
+            )]);
+        }
         let is_q = match e.get("q_layer") {
             None => false,
             Some(v) => match v.as_bool() {
@@ -85,6 +91,12 @@ pub fn run(root: &Path) -> Envelope {
         let normalized = norm(raw);
         let norm_hash = sha16(&normalized);
         q_layer.push((id, normalized, f1_hash, norm_hash));
+    }
+    if q_layer.is_empty() {
+        return Envelope::new("check.citation-overlap", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            "citation-overlap",
+            "Q 台账无 q_layer=true 条目，拒绝空集假绿",
+        )]);
     }
 
     let mut tbx_items: Vec<(String, String, String)> = Vec::new();

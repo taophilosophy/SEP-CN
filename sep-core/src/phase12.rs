@@ -248,9 +248,10 @@ fn review_patches(root: &Path) -> Result<Vec<ReviewRow>, String> {
         for patch in group {
             let full = root.join(&patch.file);
             let html = if full.exists() {
-                fs::read(&full)
-                    .map(|bytes| String::from_utf8_lossy(&bytes).into_owned())
-                    .unwrap_or_default()
+                match fs::read(&full) {
+                    Ok(bytes) => String::from_utf8_lossy(&bytes).into_owned(),
+                    Err(e) => return Err(format!("读取 {} 失败：{e}", full.display())),
+                }
             } else {
                 String::new()
             };

@@ -20,8 +20,15 @@ pub fn run(root: &Path, threshold_pct: f64) -> Envelope {
     run_with_anchor_none(root, threshold_pct, None)
 }
 
-/// 可配置入口：显式 `anchor_none` 优先于环境变量与默认候选（新位置 → 073 旧位置）。
+/// 可配置入口：显式 `anchor_none` 优先于默认候选（新位置 → 073 旧位置）。
+/// 门禁路径不再读取环境变量；`SEP_TERM_ANCHOR_NONE` 若被设置仅告警忽略。
 pub fn run_with_anchor_none(root: &Path, threshold_pct: f64, anchor_none: Option<&str>) -> Envelope {
+    if !threshold_pct.is_finite() || threshold_pct < 0.0 {
+        return Envelope::new("check.term-anchor", crate::EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+            "E_INPUT",
+            format!("--threshold 必须是 ≥0 的有限数，实际：{threshold_pct}"),
+        )]);
+    }
     let parsed = match tbx::parse(&root.join("baseline/termbase/terms.tbx")) {
         Ok(p) => p,
         Err(e) => {
@@ -36,9 +43,7 @@ pub fn run_with_anchor_none(root: &Path, threshold_pct: f64, anchor_none: Option
             "terms.tbx 解析出 0 条记录，拒绝空集假绿",
         )]);
     }
-    let explicit = anchor_none
-        .map(str::to_string)
-        .or_else(|| std::env::var(NONE_ENV).ok().filter(|s| !s.trim().is_empty()));
+    let explicit = anchor_none.map(str::to_string);
     let (anchor_none_display, path) = resolve_anchor_none(root, explicit.as_deref());
     let text = match std::fs::read_to_string(&path) {
         Ok(t) => t,
@@ -55,13 +60,32 @@ pub fn run_with_anchor_none(root: &Path, threshold_pct: f64, anchor_none: Option
     };
     let mut lines = text.lines();
     let header = lines.next().unwrap_or("");
+    let header_cols: Vec<&str> = header.split('\t').collect();
     if header.trim().is_empty() {
         return Envelope::new("check.term-anchor", crate::EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
             "term-anchor",
             "锚点表为空（缺表头），拒绝空集假绿",
         )]);
     }
-    let zero = lines.filter(|l| !l.trim().is_empty()).count();
+    if header_cols.len() < 4 || header_cols[0] != "key" || header_cols[1] != "target" {
+        return Envelope::new("check.term-anchor", crate::EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            "term-anchor",
+            format!("锚点表表头非法（应为 key/target/current_first/reason 四列）：{header}"),
+        )]);
+    }
+    let mut zero = 0usize;
+    for (idx, line) in lines.enumerate() {
+        if line.trim().is_empty() {
+            continue;
+        }
+        if line.split('\t').count() != header_cols.len() {
+            return Envelope::new("check.term-anchor", crate::EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "term-anchor",
+                format!("锚点表第 {} 行列数与表头不符", idx + 2),
+            )]);
+        }
+        zero += 1;
+    }
     if zero == 0 {
         return Envelope::new("check.term-anchor", crate::EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
             "term-anchor",
@@ -69,7 +93,7 @@ pub fn run_with_anchor_none(root: &Path, threshold_pct: f64, anchor_none: Option
         )]);
     }
     let rate = zero as f64 * 100.0 / total as f64;
-    let threshold = if threshold_pct <= 0.0 { 2.0 } else { threshold_pct };
+    let threshold = threshold_pct;
     let ok = rate <= threshold;
     let mut env = Envelope::new("check.term-anchor", if ok { EXIT_OK } else { EXIT_VIOLATION }).with_data(json!({
         "total": total,
@@ -77,8 +101,16 @@ pub fn run_with_anchor_none(root: &Path, threshold_pct: f64, anchor_none: Option
         "rate_pct": rate,
         "threshold_pct": threshold,
         "anchor_none": anchor_none_display,
-        "valid_parsed_not_penalized": true,
+        "valid_parsed_not_penalized": total.saturating_sub(zero) > 0,
     }));
+    if let Ok(raw) = std::env::var(NONE_ENV)
+        && !raw.trim().is_empty()
+    {
+        env = env.with_warnings(vec![Diagnostic::warn(
+            "W_ANCHOR_ENV_IGNORED",
+            format!("门禁路径忽略环境变量 {NONE_ENV}={raw}；仅显式调用参数可覆写锚点表"),
+        )]);
+    }
     if !ok {
         env = env.with_errors(vec![Diagnostic::error(
             "term-anchor",
@@ -168,7 +200,11 @@ mod tests {
     fn run_rejects_zero_records_and_empty_anchor_table() {
         let root = unique("empty");
         terms_fixture(&root, 0);
-        write(&root, DEFAULT_NONE, "key\tslug\n锚\tdemo\n");
+        write(
+            &root,
+            DEFAULT_NONE,
+            "key\ttarget\tcurrent_first\treason\n锚\tdemo\tx\ty\n",
+        );
         let env = run(&root, 2.0);
         assert_eq!(
             env.exit_code,
@@ -180,7 +216,7 @@ mod tests {
         write(&root, DEFAULT_NONE, "");
         let env = run(&root, 2.0);
         assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR, "空锚点表不得假绿");
-        write(&root, DEFAULT_NONE, "key\tslug\n");
+        write(&root, DEFAULT_NONE, "key\ttarget\tcurrent_first\treason\n");
         let env = run(&root, 2.0);
         assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR, "仅表头不得假绿");
         fs::remove_dir_all(&root).expect("cleanup");
@@ -191,7 +227,11 @@ mod tests {
         // B-60 回归：路径不再只认 073 任务书旧位置；新位置优先、旧位置兼容、显式可覆盖。
         let root = unique("canonical");
         terms_fixture(&root, 100);
-        write(&root, DEFAULT_NONE, "key\tslug\n锚\tdemo\n");
+        write(
+            &root,
+            DEFAULT_NONE,
+            "key\ttarget\tcurrent_first\treason\n锚\tdemo\tx\ty\n",
+        );
         let env = run(&root, 2.0);
         assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
         assert_eq!(env.data["anchor_none"], DEFAULT_NONE);
@@ -199,7 +239,11 @@ mod tests {
 
         let root = unique("legacy");
         terms_fixture(&root, 100);
-        write(&root, LEGACY_NONE, "key\tslug\n锚\tdemo\n");
+        write(
+            &root,
+            LEGACY_NONE,
+            "key\ttarget\tcurrent_first\treason\n锚\tdemo\tx\ty\n",
+        );
         let env = run(&root, 2.0);
         assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
         assert_eq!(env.data["anchor_none"], LEGACY_NONE);
@@ -207,7 +251,11 @@ mod tests {
 
         let root = unique("override");
         terms_fixture(&root, 100);
-        write(&root, "custom/none.tsv", "key\tslug\n锚\tdemo\n");
+        write(
+            &root,
+            "custom/none.tsv",
+            "key\ttarget\tcurrent_first\treason\n锚\tdemo\tx\ty\n",
+        );
         let env = run_with_anchor_none(&root, 2.0, Some("custom/none.tsv"));
         assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
         assert_eq!(env.data["anchor_none"], "custom/none.tsv");
@@ -219,20 +267,33 @@ mod tests {
         let root = unique("rate");
         terms_fixture(&root, 100);
         // 1 行零命中（表头 + 1 行）
-        write(&root, DEFAULT_NONE, "key\tslug\n锚\tdemo\n");
+        write(
+            &root,
+            DEFAULT_NONE,
+            "key\ttarget\tcurrent_first\treason\n锚\tdemo\tx\ty\n",
+        );
         let env = run(&root, 2.0);
         assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.data);
         assert_eq!(env.data["zero_hit"], 1);
         assert!((env.data["rate_pct"].as_f64().expect("rate") - 1.0).abs() < 1e-9);
         assert_eq!(env.data["threshold_pct"], 2.0);
         // 超阈值：3/100 = 3%
-        write(&root, DEFAULT_NONE, "key\tslug\na\td\nb\te\nc\tf\n");
+        write(
+            &root,
+            DEFAULT_NONE,
+            "key\ttarget\tcurrent_first\treason\na\td\tx\ty\nb\te\tx\ty\nc\tf\tx\ty\n",
+        );
         let env = run(&root, 2.0);
         assert_eq!(env.exit_code, EXIT_VIOLATION);
         assert_eq!(env.data["zero_hit"], 3);
-        // 阈值 <=0 回落 2.0
+        // 阈值 0 合法（仅拒负值）；1/100=1% 超 0 即违例。
         let env = run(&root, 0.0);
-        assert_eq!(env.data["threshold_pct"], 2.0);
+        assert_eq!(env.data["threshold_pct"], 0.0);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        let env = run(&root, -0.1);
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING);
+        let env = run(&root, f64::NAN);
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING);
         fs::remove_dir_all(&root).expect("cleanup");
     }
 }

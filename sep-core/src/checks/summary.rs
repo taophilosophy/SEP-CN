@@ -112,10 +112,19 @@ fn split_link(content: &str) -> Option<(String, String)> {
     None
 }
 
-/// `](` 之后的目标串：遇到与外层 `)` 配对的右括号为止（允许内层 `(...)`）。
+/// `](` 之后的目标串：遇到与外层 `)` 配对的右括号为止（允许内层 `(...)` 与反斜杠转义 `\)`）。
 fn balanced_link_target(rest: &str) -> Option<String> {
     let mut depth = 0usize;
+    let mut escaped = false;
     for (i, ch) in rest.char_indices() {
+        if escaped {
+            escaped = false;
+            continue;
+        }
+        if ch == '\\' {
+            escaped = true;
+            continue;
+        }
         match ch {
             '(' => depth += 1,
             ')' => {

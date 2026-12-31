@@ -108,6 +108,9 @@ struct Expected {
     exit_code: i64,
     #[serde(default)]
     stdout_json: Option<Value>,
+    /// 可选：期望的顶层 envelope warnings（序列化后的 Diagnostic 数组）；缺省不比对。
+    #[serde(default)]
+    warnings: Option<Vec<Value>>,
     /// 人读注释（如说明该快照为何不再参与判定）；不参与比对。
     #[serde(default)]
     #[allow(dead_code, reason = "仅人读元数据，serde 需保留字段以免被静默丢弃")]
@@ -153,18 +156,30 @@ pub fn run(root: &Path, case: Option<&str>, all: bool, list: bool, check_map: bo
     // 不得静默成功（R4.3：`sep golden --all` 31 例，或逐项登记退役）。
     let mut active: Vec<(String, PathBuf)> = Vec::new();
     let mut retired: Vec<Value> = Vec::new();
+    let mut missing_retire_reason: Vec<String> = Vec::new();
     for (name, dir) in &cases {
         let meta = read_meta(dir);
         if meta.as_ref().is_ok_and(|m| m.retired) {
-            let reason = meta
-                .ok()
-                .and_then(|m| m.retire_reason)
-                .filter(|r| !r.is_empty())
-                .unwrap_or_else(|| "未登记退役理由".to_string());
-            retired.push(json!({"case": name, "reason": reason}));
+            let reason = meta.ok().and_then(|m| m.retire_reason).filter(|r| !r.trim().is_empty());
+            if reason.is_none() {
+                missing_retire_reason.push(name.clone());
+            }
+            retired.push(json!({
+                "case": name,
+                "reason": reason.unwrap_or_else(|| "未登记退役理由".to_string()),
+            }));
         } else {
             active.push((name.clone(), dir.clone()));
         }
+    }
+    if !missing_retire_reason.is_empty() {
+        return Envelope::new("golden", EXIT_VIOLATION).with_errors(vec![Diagnostic::error(
+            "E_GOLDEN_RETIRE_REASON",
+            format!(
+                "退役案例缺 retire_reason（R4.3 须逐项登记理由）：{}",
+                missing_retire_reason.join("、")
+            ),
+        )]);
     }
 
     if list {
@@ -360,6 +375,16 @@ fn replay(root: &Path, name: &str, dir: &Path) -> CaseResult {
             expected.exit_code, envelope.exit_code
         ));
     }
+    if let Some(want_warnings) = &expected.warnings {
+        let got_warnings = serde_json::to_value(&envelope.warnings).unwrap_or(Value::Null);
+        let want_warnings_json = Value::Array(want_warnings.clone());
+        if got_warnings != want_warnings_json {
+            failures.push(format!(
+                "warnings 不同：期望 {} vs 实际 {}",
+                want_warnings_json, got_warnings
+            ));
+        }
+    }
     // `shape` 模式：只检结构判据，不比对数值（见 `ShapeRules` 注释）。
     // 该模式下 `expected.stdout_json` 可缺省，`shape_rules` 必填。
     if mode == "shape" {
@@ -431,47 +456,78 @@ fn fail(name: &str, mapped: bool, failures: Vec<String>) -> CaseResult {
     }
 }
 
-/// 按点路径取值（仅支持对象与数组下标；`a[].b` 形态取首个元素，供形状判据用）。
-fn at_path<'a>(value: &'a Value, path: &str) -> Option<&'a Value> {
-    let mut cur = value;
+/// 按点路径取全部匹配值（支持对象与数组下标；`a[].b` 校验数组所有元素，空数组返回空集）。
+fn values_at_path<'a>(value: &'a Value, path: &str) -> Vec<&'a Value> {
+    let mut cur = vec![value];
     for token in tokens(path) {
+        let mut next: Vec<&Value> = Vec::new();
         if token == "[]" {
-            cur = cur.as_array()?.first()?;
+            for v in cur {
+                if let Some(items) = v.as_array() {
+                    next.extend(items.iter());
+                }
+            }
         } else {
-            cur = cur.get(&token)?;
+            for v in cur {
+                if let Some(child) = v.get(&token) {
+                    next.push(child);
+                }
+            }
         }
+        cur = next;
     }
-    Some(cur)
+    cur
 }
 
 /// `compare_mode=shape`：只检结构判据（存在／非零／合计相等），不比数值。
 ///
 /// 见 `ShapeRules` 文档注释：这类案例录的是活数据，数值必随合法数据变动而变；
 /// 要检的是「解析器／分级器没退化」，故判据是形状而不是快照。
+/// `a[].b` 形态对数组全部元素生效；空数组视为缺路径。
 fn check_shape(got: &Value, rules: &ShapeRules, total_path: Option<&str>, failures: &mut Vec<String>) {
     for path in &rules.present {
-        match at_path(got, path) {
-            Some(v) if v.is_number() => {}
-            Some(v) => failures.push(format!("shape：路径 {path} 非数值（{v}）")),
-            None => failures.push(format!("shape：缺路径 {path}")),
+        let vals = values_at_path(got, path);
+        if vals.is_empty() {
+            failures.push(format!("shape：缺路径 {path}"));
+            continue;
+        }
+        for v in vals {
+            if !v.is_number() {
+                failures.push(format!("shape：路径 {path} 非数值（{v}）"));
+            }
         }
     }
     for path in &rules.non_zero {
-        match at_path(got, path).and_then(Value::as_f64) {
-            Some(n) if n > 0.0 => {}
-            Some(n) => failures.push(format!("shape：路径 {path} 应为正数，实为 {n}")),
-            None => failures.push(format!("shape：路径 {path} 缺失或非数值")),
+        let vals = values_at_path(got, path);
+        if vals.is_empty() {
+            failures.push(format!("shape：路径 {path} 缺失或非数值"));
+            continue;
+        }
+        for v in vals {
+            match v.as_f64() {
+                Some(n) if n > 0.0 => {}
+                Some(n) => failures.push(format!("shape：路径 {path} 应为正数，实为 {n}")),
+                None => failures.push(format!("shape：路径 {path} 缺失或非数值")),
+            }
         }
     }
     if !rules.sum_paths.is_empty() {
         let mut parts = 0.0f64;
         let mut ok_parts = true;
         for path in &rules.sum_paths {
-            match at_path(got, path).and_then(Value::as_f64) {
-                Some(n) => parts += n,
-                None => {
-                    failures.push(format!("shape：求和项 {path} 缺失或非数值"));
-                    ok_parts = false;
+            let vals = values_at_path(got, path);
+            if vals.is_empty() {
+                failures.push(format!("shape：求和项 {path} 缺失或非数值"));
+                ok_parts = false;
+                continue;
+            }
+            for v in vals {
+                match v.as_f64() {
+                    Some(n) => parts += n,
+                    None => {
+                        failures.push(format!("shape：求和项 {path} 缺失或非数值"));
+                        ok_parts = false;
+                    }
                 }
             }
         }
@@ -479,10 +535,12 @@ fn check_shape(got: &Value, rules: &ShapeRules, total_path: Option<&str>, failur
             failures.push("shape：配了 shape_rules.sum_paths 但缺 shape_total".into());
             return;
         };
-        let Some(total) = at_path(got, total_path).and_then(Value::as_f64) else {
+        let totals = values_at_path(got, total_path);
+        if totals.is_empty() || totals.iter().any(|v| !v.is_number()) {
             failures.push(format!("shape：总量路径 {total_path} 缺失或非数值"));
             return;
-        };
+        }
+        let total: f64 = totals.iter().filter_map(|v| v.as_f64()).sum();
         if ok_parts && (parts - total).abs() > f64::EPSILON * total.abs().max(1.0) {
             failures.push(format!(
                 "shape：sum({}) = {parts} 与总量 {total_path} = {total} 不等",
