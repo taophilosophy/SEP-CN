@@ -1,6 +1,6 @@
 {
  "schema": "rule-registry/v1",
- "version": "3.2.0",
+ "version": "3.2.1",
  "updated": "2027-01-01",
  "authority": "本文件是规则编号、级别、阈值与实现映射的单一事实源；派生表见 references/09-appendix/07-rule-registry.md，由 validate_skill.py 校验一致。",
  "mode_values": [

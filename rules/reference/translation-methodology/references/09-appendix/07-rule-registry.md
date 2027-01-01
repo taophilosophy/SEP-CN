@@ -2,7 +2,7 @@
 
 **定位**：本文件是 [assets/rules/rule-registry.json](../../assets/rules/rule-registry.json) 的人读派生表与管理条例。**JSON 是单一事实源**：规则编号、级别、阈值与实现映射只在 JSON 定义；本文件的“登记册总表”由 JSON 生成，`scripts/validate_skill.py` 校验两者一致（`E_RULE_REGISTRY_SYNC`）。修改规则时改 JSON、重生成此表、同步相关章节引用并升版本，不要手改表格行。
 
-**相关**：[标点数字规范](../04-standards/05-punctuation-numbers-units.md)、[去欧化十六轴](../04-standards/07-deeuropeanization-axis.md)、[指标与阈值](../06-quality/02-metrics-and-thresholds.md)、源仓 `scripts/README.md`、[证据登记册](05-evidence-register.md)。
+**相关**：[标点数字规范](../04-standards/05-punctuation-numbers-units.md)、[去欧化十六轴](../04-standards/07-deeuropeanization-axis.md)、[指标与阈值](../06-quality/02-metrics-and-thresholds.md)、检查器参考 `scripts/README.md`、[证据登记册](05-evidence-register.md)。
 
 ## 1 为什么要归一化
 

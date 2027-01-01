@@ -6,6 +6,7 @@
 
 ### Added
 
+- 2027-01-01 方法论 v3.2.1 参考副本补遗同步与密度候选语义复核（ADR-0157）：参考副本升至 v3.2.1（scripts 引用纯文本后 references／assets 与源仓逐字节一致；密度基线、脚本 README 补代码）；`sep check density --all` 唯一边界候选 `zh/qian-yan/ri-zhi-yu-bian-ji-gui-hua-1.md`（6.87/千字）经复核为工作记录列表分隔符，判 false-positive，不修改正文；密度检查保持 info-only。
 - 2027-01-01 方法论 v3.2.0 参考副本同步（ADR-0155）：新增规则登记册 `assets/rules/rule-registry.json` 与派生 `references/09-appendix/07-rule-registry.md`；破折号族归一为 `punct.dash.form`／`function`／`density`／`repair`，SEP-CN `specs/015` 的 6/千字收为 `punct.dash.density` 的默认 info 级复核线（不判错）；新增 M-42 量词“一个”密度与 `yige_per_1000` 指标；不改宿主规则与门禁（Q5 不变）。
 - 2027-01-01 方法论 v3.1.0 参考副本同步（ADR-0154）：`rules/reference/translation-methodology/` 升级为 v3.1.0（检查器扩展与退出码／JSON 对齐、账本 v3、LLM 评判与 QE 规范、证据登记册、标准条款照录、提示词与词表；移除 AI 披露与登记条款）；不含 `scripts/`／`tests/`，文档 Python 调用改为指向源仓。
 - 2026-12-31 方法论 v3.0.0 对齐与工程治理修订（ADR-0150）：复核独立性统一为 ADR-0103；`rules/04` 增开工询问／证据四件套／采纳裁剪登记；`rules/09` 增 P0–P10 映射；参考副本升级为同源 Agent Skill 布局；`Cargo.toml` 开发构建 `debug = "line-tables-only"`＋第三方依赖 `debug = 0`；`sep clean` 的 `rust-target` 增 `llvm-cov-target`、超预算只告警不改退出码；`CITATION.cff` 增许可分层说明；文档门数改为以 `sep check --list-gates` 为准。

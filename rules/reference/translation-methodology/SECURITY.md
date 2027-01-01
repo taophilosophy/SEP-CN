@@ -4,7 +4,7 @@
 
 ## 1. 支持范围
 
-* 版本：3.2.0 及之后。
+* 版本：3.2.1 及之后。
 * 组件：`SKILL.md`、`references/`、`assets/templates/`、`scripts/validate_skill.py`、`scripts/check_output.py`、`tests/`、CI 配置。
 * 不覆盖：第三方工具（PDF 提取、OCR、gettext、Markdown lint、AI 服务）自身的安全问题；这些工具由使用者按项目规则评估与登记。
 

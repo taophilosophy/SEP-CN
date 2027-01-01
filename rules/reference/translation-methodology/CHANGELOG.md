@@ -8,6 +8,17 @@
 
 * 年度标准复核；根据项目反馈校准默认阈值与指标权重。
 
+## 3.2.1 - 2027-01-01
+
+### 变更
+
+* **CI 依赖**：`actions/setup-python` 由 v5 升至 v7.1.0（钉 SHA `6d4fd22b20465ccc0f7354476588e8df7c9ca0e0`）；关闭过期 dependabot PR。
+* **文档链接纯文本化**：`references/09-appendix/07-rule-registry.md` 的 scripts 引用与 `references/README.md` 的脚本清单改为纯文本，使宿主参考副本的 `references/` 与源仓可逐字节一致（不再依赖去链接改写）。
+* **脚本参考**：`scripts/README.md` 补 `E_REGISTRY_UNREADABLE` 与 `I_REGISTRY_MISSING`。
+* **证据登记册**：新增“密度基线抽测”（SEP-CN 主词条 20 篇：破折号中位 2.43、P95 5.80、最大 6.87；量词“一个”中位 2.02、P95 9.95、最大 12.95）。
+* **审计台账**：`AUDIT-2027-01-01.md` 补 v3.2.0／v3.2.1 追加注记。
+* 版本 3.2.0 → 3.2.1（文档与 CI 补遗；无规则语义变更）。
+
 ## 3.2.0 - 2027-01-01
 
 ### 新增

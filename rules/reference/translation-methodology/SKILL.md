@@ -4,7 +4,7 @@ description: "学术文本翻译方法论（源语 X → 目标语 Y 可参数�
 license: BSD-2-Clause
 compatibility: "无需网络或第三方运行时；自带校验脚本需 Python 3.11+，官方 skills-ref 校验器需 Python 3.11+。"
 metadata:
-  version: "3.2.0"
+  version: "3.2.1"
   author: "SEP-CN contributors"
   updated: "2027-01-01"
   status: "reference"
@@ -206,7 +206,7 @@ P0 立项 → P1 源获取与源审计 → P2 准备 → P3 初译 → P4 自检
 
 ## 版本与维护
 
-* 版本：3.2.0（Agent Skill 形态；2027-01-01）。
+* 版本：3.2.1（Agent Skill 形态；2027-01-01）。
 * 变更记录：[CHANGELOG.md](CHANGELOG.md)。
 * 许可：BSD-2-Clause，全文见 [LICENSE](LICENSE)。
 * 规范：符合 [Agent Skills 规范](https://agentskills.io/specification) 的目录与 frontmatter 要求；官方校验在父目录运行 `uvx --from skills-ref==0.1.1 agentskills validate translation-methodology`，技能自带校验运行 `源仓 scripts/validate_skill.py --strict --audit`，交付物检查运行 `源仓 scripts/check_output.py <文件>`，账本与核对单校验运行 `源仓 scripts/check_ledger.py <文件>`，脚本回归测试运行 `源仓 tests/ 下 unittest`。

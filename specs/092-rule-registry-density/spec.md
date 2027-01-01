@@ -45,6 +45,7 @@
 * **parity**：四件数字与 Python `dash_scan` 口径逐项一致（同口径独立脚本复算）；`registry_found=true`，`threshold=6.0`，`rule=punct.dash.density`。
 * **全量扫描**：`sep check density --all --json` 扫 2436 件（排除 5 个生成物），候选 1 件（即边界样本）；退出码 0。
 * **结论**：三件主样本无误报、边界样本按复核线列为候选且不阻断——**试金石通过**。语义复核（`rules/02-style.md`）与“不得按个数判错”不变；该命令保持 info-only，不入门禁矩阵；若后续要升级为门禁，须另立 ADR 并再过 ≥3 件试金石。
+* **边界样本语义复核**（2027-01-01）：`zh/qian-yan/ri-zhi-yu-bian-ji-gui-hua-1.md` 为《日志与编辑规划》工作记录，破折号用于列表字段分隔，非译文正文滥用，判 false-positive；不修改正文；详见 [results/dash-review-ri-zhi-yu.md](results/dash-review-ri-zhi-yu.md)。
 
 ## 4 任务与提交
 

@@ -82,3 +82,10 @@
 * SEP-CN 全局密度统计：`rules/04-translation-workflow.md` 记破折号数、量词“一个”频次、AI 高频词共现；量词“一个”节制仿破折号限制（`rules/02-style.md`）。
 * 开源对照：zh-punct（<https://github.com/uppercrusteve/zh-punct>）、wanght0921/zh-anti-slop（<https://github.com/wanght0921/zh-anti-slop>）、SkeinLLC/anti-slop（<https://github.com/SkeinLLC/anti-slop>）、mad01/humanizer（<https://github.com/mad01/humanizer>）、jiji262/wechat-publisher（<https://github.com/jiji262/wechat-publisher>）、benbalter/vale-styles（<https://github.com/benbalter/vale-styles>）、DW-Studio/sloplint（<https://github.com/DW-Studio/sloplint>）、bonniegeng-max/ai-slop-check（<https://github.com/bonniegeng-max/ai-slop-check>）。
 * 采用原则：密度只输出 info；阈值必须写 `basis`，未校准不设数；规则数据与检查代码分离；一条规则一个稳定 ID。
+
+## 7. 密度基线抽测（SEP-CN 主词条，2027-01-01）
+
+* 样本：`zh/<letter>/<slug>.md` 主词条中正文（dash_scan 口径）汉字＋中文标点数 ≥ 500 的 20 篇；口径同 `dash_scan.py`（排除围栏、引块、References 照录区）。
+* 破折号（`——` 加孤立 `—`）每千字：中位 2.43、P90 5.03、P95 5.80、最大 6.87、均值 2.58；≥6/千字 1 篇（`zh/qian-yan/ri-zhi-yu-bian-ji-gui-hua-1.md`）。
+* 量词“一个”每千字：中位 2.02、P90 6.50、P95 9.95、最大 12.95、均值 2.80；≥4 有 3 篇、≥5 有 3 篇、≥6 有 3 篇（未设阈值，只作 M-42 基线）。
+* 结论：6/千字复核线落在当前定稿 P95 之上，唯一边界样本只生成候选；M-42 阈值未定，建议按此分布与 LCMC 原创语料再校准。AI 味词表仍缺原创汉语词频基线，保持未校准。
