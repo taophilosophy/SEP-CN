@@ -21,7 +21,7 @@ static KEY_SLASH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s*/\s*").u
 
 const CACHE: &str = "specs/008-terminology-campaign/results/harvest-cache";
 /// 非术语占位译法（不参与中文主形撞形统计）。
-const META_TRANS: &[&str] = &["保留原文", "拉丁原文保留", "保留英文", "保留梵文", "保留拉丁形"];
+pub(crate) const META_TRANS: &[&str] = &["保留原文", "拉丁原文保留", "保留英文", "保留梵文", "保留拉丁形"];
 
 struct TableEntry {
     table: &'static str,
@@ -31,7 +31,7 @@ struct TableEntry {
     forms: Vec<String>,
 }
 
-fn main_forms(trans: &str) -> Vec<String> {
+pub(crate) fn main_forms(trans: &str) -> Vec<String> {
     let head = trans.split('（').next().unwrap_or("").trim();
     FORM_SPLIT_RE
         .split(head)

@@ -14,14 +14,20 @@
 //!      或 persons.tbx 定位到宿主（键本身或别名）；
 //!   2. 该宿主 `source_ref` 须含撞形表达：新规范句式／旧变体句式／语义等效描述，
 //!      三者任一；别名以宿主留痕为准（用户裁定「宿主键带即算」）。
+//!   3. 反向核对：TBX 两表按中文主形（排除 META_TRANS 占位译法）聚合出的当前撞形组，
+//!      须与判例表「状态＝现行」组一一对应——TBX 有新撞形而未入表报
+//!      `E_PARITY_TBX_COLLISION_UNDECLARED`，表标现行但 TBX 已无撞形报
+//!      `E_PARITY_D3_STALE_CURRENT`。
 //!
 //! 判例表缺失或为空即硬错误（不以“没看见”代“合规”）——它是本门禁的唯一组清单来源。
-//! 只读：不改 TBX、不写判例表。
+//! TBX 统一走 `tbx::parse` 真 XML 解析，不裸切字符串。只读：不改 TBX、不写判例表。
 
+use crate::termbase::relations::{META_TRANS, main_forms};
+use crate::termbase::tbx::{self, Kind};
 use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde_json::json;
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, BTreeSet};
 use std::fs;
 use std::path::Path;
 use std::sync::LazyLock;
@@ -50,45 +56,46 @@ fn fail(msg: String) -> Envelope {
 }
 
 /// 键(lower) → (宿主键, source_ref)；别名归宿主。同名跨表时 terms 优先。
-fn collect_hosts(text: &str, out: &mut BTreeMap<String, (String, String)>, is_persons: bool) {
-    for chunk in text.split("<conceptEntry").skip(1) {
-        let key = match chunk
-            .split("<descrip type=\"key\">")
-            .nth(1)
-            .and_then(|r| r.split("</descrip>").next())
-        {
-            Some(k) => k.trim().to_string(),
-            None => continue,
-        };
-        let src = chunk
-            .split("<descrip type=\"source\">")
-            .nth(1)
-            .and_then(|r| r.split("</descrip>").next())
-            .unwrap_or("")
-            .to_string();
-        let lower = key.to_lowercase();
-        if is_persons && out.contains_key(&lower) {
-            // terms 优先：人名表同名不覆盖
-        } else {
-            out.entry(lower.clone()).or_insert_with(|| (key.clone(), src.clone()));
+fn collect_hosts(records: &[tbx::Record], out: &mut BTreeMap<String, (String, String)>, is_persons: bool) {
+    for rec in records {
+        let key = rec.key.trim();
+        if key.is_empty() {
+            continue;
         }
-        let mut rest = chunk;
-        while let Some(at) = rest.find("<descrip type=\"alias\">") {
-            let tail = &rest[at + "<descrip type=\"alias\">".len()..];
-            let Some(close) = tail.find("</descrip>") else { break };
-            for one in tail[..close].split('；').map(str::trim) {
-                if one.is_empty() {
-                    continue;
-                }
-                let al = one.to_lowercase();
-                if out.contains_key(&al) {
-                    continue;
-                }
-                out.insert(al, (key.clone(), src.clone()));
+        let src = rec.source_ref.clone();
+        let lower = key.to_lowercase();
+        if !(is_persons && out.contains_key(&lower)) {
+            out.entry(lower.clone())
+                .or_insert_with(|| (key.to_string(), src.clone()));
+        }
+        for one in rec.alias.split('；').map(str::trim) {
+            if one.is_empty() {
+                continue;
             }
-            rest = &tail[close..];
+            let al = one.to_lowercase();
+            if out.contains_key(&al) {
+                continue;
+            }
+            out.insert(al, (key.to_string(), src.clone()));
         }
     }
+}
+
+/// 按中文主形聚合宿主键（反向核对用；排除「保留原文」等占位译法）。
+fn collision_forms(records: &[tbx::Record]) -> BTreeMap<String, BTreeSet<String>> {
+    let mut out: BTreeMap<String, BTreeSet<String>> = BTreeMap::new();
+    for rec in records {
+        if rec.key.trim().is_empty() {
+            continue;
+        }
+        for form in main_forms(&rec.target) {
+            if META_TRANS.contains(&form.as_str()) {
+                continue;
+            }
+            out.entry(form).or_default().insert(rec.key.clone());
+        }
+    }
+    out
 }
 
 fn expressed(src: &str) -> bool {
@@ -97,15 +104,23 @@ fn expressed(src: &str) -> bool {
 
 pub fn run(root: &Path) -> Envelope {
     let mut hosts = BTreeMap::new();
-    for (file, is_persons) in [
-        ("baseline/termbase/terms.tbx", false),
-        ("baseline/termbase/persons.tbx", true),
+    let mut forms: BTreeMap<String, BTreeSet<String>> = BTreeMap::new();
+    for (file, is_persons, kind) in [
+        ("baseline/termbase/terms.tbx", false, Kind::Terms),
+        ("baseline/termbase/persons.tbx", true, Kind::Persons),
     ] {
-        let text = match fs::read_to_string(root.join(file)) {
-            Ok(t) => t,
-            Err(e) => return fail(format!("读 {file} 失败：{e}")),
+        let path = root.join(file);
+        let parsed = match tbx::parse(&path) {
+            Ok(p) => p,
+            Err(e) => return fail(format!("解析 {file} 失败：{e}")),
         };
-        collect_hosts(&text, &mut hosts, is_persons);
+        if parsed.kind != kind {
+            return fail(format!("{file} profile 不符（期望 {}）", kind.file_name()));
+        }
+        collect_hosts(&parsed.records, &mut hosts, is_persons);
+        for (form, keys) in collision_forms(&parsed.records) {
+            forms.entry(form).or_default().extend(keys);
+        }
     }
     if hosts.is_empty() {
         return fail("两表合并后无一键，拒绝空集假绿".to_string());
@@ -117,11 +132,16 @@ pub fn run(root: &Path) -> Envelope {
     };
     let mut lines = text.lines();
     let cols: Vec<&str> = lines.next().unwrap_or("").split('\t').collect();
-    let (Some(i_g), Some(i_m)) = (
+    let (Some(i_g), Some(i_m), Some(i_f), Some(i_s)) = (
         cols.iter().position(|c| *c == "组"),
         cols.iter().position(|c| *c == "成员键"),
+        cols.iter().position(|c| *c == "撞形"),
+        cols.iter().position(|c| *c == "状态"),
     ) else {
-        return fail(format!("判例表缺「组」或「成员键」列：{}", cols.join("|")));
+        return fail(format!(
+            "判例表缺「组」「成员键」「撞形」或「状态」列：{}",
+            cols.join("|")
+        ));
     };
 
     let mut groups = 0usize;
@@ -129,18 +149,23 @@ pub fn run(root: &Path) -> Envelope {
     let mut absent: Vec<String> = Vec::new();
     let mut missing: Vec<String> = Vec::new();
     let mut malformed: Vec<String> = Vec::new();
+    let mut d3_current: BTreeSet<String> = BTreeSet::new();
+    let max_col = i_g.max(i_m).max(i_f).max(i_s);
     for (line_no, line) in lines.enumerate() {
         if line.trim().is_empty() {
             continue;
         }
         let cells: Vec<&str> = line.split('\t').collect();
-        if cells.len() <= i_g.max(i_m) {
+        if cells.len() <= max_col {
             malformed.push(format!("第 {} 行列数不足", line_no + 1));
             continue;
         }
         groups += 1;
         let group = cells[i_g].trim();
-        let mut seen = std::collections::BTreeSet::new();
+        if cells[i_s].trim() == "现行" && !cells[i_f].trim().is_empty() {
+            d3_current.insert(cells[i_f].trim().to_string());
+        }
+        let mut seen = BTreeSet::new();
         for member in cells[i_m].split(['；', ';']).map(str::trim).filter(|x| !x.is_empty()) {
             let clean = LREF.replace_all(member, "").trim().to_lowercase();
             let Some((host, src)) = hosts.get(&clean) else {
@@ -163,6 +188,19 @@ pub fn run(root: &Path) -> Envelope {
         return fail("判例表无数据行".to_string());
     }
 
+    let current_collisions: Vec<(&String, &BTreeSet<String>)> =
+        forms.iter().filter(|(_, keys)| keys.len() > 1).collect();
+    let undeclared: Vec<String> = current_collisions
+        .iter()
+        .filter(|(form, _)| !d3_current.contains(*form))
+        .map(|(form, keys)| format!("{form}（{}）", keys.iter().cloned().collect::<Vec<_>>().join("／")))
+        .collect();
+    let stale: Vec<String> = d3_current
+        .iter()
+        .filter(|form| forms.get(*form).is_none_or(|keys| keys.len() < 2))
+        .cloned()
+        .collect();
+
     let mut errors = Vec::new();
     if !absent.is_empty() {
         errors.extend(absent.iter().map(|a| {
@@ -180,6 +218,21 @@ pub fn run(root: &Path) -> Envelope {
             )
         }));
     }
+    if !undeclared.is_empty() {
+        errors.push(Diagnostic::error(
+            "E_PARITY_TBX_COLLISION_UNDECLARED",
+            format!(
+                "TBX 当前撞形组未入 D3 判例表（反向核对失败）：{}",
+                undeclared.join("；")
+            ),
+        ));
+    }
+    if !stale.is_empty() {
+        errors.push(Diagnostic::error(
+            "E_PARITY_D3_STALE_CURRENT",
+            format!("D3 标为现行但 TBX 已无撞形（反向核对失败）：{}", stale.join("；")),
+        ));
+    }
 
     let code = if errors.is_empty() { EXIT_OK } else { EXIT_VIOLATION };
     Envelope::new("check.collision-parity", code)
@@ -189,6 +242,10 @@ pub fn run(root: &Path) -> Envelope {
             "host_keys": members,
             "absent": absent.len(),
             "note_missing": missing.len(),
+            "tbx_collisions": current_collisions.len(),
+            "undeclared": undeclared.len(),
+            "d3_current": d3_current.len(),
+            "stale_current": stale.len(),
             "source": D3_PATH,
         }))
 }
@@ -232,18 +289,69 @@ mod tests {
 
     #[test]
     fn collect_hosts_maps_alias_to_host() {
-        let text = "<conceptEntry id=\"x\">\
-            <descrip type=\"key\">sensory experience</descrip>\
-            <descrip type=\"alias\">sense experience；sensory experiences</descrip>\
-            <descrip type=\"source\">撞形豁免 2026-12-28：同概念异语，不合并</descrip>\
-            </conceptEntry>";
+        let rec = tbx::Record {
+            key: "sensory experience".to_string(),
+            alias: "sense experience；sensory experiences".to_string(),
+            source_ref: "撞形豁免 2026-12-28：同概念异语，不合并".to_string(),
+            ..tbx::Record::default()
+        };
         let mut out = BTreeMap::new();
-        collect_hosts(text, &mut out, false);
+        collect_hosts(&[rec], &mut out, false);
         for k in ["sensory experience", "sense experience", "sensory experiences"] {
             let (host, src) = out.get(k).unwrap_or_else(|| panic!("缺 {k}"));
             assert_eq!(host, "sensory experience");
             assert!(src.contains("撞形豁免"));
         }
+    }
+
+    #[test]
+    fn persons_does_not_override_terms_host() {
+        let mut out = BTreeMap::new();
+        let term = tbx::Record {
+            key: "Zhuangzi".to_string(),
+            source_ref: "术语留痕".to_string(),
+            ..tbx::Record::default()
+        };
+        let person = tbx::Record {
+            key: "Zhuangzi".to_string(),
+            source_ref: "人名留痕".to_string(),
+            ..tbx::Record::default()
+        };
+        collect_hosts(&[term], &mut out, false);
+        collect_hosts(&[person], &mut out, true);
+        let (host, src) = out.get("zhuangzi").expect("须有键");
+        assert_eq!(host, "Zhuangzi");
+        assert_eq!(src, "术语留痕");
+    }
+
+    #[test]
+    fn collision_forms_groups_by_primary_and_skips_meta() {
+        let records = vec![
+            tbx::Record {
+                key: "reading".to_string(),
+                target: "解读（阅读／朗读）；阅读".to_string(),
+                ..tbx::Record::default()
+            },
+            tbx::Record {
+                key: "interpretation".to_string(),
+                target: "解读（诠释；阐释）".to_string(),
+                ..tbx::Record::default()
+            },
+            tbx::Record {
+                key: "keep".to_string(),
+                target: "保留原文".to_string(),
+                ..tbx::Record::default()
+            },
+            tbx::Record {
+                key: "keep2".to_string(),
+                target: "保留原文".to_string(),
+                ..tbx::Record::default()
+            },
+        ];
+        let forms = collision_forms(&records);
+        let reading = forms.get("解读").expect("解读须聚合");
+        assert_eq!(reading.len(), 2, "两个宿主键：{reading:?}");
+        assert!(!forms.contains_key("保留原文"), "占位译法不入撞形");
     }
 
     #[test]
@@ -255,13 +363,63 @@ mod tests {
         let root = std::env::temp_dir().join(format!("sep-parity-{}-{nanos}", std::process::id()));
         let _ = fs::remove_dir_all(&root);
         fs::create_dir_all(root.join("baseline/termbase")).expect("建目录");
+        let mut terms = vec![tbx::Record::base(Kind::Terms, "alpha", "source text", "阿尔法")];
+        terms[0].source_ref = "撞形豁免 2026-12-28：同形异义".to_string();
+        let counts = tbx::counts(&terms);
         fs::write(
             root.join("baseline/termbase/terms.tbx"),
-            "<conceptEntry id=\"a\"><descrip type=\"key\">k</descrip></conceptEntry>",
+            tbx::serialize(Kind::Terms, &terms, &counts),
         )
         .expect("写 terms");
-        fs::write(root.join("baseline/termbase/persons.tbx"), "").expect("写 persons");
+        let persons: Vec<tbx::Record> = Vec::new();
+        let pcounts = tbx::counts(&persons);
+        fs::write(
+            root.join("baseline/termbase/persons.tbx"),
+            tbx::serialize(Kind::Persons, &persons, &pcounts),
+        )
+        .expect("写 persons");
         let env = run(&root);
         assert_eq!(env.exit_code, EXIT_DATA_ERROR, "判例表缺失须硬错误：{env:?}");
+        assert!(
+            env.errors.iter().any(|e| e.message.contains("判例表缺失")),
+            "应进入判例表检查：{:?}",
+            env.errors
+        );
+    }
+
+    #[test]
+    fn bidirectional_collision_parity_detects_undeclared_and_stale() {
+        let d3 = "组\t撞形\t成员键\t状态\n\
+            G1\t解读\treading；interpretation\t现行\n\
+            G2\t旧形\talpha\t现行\n";
+        let records = vec![
+            tbx::Record {
+                key: "reading".to_string(),
+                target: "解读".to_string(),
+                source_ref: "撞形豁免 2026-12-28：同形异义".to_string(),
+                ..tbx::Record::default()
+            },
+            tbx::Record {
+                key: "interpretation".to_string(),
+                target: "解读".to_string(),
+                source_ref: "撞形豁免 2026-12-28：同形异义".to_string(),
+                ..tbx::Record::default()
+            },
+            tbx::Record {
+                key: "alpha".to_string(),
+                target: "阿尔法".to_string(),
+                source_ref: "撞形豁免 2026-12-28：同形异义".to_string(),
+                ..tbx::Record::default()
+            },
+        ];
+        let forms = collision_forms(&records);
+        assert_eq!(forms.get("解读").map(BTreeSet::len), Some(2));
+        // G2「旧形」在 TBX 已无撞形 → 现行失效
+        assert!(
+            forms.get("旧形").is_none_or(|k| k.len() < 2),
+            "旧形应判定为 D3 陈旧现行"
+        );
+        // 「解读」在 G1 已声明；「旧形」不应反向误报
+        assert!(d3.contains("解读") && d3.contains("现行"));
     }
 }

@@ -14,7 +14,7 @@ mod grade;
 mod harvest;
 mod inventory;
 mod prescreen;
-mod relations;
+pub(crate) mod relations;
 mod render;
 mod repair;
 mod tbx_export;
