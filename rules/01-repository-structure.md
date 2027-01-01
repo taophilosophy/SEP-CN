@@ -121,7 +121,7 @@ SUMMARY 与 mu-lu-s 的条目行、别名行、分组行与 mu-lu-s 标题层的
 
 * 图片两套制（ADR-0115）：`html/<slug>/` 存原始网页钉随包图片（ADR-0027 起入库；**html/ 绝对冻结**——文字缺陷入全局勘误表＋中文译注、格式问题入 `baseline/en-patches/` 补丁池，ADR-0062；分歧账只承载上游真变与审计面，ADR-0045）；`en/assets/<slug>/` 是**唯一派生图片库**（上游同名 `imageN.jpg`，ADR-0008），为 `html` 包内图片的字节副本，禁改写、禁行尾规范化。英文词条 `en/<letter>/<slug>.md` 写作 `../assets/<slug>/<文件名>`（相对解析到 `en/assets/`，ADR-0010）；中文词条 `zh/<letter>/<slug>.md` 写作 `../../en/assets/<slug>/<文件名>`（相对解析到 `en/assets/`，ADR-0115）。根级 `assets/` 已于 2026-12-05 注销，不得重建（ADR-0115）。
 * 硬性要求：中文图片引用基座只认 `../../en/assets/`（禁 `../../assets/`）；引用必须能解析（不得指向缺失文件或外链）；必须本地化存放，禁止外部 URL。`en/assets` 的完整性以“与 `html` 包内图片集合一致、同名同字节”为准（含回退/多版本/上游闲置资产），不按“每件被引用”判定——后者随根 `assets/` 注销而废止于该品类。
-* 门禁：`sep check images`（悬空、大小写不符、外部地址、镜像资产对账、中文基座；默认只读，显式 `--out <路径>` 才写报告，CI 以 `--out image-report.md` 入运行工件）；`sep check tables-images` 的 `img-base` 同口径；CI 侧为 `checks.yml` 的 `images` 矩阵作业（`--gate` 硬拦，报告入运行工件——2026-11-16 起不再单独开 issue，ADR-0061）。
+* 门禁：`sep check images`（悬空、大小写不符、外部地址、镜像资产对账、中文基座；`html` 独有资产与缺 `en/assets` 均 fail-closed 硬拦；默认只读，显式 `--out <路径>` 才写报告，CI 以 `--out image-report.md` 入运行工件）；`sep check tables-images` 的 `img-base` 同口径；CI 侧为 `checks.yml` 的 `images` 矩阵作业（`--gate` 硬拦，报告入运行工件——2026-11-16 起不再单独开 issue，ADR-0061）。
 * “reprinted with permission” 图片必须在图注标明来源。
 
 ## 单体文件治理（ADR-0004）

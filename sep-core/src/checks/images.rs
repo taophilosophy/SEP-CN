@@ -1,8 +1,8 @@
 //! 图片引用检查（自 `tools/check_images.py` 迁移，rules/01 图片条款、ADR-0115 两套制）。
 //!
 //! 悬空引用、大小写不符、未本地化外链、站点绝对路径、镜像资产对账、中文引用基座。
-//! `--gate`：悬空／大小写／外链／镜像缺失／镜像不一致／中文基座任一 >0 退出 1；
-//! `html` 有而 `en` 无的单列报告，不硬拦。
+//! `--gate`：悬空／大小写／外链／镜像缺失／镜像不一致／html 独有资产／中文基座任一 >0 退出 1；
+//! `en/assets` 或 `html` 缺位时对账显式报错并硬拦（fail-closed）。
 
 use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
@@ -188,7 +188,13 @@ fn iter_refs(text: &str) -> Vec<(String, &'static str)> {
         }
         for m in LINK_IMG.captures_iter(&line) {
             if let Some(g) = m.get(1) {
-                out.push((g.as_str().to_string(), "link"));
+                let url = g.as_str();
+                // 仅把资源路径本身以图片扩展名结尾的链接当图片；跳过
+                // 形如 `https://wiki/Page#/media/File:X.jpg` 的页面链接（片段里的文件名）。
+                let path = url.split('#').next().unwrap_or(url).to_ascii_lowercase();
+                if IMG_EXT.iter().any(|ext| path.ends_with(ext)) {
+                    out.push((url.to_string(), "link"));
+                }
             }
         }
     }
@@ -335,24 +341,21 @@ fn scan(root: &Path) -> Report {
         let text = text.strip_prefix('\u{feff}').unwrap_or(&text);
         let rel_md = rel(root, path);
         let mut seen: BTreeSet<String> = BTreeSet::new();
-        for (r, kind) in iter_refs(text) {
-            if !seen.insert(r.clone()) {
+        for (r, _) in iter_refs(text) {
+            if !seen.insert(r.clone()) || r.starts_with('#') {
                 continue;
             }
             if rel_md.starts_with("zh/")
-                && !(REMOTE.is_match(&r) || r.starts_with('#') || ABS_PATH.is_match(&r))
+                && !(REMOTE.is_match(&r) || ABS_PATH.is_match(&r))
                 && !r.starts_with(ZH_IMG_BASE)
             {
                 zh_base_bad.push((rel_md.clone(), r.clone()));
             }
-            if kind == "link" {
-                if REMOTE.is_match(&r) || r.starts_with('#') || ABS_PATH.is_match(&r) {
-                    continue;
-                }
-            } else if REMOTE.is_match(&r) || r.starts_with('#') {
+            if REMOTE.is_match(&r) {
                 remote.push((rel_md.clone(), r));
                 continue;
-            } else if ABS_PATH.is_match(&r) {
+            }
+            if ABS_PATH.is_match(&r) {
                 absolute.push((rel_md.clone(), r));
                 continue;
             }
@@ -390,7 +393,7 @@ fn scan(root: &Path) -> Report {
 fn render(res: &Report) -> String {
     let mut out = vec!["# 图片检查报告".to_string(), String::new()];
     out.push(format!(
-        "扫描 md {} 个；可解析本地引用 {} 条；悬空 {}、大小写不符 {}、外部地址 {}、站点绝对路径 {}；镜像资产：en 无 html 对应 {}、字节不一致 {}、html 未镜像 {}（报告）；中文基座违规 {}。",
+        "扫描 md {} 个；可解析本地引用 {} 条；悬空 {}、大小写不符 {}、外部地址 {}、站点绝对路径 {}；镜像资产：en 无 html 对应 {}、字节不一致 {}、html 未镜像 {}；中文基座违规 {}。",
         res.md_files,
         res.readable,
         res.dangling.len(),
@@ -457,7 +460,7 @@ fn render(res: &Report) -> String {
     }
     if !res.mirror.html_only.is_empty() {
         out.push(String::new());
-        out.push("## html 包内资产未镜像（报告，不硬拦）".into());
+        out.push("## html 包内资产未镜像（硬拦）".into());
         for (a, b) in &res.mirror.html_only {
             out.push(format!("| `{a}` | `{b}` |"));
         }
@@ -472,6 +475,7 @@ pub fn run(root: &Path, gate: bool, out: Option<&str>) -> Envelope {
         || !res.remote.is_empty()
         || !res.mirror.orphan.is_empty()
         || !res.mirror.mismatch.is_empty()
+        || !res.mirror.html_only.is_empty()
         || !res.zh_base_bad.is_empty()
         || !res.unreadable.is_empty()
         || res.mirror.skipped;
@@ -480,9 +484,10 @@ pub fn run(root: &Path, gate: bool, out: Option<&str>) -> Envelope {
         + res.remote.len()
         + res.mirror.orphan.len()
         + res.mirror.mismatch.len()
+        + res.mirror.html_only.len()
         + res.zh_base_bad.len()
         + res.unreadable.len();
-    let total = hard_n + res.absolute.len() + res.mirror.html_only.len();
+    let total = hard_n + res.absolute.len();
     // 默认只读：仅显式 `--out` 才写／删报告（089 SEP-022）。
     let out_path = out
         .map(|x| root.join(x))
@@ -562,6 +567,13 @@ mod tests {
     fn link_to_image_extracted() {
         let refs = iter_refs("[见图](pic.svg)");
         assert_eq!(refs, vec![("pic.svg".to_string(), "link")]);
+    }
+
+    #[test]
+    fn link_to_page_with_image_fragment_is_not_an_image() {
+        let refs =
+            iter_refs("[公域](https://en.wikipedia.org/wiki/Haboku_sansui#/media/File:Sesshu-Haboku-Sansui.jpg)");
+        assert!(refs.is_empty(), "{refs:?}");
     }
 
     #[test]
@@ -730,6 +742,66 @@ mod tests {
         assert_eq!(env.exit_code, EXIT_OK);
         assert!(!clean.join("state/image-report.md").exists());
         std::fs::remove_dir_all(&clean).expect("cleanup");
+        std::fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn link_kind_remote_and_absolute_images_are_reported() {
+        let root = unique("link-refs");
+        std::fs::create_dir_all(root.join("en/assets")).expect("en assets");
+        std::fs::create_dir_all(root.join("html")).expect("html");
+        write(
+            &root,
+            "docs/a.md",
+            "[外链](https://example.com/pic.png)\n[绝对](/assets/pic.png)\n",
+        );
+        let res = scan(&root);
+        assert_eq!(
+            res.remote,
+            vec![("docs/a.md".to_string(), "https://example.com/pic.png".to_string())]
+        );
+        assert_eq!(
+            res.absolute,
+            vec![("docs/a.md".to_string(), "/assets/pic.png".to_string())]
+        );
+        assert!(res.dangling.is_empty());
+        let env = run(&root, true, None);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "远端图片链接必须硬拦");
+        std::fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn html_only_is_hard_in_gate() {
+        let root = unique("html-only-hard");
+        write(&root, "en/assets/demo/a.png", "same");
+        write(&root, "html/demo/a.png", "same");
+        write(&root, "html/demo/only.png", "x");
+        let res = scan(&root);
+        assert_eq!(
+            res.mirror.html_only,
+            vec![("demo/only.png".to_string(), "demo/only.png".to_string())]
+        );
+        let env = run(&root, true, None);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "html 独有资产必须入硬门");
+        assert_eq!(
+            env.data.get("html_only").and_then(|v| v.as_array()).map(|a| a.len()),
+            Some(1)
+        );
+        std::fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn missing_en_assets_is_fail_closed_and_keeps_dangling_refs() {
+        let root = unique("no-assets");
+        write(&root, "zh/z/demo.md", "![missing](../../en/assets/z/none.png)\n");
+        let res = scan(&root);
+        assert!(res.mirror.skipped);
+        assert_eq!(
+            res.dangling,
+            vec![("zh/z/demo.md".to_string(), "../../en/assets/z/none.png".to_string())]
+        );
+        let env = run(&root, true, None);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
         std::fs::remove_dir_all(&root).expect("cleanup");
     }
 }
