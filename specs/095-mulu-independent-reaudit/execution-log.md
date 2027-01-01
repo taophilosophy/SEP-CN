@@ -38,3 +38,16 @@
 - 写回：`zh/mu-lu-s.md`（6 题名＋2 分类迁移＋新节“科隆学派”＋删空节“莱茵兰神秘主义”）；`zh/SUMMARY.md`（6 题名＋别名行“实践理性——见中世纪的实践理性理论”）；词条 H1 6 件（a/aristotle-noncontradiction、d/diodorus-cronus、g/galen、a/aquinas-moral-political、p/practical-reason-med、m/montesquieu）；人名表 2 条（Diodorus Cronus 主形备注删旧题名；Montesquieu 塞贡达→塞孔达）走 `sep termbase set --kind persons`＋`sep termbase render --kind persons`；`sep catalog build-mulu` 重建 `baseline/mulu-map.json`。
 - 记录：`results/changes-batch1.tsv`（8 条变动）。
 - 门禁：按 HEAD（54ca4696）重建 `sep-core/target/release/sep.exe` 并复制 `state/sep.exe`；`sep check --all` 34/34 通过（含 golden，91.1 s）；`sep check mulu` hard_errors 0、title_diff 空、empty_sections 空；`sep check summary` hard 0、h1_mismatch 空、alias_fragments 空；`sep check toc-titles` 0 硬错；`sep check terms` exit 0。
+
+## 2027-01-01 22:25 续轮：定位、授权与第二批 20 条候选呈报
+
+- 用户 22:2x 重发同一指令（与 091／095 立项原话逐字相同）。基点：HEAD `ceab1015`（21:12），工作树干净；095 状态：已机检 38 片／760 条（sq20-01..31、33..36、38..40），缺 32、37、41–94 共 56 片；人名切片 16 片 315 人未开始；待呈报候选 20 条。
+- 本轮提问与用户裁定（三问三答）：
+  1. 本轮定位：**先只处理候选**（暂不续切片，先逐条呈报已产出候选并等裁定）。
+  2. 子代理授权：**批准，按 095 口径**（多个子代理并行、逐条联网、只写 `state/095/slices/`，主代理核验并账；当轮有效，ADR-0034／0153）。本轮按裁定未派发，下轮续派须当轮再确认。
+  3. 呈报节奏：**先呈报这 20 条**。
+- 草稿修复：`state/095/slices/sq20-33/audit-sq20-33.tsv` 表头含 BOM 致 `sep catalog mulu-audit verify` 报 E_SLICE；主代理去 BOM 后复验通过（rows=20，bad_rows=0）。
+- 主代理复核：20 条逐条回核当前 mu-lu-s 行号（091 写回后 seq 漂移，按 slug 重定位）、SUMMARY 别名行、terms.tbx／persons.tbx、en/ 原文 H1 与首段；对 HOLD 项与 H1 存疑项（novalis、levinas、pomponazzi、pascal-wager、physics-Rpcc、negritude、cugoano）另行联网复核。slice 原 basis 中凡以大众百科为主证者，一律改引术语表／人名表／SEP 原文／权威译本或学术刊物。
+- 产出：`results/candidates-batch2.tsv`（20 条：CHANGE 11、HOLD 9；含主代理建议与连带同步项）。
+- 主代理建议汇总：改 15 条（209／256／261／277／282／390／418／437／448／493／497／555／651／755／762），维持 3 条（210／269／521），维持题名＋改人名表 1 条（211），HOLD 改 1 条（254）。关联发现：660 descartes-ideas 与 256 同构（Theory of Ideas→观念论），建议同改，待用户裁定是否纳入。
+- 状态：待用户逐条裁定；未写库；未派发子代理。
