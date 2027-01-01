@@ -6,6 +6,7 @@
 
 ### Added
 
+- 2027-01-02 审计第一批残余收口（ADR-0161；089 SEP-012／SEP-004）：`sep check style` 增 `--all`（词条作用域，复用 `pairs::collect_all`，目录读取／目录项 IO 错误 fail-closed 归 3）并作为独立门键 `style`（运行串 `state/sep check style --all`）进入 `sep check --all`／`--list-gates`／CI 门禁矩阵（门数以 `--list-gates` 实时输出为准）；词条集合存量仅 `zh/d/digital-art.md` 一处 `no-text-fence`（上游 ASCII 图 ` ```text ` 照录）已改无语言标注围栏；新增 `sep check netbuild --weeks 4` 周净构连续绿周机检（GitHub API 在线／`--runs-file` 离线双通道，`status`＝`stable`／`accumulating`／`failing`／`stale`／`no-runs`，`--strict` 供达标认证）并接入 `netbuild-weekly.yml`。
 - 2027-01-01 方法论 v3.4.0 参考副本同步（ADR-0162）：上游新增 3 条语言语义告警规则（登记册 78 条）、移出 `AI-033`～`AI-038` 高基线连接词并立独立 AI 味检测规格；参考副本 `references/`／`assets/` 与源仓逐字节一致，不改宿主门禁。
 - 2027-01-01 任务 reopen 与 clear 两步组合契约对齐（ADR-0163）：现行 Rust CLI 无 `--clear` 旗标，统一 `AGENTS.md`、`rules/04`、`rules/README.md` 与 `contracts/cli.md` 为 `reopen`＋`task clear` 两步（仅 T6 置空，对齐 ADR-0151 分级）。
 - 2027-01-01 密度基线两条存量清零与未舍入判定（ADR-0164／specs/097）：`axiom-choice`“一个”123→5（0.48/千 units）、`japanese-aesthetics` 破折号计数 80→27（2.09/千 units），`rules/density-baseline.json` 清空；`sep check density` 阈值与棘轮比较改用未舍入原始比值；两篇任务 `state` 与 `steps` 不变，顶层 `evidence` 补记单审凭证。
@@ -48,6 +49,7 @@
 
 ### Changed
 
+- 2027-01-02 退出码、清理 IO 与构建供应链残余收口（ADR-0161；089 SEP-037／051／054／055）：`sep-core/src` 全部 46 处 `Envelope::new` 数字退出码字面量改 `crate::EXIT_*` 常量（数值不变，不影响 golden 与外部脚本），新增 `sep-core/tests/exit_code_contract.rs` 静态扫描禁裸数字回潮；`clean` 非缓存与缓存扫描的 `read_dir`／`symlink_metadata`／`modified` 错误显式收集（干跑入 `scan_errors` 告警、`--go` 入 `failures`），空目录回收仅豁免 `DirectoryNotEmpty`；`Cargo.toml` release profile 增 `trim-paths = "all"`，`.cargo/config.toml` 增 `SOURCE_DATE_EPOCH` 默认值（可覆盖），`netbuild-weekly.yml`／`release.yml` Linux 腿经 `RUSTFLAGS` 显式 `--remap-path-prefix`，CI 各腿断言 `rustc -vV` host 三元组（不在共享配置写死 `build.target`，防产物落 `target/<triple>/` 与 Linux 交叉编译）；CI `cargo-deny` 钉 `0.22.3` 与本机一致，`DEPENDENCIES.md` 迁入 `sep-core/`（同步 `rules/01`、`rules/layout.json`、`REUSE.toml`、`python_zero` 活跃文档清单），废止裸 `cargo tree -d` 判据、重复版本硬判据统一为 `cargo deny --locked check bans`。
 - 2027-01-01 发布链与 CI 工程治理（D02／D04／D06／D16／D18／D19）：`release.yml` 重构为 validate／build／publish 三阶段并增 Windows LLVM 原生 gnullvm 发布腿（Linux x86_64＋Windows x86_64-pc-windows-gnullvm 同归档、逐平台构建信息与哈希、双平台 attestation）；Syft v1.57.2 改用官方发布包＋SHA-256 校验直装；`catalog-drift.yml`／`en-roundtrip.yml`／`upstream-drift-scan.yml` 补 cargo registry 缓存与指纹键；`Cargo.toml` release profile 增 `opt-level="z"`＋fat LTO，实测发布件 8,375,808 B（7.99 MiB，10 MiB 预算内）且 CI/release 超限即硬失败；`format.yml` 的 lint 工具改 `.github/lint-tools` 锁定 Bun 1.5.0＋`bun.lock`（`--frozen-lockfile`），`create-pdf.yml` 改 `.github/requirements-pdf.txt` 哈希锁＋`pip install --require-hashes`，`taiki-e/install-action` 显式 `checksum: true`＋`fallback: none`；`rust.yml`／`checks.yml` 增 `pull_request` 触发；README 与 CI 规则同步 53 例黄金、现行门禁与 action 白名单表（18 仓库／20 钉版规格）。
 - 2027-01-01 CI 运行器与超时基线：全部 workflow 的 Ubuntu 腿显式钉 `ubuntu-26.04`（不再用 `ubuntu-latest`）；补齐缺失的 job 级 `timeout-minutes`（`Auto-Assign.yml` 5、`checks.yml` plan 15／gates 10、`catalog-drift.yml` 20、`codeql.yml` detect 5／analyze 30（原 360 收紧）、`format.yml` lint-pr 10／lint-en 15／fix 30、`release.yml` 30、`scorecard.yml` 15、`sonar.yml` 15）；`rules/05/ci-workflows.md` 运行时基线同步。
 - 目录页分层（2026-12-28，用户裁定 2.8／2.9）：`zh/mu-lu-s.md` 顶部的“前言”“关于”两节移出分类目录（分类目录页只保留 A–Z 哲学分类树，正文与左 TOC 都不再出现这两个版式性标题），改列首页 `README.md` 新起的同名两节（`##` 级）。`baseline/mulu-map.json` 随源重建（`sep catalog build-mulu`，rows 1,887→1,877、fixed_rows 3,393→3,387，`order` 整体前移），`sep check catalog-network --gate` G1–G5 全绿（G3 逐行全等、G4 上游 1,877 条 0 未映射／0 多余）。
@@ -94,6 +96,7 @@
 
 ### Fixed
 
+- 2027-01-02 审计第一批失败路径与契约收口（ADR-0161；SEP-004／SEP-037）：`v2.rs::check_archive` 读文件失败由 `unwrap_or_default()` 空字节改为显式错误（即使 `sha256` 恰为空字节摘要也不判绿）；`roundtrip-drift` 缺输入归 `EXIT_INPUT_MISSING`(2)、JSON 非法归 `EXIT_DATA_ERROR`(3)，`style` 的 `E_READ` 归 3，`citations_ledger`／`v2` 非零 envelope 补 `errors`；`netbuild-weekly.yml` 独立 `CARGO_TARGET_DIR` 移出检出树（`../target-netbuild`，修黄金 `check_junk` `root_hits` 0→2 红）且 4 周机检步骤仅工具／数据故障（rc=3）失败、历史判定只写 summary 与告警（避免失败历史自锁每周 run）；手动实跑 run `53189458514`／`53190778847` 成功，两次净构可执行文件 SHA-256 一致（`77faa5a9…efd44`），第二次运行在线判定 `accumulating`、`consecutive_green_weeks=1`。
 - 2027-01-01 图片门禁收口（089 SEP-013）：`sep check images` 对 `kind=="link"` 的远端／绝对图片路径不再跳过（远端入硬拦、绝对入告警报告）；`html` 独有资产（`html_only`）纳入硬门，缺 `en/assets`／`html` 保持 fail-closed；带 `#/media/File:*` 片段的页面链接按资源路径判定，避免误报；补远端／绝对／`html_only`／缺 `en/assets` 回归测试。
 - `sep check academic` 遍历排除表增 `translations`（2026-12-27）：`translations/` 迁移（ADR-0133 §2.3c）后 257 件外译本进入学术检查遍历面，`stats.nonentry` 由 0 变 257，黄金 `check_academic`／`check_academic_strict` 红、Rust 内核 CI 连红 8 个提交；补回归测试 `translations_dir_stays_outside_walk_scope`，黄金基准不重录。
 - 升级 `pin-project-lite` 0.2.18 → 0.2.19，修复 yanked 依赖导致的 CI `cargo deny` 红。

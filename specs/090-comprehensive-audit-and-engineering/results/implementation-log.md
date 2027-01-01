@@ -121,3 +121,34 @@
 - 残余（未在本轮完成，保留为开放/部分修）：089 SEP-013 已收口（引用式图片／srcset、link 远端／绝对、`html_only` 硬判与缺 `en/assets` fail-closed）；SEP-005 预算条目随 D06 体积达标关闭；090 其余 A/B/C/D 开放项。
 - 回归（2027-01-01 复核续修七，隔离树当前 HEAD）：`cargo test --locked` 全过（lib 1721 passed／0 failed，集成套件 18 组 0 failed）；`sep golden --all --json` `cases=53／active=49／passed=49／failed=0`（rc=0，含 `check_images` 与 `check_fidelity`）；`sep check --all --json` `total=33／passed=33／failed=0`（rc=0，golden 门 274.5s）；`sep check images --gate` rc=0、`sep check python-zero`／`layout`／`junk`／`quotes`／`doc-size`／`doc-shape`／`standards` 全部 rc=0；workflow YAML 15/15 解析通过。
 - 回归：全量 `cargo test --locked` 最新 1698 passed／0 failed（集成套件全过）；`sep golden --all --json` 49／49（rc=0，cases 53／active 49）；`sep termbase check --kind terms|persons --idempotent`、`termbase check-md` 两件、`check term-concepts --strict`、`check taskfile --strict`、`check layout`、`check academic`、`check en-integrity --all` 全部 rc=0；`sep check doc-shape` 与 `sep check doc-size` rc=0；pre-push `cargo fmt --check`／`clippy -D warnings -D unsafe_code` 通过；Python 环境仅用于作者本机查询，不进入仓内工具链。
+
+## 8 审计第一批残余收口（2027-01-02，ADR-0161）
+
+用户批准的第一批 6 项（SEP-037／004／051／054／055／012）在 `fb724ff8` 落地并推送；其后工作流实跑暴露的落地缺陷由 `ab3979af`／`abc23b58` 修正，远端 CI 与周净构实跑均已通过。
+
+### 8.1 提交序列（均已推送 `origin/main`）
+
+- `fb724ff8`：第一批主体（53 件）——`style` 门（`sep check style --all`，键 `style`）进 `--all`／`--list-gates`／CI 矩阵；`zh/d/digital-art.md` `no-text-fence` 单点改无语言标注围栏；`sep check netbuild` 4 周机检子命令接入 `netbuild-weekly.yml`；`v2::check_archive` 读错显式失败；`sep-core/src` 46 处数字退出码改 `crate::EXIT_*` 并补 `citations_ledger`／`v2` 的 `errors`、`roundtrip-drift` 缺输入 2／解析错 3、`style` `E_READ` 归 3，新增 `sep-core/tests/exit_code_contract.rs`；`clean.rs` 扫描 IO 错误显式化与空目录回收仅豁免 `DirectoryNotEmpty`；`trim-paths`／`SOURCE_DATE_EPOCH`／remap／host 断言；`cargo-deny` 0.22.3、`DEPENDENCIES.md` 迁 `sep-core/`、重复版本判据改 `cargo deny --locked check bans`；ADR-0161 与规则／契约文档同步。
+- `944c78fc`（连带修复）：补偿并行会话 `41e349c7` 改 `d3-collisions.tsv` 未同步 `d3-cases.md` 所致 Rust CI 红（补“彼得·金”第 345 行并同步表头计数；`d7_closure` 6/6）。同期另修 `95b142a0` 引入的 `Négritude` 撞形注判红（`03efcfb3`，措辞改“译法区分”）。
+- `ab3979af`：`netbuild-weekly.yml` 独立 `CARGO_TARGET_DIR` 由 `${{ github.workspace }}/target-netbuild` 改为 `${{ github.workspace }}/../target-netbuild`（检出树外），修黄金 `check_junk` `root_hits` 0→2 红；同步 `rules/05/ci-workflows.md`。
+- `abc23b58`：周净构 4 周机检步骤改“历史判定仅写 step summary 与告警、仅工具／数据故障（rc=3）或非法 JSON 失败”，消除历史失败自锁；ADR-0161 追加实跑补正。
+
+### 8.2 周净构实跑证据（R5.3）
+
+- 失败样本：run `53169705323`（`fb724ff8` 时点 `d7_closure` 活数据红）、`53178024729`（`check_junk` golden `root_hits` 0→2）、`53185526051`（历史判定先于本 run 完成形成自锁）；三次失败分别驱动上述三处修正。
+- 成功样本：run `53189458514`（`abc23b58` 修复后首次全程通过，历史判定告警未否决本 run）、`53190778847`（第二次运行；在线判定 `accumulating`、`consecutive_green_weeks=1`、`stable_4w=false`）。
+- 两次净构可执行文件 SHA-256 一致（`77faa5a9…efd44`）且跨 run 复现一致。
+- 口径：`stable_4w=true` 须真实日历周积累满 4 周后以 `sep check netbuild --strict` 认证；本轮报告模式成功不等于已达 4 周稳定。
+
+### 8.3 回归与验收（2027-01-02 实测）
+
+- `cargo fmt --all -- --check` 通过；`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code` 零告警；`cargo test --locked` lib 1736 passed／0 failed，集成套件全过（含新 `exit_code_contract`）。
+- 按 HEAD 重建 release：`sep-core/target/release/sep.exe` 8,404,992 B（8.02 MiB ≤ 10 MiB 预算）。
+- 新二进制：`sep check --all --json` `total=35／passed=35／failed=0`（含新增 `style` 门与 `golden` 门，rc=0）；`sep golden --all --json` `cases=53／active=49／passed=49／failed=0`（rc=0）；`sep check style --all`、`layout`、`python-zero` 与在线 `sep check netbuild --weeks 4` 均 rc=0。
+- 远端 CI（`944c78fc`／`ab3979af`／`abc23b58`）：`Rust 内核（sep-core）`、`仓库一致性门禁（矩阵，含 style 门）`、`Markdown 格式`、`CodeQL`、`sonar`、`OpenSSF Scorecard` 六项全 `success`。
+
+### 8.4 边界与残留
+
+- 周净构 4 周认证待日历积累（非代码项）；`zh` 非词条说明页与生成表的体例存量未纳入 `style` 硬门范围，后续如需治理另立。
+- 089／090 第二批（文档类、兼容别名类）与 Pillow 13.1.0 Dependabot 外部依赖跟踪维持原台账状态，不在本批。
+- 本批期间并行会话（095／097–099）提交的 ADR 已让号重编为 0162–0166，`0161` 唯一归属本批。
