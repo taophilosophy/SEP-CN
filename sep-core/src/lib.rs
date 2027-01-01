@@ -43,6 +43,7 @@ mod qchain;
 mod rebuild_catalog;
 mod registry_azsort;
 mod replay_state;
+mod rule_registry;
 pub mod slice;
 mod slug;
 mod specs_index;

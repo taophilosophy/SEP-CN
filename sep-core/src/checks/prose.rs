@@ -1,6 +1,7 @@
 //! 反欧化语言质量预检（064 T090 依赖；`tools/check_prose.py` 移植）。
 //! 供 q3 语法审计复用；规则与阈值逐条照搬，只读。
 
+use crate::rule_registry::{REGISTRY_REL, RuleRegistry};
 use crate::{Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde_json::json;
@@ -36,6 +37,31 @@ static CONJ_HE_CLAUSE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"，和
 static CHENGGONG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"成功地").unwrap());
 static SENT_SPLIT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[。；！？]").unwrap());
 
+const DEFAULT_LONG_SENTENCE: usize = 70;
+const LONG_SENTENCE_RULE: &str = "lang.sentence-length";
+
+/// 本地 prose 规则名 → 规则登记册 ID 的跨表；无直接对应者留空，避免假对应。
+pub const REGISTRY_CROSSWALK: [(&str, Option<&str>); 11] = [
+    ("long-sentence", Some(LONG_SENTENCE_RULE)),
+    ("passive-bei", Some("deeuro.d-2")),
+    ("weak-verb", Some("lang.weak-verb")),
+    ("de-chain", Some("lang.de-chain")),
+    ("plural-men", None),
+    ("as-one", Some("deeuro.d-7")),
+    ("exists-there", None),
+    ("dang-shihou", Some("deeuro.d-5")),
+    ("tense-adverb", Some("deeuro.d-9")),
+    ("conj-he-verb", Some("deeuro.d-8")),
+    ("chenggong-de", None),
+];
+
+fn registry_rule_for(rule: &str) -> Option<&'static str> {
+    REGISTRY_CROSSWALK
+        .iter()
+        .find(|(name, _)| *name == rule)
+        .and_then(|(_, id)| *id)
+}
+
 #[derive(Debug, Clone, serde::Serialize)]
 pub struct Issue {
     pub path: String,
@@ -48,7 +74,7 @@ fn splitlines(text: &str) -> Vec<&str> {
     text.lines().collect()
 }
 
-fn check_line(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>) {
+fn check_line(path: &str, lineno: usize, line: &str, long_sentence_threshold: usize, issues: &mut Vec<Issue>) {
     let text = MATH_RE.replace_all(line, "\x00").to_string();
     let text = CODE_SPAN_RE.replace_all(&text, "\x00").to_string();
     if text.trim_start().starts_with("[^") {
@@ -68,12 +94,12 @@ fn check_line(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>) {
             continue;
         }
         let excerpt: String = sent.trim().replace('\x00', "").chars().take(40).collect();
-        if s_han >= 70 {
+        if s_han >= long_sentence_threshold {
             issues.push(Issue {
                 path: path.to_string(),
                 line: lineno,
                 rule: "long-sentence",
-                detail: format!("单句 {s_han} 汉字（阈值 70）：{excerpt}"),
+                detail: format!("单句 {s_han} 汉字（阈值 {long_sentence_threshold}）：{excerpt}"),
             });
         }
         if sent.matches('被').count() >= 2 {
@@ -174,6 +200,21 @@ fn check_line(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>) {
 /// CLI 入口：逐文件预检，输出 `{files, issues}`；默认退出码 0（告警级），
 /// `--strict` 有 issue 时退出 1；路径不可读显式 exit 2（不静默跳过）。
 pub fn run(root: &Path, paths: &[String], strict: bool) -> Envelope {
+    let (registry_found, long_sentence_threshold) = match RuleRegistry::load(root, None) {
+        Ok(registry) => {
+            let threshold = registry
+                .threshold_default(LONG_SENTENCE_RULE)
+                .map_or(DEFAULT_LONG_SENTENCE, |value| {
+                    if value.is_finite() && value >= 1.0 {
+                        value.round() as usize
+                    } else {
+                        DEFAULT_LONG_SENTENCE
+                    }
+                });
+            (registry.find(LONG_SENTENCE_RULE).is_some(), threshold)
+        }
+        Err(_) => (false, DEFAULT_LONG_SENTENCE),
+    };
     let mut issues = Vec::new();
     let mut missing = Vec::new();
     let mut read_errors = Vec::new();
@@ -187,7 +228,7 @@ pub fn run(root: &Path, paths: &[String], strict: bool) -> Envelope {
             missing.push(p.clone());
             continue;
         }
-        let file_issues = check_file(&abs, p);
+        let file_issues = check_file_with(&abs, p, long_sentence_threshold);
         if let Some(bad) = file_issues.iter().find(|it| it.rule == "read-error") {
             read_errors.push(bad.detail.clone());
         }
@@ -205,12 +246,32 @@ pub fn run(root: &Path, paths: &[String], strict: bool) -> Envelope {
         .map(|p| Diagnostic::error("E_INPUT_MISSING", format!("找不到文件：{p}")))
         .collect();
     errors.extend(read_errors.into_iter().map(|m| Diagnostic::error("E_INPUT_MISSING", m)));
-    Envelope::new("check.prose", code)
-        .with_errors(errors)
-        .with_data(json!({"files": paths.len(), "issues": issues}))
+    let issue_values: Vec<serde_json::Value> = issues
+        .iter()
+        .map(|it| {
+            let mut value = serde_json::to_value(it).unwrap_or_else(|_| json!({}));
+            if let Some(id) = registry_rule_for(it.rule) {
+                value["registry_rule"] = json!(id);
+            }
+            value
+        })
+        .collect();
+    Envelope::new("check.prose", code).with_errors(errors).with_data(json!({
+        "files": paths.len(),
+        "issues": issue_values,
+        "registry": {
+            "path": REGISTRY_REL,
+            "found": registry_found,
+            "long_sentence_threshold": long_sentence_threshold,
+        },
+    }))
 }
 
 pub fn check_file(path: &Path, rel: &str) -> Vec<Issue> {
+    check_file_with(path, rel, DEFAULT_LONG_SENTENCE)
+}
+
+pub fn check_file_with(path: &Path, rel: &str, long_sentence_threshold: usize) -> Vec<Issue> {
     let Some(text) = crate::axis::read_doc(path) else {
         return vec![Issue {
             path: rel.to_string(),
@@ -243,18 +304,18 @@ pub fn check_file(path: &Path, rel: &str) -> Vec<Issue> {
             }
             for cell in table_cells(line) {
                 if !cell.trim().is_empty() {
-                    check_line(rel, lineno + 1, cell, &mut issues);
+                    check_line(rel, lineno + 1, cell, long_sentence_threshold, &mut issues);
                 }
             }
             continue;
         }
         if let Some(body) = footnote_body(line) {
             if !body.is_empty() {
-                check_line(rel, lineno + 1, body, &mut issues);
+                check_line(rel, lineno + 1, body, long_sentence_threshold, &mut issues);
             }
             continue;
         }
-        check_line(rel, lineno + 1, line, &mut issues);
+        check_line(rel, lineno + 1, line, long_sentence_threshold, &mut issues);
     }
     issues
 }
@@ -287,7 +348,7 @@ mod tests {
 
     fn rules(line: &str) -> Vec<&'static str> {
         let mut issues = Vec::new();
-        check_line("t.md", 1, line, &mut issues);
+        check_line("t.md", 1, line, DEFAULT_LONG_SENTENCE, &mut issues);
         issues.iter().map(|i| i.rule).collect()
     }
 
@@ -368,5 +429,62 @@ mod tests {
         assert_eq!(issues[0].rule, "read-error");
         assert_eq!(issues[0].path, "missing.md");
         assert!(issues[0].detail.contains("读文件失败"), "{issues:?}");
+    }
+
+    #[test]
+    fn registry_crosswalk_targets_exist_in_repo_registry() {
+        let root = Path::new(env!("CARGO_MANIFEST_DIR"))
+            .parent()
+            .map(Path::to_path_buf)
+            .unwrap_or_else(|| PathBuf::from("."));
+        let registry = RuleRegistry::load(&root, None).expect("读取仓库规则登记册失败");
+        for (local, id) in REGISTRY_CROSSWALK {
+            if let Some(id) = id {
+                assert!(registry.find(id).is_some(), "跨表目标不在登记册：{local} -> {id}");
+            }
+        }
+        assert_eq!(registry_rule_for("long-sentence"), Some("lang.sentence-length"));
+        assert_eq!(registry_rule_for("as-one"), Some("deeuro.d-7"));
+        assert_eq!(registry_rule_for("plural-men"), None);
+    }
+
+    #[test]
+    fn registry_threshold_changes_long_sentence_detection() {
+        let root = std::env::temp_dir().join(format!("sep-prose-registry-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        let dir = root.join("rules/reference/translation-methodology/assets/rules");
+        std::fs::create_dir_all(&dir).expect("建登记册目录失败");
+        let text = "# 样本\n\n这是用于测试登记册阈值覆盖的长句样本内容。\n";
+        std::fs::write(root.join("sample.md"), text).expect("写样本失败");
+
+        // 无登记册：回退 70，20 字句不触发
+        let env = run(&root, &["sample.md".to_string()], false);
+        assert_eq!(env.data["registry"]["found"], json!(false));
+        assert_eq!(env.data["registry"]["long_sentence_threshold"], json!(70));
+        assert!(env.data["issues"].as_array().is_some_and(Vec::is_empty));
+
+        // 登记册阈值 10：同一句触发，并带登记册规则 ID
+        std::fs::write(
+            dir.join("rule-registry.json"),
+            r#"{"rules":[{"id":"lang.sentence-length","family":"language","codes":["I_LONG_SENTENCE"],"threshold":{"default":10}}]}"#,
+        )
+        .expect("写登记册失败");
+        let env = run(&root, &["sample.md".to_string()], false);
+        assert_eq!(env.data["registry"]["found"], json!(true));
+        assert_eq!(env.data["registry"]["long_sentence_threshold"], json!(10));
+        let issues = env.data["issues"].as_array().expect("issues 应为数组");
+        assert_eq!(issues.len(), 1, "{issues:?}");
+        assert_eq!(issues[0]["rule"], json!("long-sentence"));
+        assert_eq!(issues[0]["registry_rule"], json!("lang.sentence-length"));
+        assert!(issues[0]["detail"].as_str().unwrap_or("").contains("阈值 10"));
+
+        // 未映射规则只保留本地 rule 名，不写假 registry_rule
+        std::fs::write(root.join("sample.md"), "# 样本\n\n作者们认为这件事。\n").expect("写样本失败");
+        let env = run(&root, &["sample.md".to_string()], false);
+        let issues = env.data["issues"].as_array().expect("issues 应为数组");
+        assert!(issues.iter().any(|it| it["rule"] == json!("plural-men")), "{issues:?}");
+        assert!(issues.iter().all(|it| it.get("registry_rule").is_none()), "{issues:?}");
+
+        let _ = std::fs::remove_dir_all(&root);
     }
 }
