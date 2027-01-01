@@ -1,6 +1,6 @@
 {
  "schema": "rule-registry/v1",
- "version": "3.3.0",
+ "version": "3.4.0",
  "updated": "2027-01-01",
  "authority": "本文件是规则编号、级别、阈值与实现映射的单一事实源；派生表见 references/09-appendix/07-rule-registry.md，由 validate_skill.py 校验一致。",
  "mode_values": [
@@ -961,6 +961,54 @@
    "notes": ""
   },
   {
+   "id": "lang.plural-men",
+   "family": "language",
+   "title": "类名词后“们”复数直译（作者们／科学家们）",
+   "mode": "warn",
+   "level": "warn",
+   "codes": [],
+   "metric": "",
+   "lexicon": [],
+   "threshold": null,
+   "axis": "",
+   "error_dim": "Linguistic",
+   "source": "references/04-standards/01-grammar-and-syntax.md §7.2",
+   "chapter": "references/04-standards/01-grammar-and-syntax.md",
+   "notes": "语义判定的告警规则（--strict 下升为失败）。宿主预检（如 SEP-CN sep check prose 的 plural-men）只给典型名词表线索，人审裁定；人称代词“我们／你们／他们”不受限，强调具体个体集合或拟人用法可保留。方法论 check_output.py 暂不直接发诊断码，故 codes 为空。"
+  },
+  {
+   "id": "lang.existential-sentence",
+   "family": "language",
+   "title": "“存在着”存在句填充（无实义“着”字结构）",
+   "mode": "warn",
+   "level": "warn",
+   "codes": [],
+   "metric": "",
+   "lexicon": [],
+   "threshold": null,
+   "axis": "",
+   "error_dim": "Linguistic",
+   "source": "references/04-standards/01-grammar-and-syntax.md §7.3",
+   "chapter": "references/04-standards/01-grammar-and-syntax.md",
+   "notes": "语义判定的告警规则（--strict 下升为失败）。宿主预检（如 SEP-CN sep check prose 的 exists-there）给“存在着”字符串线索，人审回源核对是否真表持续状态；实义动词“存在”本身不删，无填充必要时改“有”或直陈命题。方法论 check_output.py 暂不直接发诊断码，故 codes 为空。"
+  },
+  {
+   "id": "lang.successfully-adverb",
+   "family": "language",
+   "title": "“成功地”冗余副词（完成义重复与“地”字赘余）",
+   "mode": "warn",
+   "level": "warn",
+   "codes": [],
+   "metric": "",
+   "lexicon": [],
+   "threshold": null,
+   "axis": "",
+   "error_dim": "Linguistic",
+   "source": "references/04-standards/01-grammar-and-syntax.md §6.4",
+   "chapter": "references/04-standards/01-grammar-and-syntax.md",
+   "notes": "语义判定的告警规则（--strict 下升为失败）。宿主预检（如 SEP-CN sep check prose 的 chenggong-de）给“成功地”线索；动词已含完成义或上下文已交代结果时删“成功地”或去“地”改“成功”，与“尝试而未果”对举时保留。方法论 check_output.py 暂不直接发诊断码，故 codes 为空。"
+  },
+  {
    "id": "style.yige",
    "family": "language",
    "title": "量词“一个”密度（每千 N 单位；独立硬上限）",
@@ -1001,7 +1049,7 @@
    "error_dim": "Style",
    "source": "references/06-quality/02-metrics-and-thresholds.md M-35；assets/lexicon/ai-flavor-zh.tsv（未校准）",
    "chapter": "references/06-quality/02-metrics-and-thresholds.md",
-   "notes": "当前仅 info 复核线索，不判错；独立 AI 味检测（结构＋词表双轨）后续另立规格，不并入破折号／“一个”硬门"
+   "notes": "当前仅 info 复核线索，不判错；独立 AI 味检测按 references/07-tooling/05-ai-flavor-detection-spec.md 分层规格执行，不并入破折号／“一个”硬门。高基线连接词 AI-033～AI-038 已于 v3.4.0 移出词表（背景说明见 assets/lexicon/README.md），词条编号退役不复用。"
   },
   {
    "id": "style.ai-flavor.density",

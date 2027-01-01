@@ -77,8 +77,9 @@
 命令: show <slug>                          查任务状态
       create <slug> --kind retranslate [--zh-doc <路径>] [--from <change 文件>]
                                             # kind 仅 retranslate：update 死序列已删（ADR-0068 W5），
-                                            # 上游修订件用 --from 引变更清单建账（done 件走 reopen --clear、
-                                            # 在途件走 reopen --upstream-sync，ADR-0050/0051）
+                                            # 上游修订件用 --from 引变更清单建账（先按 ADR-0151 分级；T6 全量置空时
+                                            # done 件走 reopen 后接 clear、在途件走 reopen --upstream-sync 后接 clear，
+                                            # ADR-0050/0051/0151、ADR-0162）
       advance <slug> --step s0|draft|s1|s2|s24|s25|s3|r1|r2|r3|done --actor <名> --evidence <引用> [--unblock]
                                             # r3 须加 --mandate <用户指定记录>（终审会话用户指定，ADR-0054；
                                             # 缺失即拒，未指定时条目停 r2_reviewed、不进行 R3）
@@ -86,10 +87,13 @@
       revert-state <slug> --to s2.5_checked|s2.4_termchecked --reason <因> --actor <名>   # 受控回退（源态 s2.5_checked 及其后；ADR-0043，ADR-0063 扩目标态/源态）
       clear <slug>                         清空正文置 cleared（gate: 基线哈希复算）
       block <slug> --reason <文>
-      reopen <slug> --actor <名> --reason <原因> [--clear] [--upstream-sync]
+      reopen <slug> --actor <名> --reason <原因> [--upstream-sync] [--en-lint-gate]
                                             # done→pending 返工打回（ADR-0033；旧 steps 留史）；
-                                            # --clear 原子续做置空（仅留 H1，ADR-0050：上游更新引发的
-                                            # reopen 必带，按新源全量重译，变更文件降级审读辅助）；
+                                            # 现行 Rust CLI 不设 --clear 旗标（传 --clear 报 E_USAGE、exit 2）；
+                                            # 原 --clear 语义（ADR-0050 reopen→clear）由顺序执行
+                                            # reopen --reason <因> 再 sep task clear <slug> 等价实现（后者要求 pending
+                                            # 并复算基线 gate，置空仅留 H1、state→cleared）；
+                                            # 上游 T6 全量重译按 ADR-0151 分级触发，T1–T5 不置空（ADR-0162）；
                                             # --upstream-sync 在途件（drafted…r3_reviewed）绕过“仅 done”
                                             # 打回（ADR-0051 R3 四闸：显式声明+凭证+blocked 拒+状态限定；
                                             # 无 flag 维持仅 done；pending/cleared/done 不适用）

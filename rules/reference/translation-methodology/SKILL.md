@@ -4,7 +4,7 @@ description: "学术文本翻译方法论（源语 X → 目标语 Y 可参数�
 license: BSD-2-Clause
 compatibility: "无需网络或第三方运行时；自带校验脚本需 Python 3.11+，官方 skills-ref 校验器需 Python 3.11+。"
 metadata:
-  version: "3.3.0"
+  version: "3.4.0"
   author: "SEP-CN contributors"
   updated: "2027-01-01"
   status: "reference"
@@ -101,6 +101,7 @@ metadata:
 | 质量评估与放行 | [质量评估](references/03-process/05-quality-evaluation.md) | [质量模型](references/06-quality/00-quality-model.md)、[指标与阈值](references/06-quality/02-metrics-and-thresholds.md) |
 | 定稿、交付、清理、维护 | [定稿与维护](references/03-process/06-finalization-and-maintenance.md) | [工作区与清理](references/00-guide/04-workspace-and-cleanup.md) |
 | 工具链、AI／机器翻译、门禁 | [工具链](references/07-tooling/00-toolchain.md) | [AI 与机器翻译](references/07-tooling/01-ai-and-machine-translation.md)、[检查与门禁](references/07-tooling/02-checks-and-gates.md) |
+| 去 AI 味诊断、AI 腔词表与分层校准 | [独立 AI 味检测规格](references/07-tooling/05-ai-flavor-detection-spec.md) | [证据登记册](references/09-appendix/05-evidence-register.md)、[去欧化十六轴](references/04-standards/07-deeuropeanization-axis.md) |
 | 裁剪、偏离、规范冲突 | [适用范围与裁剪](references/00-guide/01-scope-and-tailoring.md) | [规范层级与冲突](references/00-guide/02-normative-hierarchy.md) |
 | 查判例、标准登记、术语表 | [判例库](references/09-appendix/03-casebook.md) | [标准登记册](references/09-appendix/02-standards-register.md)、[术语表](references/09-appendix/00-glossary.md) |
 
@@ -206,7 +207,7 @@ P0 立项 → P1 源获取与源审计 → P2 准备 → P3 初译 → P4 自检
 
 ## 版本与维护
 
-* 版本：3.3.0（Agent Skill 形态；2027-01-01）。
+* 版本：3.4.0（Agent Skill 形态；2027-01-01）。
 * 变更记录：[CHANGELOG.md](CHANGELOG.md)。
 * 许可：BSD-2-Clause，全文见 [LICENSE](LICENSE)。
 * 规范：符合 [Agent Skills 规范](https://agentskills.io/specification) 的目录与 frontmatter 要求；官方校验在父目录运行 `uvx --from skills-ref==0.1.1 agentskills validate translation-methodology`，技能自带校验运行 `源仓 scripts/validate_skill.py --strict --audit`，交付物检查运行 `源仓 scripts/check_output.py <文件>`，账本与核对单校验运行 `源仓 scripts/check_ledger.py <文件>`，脚本回归测试运行 `源仓 tests/ 下 unittest`。

@@ -1,6 +1,6 @@
 # 学术翻译方法论
 
-**版本**：3.3.0｜**状态**：稳定参考基线（Agent Skill 形态）｜**日期**：2027-01-01｜**许可**：BSD-2-Clause；引用标准条款须逐字照录并注明出处（降级办法见 [CONTRIBUTING.md](../CONTRIBUTING.md) 第 1 节）
+**版本**：3.4.0｜**状态**：稳定参考基线（Agent Skill 形态）｜**日期**：2027-01-01｜**许可**：BSD-2-Clause；引用标准条款须逐字照录并注明出处（降级办法见 [CONTRIBUTING.md](../CONTRIBUTING.md) 第 1 节）
 
 本方法论是一套**可迁移的学术文档翻译方法论**：把 SEP-CN 项目在实践中形成的翻译哲学、流程、规范、质量监测与工程纪律，提炼为不依赖具体项目的参考基线。它面向的典型任务是：源文件为 PDF、AsciiDoc、PO/gettext 或其他结构化文本，最终交付中文 Markdown；文本类型为学术论文、专著章节、百科全书词条、研究报告与学术出版配套材料。
 
@@ -61,7 +61,7 @@
 | `references/04-standards/` | 中文学术语体、语法句法、去欧化十六轴、多语互译、术语、人名、引文、标点数字、Markdown、交换格式 | 译者、审校者、编辑 | 参考 |
 | `references/05-source-formats/` | 源格式保真总则与 PDF／AsciiDoc／PO 专章 | 译者、工程师 | 参考／操作 |
 | `references/06-quality/` | 质量模型、错误分类、度量阈值、一致性、稳定性、完备性、统计与 MQM、LLM 评判与 QE | 审校者、QA、项目经理 | 参考／操作 |
-| `references/07-tooling/` | 工具链、AI／机器翻译、检查与门禁、LLM 工程治理、威胁模型 | 工程师、译者 | 操作／参考 |
+| `references/07-tooling/` | 工具链、AI／机器翻译、检查与门禁、LLM 工程治理、威胁模型、AI 味检测规格 | 工程师、译者 | 操作／参考 |
 | `references/09-appendix/` | 术语表、检查清单、标准登记册、判例库、许可证矩阵、证据登记册、标准条款照录、规则登记册 | 所有人 | 参考 |
 | `assets/templates/` | 翻译简报、询问记录、术语条目、风格决策、审校报告、评分卡、缺陷日志、签收单、任务书、四件套、去欧化核对单、JSONL 账本、交换导出记录 | 所有人 | 模板 |
 | `assets/prompts/` | 6 件版本化提示词模板：前置调研、step1 忠实初译、step2 语言优化、review 锚定核对、QA 检查、评判错误跨度 | 译者、工程师 | 模板 |
@@ -140,6 +140,7 @@
 * [07-tooling/02-checks-and-gates.md](07-tooling/02-checks-and-gates.md)：检查器、门禁与判定权。
 * [07-tooling/03-llm-engineering.md](07-tooling/03-llm-engineering.md)：内容寻址账本、重试与幂等、令牌／成本预算、上下文注入预算。
 * [07-tooling/04-threat-model.md](07-tooling/04-threat-model.md)：提示注入、数据外泄、路径穿越、供应链与过度代理。
+* [07-tooling/05-ai-flavor-detection-spec.md](07-tooling/05-ai-flavor-detection-spec.md)：独立 AI 味检测规格（结构指标＋语义判读＋校准词表三层，与密度硬门解耦）。
 
 **模板**
 
@@ -239,7 +240,7 @@
 
 变更记录见 skill 根目录的 [CHANGELOG.md](../CHANGELOG.md)；本文件不再复制变更表，避免两处漂移。
 
-当前版本为 3.3.0（2027-01-01）。主要变更：破折号与量词“一个”密度各设 6.0/千 N 单位独立硬上限（正文 units ≥ 500，超线判 `E_DASH_DENSITY`／`E_YIGE_DENSITY`），与 AI 味检测解耦；AI 味检测后续另立规格并记录去 AI 味开源技能调研。
+当前版本为 3.4.0（2027-01-01）。主要变更：规则登记册新增 `lang.plural-men`、`lang.existential-sentence`、`lang.successfully-adverb` 三条语义告警规则（共 78 条）；`AI-033`～`AI-038` 高基线连接词移出词表并转背景说明；独立 AI 味检测规格见 [05-ai-flavor-detection-spec](07-tooling/05-ai-flavor-detection-spec.md)。
 
 此前版本新增 LLM 评判与 QE 规范、证据登记册、标准条款照录、六件提示词模板与两份词表；检查器扩展（体例硬判、守恒、双语、术语、密度、词表）；退出码与 JSON 对齐；账本升级 v3 与校验器；错误分类与指标扩充（M-34…M-42）；全部 AI 披露与登记条款移除。
 

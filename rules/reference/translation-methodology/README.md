@@ -110,7 +110,7 @@ uvx --from skills-ref==0.1.1 agentskills validate translation-methodology
 
 ## 版本与许可
 
-* 版本：3.3.0（2027-01-01）。变更见 [CHANGELOG.md](CHANGELOG.md)。
+* 版本：3.4.0（2027-01-01）。变更见 [CHANGELOG.md](CHANGELOG.md)。
 * 许可：BSD-2-Clause，全文见 [LICENSE](LICENSE)；版权归 SEP-CN contributors。
 * 引用标准：凡规则依赖某标准条款才能执行，必须逐字照录该条款原文并注明标准编号、版本、条款号与出处；拿不到原文时的降级办法见 [CONTRIBUTING.md](CONTRIBUTING.md) 第 1 节。
 * 标准版本与检索日见 [references/09-appendix/02-standards-register.md](references/09-appendix/02-standards-register.md)。

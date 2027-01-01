@@ -53,7 +53,7 @@
 | `punct.dash.density` | `dash_per_1000` | 独立硬上限 6.0/千 N 单位（error；units ≥ 500） | 用户 2027-01-01 裁定按既有 6/千字（SEP-CN `specs/015`“per_1k ≥ 6/千字”复核口径）设独立硬上限；超线判 `E_DASH_DENSITY`；不并入 AI 味检测。SEP-CN 成稿抽测约 1.2–2.3/千字（`specs/064`）；LCMC J 最大 3.77、SEP 译文最大 6.35（units，SEP-CN `specs/093`） |
 | `lang.sentence-length` | 单句汉字数 | info 70 汉字 | 本方法论 `01-grammar` §2.1；`I_LONG_SENTENCE` 只提示 |
 | `style.yige` | `yige_per_1000` | 独立硬上限 6.0/千 N 单位（error；units ≥ 500） | 用户 2027-01-01 裁定 6.0/千 units，与破折号同值；LCMC J P95 6.56、SEP 译文 P90 5.95（SEP-CN `specs/093`）；超线判 `E_YIGE_DENSITY`；不并入 AI 味检测 |
-| AI 腔词表 | `ai_hits_per_1000`、`I_AI_FLAVOR` | 未校准（info 线索） | 独立 AI 味检测（结构＋词表双轨）后续另立规格，与破折号／“一个”独立硬门解耦；去 AI 味开源技能调研见 [证据登记册](05-evidence-register.md) §8 |
+| AI 腔词表 | `ai_hits_per_1000`、`I_AI_FLAVOR` | 未校准（info 线索；AI-033～038 已移出） | 独立 AI 味检测按 [AI 味检测独立规格](../07-tooling/05-ai-flavor-detection-spec.md) 的“结构指标＋语义判读＋校准词表”三层执行，与破折号／“一个”独立硬门解耦；高基线连接词处理与开源调研见 [证据登记册](05-evidence-register.md) §8 |
 
 校准方法：以同体裁原创语料（如 LCMC）加自有定稿为基线，计算超额频率或每千字密度；阈值由项目简报登记；`--baseline corpus.md` 可直接输出相对基线的倍数提示（`I_BASELINE_RATIO`）。
 
@@ -143,6 +143,9 @@
 | `lang.passive` | language | “被”字密度 | density | info | 指标 `bei_per_1000` | — | D-2 | references/04-standards/01-grammar-and-syntax.md §5；references/04-standards/07-deeuropeanization-axis.md D-2 |
 | `lang.weak-verb` | language | 弱动词＋抽象名词密度（进行／作出／加以／予以） | density | info | 指标 `weak_verb_per_1000` | — | D-3 | references/04-standards/01-grammar-and-syntax.md §6；references/04-standards/07-deeuropeanization-axis.md D-3 |
 | `lang.adversative` | language | 转折连词密度 | density | info | 指标 `adversative_per_1000` | — | — | 证据登记册 Kong 与 Macken 2025（机译转折连词约为原创两倍） |
+| `lang.plural-men` | language | 类名词后“们”复数直译（作者们／科学家们） | warn | warn | 人审／语义 | — | — | references/04-standards/01-grammar-and-syntax.md §7.2 |
+| `lang.existential-sentence` | language | “存在着”存在句填充（无实义“着”字结构） | warn | warn | 人审／语义 | — | — | references/04-standards/01-grammar-and-syntax.md §7.3 |
+| `lang.successfully-adverb` | language | “成功地”冗余副词（完成义重复与“地”字赘余） | warn | warn | 人审／语义 | — | — | references/04-standards/01-grammar-and-syntax.md §6.4 |
 | `style.yige` | language | 量词“一个”密度（每千 N 单位；独立硬上限） | density | error | `E_YIGE_DENSITY`；指标 `yige_per_1000` | 6.0 per_1000_N（用户 2027-01-01 裁定：6.0/千 units 为独立硬上限（与破折号同值）） | D-7 | references/04-standards/01-grammar-and-syntax.md §7.1；references/04-standards/07-deeuropeanization-axis.md D-7；SEP-CN rules/02（仿破折号限制）；references/06-quality/02-metrics-and-thresholds.md M-42；SEP-CN specs/093–094、specs/096 |
 | `style.ai-flavor.lexicon` | ai-flavor | AI 腔词表命中（提示级） | warn | info | `I_AI_FLAVOR`；词表 `ai-flavor-zh.tsv` | — | D-12 | references/06-quality/02-metrics-and-thresholds.md M-35；assets/lexicon/ai-flavor-zh.tsv（未校准） |
 | `style.ai-flavor.density` | ai-flavor | AI 腔套话密度（每千 N 单位） | density | info | 指标 `ai_hits_per_1000` | — | D-12 | references/06-quality/02-metrics-and-thresholds.md M-35 |

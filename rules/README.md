@@ -39,7 +39,7 @@
 | 判据机读件 | `rules/pipeline.json` | 22 作业节点（含 rv-03–rv-08 六轴，ADR-0079）、四类型、三档降级、`criteria_owner`——节点与判据唯一事实源（ADR-0068 W2 转正） | 治理会话（修订走 ADR） |
 | 公理登记 | `rules/axioms.json` | P1–P33 公理 + 定理 + 退役映射 + 谓词映射——公理唯一登记册（整合 041/042/043 三套，ADR-0068 W6 转正） | 治理会话（修订走 ADR） |
 | 事件模型 | `rules/journal-schema.json` | 六类事件、四节点类型、三档降级语义，`nodes_ref` 指 `pipeline.json`——事件日志模型唯一源（ADR-0068 W6 转正） | 治理会话（修订走 ADR） |
-| 参考方法论 | `rules/reference/`（[engineering-doctrine](reference/engineering-doctrine/README.md)：G0-G5 门禁、32 条总纲、知难行易（00b）、FR/NFR、交付清单；[translation-methodology](reference/translation-methodology/README.md)：学术翻译方法论 v3.2.0，同源 Agent Skill 布局，PDF／AsciiDoc／PO→目标语 Markdown） | 方法论基线，**不具约束力**，采纳进 rules/ 才生效 | 全体可读 |
+| 参考方法论 | `rules/reference/`（[engineering-doctrine](reference/engineering-doctrine/README.md)：G0-G5 门禁、32 条总纲、知难行易（00b）、FR/NFR、交付清单；[translation-methodology](reference/translation-methodology/README.md)：学术翻译方法论 v3.4.0，同源 Agent Skill 布局，PDF／AsciiDoc／PO→目标语 Markdown） | 方法论基线，**不具约束力**，采纳进 rules/ 才生效 | 全体可读 |
 | 站点实现文档 | [specs/072-zola-site/spec.md](../specs/072-zola-site/spec.md) | Zola 阅读站迁移、构建链与主题契约（**非规则**，冲突以 rules/ 为准） | 站点会话 |
 | 工程规格 | `specs/<NNN>-*/spec.md`（+ plan/tasks/checklist）——含 [specs/005 全流程翻译与债务偿还规划书](../specs/005-translation-campaign/spec.md) | 单项工程规格与验收 | 该工程会话 |
 | 管线契约 | `specs/<NNN>-*/contracts/cli.md` | 工具职责权属、CLI 行为 | 该工程会话 |
@@ -163,7 +163,7 @@
 * 新术语 → 先入 `baseline/termbase/terms.tbx`（用 `sep termbase` 子命令登记），再经 `sep termbase render` 渲染生成 Markdown 登记册 `zh/shu-yu-biao.md`（装配产物，禁手改）后使用（[03](03-terminology.md)；ADR-0106）。
 * 登记译法与正文不一致 / `sep check terms --docs` 告警 → 先按 D1–D5 定性再处置（修复／登记／豁免），**不得机械替换**；涉译法抉择或登记改动须联网查证留凭证（[03](03-terminology.md)、[ADR-0048](adr/0048-术语落地差异处置标准.md)）。
 * 动手翻译 → 先建/查任务 `tasks/`，按状态机推进，禁止跳步（[04](04-translation-workflow.md)）。
-* 上游变更落地（修订/换血）→ 先按 [ADR-0151](adr/0151-上游变更分级与处置限度.md) 分级（T1 格式／T2 元数据／T3 链接／T4 字词／T5 段节／T6 全量；取最高级、存疑从重），按 [04](04-translation-workflow.md) 上游更新处置表执行（仅 T6 才 `reopen --clear` 全量置空重译）。
+* 上游变更落地（修订/换血）→ 先按 [ADR-0151](adr/0151-上游变更分级与处置限度.md) 分级（T1 格式／T2 元数据／T3 链接／T4 字词／T5 段节／T6 全量；取最高级、存疑从重），按 [04](04-translation-workflow.md) 上游更新处置表执行（仅 T6 才以 `sep task reopen --reason ...` 后接 `sep task clear` 两步全量置空重译，现行 CLI 无 `--clear` 旗标，见 [ADR-0162](adr/0162-task-reopen与clear两步组合契约对齐.md)）。
 * 发现 `html/` 文字缺陷（typo、年份、人名、条目重复、缺空格）→ **不改 html/**（绝对冻结，与原始钉逐字节一致）：文字层入全局勘误表（`baseline/en-errata/en-errata.md`）＋中文译注承载；格式层入 `baseline/en-patches/` 补丁池（一补丁一文件，转换层应用，命中计数硬校验）；`en/` 忠实于 HTML 文字（[ADR-0062](adr/0062-en原始物文字冻结与全局勘误表.md)、[ADR-0076](adr/0076-英文侧审计产物三类目制.md)）。
 * 想推进终审（sg-03）→ 不进行：仅用户显式指定的会话执行（`advance --step sg-03 --mandate "<指定记录>"`），未指定时条目停 sg-02_checked、done 冻结（[04](04-translation-workflow.md)、[ADR-0054](adr/0054-终审须用户显式指定会话.md)）。
 * 引号、空格、表格格式 → 按 [02](02-style.md)，机器可判部分用 `sep check style` 预检。

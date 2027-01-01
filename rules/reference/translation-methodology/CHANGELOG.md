@@ -8,6 +8,16 @@
 
 * 年度标准复核；根据项目反馈校准默认阈值与指标权重。
 
+## 3.4.0 - 2027-01-01
+
+### 新增与变更
+
+* **规则登记册新增三条语言语义告警规则**：`lang.plural-men`（类名词后“们”复数直译）、`lang.existential-sentence`（“存在着”存在句填充）、`lang.successfully-adverb`（“成功地”冗余副词），均 `mode=warn`、`level=warn`、`codes=[]`（`check_output.py` 暂不直接发诊断码，由宿主预检给线索、人审裁定）；登记册由 75 条增至 78 条，派生表 `07-rule-registry.md` 同步重生成。
+* **语法与词表落点**：`01-grammar-and-syntax.md` 新增 §6.4“成功地”与冗余完成副词；`ai-flavor-zh.tsv` 移出高基线连接词 `AI-033`～`AI-038`（首先、其次、最后、此外、另一方面、总之），不再触发 `I_AI_FLAVOR`；编号永久退役不复用，六词转为 [词表 README](assets/lexicon/README.md) 背景研究说明并附回迁条件。
+* **独立 AI 味检测规格**：新增 [独立 AI 味检测规格](references/07-tooling/05-ai-flavor-detection-spec.md)，确立结构指标＋语义判读＋校准词表三层架构、配对校准与效应量判据、误杀边界红线与阶段 0～3 落地阶梯；明确与破折号／“一个”独立硬门解耦、永不设纯词表 `error` 门、不自动改写。
+* **测试**：`tests/test_check_output.py` 新增两项回归测试（六条高基线连接词不再触发 `I_AI_FLAVOR`；保留词表词条仍触发 `info` 且 `--strict` 下不失败）。
+* 版本 3.3.0 → 3.4.0（次版本：向后兼容的规则登记册新增与独立规格新增；`info` 词表减少误报提示，不改变任何 `error` 硬门与退出码）。
+
 ## 3.3.0 - 2027-01-01
 
 ### 变更
