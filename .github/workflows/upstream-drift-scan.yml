@@ -45,6 +45,27 @@ jobs:
       - name: 安装 Rust stable
         run: rustup toolchain install stable --profile minimal
 
+      - name: 读取 Rust 版本与缓存指纹
+        id: rustver
+        shell: bash
+        run: |
+          host=$(rustc -vV | sed -n 's/^host: //p')
+          echo "version=$(rustc -V | cut -d' ' -f2)-${host}" >> "$GITHUB_OUTPUT"
+          echo "flags=$(cat .cargo/config.toml Cargo.toml sep-core/Cargo.toml | sha256sum | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+
+      # ADR-0147／R5.2：只缓存 cargo registry（不缓存 target 子目录）；键含 OS＋rustc(版本+host)＋
+      # Cargo.lock 哈希＋Cargo/config 指纹（含 RUSTFLAGS/linker/CC）。
+      - name: 缓存 cargo registry
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
+        with:
+          path: |
+            ~/.cargo/registry/index
+            ~/.cargo/registry/cache
+            ~/.cargo/git/db
+          key: ${{ runner.os }}-cargo-registry-${{ steps.rustver.outputs.version }}-${{ hashFiles('Cargo.lock') }}-${{ steps.rustver.outputs.flags }}
+          restore-keys: |
+            ${{ runner.os }}-cargo-registry-${{ steps.rustver.outputs.version }}-
+
       - name: 构建 sep（全量回源 sha 核对）
         working-directory: sep-core
         run: cargo build --release --locked

@@ -59,6 +59,8 @@ jobs:
         uses: taiki-e/install-action@4fead11d320dd82fe0017341561c0da863a5896b  # v2.91.7
         with:
           tool: cargo-deny@0.22.2
+          checksum: true
+          fallback: none
 
       - name: cargo deny（--locked 硬门）
         working-directory: sep-core

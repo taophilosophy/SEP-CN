@@ -8,6 +8,7 @@ permissions:
 
 on:
   push:
+  pull_request:
   workflow_dispatch:
 
 jobs:
@@ -99,7 +100,8 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
           limit=10485760
           if [ "$bytes" -gt "$limit" ]; then
-            echo "::warning::release 二进制 $bytes 字节超过 10 MiB 预算（R4.4／ADR-0111；告警期，裁剪见 ADR-0147）"
+            echo "::error::release 二进制 $bytes 字节超过 10 MiB 预算（R4.4／ADR-0111）"
+            exit 1
           fi
 
       - name: 测试
@@ -171,6 +173,8 @@ jobs:
         uses: taiki-e/install-action@4fead11d320dd82fe0017341561c0da863a5896b  # v2.91.7
         with:
           tool: cargo-deny@0.22.2
+          checksum: true
+          fallback: none
 
       - name: cargo deny（直跑）
         working-directory: sep-core
@@ -201,6 +205,8 @@ jobs:
         uses: taiki-e/install-action@4fead11d320dd82fe0017341561c0da863a5896b  # v2.91.7
         with:
           tool: cargo-llvm-cov@0.9.4
+          checksum: true
+          fallback: none
 
       - name: 覆盖率（生成 lcov）
         working-directory: sep-core

@@ -73,7 +73,7 @@ cargo deny --locked --config ../deny.toml check
 | `sep fetch audit`／`fetch drift` | `tools/fetch_audit.py`／`catalog_drift.py` | R5（T072/T073） | `fetch_audit`／`catalog_drift` |
 | `sep audit --axis qN` | 六轴 `*_audit.py` | R7（T090–T093） | 待录 |
 | `sep assemble roundtrip`／`assemble page` | `specs/053-en-template-audit/bin/reassemble.py`／`page_assemble.py` | T056（070 W6） | 无黄金案例；parity 夹具 `state/t056-ra-fixtures`（本地）＋`cargo test assembly::reassemble` |
-| `sep golden` | `tools/golden/run_golden.py`（Rust 回放半） | 070-5（T040） | 全部 31 例 |
+| `sep golden` | `tools/golden/run_golden.py`（Rust 回放半） | 070-5（T040） | 全部 53 例（49 活跃＋4 显式退役） |
 | `sep termbase add`／`set`／`deprecate`／`rename`／`query`／`check`／`render`／`check-md`／`extract` | 两 MD 装配（Python 版已于 T028，2026-12-05 删除） | 069 WP-01—03 | `cargo test termbase`；`sep termbase render --check` |
 | `sep termbase coverage`／`relations`／`anchors`／`domains`／`harvest`／`prescreen`／`grade`／`audit`／`flow`／`tbx` | 同名 Python 工具（逐项已迁；Python 留档至 A3.2） | T068／073-A2.7 | `tools/golden/cases/*` |
 
@@ -84,7 +84,7 @@ cargo build
 ./target/debug/sep golden --list --json        # 案例与映射状态
 ./target/debug/sep golden --check-map --json   # 缺 meta.sep_command 即红
 ./target/debug/sep golden fetch_entry_parse --json
-./target/debug/sep golden --all --json         # 全量 31 例（T060 显式门）
+./target/debug/sep golden --all --json         # 全量 53 例（49 活跃＋4 显式退役；T060 显式门）
 ```
 
 映射写在每个案例 `meta.json` 的 `sep_command`；回放进程内走同一 clap 解析与
@@ -104,4 +104,4 @@ stderr 不比对（Python 进度行属展示层）。口径与已知差异见
 | 确定性 | 输出排序键、并发写盘隔离、非确定性字段剔除 |
 | 回退 | 一键切回 Python 的开关与判据 |
 
-`check`／`fetch`／`audit`／`termbase` 子命令均已实现；`golden` 可回放 31 例；未迁移命令显式返回 exit 3。
+`check`／`fetch`／`audit`／`termbase` 子命令均已实现；`golden` 可回放 53 例（49 活跃＋4 显式退役）；未迁移命令显式返回 exit 3。

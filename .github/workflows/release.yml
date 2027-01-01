@@ -1,8 +1,9 @@
 name: Release
 
-# T065：tag 发布链。SBOM 用 Syft v1.18+ 的 SPDX 3.0.1 输出；provenance 用
-# GitHub attest-build-provenance；checksums 用 SHA-256。首跑须验证 Syft 的
-# `spdx-json@3.0.1` 输出；若生成器不支持，失败即停，不静默降级到 SPDX 2.3。
+# T065：tag 发布链。Linux（x86_64-unknown-linux-gnu）与 Windows（LLVM 原生
+# x86_64-pc-windows-gnullvm）双发布腿；SBOM 用 Syft v1.57.2 的 SPDX 3.0.1 输出；
+# provenance 用 GitHub attest-build-provenance；checksums 用 SHA-256。
+# 首跑须验证 Syft 的 `spdx-json@3.0` 输出；若生成器不支持，失败即停，不静默降级到 SPDX 2.3。
 on:
   push:
     tags:
@@ -10,16 +11,14 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
-  id-token: write
-  attestations: write
+  contents: read
 
 jobs:
-  release:
+  validate:
     # ADR-0147：只允许 SemVer tag（vX.Y.Z）；手动触发须选定已存在的版本 tag，分支名不得建 Release。
     if: github.ref_type == 'tag' && startsWith(github.ref_name, 'v')
     runs-on: ubuntu-26.04
-    timeout-minutes: 30
+    timeout-minutes: 5
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
@@ -40,58 +39,192 @@ jobs:
           fi
           echo "release tag ok: $tag"
 
+  build:
+    needs: validate
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-26.04
+            bin: sep
+            artifact: sep-linux
+          - os: windows-latest
+            bin: sep.exe
+            artifact: sep-windows
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          persist-credentials: false
+
+      # LLVM 原生 Windows 工具链（ADR-0134／R2.5–R2.6）：x86_64-pc-windows-gnullvm +
+      # llvm-mingw（clang 驱动 + lld）。不使用 MSVC，也不引入 GNU 工具。
+      - name: 切换默认 host（Windows → gnullvm）
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: rustup set default-host x86_64-pc-windows-gnullvm
+
       - name: 安装 Rust stable
         run: rustup toolchain install stable --profile minimal
+
+      - name: 安装 llvm-mingw（LLVM 原生）
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $ver = '20261104'
+          $url = "https://github.com/mstorsjo/llvm-mingw/releases/download/$ver/llvm-mingw-$ver-ucrt-x86_64.zip"
+          $zip = Join-Path $env:RUNNER_TEMP 'llvm-mingw.zip'
+          curl.exe -fsSL --retry 3 -o $zip $url
+          $sha = (Get-FileHash -Algorithm SHA256 -LiteralPath $zip).Hash.ToLower()
+          if ($sha -ne '552191b5754c49a5a20723276a6fc56541ea1922c4c50b7b669022333fc1b40f') { throw "llvm-mingw SHA256 不符：$sha" }
+          Expand-Archive -LiteralPath $zip -DestinationPath $env:RUNNER_TEMP -Force
+          Add-Content -Path $env:GITHUB_PATH -Value (Join-Path $env:RUNNER_TEMP "llvm-mingw-$ver-ucrt-x86_64\bin")
+
+      - name: 读取 Rust 版本与缓存指纹
+        id: rustver
+        shell: bash
+        run: |
+          host=$(rustc -vV | sed -n 's/^host: //p')
+          echo "version=$(rustc -V | cut -d' ' -f2)-${host}" >> "$GITHUB_OUTPUT"
+          echo "flags=$(cat .cargo/config.toml Cargo.toml sep-core/Cargo.toml | sha256sum | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+
+      - name: 缓存 cargo registry
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
+        with:
+          path: |
+            ~/.cargo/registry/index
+            ~/.cargo/registry/cache
+            ~/.cargo/git/db
+          key: ${{ runner.os }}-cargo-registry-${{ steps.rustver.outputs.version }}-${{ hashFiles('Cargo.lock') }}-${{ steps.rustver.outputs.flags }}
+          restore-keys: |
+            ${{ runner.os }}-cargo-registry-${{ steps.rustver.outputs.version }}-
 
       - name: 构建（release）
         working-directory: sep-core
         run: cargo build --release --locked
 
-      - name: 安装 Syft
-        uses: anchore/sbom-action/download-syft@dfcb83b97731532d72be422cbc51ee64adb6fd56  # v0.24.4
-        with:
-          syft-version: v1.57.2
-
-      - name: 生成 SPDX 3.0.1 SBOM
+      - name: 写构建信息（rustc／cargo／host／target／二进制哈希）
+        shell: bash
         run: |
+          bin="sep-core/target/release/${{ matrix.bin }}"
+          test -f "$bin"
+          bytes=$(wc -c < "$bin")
+          if [ "$bytes" -gt 10485760 ]; then
+            echo "::error::release 二进制 $bytes 字节超过 10 MiB 预算（R4.4），拒绝发布"
+            exit 1
+          fi
+          {
+            echo "runner-os: ${{ matrix.os }}"
+            echo "rustc: $(rustc -V)"
+            echo "cargo: $(cargo -V)"
+            echo "host: $(rustc -vV | sed -n 's/^host: //p')"
+            echo "target: $(rustc -vV | sed -n 's/^host: //p')"
+            echo "binary: ${{ matrix.bin }}"
+            echo "binary-bytes: $bytes"
+            echo "binary-sha256: $(sha256sum "$bin" | cut -d' ' -f1)"
+            echo "build: cargo build --release --locked"
+          } > sep-core/target/release/build-info.txt
+          cat sep-core/target/release/build-info.txt
+
+      - name: 归档发布件
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7
+        with:
+          name: ${{ matrix.artifact }}
+          path: |
+            sep-core/target/release/${{ matrix.bin }}
+            sep-core/target/release/build-info.txt
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    needs: build
+    runs-on: ubuntu-26.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          persist-credentials: false
+
+      - name: 下载 Linux 发布件
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333  # v8.0.2
+        with:
+          name: sep-linux
+          path: dist/linux
+
+      - name: 下载 Windows 发布件
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333  # v8.0.2
+        with:
+          name: sep-windows
+          path: dist/windows
+
+      - name: 安装 Syft v1.57.2（SHA-256 校验）
+        shell: bash
+        run: |
+          set -euo pipefail
+          url="https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_linux_amd64.tar.gz"
+          sha="ad92bd3ec1b94a3df01d4d0aec199afa9c42b72e86da436ff5f837914d32706b"
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/syft.tar.gz" "$url"
+          echo "$sha  $RUNNER_TEMP/syft.tar.gz" | sha256sum -c -
+          sudo tar -C /usr/local/bin -xzf "$RUNNER_TEMP/syft.tar.gz" syft
+          syft version
+
+      - name: 生成 SPDX 3.0.1 SBOM 与 SHA-256 校验和
+        run: |
+          set -euo pipefail
+          mkdir -p release-assets
+          cp dist/linux/sep release-assets/sep
+          cp dist/windows/sep.exe release-assets/sep.exe
+          chmod +x release-assets/sep
           syft version
           # syft ≥ v1.46.0 才支持 SPDX 3（格式版本标识为 spdx-json@3.0），
           # 其编码器（tools-golang v3_0）输出 SPDX 3.0.1（specVersion 3.0.1）。
           # SBOM 范围限定 crate 清单（Cargo.lock 解析），不再扫整仓 html/en/zh 语料
-          syft scan file:Cargo.lock -o spdx-json@3.0 > sep-core.spdx.json
-          test -s sep-core.spdx.json
-          jq -e '."@context" | contains("3.0.1")' sep-core.spdx.json >/dev/null
-          jq -e '[."@graph"[] | select(.type == "CreationInfo") | .specVersion] | index("3.0.1") != null' sep-core.spdx.json >/dev/null
-
-      - name: 生成 SHA-256 校验和
-        run: |
-          sha256sum sep-core/target/release/sep sep-core.spdx.json > SHA256SUMS
-          cat SHA256SUMS
+          syft scan file:Cargo.lock -o spdx-json@3.0 > release-assets/sep-core.spdx.json
+          test -s release-assets/sep-core.spdx.json
+          jq -e '."@context" | contains("3.0.1")' release-assets/sep-core.spdx.json >/dev/null
+          jq -e '[."@graph"[] | select(.type == "CreationInfo") | .specVersion] | index("3.0.1") != null' release-assets/sep-core.spdx.json >/dev/null
+          (cd release-assets && sha256sum sep sep.exe sep-core.spdx.json > SHA256SUMS && cat SHA256SUMS)
 
       - name: 构建出处 attestation
         uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8  # v4.2.2
         with:
           subject-path: |
-            sep-core/target/release/sep
-            sep-core.spdx.json
-            SHA256SUMS
+            release-assets/sep
+            release-assets/sep.exe
+            release-assets/sep-core.spdx.json
+            release-assets/SHA256SUMS
 
       - name: 发布 GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          set -euo pipefail
           {
-            echo "rustc: $(rustc -V)"
-            echo "cargo: $(cargo -V)"
-            echo "host: $(rustc -vV | sed -n 's/^host: //p')"
-            echo "target: $(rustc -vV | sed -n 's/^host: //p')"
+            echo "rustc: $(sed -n 's/^rustc: //p' dist/linux/build-info.txt)"
+            echo "cargo: $(sed -n 's/^cargo: //p' dist/linux/build-info.txt)"
+            echo "host-linux: $(sed -n 's/^host: //p' dist/linux/build-info.txt)"
+            echo "target-linux: $(sed -n 's/^target: //p' dist/linux/build-info.txt)"
+            echo "host-windows: $(sed -n 's/^host: //p' dist/windows/build-info.txt)"
+            echo "target-windows: $(sed -n 's/^target: //p' dist/windows/build-info.txt)"
             echo "lock: $(sha256sum Cargo.lock | cut -d' ' -f1)"
             echo "build: cargo build --release --locked"
+            echo "assets: sep（linux x86_64）、sep.exe（windows x86_64-pc-windows-gnullvm）"
             echo "SBOM: sep-core.spdx.json（SPDX 3.0.1，范围 Cargo.lock）"
           } > release-notes.txt
+          cat release-notes.txt
           gh release create "${GITHUB_REF_NAME}" \
-            sep-core/target/release/sep \
-            sep-core.spdx.json \
-            SHA256SUMS \
+            release-assets/sep \
+            release-assets/sep.exe \
+            release-assets/sep-core.spdx.json \
+            release-assets/SHA256SUMS \
             --title "${GITHUB_REF_NAME}" \
             --notes-file release-notes.txt

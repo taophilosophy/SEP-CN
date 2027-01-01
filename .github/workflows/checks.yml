@@ -9,6 +9,7 @@ permissions:
 # 清单唯一事实源是 `sep-core/src/checks/all.rs` 的 gates()。
 on:
   push:
+  pull_request:
   workflow_dispatch:
 
 jobs:

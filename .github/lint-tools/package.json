@@ -1,0 +1,10 @@
+{
+  "name": "sep-cn-lint-tools",
+  "private": true,
+  "packageManager": "bun@1.5.0",
+  "dependencies": {
+    "autocorrect-node": "2.14.0",
+    "markdownlint-cli2": "0.24.2",
+    "md-padding": "1.10.0"
+  }
+}

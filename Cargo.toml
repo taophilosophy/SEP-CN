@@ -37,7 +37,9 @@ debug = "line-tables-only"
 debug = 0
 
 [profile.release]
-lto = "thin"
+# R4.4／D06：发布件 ≤10 MiB；以体积优先（z）＋fat LTO 压缩发布件。
+opt-level = "z"
+lto = "fat"
 codegen-units = 1
 strip = "symbols"
 panic = "abort"
