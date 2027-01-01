@@ -5,6 +5,7 @@
 
 use super::fold::norm_key;
 use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
+#[cfg(test)]
 use serde::Serialize;
 use serde_json::Value;
 use std::collections::{HashMap, HashSet};
@@ -112,8 +113,10 @@ fn anchor_insert(lines: &mut Vec<String>, anchor: &str, row: &str) -> Option<usi
     Some(hit)
 }
 
+#[cfg(test)]
 struct PyCompact;
 
+#[cfg(test)]
 impl serde_json::ser::Formatter for PyCompact {
     fn begin_array_value<W>(&mut self, writer: &mut W, first: bool) -> std::io::Result<()>
     where
@@ -138,6 +141,7 @@ impl serde_json::ser::Formatter for PyCompact {
 }
 
 /// Python `json.dump(..., ensure_ascii=False)` 等价（逗号／冒号后带空格，无缩进）。
+#[cfg(test)]
 fn py_compact(v: &Value) -> String {
     let mut buf = Vec::new();
     let mut ser = serde_json::Serializer::with_formatter(&mut buf, PyCompact);
@@ -149,17 +153,6 @@ fn read_lines(path: &Path) -> Option<Vec<String>> {
     std::fs::read_to_string(path)
         .ok()
         .map(|s| s.split('\n').map(str::to_string).collect())
-}
-
-fn write_atomic(path: &Path, content: &str) -> std::io::Result<()> {
-    let file = path.file_name().and_then(|s| s.to_str()).unwrap_or("file");
-    let tmp = path.with_file_name(format!(".{file}.tmp-{}", std::process::id()));
-    std::fs::write(&tmp, content)?;
-    let res = std::fs::rename(&tmp, path);
-    if res.is_err() {
-        let _ = std::fs::remove_file(&tmp);
-    }
-    res
 }
 
 fn rel_display(root: &Path, p: &Path) -> String {
@@ -311,40 +304,28 @@ pub fn run(root: &Path, spec_path: Option<&str>, dry_run: bool) -> Envelope {
         }
     }
 
-    let wrote = !dry_run && miss.is_empty();
-    let mut written: Vec<String> = Vec::new();
-    if wrote {
-        let writes = [
-            (&reg_path, reg.join("\n")),
-            (&ren_path, ren.join("\n")),
-            (&pool_path, py_compact(&pool)),
-        ];
-        for (path, content) in writes {
-            let rel = rel_display(root, path);
-            if let Err(e) = write_atomic(path, &content) {
-                return Envelope::new("termbase.flow", EXIT_DATA_ERROR)
-                    .with_errors(vec![Diagnostic::error(
-                        "E_WRITE",
-                        format!(
-                            "写 {} 失败（此前已写：{}）: {e}",
-                            rel,
-                            if written.is_empty() {
-                                "无".to_string()
-                            } else {
-                                written.join("、")
-                            }
-                        ),
-                    )])
-                    .with_data(serde_json::json!({
-                        "wrote": false,
-                        "written": written,
-                        "failed": rel,
-                        "error": e.to_string(),
-                    }));
-            }
-            written.push(rel);
-        }
+    // 登记册 MD 现为 TBX 渲染视图（SEP-028）：禁止旧路径直写，否则下次 render 即抹掉
+    // 或 check-md 判红。实写模式显式拒绝；--dry-run 仍可做只读比对。
+    if !dry_run && miss.is_empty() {
+        return Envelope::new("termbase.flow", EXIT_DATA_ERROR)
+            .with_errors(vec![Diagnostic::error(
+                "E_LEGACY_WRITE",
+                "写盘已停用：zh/shu-yu-biao.md 与 zh/ren-ming-biao.md 由 baseline/termbase/*.tbx 渲染，禁止旧路径直写；请用 sep termbase add/edit 写 TBX 后 sep termbase render（--dry-run 仍可只读比对）",
+            )])
+            .with_data(serde_json::json!({
+                "inserted": ok_rows,
+                "skipped": dup,
+                "skipped_en": skipped,
+                "missing": miss,
+                "published": published,
+                "dry_run": false,
+                "wrote": false,
+                "registry": rel_display(root, &reg_path),
+                "registry2": rel_display(root, &ren_path),
+                "pool": rel_display(root, &pool_path),
+            }));
     }
+    let wrote = false;
     let exit = if miss.is_empty() { EXIT_OK } else { EXIT_VIOLATION };
     let mut messages = Vec::new();
     if !warnings.is_empty() {
@@ -454,28 +435,40 @@ mod tests {
     }
 
     #[test]
-    fn write_failure_returns_data_error_and_lists_written_files() {
+    fn write_mode_is_refused_and_leaves_views_untouched() {
         let root = flow_root("writefail");
         let spec = json!({
             "date": "2026-12-15",
             "rows": [{"en": "Beta", "zh": "乙", "anchor": "| Alpha |"}]
         });
         let rel = write_spec(&root, "rows.json", &spec);
-        // 用同名目录占住第三份写入的临时文件路径，确定性触发写失败。
-        let tmp_dir = root.join(format!("tasks/.term-pool.json.tmp-{}", std::process::id()));
-        std::fs::create_dir_all(&tmp_dir).unwrap();
+        let reg_before = std::fs::read_to_string(root.join("zh/shu-yu-biao.md")).unwrap();
+        let ren_before = std::fs::read_to_string(root.join("zh/ren-ming-biao.md")).unwrap();
+        let pool_before = std::fs::read_to_string(root.join("tasks/term-pool.json")).unwrap();
         let env = run(&root, Some(&rel), false);
         assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
         assert_eq!(env.data["wrote"], false);
-        let written: Vec<&str> = env.data["written"]
-            .as_array()
-            .expect("written")
-            .iter()
-            .filter_map(|v| v.as_str())
-            .collect();
-        assert_eq!(written, vec!["zh/shu-yu-biao.md", "zh/ren-ming-biao.md"]);
-        assert_eq!(env.data["failed"], "tasks/term-pool.json");
-        assert!(env.errors.iter().any(|e| e.code == "E_WRITE"), "{:?}", env.errors);
+        assert_eq!(env.data["inserted"], 1);
+        assert!(
+            env.errors.iter().any(|e| e.code == "E_LEGACY_WRITE"),
+            "{:?}",
+            env.errors
+        );
+        assert_eq!(
+            std::fs::read_to_string(root.join("zh/shu-yu-biao.md")).unwrap(),
+            reg_before,
+            "写盘拒绝后术语视图不得改动"
+        );
+        assert_eq!(
+            std::fs::read_to_string(root.join("zh/ren-ming-biao.md")).unwrap(),
+            ren_before,
+            "写盘拒绝后人名视图不得改动"
+        );
+        assert_eq!(
+            std::fs::read_to_string(root.join("tasks/term-pool.json")).unwrap(),
+            pool_before,
+            "写盘拒绝后候选池不得改动"
+        );
         std::fs::remove_dir_all(&root).ok();
     }
 
@@ -549,34 +542,30 @@ mod tests {
             std::fs::read_to_string(root.join("zh/ren-ming-biao.md")).unwrap(),
             ren_before
         );
-        // 实写
+        // 实写：旧路径已停用，须明确拒绝且三份文件均保持原样。
         let env = run(&root, Some(&rel), false);
-        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
-        assert_eq!(env.data["wrote"], true);
-        let reg = std::fs::read_to_string(root.join("zh/shu-yu-biao.md")).unwrap();
-        let lines: Vec<&str> = reg.split('\n').collect();
-        let alpha = lines.iter().position(|l| l.starts_with("| Alpha |")).unwrap();
-        assert!(lines[alpha + 1].starts_with("| Beta |"), "{reg}");
-        let ren = std::fs::read_to_string(root.join("zh/ren-ming-biao.md")).unwrap();
-        let ren_lines: Vec<&str> = ren.split('\n').collect();
-        let m_row = ren_lines.iter().position(|l| l.starts_with("| M |")).unwrap();
-        let zed = ren_lines.iter().position(|l| l.starts_with("| Zed |")).unwrap();
-        let abelard = ren_lines.iter().position(|l| l.starts_with("| Abelard |")).unwrap();
-        let header = ren_lines.iter().position(|l| l.starts_with("| 原文 |")).unwrap();
-        assert!(header < m_row && m_row < zed && abelard < m_row, "{ren}");
-        let pool = std::fs::read_to_string(root.join("tasks/term-pool.json")).unwrap();
-        assert!(pool.contains("\"published@2026-12-15\""), "{pool}");
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert_eq!(env.data["wrote"], false);
         assert!(
-            pool.contains("{\"en\": \"Beta\", \"status\": \"published@2026-12-15\"}"),
-            "{pool}"
+            env.errors.iter().any(|e| e.code == "E_LEGACY_WRITE"),
+            "{:?}",
+            env.errors
         );
-        assert!(pool.contains("{\"en\": \"Other\", \"status\": \"new\"}"), "{pool}");
-        assert!(pool.contains("{\"en\": \"Beta\", \"status\": \"done\"}"), "{pool}");
-        // 幂等：再跑同一 spec，两行均已存在（跳过）
-        let env = run(&root, Some(&rel), false);
-        assert_eq!(env.exit_code, EXIT_OK);
-        assert_eq!(env.data["inserted"], 0);
-        assert_eq!(env.data["skipped"], 3);
+        assert_eq!(
+            std::fs::read_to_string(root.join("zh/shu-yu-biao.md")).unwrap(),
+            reg_before
+        );
+        assert_eq!(
+            std::fs::read_to_string(root.join("zh/ren-ming-biao.md")).unwrap(),
+            ren_before
+        );
+        let pool = std::fs::read_to_string(root.join("tasks/term-pool.json")).unwrap();
+        assert!(!pool.contains("published@2026-12-15"), "{pool}");
+        // 幂等：只读干跑重复结果一致（因实写已拒绝，文件未变）。
+        let env = run(&root, Some(&rel), true);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["inserted"], 2);
+        assert_eq!(env.data["skipped"], 1);
         std::fs::remove_dir_all(&root).ok();
     }
 

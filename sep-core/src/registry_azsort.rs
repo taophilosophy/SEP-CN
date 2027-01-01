@@ -287,6 +287,7 @@ fn rel_path(root: &Path, path: &Path) -> String {
         .unwrap_or_else(|_| path.to_string_lossy().to_string())
 }
 
+#[derive(Debug)]
 struct Processed {
     path: String,
     rows_before: usize,
@@ -355,18 +356,12 @@ fn process(root: &Path, path: &Path, allow_dirty: bool, apply: bool) -> Result<P
         "dry-run"
     } else if content == text_before {
         "idempotent"
-    } else {
-        let tmp = path.with_file_name(format!(
-            ".{}.azsort.tmp",
-            path.file_name()
-                .map(|n| n.to_string_lossy().to_string())
-                .unwrap_or_default()
+    } else if rel == TERM_FILE || rel == PERSON_FILE {
+        return Err(format!(
+            "登记册视图 {rel} 由 baseline/termbase/*.tbx 渲染，禁止旧路径直写；请改 TBX 后运行 sep termbase render"
         ));
-        std::fs::write(&tmp, content.as_bytes()).map_err(|e| format!("写临时文件失败: {e}"))?;
-        if std::fs::rename(&tmp, path).is_err() {
-            std::fs::write(path, content.as_bytes()).map_err(|e| format!("写 {} 失败: {e}", path.display()))?;
-            let _ = std::fs::remove_file(&tmp);
-        }
+    } else {
+        crate::atomic_file::write_atomic_str(path, &content).map_err(|e| format!("写 {} 失败: {e}", path.display()))?;
         "applied"
     };
     Ok(Processed {
@@ -514,6 +509,20 @@ mod tests {
         assert_eq!(data.len(), 3, "{out}");
         assert_eq!(out.matches(TERM_HEADER[0]).count(), 2, "{out}");
         assert_eq!(out.matches(TERM_HEADER[1]).count(), 2, "{out}");
+    }
+
+    #[test]
+    fn canonical_registry_view_apply_is_refused() {
+        let root = std::env::temp_dir().join(format!("azsort-refuse-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("zh")).unwrap();
+        let path = root.join(TERM_FILE);
+        let before: String = sample_lines(true).concat();
+        std::fs::write(&path, &before).unwrap();
+        let err = process(&root, &path, true, true).expect_err("canonical 视图须拒绝直写");
+        assert!(err.contains("禁止旧路径直写"), "{err}");
+        assert_eq!(std::fs::read_to_string(&path).unwrap(), before, "拒绝后文件须保持原样");
+        let _ = std::fs::remove_dir_all(&root);
     }
 
     #[test]
