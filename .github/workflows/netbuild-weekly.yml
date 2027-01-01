@@ -18,7 +18,9 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 120
     env:
-      CARGO_TARGET_DIR: ${{ github.workspace }}/target-netbuild
+      # 独立净构目标目录放在仓库检出树之外（../target-netbuild）：放在仓库根会生成未登记根条目，
+      # 污染 junk 门／check_junk 黄金回放的 root_hits（2027-01-02 首跑实测 0→2）。
+      CARGO_TARGET_DIR: ${{ github.workspace }}/../target-netbuild
       SOURCE_DATE_EPOCH: "1767225600"
     steps:
       - name: Checkout
