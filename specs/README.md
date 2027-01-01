@@ -99,6 +99,10 @@
 | [092-rule-registry-density](092-rule-registry-density/spec.md) | specs/092 — 规则登记册接入与密度只读检查（试金石） | — | — | ✓ | — |
 | [093-threshold-calibration](093-threshold-calibration/spec.md) | specs/093 — 语料基线阈值校准研究（破折号密度／M-42／AI 味词表） | — | — | ✓ | — |
 | [094-rule-registry-prose](094-rule-registry-prose/spec.md) | specs/094 — 规则登记册下沉宿主检查器（批次 1 prose 语言族） | — | — | ✓ | — |
+| [095-mulu-independent-reaudit](095-mulu-independent-reaudit/spec.md) | specs/095 — mu-lu-s 第二轮独立全量复评（分类／题名／作者人名，联网逐条） | — | — | ✓ | 单文件 |
 | [096-density-hard-gate](096-density-hard-gate/spec.md) | specs/096 — 密度独立硬门（破折号／量词“一个”）与门禁接入 | — | — | ✓ | — |
+| [097-density-baseline-clearance](097-density-baseline-clearance/spec.md) | specs/097 — 密度基线两条存量清零与未舍入判定 | — | — | ✓ | — |
+| [098-rule-registry-style](098-rule-registry-style/spec.md) | specs/098 — 规则登记册下沉宿主检查器批次 2（style） | — | — | ✓ | — |
+| [099-rule-registry-punct](099-rule-registry-punct/spec.md) | specs/099 — 规则登记册下沉宿主检查器批次 3（punct） | — | — | ✓ | — |
 
-共 92 个规格目录。
+共 96 个规格目录。

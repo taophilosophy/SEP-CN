@@ -110,6 +110,7 @@
     "detail": "非法引号字符 \"'\": * “[I Hear the Train A Comin'](https://p",
     "line": 46,
     "path": "zh/guan-yu/guan-yu-sep.md",
+    "registry_rule": "punct.quote.ascii-single",
     "rule": "curly-quotes"
    },
    {
@@ -164,6 +165,7 @@
     "detail": "中西文之间缺空格: …（19–20世纪） | …",
     "line": 36,
     "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
+    "registry_rule": "space.cjk-latin",
     "rule": "cjk-spacing"
    },
    {
@@ -188,12 +190,14 @@
     "detail": "中西文之间缺空格: …的“X——见Y”体系与 m…",
     "line": 52,
     "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
+    "registry_rule": "space.cjk-latin",
     "rule": "cjk-spacing"
    },
    {
     "detail": "中西文之间缺空格: … “X——见Y” 即 em…",
     "line": 59,
     "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
+    "registry_rule": "space.cjk-latin",
     "rule": "cjk-spacing"
    },
    {
@@ -206,6 +210,7 @@
     "detail": "中西文之间缺空格: …为“X——见Y”（GB/T…",
     "line": 67,
     "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
+    "registry_rule": "space.cjk-latin",
     "rule": "cjk-spacing"
    },
    {
@@ -266,24 +271,28 @@
     "detail": "非法引号字符 '\"': 这个库不缺译文，缺的是一本能回答\"做到哪了\"的账。",
     "line": 14,
     "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
+    "registry_rule": "punct.quote.curly",
     "rule": "curly-quotes"
    },
    {
     "detail": "非法引号字符 '\"': 这个库不缺译文，缺的是一本能回答\"做到哪了\"的账。",
     "line": 14,
     "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
+    "registry_rule": "punct.quote.curly",
     "rule": "curly-quotes"
    },
    {
     "detail": "非法引号字符 '\"': **9 条纯纪律公理**：P2、P5、P6、P19、P20、P21、P23、P2",
     "line": 120,
     "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
+    "registry_rule": "punct.quote.curly",
     "rule": "curly-quotes"
    },
    {
     "detail": "非法引号字符 '\"': **9 条纯纪律公理**：P2、P5、P6、P19、P20、P21、P23、P2",
     "line": 120,
     "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
+    "registry_rule": "punct.quote.curly",
     "rule": "curly-quotes"
    },
    {
@@ -314,48 +323,56 @@
     "detail": "非法引号字符 '\"': ）：这不是 Gödel 式的\"系统内不可判定\"。Zave & Jackson 1",
     "line": 168,
     "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
+    "registry_rule": "punct.quote.curly",
     "rule": "curly-quotes"
    },
    {
     "detail": "非法引号字符 '\"': ）：这不是 Gödel 式的\"系统内不可判定\"。Zave & Jackson 1",
     "line": 168,
     "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
+    "registry_rule": "punct.quote.curly",
     "rule": "curly-quotes"
    },
    {
     "detail": "非法引号字符 '\"': ）：这不是 Gödel 式的\"系统内不可判定\"。Zave & Jackson 1",
     "line": 168,
     "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
+    "registry_rule": "punct.quote.curly",
     "rule": "curly-quotes"
    },
    {
     "detail": "非法引号字符 '\"': 表达客户全部愿望\"明确标为",
     "line": 168,
     "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
+    "registry_rule": "punct.quote.curly",
     "rule": "curly-quotes"
    },
    {
     "detail": "非法引号字符 '\"': ；Cook 1978 的范式是\"证明系统本身不贡献不完备性，缺的力量全在外部输入",
     "line": 168,
     "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
+    "registry_rule": "punct.quote.curly",
     "rule": "curly-quotes"
    },
    {
     "detail": "非法引号字符 '\"': ；Cook 1978 的范式是\"证明系统本身不贡献不完备性，缺的力量全在外部输入",
     "line": 168,
     "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
+    "registry_rule": "punct.quote.curly",
     "rule": "curly-quotes"
    },
    {
     "detail": "非法引号字符 '\"': **保障手段只能是登记纪律**：ADR 模板增加一项\"本条是否引入新的可验收要求",
     "line": 170,
     "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
+    "registry_rule": "punct.quote.curly",
     "rule": "curly-quotes"
    },
    {
     "detail": "非法引号字符 '\"': \"。",
     "line": 170,
     "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
+    "registry_rule": "punct.quote.curly",
     "rule": "curly-quotes"
    },
    {
@@ -383,6 +400,10 @@
     "rule": "quote-spacing"
    }
   ],
+  "registry": {
+   "found": true,
+   "path": "rules/reference/translation-methodology/assets/rules/rule-registry.json"
+  },
   "warnings": [
    {
     "detail": "年代/年份区间连接号应为一字线「—」（U+2014）（GB/T 15834-2011 §4.13）: ni 在 2013–2017 年担任助理编辑，在",

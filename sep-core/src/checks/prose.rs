@@ -40,19 +40,19 @@ static SENT_SPLIT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[。；！
 const DEFAULT_LONG_SENTENCE: usize = 70;
 const LONG_SENTENCE_RULE: &str = "lang.sentence-length";
 
-/// 本地 prose 规则名 → 规则登记册 ID 的跨表；无直接对应者留空，避免假对应。
+/// 本地 prose 规则名 → 规则登记册 ID 的跨表（v3.4.0 起 11/11 全部映射）；新增本地规则无专条对应时须留空，避免假对应。
 pub const REGISTRY_CROSSWALK: [(&str, Option<&str>); 11] = [
     ("long-sentence", Some(LONG_SENTENCE_RULE)),
     ("passive-bei", Some("deeuro.d-2")),
     ("weak-verb", Some("lang.weak-verb")),
     ("de-chain", Some("lang.de-chain")),
-    ("plural-men", None),
+    ("plural-men", Some("lang.plural-men")),
     ("as-one", Some("deeuro.d-7")),
-    ("exists-there", None),
+    ("exists-there", Some("lang.existential-sentence")),
     ("dang-shihou", Some("deeuro.d-5")),
     ("tense-adverb", Some("deeuro.d-9")),
     ("conj-he-verb", Some("deeuro.d-8")),
-    ("chenggong-de", None),
+    ("chenggong-de", Some("lang.successfully-adverb")),
 ];
 
 fn registry_rule_for(rule: &str) -> Option<&'static str> {
@@ -445,7 +445,11 @@ mod tests {
         }
         assert_eq!(registry_rule_for("long-sentence"), Some("lang.sentence-length"));
         assert_eq!(registry_rule_for("as-one"), Some("deeuro.d-7"));
-        assert_eq!(registry_rule_for("plural-men"), None);
+        assert_eq!(registry_rule_for("plural-men"), Some("lang.plural-men"));
+        assert_eq!(registry_rule_for("exists-there"), Some("lang.existential-sentence"));
+        assert_eq!(registry_rule_for("chenggong-de"), Some("lang.successfully-adverb"));
+        assert_eq!(registry_rule_for("no-such-local-rule"), None);
+        assert!(REGISTRY_CROSSWALK.iter().all(|(_, id)| id.is_some()));
     }
 
     #[test]
@@ -478,12 +482,16 @@ mod tests {
         assert_eq!(issues[0]["registry_rule"], json!("lang.sentence-length"));
         assert!(issues[0]["detail"].as_str().unwrap_or("").contains("阈值 10"));
 
-        // 未映射规则只保留本地 rule 名，不写假 registry_rule
+        // 批次 1 遗留的三条未映射规则已在 v3.4.0 补全跨表：plural-men 写出新 ID
         std::fs::write(root.join("sample.md"), "# 样本\n\n作者们认为这件事。\n").expect("写样本失败");
         let env = run(&root, &["sample.md".to_string()], false);
         let issues = env.data["issues"].as_array().expect("issues 应为数组");
-        assert!(issues.iter().any(|it| it["rule"] == json!("plural-men")), "{issues:?}");
-        assert!(issues.iter().all(|it| it.get("registry_rule").is_none()), "{issues:?}");
+        assert!(
+            issues
+                .iter()
+                .any(|it| it["rule"] == json!("plural-men") && it["registry_rule"] == json!("lang.plural-men")),
+            "{issues:?}"
+        );
 
         let _ = std::fs::remove_dir_all(&root);
     }

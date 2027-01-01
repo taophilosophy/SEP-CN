@@ -3,6 +3,7 @@
 //! 逐行移植 `tools/check_style.py`。17 处 lookaround 按 T080 处置表保留原式，
 //! 由 `fancy-regex` 执行；逐文件 rayon 并行、按输入序收集，issue 顺序与 Python 一致。
 
+use crate::rule_registry::{REGISTRY_REL, RuleRegistry};
 use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use fancy_regex::Regex;
 use rayon::prelude::*;
@@ -59,27 +60,32 @@ static MULTIWORD_ITALIC_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\*[^
 static SINGLEWORD_ITALIC_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\*([^* \x00]+)\*").unwrap());
 static CJK_ITALIC_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[一-鿿]").unwrap());
 
-static CONNECTOR_PATTERNS: LazyLock<Vec<(Regex, &'static str)>> = LazyLock::new(|| {
+static CONNECTOR_PATTERNS: LazyLock<Vec<(Regex, &'static str, Option<&'static str>)>> = LazyLock::new(|| {
     vec![
         (
             Regex::new(r"\d[–―]\d{1,4}\s*年").unwrap(),
             "年代/年份区间连接号应为一字线「—」（U+2014）（GB/T 15834-2011 §4.13）",
+            None,
         ),
         (
             Regex::new(r"\d[―]\d").unwrap(),
             "数字区间使用横杠（―，U+2015）：应改一字线「—」（U+2014）（GB/T 15834-2011 §4.13）",
+            None,
         ),
         (
             Regex::new(r"\d[~]\d").unwrap(),
             "数值范围连接号应为浪纹线「～」（U+FF5E）或一字线「—」（GB/T 15834-2011 §4.13）",
+            Some("punct.connector.tilde"),
         ),
         (
             Regex::new(r"\d{3,4}-\d{3,4}\s*年").unwrap(),
             "年代起止连接号应为一字线「—」（U+2014）；短横线仅限年月日简写如 2011-02-15（GB/T 15834-2011 §4.13/A.4.2）",
+            Some("punct.connector.hyphen-range"),
         ),
         (
             Regex::new(r"(?<=[（(])\d{3,4}[–―-]\d{2,4}(?!\d)").unwrap(),
             "括注生卒年区间连接号应为一字线「—」（U+2014）（GB/T 15834-2011 §4.13）",
+            None,
         ),
     ]
 });
@@ -90,6 +96,8 @@ struct Issue {
     line: usize,
     rule: &'static str,
     detail: String,
+    #[serde(skip)]
+    registry_id: Option<&'static str>,
 }
 
 #[derive(Debug, Serialize)]
@@ -292,7 +300,7 @@ fn connector_line(path: &str, lineno: usize, line: &str, warnings: &mut Vec<Issu
         }
         let seg = replace_re(&CONNECTOR_URL_RE, &seg, "\x00");
         let seg = replace_re(&CONNECTOR_MATH_RE, &seg, "\x00");
-        for (pat, msg) in CONNECTOR_PATTERNS.iter() {
+        for (pat, msg, conn_registry_id) in CONNECTOR_PATTERNS.iter() {
             for m in pat.find_iter(&seg).flatten() {
                 let left_raw = &seg[..m.start()];
                 let left = {
@@ -319,6 +327,7 @@ fn connector_line(path: &str, lineno: usize, line: &str, warnings: &mut Vec<Issu
                     path: path.to_string(),
                     line: lineno,
                     rule: "connector-form",
+                    registry_id: *conn_registry_id,
                     detail: format!("{msg}: {}", window(&seg, m.start(), m.end(), 8)),
                 });
             }
@@ -344,6 +353,7 @@ fn report_unbalanced(path: &str, lineno: usize, parity: &mut [i32; 2], issues: &
                 path: path.to_string(),
                 line: lineno,
                 rule: "curly-quotes",
+                registry_id: Some("punct.quote.paired"),
                 detail: format!(
                     "引号不成对（{lo}…{hi} 差 {depth}）: {}",
                     sample.trim().chars().take(40).collect::<String>()
@@ -351,6 +361,14 @@ fn report_unbalanced(path: &str, lineno: usize, parity: &mut [i32; 2], issues: &
             });
             parity[idx] = 0;
         }
+    }
+}
+
+fn quote_char_registry_id(ch: char) -> Option<&'static str> {
+    if ch == '\'' {
+        Some("punct.quote.ascii-single")
+    } else {
+        Some("punct.quote.curly")
     }
 }
 
@@ -370,6 +388,7 @@ fn check_line_tracked(path: &str, lineno: usize, line: &str, issues: &mut Vec<Is
                     path: path.to_string(),
                     line: lineno,
                     rule: "curly-quotes",
+                    registry_id: quote_char_registry_id(ch),
                     detail: format!(
                         "非法引号字符 {}: {}",
                         py_char_repr(ch),
@@ -403,6 +422,7 @@ fn check_line_tracked(path: &str, lineno: usize, line: &str, issues: &mut Vec<Is
                     path: path.to_string(),
                     line: lineno,
                     rule: "quote-spacing",
+                    registry_id: None,
                     detail: format!(
                         "引号与西文/数字之间缺半角空格: …{}…",
                         window(&qs, m.start(), m.end(), 8)
@@ -425,6 +445,7 @@ fn check_line_tracked(path: &str, lineno: usize, line: &str, issues: &mut Vec<Is
                             path: path.to_string(),
                             line: lineno,
                             rule: "curly-quotes",
+                            registry_id: Some("punct.quote.paired"),
                             detail: format!("右引号先于左引号: {}", seg.trim().chars().take(40).collect::<String>()),
                         });
                         *depth = 0;
@@ -446,6 +467,7 @@ fn check_line_tracked(path: &str, lineno: usize, line: &str, issues: &mut Vec<Is
                     path: path.to_string(),
                     line: lineno,
                     rule: "italic-cjk",
+                    registry_id: None,
                     detail: format!(
                         "中文强调不应使用斜体，应改为加粗: *{}*",
                         t2.chars().take(30).collect::<String>()
@@ -489,6 +511,7 @@ fn check_line_tracked(path: &str, lineno: usize, line: &str, issues: &mut Vec<Is
                     path: path.to_string(),
                     line: lineno,
                     rule: "bold-spacing",
+                    registry_id: None,
                     detail: format!(
                         "** 前缺空格: …{}",
                         format!("{s0}{}", &seg[start..end]).chars().take(30).collect::<String>()
@@ -512,6 +535,7 @@ fn check_line_tracked(path: &str, lineno: usize, line: &str, issues: &mut Vec<Is
                     path: path.to_string(),
                     line: lineno,
                     rule: "bold-spacing",
+                    registry_id: None,
                     detail: format!("** 后缺空格: {last30}…"),
                 });
             }
@@ -527,6 +551,7 @@ fn check_line_tracked(path: &str, lineno: usize, line: &str, issues: &mut Vec<Is
                 path: path.to_string(),
                 line: lineno,
                 rule: "cjk-spacing",
+                registry_id: Some("space.cjk-latin"),
                 detail: format!("中西文之间缺空格: …{snippet}…"),
             });
         }
@@ -536,6 +561,7 @@ fn check_line_tracked(path: &str, lineno: usize, line: &str, issues: &mut Vec<Is
                 path: path.to_string(),
                 line: lineno,
                 rule: "no-html",
+                registry_id: None,
                 detail: seg[m.start()..m.end()].chars().take(40).collect(),
             });
         }
@@ -544,6 +570,7 @@ fn check_line_tracked(path: &str, lineno: usize, line: &str, issues: &mut Vec<Is
                 path: path.to_string(),
                 line: lineno,
                 rule: "no-asciiart",
+                registry_id: None,
                 detail: seg[m.start()..m.end()].chars().take(40).collect(),
             });
         }
@@ -553,6 +580,7 @@ fn check_line_tracked(path: &str, lineno: usize, line: &str, issues: &mut Vec<Is
             path: path.to_string(),
             line: lineno,
             rule: "no-text-fence",
+            registry_id: None,
             detail: "禁止 text 语言标注".to_string(),
         });
     }
@@ -599,6 +627,7 @@ fn check_file(path: &str, root: &Path, connector: bool) -> Result<(Vec<Issue>, V
                     path: path.to_string(),
                     line: lineno,
                     rule: "no-text-fence",
+                    registry_id: None,
                     detail: "禁止 text 语言标注".to_string(),
                 });
             }
@@ -656,6 +685,14 @@ fn collect_md(path: &Path, out: &mut Vec<PathBuf>) -> Result<(), String> {
         out.push(path.to_path_buf());
     }
     Ok(())
+}
+
+fn issue_to_json(it: &Issue) -> serde_json::Value {
+    let mut v = serde_json::to_value(it).unwrap_or_else(|_| json!({}));
+    if let Some(id) = it.registry_id {
+        v["registry_rule"] = json!(id);
+    }
+    v
 }
 
 pub fn run(root: &Path, paths: &[String], connector: bool) -> Envelope {
@@ -746,12 +783,24 @@ fn check_paths(root: &Path, files: Vec<String>, connector: bool) -> Envelope {
     }
     let nfiles = files.len();
     let exit = if issues.is_empty() { EXIT_OK } else { EXIT_VIOLATION };
+    let issue_values: Vec<serde_json::Value> = issues.iter().map(issue_to_json).collect();
+    let warning_values: Vec<serde_json::Value> = warnings.iter().map(issue_to_json).collect();
+    let registry_found = RuleRegistry::load(root, None).is_ok();
     let report = Report {
         files: nfiles,
         issues: issues.clone(),
         warnings: connector.then_some(warnings),
     };
-    let mut envelope = Envelope::new("check.style", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut report_val = serde_json::to_value(&report).unwrap_or(json!({}));
+    report_val["issues"] = serde_json::Value::Array(issue_values);
+    if connector {
+        report_val["warnings"] = serde_json::Value::Array(warning_values);
+    }
+    report_val["registry"] = json!({
+        "path": REGISTRY_REL,
+        "found": registry_found,
+    });
+    let mut envelope = Envelope::new("check.style", exit).with_data(report_val);
     if exit != EXIT_OK {
         envelope = envelope.with_errors(vec![Diagnostic::error(
             "E_STYLE",
@@ -1010,5 +1059,95 @@ mod tests {
             &mut parity,
         );
         report_unbalanced("zh/x/demo.md", 1, &mut parity, &mut issues, "末行");
+    }
+    #[test]
+    fn registry_crosswalk_targets_exist_in_repo_registry() {
+        let root = Path::new(env!("CARGO_MANIFEST_DIR"))
+            .parent()
+            .map(Path::to_path_buf)
+            .unwrap_or_else(|| PathBuf::from("."));
+        let registry = RuleRegistry::load(&root, None).expect("读取仓库规则登记册失败");
+        let mut collected = Vec::new();
+        for sample in [
+            "他说\"直引号\"。",
+            "他说‘左单引号。",
+            "他说“你好。”未闭合。",
+            "右引号”先到。",
+            "汉字English 混排",
+            "汉字**加粗**紧贴",
+            "*中文斜体*",
+            "<b>标签</b>",
+            "xref:foo[链接]",
+            "```text",
+        ] {
+            let mut issues = Vec::new();
+            check_line("t.md", 1, sample, &mut issues);
+            for it in &issues {
+                if let Some(id) = it.registry_id {
+                    collected.push(id);
+                }
+            }
+        }
+        let mut warns = Vec::new();
+        connector_line("t.md", 1, "范围 12~34 与 1920-1930 年。", &mut warns);
+        for it in &warns {
+            if let Some(id) = it.registry_id {
+                collected.push(id);
+            }
+        }
+        assert!(!collected.is_empty(), "应采集到已映射 registry_id");
+        for id in collected {
+            assert!(registry.find(id).is_some(), "跨表目标不在登记册：{id}");
+        }
+        // 明确保留不映射的本地规则：quote-spacing（SEP-CN 偏离①）与 no-text-fence（与 W_FENCE_LANG 方向相反）
+        let mut q_issues = Vec::new();
+        check_line("t.md", 1, "他说“abc” test 混在一起。", &mut q_issues);
+        assert!(
+            q_issues
+                .iter()
+                .all(|i| i.rule != "quote-spacing" || i.registry_id.is_none())
+        );
+    }
+
+    #[test]
+    fn run_adds_registry_rule_without_changing_counts_or_exit() {
+        let dir = std::env::temp_dir().join(format!("sep-style-reg-{}", std::process::id()));
+        let _ = fs::remove_dir_all(&dir);
+        fs::create_dir_all(dir.join("rules/reference/translation-methodology/assets/rules")).unwrap();
+        fs::write(
+            dir.join("rules/reference/translation-methodology/assets/rules/rule-registry.json"),
+            r#"{"rules":[{"id":"space.cjk-latin"},{"id":"punct.quote.curly"}]}"#,
+        )
+        .unwrap();
+        fs::write(dir.join("a.md"), "# 标题\n\n汉字English 和\"直引号\"，以及正常中文。\n").unwrap();
+        let paths = vec!["a.md".to_string()];
+        let base = check_file("a.md", &dir, false).expect("check_file 成功").0;
+        let env = run(&dir, &paths, false);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        let arr = env.data["issues"].as_array().expect("issues 数组");
+        assert_eq!(arr.len(), base.len(), "issue 数量不变");
+        assert_eq!(env.data["registry"]["found"], json!(true));
+        let cjk = arr
+            .iter()
+            .find(|v| v["rule"] == json!("cjk-spacing"))
+            .expect("有 cjk-spacing");
+        assert_eq!(cjk["registry_rule"], json!("space.cjk-latin"));
+        // 逐字段核对本地字段未变
+        for (v, b) in arr.iter().zip(base.iter()) {
+            assert_eq!(v["path"], json!(b.path));
+            assert_eq!(v["line"], json!(b.line));
+            assert_eq!(v["rule"], json!(b.rule));
+            assert_eq!(v["detail"], json!(b.detail));
+        }
+        // 缺登记册时 found=false，行为仍不变
+        let dir2 = std::env::temp_dir().join(format!("sep-style-noreg-{}", std::process::id()));
+        let _ = fs::remove_dir_all(&dir2);
+        fs::create_dir_all(&dir2).unwrap();
+        fs::write(dir2.join("a.md"), "# 标题\n\n汉字English 混排。\n").unwrap();
+        let env2 = run(&dir2, &["a.md".to_string()], false);
+        assert_eq!(env2.data["registry"]["found"], json!(false));
+        assert_eq!(env2.exit_code, EXIT_VIOLATION);
+        let _ = fs::remove_dir_all(&dir);
+        let _ = fs::remove_dir_all(&dir2);
     }
 }

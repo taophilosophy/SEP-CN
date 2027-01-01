@@ -2,6 +2,7 @@
 //! 形态可机判，语义类只出告警；`--init` 写 `state/axis/<slug>.punct.json`。
 
 use crate::axis;
+use crate::rule_registry::{REGISTRY_REL, RuleRegistry};
 use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde::Serialize;
@@ -35,6 +36,8 @@ const PAIRS: [(&str, &str, &str); 7] = [
 #[derive(Debug, Clone, Serialize)]
 struct Issue {
     rule: &'static str,
+    #[serde(skip)]
+    registry_id: Option<&'static str>,
     #[serde(skip_serializing_if = "Option::is_none")]
     clause: Option<String>,
     line: usize,
@@ -109,9 +112,18 @@ fn line_of_chars(masked: &[char], pos: usize) -> usize {
     masked[..pos].iter().filter(|c| **c == '\n').count() + 1
 }
 
-fn add(rules: &Rules, masked: &[char], issues: &mut Vec<Issue>, rule: &'static str, pos: usize, detail: String) {
+fn add(
+    rules: &Rules,
+    masked: &[char],
+    issues: &mut Vec<Issue>,
+    rule: &'static str,
+    registry_id: Option<&'static str>,
+    pos: usize,
+    detail: String,
+) {
     issues.push(Issue {
         rule,
+        registry_id,
         clause: Some(rules.clauses.get(rule).cloned().unwrap_or_default()),
         line: line_of_chars(masked, pos),
         detail,
@@ -138,6 +150,7 @@ fn scan_text(text: &str, slug: &str, rules: &Rules) -> Manifest {
                 &chars,
                 &mut issues,
                 "P-8",
+                Some("punct.quote.curly"),
                 i,
                 format!("直角引号 U+{:04X}", *ch as u32),
             );
@@ -150,6 +163,7 @@ fn scan_text(text: &str, slug: &str, rules: &Rules) -> Manifest {
                 &chars,
                 &mut issues,
                 "P-8",
+                Some("punct.quote.curly"),
                 i,
                 "英文直双引号（应弯引号）".to_string(),
             );
@@ -162,6 +176,7 @@ fn scan_text(text: &str, slug: &str, rules: &Rules) -> Manifest {
                 &chars,
                 &mut issues,
                 "P-8",
+                Some("punct.quote.ascii-single"),
                 i,
                 "孤立的英文直单引号（应弯引号）".to_string(),
             );
@@ -174,6 +189,7 @@ fn scan_text(text: &str, slug: &str, rules: &Rules) -> Manifest {
                 &chars,
                 &mut issues,
                 "P-14",
+                None,
                 i,
                 "间隔号误用 U+2027（应 U+00B7）".to_string(),
             );
@@ -195,7 +211,19 @@ fn scan_text(text: &str, slug: &str, rules: &Rules) -> Manifest {
             }
         }
         for i in idx {
-            add(rules, &chars, &mut issues, rule, i, format!("{left}{right} 右先于左"));
+            add(
+                rules,
+                &chars,
+                &mut issues,
+                rule,
+                if rule == "P-8" {
+                    Some("punct.quote.paired")
+                } else {
+                    None
+                },
+                i,
+                format!("{left}{right} 右先于左"),
+            );
         }
         if let Some(first) = stack.first() {
             add(
@@ -203,6 +231,11 @@ fn scan_text(text: &str, slug: &str, rules: &Rules) -> Manifest {
                 &chars,
                 &mut issues,
                 rule,
+                if rule == "P-8" {
+                    Some("punct.quote.paired")
+                } else {
+                    None
+                },
                 *first,
                 format!("{left}{right} 未闭合 {} 处", stack.len()),
             );
@@ -224,6 +257,7 @@ fn scan_text(text: &str, slug: &str, rules: &Rules) -> Manifest {
                     &chars,
                     &mut issues,
                     "P-11",
+                    Some("punct.ellipsis.form"),
                     i,
                     format!("省略号应为六连点“……”：{s}"),
                 );
@@ -243,6 +277,7 @@ fn scan_text(text: &str, slug: &str, rules: &Rules) -> Manifest {
                     &chars,
                     &mut issues,
                     "P-11",
+                    Some("punct.ellipsis.form"),
                     i,
                     format!("省略号应为六连点“……”：{s}"),
                 );
@@ -268,6 +303,7 @@ fn scan_text(text: &str, slug: &str, rules: &Rules) -> Manifest {
             &chars,
             &mut issues,
             "P-13",
+            Some("punct.connector.hyphen-range"),
             start,
             format!("数值范围用一字线“—”或浪纹线“～”：{}", m.as_str()),
         );
@@ -284,6 +320,7 @@ fn scan_text(text: &str, slug: &str, rules: &Rules) -> Manifest {
             &chars,
             &mut issues,
             "P-13",
+            Some("punct.connector.en-dash"),
             start,
             format!("数值范围（en dash）应改一字线或浪纹线：{}", m.as_str()),
         );
@@ -300,6 +337,7 @@ fn scan_text(text: &str, slug: &str, rules: &Rules) -> Manifest {
             &chars,
             &mut issues,
             "P-13",
+            Some("punct.connector.tilde"),
             start,
             format!("数值范围“~”应改浪纹线“～”：{}", m.as_str()),
         );
@@ -311,6 +349,7 @@ fn scan_text(text: &str, slug: &str, rules: &Rules) -> Manifest {
             &chars,
             &mut issues,
             "P-18",
+            Some("punct.space-near"),
             start,
             format!("引号与汉字之间不应有空格：'{}'", m.as_str()),
         );
@@ -322,6 +361,7 @@ fn scan_text(text: &str, slug: &str, rules: &Rules) -> Manifest {
             &chars,
             &mut issues,
             "P-20",
+            Some("punct.halfwidth"),
             start,
             format!("正文中文旁半角标点：{}", m.as_str()),
         );
@@ -333,6 +373,7 @@ fn scan_text(text: &str, slug: &str, rules: &Rules) -> Manifest {
             &chars,
             &mut issues,
             "P-5",
+            None,
             start,
             format!("概数不用顿号：{}", m.as_str()),
         );
@@ -341,6 +382,7 @@ fn scan_text(text: &str, slug: &str, rules: &Rules) -> Manifest {
         if sent.matches('：').count() >= 2 {
             issues.push(Issue {
                 rule: "P-7",
+                registry_id: Some("punct.colon.nest"),
                 clause: None,
                 line: line_no,
                 detail: format!(
@@ -359,6 +401,7 @@ fn scan_text(text: &str, slug: &str, rules: &Rules) -> Manifest {
             &chars,
             &mut issues,
             "P-15",
+            None,
             start,
             "书名号套用内层应改用单书名号〈〉".to_string(),
         );
@@ -559,6 +602,24 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
     };
     let mut payload = serde_json::to_value(&report).unwrap_or(json!({}));
     payload["false_positive_list"] = fp_list.summary(fp_suppressed);
+    if let Some(files_arr) = payload["files"].as_array_mut() {
+        for (fi, fval) in files_arr.iter_mut().enumerate() {
+            let Some(frep) = report.files.get(fi) else { continue };
+            if let Some(sarr) = fval.get_mut("samples").and_then(Value::as_array_mut) {
+                for (si, sval) in sarr.iter_mut().enumerate() {
+                    if let Some(sample) = frep.samples.get(si)
+                        && let Some(id) = sample.registry_id
+                    {
+                        sval["registry_rule"] = json!(id);
+                    }
+                }
+            }
+        }
+    }
+    payload["registry"] = json!({
+        "path": REGISTRY_REL,
+        "found": RuleRegistry::load(root, None).is_ok(),
+    });
     let mut envelope = Envelope::new("audit.punct", exit).with_data(payload);
     let mut diagnostics = fp_errors;
     if let Some(err) = out_error {
@@ -867,6 +928,50 @@ mod tests {
                 .all(|e| !e.file_name().to_string_lossy().contains(".tmp")),
             "残留临时文件"
         );
+        let _ = fs::remove_dir_all(&root);
+    }
+    #[test]
+    fn registry_crosswalk_targets_exist_and_manifest_schema_unchanged() {
+        let root = Path::new(env!("CARGO_MANIFEST_DIR"))
+            .parent()
+            .map(Path::to_path_buf)
+            .unwrap_or_else(|| PathBuf::from("."));
+        let registry = RuleRegistry::load(&root, None).expect("读取仓库规则登记册失败");
+        let sample = "「直角」 \"直双\" 孤立'单 见 \u{2027} 符。（未闭合 （叠 （深 内层“ 空 。。。 甲：乙：丙 《书《套》 三、四 之间，12-34 与 12–34 和 3~5，汉字,混排";
+        let m = scan_text(sample, "demo", &rules());
+        assert!(!m.issues.is_empty());
+        let mut mapped_cnt = 0usize;
+        let mut unmapped_cnt = 0usize;
+        for it in &m.issues {
+            let v = serde_json::to_value(it).unwrap();
+            assert!(v.get("registry_id").is_none(), "Issue 序列化不应泄露内部字段");
+            assert!(v.get("registry_rule").is_none(), "持久化 Manifest 不含 registry_rule");
+            match it.registry_id {
+                Some(id) => {
+                    assert!(registry.find(id).is_some(), "跨表目标不在登记册：{id}");
+                    mapped_cnt += 1;
+                }
+                None => unmapped_cnt += 1,
+            }
+        }
+        assert!(
+            mapped_cnt > 0 && unmapped_cnt > 0,
+            "既要有精确映射，也要保留不映射项：mapped={mapped_cnt} unmapped={unmapped_cnt}"
+        );
+    }
+
+    #[test]
+    fn run_samples_carry_registry_rule_but_out_report_does_not() {
+        let (root, rel) = punct_fixture("reg-out");
+        let paths = [rel.clone()];
+        let env = run(&root, Some(&paths[..]), false, false, Some("report.json"));
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let sample0 = &env.data["files"][0]["samples"][0];
+        assert_eq!(sample0["rule"], json!("P-13"));
+        assert_eq!(sample0["registry_rule"], json!("punct.connector.hyphen-range"));
+        assert_eq!(env.data["registry"]["found"], json!(false));
+        let written = fs::read_to_string(root.join("report.json")).unwrap();
+        assert!(!written.contains("registry_rule"), "--out 报告结构不变");
         let _ = fs::remove_dir_all(&root);
     }
 }
