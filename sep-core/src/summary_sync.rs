@@ -5,7 +5,7 @@
 use regex::Regex;
 use serde_json::{Value, json};
 use std::collections::{HashMap, HashSet};
-use std::path::Path;
+use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
 
 static SLUG_SAFE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[^a-z0-9_-]").unwrap());
@@ -69,6 +69,61 @@ fn write_atomic(path: &Path, text: &str) -> Result<(), String> {
         return Err(format!("写后复核不一致：{}", path.display()));
     }
     Ok(())
+}
+
+/// 多步写盘事务：先记录每个目标文件的原始内容（不存在记 `None`），
+/// 任一步失败可整体回滚（恢复旧内容或删除新文件）。
+struct FileTxn {
+    saved: Vec<(PathBuf, Option<Vec<u8>>)>,
+}
+
+impl FileTxn {
+    fn new() -> Self {
+        Self { saved: Vec::new() }
+    }
+
+    fn snapshot(&mut self, path: &Path) -> Result<(), String> {
+        if self.saved.iter().any(|(p, _)| p == path) {
+            return Ok(());
+        }
+        let old = match std::fs::read(path) {
+            Ok(b) => Some(b),
+            Err(e) if e.kind() == std::io::ErrorKind::NotFound => None,
+            Err(e) => return Err(format!("读旧 {} 失败：{e}", path.display())),
+        };
+        self.saved.push((path.to_path_buf(), old));
+        Ok(())
+    }
+
+    fn write_atomic(&mut self, path: &Path, text: &str) -> Result<(), String> {
+        self.snapshot(path)?;
+        write_atomic(path, text)
+    }
+
+    fn remove_file(&mut self, path: &Path) -> Result<(), String> {
+        self.snapshot(path)?;
+        std::fs::remove_file(path).map_err(|e| format!("删除 {} 失败：{e}", path.display()))
+    }
+
+    fn rollback(&self) -> Vec<String> {
+        let mut errs = Vec::new();
+        for (path, old) in self.saved.iter().rev() {
+            let res = match old {
+                Some(bytes) => crate::atomic_file::write_atomic(path, bytes).map_err(|e| e.to_string()),
+                None => {
+                    if path.exists() {
+                        std::fs::remove_file(path).map_err(|e| e.to_string())
+                    } else {
+                        Ok(())
+                    }
+                }
+            };
+            if let Err(e) = res {
+                errs.push(format!("{}：{e}", path.display()));
+            }
+        }
+        errs
+    }
 }
 
 fn summary_lines(root: &Path) -> Result<Vec<String>, String> {
@@ -680,11 +735,12 @@ pub fn apply_remove(root: &Path, slug: &str, yes: bool) -> crate::Envelope {
         .filter(|ln| !(ln.contains(&zh) && ln.contains(&format!("]({zh})"))))
         .collect();
     let mut errors: Vec<String> = Vec::new();
+    let mut txn = FileTxn::new();
     if full.exists() {
         match std::fs::metadata(&full) {
             Ok(m) if m.is_file() => {
-                if let Err(e) = std::fs::remove_file(&full) {
-                    errors.push(format!("删除 {} 失败：{e}", full.display()));
+                if let Err(e) = txn.remove_file(&full) {
+                    errors.push(e);
                 }
             }
             Ok(_) => errors.push(format!("{} 不是普通文件，拒绝删除", full.display())),
@@ -694,10 +750,13 @@ pub fn apply_remove(root: &Path, slug: &str, yes: bool) -> crate::Envelope {
             errors.push(format!("删除后复核仍存在：{}", full.display()));
         }
     }
-    if errors.is_empty()
-        && let Err(err) = write_summary_lines(root, &kept)
-    {
-        errors.push(format!("写 zh/SUMMARY.md 失败：{err}"));
+    if errors.is_empty() {
+        let summary_path = root.join("zh").join("SUMMARY.md");
+        if let Err(e) = txn.snapshot(&summary_path) {
+            errors.push(format!("快照 zh/SUMMARY.md 失败：{e}"));
+        } else if let Err(err) = write_summary_lines(root, &kept) {
+            errors.push(format!("写 zh/SUMMARY.md 失败：{err}"));
+        }
     }
     if errors.is_empty()
         && let Some(mut base) = baseline(root)
@@ -713,11 +772,18 @@ pub fn apply_remove(root: &Path, slug: &str, yes: bool) -> crate::Envelope {
             .unwrap_or_default();
         base["entries"] = Value::Array(entries);
         base["updated_at"] = json!(utcnow_iso());
-        if let Err(err) = save_baseline(root, &base) {
+        let base_path = root.join("baseline").join("entries.json");
+        if let Err(e) = txn.snapshot(&base_path) {
+            errors.push(format!("快照 baseline/entries.json 失败：{e}"));
+        } else if let Err(err) = save_baseline(root, &base) {
             errors.push(format!("写 baseline/entries.json 失败：{err}"));
         }
     }
     if !errors.is_empty() {
+        let rb = txn.rollback();
+        if !rb.is_empty() {
+            errors.push(format!("回滚失败：{}", rb.join("；")));
+        }
         return fail("catalog.summary-remove", crate::EXIT_DATA_ERROR, errors.join("；"));
     }
     plan["executed"] = json!(true);
@@ -807,27 +873,39 @@ pub fn apply_add(
     }
     let inserted_at = ins.unwrap_or(lines.len());
     let full = root.join("zh").join(&rel);
-    if let Err(err) = write_atomic(&full, &format!("# {link_text}\n")) {
-        return fail(
-            "catalog.summary-add",
-            crate::EXIT_DATA_ERROR,
-            format!("写桩文件失败：{err}"),
-        );
+    let mut txn = FileTxn::new();
+    if let Err(err) = txn.write_atomic(&full, &format!("# {link_text}\n")) {
+        let rb = txn.rollback();
+        let mut msg = format!("写桩文件失败：{err}");
+        if !rb.is_empty() {
+            msg.push_str(&format!("；回滚失败：{}", rb.join("；")));
+        }
+        return fail("catalog.summary-add", crate::EXIT_DATA_ERROR, msg);
     }
     if !full.is_file() {
-        return fail(
-            "catalog.summary-add",
-            crate::EXIT_DATA_ERROR,
-            format!("桩文件写后缺失：{}", full.display()),
-        );
+        let rb = txn.rollback();
+        let mut msg = format!("桩文件写后缺失：{}", full.display());
+        if !rb.is_empty() {
+            msg.push_str(&format!("；回滚失败：{}", rb.join("；")));
+        }
+        return fail("catalog.summary-add", crate::EXIT_DATA_ERROR, msg);
+    }
+    let summary_path = root.join("zh").join("SUMMARY.md");
+    if let Err(err) = txn.snapshot(&summary_path) {
+        let rb = txn.rollback();
+        let mut msg = format!("快照 zh/SUMMARY.md 失败：{err}");
+        if !rb.is_empty() {
+            msg.push_str(&format!("；回滚失败：{}", rb.join("；")));
+        }
+        return fail("catalog.summary-add", crate::EXIT_DATA_ERROR, msg);
     }
     if let Err(err) = write_summary_lines(root, &lines) {
-        let _ = std::fs::remove_file(&full);
-        return fail(
-            "catalog.summary-add",
-            crate::EXIT_DATA_ERROR,
-            format!("写 zh/SUMMARY.md 失败：{err}"),
-        );
+        let rb = txn.rollback();
+        let mut msg = format!("写 zh/SUMMARY.md 失败：{err}");
+        if !rb.is_empty() {
+            msg.push_str(&format!("；回滚失败：{}", rb.join("；")));
+        }
+        return fail("catalog.summary-add", crate::EXIT_DATA_ERROR, msg);
     }
     if let Some(mut base) = baseline(root) {
         if let Some(entries) = base.get_mut("entries").and_then(|x| x.as_array_mut()) {
@@ -839,12 +917,22 @@ pub fn apply_add(
             }
         }
         base["updated_at"] = json!(utcnow_iso());
+        let base_path = root.join("baseline").join("entries.json");
+        if let Err(e) = txn.snapshot(&base_path) {
+            let rb = txn.rollback();
+            let mut msg = format!("快照 baseline/entries.json 失败：{e}");
+            if !rb.is_empty() {
+                msg.push_str(&format!("；回滚失败：{}", rb.join("；")));
+            }
+            return fail("catalog.summary-add", crate::EXIT_DATA_ERROR, msg);
+        }
         if let Err(err) = save_baseline(root, &base) {
-            return fail(
-                "catalog.summary-add",
-                crate::EXIT_DATA_ERROR,
-                format!("写 baseline/entries.json 失败：{err}"),
-            );
+            let rb = txn.rollback();
+            let mut msg = format!("写 baseline/entries.json 失败：{err}");
+            if !rb.is_empty() {
+                msg.push_str(&format!("；回滚失败：{}", rb.join("；")));
+            }
+            return fail("catalog.summary-add", crate::EXIT_DATA_ERROR, msg);
         }
     }
     let conv = crate::yuanwen::entry_slug(root, slug, true, true);
@@ -866,6 +954,23 @@ pub fn apply_add(
     }
     data["en_gate"] = gate;
     crate::Envelope::new("catalog.summary-add", code).with_data(data)
+}
+
+/// 回滚 `git mv`：优先反向 `git mv` 以同步索引；失败退回文件系统 rename。
+fn rollback_git_mv(root: &Path, from_zh: &str, to_zh: &str) -> Result<(), String> {
+    let status = std::process::Command::new("git")
+        .args(["mv", "--force", &format!("zh/{from_zh}"), &format!("zh/{to_zh}")])
+        .current_dir(root)
+        .status();
+    if status.map(|s| s.success()).unwrap_or(false) {
+        return Ok(());
+    }
+    let from = root.join("zh").join(from_zh);
+    let to = root.join("zh").join(to_zh);
+    if let Some(parent) = to.parent() {
+        let _ = std::fs::create_dir_all(parent);
+    }
+    std::fs::rename(&from, &to).map_err(|e| format!("回滚文件移动失败（{from_zh}→{to_zh}）：{e}"))
 }
 
 /// `apply-rename`：git mv + 全库链接改写 + baseline 更新（默认 dry-run）。
@@ -924,6 +1029,7 @@ pub fn apply_rename(root: &Path, slug: &str, new_slug: &str, yes: bool) -> crate
     let moved_rel = format!("zh/{old_zh}");
     let new_rel = format!("zh/{new_zh}");
     let mut errors: Vec<String> = Vec::new();
+    let mut txn = FileTxn::new();
     for rel in &refs {
         // 被移动文件自身若含旧链接，改写目标落在新路径。
         let (label, p) = if rel == &moved_rel {
@@ -948,7 +1054,7 @@ pub fn apply_rename(root: &Path, slug: &str, new_slug: &str, yes: bool) -> crate
                 }
             }
         }
-        if let Err(e) = write_atomic(&p, &nt) {
+        if let Err(e) = txn.write_atomic(&p, &nt) {
             errors.push(format!("改写 {label} 失败：{e}"));
         } else if !p.is_file() {
             errors.push(format!("改写后复核缺失：{label}"));
@@ -966,11 +1072,21 @@ pub fn apply_rename(root: &Path, slug: &str, new_slug: &str, yes: bool) -> crate
             }
         }
         base["updated_at"] = json!(utcnow_iso());
-        if let Err(err) = save_baseline(root, &base) {
+        let base_path = root.join("baseline").join("entries.json");
+        if let Err(e) = txn.snapshot(&base_path) {
+            errors.push(format!("快照 baseline/entries.json 失败：{e}"));
+        } else if let Err(err) = save_baseline(root, &base) {
             errors.push(format!("写 baseline/entries.json 失败：{err}"));
         }
     }
     if !errors.is_empty() {
+        let rb = txn.rollback();
+        if !rb.is_empty() {
+            errors.push(format!("回滚文件失败：{}", rb.join("；")));
+        }
+        if let Err(e) = rollback_git_mv(root, &new_zh, &old_zh) {
+            errors.push(e);
+        }
         return fail("catalog.summary-rename", crate::EXIT_DATA_ERROR, errors.join("；"));
     }
     plan["executed"] = json!(true);
@@ -1461,6 +1577,26 @@ mod tests {
         let env = apply_rename(&root, "alpha", "alpha-new", false);
         assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR);
         assert!(root.join("alpha.md").is_file());
+        fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn file_txn_rolls_back_new_modified_and_deleted_files() {
+        let root = unique("txn");
+        let modified = root.join("zh/SUMMARY.md");
+        let deleted = root.join("zh/a/alpha.md");
+        let created = root.join("zh/a/new.md");
+        write(&root, "zh/SUMMARY.md", "old summary\n");
+        write(&root, "zh/a/alpha.md", "old body\n");
+        let mut txn = FileTxn::new();
+        txn.remove_file(&deleted).expect("remove");
+        txn.write_atomic(&modified, "new summary\n").expect("write modified");
+        txn.write_atomic(&created, "new body\n").expect("write created");
+        let errs = txn.rollback();
+        assert!(errs.is_empty(), "{errs:?}");
+        assert_eq!(fs::read_to_string(&modified).unwrap(), "old summary\n");
+        assert_eq!(fs::read_to_string(&deleted).unwrap(), "old body\n");
+        assert!(!created.exists(), "回滚后新文件应删除");
         fs::remove_dir_all(&root).ok();
     }
 
