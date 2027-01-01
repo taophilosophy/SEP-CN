@@ -208,6 +208,6 @@
     "en/j/japanese-aesthetics.tokyo-story.md"
   ],
   "evidence": [
-    "2027-01-01 密度硬门存量整改（specs/097-density-baseline-clearance，ADR-0163）：按 rules/02 破折号节制与 punct.dash.repair，对正文超密破折号段落对照 en/j/japanese-aesthetics.md 逐句回源重译句法（30 行共 37 处句段重译：英文 that 定语从句改前置主语结构、逗号同位语恢复逗号或括号、since 原因从句改“因为”、电影镜头切改正常分析句法；禁符号层机械替换，保留引文中英文原有且承担总结功能的 1 处双破折号，26 处生卒年与页码一字线原样保留）；dash2+dash1 80→27（per_1000 6.21→2.09，units 12930），yige_per_1000=2.17；定点 sep check style / pairs --gate / terms --docs / math-zh --strict / academic --docs --strict 全部 exit 0。state 与 steps 未改（遵 ADR-0054 不自行推进 sg-03；叙述凭证按 tasks/README.md:13 补写于顶层 evidence）；审校形态为主代理单审（方法与局限已记，承 ADR-0103 双审豁免），不宣称已完成独立人审或新终审。逐处前后对照与机检凭证见 specs/097-density-baseline-clearance/results/japanese-aesthetics-dash.md。"
+    "2027-01-01 密度硬门存量整改（specs/097-density-baseline-clearance，ADR-0164）：按 rules/02 破折号节制与 punct.dash.repair，对正文超密破折号段落对照 en/j/japanese-aesthetics.md 逐句回源重译句法（30 行共 37 处句段重译：英文 that 定语从句改前置主语结构、逗号同位语恢复逗号或括号、since 原因从句改“因为”、电影镜头切改正常分析句法；禁符号层机械替换，保留引文中英文原有且承担总结功能的 1 处双破折号，26 处生卒年与页码一字线原样保留）；dash2+dash1 80→27（per_1000 6.21→2.09，units 12930），yige_per_1000=2.17；定点 sep check style / pairs --gate / terms --docs / math-zh --strict / academic --docs --strict 全部 exit 0。state 与 steps 未改（遵 ADR-0054 不自行推进 sg-03；叙述凭证按 tasks/README.md:13 补写于顶层 evidence）；审校形态为主代理单审（方法与局限已记，承 ADR-0103 双审豁免），不宣称已完成独立人审或新终审。逐处前后对照与机检凭证见 specs/097-density-baseline-clearance/results/japanese-aesthetics-dash.md。"
   ]
 }

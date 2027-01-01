@@ -6,11 +6,11 @@
 
 ### Added
 
-- 2027-01-01 方法论 v3.4.0 参考副本同步（ADR-0161）：上游新增 3 条语言语义告警规则（登记册 78 条）、移出 `AI-033`～`AI-038` 高基线连接词并立独立 AI 味检测规格；参考副本 `references/`／`assets/` 与源仓逐字节一致，不改宿主门禁。
-- 2027-01-01 任务 reopen 与 clear 两步组合契约对齐（ADR-0162）：现行 Rust CLI 无 `--clear` 旗标，统一 `AGENTS.md`、`rules/04`、`rules/README.md` 与 `contracts/cli.md` 为 `reopen`＋`task clear` 两步（仅 T6 置空，对齐 ADR-0151 分级）。
-- 2027-01-01 密度基线两条存量清零与未舍入判定（ADR-0163／specs/097）：`axiom-choice`“一个”123→5（0.48/千 units）、`japanese-aesthetics` 破折号计数 80→27（2.09/千 units），`rules/density-baseline.json` 清空；`sep check density` 阈值与棘轮比较改用未舍入原始比值；两篇任务 `state` 与 `steps` 不变，顶层 `evidence` 补记单审凭证。
-- 2027-01-01 规则登记册下沉批次 2（style）与 prose 跨表补全（ADR-0164／specs/098）：`sep check style` 输出 `registry_rule`（精确对应，非专条/方向相反项不映射）与 `registry` 元数据；`sep check prose` 跨表补齐 `plural-men`／`exists-there`／`chenggong-de` 至 11/11；计数与退出码不变，黄金 `check_style` 重录核验。
-- 2027-01-01 规则登记册下沉批次 3（punct）（ADR-0165／specs/099）：`sep audit punct` stdout 样本增 `registry_rule`（按发射点逐实例映射）与 `registry` 元数据；`--init` 报告与 `--out` 格式不变；`punct_audit` 黄金重录并完成非目标样本零变化核验。
+- 2027-01-01 方法论 v3.4.0 参考副本同步（ADR-0162）：上游新增 3 条语言语义告警规则（登记册 78 条）、移出 `AI-033`～`AI-038` 高基线连接词并立独立 AI 味检测规格；参考副本 `references/`／`assets/` 与源仓逐字节一致，不改宿主门禁。
+- 2027-01-01 任务 reopen 与 clear 两步组合契约对齐（ADR-0163）：现行 Rust CLI 无 `--clear` 旗标，统一 `AGENTS.md`、`rules/04`、`rules/README.md` 与 `contracts/cli.md` 为 `reopen`＋`task clear` 两步（仅 T6 置空，对齐 ADR-0151 分级）。
+- 2027-01-01 密度基线两条存量清零与未舍入判定（ADR-0164／specs/097）：`axiom-choice`“一个”123→5（0.48/千 units）、`japanese-aesthetics` 破折号计数 80→27（2.09/千 units），`rules/density-baseline.json` 清空；`sep check density` 阈值与棘轮比较改用未舍入原始比值；两篇任务 `state` 与 `steps` 不变，顶层 `evidence` 补记单审凭证。
+- 2027-01-01 规则登记册下沉批次 2（style）与 prose 跨表补全（ADR-0165／specs/098）：`sep check style` 输出 `registry_rule`（精确对应，非专条/方向相反项不映射）与 `registry` 元数据；`sep check prose` 跨表补齐 `plural-men`／`exists-there`／`chenggong-de` 至 11/11；计数与退出码不变，黄金 `check_style` 重录核验。
+- 2027-01-01 规则登记册下沉批次 3（punct）（ADR-0166／specs/099）：`sep audit punct` stdout 样本增 `registry_rule`（按发射点逐实例映射）与 `registry` 元数据；`--init` 报告与 `--out` 格式不变；`punct_audit` 黄金重录并完成非目标样本零变化核验。
 - 2027-01-01 方法论 v3.3.0 参考副本同步（ADR-0159）：参考副本升至 v3.3.0（`punct.dash.density`／`style.yige` 独立硬门 6.0/千 N 单位、`E_DASH_DENSITY`／`E_YIGE_DENSITY`、`min_units=500`；AI 味检测解耦；证据登记册 §8 记四份去 AI 味开源技能调研）；`references/`／`assets/` 与源仓逐字节一致，不含 `scripts/`／`tests/`。
 - 2027-01-01 宿主密度独立硬门与门禁接入（ADR-0160／specs/096）：`sep check density` 读破折号与“一个”双阈值，按 N 单位（汉字＋西文词＋数字串）判定，超线报 `E_DASH_DENSITY`／`E_YIGE_DENSITY` 退出 1；`--all` 排除生成物与 `zh/qian-yan`／`zh/guan-yu`／`zh/fang-fa-lun`；`rules/density-baseline.json` 登记两项既有存量（`axiom-choice` yige 11.53、`japanese-aesthetics` dash 6.21）作棘轮；`density` 接入 `sep check --all`／`--list-gates` 与 CI 矩阵；`rules/02` 增两项独立硬上限（语义修复不变）；AI 味检测仍 info 线索、后续另立。
 - 2027-01-01 方法论 v3.2.1 参考副本补遗同步与密度候选语义复核（ADR-0157）：参考副本升至 v3.2.1（scripts 引用纯文本后 references／assets 与源仓逐字节一致；密度基线、脚本 README 补代码）；`sep check density --all` 唯一边界候选 `zh/qian-yan/ri-zhi-yu-bian-ji-gui-hua-1.md`（6.87/千字）经复核为工作记录列表分隔符，判 false-positive，不修改正文；密度检查保持 info-only。

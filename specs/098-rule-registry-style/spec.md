@@ -3,7 +3,7 @@
 - 编号：`specs/098-rule-registry-style`；立项日期：2027-01-01
 - 状态：**本地验收通过**（远端 CI 结论以推送后 GitHub Actions 复核记录为准）
 - 承办：主代理（隔离工作树实施，未派生子代理）
-- 上位：宪法、`rules/08-intent-first.md`、`rules/02-style.md`、ADR-0039、ADR-0158（批次 1）、ADR-0164、ADR-0161
+- 上位：宪法、`rules/08-intent-first.md`、`rules/02-style.md`、ADR-0039、ADR-0158（批次 1）、ADR-0165、ADR-0162
 
 ## 0 方向声明（`rules/08` §1）
 
@@ -21,11 +21,11 @@
 
 见 [results/touchstone.md](results/touchstone.md) §1 跨表全表。设计原则：能唯一对应到登记册专条的实例才写 `registry_rule`；方向相反、白名单口径不同或登记册无专条的本地规则一律不写 `registry_rule`，并在跨表测试中固定验证。
 
-## 2 prose 三规则补全（与 ADR-0161 的上下游衔接）
+## 2 prose 三规则补全（与 ADR-0162 的上下游衔接）
 
 上游 v3.4.0 在登记册新增 `lang.plural-men`、`lang.existential-sentence`、`lang.successfully-adverb`（`mode=warn`、`level=warn`、`codes=[]`，由宿主预检出线索、人审裁定），本批将 `prose.rs` 的三条 `None` 分别指向这三个 ID。宿主 `check_output` 侧不因此新增任何判错码，`sep check prose` 仍默认退出 0（`--strict` 升硬）。
 
 ## 3 结果与回退
 
 * 试金石与黄金核验见 [results/touchstone.md](results/touchstone.md)。
-* 回退：`git revert` 本批代码与黄金期望提交（若参考副本亦回退，按 ADR-0161 回退顺序处理）。
+* 回退：`git revert` 本批代码与黄金期望提交（若参考副本亦回退，按 ADR-0162 回退顺序处理）。

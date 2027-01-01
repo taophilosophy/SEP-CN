@@ -3,7 +3,7 @@
 - 编号：`specs/099-rule-registry-punct`；立项日期：2027-01-01
 - 状态：**本地验收通过**（远端 CI 结论以推送后 GitHub Actions 复核记录为准）
 - 承办：主代理（隔离工作树实施，未派生子代理）
-- 上位：宪法、`rules/08-intent-first.md`、GB/T 15834-2011、`rules/10-standards-clauses.md`、ADR-0158、ADR-0165、ADR-0161
+- 上位：宪法、`rules/08-intent-first.md`、GB/T 15834-2011、`rules/10-standards-clauses.md`、ADR-0158、ADR-0166、ADR-0162
 
 ## 0 方向声明（`rules/08` §1）
 
@@ -36,4 +36,4 @@
 ## 2 结果与回退
 
 * 试金石与黄金核验见 [results/touchstone.md](results/touchstone.md)。
-* 回退：按 ADR-0165 四件套逆序 `git revert` 本批代码与对应黄金期望提交。
+* 回退：按 ADR-0166 四件套逆序 `git revert` 本批代码与对应黄金期望提交。

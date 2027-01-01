@@ -3,7 +3,7 @@
 - 编号：`specs/097-density-baseline-clearance`；立项日期：2027-01-01
 - 状态：**本地验收通过**（远端 CI 结论以推送后 GitHub Actions 复核记录为准）
 - 承办：主代理（隔离工作树实施，未派生子代理）
-- 上位：宪法、`rules/08-intent-first.md`、`rules/02-style.md`、`rules/04-translation-workflow.md`、`tasks/README.md`、ADR-0033、ADR-0054、ADR-0103、ADR-0160、ADR-0163
+- 上位：宪法、`rules/08-intent-first.md`、`rules/02-style.md`、`rules/04-translation-workflow.md`、`tasks/README.md`、ADR-0033、ADR-0054、ADR-0103、ADR-0160、ADR-0164
 
 ## 0 方向声明（`rules/08` §1）
 
@@ -30,4 +30,4 @@
 
 ## 3 回退
 
-* 代码精度回退与基线空数组保留见 ADR-0163 四件套；正文如需复查以本规格结果表逐处反向核对，禁止机械全局回滚。
+* 代码精度回退与基线空数组保留见 ADR-0164 四件套；正文如需复查以本规格结果表逐处反向核对，禁止机械全局回滚。

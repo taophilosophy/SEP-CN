@@ -79,7 +79,7 @@
                                             # kind 仅 retranslate：update 死序列已删（ADR-0068 W5），
                                             # 上游修订件用 --from 引变更清单建账（先按 ADR-0151 分级；T6 全量置空时
                                             # done 件走 reopen 后接 clear、在途件走 reopen --upstream-sync 后接 clear，
-                                            # ADR-0050/0051/0151、ADR-0162）
+                                            # ADR-0050/0051/0151、ADR-0163）
       advance <slug> --step s0|draft|s1|s2|s24|s25|s3|r1|r2|r3|done --actor <名> --evidence <引用> [--unblock]
                                             # r3 须加 --mandate <用户指定记录>（终审会话用户指定，ADR-0054；
                                             # 缺失即拒，未指定时条目停 r2_reviewed、不进行 R3）
@@ -93,7 +93,7 @@
                                             # 原 --clear 语义（ADR-0050 reopen→clear）由顺序执行
                                             # reopen --reason <因> 再 sep task clear <slug> 等价实现（后者要求 pending
                                             # 并复算基线 gate，置空仅留 H1、state→cleared）；
-                                            # 上游 T6 全量重译按 ADR-0151 分级触发，T1–T5 不置空（ADR-0162）；
+                                            # 上游 T6 全量重译按 ADR-0151 分级触发，T1–T5 不置空（ADR-0163）；
                                             # --upstream-sync 在途件（drafted…r3_reviewed）绕过“仅 done”
                                             # 打回（ADR-0051 R3 四闸：显式声明+凭证+blocked 拒+状态限定；
                                             # 无 flag 维持仅 done；pending/cleared/done 不适用）

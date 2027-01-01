@@ -16,7 +16,7 @@
 | 类型 | 触发 | 状态序列 |
 | ---- | ---- | -------- |
 | retranslate（重译） | 全量重译战役、错误过多重处理 | pending → cleared → ex-04_checked（源审计前置）→ tr-02_checked → tr-03_checked → tr-04_checked → rv-01_checked（术语与体例校，ADR-0063 双轴）→ rv-02_checked（审计已译，全文档）→ rv-09_checked → sg-01_checked → sg-02_checked → sg-03_checked（终审，仅用户显式指定会话执行，ADR-0054）→ done |
-| 上游修订（retranslate 链，ADR-0068 W5／0151） | 上游修订引发 | 先按 ADR-0151 分级（T1–T5 不置空，仅 T6 全量重译）：done 件 T6 `reopen --reason ...`、在途件 T6 `reopen --upstream-sync --reason ...`（四闸）后统一接 `task clear` 留 H1（无 `--clear` 旗标，ADR-0162）；无账件 `create --from` 后按需 clear。compare 产物作审读辅助；证据以 changes: 开头 |
+| 上游修订（retranslate 链，ADR-0068 W5／0151） | 上游修订引发 | 先按 ADR-0151 分级（T1–T5 不置空，仅 T6 全量重译）：done 件 T6 `reopen --reason ...`、在途件 T6 `reopen --upstream-sync --reason ...`（四闸）后统一接 `task clear` 留 H1（无 `--clear` 旗标，ADR-0163）；无账件 `create --from` 后按需 clear。compare 产物作审读辅助；证据以 changes: 开头 |
 
 **禁止跳步**。blocked 标志独立于状态，用 `advance --unblock` 解除。受控回退：`revert-state <slug> --to rv-02_checked` 适用于 rv-09_checked 及其后状态（ADR-0043 全量回退；steps 留史）；ADR-0063 起目标态扩 `rv-01_checked`、源态集扩 `rv-02_checked`（中文体例归一全量回退，416 件口径见 specs/039）；**回退件三轴在 rv-02 复检**（advance rv-01 不可达，ADR-0063 2026-11-17 补记）。
 
@@ -155,9 +155,9 @@ sg-03 终审**必须由用户显式指定会话进行，否则不进行 sg-03**�
 
 上游变更按 ADR-0151 分级（T1 格式／T2 元数据／T3 链接／T4 字词／T5 段节／T6 全量）；T1–T5 按该 ADR 处置，仅 **T6** 走下列原 ADR-0050 流程（置空仅留 H1、按新源全量重译）：
 
-1. 先 `sep task reopen <slug> --actor <执行者> --reason <原因>` 再接 `sep task clear <slug>`（两步置空留 H1、基线 gate 照常；无 `--clear` 旗标，[ADR-0162](adr/0162-task-reopen与clear两步组合契约对齐.md)）；
+1. 先 `sep task reopen <slug> --actor <执行者> --reason <原因>` 再接 `sep task clear <slug>`（两步置空留 H1、基线 gate 照常；无 `--clear` 旗标，[ADR-0163](adr/0163-task-reopen与clear两步组合契约对齐.md)）；
 2. `compare/<slug>.json` 变更文件降级为重译时的**审读辅助**（知道上游改了什么），不再是逐段补丁指令；`changes:` 证据要求保留；
-3. 边界：在途件（tr-02_checked…sg-03_checked，含 rv-02_checked）仅遇 T6 时先 `reopen --upstream-sync --reason ...`（四闸）再接 `task clear` 置空重译（ADR-0162）；T1–T5 按 ADR-0151 局部处置；换血重发件（上游同 slug 新写）的 H1 作者行经 SUMMARY↔H1 同步机制随新译落成更新，不单独改 H1。
+3. 边界：在途件（tr-02_checked…sg-03_checked，含 rv-02_checked）仅遇 T6 时先 `reopen --upstream-sync --reason ...`（四闸）再接 `task clear` 置空重译（ADR-0163）；T1–T5 按 ADR-0151 局部处置；换血重发件（上游同 slug 新写）的 H1 作者行经 SUMMARY↔H1 同步机制随新译落成更新，不单独改 H1。
 
 ## LLM 辅助初译协议（ADR-0021）
 
