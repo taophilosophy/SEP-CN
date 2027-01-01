@@ -59,3 +59,26 @@
 - 过程纠错：Pomponazzi `--field source` 误改英文原词（TBX 里 basis 是 `source_ref`），已改回 `source`＝「Pomponazzi, Pietro」并改 `source_ref`；source 注中的「」触发 `check quotes`（10 处），改为“”后清零；Négritude 缺概念行触发 `check term-concepts`，补 `baseline/term-concepts.md` 行后 `--strict` 0 缺。
 - 门禁：`sep check --all` 34/34 通过（含 golden）。变动清单：`results/changes-batch2.tsv`（22 行）；候选台账 `results/candidates-batch2.tsv` 已填 user_ruling。
 - 注：工作树中 `sep-core/src/**.rs` 另有他会话未提交改动，本提交未 stage、未触碰。
+
+### 子代理派发登记：095 剩余 56 片词条＋16 片人名（2027-01-01）
+
+- 批准原句（逐字）：用户 2027-01-01 答问选「批准，按 095 口径（推荐）」（问：「按 ADR-0034／0153，子代理批准不跨轮继承，需本轮显式批准并写明范围。本轮是否批准派发只读评估子代理完成剩余 56 片词条（sq20-32、37、41–94）与 16 片人名（n20-01..16）？」）；呈报节奏选「分批量即时报」。
+- 授权类型：当轮（ADR-0034／0153）
+- 切片清单：词条 56 片｜输入 `state/095/q20/q20-NN.tsv`（20 行）｜输出 `state/095/slices/sq20-NN/audit-sq20-NN.tsv`＋`manifest-sq20-NN.json`；人名 16 片｜输入 `state/095/n20/n20-NN.tsv`（20 行，n20-16 为 15 行）｜输出 `state/095/slices/n20-NN/audit-n20-NN.tsv`＋`manifest-n20-NN.json`
+- 允许代理类型：general-purpose（只读评估；联网用 WebSearch／WebFetch；只写本片草稿）
+- 可写面：仅 `state/095/slices/sq20-NN/` 与 `state/095/slices/n20-NN/`（每片自己的目录）
+- 禁止面：`baseline/`、`zh/`、`en/`、`html/`、`tasks/`、`journal/`、`translations/`、`specs/`、`rules/`；不提交、不推送、不再扇出；禁读 `state/091/` 与 `specs/091-mulu-full-audit/`
+- 并发策略：不设个数硬上限；资源自适应调度（先试金石 4 片：sq20-32、sq20-37、n20-01、n20-02；质量达标后逐步扩容，低内存暂停、熔断续跑）
+- 验收命令：词条 `state/sep.exe catalog mulu-audit verify state/095/slices/sq20-NN --input state/095/q20/q20-NN.tsv`；人名 `python state/095/verify_names.py state/095/slices/n20-NN --input state/095/n20/n20-NN.tsv`
+- 退回标准：契约校验失败、依据不符、禁用通道（大众百科作主证）、机械替换、越界写入、二次退回停用链路
+- 复核人：主代理
+- 回收记录（完成后补）：待各波次完成后登记
+
+## 2027-01-02 第 1–4 波回收、逐条裁定与写回
+
+- 回收与校验：`sq20-32`、`sq20-37`、`sq20-41..55`、`sq20-56..66` 逐片 `sep catalog mulu-audit verify` 通过（rows=20、bad_rows=0）；人名 `n20-01..04` 经 `state/095/verify_names.py` 通过（no_web_rows 空、key 闭合）。全部非 KEEP 候选逐条呈报，用户逐条裁定（台账 `state/095/rulings.tsv`，本地）。
+- 写回（第 1–4 波已裁定项）：题名 12 件（al-khunaji、determinate-determinables、realism-about-metaphysics、doxastic-voluntarism、games-abstraction、russellian-monism、consciousness-unity、zombies、content-teleological、moral-psych-emp、altruism-empirical、wilhelm-wundt）；分类 4 件（al-qudat 移「伊本·阿拉比与苏非」；epistemology 上移「认识论总论」H3 直属；fechner、wilhelm-wundt 移「西方哲学史 > 现代哲学」H2 直属，删空节「人物」）；SUMMARY 条目与别名行同步；H1 经 `sep check summary --sync-headers`；`baseline/mulu-map.json` 重建。
+- 人名表（persons.tbx）：King, Peter 拆分为作者条（1955– ，美国／加拿大）＋新增「King, Peter, 1st Baron King」（1669–1734，英国），并在 D3 撞形判例表 `specs/073-residual-consolidation/results/d3-collisions.tsv` 增组 345「彼得·金」豁免（异人）；Scholem 生年 1897→1892；Dasgupta 帕萨；Marion／Forster 补全名；Driver 茱莉亚·德莱夫；Hurka 托马斯·霍尔卡；Thomasson 艾米·托马森；Tiwald 田史丹；Gillon 布兰登·S. 吉伦；Parkes 格雷厄姆·帕克斯；Martini Bonadeo 切奇利娅；共 13 项，均经 `sep termbase set/add`＋`render`。
+- 术语表（terms.tbx）：Animalism 主形改「动物主义（亦作“动物论”；心灵哲学）」＋源注，`render` 重渲。
+- 门禁：`sep check --all` 35/35 通过（含 golden、collision-parity）。
+- 注：工作树另有他会话并行改动（`sep-core/`、`.github/`、`rules/`、`specs/001`、`zh/d/digital-art.md` 等），本提交仅 stage 本会话相关路径。

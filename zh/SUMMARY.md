@@ -100,7 +100,7 @@
   * [法拉比的社会与宗教哲学 al-Farabi’s Philosophy of Society and Religion (Nadja Germann)](a/al-farabi-soc-rel.md)
   * [法拉比的心理学与认识论 al-Farabi’s Psychology and Epistemology (Luis Xavier López-Farjeat)](a/al-farabi-psych.md)
 * [安萨里 al-Ghazali (Frank Griffel)](a/al-ghazali.md)
-* [阿夫扎勒丁·胡纳吉 Afḍal al-Dīn al-Khūnajī (Behnam Zolghadr)](a/al-khunaji.md)
+* [阿夫达勒丁·胡纳吉 Afḍal al-Dīn al-Khūnajī (Behnam Zolghadr)](a/al-khunaji.md)
 * [肯迪 al-Kindi (Peter Adamson)](a/al-kindi.md)
 * [艾因·古达特 ʿAyn al-Qudat (Muhammad U. Faruque、Mohammed Rustom)](a/al-qudat.md)
 * [拉齐 Abu Bakr al-Razi (Peter Adamson)](a/abu-bakr-al-razi.md)
@@ -120,7 +120,7 @@
 * [路易·阿尔都塞 Louis Althusser (William Lewis)](a/althusser.md)
 * [利他主义 Altruism (Richard Kraut)](a/altruism.md)
   * [生物利他主义 Biological Altruism (Samir Okasha)](a/altruism-biological.md)
-  * [利他主义的经验主义研究 Empirical Approaches to Altruism (John Doris、Stephen Stich、Lachlan Walmsley、Armin Schulz)](a/altruism-empirical.md)
+  * [利他主义的经验进路 Empirical Approaches to Altruism (John Doris、Stephen Stich、Lachlan Walmsley、Armin Schulz)](a/altruism-empirical.md)
 * [罗伯特·阿林顿 Robert Alyngton (Alessandro Conti)](a/alyngton.md)
 * [歧义 Ambiguity (Adam Sennet)](a/ambiguity.md)
 * [赫尔米亚的阿莫尼俄斯 Ammonius (David Blank)](a/ammonius.md)
@@ -557,7 +557,7 @@
   * [意识的表征理论 Representational Theories of Consciousness (William Lycan)](c/consciousness-representational.md)
   * [17 世纪的意识理论 Seventeenth-Century Theories of Consciousness (Larry M. Jorgensen)](c/consciousness-17th.md)
   * [时间意识 Temporal Consciousness (Barry Dainton)](c/consciousness-temporal.md)
-  * [意识的统一性 The Unity of Consciousness (Farid Masrour、Andrew Brook、Paul Raymont)](c/consciousness-unity.md)
+  * [意识统一性 The Unity of Consciousness (Farid Masrour、Andrew Brook、Paul Raymont)](c/consciousness-unity.md)
 * [中世纪的推论理论 Medieval Theories of Consequence (Catarina Dutilh Novaes、Milo Crimi)](c/consequence-medieval.md)
 * [后果主义 Consequentialism (Walter Sinnott-Armstrong)](c/consequentialism.md)
   * [规则后果主义 Rule Consequentialism (Brad Hooker)](c/consequentialism-rule.md)
@@ -680,7 +680,7 @@
 * [罗伯特·戴加贝 Robert Desgabets (Patricia Easton)](d/desgabets.md)
 * \*设计论证——见目的论：上帝存在的目的论论证 design, argument from — see teleology: teleological arguments for God’s existence
 * [欲望 Desire (Tim Schroeder)](d/desire.md)
-* [可确定物与确定物 Determinables and Determinates (Jessica Wilson)](d/determinate-determinables.md)
+* [可定者与已定者 Determinables and Determinates (Jessica Wilson)](d/determinate-determinables.md)
 * \*决定论 determinism
   * \*古代的理论——见自由：古代自由与决定论理论 Ancient Theories of Freedom and Determinism — see freedom: ancient theories of
   * [因果决定论 Causal Determinism (Carl Hoefer)](d/determinism-causal.md)
@@ -742,7 +742,7 @@
 * [双重意识 Double Consciousness (John P. Pittman)](d/double-consciousness.md)
 * [双重效应原则 Doctrine of Double Effect (Alison McIntyre)](d/double-effect.md)
 * [弗雷德里克·道格拉斯 Frederick Douglass (Ronald Sundstrom)](f/frederick-douglass.md)
-* [信念自愿论 Doxastic Voluntarism (Mark Boespflug、Elizabeth Jackson)](d/doxastic-voluntarism.md)
+* [信念意志论 Doxastic Voluntarism (Mark Boespflug、Elizabeth Jackson)](d/doxastic-voluntarism.md)
 * [古代哲学学述 Doxography of Ancient Philosophy (Jaap Mansfeld、David Runia)](d/doxography-ancient.md)
 * [梦与做梦 Dreams and Dreaming (Jennifer M. Windt)](d/dreams-dreaming.md)
 * [二元论 Dualism (Howard Robinson、Ralph Weir)](d/dualism.md)
@@ -790,7 +790,7 @@
 * [共情 Empathy (Karsten Stueber)](e/empathy.md)
 * [恩培多克勒 Empedocles (K. Scarlett Kingsley、Richard Parry)](e/empedocles.md)
 * \*经验主义研究 empirical approaches
-  * \*利他主义——见利他主义：利他主义的经验主义研究 altruism — see Empirical Approaches to Altruism
+  * \*利他主义——见利他主义：利他主义的经验进路 altruism — see Empirical Approaches to Altruism
   * \*道德——见道德品格：道德品格的经验主义研究 character, moral — see Empirical Approaches to Moral Character
   * \*道德责任——见道德责任的实证进路 moral responsibility — see Empirical Approaches to Moral Responsibility
   * \*规范认知心理学——见规范认知的心理学 psychology of normative cognition — see The Psychology of Normative Cognition
@@ -1053,7 +1053,7 @@
 * [盖伦 Galen (P. N. Singer)](g/galen.md)
 * [伽利略·伽利莱 Galileo Galilei (David Marshall Miller)](g/galileo.md)
 * \*游戏 games
-  * [博弈、完全抽象与完全性 Games, Full Abstraction and Full Completeness (Felice Cardone)](g/games-abstraction.md)
+  * [博弈、完全抽象与完全完备性 Games, Full Abstraction and Full Completeness (Felice Cardone)](g/games-abstraction.md)
   * \*逻辑——见逻辑学：逻辑与博弈 Logic and Games — see logic: and games
   * \*逻辑分析——见逻辑学：分析博弈的逻辑 logics for analyzing — see Logics for Analyzing Games
 * [博弈论 Game Theory (Don Ross)](g/game-theory.md)
@@ -1714,7 +1714,7 @@
   * \*心灵外在主义——见心灵外在主义 externalism about the mind — see externalism about the mind
   * [窄内容 Narrow Mental Content (Curtis Brown)](c/content-narrow.md)
   * [非概念性心理内容 Nonconceptual Mental Content (José Bermúdez、Arnon Cahen)](c/content-nonconceptual.md)
-  * [心理内容的目的论 Teleological Theories of Mental Content (Peter Schulte、Karen Neander)](c/content-teleological.md)
+  * [心理内容的目的论理论 Teleological Theories of Mental Content (Peter Schulte、Karen Neander)](c/content-teleological.md)
 * [精神障碍（精神疾病） Mental Disorder (Illness) (Jennifer Radden、Jonathan Y. Tsou)](m/mental-disorder.md)
 * \*精神疾病——见精神障碍（精神疾病）mental illness — see Mental Disorder (Illness)
 * [心理意象 Mental Imagery (Bence Nanay)](m/mental-imagery.md)
@@ -1732,7 +1732,7 @@
 * [隐喻 Metaphor (David Hills)](m/metaphor.md)
 * [形而上学说明 Metaphysical Explanation (Andrew Brenner、Anna-Sofia Maurin、Alexander Skiles、Robin Stenwall、Naomi Thompson)](m/metaphysical-explanation.md)
 * [形而上学 Metaphysics (Peter van Inwagen、Meghan Sullivan、Sara Bernstein)](m/metaphysics.md)
-  * [形而上学的实在论与反实在论 Realism and Anti-Realism about Metaphysics (Mark Balaguer)](r/realism-about-metaphysics.md)
+  * [关于形而上学的实在论与反实在论 Realism and Anti-Realism about Metaphysics (Mark Balaguer)](r/realism-about-metaphysics.md)
 * \*16 世纪的形而上学 metaphysics in the 16th century
   * \*弗朗西斯科·苏亚雷斯——见弗朗西斯科·苏亚雷斯 Francisco Suárez — see Suárez, Francisco
 * [社会科学中的方法论整体主义 Methodological Holism in the Social Sciences (Julie Zahle)](h/holism-social.md)
@@ -1781,7 +1781,7 @@
 * [一元论 Monism (Jonathan Schaffer)](m/monism.md)
   * \*异常——见变异一元论 anomalous — see anomalous monism
   * \*中立——见中立一元论 neutral — see neutral monism
-  * [罗素一元论 Russellian Monism (Torin Alter、Derk Pereboom)](r/russellian-monism.md)
+  * [罗素式一元论 Russellian Monism (Torin Alter、Derk Pereboom)](r/russellian-monism.md)
 * [一神论 Monotheism (William Wainwright)](m/monotheism.md)
 * [米歇尔·德·蒙田 Michel de Montaigne (Marc Foglia、Emiliano Ferrari)](m/montaigne.md)
 * [孟德斯鸠男爵（夏尔·路易·德·塞孔达） Baron de Montesquieu, Charles-Louis de Secondat (Hilary Bok)](m/montesquieu.md)
@@ -1814,7 +1814,7 @@
   * [道德特殊主义与道德通则主义 Moral Particularism and Moral Generalism (Michael Ridge、Sean McKeever)](m/moral-particularism-generalism.md)
 * \*道德现象学——见现象学：道德现象学 moral phenomenology — see phenomenology: moral
 * \*道德心理学 moral psychology
-  * [道德心理学的经验主义研究 Moral Psychology: Empirical Approaches (John Doris、Stephen Stich、Jonathan Phillips、Lachlan Walmsley)](m/moral-psych-emp.md)
+  * [道德心理学：经验进路 Moral Psychology: Empirical Approaches (John Doris、Stephen Stich、Jonathan Phillips、Lachlan Walmsley)](m/moral-psych-emp.md)
 * [道德实在论 Moral Realism (Geoff Sayre-McCord)](m/moral-realism.md)
   * \*道德怀疑论——见道德怀疑论 moral — see moral skepticism
 * \*道德推理——见推理：道德推理 moral reasoning — see reasoning: moral
@@ -2585,7 +2585,7 @@
 * \*目的论 teleology
   * [上帝存在的目的论论证 Teleological Arguments for God’s Existence (Del Ratzsch、Jeffrey Koperski)](t/teleological-arguments.md)
   * [生物学中的目的论观念 Teleological Notions in Biology (Colin Allen、Jacob Neal)](t/teleology-biology.md)
-  * \*心理内容的目的论——见心理内容：心理内容的目的论 teleological theories of mental content — see mental content: teleological theories of
+  * \*心理内容的目的论——见心理内容：心理内容的目的论理论 teleological theories of mental content — see mental content: teleological theories of
 * [贝尔纳迪诺·特莱西奥 Bernardino Telesio (Michaela Boenke)](t/telesio.md)
 * \*时间意识——见意识：时间意识 temporal consciousness — see consciousness: temporal
 * [时间部分 Temporal Parts (Katherine Hawley)](t/temporal-parts.md)
@@ -2718,7 +2718,7 @@
 * [胡安·路易斯·比韦斯 Juan Luis Vives \[Joannes Ludovicus Vives\] (Lorenzo Casini)](v/vives.md)
 * \*意志——见自由意志 volition — see free will
 * [伏尔泰 Voltaire (J.B. Shank)](v/voltaire.md)
-* \*信念自愿论——见信念自愿论 voluntarism, doxastic — see doxastic voluntarism
+* \*信念意志论——见信念意志论 voluntarism, doxastic — see doxastic voluntarism
 * [神学意志主义 Theological Voluntarism (Mark Murphy)](v/voluntarism-theological.md)
 * [投票的道德与理性 The Ethics and Rationality of Voting (Jason Brennan)](v/voting.md)
   * [投票方法 Voting Methods (Eric Pacuit)](v/voting-methods.md)
@@ -2765,7 +2765,7 @@
   * \*不可能——见不可能世界 impossible — see impossible worlds
   * \*可能——见可能世界 possible — see possible worlds
 * [昌西·赖特 Chauncey Wright (Jean De Groot)](w/wright.md)
-* [威廉·马克西米利安·冯特 Wilhelm Maximilian Wundt (Alan Kim)](w/wilhelm-wundt.md)
+* [威廉·冯特 Wilhelm Maximilian Wundt (Alan Kim)](w/wilhelm-wundt.md)
 * [约翰·威克里夫 John Wyclif (Alessandro Conti)](w/wyclif.md)
 
 ## X
@@ -2788,4 +2788,4 @@
   * \*公理化集合论——见策梅洛的公理化集合论 axiomatization of set theory — see Zermelo’s Axiomatization of Set Theory
 * [庄子 Zhuangzi (Chad Hansen)](z/zhuangzi.md)
 * [朱熹 Zhu Xi (Kirill Thompson)](z/zhu-xi.md)
-* [僵尸 Zombies (Robert Kirk)](z/zombies.md)
+* [哲学僵尸 Zombies (Robert Kirk)](z/zombies.md)

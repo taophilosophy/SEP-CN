@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 人名表（baseline/termbase/persons.tbx）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=4961; keys_unique=4961; owner_missing=0; basis_missing=0; und_lang=551</p></encodingDesc>
+    <encodingDesc><p>entries=4962; keys_unique=4962; owner_missing=0; basis_missing=0; und_lang=551</p></encodingDesc>
     <descrip type="profile">sep-cn/person</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -2666,7 +2666,7 @@
         <descrip type="key">Amie Thomasson</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">无统一通行汉名（中文文献“托马森”“汤姆逊”并存），保留英文原名（ADR-0022）；复核改定 2027-01-01：specs/091 复核（HOLD 裁定）</descrip>
+        <descrip type="source">无统一通行汉名（中文文献“托马森”“汤姆逊”并存），保留英文原名（ADR-0022）；复核改定 2027-01-01：specs/091 复核（HOLD 裁定）；2027-01-01 095 复评改定：中国符号学网引“托马森（Amie Thomasson）”、豆瓣条目作“艾米·L·托马森”（用户批准）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-24</descrip>
         <descrip type="owner">术语员</descrip>
@@ -2677,7 +2677,7 @@
         <descrip type="nationality">美国</descrip>
         <descrip type="life">1968–</descrip>
         <langSec xml:lang="en"><termSec><term>Amie Thomasson</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Amie Thomasson（无通行汉名，保留英文原名）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>艾米·托马森</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-ed66a6ecc1d0609e">
         <descrip type="key">Ammonio, Andrea</descrip>
@@ -18031,7 +18031,7 @@
         <descrip type="key">Dasgupta, Partha</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行音译（《人类福祉与自然环境》作者，本词条作者）；凭证 2026-11-11</descrip>
+        <descrip type="source">学界通行音译（《人类福祉与自然环境》作者，本词条作者）；凭证 2026-11-11；2027-01-01 095 复评改定：译林“牛津通识读本”《大众经济学》（叶硕、谭静译）署名“帕萨·达斯古普塔”；财新《比较》署名文章同（用户批准）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-11</descrip>
         <descrip type="owner">术语员</descrip>
@@ -18042,7 +18042,7 @@
         <descrip type="nationality">印度／英国／经济学家</descrip>
         <descrip type="life">1942–</descrip>
         <langSec xml:lang="en"><termSec><term>Dasgupta, Partha</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>帕塔·达斯古普塔</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>帕萨·达斯古普塔</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-a7e8acc359abe4e1">
         <descrip type="key">Dashtakī, Ghiyāth al-Dīn Manṣur</descrip>
@@ -20498,7 +20498,7 @@
         <descrip type="key">Driver, Julia</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">音译（道德哲学）；凭证 2026-11-12</descrip>
+        <descrip type="source">音译（道德哲学）；凭证 2026-11-12；2027-01-01 095 复评改定：华夏出版社《后果主义》（余露译，2016）署名“茱莉亚·德莱夫”；《吉首大学学报》论文亦称“德莱夫”（用户批准）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-12</descrip>
         <descrip type="owner">术语员</descrip>
@@ -20509,7 +20509,7 @@
         <descrip type="nationality">美国</descrip>
         <descrip type="life">1961–</descrip>
         <langSec xml:lang="en"><termSec><term>Driver, Julia</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>朱莉娅·德赖弗</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>茱莉亚·德莱夫</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-50b622024c6c688c">
         <descrip type="key">Droysen, Johann Gustav</descrip>
@@ -24648,7 +24648,7 @@
         <descrip type="key">Forster, Thomas</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">无通行汉名，保留英文原名（本词条作者）；凭证 2026-11-09；籍属/生卒联网查证：Wikidata Q102258622（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）</descrip>
+        <descrip type="source">无通行汉名，保留英文原名（本词条作者）；凭证 2026-11-09；籍属/生卒联网查证：Wikidata Q102258622（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）；2027-01-01 095 复评改定：剑桥大学数学系简历与牛津逻辑讲稿确认其为 NF 集合论学者，中文界无通行汉名；补全名与同表 Yannick Forster 体例一致（用户批准）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -24659,7 +24659,7 @@
         <descrip type="nationality">英国</descrip>
         <descrip type="life">1948–</descrip>
         <langSec xml:lang="en"><termSec><term>Forster, Thomas</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Forster（无通行汉名，保留英文原名）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>Thomas Forster（无通行汉名，保留英文原名）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-32ec4f0f1b1078ee">
         <descrip type="key">Forster, Yannick</descrip>
@@ -28033,7 +28033,7 @@
         <descrip type="key">Gillon, Brendan</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">无通行汉名，保留英文原名（覆盖/聚合分析）；凭证 2026-11-10</descrip>
+        <descrip type="source">无通行汉名，保留英文原名（覆盖/聚合分析）；凭证 2026-11-10；2027-01-01 095 复评改定：机械工业出版社 2024 中译本《自然语言语义学：形成与估值》（谢婉莹、谷舒豪译）作者署名“布兰登·S. 吉伦（Brendan S. Gillon）”（用户批准）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-09</descrip>
         <descrip type="owner">术语员</descrip>
@@ -28042,7 +28042,7 @@
         <descrip type="order">1651</descrip>
         <descrip type="firstOccurrence">logic-massexpress</descrip>
         <langSec xml:lang="en"><termSec><term>Gillon, Brendan</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Brendan Gillon（无通行汉名，保留英文原名）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>布兰登·S. 吉伦</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-77b30a57c36f7669">
         <descrip type="key">Gilpin, William</descrip>
@@ -29092,7 +29092,7 @@
         <descrip type="key">Graham Parkes</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">现代学者无通行汉名，保留英文；籍属/生卒联网查证：GND 规范标目 gnd 172301734（2026-11-14 查，凭证 verify-2026-11-14-gnd-j.tsv）</descrip>
+        <descrip type="source">现代学者无通行汉名，保留英文；籍属/生卒联网查证：GND 规范标目 gnd 172301734（2026-11-14 查，凭证 verify-2026-11-14-gnd-j.tsv）；2027-01-01 095 复评改定：商务印书馆《德意志思想评论》第 15、16 卷（孙周兴主编，2022）译载其文署“［英］格雷厄姆·帕克斯（Graham Parkes）”（用户批准）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-14</descrip>
         <descrip type="owner">术语员</descrip>
@@ -29103,7 +29103,7 @@
         <descrip type="nationality">爱尔兰</descrip>
         <descrip type="life">1949–</descrip>
         <langSec xml:lang="en"><termSec><term>Graham Parkes</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Graham Parkes（现代学者，保留英文）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>格雷厄姆·帕克斯</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-417d9e69fb34db59">
         <descrip type="key">Graham, A.C.</descrip>
@@ -39740,7 +39740,7 @@
         <descrip type="key">Justin Tiwald</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行译名；籍属/生卒联网查证：Wikidata Q113830211（2026-11-24 查，凭证 people-wikidata-2026-11-24-b14.tsv）；新儒家伦理（与 Van Norden 合编《Readings in Later Chinese Philosophy》）；籍属据香港大学哲学系页（2026-11-24 查）；中文定名补证：其论文《作为“备用机制”的儒家权利》中译（梁涛、匡钊译，《学术月刊》2013 年第 11 期；收入《美德与权利》，中国社会科学出版社 2016）署名“（美）贾斯汀·提沃尔德（Justin Tiwald）”（2026-11-24 查，凭证 people-cnweb-2026-11-24-b32.md）</descrip>
+        <descrip type="source">学界通行译名；籍属/生卒联网查证：Wikidata Q113830211（2026-11-24 查，凭证 people-wikidata-2026-11-24-b14.tsv）；新儒家伦理（与 Van Norden 合编《Readings in Later Chinese Philosophy》）；籍属据香港大学哲学系页（2026-11-24 查）；中文定名补证：其论文《作为“备用机制”的儒家权利》中译（梁涛、匡钊译，《学术月刊》2013 年第 11 期；收入《美德与权利》，中国社会科学出版社 2016）署名“（美）贾斯汀·提沃尔德（Justin Tiwald）”（2026-11-24 查，凭证 people-cnweb-2026-11-24-b32.md）；2027-01-01 095 复评改定：本人中文名：《学术月刊》2013 年第 11 期《作为“备用机制”的儒家权利》署名“田史丹（旧金山州立大学哲学系）”；中山大学哲学系（珠海）2026 讲座页、Oxford Handbook 作者简介均作田史丹（用户批准）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-24</descrip>
         <descrip type="owner">术语员</descrip>
@@ -39751,7 +39751,7 @@
         <descrip type="nationality">美国（任教于香港大学）</descrip>
         <descrip type="life">1974–</descrip>
         <langSec xml:lang="en"><termSec><term>Justin Tiwald</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>贾斯汀·提沃尔德</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>田史丹</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-ae308cdaf9dd83e7">
         <descrip type="key">Justinian</descrip>
@@ -41519,7 +41519,7 @@
         <descrip type="key">King, Peter</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行汉译（洛克侄子，后为第一代金男爵）；2026-11-26 复核：lady-masham 语境“his nephew Peter King”即第一代金男爵（洛克外甥），Wikidata Q7175194／GND 131343440，1669–1734，补生卒籍属；GND 候选 1951 年生者同名驳回</descrip>
+        <descrip type="source">2027-01-01 095 复评订正：本条改作 SEP“Peter Abelard”作者 Peter King（1955-11-01 生于美国新奥尔良，1982 普林斯顿博士，多伦多大学）；洛克外甥另立“King, Peter, 1st Baron King”条（1669–1734，英国）；原注：学界通行汉译（洛克侄子，后为第一代金男爵）已移至新条（用户批准）；撞形豁免 2027-01-01：异人（与洛克外甥第一代金男爵 Peter King 1669–1734 同名，中译同作“彼得·金”），不合并（D3 判例表组 345）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-26</descrip>
         <descrip type="owner">术语员</descrip>
@@ -41527,8 +41527,8 @@
         <descrip type="section">K</descrip>
         <descrip type="order">2448</descrip>
         <descrip type="firstOccurrence">lady-masham</descrip>
-        <descrip type="nationality">英国</descrip>
-        <descrip type="life">1669–1734</descrip>
+        <descrip type="nationality">美国／加拿大</descrip>
+        <descrip type="life">1955–</descrip>
         <langSec xml:lang="en"><termSec><term>King, Peter</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>彼得·金</term></termSec></langSec>
       </conceptEntry>
@@ -43199,6 +43199,23 @@
         <descrip type="firstOccurrence">social-procedures</descrip>
         <langSec xml:lang="en"><termSec><term>Kyropoulou, Maria</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>玛丽亚·基罗普卢</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="p-367bd5d06fffd672">
+        <descrip type="key">King, Peter, 1st Baron King</descrip>
+        <descrip type="subjectField">人名</descrip>
+        <descrip type="definition">人名条目</descrip>
+        <descrip type="source">洛克侄子，第一代金男爵（lady-masham 语境 his nephew Peter King）；Wikidata Q7175194／GND 131343440（2026-11-26 复核）；2027-01-01 095 复评拆分（用户批准）；撞形豁免 2027-01-01：异人（与 SEP“Peter Abelard”作者 Peter King 1955– 同名，中译同作“彼得·金”），不合并（D3 判例表组 345）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2027-01-01</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">K</descrip>
+        <descrip type="order">4961</descrip>
+        <descrip type="firstOccurrence">lady-masham</descrip>
+        <descrip type="nationality">英国</descrip>
+        <descrip type="life">1669–1734</descrip>
+        <langSec xml:lang="en"><termSec><term>King, Peter, 1st Baron King</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>彼得·金</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-6b74796f913eb158">
         <descrip type="key">La Forge, Louis de</descrip>
@@ -49044,7 +49061,7 @@
         <descrip type="key">Marion, Mathieu</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">ADR-0022：无通行汉名者保留英文；凭证 2026-11-10；籍属/生卒联网查证：Wikidata Q102341254（2026-11-21 查，凭证 verify-2026-11-20-people.tsv）</descrip>
+        <descrip type="source">ADR-0022：无通行汉名者保留英文；凭证 2026-11-10；籍属/生卒联网查证：Wikidata Q102341254（2026-11-21 查，凭证 verify-2026-11-20-people.tsv）；2027-01-01 095 复评改定：UQAM／McGill／PhilPeople 均作 Mathieu Marion，中文界无通行汉名；现译仅留姓氏易与 Jean-Luc Marion 混同（用户批准）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -49055,7 +49072,7 @@
         <descrip type="nationality">加拿大</descrip>
         <descrip type="life">1962–</descrip>
         <langSec xml:lang="en"><termSec><term>Marion, Mathieu</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Marion（现代学者，保留英文）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>Mathieu Marion（无通行汉名，保留英文原名）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-d3e3b0fcc54d3cee">
         <descrip type="key">Mariotte, Edme</descrip>
@@ -49441,7 +49458,7 @@
         <descrip type="key">Martini Bonadeo, Cecilia / Cecilia Martini Bonadeo</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行音译；籍属/生卒联网查证：Wikidata Q109449315（2026-11-22 查，凭证 people-wikidata-2026-11-22-b2.tsv）</descrip>
+        <descrip type="source">学界通行音译；籍属/生卒联网查证：Wikidata Q109449315（2026-11-22 查，凭证 people-wikidata-2026-11-22-b2.tsv）；2027-01-01 095 复评改定：意大利语 Cecilia 按译音规范 ce→切、ci→奇，应作“切奇利娅”；“契”对 ci 不合规范（用户批准）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-22</descrip>
         <descrip type="owner">术语员</descrip>
@@ -49453,7 +49470,7 @@
         <descrip type="nationality">意大利／阿拉伯哲学</descrip>
         <descrip type="life">1973–</descrip>
         <langSec xml:lang="en"><termSec><term>Martini Bonadeo, Cecilia / Cecilia Martini Bonadeo</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>切契莉娅·马尔蒂尼·博纳代奥</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>切奇利娅·马尔蒂尼·博纳代奥</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-aa2c656c684e7137">
         <descrip type="key">Martini, Simone</descrip>
@@ -67640,7 +67657,7 @@
         <descrip type="key">Scholem, Gershom</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">SUMMARY 定名（s/scholem 既名）；凭证 2026-11-08</descrip>
+        <descrip type="source">SUMMARY 定名（s/scholem 既名）；凭证 2026-11-08；2027-01-01 095 复评订正生年：SEP en/s/scholem 首段“Gershom Scholem (1892–1982)”（用户批准）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-08</descrip>
         <descrip type="owner">术语员</descrip>
@@ -67649,7 +67666,7 @@
         <descrip type="order">3992</descrip>
         <descrip type="firstOccurrence">scholem</descrip>
         <descrip type="nationality">德国生，以色列</descrip>
-        <descrip type="life">1897–1982</descrip>
+        <descrip type="life">1892–1982</descrip>
         <langSec xml:lang="en"><termSec><term>Scholem, Gershom</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>格肖姆·朔勒姆</term></termSec></langSec>
       </conceptEntry>
@@ -74431,7 +74448,7 @@
         <descrip type="key">Thomas Hurka</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">无统一通行汉名，保留英文原名（ADR-0022）；中译本《生命中最好的事物》（中央编译出版社 2012，胡晓阳译）署“托马斯·霍尔卡”，馆藏规范“胡尔卡”，异形并存；复核改定 2027-01-01：specs/091 复核（HOLD 裁定）</descrip>
+        <descrip type="source">无统一通行汉名，保留英文原名（ADR-0022）；中译本《生命中最好的事物》（中央编译出版社 2012，胡晓阳译）署“托马斯·霍尔卡”，馆藏规范“胡尔卡”，异形并存；复核改定 2027-01-01：specs/091 复核（HOLD 裁定）；2027-01-01 095 复评改定：中央编译出版社《生命中最好的事物》（胡晓阳译，2012）署名“托马斯·霍尔卡”；另一形“胡尔卡”并存，取译本形（用户批准）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-23</descrip>
         <descrip type="owner">术语员</descrip>
@@ -74442,7 +74459,7 @@
         <descrip type="nationality">加拿大</descrip>
         <descrip type="life">1952–</descrip>
         <langSec xml:lang="en"><termSec><term>Thomas Hurka</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Thomas Hurka（无通行汉名，保留英文原名）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>托马斯·霍尔卡</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-8c3260c8888ff6d5">
         <descrip type="key">Thomas Jefferson</descrip>

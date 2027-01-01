@@ -167,7 +167,7 @@
 | Alyngton, Robert / Robert Alyngton | Robert Alyngton | 罗伯特·阿林顿 | 英国 | 约1355–1398 | alyngton；sophismata | 学界通行汉译（SUMMARY 定名沿用）；2026-11-13 重复行合并（旧键 `Robert Alyngton`）；籍属/生卒联网查证：Wikidata Q7341485（2026-11-20 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-20 |
 | Ambrose | — | 安布罗斯 | 古罗马（米兰） | 约339–397 | 语料回收（全目录） | 学界通行译名；籍属/生卒联网查证：Wikidata Q43689（2026-11-24 查，凭证 people-wikidata-2026-11-24-b16.tsv）；米兰主教，教父；《论责任》 | 2026-11-24 |
 | Ames, Roger T. | — | 安乐哲 | 美国 | 1949– | confucius | 学界通行汉名（《通过孔子而思》《论语》英译合作者）；凭证 2026-11-12 confucius r2 | 2026-11-12 |
-| Amie Thomasson | — | Amie Thomasson（无通行汉名，保留英文原名） | 美国 | 1968– | 语料回收（全目录） | 无统一通行汉名（中文文献“托马森”“汤姆逊”并存），保留英文原名（ADR-0022）；复核改定 2027-01-01：specs/091 复核（HOLD 裁定） | 2026-11-24 |
+| Amie Thomasson | — | 艾米·托马森 | 美国 | 1968– | 语料回收（全目录） | 无统一通行汉名（中文文献“托马森”“汤姆逊”并存），保留英文原名（ADR-0022）；复核改定 2027-01-01：specs/091 复核（HOLD 裁定）；2027-01-01 095 复评改定：中国符号学网引“托马森（Amie Thomasson）”、豆瓣条目作“艾米·L·托马森”（用户批准） | 2026-11-24 |
 | Ammonio, Andrea | — | 安德烈亚·阿蒙尼奥 | 意大利／人文主义 | 1478–1517 | erasmus | 学界惯例（教廷使节通译）；籍属/生卒联网查证：GND 规范标目 gnd 120065533（2026-11-13 查，凭证 verify-2026-11-13-gnd-a.tsv） | 2026-11-13 |
 | Ammonius Hermeiou | — | 赫尔米亚的阿莫尼俄斯（正文简作“阿莫尼俄斯”；旧形“阿摩尼奥斯·赫尔米埃”并档） | 埃及（亚历山大里亚） | 约435/445–517/526 | david | SUMMARY 定名沿用（学界通行汉译；古代晚期亚历山大里亚注疏家）；凭证 2026-11-06 深读 d/david 补登；生卒查证：SEP en/ammonius 首句：“Ammonius (ca. 435/445–517/526) taught philosophy at Alexandria”（2026-11-22 查，凭证 dates-batch6-2026-11-22.tsv）。籍属查证 2026-11-22：名从父称 Hermeiou，亚历山大里亚学派 | 2026-11-22 |
 | Ammonius Saccas | — | 阿摩尼乌斯·萨卡斯 | 古希腊／哲学 | c. 175–242 | neoplatonism | 学界通行汉译（3 世纪亚历山大里亚哲学家，普罗提诺之师）；与赫尔米亚的阿莫尼俄斯（Ammonius Hermeiou）异人；籍属/生卒联网查证：GND 规范标目 gnd 11850259X（2026-11-13 查，凭证 verify-2026-11-13-gnd-a.tsv） | 2026-11-13 |
@@ -1094,7 +1094,7 @@
 | Dārimī, ʿUthmān ibn Saʿīd al- | عثمان بن سعيد الدارمي | 奥斯曼·本·赛义德·达里米 | 波斯（锡吉斯坦；居赫拉特） | d. 280/893–282/895 | ibn-taymiyya | 音译（早期传统主义者，空间神学脉络；学界无统一汉名）；籍属查证：TDV İslâm Ansiklopedisi：Sicistanlı，属 Temîm 族 Dārim 支（nisba 系族支非地名），生于约 815，居 Herat，卒于彼 894（2026-11-22 查，凭证 arabic-batch4-2026-11-22.tsv） | 2026-11-22 |
 | Darrigol, Olivier | — | 奥利维耶·达里戈 | 法国 | fl. 1982 | bohr-correspondence | 学界通行汉译；凭证 2026-11-07；籍属/生卒联网查证：GND 规范标目 gnd 1060803984（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv） | 2026-11-20 |
 | Darwall, Stephen / Stephen Darwall | Stephen Darwall | 斯蒂芬·达沃尔 | 美国／道德哲学 | 1946– | 语料回收（specs/058 全库提取） | 学界通行音译；籍属/生卒联网查证：Wikidata Q7609017（2026-11-22 查，凭证 people-wikidata-2026-11-22-b2.tsv） | 2026-11-22 |
-| Dasgupta, Partha | — | 帕塔·达斯古普塔 | 印度／英国／经济学家 | 1942– | ramsey-economics | 学界通行音译（《人类福祉与自然环境》作者，本词条作者）；凭证 2026-11-11 | 2026-11-11 |
+| Dasgupta, Partha | — | 帕萨·达斯古普塔 | 印度／英国／经济学家 | 1942– | ramsey-economics | 学界通行音译（《人类福祉与自然环境》作者，本词条作者）；凭证 2026-11-11；2027-01-01 095 复评改定：译林“牛津通识读本”《大众经济学》（叶硕、谭静译）署名“帕萨·达斯古普塔”；财新《比较》署名文章同（用户批准） | 2026-11-11 |
 | Dashtakī, Ghiyāth al-Dīn Manṣur | Ghiyāth al-Dīn Dashtakī；Ghiyat-al-Din Dashtaki | 吉亚斯丁·曼苏尔·达什塔基 | 波斯（设拉子） | 1462–1541 | arabic-islamic-mysticism；theology-aristotle | 设拉子学派通行音译；籍属/生卒联网查证：Wikidata Q16050084（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）；合并：原“Dashtakī, Ghiyāt al-Dīn（首现 theology-aristotle）”同指此人（原文作“early sixteenth-century philosopher Ghiyat-al-Din Dashtaki”）（2026-11-22 查，凭证 arabic-batch1-2026-11-22.tsv）；生卒订正：原文 en/mulla-sadra 作“d. 948 AH/1541”，Iranica DAŠTAKĪ 作 866–948/1462–1541；原填 1542 系 Wikidata 取值，改从原文与 Iranica（2026-11-22 查，凭证 arabic-batch4-2026-11-22.tsv） | 2026-11-22 |
 | Dashtakī, Mīr Ṣadr al-Dīn | — | 米尔·萨德尔丁·达什塔基 | 波斯（设拉子·达什塔克） | –1498 | arabic-islamic-mysticism | 设拉子学派通行音译；原文三处作 d. 1498（arabic-islamic-essence／liar／medieval-philosophy，后者并称“the al-Dashtakīs, father and son (d. 1498, d. 1542)”）；mysticism 另有“(1424 CE)”一处，未采（2026-11-22 查，凭证 arabic-batch1-2026-11-22.tsv）；籍属查证：传记：生于设拉子附近 Dashtah，设拉子学派创始人，卒 1498（2026-11-22 查，凭证 arabic-batch4-2026-11-22.tsv） | 2026-11-22 |
 | Dauben, Joseph W. | — | Dauben（无通行汉名，保留英文原名） | 美国／史学 | 1944– | logic-fuzzy | 无通行汉名，保留英文原名；凭证 2026-11-09；籍属/生卒联网查证：GND 规范标目 gnd 172037530（2026-11-14 查，凭证 verify-2026-11-14-gnd-f.tsv） | 2026-11-14 |
@@ -1240,7 +1240,7 @@
 | Dred Scott | — | 德雷德·斯科特 | 美国 | 1809–1858 | alexander-crummell | 德雷德·斯科特案通行汉译；籍属/生卒联网查证：GND 规范标目 gnd 132170175（2026-11-14 查，凭证 verify-2026-11-14-gnd-g.tsv） | 2026-11-14 |
 | Dretske, Fred / Fred Dretske | — | 弗雷德·德雷茨克 | 美国 | 1932–2013 | closure-epistemic；语料回收（全目录） | 知识论通行音译（追踪条件/相关替代项/决定性理由）；凭证 2026-11-08；2026-11-13 重复行合并（旧键 `Fred Dretske`）；籍属/生卒联网查证：GND 规范标目 gnd 119039745（2026-11-14 查，凭证 verify-2026-11-14-gnd-g.tsv） | 2026-11-14 |
 | Dreyfus, Hubert L. | — | 休伯特·德雷福斯 | 美国 | 1929–2017 | frame-problem | 学界通行汉译（《计算机不能做什么》作者）；籍属/生卒联网查证：GND 规范标目 gnd 122891953（2026-11-14 查，凭证 verify-2026-11-14-gnd-g.tsv） | 2026-11-14 |
-| Driver, Julia | — | 朱莉娅·德赖弗 | 美国 | 1961– | imaginative-resistance | 音译（道德哲学）；凭证 2026-11-12 | 2026-11-12 |
+| Driver, Julia | — | 茱莉亚·德莱夫 | 美国 | 1961– | imaginative-resistance | 音译（道德哲学）；凭证 2026-11-12；2027-01-01 095 复评改定：华夏出版社《后果主义》（余露译，2016）署名“茱莉亚·德莱夫”；《吉首大学学报》论文亦称“德莱夫”（用户批准） | 2026-11-12 |
 | Droysen, Johann Gustav | — | 约翰·古斯塔夫·德罗伊森 | 德国 | 1808–1884 | oakeshott | 学界通行汉译（《历史学》中译本）；凭证 2026-11-07；籍属/生卒联网查证：GND 规范标目 gnd 11852755X（2026-11-14 查，凭证 verify-2026-11-14-gnd-g.tsv） | 2026-11-14 |
 | Dryzek, John | — | 约翰·德雷泽克 | 澳大利亚 | 1953– | global-democracy | 音译（审议民主理论家）；籍属/生卒联网查证：GND 规范标目 gnd 129092134（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv） | 2026-11-20 |
 | Du Hamel, Jean Baptiste | — | 让·巴蒂斯特·迪阿梅尔 | 法国／自然哲学家 | 1624–1706 | johann-sturm | 学界通行音译；凭证 2026-11-10 | 2026-11-10 |
@@ -1496,7 +1496,7 @@
 | Foot, Philippa | — | 菲利帕·富特 | 英国 | 1920–2010 | ethics-deontological | 学界通行汉译（电车难题原提出者）；籍属/生卒联网查证：GND 规范标目 gnd 119282410（2026-11-14 查，凭证 verify-2026-11-14-gnd-h.tsv） | 2026-11-14 |
 | Ford, Edmund Brisco | — | 埃德蒙·布里斯科·福特 | 英国 | 1901–1988 | ecological-genetics | 学界通行汉译（E. B. 福特）；凭证 2026-11-09 | 2026-11-09 |
 | Forrester, Jay | — | 杰伊·福雷斯特 | 美国 | 1918–2016 | computing-history | 学界通行音译（Whirlwind 与磁芯存储器发明者）；凭证 2026-11-10 | 2026-11-09 |
-| Forster, Thomas | — | Forster（无通行汉名，保留英文原名） | 英国 | 1948– | quine-nf | 无通行汉名，保留英文原名（本词条作者）；凭证 2026-11-09；籍属/生卒联网查证：Wikidata Q102258622（2026-11-20 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-20 |
+| Forster, Thomas | — | Thomas Forster（无通行汉名，保留英文原名） | 英国 | 1948– | quine-nf | 无通行汉名，保留英文原名（本词条作者）；凭证 2026-11-09；籍属/生卒联网查证：Wikidata Q102258622（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）；2027-01-01 095 复评改定：剑桥大学数学系简历与牛津逻辑讲稿确认其为 NF 集合论学者，中文界无通行汉名；补全名与同表 Yannick Forster 体例一致（用户批准） | 2026-11-20 |
 | Forster, Yannick | — | Yannick Forster（无通行汉名，保留英文原名） | 德国 | 1992– | logic-linear | 无通行汉名，保留英文原名；凭证 2026-11-10；籍属/生卒联网查证：GND 规范标目 gnd 1214657311（2026-11-14 查，凭证 verify-2026-11-14-gnd-h.tsv） | 2026-11-14 |
 | Forsythe, Robert | — | Robert Forsythe（现代学者，保留英文） | 美国 | 1949– | justice-moral-psych | ADR-0022：无通行汉名者保留英文（独裁者博弈实验）；凭证 2026-11-10；联网查证：Wikidata Q7343766（P227=GND 170002845）出生年 1949；the Wikipedia 传记条目作美国经济学家、爱荷华电子市场创始人（2026-11-22 查）（凭证 wd-p227-2026-11-22.jsonl） | 2026-11-22 |
 | Forti, Marco | — | Forti（无通行汉名，保留英文原名） | 意大利 | 1944– | quine-nf | 无通行汉名，保留英文原名；凭证 2026-11-09；籍属/生卒联网查证：Wikidata Q102304024（2026-11-20 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-20 |
@@ -1701,7 +1701,7 @@
 | Giles of Rome | — | 罗马的吉莱斯 | 法国／奥古斯丁会 | 约1243–1316 | delmedigo | 学界通行（经院哲人以驻地通称；亦作“罗马的吉尔斯”）；籍属/生卒联网查证：Wikidata Q380647（2026-11-20 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-20 |
 | Giles, Robin | — | Robin Giles（无通行汉名，保留英文原名） | — | — | logic-fuzzy | 无通行汉名，保留英文原名；凭证 2026-11-09 | 2026-11-09 |
 | Gillespie, John H. | — | 约翰·H·吉莱斯皮 | — | — | fitness | 学界通行音译（种群遗传学家）；凭证 2026-11-13 | 2026-11-13 |
-| Gillon, Brendan | — | Brendan Gillon（无通行汉名，保留英文原名） | — | — | logic-massexpress | 无通行汉名，保留英文原名（覆盖/聚合分析）；凭证 2026-11-10 | 2026-11-09 |
+| Gillon, Brendan | — | 布兰登·S. 吉伦 | — | — | logic-massexpress | 无通行汉名，保留英文原名（覆盖/聚合分析）；凭证 2026-11-10；2027-01-01 095 复评改定：机械工业出版社 2024 中译本《自然语言语义学：形成与估值》（谢婉莹、谷舒豪译）作者署名“布兰登·S. 吉伦（Brendan S. Gillon）”（用户批准） | 2026-11-09 |
 | Gilpin, William | — | 威廉·吉尔平 | 英国 | 1724–1804 | aesthetics-18th-british | 学界通行（如画美学创立者）；籍属/生卒联网查证：GND 规范标目 gnd 130233862（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv） | 2026-11-20 |
 | Gilson, Étienne | Étienne Gilson | 艾蒂安·吉尔松 | 法国 | 1884–1978 | binarium | 学界通行汉译（中世纪哲学史家）；凭证 2026-11-08；籍属/生卒联网查证：GND 规范标目 gnd 118717480（2026-11-14 查，凭证 verify-2026-11-14-gnd-j.tsv） | 2026-11-14 |
 | Ginet, Carl | — | 卡尔·吉内 | 美国 | 1932– | closure-epistemic | 学界通行音译（谷仓反例）；凭证 2026-11-08；籍属/生卒联网查证：Wikidata Q5040218（2026-11-20 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-20 |
@@ -1764,7 +1764,7 @@
 | Graetz, Heinrich | — | 海因里希·格雷茨 | 德国（普鲁士波森生） | 1817–1891 | scholem | 学界通行汉译（《犹太史》作者）；凭证 2026-11-08 | 2026-11-08 |
 | Graff Fara | — | 德莉亚·格拉夫·法拉 | 美国 | 1969–2017 | 语料回收（全目录） | 学界通行音译；籍属/生卒联网查证：Wikidata Q21525754（2026-11-24 查，凭证 people-wikidata-2026-11-24-b10.tsv）；Sorites 悖论与模态（本名 Delia Graff Fara） | 2026-11-24 |
 | Graham | — | 格雷厄姆 | — | — | william-jevons | 学界通行（化学家 Thomas Graham，原子论先驱）；凭证 2026-11-07 | 2026-11-07 |
-| Graham Parkes | — | Graham Parkes（现代学者，保留英文） | 爱尔兰 | 1949– | japanese-aesthetics | 现代学者无通行汉名，保留英文；籍属/生卒联网查证：GND 规范标目 gnd 172301734（2026-11-14 查，凭证 verify-2026-11-14-gnd-j.tsv） | 2026-11-14 |
+| Graham Parkes | — | 格雷厄姆·帕克斯 | 爱尔兰 | 1949– | japanese-aesthetics | 现代学者无通行汉名，保留英文；籍属/生卒联网查证：GND 规范标目 gnd 172301734（2026-11-14 查，凭证 verify-2026-11-14-gnd-j.tsv）；2027-01-01 095 复评改定：商务印书馆《德意志思想评论》第 15、16 卷（孙周兴主编，2022）译载其文署“［英］格雷厄姆·帕克斯（Graham Parkes）”（用户批准） | 2026-11-14 |
 | Graham, A.C. | 葛瑞汉 | 葛瑞汉 | 英国 | 1919–2001 | zhu-xi | 学界通行汉译（汉学界通行译名（Graham 葛瑞汉））；凭证 2026-11-15 | 2026-11-15 |
 | Gramsci, Antonio | — | 安东尼奥·葛兰西 | 意大利 | 1891–1937 | gramsci | 意大利马克思主义理论家，学界通行汉译（ADR-0022 通行汉名判据）；凭证 2026-11-11；籍属/生卒联网查证：GND 规范标目 gnd 118541463（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv） | 2026-11-20 |
 | Grandy, Richard | — | Richard Grandy（无通行汉名，保留英文原名） | 美国 | 1942– | logic-massexpress | 无通行汉名，保留英文原名；凭证 2026-11-10；籍属/生卒联网查证：Wikidata Q20631135（2026-11-20 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-20 |
@@ -2411,7 +2411,7 @@
 | Jurieu, Pierre | — | 皮埃尔·朱里厄 | 法国 | 1637–1713 | bayle | 学界通行音译（培尔论敌，鹿特丹墙外神学家）；籍属/生卒联网查证：GND 规范标目 gnd 118558900（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv） | 2026-11-20 |
 | Jurjānī | — | 朱尔贾尼 | 伊朗 | — | arabic-islamic-mysticism | 伊斯兰哲学通行音译；生卒据 SEP 原文 en/arabic-islamic-mysticism 括注：本行首现于 mysticism，原文作“Jurjānī (1097–1127 CE)”；另有 1078／1413 卒年的同族二人，故按活跃期照录，不混作生卒（2026-11-22 回读，凭证 en-harvest-2026-11-22.tsv）；撤回上轮所填 fl. 1097–1127：原文 mysticism 该句作“Taftazānī (c. 1322–1390 CE) and Jurjānī (1097–1127 CE) went to India”，括注与句内蒙古期年代冲突，疑为赛义德·谢里夫·朱尔贾尼（1340–1413）之讹；不经考订不入生卒，译文该处须加译注（2026-11-22 查，凭证 arabic-batch1-2026-11-22.tsv）；籍属据 en/arabic-islamic-mysticism/index.html 列于 Persian philosophers（2026-11-26 查） | 2026-11-26 |
 | Justin Martyr | — | 殉道者查士丁 | 古罗马 | 约100–165 | gianfrancesco-pico | 教父学通行汉译；与登记册 Justinian 查士丁尼异人；籍属/生卒联网查证：Wikidata Q185117（2026-11-20 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-20 |
-| Justin Tiwald | — | 贾斯汀·提沃尔德 | 美国（任教于香港大学） | 1974– | 语料回收（全目录） | 学界通行译名；籍属/生卒联网查证：Wikidata Q113830211（2026-11-24 查，凭证 people-wikidata-2026-11-24-b14.tsv）；新儒家伦理（与 Van Norden 合编《Readings in Later Chinese Philosophy》）；籍属据香港大学哲学系页（2026-11-24 查）；中文定名补证：其论文《作为“备用机制”的儒家权利》中译（梁涛、匡钊译，《学术月刊》2013 年第 11 期；收入《美德与权利》，中国社会科学出版社 2016）署名“（美）贾斯汀·提沃尔德（Justin Tiwald）”（2026-11-24 查，凭证 people-cnweb-2026-11-24-b32.md） | 2026-11-24 |
+| Justin Tiwald | — | 田史丹 | 美国（任教于香港大学） | 1974– | 语料回收（全目录） | 学界通行译名；籍属/生卒联网查证：Wikidata Q113830211（2026-11-24 查，凭证 people-wikidata-2026-11-24-b14.tsv）；新儒家伦理（与 Van Norden 合编《Readings in Later Chinese Philosophy》）；籍属据香港大学哲学系页（2026-11-24 查）；中文定名补证：其论文《作为“备用机制”的儒家权利》中译（梁涛、匡钊译，《学术月刊》2013 年第 11 期；收入《美德与权利》，中国社会科学出版社 2016）署名“（美）贾斯汀·提沃尔德（Justin Tiwald）”（2026-11-24 查，凭证 people-cnweb-2026-11-24-b32.md）；2027-01-01 095 复评改定：本人中文名：《学术月刊》2013 年第 11 期《作为“备用机制”的儒家权利》署名“田史丹（旧金山州立大学哲学系）”；中山大学哲学系（珠海）2026 讲座页、Oxford Handbook 作者简介均作田史丹（用户批准） | 2026-11-24 |
 | Justinian | — | 查士丁尼 | 拜占庭 | 482–565 | neoplatonism | 史学界通行汉译（东罗马皇帝，529 年立法关闭雅典学园）；籍属/生卒联网查证：Wikidata Q41866（2026-11-20 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-20 |
 | Justus Buchler | — | 贾斯特斯·布克勒 | 美国 | 1914–1991 | 语料回收（全目录） | 学界通行译名；籍属/生卒联网查证：Wikidata Q16012573（2026-11-24 查，凭证 people-wikidata-2026-11-24-b23.tsv）；自然主义形而上学（《Toward a General Theory of Human Judgment》） | 2026-11-24 |
 | Jutla, Charanjit S. | — | Charanjit S. Jutla（无通行汉名，保留英文原名） | — | — | logic-dynamic | 无通行汉名，保留英文原名；凭证 2026-11-10 | 2026-11-09 |
@@ -2521,7 +2521,7 @@
 | King Xuan | — | 齐宣王 | 中国（战国·齐） | ？–前301（在位约前319–前301） | 语料回收（全目录） | 学界通行音译；籍属/生卒联网查证：Wikidata Q580333（2026-11-24 查，凭证 people-wikidata-2026-11-24-b10.tsv）；孟子所见齐君；Wikidata 仅记卒年与在位年，生年不传 | 2026-11-24 |
 | King, Hayden | — | 海登·金 | — | — | colonialism | 正文首现音译；凭证 2026-11-07；审定库无相关命中（termonline-all 凭证 2026-11-18） | 2026-11-07 |
 | King, Martin Luther | Martin Luther King Jr | 马丁·路德·金 | 美国 | 1929–1968 | global-democracy | 学界通行汉译；别名“Martin Luther King Jr”为 058 语料形，与前项同一人（2026-11-24 核对，凭证 people-alias-2026-11-24-b11.tsv）；Jr 后缀形；与已登记行同一人 | 2026-11-12 |
-| King, Peter | — | 彼得·金 | 英国 | 1669–1734 | lady-masham | 学界通行汉译（洛克侄子，后为第一代金男爵）；2026-11-26 复核：lady-masham 语境“his nephew Peter King”即第一代金男爵（洛克外甥），Wikidata Q7175194／GND 131343440，1669–1734，补生卒籍属；GND 候选 1951 年生者同名驳回 | 2026-11-26 |
+| King, Peter | — | 彼得·金 | 美国／加拿大 | 1955– | lady-masham | 2027-01-01 095 复评订正：本条改作 SEP“Peter Abelard”作者 Peter King（1955-11-01 生于美国新奥尔良，1982 普林斯顿博士，多伦多大学）；洛克外甥另立“King, Peter, 1st Baron King”条（1669–1734，英国）；原注：学界通行汉译（洛克侄子，后为第一代金男爵）已移至新条（用户批准）；撞形豁免 2027-01-01：异人（与洛克外甥第一代金男爵 Peter King 1669–1734 同名，中译同作“彼得·金”），不合并（D3 判例表组 345） | 2026-11-26 |
 | Kingma, Elselijn | — | Elselijn Kingma（现代学者，保留英文） | 荷兰 | 1981– | disability | ADR-0022：无通行汉名者保留英文（健康概念“参照类”批评）；凭证 2026-11-09；籍属/生卒联网查证：Wikidata Q62004463（2026-11-20 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-20 |
 | Kircher, Athanasius | — | 阿塔纳修斯·基歇尔 | 德国／耶稣会学者 | 1602–1680 | johann-sturm | 学界通行汉译；凭证 2026-11-10 | 2026-11-10 |
 | Kirchhoff, Raina | — | Raina Kirchhoff（现代学者，保留英文） | 德国 | fl. 2006 | william-sherwood | ADR-0022（舍伍德校勘本与评注者）；籍属/生卒联网查证：GND 规范标目 gnd 135738784（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv） | 2026-11-20 |
@@ -2621,6 +2621,7 @@
 | Kydones, Demetrios | Demetrios Kydones | 德米特里奥斯·基多内斯 | 拜占庭 | c. 1324–1397 | bessarion | 本词条首译（拜占庭政治家、翻译家，阿奎那两部《大全》希腊译者；学界通行音译） | 2026-11-10 |
 | Kymlicka, Will | — | 威尔·金里卡 | 加拿大 | 1962– | cosmopolitanism | 学界通行汉译（《多元文化的公民身份》作者）；凭证 2026-11-09 | 2026-11-09 |
 | Kyropoulou, Maria | — | 玛丽亚·基罗普卢 | — | — | social-procedures | 希腊名音译（计算社会选择）；凭证 2026-11-07 | 2026-11-07 |
+| King, Peter, 1st Baron King | — | 彼得·金 | 英国 | 1669–1734 | lady-masham | 洛克侄子，第一代金男爵（lady-masham 语境 his nephew Peter King）；Wikidata Q7175194／GND 131343440（2026-11-26 复核）；2027-01-01 095 复评拆分（用户批准）；撞形豁免 2027-01-01：异人（与 SEP“Peter Abelard”作者 Peter King 1955– 同名，中译同作“彼得·金”），不合并（D3 判例表组 345） | 2027-01-01 |
 
 ## L
 
@@ -2977,7 +2978,7 @@
 | Marilyn Friedman | — | Marilyn Friedman（无通行汉名，保留英文原名） | 美国 | 1945– | 语料回收（全目录） | 学界通行音译；籍属/生卒联网查证：Wikidata Q14816066（2026-11-24 查，凭证 people-wikidata-2026-11-24-b9.tsv）；关怀伦理与女性主义政治哲学 | 2026-11-24 |
 | Marilyn Frye | — | 玛丽莲·弗莱 | 美国 | 1941– | 语料回收（全目录） | 学界通行译名；籍属/生卒联网查证：Wikidata Q13562998（2026-11-24 查，凭证 people-wikidata-2026-11-24-b21.tsv）；女性主义哲学（《The Politics of Reality》） | 2026-11-24 |
 | Marinus | — | 马里努斯 | — | — | olympiodorus | 新柏拉图主义者、《普罗克洛斯传》作者；学界音译；凭证 2026-11-08 | 2026-11-08 |
-| Marion, Mathieu | — | Marion（现代学者，保留英文） | 加拿大 | 1962– | intuitionism | ADR-0022：无通行汉名者保留英文；凭证 2026-11-10；籍属/生卒联网查证：Wikidata Q102341254（2026-11-21 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-21 |
+| Marion, Mathieu | — | Mathieu Marion（无通行汉名，保留英文原名） | 加拿大 | 1962– | intuitionism | ADR-0022：无通行汉名者保留英文；凭证 2026-11-10；籍属/生卒联网查证：Wikidata Q102341254（2026-11-21 查，凭证 verify-2026-11-20-people.tsv）；2027-01-01 095 复评改定：UQAM／McGill／PhilPeople 均作 Mathieu Marion，中文界无通行汉名；现译仅留姓氏易与 Jean-Luc Marion 混同（用户批准） | 2026-11-21 |
 | Mariotte, Edme | — | 埃德姆·马略特 | 法国／物理学家 | c. 1620–1684 | johann-sturm | 学界通行汉译；凭证 2026-11-10 | 2026-11-10 |
 | Mark Colyvan | — | Mark Colyvan（无通行汉名，保留英文原名） | 澳大利亚 | — | 语料回收（全目录） | 学界通行译名；籍属/生卒联网查证：Wikidata Q29625150（2026-11-24 查，凭证 people-wikidata-2026-11-24-b15.tsv）；数学不可或缺性论证与环境伦理学 | 2026-11-24 |
 | Mark Johnston | — | 马克·约翰斯顿 | 澳大利亚 | 1954– | 语料回收（全目录） | 学界通行音译；籍属/生卒联网查证：Wikidata Q20645836（2026-11-24 查，凭证 people-wikidata-2026-11-24-b10.tsv）；形而上学与道德哲学（《无价值的客体》） | 2026-11-24 |
@@ -3001,7 +3002,7 @@
 | Martin, Scott | — | Martin, Scott（无通行汉名，保留英文原名） | — | — | dynamic-semantics | 无通行汉名，保留英文原名；凭证 2026-11-12 | 2026-11-12 |
 | Martin-Löf, Per | — | 佩尔·马丁-洛夫 | 瑞典 | 1942– | logic-linear；intuitionism | 学界通行汉译（直觉主义类型论，马丁-洛夫类型论）；2026-11-12 同键变体合并（原 2026-11-09 logic-linear 保留英文行并入） | 2026-11-10 |
 | Martineau, Harriet | — | 哈丽雅特·马蒂诺 | 英国 | 1802–1876 | fuller-margaret | 音译（英国社会学家与女权主义者）；凭证 2026-11-11；籍属/生卒联网查证：GND 规范标目 gnd 118578375（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv） | 2026-11-20 |
-| Martini Bonadeo, Cecilia / Cecilia Martini Bonadeo | Cecilia Martini Bonadeo | 切契莉娅·马尔蒂尼·博纳代奥 | 意大利／阿拉伯哲学 | 1973– | 语料回收（specs/058 全库提取） | 学界通行音译；籍属/生卒联网查证：Wikidata Q109449315（2026-11-22 查，凭证 people-wikidata-2026-11-22-b2.tsv） | 2026-11-22 |
+| Martini Bonadeo, Cecilia / Cecilia Martini Bonadeo | Cecilia Martini Bonadeo | 切奇利娅·马尔蒂尼·博纳代奥 | 意大利／阿拉伯哲学 | 1973– | 语料回收（specs/058 全库提取） | 学界通行音译；籍属/生卒联网查证：Wikidata Q109449315（2026-11-22 查，凭证 people-wikidata-2026-11-22-b2.tsv）；2027-01-01 095 复评改定：意大利语 Cecilia 按译音规范 ce→切、ci→奇，应作“切奇利娅”；“契”对 ci 不合规范（用户批准） | 2026-11-22 |
 | Martini, Simone | — | Simone Martini（无通行汉名，保留英文原名） | 意大利 | — | logic-linear | 无通行汉名，保留英文原名；凭证 2026-11-10；籍属/生卒联网查证：GND 规范标目 gnd 118731394（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）；籍属/生卒联网查证：SEP 原文 en/logic-linear:1661（2026-11-21 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-21 |
 | Marušić, Berislav | — | 贝里斯拉夫·马鲁希奇 | — | — | intention | 音译（实践信念）；凭证 2026-11-12 | 2026-11-12 |
 | Marwan Rashed | — | 马尔万·拉希德 | 法国 | 1971– | 语料回收（全目录） | 学界通行音译；籍属/生卒联网查证：Wikidata Q18215250（2026-11-24 查，凭证 people-wikidata-2026-11-24-b13.tsv）；希腊—阿拉伯哲学史（亚历山大注释传统） | 2026-11-24 |
@@ -4111,7 +4112,7 @@
 | Schmitz, Sylvain | — | Sylvain Schmitz（无通行汉名，保留英文原名） | — | — | logic-linear | 无通行汉名，保留英文原名；凭证 2026-11-10 | 2026-11-09 |
 | Schneider, Klaus | — | Klaus Schneider（无通行汉名，保留英文原名） | — | — | logic-dynamic | 无通行汉名，保留英文原名；凭证 2026-11-10 | 2026-11-09 |
 | Schofield, Malcolm | — | 斯科菲尔德 | 英国 | 1942– | democritus | 学界通行（剑桥前苏格拉底研究名家）；籍属/生卒联网查证：GND 规范标目 gnd 132323737（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv） | 2026-11-20 |
-| Scholem, Gershom | — | 格肖姆·朔勒姆 | 德国生，以色列 | 1897–1982 | scholem | SUMMARY 定名（s/scholem 既名）；凭证 2026-11-08 | 2026-11-08 |
+| Scholem, Gershom | — | 格肖姆·朔勒姆 | 德国生，以色列 | 1892–1982 | scholem | SUMMARY 定名（s/scholem 既名）；凭证 2026-11-08；2027-01-01 095 复评订正生年：SEP en/s/scholem 首段“Gershom Scholem (1892–1982)”（用户批准） | 2026-11-08 |
 | Scholte, Jan Aart | — | 扬·阿尔特·肖尔特 | 荷兰 | 1959– | global-democracy | 音译（全球化研究）；籍属/生卒联网查证：GND 规范标目 gnd 142575828（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv） | 2026-11-20 |
 | Schönberg, Nicholas | — | 尼古拉斯·舍恩贝格 | 德国（卡普阿红衣主教） | 1472–1537 | copernicus | 学界通行音译（正文两形“申贝格／舍恩贝格”归一为舍恩贝格）；凭证 2026-11-13 | 2026-11-13 |
 | Schöner, Johann | — | 约翰·舍纳 | 德国（纽伦堡） | 1477–1547 | copernicus | 学界通行音译（纽伦堡天文学家，雷提库斯之师）；凭证 2026-11-13 | 2026-11-13 |
@@ -4521,7 +4522,7 @@
 | Thoday, J. M. | — | J·M·索迪 | 英国 | 1916–2008 | fitness | 音译（英国遗传学家，持存性适应度）；凭证 2026-11-13；籍属/生卒联网查证：GND 规范标目 gnd 1402667159（2026-11-20 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-20 |
 | Thomas Buckingham | — | 托马斯·白金汉 | 英格兰 | 约1290–1349 | gregory-rimini | 音译（14 世纪牛津神学家）；凭证 2026-11-10；籍属/生卒联网查证：Wikidata Q18922319（2026-11-20 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-20 |
 | Thomas Gresham | — | 托马斯·格雷欣 | 英国 | 1519–1579 | nicole-oresme | 经济学通行汉译（格雷欣法则）；凭证 2026-11-08；籍属/生卒联网查证：GND 规范标目 gnd 117558060（2026-11-20 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-20 |
-| Thomas Hurka | — | Thomas Hurka（无通行汉名，保留英文原名） | 加拿大 | 1952– | 语料回收（全目录） | 无统一通行汉名，保留英文原名（ADR-0022）；中译本《生命中最好的事物》（中央编译出版社 2012，胡晓阳译）署“托马斯·霍尔卡”，馆藏规范“胡尔卡”，异形并存；复核改定 2027-01-01：specs/091 复核（HOLD 裁定） | 2026-11-23 |
+| Thomas Hurka | — | 托马斯·霍尔卡 | 加拿大 | 1952– | 语料回收（全目录） | 无统一通行汉名，保留英文原名（ADR-0022）；中译本《生命中最好的事物》（中央编译出版社 2012，胡晓阳译）署“托马斯·霍尔卡”，馆藏规范“胡尔卡”，异形并存；复核改定 2027-01-01：specs/091 复核（HOLD 裁定）；2027-01-01 095 复评改定：中央编译出版社《生命中最好的事物》（胡晓阳译，2012）署名“托马斯·霍尔卡”；另一形“胡尔卡”并存，取译本形（用户批准） | 2026-11-23 |
 | Thomas Jefferson | — | 托马斯·杰斐逊 | 美国 | 1743–1826 | 语料回收（全目录） | 学界通行汉译；审定库无相关命中（termonline-all 浏览器通道，2026-10-31）；籍属/生卒联网查证：Wikidata Q11812（2026-11-20 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-20 |
 | Thomas Luckmann | — | 托马斯·卢克曼 | 美国／奥地利 | 1927–2016 | 语料回收（全目录） | 学界通行音译；籍属/生卒联网查证：Wikidata Q60412（2026-11-24 查，凭证 people-wikidata-2026-11-24-b18.tsv）；与社会建构论（与 Berger 合著《现实的社会建构》） | 2026-11-24 |
 | Thomas of Erfurt | — | 埃尔福特的托马斯 | 德国（埃尔福特，SEP 作推测）／思辨语法学家 | fl. c. 1300 | 语料回收（全目录） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；籍属/生卒联网查证：SEP Thomas of Erfurt 词条（2026-11-13 查，凭证 verify-2026-11-13.tsv）；审定库无相关命中（termonline-all 凭证 2026-11-19） | 2026-11-13 |

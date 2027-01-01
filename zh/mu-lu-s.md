@@ -999,6 +999,9 @@ outline: [1, 6]
 
 ## 现代哲学
 
+* [古斯塔夫·特奥多尔·费希纳 Gustav Theodor Fechner (Frederick C. Beiser)](f/fechner.md)
+* [威廉·冯特 Wilhelm Maximilian Wundt (Alan Kim)](w/wilhelm-wundt.md)
+
 ### 非理性主义与生存哲学
 
 #### 尼采
@@ -2011,17 +2014,17 @@ outline: [1, 6]
 #### 苏哈拉瓦迪与照明学派
 
 * [苏哈拉瓦迪 Suhrawardi (Roxanne Marcotte)](s/suhrawardi.md)
-* [艾因·古达特 ʿAyn al-Qudat (Muhammad U. Faruque、Mohammed Rustom)](a/al-qudat.md)
 
 #### 伊本·阿拉比与苏非
 
 * [伊本·阿拉比 Ibn ‘Arabī (William Chittick)](i/ibn-arabi.md)
 * [伊本·阿拉比学派 The School of Ibn ʿArabi (Fitzroy Morrissey、Ismail Lala)](i/ibn-arabi-school.md)
+* [艾因·古达特 ʿAyn al-Qudat (Muhammad U. Faruque、Mohammed Rustom)](a/al-qudat.md)
 
 #### 神学与逻辑
 
 * [法赫尔丁·拉齐 Fakhr al-Din al-Razi (Peter Adamson、Fedor Benevich)](a/al-din-al-razi.md)
-* [阿夫扎勒丁·胡纳吉 Afḍal al-Dīn al-Khūnajī (Behnam Zolghadr)](a/al-khunaji.md)
+* [阿夫达勒丁·胡纳吉 Afḍal al-Dīn al-Khūnajī (Behnam Zolghadr)](a/al-khunaji.md)
 * [阿卜杜勒·拉蒂夫·巴格达迪 ‘Abd al-Latif al-Baghdadi (Cecilia Martini Bonadeo)](a/al-baghdadi.md)
 
 #### 伊本·泰米叶
@@ -2292,7 +2295,7 @@ outline: [1, 6]
 
 * [属性 Properties (Francesco Orilia、Michele Paolini Paoletti)](p/properties.md)
 * [自然属性 Natural Properties (Cian Dorr)](n/natural-properties.md)
-* [可确定物与确定物 Determinables and Determinates (Jessica Wilson)](d/determinate-determinables.md)
+* [可定者与已定者 Determinables and Determinates (Jessica Wilson)](d/determinate-determinables.md)
 
 ###### 特普
 
@@ -2328,7 +2331,7 @@ outline: [1, 6]
 #### 实在论与反实在论
 
 * [实在论 Realism (Alexander Miller)](r/realism.md)
-* [形而上学的实在论与反实在论 Realism and Anti-Realism about Metaphysics (Mark Balaguer)](r/realism-about-metaphysics.md)
+* [关于形而上学的实在论与反实在论 Realism and Anti-Realism about Metaphysics (Mark Balaguer)](r/realism-about-metaphysics.md)
 * [对形而上学实在论的挑战 Challenges to Metaphysical Realism (Drew Khlentzos)](r/realism-sem-challenge.md)
 
 #### 人物
@@ -2473,12 +2476,12 @@ outline: [1, 6]
 * [分歧 Disagreement (Bryan Frances、Jonathan Matheson)](d/disagreement.md)
 
 ### 认识论总论
+* [认识论 Epistemology (Matthias Steup、Ram Neta)](e/epistemology.md)
 
 #### 知识与分析
 
 ##### 知识的分析
 
-* [认识论 Epistemology (Matthias Steup、Ram Neta)](e/epistemology.md)
 * [知识的分析 The Analysis of Knowledge (Jonathan Ichikawa、Matthias Steup)](k/knowledge-analysis.md)
 * [知道如何 Knowledge How (Carlotta Pavese)](k/knowledge-how.md)
 
@@ -2547,7 +2550,7 @@ outline: [1, 6]
 #### 信念
 
 * [信念 Belief (Eric Schwitzgebel)](b/belief.md)
-* [信念自愿论 Doxastic Voluntarism (Mark Boespflug、Elizabeth Jackson)](d/doxastic-voluntarism.md)
+* [信念意志论 Doxastic Voluntarism (Mark Boespflug、Elizabeth Jackson)](d/doxastic-voluntarism.md)
 * [信念伦理学 The Ethics of Belief (Andrew Chignell)](e/ethics-belief.md)
 
 #### 证成与传递
@@ -2670,7 +2673,7 @@ outline: [1, 6]
 ##### 证明论与计算语义
 
 * [证明论语义 Proof-Theoretic Semantics (Peter Schroeder-Heister)](p/proof-theoretic-semantics.md)
-* [博弈、完全抽象与完全性 Games, Full Abstraction and Full Completeness (Felice Cardone)](g/games-abstraction.md)
+* [博弈、完全抽象与完全完备性 Games, Full Abstraction and Full Completeness (Felice Cardone)](g/games-abstraction.md)
 
 ##### 二维语义学
 
@@ -2768,7 +2771,7 @@ outline: [1, 6]
 
 * [中立一元论 Neutral Monism (Leopold Stubenberg、Donovan Wishon)](n/neutral-monism.md)
 * [泛心论 Panpsychism (Philip Goff、William Seager、Sean Allen-Hermanson)](p/panpsychism.md)
-* [罗素一元论 Russellian Monism (Torin Alter、Derk Pereboom)](r/russellian-monism.md)
+* [罗素式一元论 Russellian Monism (Torin Alter、Derk Pereboom)](r/russellian-monism.md)
 
 #### 自我意识
 
@@ -2787,11 +2790,11 @@ outline: [1, 6]
 ##### 时间意识与统一性
 
 * [时间意识 Temporal Consciousness (Barry Dainton)](c/consciousness-temporal.md)
-* [意识的统一性 The Unity of Consciousness (Farid Masrour、Andrew Brook、Paul Raymont)](c/consciousness-unity.md)
+* [意识统一性 The Unity of Consciousness (Farid Masrour、Andrew Brook、Paul Raymont)](c/consciousness-unity.md)
 
 ##### 僵尸论证
 
-* [僵尸 Zombies (Robert Kirk)](z/zombies.md)
+* [哲学僵尸 Zombies (Robert Kirk)](z/zombies.md)
 
 ### 知觉
 
@@ -2858,7 +2861,7 @@ outline: [1, 6]
 ##### 内容理论
 
 * [心理内容的因果理论 Causal Theories of Mental Content (Fred Adams、Ken Aizawa)](c/content-causal.md)
-* [心理内容的目的论 Teleological Theories of Mental Content (Peter Schulte、Karen Neander)](c/content-teleological.md)
+* [心理内容的目的论理论 Teleological Theories of Mental Content (Peter Schulte、Karen Neander)](c/content-teleological.md)
 * [窄内容 Narrow Mental Content (Curtis Brown)](c/content-narrow.md)
 
 ##### 非概念内容
@@ -2905,11 +2908,6 @@ outline: [1, 6]
 ##### 妄想
 
 * [妄想 Delusion (Lisa Bortolotti)](d/delusion.md)
-
-#### 人物
-
-* [古斯塔夫·特奥多尔·费希纳 Gustav Theodor Fechner (Frederick C. Beiser)](f/fechner.md)
-* [威廉·马克西米利安·冯特 Wilhelm Maximilian Wundt (Alan Kim)](w/wilhelm-wundt.md)
 
 ### 心灵因果性
 
@@ -3056,7 +3054,7 @@ outline: [1, 6]
 
 ##### 经验与实验研究
 
-* [道德心理学的经验主义研究 Moral Psychology: Empirical Approaches (John Doris、Stephen Stich、Jonathan Phillips、Lachlan Walmsley)](m/moral-psych-emp.md)
+* [道德心理学：经验进路 Moral Psychology: Empirical Approaches (John Doris、Stephen Stich、Jonathan Phillips、Lachlan Walmsley)](m/moral-psych-emp.md)
 * [实验伦理学 Experimental Moral Philosophy (Mark Alfano、Edouard Machery、Alexandra Plakias、Don Loeb)](e/experimental-moral.md)
 
 ##### 道德学习与人性
@@ -3098,7 +3096,7 @@ outline: [1, 6]
 
 #### 利他主义
 
-* [利他主义的经验主义研究 Empirical Approaches to Altruism (John Doris、Stephen Stich、Lachlan Walmsley、Armin Schulz)](a/altruism-empirical.md)
+* [利他主义的经验进路 Empirical Approaches to Altruism (John Doris、Stephen Stich、Lachlan Walmsley、Armin Schulz)](a/altruism-empirical.md)
 
 ### 行动哲学与理由论
 

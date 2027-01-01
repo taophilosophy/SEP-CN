@@ -1,1 +1,1 @@
-# 罗素一元论 Russellian Monism (Torin Alter、Derk Pereboom)
+# 罗素式一元论 Russellian Monism (Torin Alter、Derk Pereboom)
