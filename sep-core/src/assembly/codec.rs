@@ -7,7 +7,6 @@ use base64::Engine;
 use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
 use std::collections::{HashMap, HashSet};
-use std::io::Write;
 use std::path::{Path, PathBuf};
 use std::sync::Mutex;
 
@@ -287,56 +286,12 @@ pub fn dict_index(entries: &[String]) -> HashMap<String, usize> {
     entries.iter().enumerate().map(|(i, s)| (s.clone(), i)).collect()
 }
 
-static TMP_SEQ: std::sync::atomic::AtomicUsize = std::sync::atomic::AtomicUsize::new(0);
-
-fn sibling_temp(path: &Path, tag: &str) -> Result<PathBuf, String> {
-    let name = path
-        .file_name()
-        .and_then(|n| n.to_str())
-        .ok_or_else(|| format!("路径缺文件名：{}", path.display()))?;
-    let seq = TMP_SEQ.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
-    Ok(path.with_file_name(format!(".{name}.{tag}-{}-{seq}", std::process::id())))
-}
-
-fn ensure_parent(path: &Path) -> Result<(), String> {
-    if let Some(dir) = path.parent()
-        && !dir.as_os_str().is_empty()
-    {
-        std::fs::create_dir_all(dir).map_err(|e| format!("建目录失败：{e}"))?;
-    }
-    Ok(())
-}
-
-fn write_temp_synced(tmp: &Path, text: &str) -> Result<(), String> {
-    let mut f = std::fs::File::create(tmp).map_err(|e| format!("建临时文件 {} 失败：{e}", tmp.display()))?;
-    f.write_all(text.as_bytes())
-        .map_err(|e| format!("写临时文件 {} 失败：{e}", tmp.display()))?;
-    f.sync_all().map_err(|e| format!("sync {} 失败：{e}", tmp.display()))?;
-    drop(f);
-    let back = std::fs::read_to_string(tmp).map_err(|e| format!("回读 {} 失败：{e}", tmp.display()))?;
-    if back != text {
-        return Err(format!("临时文件 {} 回读内容不一致", tmp.display()));
-    }
-    Ok(())
-}
-
-fn atomic_write_once(path: &Path, text: &str) -> Result<(), String> {
-    ensure_parent(path)?;
-    let tmp = sibling_temp(path, "tmp")?;
-    let res = write_temp_synced(&tmp, text)
-        .and_then(|()| std::fs::rename(&tmp, path).map_err(|e| format!("rename {} 失败：{e}", tmp.display())));
-    if res.is_err() {
-        let _ = std::fs::remove_file(&tmp);
-    }
-    res
-}
-
-/// 写文件带退避重试：先写同目录临时文件并 fsync，再原子 rename 覆盖目标
-/// （Windows 上新写文件常被索引／杀毒瞬时占用，短暂等待后重试即可）。
+/// 写文件带退避重试：统一委托 `atomic_file`（唯一临时名＋create_new＋fsync＋
+/// 拒绝链接目标＋rename），Windows 上瞬时占用时短暂等待重试。
 fn write_retry(path: &Path, text: &str, what: &str) -> Result<(), String> {
     let mut last = String::new();
     for attempt in 0..6u64 {
-        match atomic_write_once(path, text) {
+        match crate::atomic_file::write_atomic_str(path, text) {
             Ok(()) => return Ok(()),
             Err(e) => {
                 last = format!("{what}：{e}");
@@ -403,11 +358,12 @@ pub fn save_dict(entries: &[String], path: &Path) -> Result<(), String> {
 }
 
 fn stage_temp(target: &Path, text: &str) -> Result<PathBuf, String> {
-    ensure_parent(target)?;
-    let tmp = sibling_temp(target, "tmp")?;
-    if let Err(e) = write_temp_synced(&tmp, text) {
+    let tmp = crate::atomic_file::stage_atomic(target, text.as_bytes())
+        .map_err(|e| format!("暂存文件 {} 失败：{e}", target.display()))?;
+    let back = std::fs::read(&tmp).map_err(|e| format!("回读 {} 失败：{e}", tmp.display()))?;
+    if back != text.as_bytes() {
         let _ = std::fs::remove_file(&tmp);
-        return Err(e);
+        return Err(format!("临时文件 {} 回读内容不一致", tmp.display()));
     }
     Ok(tmp)
 }
@@ -432,10 +388,10 @@ fn commit_temps(tmps: &[(PathBuf, PathBuf)]) -> Result<(), String> {
     let mut failure: Option<String> = None;
     for (tmp, target) in tmps {
         if target.exists() {
-            let backup = match sibling_temp(target, "bak") {
+            let backup = match crate::atomic_file::unique_temp_path(target) {
                 Ok(b) => b,
                 Err(e) => {
-                    failure = Some(e);
+                    failure = Some(format!("建备份路径 {} 失败：{e}", target.display()));
                     break;
                 }
             };

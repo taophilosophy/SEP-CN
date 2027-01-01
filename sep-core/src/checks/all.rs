@@ -35,7 +35,7 @@ fn jobs() -> Vec<Job> {
         ("images", |root| crate::checks::images::run(root, true, None)),
         ("terms", |root| crate::checks::terms::run(root, None, None, &[], None)),
         ("quotes", |root| crate::checks::quotes::run(root)),
-        ("academic", |root| crate::checks::academic::run(root, None, false)),
+        ("academic", |root| crate::checks::academic::run(root, None, true)),
         ("mathzh", |root| crate::checks::math_zh::run(root, &[], true)),
         ("divergence", divergence_job),
         ("fidelity", |root| {

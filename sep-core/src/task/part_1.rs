@@ -272,23 +272,8 @@ pub(crate) fn sha256_file(path: &Path) -> Result<String, String> {
 
 /// 准备同目录临时文件（写满＋fsync＋读回比对），尚未替换目标。
 pub(crate) fn prepare_atomic_write(path: &Path, text: &str) -> Result<PathBuf, String> {
-    let tmp =
-        crate::atomic_file::unique_temp_path(path).map_err(|e| format!("建临时路径失败 {}: {e}", path.display()))?;
-    let written = (|| -> Result<(), String> {
-        let mut f = fs::OpenOptions::new()
-            .write(true)
-            .create_new(true)
-            .open(&tmp)
-            .map_err(|e| format!("建临时文件失败 {}: {e}", tmp.display()))?;
-        f.write_all(text.as_bytes())
-            .map_err(|e| format!("写临时文件失败 {}: {e}", tmp.display()))?;
-        f.sync_all().map_err(|e| format!("fsync 失败 {}: {e}", tmp.display()))?;
-        Ok(())
-    })();
-    if let Err(e) = written {
-        let _ = fs::remove_file(&tmp);
-        return Err(e);
-    }
+    let tmp = crate::atomic_file::stage_atomic(path, text.as_bytes())
+        .map_err(|e| format!("准备原子写 {} 失败: {e}", path.display()))?;
     let back = fs::read(&tmp).map_err(|e| format!("读回临时文件失败 {}: {e}", tmp.display()))?;
     if back != text.as_bytes() {
         let _ = fs::remove_file(&tmp);
@@ -298,7 +283,7 @@ pub(crate) fn prepare_atomic_write(path: &Path, text: &str) -> Result<PathBuf, S
 }
 
 pub(crate) fn commit_atomic_write(tmp: &Path, path: &Path) -> Result<(), String> {
-    fs::rename(tmp, path).map_err(|e| {
+    crate::atomic_file::commit_staged(tmp, path).map_err(|e| {
         let _ = fs::remove_file(tmp);
         format!("原子替换失败 {}: {e}", path.display())
     })
@@ -306,8 +291,7 @@ pub(crate) fn commit_atomic_write(tmp: &Path, path: &Path) -> Result<(), String>
 
 /// 中文文档原子写：临时文件→fsync→读回→rename→读回。
 pub(crate) fn write_text_atomic(path: &Path, text: &str) -> Result<(), String> {
-    let tmp = prepare_atomic_write(path, text)?;
-    commit_atomic_write(&tmp, path)?;
+    crate::atomic_file::write_atomic_str(path, text).map_err(|e| format!("原子写失败 {}: {e}", path.display()))?;
     let back = fs::read(path).map_err(|e| format!("替换后读回失败 {}: {e}", path.display()))?;
     if back != text.as_bytes() {
         return Err("替换后自校验失败：文件内容不符".into());

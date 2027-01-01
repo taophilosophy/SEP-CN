@@ -54,9 +54,8 @@ pub fn unique_temp_path(path: &Path) -> io::Result<PathBuf> {
     Ok(parent.join(format!(".{name}.tmp-{}-{seq}-{nanos}", std::process::id())))
 }
 
-/// 原子写入字节到 `path`：先建父目录，同目录 `create_new` 唯一临时文件，
-/// `write_all` → `sync_all` → 关闭句柄 → 直接 `fs::rename` 替换目标。
-pub fn write_atomic(path: &Path, data: &[u8]) -> io::Result<()> {
+/// 拒绝写入符号链接或重解析点目标。
+fn reject_link(path: &Path) -> io::Result<()> {
     if let Ok(md) = fs::symlink_metadata(path)
         && is_link_or_reparse(&md)
     {
@@ -65,16 +64,45 @@ pub fn write_atomic(path: &Path, data: &[u8]) -> io::Result<()> {
             format!("拒绝写入符号链接或重解析点目标：{}", path.display()),
         ));
     }
+    Ok(())
+}
+
+/// 暂存原子写入：拒绝链接目标，建同目录唯一临时文件（`create_new`），
+/// 写入并 `sync_all` 后返回临时路径；尚未替换目标，调用方决定提交或清理。
+pub fn stage_atomic(path: &Path, data: &[u8]) -> io::Result<PathBuf> {
+    reject_link(path)?;
     let tmp = unique_temp_path(path)?;
+    let result = (|| -> io::Result<()> {
+        let mut file = OpenOptions::new().write(true).create_new(true).open(&tmp)?;
+        file.write_all(data)?;
+        file.sync_all()?;
+        drop(file);
+        Ok(())
+    })();
+    match result {
+        Ok(()) => Ok(tmp),
+        Err(e) => {
+            let _ = fs::remove_file(&tmp);
+            Err(e)
+        }
+    }
+}
+
+/// 提交已暂存文件：再次拒绝链接目标后 `rename` 替换。
+pub fn commit_staged(tmp: &Path, path: &Path) -> io::Result<()> {
+    reject_link(path)?;
+    fs::rename(tmp, path)
+}
+
+/// 原子写入字节到 `path`：先建父目录，同目录 `create_new` 唯一临时文件，
+/// `write_all` → `sync_all` → 关闭句柄 → 直接 `fs::rename` 替换目标。
+pub fn write_atomic(path: &Path, data: &[u8]) -> io::Result<()> {
+    let tmp = stage_atomic(path, data)?;
     let mut guard = TempGuard {
         path: tmp.clone(),
         committed: false,
     };
-    let mut file = OpenOptions::new().write(true).create_new(true).open(&tmp)?;
-    file.write_all(data)?;
-    file.sync_all()?;
-    drop(file);
-    fs::rename(&tmp, path)?;
+    commit_staged(&tmp, path)?;
     guard.committed = true;
     Ok(())
 }

@@ -238,10 +238,9 @@ fn resolve_record<'a>(
     rel: &str,
     by_zh: &'a HashMap<String, serde_json::Value>,
     records: &'a [serde_json::Value],
-    warns: &mut Vec<String>,
-) -> Option<&'a serde_json::Value> {
+) -> Result<Option<&'a serde_json::Value>, String> {
     if let Some(rec) = by_zh.get(&rel.to_lowercase()) {
-        return Some(rec);
+        return Ok(Some(rec));
     }
     let stem = Path::new(rel)
         .file_stem()
@@ -257,7 +256,7 @@ fn resolve_record<'a>(
         })
         .collect();
     if cands.is_empty() {
-        return None;
+        return Ok(None);
     }
     if cands.len() > 1 {
         let longest = cands
@@ -278,20 +277,19 @@ fn resolve_record<'a>(
                 })
                 .collect();
             if pins.len() > 1 {
-                warns.push(format!(
-                    "[baseline-lookup-miss] {rel} slug 词元歧义（{}），pubinfo 不核",
+                return Err(format!(
+                    "[baseline-lookup-miss] {rel} slug 词元歧义（{}），pubinfo 无法核验",
                     cands
                         .iter()
                         .map(|r| r.get("slug").and_then(|v| v.as_str()).unwrap_or("").to_string())
                         .collect::<Vec<_>>()
                         .join("、")
                 ));
-                return None;
             }
             cands.truncate(1);
         }
     }
-    cands.first().copied()
+    Ok(cands.first().copied())
 }
 
 fn load_task_states(root: &Path) -> HashMap<String, String> {
@@ -471,7 +469,6 @@ fn check_pubinfo(
     pubinfo: (Option<usize>, Option<String>),
     rec: Option<&serde_json::Value>,
     hard: &mut Vec<String>,
-    warns: &mut Vec<String>,
 ) {
     let Some(pubv) = rec.and_then(|r| r.get("pubinfo")) else {
         return;
@@ -484,8 +481,8 @@ fn check_pubinfo(
     let b_first = parse_en_date(first);
     let b_rev = parse_en_date(rev);
     if b_first.is_none() {
-        warns.push(format!(
-            "[baseline-lookup-miss] {rel} baseline pubinfo 无法解析，pubinfo 不核"
+        hard.push(format!(
+            "[baseline-lookup-miss] {rel} baseline pubinfo 无法解析，pubinfo 无法核验"
         ));
         return;
     }
@@ -630,13 +627,12 @@ fn load_naming(root: &Path) -> HashMap<String, String> {
 fn check_tasks(
     root: &Path,
     hard: &mut Vec<String>,
-    warns: &mut Vec<String>,
     records: &[serde_json::Value],
     aliases: &HashMap<String, String>,
 ) -> usize {
     let tasks_dir = root.join("tasks");
     if !tasks_dir.is_dir() {
-        warns.push(format!(
+        hard.push(format!(
             "[task-dir-missing] 任务目录不存在：{}",
             tasks_dir.to_string_lossy()
         ));
@@ -647,13 +643,13 @@ fn check_tasks(
     collect_json(&tasks_dir, &mut files);
     for fp in files {
         let Some(text) = read_text(&fp) else {
-            warns.push(format!("[task-parse-failed] {}", norm_rel(&fp, root)));
+            hard.push(format!("[task-parse-failed] {}（不可读）", norm_rel(&fp, root)));
             continue;
         };
         let rec: serde_json::Value = match serde_json::from_str(&text) {
             Ok(v) => v,
             Err(err) => {
-                warns.push(format!("[task-parse-failed] {}（{}）", norm_rel(&fp, root), err));
+                hard.push(format!("[task-parse-failed] {}（{}）", norm_rel(&fp, root), err));
                 continue;
             }
         };
@@ -793,9 +789,9 @@ fn collect_json(dir: &Path, out: &mut Vec<PathBuf>) {
     }
 }
 
-fn collect_docs(root: &Path) -> Vec<PathBuf> {
+fn collect_docs(root: &Path) -> Result<Vec<PathBuf>, String> {
     let mut docs = Vec::new();
-    fn walk(root: &Path, dir: &Path, docs: &mut Vec<PathBuf>) {
+    fn walk(root: &Path, dir: &Path, docs: &mut Vec<PathBuf>) -> Result<(), String> {
         let rel_dir = dir.strip_prefix(root).unwrap_or(Path::new(""));
         let rel_str = rel_dir.to_string_lossy().replace('\\', "/");
         let parts: Vec<&str> = if rel_str.is_empty() || rel_str == "." {
@@ -809,20 +805,19 @@ fn collect_docs(root: &Path) -> Vec<PathBuf> {
                 || rel_str.starts_with('.')
                 || parts.contains(&"target"))
         {
-            return;
+            return Ok(());
         }
         if parts.len() > 1
             && parts[0] == "zh"
             && (EXCLUDE_DIRS.contains(&parts[1]) || EXCLUDE_DIRS_EXTRA.contains(&parts[1]))
         {
-            return;
+            return Ok(());
         }
-        let Ok(entries) = fs::read_dir(dir) else {
-            return;
-        };
+        let entries = fs::read_dir(dir).map_err(|e| format!("读取目录失败 {}：{e}", dir.display()))?;
         let mut dirs = Vec::new();
         let mut files = Vec::new();
-        for e in entries.flatten() {
+        for e in entries {
+            let e = e.map_err(|e| format!("读取目录项失败 {}：{e}", dir.display()))?;
             let p = e.path();
             let name = p.file_name().unwrap_or_default().to_string_lossy().to_string();
             if p.is_dir() {
@@ -840,13 +835,14 @@ fn collect_docs(root: &Path) -> Vec<PathBuf> {
         files.sort();
         docs.extend(files);
         for d in dirs {
-            walk(root, &d, docs);
+            walk(root, &d, docs)?;
         }
+        Ok(())
     }
-    walk(root, root, &mut docs);
+    walk(root, root, &mut docs)?;
     let mut out: Vec<String> = docs.iter().map(|p| p.to_string_lossy().replace('\\', "/")).collect();
     out.sort();
-    out.into_iter().map(PathBuf::from).collect()
+    Ok(out.into_iter().map(PathBuf::from).collect())
 }
 
 fn check_one_doc(
@@ -861,7 +857,7 @@ fn check_one_doc(
 ) {
     let rel = norm_rel(fp, root);
     let Some(text) = read_text(fp) else {
-        warns.push(format!("[read-failed] {rel}"));
+        hard.push(format!("[read-failed] {rel}"));
         return;
     };
     let lines = splitlines(&text);
@@ -890,16 +886,17 @@ fn check_one_doc(
         .map(|x| x.to_string_lossy().to_string())
         .unwrap_or_default();
     let is_supp = stem.contains('.') && !rel.starts_with("en/") && !rel.starts_with("html/");
-    let rec = resolve_record(&rel, by_zh, records, warns);
     let pubinfo = check_doc(&rel, &ne, warns, is_supp, in_flight);
     if is_supp {
         // 尾节与版本钉由主词条承载
-    } else if let Some(rec) = rec {
-        check_pubinfo(&rel, pubinfo, Some(rec), hard, warns);
     } else {
-        warns.push(format!(
-            "[baseline-lookup-miss] {rel} 未能在 baseline 定位，pubinfo 不核"
-        ));
+        match resolve_record(&rel, by_zh, records) {
+            Ok(Some(rec)) => check_pubinfo(&rel, pubinfo, Some(rec), hard),
+            Ok(None) => hard.push(format!(
+                "[baseline-lookup-miss] {rel} 未能在 baseline 定位，pubinfo 无法核验"
+            )),
+            Err(e) => hard.push(e),
+        }
     }
     let mut cross_refs = HashSet::new();
     let mut en_available = false;
@@ -986,7 +983,13 @@ pub fn run(root: &Path, docs: Option<&[String]>, strict: bool) -> Envelope {
         }
         tasks_count = None;
     } else {
-        let files = collect_docs(root);
+        let files = match collect_docs(root) {
+            Ok(f) => f,
+            Err(err) => {
+                return Envelope::new("check.academic", EXIT_DATA_ERROR)
+                    .with_errors(vec![Diagnostic::error("E_DATA", err)]);
+            }
+        };
         let results: Vec<(Vec<String>, Vec<String>, Stats)> = files
             .par_iter()
             .map(|fp| {
@@ -1005,7 +1008,7 @@ pub fn run(root: &Path, docs: Option<&[String]>, strict: bool) -> Envelope {
             stats.nonentry += s.nonentry;
             stats.inflight += s.inflight;
         }
-        tasks_count = Some(check_tasks(root, &mut hard, &mut warns, &records, &load_naming(root)));
+        tasks_count = Some(check_tasks(root, &mut hard, &records, &load_naming(root)));
     }
     if strict && !warns.is_empty() {
         hard.append(&mut warns);
@@ -1100,10 +1103,36 @@ mod tests {
         let env = run(&root, None, false);
         let hard = strings(&env, "hard").join("\n");
         let warns = strings(&env, "warnings").join("\n");
-        for needle in ["biblio-missing", "scholar-tools-missing", "baseline-lookup-miss"] {
+        for needle in ["biblio-missing", "scholar-tools-missing"] {
             assert!(warns.contains(needle), "缺告警 {needle}：{warns}");
             assert!(!hard.contains(needle), "告警被误升硬：{needle}");
         }
+        // baseline 未命中属数据完整性失败：无论是否 --strict 都必须硬阻断。
+        assert!(hard.contains("baseline-lookup-miss"), "baseline 未命中须硬错误：{hard}");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn missing_tasks_dir_and_corrupt_task_json_are_hard() {
+        let root = fixture("task-integrity");
+        fs::remove_dir_all(root.join("tasks")).unwrap();
+        fs::create_dir_all(root.join("tasks/t")).unwrap();
+        fs::write(root.join("tasks/t/broken.json"), "{not json").unwrap();
+        let env = run(&root, None, false);
+        let hard = strings(&env, "hard").join("\n");
+        assert!(hard.contains("task-parse-failed"), "{hard}");
+        assert_eq!(env.exit_code, crate::EXIT_VIOLATION);
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn missing_tasks_dir_is_hard() {
+        let root = fixture("no-tasks");
+        fs::remove_dir_all(root.join("tasks")).unwrap();
+        let env = run(&root, None, false);
+        let hard = strings(&env, "hard").join("\n");
+        assert!(hard.contains("task-dir-missing"), "{hard}");
+        assert_eq!(env.exit_code, crate::EXIT_VIOLATION);
         let _ = fs::remove_dir_all(&root);
     }
 
@@ -1121,18 +1150,22 @@ mod tests {
         // 2026-12-26 `translations/` 迁移后回归：外译本原在 `baseline/xref/texts/` 下不可见，
         // 迁到根级后被遍历，257 件计入 nonentry，黄金 check_academic 红。
         let root = fixture("translations");
-        let docs_before = collect_docs(&root);
+        let docs_before = collect_docs(&root).unwrap();
         let nonentry_before = run(&root, None, false).data["stats"]["nonentry"].clone();
         let ext = root.join("translations/pt");
         fs::create_dir_all(&ext).unwrap();
         fs::write(ext.join("x--1.md"), "外部参考译文\n").unwrap();
-        assert_eq!(collect_docs(&root), docs_before, "translations/ 不得进入遍历面");
+        assert_eq!(
+            collect_docs(&root).unwrap(),
+            docs_before,
+            "translations/ 不得进入遍历面"
+        );
         assert_eq!(run(&root, None, false).data["stats"]["nonentry"], nonentry_before);
         // 对照：未登记的根级目录仍被遍历，排除表不是无差别放宽。
         let other = root.join("unregistered-dir");
         fs::create_dir_all(&other).unwrap();
         fs::write(other.join("y.md"), "# 标题\n\n正文\n").unwrap();
-        assert_eq!(collect_docs(&root).len(), docs_before.len() + 1);
+        assert_eq!(collect_docs(&root).unwrap().len(), docs_before.len() + 1);
         let _ = fs::remove_dir_all(&root);
     }
 
@@ -1141,7 +1174,7 @@ mod tests {
         // A-15 回归：`sep-core/SUPPLY-CHAIN.md`、`journal/README.md` 等非词条容器文档
         // 曾进入遍历面，被当 entry 统计并产词条级告警，`--strict` 因此变红。
         let root = fixture("containers");
-        let docs_before = collect_docs(&root);
+        let docs_before = collect_docs(&root).unwrap();
         let stats_before = run(&root, None, false).data["stats"].clone();
         let body = "# 非词条说明\n\n".to_string() + &"正文行。\n".repeat(12);
         for (dir, name) in [
@@ -1153,7 +1186,7 @@ mod tests {
             fs::create_dir_all(&d).unwrap();
             fs::write(d.join(name), &body).unwrap();
         }
-        assert_eq!(collect_docs(&root), docs_before, "非词条容器不得进入遍历面");
+        assert_eq!(collect_docs(&root).unwrap(), docs_before, "非词条容器不得进入遍历面");
         assert_eq!(run(&root, None, false).data["stats"], stats_before);
         let _ = fs::remove_dir_all(&root);
     }
