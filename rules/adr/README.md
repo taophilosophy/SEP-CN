@@ -197,3 +197,4 @@
 | [0161](0161-审计第一批残余收口与style体例门接入.md) | 审计第一批残余收口（SEP-037／004／051／054／055／012）：`style --all` 入 `--all`／CI；退出码裸字面清零并加静态测试；`check_archive` IO fail-closed 与 `sep check netbuild` 4 周机检；clean IO 不静默；`trim-paths`＋`SOURCE_DATE_EPOCH`＋CI host 断言；`cargo-deny` 0.22.3、`DEPENDENCIES.md` 归 `sep-core/`、`cargo deny check bans` 判据 | accepted |
 | [0161](0161-方法论v3.4.0参考副本同步.md) | 方法论 v3.4.0 参考副本同步：登记册 75→78（新增 lang.plural-men／lang.existential-sentence／lang.successfully-adverb）；AI-033～038 高基线连接词移出词表并转背景说明；独立 AI 味检测规格章入参考层；references／assets 与源仓逐字节一致，不新增宿主门禁 | accepted |
 | [0162](0162-task-reopen与clear两步组合契约对齐.md) | task reopen 与 task clear 两步组合契约对齐：现行 Rust CLI 无 --clear 旗标，统一活跃文档与 contracts/cli.md 为 reopen＋task clear 两步；仅 T6 置空，对齐 ADR-0151 分级 | accepted |
+| [0163](0163-密度基线清零与未舍入密度判定.md) | 密度基线两条存量清零与未舍入密度判定：axiom-choice 与 japanese-aesthetics 回源语义整改至远低于 6.0/千 units 并移出基线；判定与棘轮比较改用未舍入原值；done 状态不改、任务顶层 evidence 补记单审凭证 | accepted |

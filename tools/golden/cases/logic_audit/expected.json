@@ -349,7 +349,7 @@
     "path": "zh/a/axiom-choice.md",
     "slug": "axiom-choice",
     "sentences": 279,
-    "candidates": 9,
+    "candidates": 10,
     "samples": [
      {
       "rule": "L-3/4 scope",
@@ -360,7 +360,7 @@
       "en_block": 5,
       "zh_block": 5,
       "en": "To see the connection between the idea of a maximal element and *AC*, let us return to the…",
-      "zh": "要看出极大元概念与 *AC* 之间的联系，让我们回到后者用索引集表述的形式 **AC2**。据此，假定给定一个由非空集构成的索引集族 我们称这样一个函数 为 上的一个 **潜在选择…",
+      "zh": "要看出极大元概念与 *AC* 之间的联系，让我们回到后者用索引集表述的形式 **AC2**。据此，假定给定由非空集构成的索引集族 定义 上的 **潜在选择函数** 为这样的函数 ：…",
       "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
      },
      {
@@ -372,7 +372,18 @@
       "en_count": 1,
       "zh_count": 0,
       "en": "To see the connection between the idea of a maximal element and *AC*, …",
-      "zh": "要看出极大元概念与 *AC* 之间的联系，让我们回到后者用索引集表述的形式 **AC2**。据此，假定给定一个由非空集构成的索引集族 我们称…"
+      "zh": "要看出极大元概念与 *AC* 之间的联系，让我们回到后者用索引集表述的形式 **AC2**。据此，假定给定由非空集构成的索引集族 定义 上的…"
+     },
+     {
+      "rule": "L-3/4/5/6",
+      "op": "no",
+      "sec": "## 3. Maximal Principles and Zorn’s Lemma",
+      "en_block": 11,
+      "zh_block": 11,
+      "en_count": 1,
+      "zh_count": 0,
+      "en": "Why is Zorn’s Lemma plausible? Here is an informal argument. Given a n…",
+      "zh": "佐恩引理为何可信？下面给出非正式论证。给定非空归纳偏序集 ，任取 的元素 。若 是极大元，就此打住。否则另取元素 ；若 是极大元，就此打住。…"
      },
      {
       "rule": "L-3/4/5/6",
@@ -383,7 +394,7 @@
       "en_count": 1,
       "zh_count": 0,
       "en": "Why is Zorn’s Lemma plausible? Here is an informal argument. Given a n…",
-      "zh": "佐恩引理为何可信？这里给出一个非正式的论证。给定非空归纳偏序集 ，任取 的一个元素 。若 是极大元，就此打住。否则取一个元素 ；若 是极大元…"
+      "zh": "佐恩引理为何可信？下面给出非正式论证。给定非空归纳偏序集 ，任取 的元素 。若 是极大元，就此打住。否则另取元素 ；若 是极大元，就此打住。…"
      },
      {
       "rule": "L-3/4 scope",
@@ -439,7 +450,7 @@
       "en_count": 2,
       "zh_count": 0,
       "en": "It is then easy to show that a subset is detachable if and only if it …",
-      "zh": "于是不难证明：一个子集可分离，当且仅当它有指示映射。"
+      "zh": "于是不难证明：任一子集可分离，当且仅当它有指示映射。"
      },
      {
       "rule": "align",
@@ -1238,8 +1249,8 @@
    {
     "path": "zh/j/japanese-aesthetics.md",
     "slug": "japanese-aesthetics",
-    "sentences": 376,
-    "candidates": 13,
+    "sentences": 378,
+    "candidates": 14,
     "samples": [
      {
       "rule": "L-3/4/5/6",
@@ -1283,7 +1294,7 @@
       "en_count": 1,
       "zh_count": 0,
       "en": "The films of Ozu Yasujirō, who is often thought to be the most “Japane…",
-      "zh": "小津安二郎常被视为最具“日本性”的日本电影导演，他的电影是一系列传达物哀的练习。Stanley Cavell 的观察——“电影让我们回到并延…"
+      "zh": "小津安二郎常被视为最具“日本性”的日本电影导演，他的电影是一系列传达物哀的练习。Stanley Cavell 关于“电影让我们回到并延展了最…"
      },
      {
       "rule": "L-3/4/5/6",
@@ -1305,7 +1316,7 @@
       "en_block": 5,
       "zh_block": 5,
       "en": "In the *Nampōroku* (1690), a record of sayings by the tea master Sen no Rikyū, we read: “I…",
-      "zh": "在《南方录》（Nampōroku，1690）——一部记录茶道大师千利休言说的书——中，我们读到：“在小[茶]室中，每一件器具都宜略有不足。有人稍见器物有损便不喜欢；这种态度表明完全…",
+      "zh": "《南方录》（Nampōroku，1690）是一部记录茶道大师千利休言说的书，其中写道：“在小[茶]室中，每一件器具都宜略有不足。有人稍见器物有损便不喜欢；这种态度表明完全缺乏理解。…",
       "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
      },
      {
@@ -1317,7 +1328,7 @@
       "en_count": 2,
       "zh_count": 1,
       "en": "Contrasting with the colorful beauty of the blossoms, the more subdued…",
-      "zh": "与花丛的绚丽之美形成对比，柏树更为含蓄的优雅——无疑比看见它的人更古老，却同样孤寂——典型地体现了寂的诗意情调。"
+      "zh": "与花丛的绚丽之美形成对比，柏树更为含蓄的优雅（无疑比看见它的人更古老，却同样孤寂）典型地体现了寂的诗意情调。"
      },
      {
       "rule": "L-3/4/5/6",
@@ -1351,6 +1362,17 @@
       "zh_count": 0,
       "en": "This passage instantiates a general feature of East-Asian culture, whi…",
       "zh": "这段话体现了东亚文化的一个普遍特征：它偏爱暗示，而非明说与完整。幽玄并不像有时人们所设想的那样，与超越此世的另一个世界相关，而是与我们所在世…"
+     },
+     {
+      "rule": "L-3/4/5/6",
+      "op": "should",
+      "sec": "## 7. *Yūgen* and Landscape Painting",
+      "en_block": 3,
+      "zh_block": 3,
+      "en_count": 1,
+      "zh_count": 0,
+      "en": "Intriguing features of Japanese aesthetics are revealed through the ar…",
+      "zh": "雪舟等杨的艺术实践及其最著名的作品，即 1495 年所谓“泼墨山水”（Haboku Sansui，字面意为“破墨山水”），揭示了日本美学一些…"
      },
      {
       "rule": "L-3/4 scope",

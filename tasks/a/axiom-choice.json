@@ -201,5 +201,8 @@
   "scope_files": [
     "en/a/axiom-choice.md",
     "en/a/axiom-choice.choice-and-type-theory.md"
+  ],
+  "evidence": [
+    "2027-01-01 密度硬门存量整改（specs/097-density-baseline-clearance，ADR-0163）：按 rules/02“一个”语义节制，对正文 123 处“一个”逐处回 en/a/axiom-choice.md 源句审读并重写填充冠词句法（共 99 处区间改写＋4 处 ∃ 显化微调，保留“恰有一个”“至少含有一个”“可不止一个”等真实数量用法，未做任何全局机械替换）；yige 123→5（yige_per_1000 11.53→0.48，units 10477），dash_per_1000=2.48；定点 sep check style / pairs --gate / terms --docs / math-zh --strict / academic --docs --strict 全部 exit 0。state 与 steps 未改（遵 ADR-0054 不自行推进 sg-03；叙述凭证按 tasks/README.md:13 补写于顶层 evidence）；审校形态为主代理单审（方法与局限已记，承 ADR-0103 双审豁免），不宣称已完成独立人审或新终审。逐处前后对照与机检凭证见 specs/097-density-baseline-clearance/results/axiom-choice-yige.md。"
   ]
 }

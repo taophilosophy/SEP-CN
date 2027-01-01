@@ -53,6 +53,10 @@ pub struct Metrics {
     pub over_yige: bool,
     pub over_threshold: bool,
     pub suppressed: bool,
+    #[serde(skip)]
+    raw_dash_per_1000: f64,
+    #[serde(skip)]
+    raw_yige_per_1000: f64,
 }
 
 #[derive(Debug, Default, Clone, Copy)]
@@ -148,16 +152,18 @@ fn measure_file(root: &Path, path: &Path) -> Result<Metrics, String> {
     let text = fs::read_to_string(path).map_err(|e| format!("读文件失败：{}：{e}", path.display()))?;
     let counts = measure_text(&text);
     let total_dash = counts.dash2 + counts.dash1;
-    let per_1000 = if counts.units > 0 {
-        round2(total_dash as f64 * 1000.0 / counts.units as f64)
+    let raw_dash_per_1000 = if counts.units > 0 {
+        total_dash as f64 * 1000.0 / counts.units as f64
     } else {
         0.0
     };
-    let yige_per_1000 = if counts.units > 0 {
-        round2(counts.yige as f64 * 1000.0 / counts.units as f64)
+    let raw_yige_per_1000 = if counts.units > 0 {
+        counts.yige as f64 * 1000.0 / counts.units as f64
     } else {
         0.0
     };
+    let per_1000 = round2(raw_dash_per_1000);
+    let yige_per_1000 = round2(raw_yige_per_1000);
     let rel = path
         .strip_prefix(root)
         .map(|p| p.to_string_lossy().replace('\\', "/"))
@@ -175,6 +181,8 @@ fn measure_file(root: &Path, path: &Path) -> Result<Metrics, String> {
         over_yige: false,
         over_threshold: false,
         suppressed: false,
+        raw_dash_per_1000,
+        raw_yige_per_1000,
     })
 }
 
@@ -278,8 +286,8 @@ pub fn run(root: &Path, paths: &[String], all: bool, registry: Option<&str>, min
     for target in &targets {
         match measure_file(root, target) {
             Ok(mut metrics) => {
-                metrics.over_dash = metrics.units >= min_units && metrics.per_1000 > dash_threshold;
-                metrics.over_yige = metrics.units >= min_units && metrics.yige_per_1000 > yige_threshold;
+                metrics.over_dash = metrics.units >= min_units && metrics.raw_dash_per_1000 > dash_threshold;
+                metrics.over_yige = metrics.units >= min_units && metrics.raw_yige_per_1000 > yige_threshold;
                 metrics.over_threshold = metrics.over_dash || metrics.over_yige;
                 files.push(metrics);
             }
@@ -302,11 +310,11 @@ pub fn run(root: &Path, paths: &[String], all: bool, registry: Option<&str>, min
         let dash_suppressed = metrics.over_dash
             && entry
                 .and_then(|b| b.dash)
-                .is_some_and(|ceiling| metrics.per_1000 <= ceiling);
+                .is_some_and(|ceiling| metrics.raw_dash_per_1000 <= ceiling);
         let yige_suppressed = metrics.over_yige
             && entry
                 .and_then(|b| b.yige)
-                .is_some_and(|ceiling| metrics.yige_per_1000 <= ceiling);
+                .is_some_and(|ceiling| metrics.raw_yige_per_1000 <= ceiling);
         metrics.suppressed = metrics.over_threshold
             && (!metrics.over_dash || dash_suppressed)
             && (!metrics.over_yige || yige_suppressed);
@@ -330,8 +338,8 @@ pub fn run(root: &Path, paths: &[String], all: bool, registry: Option<&str>, min
                 errors.push(Diagnostic::error(
                     "E_DASH_DENSITY",
                     format!(
-                        "{} 破折号密度 {:.2}/千 units 超过硬上限 {:.2}（规则 {DASH_RULE}）",
-                        metrics.path, metrics.per_1000, dash_threshold
+                        "{} 破折号密度 {:.3}/千 units 超过硬上限 {:.3}（规则 {DASH_RULE}）",
+                        metrics.path, metrics.raw_dash_per_1000, dash_threshold
                     ),
                 ));
             }
@@ -356,8 +364,8 @@ pub fn run(root: &Path, paths: &[String], all: bool, registry: Option<&str>, min
                 errors.push(Diagnostic::error(
                     "E_YIGE_DENSITY",
                     format!(
-                        "{} 量词“一个”密度 {:.2}/千 units 超过硬上限 {:.2}（规则 {YIGE_RULE}）",
-                        metrics.path, metrics.yige_per_1000, yige_threshold
+                        "{} 量词“一个”密度 {:.3}/千 units 超过硬上限 {:.3}（规则 {YIGE_RULE}）",
+                        metrics.path, metrics.raw_yige_per_1000, yige_threshold
                     ),
                 ));
             }
@@ -512,5 +520,60 @@ mod tests {
         assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
         assert_eq!(env.data["files_scanned"], serde_json::json!(1));
         let _ = fs::remove_dir_all(&root);
+    }
+    #[test]
+    fn threshold_and_ratchet_use_unrounded_ratio() {
+        // 12 个“——”配到恰好 units=1999：原始密度=12000/1999≈6.003，round2 显示为 6.0。
+        let mut body = String::from("# 标题\n\n");
+        for _ in 0..12 {
+            body.push_str("——汉");
+        }
+        while measure_text(&body).units < 1999 {
+            body.push('汉');
+        }
+        body.push('\n');
+        assert_eq!(measure_text(&body).dash2, 12);
+        assert_eq!(measure_text(&body).units, 1999);
+        let root = fixture("raw-over", &body, REGISTRY, None);
+        let env = run(&root, &["zh/a/sample.md".to_string()], false, None, 500);
+        assert_eq!(env.data["files"][0]["per_1000"], serde_json::json!(6.0));
+        assert_eq!(
+            env.exit_code, EXIT_VIOLATION,
+            "原始密度超 6.0 不得因四舍五入放行：{env:?}"
+        );
+        assert!(env.errors.iter().any(|e| e.code == "E_DASH_DENSITY"));
+
+        // 恰为 6.0（12000/2000）按 > 阈值规则放行。
+        let mut exact_eq = String::from("# 标题\n\n");
+        for _ in 0..12 {
+            exact_eq.push_str("——汉");
+        }
+        while measure_text(&exact_eq).units < 2000 {
+            exact_eq.push('汉');
+        }
+        exact_eq.push('\n');
+        assert_eq!(measure_text(&exact_eq).dash2, 12);
+        assert_eq!(measure_text(&exact_eq).units, 2000);
+        let root_eq = fixture("raw-eq", &exact_eq, REGISTRY, None);
+        let env_eq = run(&root_eq, &["zh/a/sample.md".to_string()], false, None, 500);
+        assert_eq!(env_eq.data["files"][0]["dash2"], serde_json::json!(12));
+        assert_eq!(env_eq.exit_code, EXIT_OK, "恰等于 6.0 应放行：{env_eq:?}");
+
+        // 棘轮比较同样按未舍入值：上限写 6.001，原值 6.003 不应被压制。
+        let root_ratchet = fixture(
+            "raw-ratchet",
+            &body,
+            REGISTRY,
+            Some(
+                r#"{"schema":"sep-cn-density-baseline/1","entries":[{"path":"zh/a/sample.md","dash_per_1000":6.001}]}"#,
+            ),
+        );
+        let env_r = run(&root_ratchet, &["zh/a/sample.md".to_string()], false, None, 500);
+        assert_eq!(env_r.exit_code, EXIT_VIOLATION, "超过棘轮原值上限不得压制：{env_r:?}");
+        assert!(env_r.data["baseline_suppressed"].as_array().is_some_and(Vec::is_empty));
+
+        let _ = fs::remove_dir_all(&root);
+        let _ = fs::remove_dir_all(&root_eq);
+        let _ = fs::remove_dir_all(&root_ratchet);
     }
 }

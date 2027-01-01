@@ -2,17 +2,6 @@
  "schema": "sep-cn-density-baseline/1",
  "adr": "ADR-0160",
  "updated": "2027-01-01",
- "note": "密度独立硬门（破折号与量词“一个”各 6.0/千 units，units ≥ 500）的既有存量棘轮：仅允许持平或下降；新增违规或数值上升即失败；存量须按 rules/02 回源整句重译（破折号）或语义改写（“一个”）后从本表移除。",
- "entries": [
-  {
-   "path": "zh/a/axiom-choice.md",
-   "yige_per_1000": 11.53,
-   "reason": "2027-01-01 既有完整译文存量（specs/096 基线登记）；待语义改写后移除"
-  },
-  {
-   "path": "zh/j/japanese-aesthetics.md",
-   "dash_per_1000": 6.21,
-   "reason": "2027-01-01 既有完整译文存量（specs/096 基线登记）；待按 punct.dash.repair 回源整句重译后移除"
-  }
- ]
+ "note": "密度独立硬门（破折号与量词“一个”各 6.0/千 units，units ≥ 500）的存量棘轮：仅允许持平或下降；新增违规或数值上升即失败。初始两项存量（axiom-choice yige 11.53、japanese-aesthetics dash 6.21）已于 2027-01-01 完成回源语义整改并移出本表（证据 specs/097-density-baseline-clearance/）；当前基线为空。",
+ "entries": []
 }

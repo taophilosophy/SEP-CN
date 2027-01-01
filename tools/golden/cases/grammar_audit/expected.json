@@ -76,28 +76,29 @@
     "slug": "axiom-choice",
     "issues": 7,
     "by_rule": {
-     "G-11": 7
+     "G-10": 1,
+     "G-11": 6
     },
     "samples": [
      {
-      "rule": "G-11",
+      "rule": "G-10",
       "layer": 2,
-      "line": 15,
-      "detail": "“的”连用或密度过高：举一个很简单的例子：令  为  的非空子集构成的族，即 ",
+      "line": 55,
+      "detail": "弱动词（进行/作出/加以/予以+名词）：在他们看来，数学对象只有能以唯一刻画它的方式加以定义，才能被断言存在",
       "verdict": "pending"
      },
      {
       "rule": "G-11",
       "layer": 2,
       "line": 87,
-      "detail": "“的”连用或密度过高：现在设  被划分成一个（必然无限的）由彼此不交的对组成的族 ",
+      "detail": "“的”连用或密度过高：现在设  被划分成由彼此不交的对组成的（必然无限的）族 ",
       "verdict": "pending"
      },
      {
       "rule": "G-11",
       "layer": 2,
       "line": 89,
-      "detail": "“的”连用或密度过高：这里的要点在于：对定义在  上的对称函数 ，存在一个有限的、由  中的对组成的表",
+      "detail": "“的”连用或密度过高：这里的要点在于：对定义在  上的对称函数 ，总存在由  中的对组成的有限表 ，固",
       "verdict": "pending"
      },
      {
@@ -352,11 +353,26 @@
    {
     "path": "zh/j/japanese-aesthetics.md",
     "slug": "japanese-aesthetics",
-    "issues": 22,
+    "issues": 24,
     "by_rule": {
+     "G-11": 2,
      "G-19": 22
     },
     "samples": [
+     {
+      "rule": "G-11",
+      "layer": 2,
+      "line": 121,
+      "detail": "“的”连用或密度过高：它与更大、更耀眼的金阁之间的对照发人深省：金阁的金箔覆层赋予它一种颇为不同（且明",
+      "verdict": "pending"
+     },
+     {
+      "rule": "G-11",
+      "layer": 2,
+      "line": 206,
+      "detail": "“的”连用或密度过高：作为（亨利·大卫·梭罗所谓）大地“伟大的中心生命”之一，岩石的生命在与我们颇为不",
+      "verdict": "pending"
+     },
      {
       "rule": "G-19",
       "layer": 3,
@@ -389,20 +405,6 @@
       "rule": "G-19",
       "layer": 3,
       "line": 21,
-      "detail": "待定形日源词：物哀",
-      "verdict": "pending"
-     },
-     {
-      "rule": "G-19",
-      "layer": 3,
-      "line": 31,
-      "detail": "待定形日源词：物哀",
-      "verdict": "pending"
-     },
-     {
-      "rule": "G-19",
-      "layer": 3,
-      "line": 31,
       "detail": "待定形日源词：物哀",
       "verdict": "pending"
      },
