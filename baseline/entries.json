@@ -16229,10 +16229,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/b/branching-time.md",
-        "sha256": "072b98f7332944ac5cc3a7ccc4e62626fa314f369a05a456d56bd6ae8666252e",
+        "sha256": "390e8170df6f5e5f86a2c2e9ff4f31964a33415510e51da53f9713c69c0a534b",
         "source_sha256": "d3f5f66107a5e51bcd227f9f13aafe117840120bd6f3d49f9c2d974f7c962c10",
-        "converted_at": "2026-12-30T23:40:15Z",
-        "cite_markers": 215,
+        "converted_at": "2027-01-01T08:24:39Z",
+        "cite_markers": 209,
         "cite_defs": 136,
         "supplements": [
           "branching-time.figdesc.md"
@@ -95991,9 +95991,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/m/meinong.md",
-        "sha256": "f814d51052cfdb3c4c0999d0606b0a5ddd3cbbe4857139da7494819894ea3afc",
+        "sha256": "91d4956ce1ffeaadb79f700512f77d04df1bc6cdb8a089a70c40f358c38d150a",
         "source_sha256": "7947f150936e8697047afa2dc23d0a16e3a575895e5e75d5a5ab06816590da6a",
-        "converted_at": "2026-12-30T23:40:54Z",
+        "converted_at": "2027-01-01T08:24:08Z",
         "cite_markers": 50,
         "cite_defs": 146,
         "supplements": [
@@ -104586,9 +104586,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/n/neo-kantianism.md",
-        "sha256": "09a6ca6ebfd0f04ddc450ef01e558f063534bbb99ac8d438bd24a78b6ca06327",
+        "sha256": "74b78d4867e14950883d9c33bfb014331d8fd5481f638077894116e1d163777e",
         "source_sha256": "154d6d4dbd56fc7406758a26381858723bc579a2cfde2554197d6a5c4cd5bba5",
-        "converted_at": "2026-12-30T23:40:58Z",
+        "converted_at": "2027-01-01T08:24:39Z",
         "cite_markers": 174,
         "cite_defs": 193,
         "supplements": [
@@ -116642,9 +116642,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/p/polqar.md",
-        "sha256": "0947c011c6d33ac23b1429c16df728d5cf001fc4566ad3d783f4522b246df19f",
+        "sha256": "8ac7ebcf54c8f2a65a12e7e2dfc0facc69891afef1f7dd7308ede13da04e9bb3",
         "source_sha256": "e770a3f3a051142ae2cf09e4dd7e12624c17c54afaa07fb053e046e023c7c48b",
-        "converted_at": "2026-12-30T23:41:06Z",
+        "converted_at": "2027-01-01T08:24:40Z",
         "cite_markers": 5,
         "cite_defs": 70,
         "supplements": [],
@@ -156219,5 +156219,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-31T00:27:22Z"
+  "updated_at": "2027-01-01T08:24:40Z"
 }

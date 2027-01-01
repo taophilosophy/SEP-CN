@@ -3602,7 +3602,7 @@
     "path": "zh/c/common-knowledge.rubinsteinsproof.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 35（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 42（偏差超 10%）"
    },
    {
     "path": "zh/c/communitarianism.md",
@@ -22442,14 +22442,27 @@
   "gate": {
    "hard_in_scope": 0,
    "out_of_scope_warn": 0,
+   "unverifiable_task": 0,
    "scope_states": [
     "rv-01_checked",
     "rv-02_checked",
+    "rv-03_checked",
+    "rv-04_checked",
+    "rv-05_checked",
+    "rv-06_checked",
+    "rv-07_checked",
+    "rv-08_checked",
     "rv-09_checked",
     "sg-01_checked",
     "sg-02_checked",
     "sg-03_checked",
     "done"
+   ],
+   "pre_gate_states": [
+    "ex-04_checked",
+    "tr-02_checked",
+    "tr-03_checked",
+    "tr-04_checked"
    ]
   }
  }
