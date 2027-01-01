@@ -1,0 +1,9 @@
+﻿seq	slug	dim	verdict	old	new	basis	evidence	user_ruling
+42	aristotle-noncontradiction	title	CHANGE	亚里士多德的矛盾律	亚里士多德论不矛盾律	SEP H1 “Aristotle on Non-contradiction”；terms.tbx principle of non-contradiction＝不矛盾律；同组 aristotle-causality＝亚里士多德论因果性	题名自释+PP映射+联网查证	批准（二选一裁定：取“不矛盾律”，合术语表）
+57	diodorus-cronus	title	CHANGE	卡里亚雅苏斯的狄奥多罗斯	狄奥多罗斯·克罗诺斯	SEP H1 “Diodorus Cronus”；正文：生于卡里亚 Iasos，Cronus 承自其师 Apollonius Cronus 之绰号；人名表主形并注“勿以出生地替代”	题名自释+PP映射+联网查证	批准
+75	galen	title	CHANGE	克劳迪亚斯·盖伦	盖伦	SEP H1 “Galen”，首句 “Galen (Galēnos, 129–c. 200 CE)”，全文不用 Claudius Galenus；人名表主形“盖伦”	题名自释+PP映射+联网查证	批准
+117	aquinas-moral-political	title	CHANGE	托马斯·阿奎那的伦理学、政治哲学和法哲学	阿奎那的道德、政治与法律哲学	SEP H1 “Aquinas’ Moral, Political, and Legal Philosophy”；商务印书馆 2016 吴彦编译菲尼斯《自然法理论》首篇中译题	题名自释+PP映射+联网查证	批准
+185	practical-reason-med	title	CHANGE	中世纪的实践理性	中世纪的实践理性理论	SEP H1 “Medieval Theories of Practical Reason”；同组 181–184 均作“…理论”；别名行同步	题名自释+PP映射+联网查证	批准
+332	montesquieu	title	CHANGE	夏尔·路易·德·塞贡达，拉布雷德与孟德斯鸠男爵	孟德斯鸠男爵（夏尔·路易·德·塞孔达）	SEP H1 “Baron de Montesquieu, Charles-Louis de Secondat”；商务印书馆许明龙译本作者介绍“又译夏尔·德·塞孔达·孟德斯鸠”	题名自释+PP映射+联网查证	批准（并改人名表塞贡达→塞孔达）
+160	dietrich-freiberg	cls	MOVE	西方哲学史 > 中世纪哲学 > 中世纪晚期 > 德意志神秘主义 > 莱茵兰神秘主义	西方哲学史 > 中世纪哲学 > 中世纪晚期 > 科隆学派	SEP 首段：Cologne School / German Dominican School（与 Ulrich of Strasbourg、Eckhart、Berthold of Moosburg 同列）；全文未以神秘主义者定位	本地摘要+相关条目+PP映射+联网查证	批准（采用方案 A：新设“科隆学派”节）
+163	john-italos	cls	MOVE	西方哲学史 > 中世纪哲学 > 拜占庭哲学 > 拜占庭亚里士多德主义	西方哲学史 > 中世纪哲学 > 拜占庭哲学 > 拜占庭新柏拉图主义	SEP 专条：“coherent and eclectic Christian Platonism”“as a Platonist”“Italos’ (Neo-)Platonism”；Related Entries 含 Neoplatonism、Plotinus、Porphyry、Proclus	题名自释+PP映射+联网查证	批准

@@ -1,0 +1,40 @@
+# specs/095 执行日志
+
+## 2027-01-01 立项与基点
+
+- 用户 18:11 重发 2026-12-31 的同一指令；仓库现状：091 已于 2027-01-01 06:34 完成（提交 7ca6bdc0／412b8945／c25ec541／58ca8c9c，spec 状态「已完成」，门禁 33/33）。
+- 开工：`sep sync pull`（fast-forward 到 `604e1c84`：复核续修九）；`git status` 干净；远程 CI 对 `604e1c84` 全绿（Rust 内核／门禁矩阵等）。
+- 本机 `state/sep.exe` 构建于 16:19，落后于 HEAD（17:40 提交）→ 本机 `sep check --all` 一度 32/33（golden check_prose 红，属旧二进制），已按 HEAD 后台重建 `cargo build --release --locked`（构建中）。
+- 用户提问环节选定：**新一轮独立全量复评**（新立 095 卡；不看 091 结论，以 091 写回后的现状为被评对象，独立重评 1877 条，再与 091 对照出漏网与误判；先报后改）。
+- 用户 18:24 追加裁定（原话）：“允许多个子代理，且必须逐个联网查询”——当轮子代理授权（ADR-0034／ADR-0153）：多个子代理并行、只读评估、逐条联网；只写 `state/095/slices/`，主代理核验并账。
+
+## 2027-01-01 工具与队列
+
+- `sep catalog mulu-audit queue --out state/095 --batch-size 100`：1877 条 → 19 批（queue-b01..19.tsv）＋ mech.tsv（277 行：pp_major_h1 256／pp_missing 15／authors_catalog 6）。
+- 扩展扫描（本地脚本 `state/095/scan.py`，不入库）：
+  - 作者栏 vs authors_en（规范化“名 姓”后）：差异 3（seq 30 authors_en 空；769 Sanchez, Jr.；1461 Ásta 单名式）。
+  - 题名与术语表主形候选（suspect_term.tsv）：554 条（含大量误命中，待筛）。
+  - 非史区 H1 的 pp_minor→H2 映射不一致（suspect_minor.tsv）：217 条（多为本地细分差异，待人工判）。
+  - 作者命中人名表 421 人次；未命中 2262（多数为无汉名的合著者，待核）。
+- 切片：`state/095/q20/q20-01..94.tsv`（20 条/片）；人名切片 `state/095/n20/n20-01..16.tsv`（20 人/片，315 位作者）。
+- 提示词模板：`results/prompt-slice.md`（条目切片）、`results/prompt-names.md`（人名切片）。
+
+## 2027-01-01 子代理派发
+
+- 试金石：`sq20-01`（seq 1–20）先行，人工核读质量后放量。授权原句见上。
+- 可写面：`state/095/slices/sq20-NN/`、`state/095/slices/n20-NN/`；禁止面：其余全部（含 `state/091/`、`specs/091-mulu-full-audit/`）。
+- 验收：`sep catalog mulu-audit verify state/095/slices/sq20-NN --input state/095/q20/q20-NN.tsv`；人名切片主代理脚本核对。
+
+## 2027-01-01 切片进度与 091 对照口径
+
+- 机检：`sep catalog mulu-audit verify` 对 `sq20-01..30` 全通过（30 片／600 条，`bad_rows=0`）；用户 20:07 所述 12 片（01–10、17–18，240 条）已扩展为 30 片。人名切片 `n20` 尚未派发（16 片待办）。
+- **091 对照口径修正**：091 写回时迁移 11 条条目（如 ammonius/simplicius、modality-medieval 等），当前 `mu-lu-s` 的 seq 相对 091 台账已漂移（实测 69 条 seq 错位，如当前 seq 160 dietrich-freiberg 在 091 台账为 seq 161，当前 163 john-italos 在 091 为 164，当前 172 demonstration-medieval 在 091 为 174，当前 332 montesquieu 与 091 同）。`state/095/post.py` 的 seq 对齐已改为 **slug 对齐**；候选清单 `state/095/candidates-1-30.tsv`（29 条维度候选）按 slug 对照 091。
+- 12 片（01–10、17–18）共 12 条非 KEEP 候选（全部 091 判 KEEP）：title CHANGE 6（42／57／75／117／185／332）、title HOLD 4（10／18／89／172）、cls HOLD 1（160）、cls MOVE 1（163）。已独立联网复核，逐条呈报用户待裁（先报后改，未写库）。
+- 30 片新增候选 17 条（209／210／211／254／256／261／269／277／282／390／418／437／448／493／497／521／555），待第一轮 12 条处置后逐条呈报。
+
+## 2027-01-01 第一批 12 条呈报与写回（用户批准）
+
+- 用户 20:30 裁定（原话）：“亚里士多德论不矛盾律还是亚里士多德论无矛盾律 ，其他的全部批准。”→ 42 取“不矛盾律”（合 terms.tbx principle of non-contradiction＝不矛盾律；无矛盾律仅见 mu-lu-s 节注，未入表），其余 11 条按主代理建议全部批准：6 改题名（42／57／75／117／185／332）、163 MOVE 至拜占庭新柏拉图主义、160 采用方案 A 在“中世纪晚期”下新设“科隆学派”节；10／18／89／172 维持现状。
+- 写回：`zh/mu-lu-s.md`（6 题名＋2 分类迁移＋新节“科隆学派”＋删空节“莱茵兰神秘主义”）；`zh/SUMMARY.md`（6 题名＋别名行“实践理性——见中世纪的实践理性理论”）；词条 H1 6 件（a/aristotle-noncontradiction、d/diodorus-cronus、g/galen、a/aquinas-moral-political、p/practical-reason-med、m/montesquieu）；人名表 2 条（Diodorus Cronus 主形备注删旧题名；Montesquieu 塞贡达→塞孔达）走 `sep termbase set --kind persons`＋`sep termbase render --kind persons`；`sep catalog build-mulu` 重建 `baseline/mulu-map.json`。
+- 记录：`results/changes-batch1.tsv`（8 条变动）。
+- 门禁：按 HEAD（54ca4696）重建 `sep-core/target/release/sep.exe` 并复制 `state/sep.exe`；`sep check --all` 34/34 通过（含 golden，91.1 s）；`sep check mulu` hard_errors 0、title_diff 空、empty_sections 空；`sep check summary` hard 0、h1_mismatch 空、alias_fragments 空；`sep check toc-titles` 0 硬错；`sep check terms` exit 0。
