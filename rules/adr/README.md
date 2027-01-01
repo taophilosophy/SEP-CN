@@ -187,3 +187,6 @@
 | [0151](0151-上游变更分级与处置限度.md) | 上游变更分级与处置限度（T1 格式／T2 元数据／T3 链接／T4 字词／T5 段节／T6 全量＋目录事件＋附属件 F；修订 ADR-0050 决策 1、ADR-0051 分类表；CI 同步） | accepted |
 | [0152](0152-WIP补遗审计整改与rust-live撤回.md) | WIP 补遗审计整改：撤回 `rust-live` 的 `--all`／CI 矩阵接线（保留独立子命令）；恢复 `relations` 多义发现器召回；`i_c_writeplan.js` 支持 `--date=`；参考副本去 Python 以过零 Python 门禁 | accepted |
 | [0153](0153-子代理授权治理与切片校验修订.md) | 子代理授权治理与切片校验修订（修订 ADR-0034／0136／0138：单一事实源、073 到期程序与门禁、个数不限＋资源自适应调度、派发登记、切片契约与 Rust 校验器、`state/` 写面收口与边界审计、核对强度统一） | accepted |
+| [0154](0154-方法论v3.1.0参考副本同步与检查器契约对齐.md) | 方法论 v3.1.0 参考副本同步与检查器契约对齐（参考副本升至 v3.1.0：检查器扩展与退出码／JSON 对齐、账本 v3、LLM 评判与 QE 规范、证据登记册、标准条款照录、提示词与词表；移除 AI 披露与登记条款；不含 scripts／tests，文档 Python 调用改为指向源仓） | accepted |
+| [0155](0155-方法论v3.2.0规则登记册与密度阈值归一.md) | 方法论 v3.2.0 规则登记册与密度阈值归一（新增 rule-registry.json 与派生 07-rule-registry.md；破折号族归一为 punct.dash.form／function／density／repair；6/千字为 punct.dash.density 默认 info 级复核线；新增 M-42 与 yige_per_1000；宿主规则与门禁不改，Q5 不变） | accepted |
+| [0156](0156-规则登记册接入与密度只读检查.md) | 规则登记册接入与密度只读检查（spec 092：`sep check density` info-only 子命令，不入门禁矩阵；试金石 action／habermas／imprecise-probabilities 1.97／1.42／2.26 与边界样本 6.87 仅候选；`--all` 2436 件 1 候选；通过） | accepted |
