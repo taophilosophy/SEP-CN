@@ -70,15 +70,25 @@ const HARD_RULES: [&str; 6] = [
     "pubinfo-form",
     "note-anchor",
 ];
-const GATE_STATES: [&str; 7] = [
+/// 体例门禁须硬拦的状态：从 rv-01（术语与勘误锁定，体例轴起点）起的全部 review／signoff 态与 done。
+const GATE_STATES: [&str; 13] = [
     "rv-01_checked",
     "rv-02_checked",
+    "rv-03_checked",
+    "rv-04_checked",
+    "rv-05_checked",
+    "rv-06_checked",
+    "rv-07_checked",
+    "rv-08_checked",
     "rv-09_checked",
     "sg-01_checked",
     "sg-02_checked",
     "sg-03_checked",
     "done",
 ];
+/// 明确处于体例检查之前的在途状态：仅这些可降为告警。
+/// 其它未登记状态、`pending`／`cleared` 及任务 JSON 缺失／损坏一律 fail-closed 计硬拦。
+const PRE_GATE_STATES: [&str; 4] = ["ex-04_checked", "tr-02_checked", "tr-03_checked", "tr-04_checked"];
 const ANCHOR_OK_PREV: [char; 11] = ['。', '！', '？', '；', '：', '…', '”', '』', '〉', '》', '）'];
 
 #[derive(Debug, Serialize, Clone)]
@@ -101,7 +111,9 @@ struct Report {
 struct Gate {
     hard_in_scope: usize,
     out_of_scope_warn: usize,
+    unverifiable_task: usize,
     scope_states: Vec<&'static str>,
+    pre_gate_states: Vec<&'static str>,
 }
 
 fn read_text(path: &Path) -> std::io::Result<String> {
@@ -834,19 +846,20 @@ fn state_aliases(root: &Path) -> Result<HashMap<String, String>, String> {
     Ok(out)
 }
 
-fn task_state(root: &Path, path: &str, aliases: &HashMap<String, String>) -> Option<String> {
-    let p = Path::new(path);
-    let slug = p.file_stem().unwrap_or_default().to_string_lossy().to_string();
-    let letter = p
-        .parent()
-        .and_then(|x| x.file_name())
-        .map(|x| x.to_string_lossy().to_string())
-        .unwrap_or_default();
-    let cand = root.join("tasks").join(&letter).join(format!("{slug}.json"));
-    let text = fs::read_to_string(cand).ok()?;
-    let v: Value = serde_json::from_str(&text).ok()?;
-    let state = v.get("state").and_then(|x| x.as_str())?.to_string();
-    Some(aliases.get(&state).cloned().unwrap_or(state))
+fn task_state(root: &Path, path: &str, aliases: &HashMap<String, String>) -> Result<String, String> {
+    let rel = Path::new(path)
+        .strip_prefix("zh")
+        .map_err(|_| format!("路径不在 zh/ 下：{path}"))?;
+    let mut cand = root.join("tasks");
+    cand.push(rel);
+    cand.set_extension("json");
+    let text = fs::read_to_string(&cand).map_err(|e| format!("任务 JSON 不可读 {}：{e}", cand.display()))?;
+    let v: Value = serde_json::from_str(&text).map_err(|e| format!("任务 JSON 非法 {}：{e}", cand.display()))?;
+    let state = v
+        .get("state")
+        .and_then(|x| x.as_str())
+        .ok_or_else(|| format!("任务 JSON 缺 state：{}", cand.display()))?;
+    Ok(aliases.get(state).cloned().unwrap_or_else(|| state.to_string()))
 }
 
 fn check_file(
@@ -936,28 +949,54 @@ fn check_file(
     Ok(issues)
 }
 
-pub fn run(root: &Path, all: bool, gate: bool, args: &[String]) -> Envelope {
-    let paths: Vec<String> = if all {
-        let mut out = Vec::new();
-        if let Ok(entries) = fs::read_dir(root.join("zh")) {
-            for e in entries.flatten() {
-                let name = e.file_name().to_string_lossy().to_string();
-                if name.len() == 1
-                    && name.chars().all(|c| c.is_ascii_lowercase() || c.is_ascii_digit())
-                    && e.path().is_dir()
-                    && let Ok(files) = fs::read_dir(e.path())
-                {
-                    for f in files.flatten() {
-                        let n = f.file_name().to_string_lossy().to_string();
-                        if n.ends_with(".md") {
-                            out.push(format!("zh/{name}/{n}"));
-                        }
-                    }
-                }
+/// `--all`：在 `zh/<单字符字母或数字>/` 各目录下递归收集 `.md`（任意深度），
+/// 读取或目录项错误显式上报，不静默跳过。
+fn collect_all(root: &Path) -> Result<Vec<String>, String> {
+    fn walk(dir: &Path, rel: &str, out: &mut Vec<String>) -> Result<(), String> {
+        let entries = fs::read_dir(dir).map_err(|e| format!("读取目录失败 {}：{e}", dir.display()))?;
+        for e in entries {
+            let e = e.map_err(|e| format!("读取目录项失败 {}：{e}", dir.display()))?;
+            let ft = e
+                .file_type()
+                .map_err(|e| format!("读取目录项类型失败 {}：{e}", dir.display()))?;
+            let name = e.file_name().to_string_lossy().to_string();
+            if ft.is_dir() {
+                walk(&e.path(), &format!("{rel}/{name}"), out)?;
+            } else if ft.is_file() && name.ends_with(".md") {
+                out.push(format!("{rel}/{name}"));
             }
         }
-        out.sort();
-        out
+        Ok(())
+    }
+    let zh = root.join("zh");
+    let entries = fs::read_dir(&zh).map_err(|e| format!("读取目录失败 {}：{e}", zh.display()))?;
+    let mut out = Vec::new();
+    for e in entries {
+        let e = e.map_err(|e| format!("读取目录项失败 {}：{e}", zh.display()))?;
+        let name = e.file_name().to_string_lossy().to_string();
+        if name.len() != 1 || !name.chars().all(|c| c.is_ascii_lowercase() || c.is_ascii_digit()) {
+            continue;
+        }
+        let ft = e
+            .file_type()
+            .map_err(|e| format!("读取目录项类型失败 {}：{e}", zh.display()))?;
+        if ft.is_dir() {
+            walk(&e.path(), &format!("zh/{name}"), &mut out)?;
+        }
+    }
+    out.sort();
+    Ok(out)
+}
+
+pub fn run(root: &Path, all: bool, gate: bool, args: &[String]) -> Envelope {
+    let paths: Vec<String> = if all {
+        match collect_all(root) {
+            Ok(out) => out,
+            Err(e) => {
+                return Envelope::new("check.pairs", EXIT_DATA_ERROR)
+                    .with_errors(vec![Diagnostic::error("E_INPUT", e)]);
+            }
+        }
     } else {
         args.to_vec()
     };
@@ -995,17 +1034,25 @@ pub fn run(root: &Path, all: bool, gate: bool, args: &[String]) -> Envelope {
         let hard: Vec<&Issue> = issues.iter().filter(|i| HARD_RULES.contains(&i.rule)).collect();
         let mut in_scope = 0;
         let mut out_scope = 0;
+        let mut unverifiable = 0;
         for i in hard {
-            if task_state(root, &i.path, &aliases).is_some_and(|s| GATE_STATES.contains(&s.as_str())) {
-                in_scope += 1;
-            } else {
-                out_scope += 1;
+            match task_state(root, &i.path, &aliases) {
+                Ok(s) if PRE_GATE_STATES.contains(&s.as_str()) => out_scope += 1,
+                Ok(s) if GATE_STATES.contains(&s.as_str()) => in_scope += 1,
+                // 未登记状态（含 pending／cleared）与未知别名：fail-closed 计硬拦。
+                Ok(_) => in_scope += 1,
+                Err(_) => {
+                    in_scope += 1;
+                    unverifiable += 1;
+                }
             }
         }
         Some(Gate {
             hard_in_scope: in_scope,
             out_of_scope_warn: out_scope,
+            unverifiable_task: unverifiable,
             scope_states: GATE_STATES.to_vec(),
+            pre_gate_states: PRE_GATE_STATES.to_vec(),
         })
     } else {
         None
@@ -1379,8 +1426,11 @@ mod tests {
         for (tag, state, exit, want_in, want_out) in [
             ("rv02", Some("rv-02_checked"), EXIT_VIOLATION, true, false),
             ("rv01", Some("rv-01_checked"), EXIT_VIOLATION, true, false),
-            ("cleared", Some("cleared"), EXIT_OK, false, true),
-            ("none", None, EXIT_OK, false, true),
+            ("rv05", Some("rv-05_checked"), EXIT_VIOLATION, true, false),
+            ("tr04", Some("tr-04_checked"), EXIT_OK, false, true),
+            ("cleared", Some("cleared"), EXIT_VIOLATION, true, false),
+            ("unknown", Some("mystery_state"), EXIT_VIOLATION, true, false),
+            ("none", None, EXIT_VIOLATION, true, false),
         ] {
             let root = gate_root(tag, state);
             let env = run(&root, false, true, &paths);
@@ -1392,8 +1442,48 @@ mod tests {
             if want_out {
                 assert!(gate["out_of_scope_warn"].as_u64().unwrap_or(0) >= 1, "{tag}: {gate}");
             }
+            if state.is_none() {
+                assert!(
+                    gate["unverifiable_task"].as_u64().unwrap_or(0) >= 1,
+                    "缺任务账须计 unverifiable：{tag}: {gate}"
+                );
+            }
             let _ = std::fs::remove_dir_all(&root);
         }
+    }
+
+    #[test]
+    fn gate_corrupt_task_json_is_fail_closed() {
+        let root = gate_root("corrupt", Some("rv-02_checked"));
+        std::fs::write(root.join("tasks/x/x.json"), "{not-json").unwrap();
+        let env = run(&root, false, true, &["zh/x/x.md".to_string()]);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "{:?}", env.data);
+        assert!(env.data["gate"]["unverifiable_task"].as_u64().unwrap_or(0) >= 1);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn collect_all_recurses_under_letter_dirs_only() {
+        let root = std::env::temp_dir().join(format!("sep-pairs-all-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        for p in ["zh/a", "zh/a/sub/deep", "zh/ab"] {
+            std::fs::create_dir_all(root.join(p)).unwrap();
+        }
+        for p in [
+            "zh/a/a.md",
+            "zh/a/sub/s.md",
+            "zh/a/sub/deep/d.md",
+            "zh/ab/x.md",
+            "zh/root.md",
+        ] {
+            std::fs::write(root.join(p), "# T\n").unwrap();
+        }
+        let got = collect_all(&root).expect("收集成功");
+        assert_eq!(got, vec!["zh/a/a.md", "zh/a/sub/deep/d.md", "zh/a/sub/s.md"]);
+        // zh 目录缺失须显式报错，不静默返回空集。
+        let _ = std::fs::remove_dir_all(root.join("zh"));
+        assert!(collect_all(&root).is_err(), "zh 缺失须报错");
+        let _ = std::fs::remove_dir_all(&root);
     }
 
     #[test]
