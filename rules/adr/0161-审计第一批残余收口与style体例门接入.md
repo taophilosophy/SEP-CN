@@ -59,3 +59,11 @@ SEP-012 原裁定口径（089 修复建议）要求“纳入 `--all` 前先清�
 - 正面：`--all` 与 CI 新增真正的 `style` 体例门（门数以 `--list-gates` 实时输出为准），`style` 键名不再名不副实；退出码裸字面归零且有机检防回潮；归档读错与清理扫描 IO 错误 fail-closed；周净构具备可运行的 4 周机检载体并修正了原脚本必失败路径；可复现构建在路径剥离与时间戳上有统一默认；`cargo-deny` 本机／CI 同版，`DEPENDENCIES.md` 与 ADR-0110 一致。
 - 成本与兼容：CI 矩阵增 1 个并行门禁作业（`style --all` 实测秒级完成）；release 二进制因 `trim-paths` 与 remap 哈希可能变化（须复测 ≤10 MiB 预算与 golden）；`clean` 正常无 IO 错误路径输出与退出码不变；`termbase-parity`／`golden` 行为不变。
 - 未完成边界：周净构“连续 4 周”须等真实日历周积累后 `--strict` 认证；`zh` 非词条说明页与生成表的体例清理不在本批范围；Pillow 13.1.0 Dependabot 外部依赖跟踪与 089/090 第二、三批非本批条目继续按台账跟踪。
+
+## 实跑补正（2027-01-02）
+
+`netbuild-weekly.yml` 首次手动实跑（run `53169705323`／`53178024729`／`53185526051`）依次暴露三处落地缺陷，均已修正并留证：
+
+1. **独立 target 目录须在检出树之外**：原 `CARGO_TARGET_DIR: ${{ github.workspace }}/target-netbuild` 在仓库根生成未登记目录（且未被 `.gitignore` 忽略），被 `junk` 门同时计入 tracked 与 read_dir 两路 `root_hits`（0→2），使黄金案例 `check_junk` 在周净构内红。已改为 `${{ github.workspace }}/../target-netbuild`（检出树外，`ab3979af`），并同步 `rules/05/ci-workflows.md`。
+2. **历史稳定性判定不得反向锁死本 run**：在跑 run 自身 `in_progress` 不被 API 的 `status=completed` 计入，若历史判定 rc=1 直接使步骤失败，则任一次历史失败都会令此后每周 run 永远被判红（自锁）。修正为：工作流中该步骤对判定 rc=1（`failing`／`stale`／累积期）只写 step summary 与 `::warning::`、不以历史否决本 run；仅 `rc=3` 工具／数据故障或输出非法 JSON 才使步骤失败（fail-closed）。`sep check netbuild` 命令自身退出码语义与 `--strict` 认证模式不变（`ADR-0161` §3 仍以 `stable_4w` 作为宣称稳定的唯一机检口径，认证在独立调用中执行）。
+3. **二次净构哈希绝对路径与权限**：见 §3（`$CARGO_TARGET_DIR/release/sep`、`contents: read`＋`actions: read`）；首次实跑已确认 fmt／clippy／release 构建／全量测试／golden／rustdoc／cargo-deny 0.22.3／第二次净构均通过。

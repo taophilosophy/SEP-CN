@@ -97,7 +97,7 @@ jobs:
             echo "两次净构 SHA-256 一致（字节可复现）" >> "$GITHUB_STEP_SUMMARY"
           fi
 
-      - name: 连续 4 周净构稳定性机检（R5.3／SEP-004）
+      - name: 连续 4 周净构稳定性机检（R5.3／SEP-004；历史判定仅报告，不作本 run 门禁）
         shell: bash
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -108,10 +108,22 @@ jobs:
           "$bin" check netbuild --weeks 4 --json > "$RUNNER_TEMP/netbuild-stability.json"
           rc=$?
           set -e
+          # 工具／数据故障（rc=3）或输出非法 JSON：步骤失败（fail-closed）。
+          # 判定 rc=1（历史 failing／stale）：仅报告并告警，不反向否决本 run——
+          # 否则任一周失败都会让后续 run 被历史判红，形成自锁。认证用 `sep check netbuild --strict`。
+          if [ "$rc" -eq 3 ] || ! jq -e '.data.status' "$RUNNER_TEMP/netbuild-stability.json" >/dev/null 2>&1; then
+            echo "::error::周净构稳定性机检工具失败（rc=$rc）"
+            cat "$RUNNER_TEMP/netbuild-stability.json" 2>/dev/null || true
+            exit 1
+          fi
           jq -r '.data | "### 连续 4 周净构稳定性机检（R5.3）", "- status: `\(.status)`", "- consecutive_green_weeks: \(.consecutive_green_weeks)／\(.weeks_required)", "- stable_4w: \(.stable_4w)", "- latest_run: \(.latest_html_url)"' "$RUNNER_TEMP/netbuild-stability.json" >> "$GITHUB_STEP_SUMMARY"
+          if [ "$rc" -ne 0 ]; then
+            code=$(jq -r '.data.diagnostic.code // "E_NETBUILD"' "$RUNNER_TEMP/netbuild-stability.json")
+            msg=$(jq -r '.data.diagnostic.message // "历史周净构稳定性未达要求"' "$RUNNER_TEMP/netbuild-stability.json")
+            echo "::warning::${code}：${msg}（历史判定仅报告，本 run 门禁以本 run 构建结果为准；认证请用 sep check netbuild --strict）"
+          fi
           cat "$RUNNER_TEMP/netbuild-stability.json"
           echo ""
-          exit "$rc"
 
       - name: 净构报告入 step summary
         if: always()
