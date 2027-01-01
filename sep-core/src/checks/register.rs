@@ -282,7 +282,8 @@ fn scan_target(
 pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, out: Option<&str>) -> Envelope {
     let targets = axis::target_paths(root, paths);
     if targets.is_empty() && paths.is_some() {
-        return Envelope::new("audit.register", 2).with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
+        return Envelope::new("audit.register", crate::EXIT_INPUT_MISSING)
+            .with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
     }
     let lex = match load_lexicon(root) {
         Ok(lex) => lex,

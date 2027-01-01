@@ -46,6 +46,7 @@ static JS_INVOKE_RE: LazyLock<Regex> = LazyLock::new(|| {
 fn is_js_script(path: &str) -> bool {
     path.ends_with(".js") || path.ends_with(".mjs") || path.ends_with(".cjs")
 }
+// 根级治理文档清单（`sep-core/DEPENDENCIES.md` 按 ADR-0110／ADR-0161 落 `sep-core/` 后仍在此显式纳入活跃扫描）。
 static ROOT_DOCS: [&str; 7] = [
     "AGENTS.md",
     "README.md",
@@ -53,7 +54,7 @@ static ROOT_DOCS: [&str; 7] = [
     "GOVERNANCE.md",
     "CHANGELOG.md",
     "CODE_OF_CONDUCT.md",
-    "DEPENDENCIES.md",
+    "sep-core/DEPENDENCIES.md",
 ];
 
 fn git_tracked(root: &Path) -> Result<Vec<String>, String> {

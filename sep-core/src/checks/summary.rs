@@ -344,7 +344,7 @@ fn rewrite_h1(root: &Path, rel: &str, want: &str) -> Result<(), String> {
 fn sync_headers(root: &Path) -> Envelope {
     let summary = root.join("zh").join("SUMMARY.md");
     let Ok(text) = fs::read_to_string(&summary) else {
-        return Envelope::new("check.summary.sync", 2)
+        return Envelope::new("check.summary.sync", crate::EXIT_INPUT_MISSING)
             .with_errors(vec![Diagnostic::error("E_INPUT", "zh/SUMMARY.md 缺失")]);
     };
     let mut synced = 0usize;
@@ -361,7 +361,7 @@ fn sync_headers(root: &Path) -> Envelope {
         }
         let want = unescape_title(&title);
         if want.is_empty() {
-            return Envelope::new("check.summary.sync", 3).with_errors(vec![Diagnostic::error(
+            return Envelope::new("check.summary.sync", crate::EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
                 "E_EMPTY_TITLE",
                 format!("SUMMARY 条目文字为空：{path}"),
             )]);
@@ -408,7 +408,8 @@ pub fn run_opts(root: &Path, sync: bool, headers_only: bool) -> Envelope {
     }
     let summary_path = root.join("zh").join("SUMMARY.md");
     let Ok(text) = fs::read_to_string(&summary_path) else {
-        return Envelope::new("check.summary", 2).with_errors(vec![Diagnostic::error("E_INPUT", "zh/SUMMARY.md 缺失")]);
+        return Envelope::new("check.summary", crate::EXIT_INPUT_MISSING)
+            .with_errors(vec![Diagnostic::error("E_INPUT", "zh/SUMMARY.md 缺失")]);
     };
     let line_re = Regex::new(r"^\s*\*\s+(.*)$").unwrap();
     let func_start = Regex::new(r"^(and|of|in|on|to|for|with|is|are)\b").unwrap();
@@ -468,7 +469,7 @@ pub fn run_opts(root: &Path, sync: bool, headers_only: bool) -> Envelope {
     let mismatch = match header_mismatches(root, &text) {
         Ok(rows) => rows,
         Err(path) => {
-            return Envelope::new("check.summary", 3).with_errors(vec![Diagnostic::error(
+            return Envelope::new("check.summary", crate::EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
                 "E_EMPTY_TITLE",
                 format!("SUMMARY 条目文字为空：{path}"),
             )]);

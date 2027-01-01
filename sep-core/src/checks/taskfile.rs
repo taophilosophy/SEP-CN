@@ -142,7 +142,8 @@ fn non_doc_kind(kind: &str) -> bool {
 pub fn run(root: &Path, strict: bool) -> Envelope {
     let tasks_dir = root.join("tasks");
     if !tasks_dir.is_dir() {
-        return Envelope::new("check.taskfile", 2).with_errors(vec![Diagnostic::error("E_INPUT", "tasks/ 缺失")]);
+        return Envelope::new("check.taskfile", crate::EXIT_INPUT_MISSING)
+            .with_errors(vec![Diagnostic::error("E_INPUT", "tasks/ 缺失")]);
     }
     // 每份任务账独立核验（只读），并行后按 slug/rule 统一排序。
     let tasks = match iter_tasks(root) {

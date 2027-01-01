@@ -485,7 +485,8 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
     }
     let targets = axis::target_paths(root, paths);
     if targets.is_empty() && paths.is_some() {
-        return Envelope::new("audit.measure", 2).with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
+        return Envelope::new("audit.measure", crate::EXIT_INPUT_MISSING)
+            .with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
     }
     let tables = load_tables(root);
     let fp_list = super::false_positives::List::load(root);

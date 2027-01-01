@@ -298,7 +298,7 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                 let gate = crate::checks::en_lint::lint_slugs(root, std::slice::from_ref(slug), *en_lint_gate);
                 let gate_failed = *en_lint_gate && gate.get("status").and_then(|x| x.as_str()) == Some("fail");
                 if gate_failed {
-                    return Envelope::new("task", 3)
+                    return Envelope::new("task", crate::EXIT_DATA_ERROR)
                         .with_errors(vec![Diagnostic::error("E_EN_LINT", "en lint 未通过（--en-lint-gate）")])
                         .with_data(json!({"en_gate": gate}));
                 }

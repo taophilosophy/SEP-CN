@@ -1,6 +1,6 @@
 # 直接依赖清单
 
-本文件覆盖 `sep-core` 的直接依赖。传递依赖以 `Cargo.lock` 为准；许可证白名单与漏洞检查由 `cargo deny check` 执行。新增依赖必须同提交更新本文件。
+本文件覆盖 `sep-core` 的直接依赖，落位为 `sep-core/DEPENDENCIES.md`（ADR-0110 §1 原裁定；2027-01-01 自仓库根迁入，ADR-0161）。传递依赖以 `Cargo.lock` 为准；许可证白名单与漏洞检查由 `cargo deny check` 执行。新增依赖必须同提交更新本文件。
 
 | crate | 版本 | 用途 | 许可证 | 替代方案 | 备注 |
 | ----- | ---- | ---- | ------ | -------- | ---- |
@@ -31,7 +31,7 @@
 
 | 工具 | 用途 | 进入门禁 | 替代／备注 |
 | ---- | ---- | -------- | ---------- |
-| `cargo-deny` | 许可证、advisory、来源、重复版本 | 是（`cargo deny check`） | CI 钉版 `cargo-deny@0.22.2`（`taiki-e/install-action` 安装，直跑不经 action 包装）；本地版本可不同，判据以 CI 为准 |
+| `cargo-deny` | 许可证、advisory、来源、重复版本 | 是（`cargo deny check`） | CI 钉版 `cargo-deny@0.22.3`（`taiki-e/install-action` 安装，直跑不经 action 包装）；本机与 CI 统一钉 0.22.3（升级须本机与 CI 同提交，ADR-0161） |
 | `cargo-bloat` | 二进制体积分析 | 否（报告） | 未钉版（候选辅助工具，仅本地人工）；对照 10 MB 预算 |
 | `cargo-machete`／`cargo-shear` | 未用依赖候选 | 否（人工裁定） | 未钉版（候选辅助工具，仅本地人工）；只产候选 |
 | `cargo-semver-checks` | 公共 API 兼容 | 否（lib 化后） | 未钉版（候选辅助工具）；基线前不阻断 |
@@ -40,7 +40,7 @@
 | `cargo-nextest` | 测试运行器 | 否（本地可选） | 未钉版（本地可选）；与 `cargo test` 同 pass／fail |
 | `cargo-llvm-cov` | 行覆盖率报告与 CI 80% 硬门 | 是（CI coverage job） | 钉版 `0.9.4`（CI `taiki-e/install-action` 装 `cargo-llvm-cov@0.9.4`，与 `specs/080` 实测一致）；替代 `cargo-tarpaulin`；升级须单独提交并回归 coverage job |
 
-> **Q8 钉版状态（2026-12-30 对照 `Cargo.lock` 与 CI 工作流核实）**：CI 已钉版者——`cargo-deny`（`0.22.2`）、`cargo-llvm-cov`（`0.9.4`）、`syft`（`v1.57.2`）；尚未钉版、仅作本地人工辅助者——`cargo-bloat`、`cargo-machete`／`cargo-shear`、`cargo-semver-checks`、`sccache`、`cargo-nextest`、`cargo-spdx`。未钉版工具按 Q8 不得进入 CI 门禁承载判据；钉版并补 ≥3 试金石证据后方可升级其使用范围。
+> **Q8 钉版状态（2026-12-30 对照 `Cargo.lock` 与 CI 工作流核实）**：CI 已钉版者——`cargo-deny`（`0.22.3`）、`cargo-llvm-cov`（`0.9.4`）、`syft`（`v1.57.2`）；尚未钉版、仅作本地人工辅助者——`cargo-bloat`、`cargo-machete`／`cargo-shear`、`cargo-semver-checks`、`sccache`、`cargo-nextest`、`cargo-spdx`。未钉版工具按 Q8 不得进入 CI 门禁承载判据；钉版并补 ≥3 试金石证据后方可升级其使用范围。
 
 ## 升级策略
 

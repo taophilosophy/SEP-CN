@@ -79,7 +79,8 @@ pub fn run(root: &Path, spec: &str, serial: bool) -> Envelope {
     let axes = match parse_axes(spec) {
         Ok(a) => a,
         Err(err) => {
-            return Envelope::new("audit --axis", 2).with_errors(vec![Diagnostic::error("E_INPUT", err)]);
+            return Envelope::new("audit --axis", crate::EXIT_INPUT_MISSING)
+                .with_errors(vec![Diagnostic::error("E_INPUT", err)]);
         }
     };
     let results: Vec<Option<AxisResult>> = if serial {
@@ -92,7 +93,7 @@ pub fn run(root: &Path, spec: &str, serial: bool) -> Envelope {
         match res {
             Some(r) => out.push(r),
             None => {
-                return Envelope::new("audit --axis", 3)
+                return Envelope::new("audit --axis", crate::EXIT_DATA_ERROR)
                     .with_errors(vec![Diagnostic::error("E_AXIS", format!("轴 {axis} 无迁移实现"))]);
             }
         }

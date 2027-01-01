@@ -69,18 +69,20 @@ pub fn run(
         "A" => 16usize,
         "B" => 64usize,
         _ => {
-            return Envelope::new("fetch", 2).with_errors(vec![Diagnostic::error("E_INPUT", "--config 只能是 A 或 B")]);
+            return Envelope::new("fetch", crate::EXIT_INPUT_MISSING)
+                .with_errors(vec![Diagnostic::error("E_INPUT", "--config 只能是 A 或 B")]);
         }
     };
     let (slugs, _skipped) = match super::select_slugs(root, only, limit, resume) {
         Ok(x) => x,
         Err(e) => {
-            return Envelope::new("fetch", 2).with_errors(vec![Diagnostic::error("E_INPUT", e)]);
+            return Envelope::new("fetch", crate::EXIT_INPUT_MISSING)
+                .with_errors(vec![Diagnostic::error("E_INPUT", e)]);
         }
     };
     let total = slugs.len();
     if total == 0 {
-        return Envelope::new("fetch", 0).with_data(json!({"error": "无待处理词条"}));
+        return Envelope::new("fetch", crate::EXIT_OK).with_data(json!({"error": "无待处理词条"}));
     }
     let started = Instant::now();
     let state = Arc::new(Mutex::new(BaselineState::load(root)));
@@ -94,7 +96,8 @@ pub fn run(
     {
         Ok(rt) => rt,
         Err(err) => {
-            return Envelope::new("fetch", 3).with_errors(vec![Diagnostic::error("E_TOKIO", err.to_string())]);
+            return Envelope::new("fetch", crate::EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_TOKIO", err.to_string())]);
         }
     };
     let results: Vec<(String, Value)> = runtime.block_on(async {

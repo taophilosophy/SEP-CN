@@ -162,13 +162,15 @@ pub fn run(root: &Path) -> Envelope {
     let (allow, letters) = match root_allow(root) {
         Ok(a) => a,
         Err(err) => {
-            return Envelope::new("check.junk", 3).with_errors(vec![Diagnostic::error("E_LAYOUT", err)]);
+            return Envelope::new("check.junk", crate::EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_LAYOUT", err)]);
         }
     };
     let tracked = match git_tracked(root) {
         Ok(t) => t,
         Err(err) => {
-            return Envelope::new("check.junk", 3).with_errors(vec![Diagnostic::error("E_GIT", err)]);
+            return Envelope::new("check.junk", crate::EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_GIT", err)]);
         }
     };
     let patterns: Vec<(Regex, &str)> = PATTERNS

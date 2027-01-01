@@ -18,21 +18,21 @@
 
 **R2.1** 工具链应滚动 latest stable；不应钉具体版本，不应承诺 MSRV。`rust-version` 不应作为兼容承诺。
 **R2.2** release note、SBOM 与 provenance 应记录 `rustc -V`、`cargo -V`、host triple。
-**R2.3** 可复现口径应限定为同一 `rustc` 版本内两次净构字节一致；跨版本不承诺。Windows LLVM 原生（gnullvm）应使用 `-Wl,/Brepro` 去掉 PE 头时间戳；构建宜使用 `--remap-path-prefix` 与 `SOURCE_DATE_EPOCH`。
+**R2.3** 可复现口径应限定为同一 `rustc` 版本内两次净构字节一致；跨版本不承诺。Windows LLVM 原生（gnullvm）应使用 `-Wl,/Brepro` 去掉 PE 头时间戳；构建宜使用路径剥离与 `SOURCE_DATE_EPOCH`。落地约定（ADR-0161／SEP-054）：release profile 启用 `trim-paths = "all"`（Cargo 稳定特性，剥离工作区与依赖嵌入路径，替代硬编码绝对路径的 remap）；`.cargo/config.toml` `[env]` 默认 `SOURCE_DATE_EPOCH`（`force=false` 可覆盖）传给 rustc 与 C build script；`--remap-path-prefix` 显式设在 Linux 净构／发布工作流 `RUSTFLAGS`（Windows 不覆写 `RUSTFLAGS` 以免丢失 `/Brepro`）。
 **R2.4** stable 升级导致构建失败时，应按“工具链漂移”事件登记：升级前后 `rustc -V`、失败命令、最小复现、处置；不应静默回退。事件存续期间可按登记临时安装一个回退工具链，事件关闭（修复并升级）后应卸载，不留常驻旧版。
 **R2.5** Windows 构建一律使用 **LLVM 原生工具链**：目标 `x86_64-pc-windows-gnullvm`，rustup host `stable-x86_64-pc-windows-gnullvm`，链接器与 C／C++ 编译器用 llvm-mingw 的 `x86_64-w64-mingw32-clang`（clang 驱动 + lld）。**不应使用 MSVC 工具链**（不装／不依赖 MSVC BuildTools，不用 `x86_64-pc-windows-msvc` 目标）；**不应引入 GNU 工具**（不装 gcc／binutils／MSYS2；llvm-mingw 的 gcc／ar 等名字是 LLVM 工具别名）。本机 rustup 默认 host 应为 `x86_64-pc-windows-gnullvm`；除 R2.4 登记存续期的回退工具链外，仅保留滚动 `stable` 工具链（旧版与 msvc 工具链应卸载）；`llvm-mingw\bin` 应在 PATH 中。
-**R2.6** `.cargo/config.toml` 应固定 `[target.x86_64-pc-windows-gnullvm]` 的 `linker = "x86_64-w64-mingw32-clang"` 与 `-C link-arg=-Wl,/Brepro`，并在 `[env]` 固定 `CC_x86_64_pc_windows_gnullvm`／`CXX_...`／`AR_...`；`deny.toml` 的 targets 应列 `x86_64-pc-windows-gnullvm` 而非 msvc；CI 的 Windows 腿应先 `rustup set default-host x86_64-pc-windows-gnullvm` 再安装 stable，并安装钉版（含 SHA-256）的 llvm-mingw。本铁律经 ADR-0134 立，违反即红。
+**R2.6** `.cargo/config.toml` 应固定 `[target.x86_64-pc-windows-gnullvm]` 的 `linker = "x86_64-w64-mingw32-clang"` 与 `-C link-arg=-Wl,/Brepro`，并在 `[env]` 固定 `CC_x86_64_pc_windows_gnullvm`／`CXX_...`／`AR_...`；`deny.toml` 的 targets 应列 `x86_64-pc-windows-gnullvm` 而非 msvc；CI 的 Windows 腿应先 `rustup set default-host x86_64-pc-windows-gnullvm` 再安装 stable，并安装钉版（含 SHA-256）的 llvm-mingw。目标防漂移（ADR-0161／SEP-054）：共享 `.cargo/config.toml` 不写死 `build.target`（跨 OS 会迫使 Linux 交叉编译 Windows 且移动产物目录），改由 CI 各腿 `rustc -vV` host 硬断言＋测试期 `target_abi="llvm"`／非 msvc 断言兜底。本铁律经 ADR-0134 立，违反即红。
 - owner：§2；判定器：`rustc -V`（宿主三元组）、两次净构 SHA-256、`results/t065-reproducibility.md`、`rustup show`、`where cl` 为空、链接器解析到 `x86_64-w64-mingw32-clang`（`where link` 必命中 Git coreutils 的 `link.exe`，不作判定依据，见 ADR-0146 背景核查）、`.cargo/config.toml` 与 `deny.toml` 的 gnullvm 配置；偏离出口：漂移事件记录或 ADR。
 
 ## 3 依赖与供应链
 
-**R3.1** 直接依赖应逐项登记在 `DEPENDENCIES.md`：用途、许可证、替代方案、体积／编译影响；新增依赖同提交更新。
-**R3.2** `cargo deny --locked check` 应为硬门（`--locked` 在 `check` 前，cargo-deny 0.22.x 实测语法）；`multiple-versions` 应为 `deny`（例外须白名单与理由）；`wildcards`、`unknown-registry`、`unknown-git` 应为 `deny`。
+**R3.1** 直接依赖应逐项登记在 `sep-core/DEPENDENCIES.md`（ADR-0110 落点，ADR-0161 自根迁入）：用途、许可证、替代方案、体积／编译影响；新增依赖同提交更新。
+**R3.2** `cargo deny --locked check` 应为硬门（`--locked` 在 `check` 前，cargo-deny 0.22.x 实测语法）；`multiple-versions` 应为 `deny`（例外须白名单与理由）；`wildcards`、`unknown-registry`、`unknown-git` 应为 `deny`。重复版本判据统一以 `cargo deny --locked check bans` 为准，**禁止**以裸 `cargo tree -d` 非空作判据（dev 依赖传递重复使其恒非空）；`cargo tree -d --edges normal,build` 仅作人工查看辅助（ADR-0161／SEP-055）。CI 与本机 `cargo-deny` 版本应一致（当前 `0.22.3`），升级同提交。
 **R3.3** `Cargo.lock` 应入库；CI 应一律 `--locked`；锁文件升级应独立提交，并复跑测试、黄金、clippy、deny。
 **R3.4** release 应生成 SPDX 3.0.1 SBOM、GitHub attestation provenance 与 SHA-256 checksums；不应使用 CycloneDX 或 cosign。
 **R3.5** 不应声称 SPDX 3.0.x 已获 ISO 编号；ISO/IEC 5962:2021 对应 SPDX 2.2.1，Ed.2（SPDX 3.0）发布后另评。
 **R3.6** CI 覆盖率工具应钉版：`cargo-llvm-cov=0.9.4`（与 `specs/080` 实测一致；替代 `cargo-tarpaulin`）；升级须单独提交并回归 coverage job 的 80% 行覆盖硬门。
-- owner：§3；判定器：`cargo deny check`、`cargo tree -d`、release 附件、`rules/standards.json` C68／C69；偏离出口：ADR。
+- owner：§3；判定器：`cargo deny --locked check`（重复版本以 `bans` 子检查为硬判据，见 R3.2）、release 附件、`rules/standards.json` C68／C69；`cargo tree -d` 不作字面判据（ADR-0161）；偏离出口：ADR。
 
 ## 4 构建与测试门
 
@@ -46,7 +46,7 @@
 
 **R5.1** 缓存应按 ADR-0111 表 1 分类；每类应有路径、所有者、默认动作、预算、保留期、保护级、失效条件。
 **R5.2** CI 缓存只缓存 cargo registry（`~/.cargo/registry/index|cache`、`~/.cargo/git/db`），不应缓存 `target` 子目录或整仓 `target`（ADR-0147）；缓存键应含 OS＋`rustc -V`（版本＋host triple）＋`Cargo.lock` 哈希＋`Cargo.toml`／`sep-core/Cargo.toml`／`.cargo/config.toml` 指纹（覆盖 `RUSTFLAGS`／linker／CC）；`restore-keys` 不应跨工具链误命中。
-**R5.3** 应每周做一次净构复验（在 CI `schedule` 作业中不恢复缓存全新构建并跑测试，登记于 `rules/05/ci-workflows.md`）；连续 4 周无“缓存假绿”才可宣称稳定。
+**R5.3** 应每周做一次净构复验（在 CI `schedule` 作业中不恢复缓存全新构建并跑测试，登记于 `rules/05/ci-workflows.md`）；连续 4 周无“缓存假绿”才可宣称稳定。机检由 `sep check netbuild` 承担（ADR-0161／SEP-004）：按 UTC 周一分周、每周取最新完成 run 计算连续绿周，`failing`／`stale` 即非零，累积期报告模式告警而 `--strict` 认证模式须 `stable_4w=true`；不得仅凭主观判断或不足 4 周运行宣称稳定。
 **R5.4** 超预算应只告警并写报告（`over_budget: true`，`data.warnings` 与 `envelope.warnings` 均非空，告警码 `W_CACHE_OVER_BUDGET`）；不应自动删除；`--go` 应显式。仓外缓存（如 `~/.cargo/registry`）只在报告 `outside[]` 中测量并告警（`W_CACHE_OUTSIDE_OVER_BUDGET`），不纳入删除。
 - owner：§5；判定器：`sep clean --cache --json`、CI job summary、`results/cache-policy.md`；偏离出口：ADR-0111／ADR-0146。
 

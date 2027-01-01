@@ -770,7 +770,7 @@ pub fn run(root: &Path, all: bool, net: bool, net_refresh: bool, slugs: &[String
         slugs.to_vec()
     };
     if targets.is_empty() {
-        return Envelope::new("check.en-source", 2)
+        return Envelope::new("check.en-source", crate::EXIT_INPUT_MISSING)
             .with_errors(vec![Diagnostic::error("E_INPUT", "给 <slug> 或 --all")]);
     }
     let catalog = match load_catalog(root) {

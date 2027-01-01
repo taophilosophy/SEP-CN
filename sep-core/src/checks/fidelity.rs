@@ -1008,14 +1008,16 @@ pub fn run(
     let entries = iter_entries(root, slug, letter, limit);
     if dump {
         if slug.is_none() {
-            return Envelope::new("check.fidelity", 2)
+            return Envelope::new("check.fidelity", crate::EXIT_INPUT_MISSING)
                 .with_errors(vec![Diagnostic::error("E_INPUT", "--dump 需配 --slug")]);
         }
         let Some(entry) = entries.first() else {
-            return Envelope::new("check.fidelity", 2).with_errors(vec![Diagnostic::error("E_INPUT", "en 侧缺失")]);
+            return Envelope::new("check.fidelity", crate::EXIT_INPUT_MISSING)
+                .with_errors(vec![Diagnostic::error("E_INPUT", "en 侧缺失")]);
         };
         let Some((a, sa)) = source_html_text(root, entry) else {
-            return Envelope::new("check.fidelity", 2).with_errors(vec![Diagnostic::error("E_INPUT", "html 侧缺失")]);
+            return Envelope::new("check.fidelity", crate::EXIT_INPUT_MISSING)
+                .with_errors(vec![Diagnostic::error("E_INPUT", "html 侧缺失")]);
         };
         let b = read_text(&entry.relpath).map(|raw| md_text(&raw).0).unwrap_or_default();
         return Envelope::new("check.fidelity", EXIT_OK).with_data(json!({

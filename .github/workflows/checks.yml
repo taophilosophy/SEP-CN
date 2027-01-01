@@ -27,11 +27,15 @@ jobs:
       - name: 安装 Rust stable
         run: rustup toolchain install stable --profile minimal
 
-      - name: 读取 Rust 版本与缓存指纹
+      - name: 读取 Rust 版本与缓存指纹（含宿主三元组断言，SEP-054）
         id: rustver
         shell: bash
         run: |
           host=$(rustc -vV | sed -n 's/^host: //p')
+          if [ "$host" != "x86_64-unknown-linux-gnu" ]; then
+            echo "::error::rustc host ($host) 非预期 x86_64-unknown-linux-gnu"
+            exit 1
+          fi
           echo "version=$(rustc -V | cut -d' ' -f2)-${host}" >> "$GITHUB_OUTPUT"
           echo "flags=$(cat .cargo/config.toml Cargo.toml sep-core/Cargo.toml | sha256sum | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
 

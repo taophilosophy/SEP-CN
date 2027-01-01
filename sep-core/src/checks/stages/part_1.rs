@@ -282,7 +282,8 @@ pub(crate) fn run(root: &Path) -> Envelope {
     let pipe = match load_json(&pipe_path) {
         Ok(v) => v,
         Err(e) => {
-            return Envelope::new("check.stages", 2).with_errors(vec![Diagnostic::error("E_INPUT", e)]);
+            return Envelope::new("check.stages", crate::EXIT_INPUT_MISSING)
+                .with_errors(vec![Diagnostic::error("E_INPUT", e)]);
         }
     };
     let hits = evaluate(root, &pipe);

@@ -83,13 +83,14 @@ pub fn run(root: &Path) -> Envelope {
     let files = match tracked_md(root) {
         Ok(f) => f,
         Err(err) => {
-            return Envelope::new("check.quotes", 3).with_errors(vec![Diagnostic::error("E_GIT", err)]);
+            return Envelope::new("check.quotes", crate::EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_GIT", err)]);
         }
     };
     let (hits, allowed) = match scan_files(root, &files) {
         Ok(result) => result,
         Err((rel, err)) => {
-            return Envelope::new("check.quotes", 3)
+            return Envelope::new("check.quotes", crate::EXIT_DATA_ERROR)
                 .with_errors(vec![Diagnostic::error("E_READ", format!("读取失败：{rel}（{err}）"))]);
         }
     };

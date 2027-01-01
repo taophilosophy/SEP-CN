@@ -1190,9 +1190,15 @@ pub fn run_build_with_admit(root: &Path, admit: bool) -> Envelope {
 
 pub fn run_mirror(root: &Path) -> Envelope {
     if !ledger_path(root).exists() {
-        return Envelope::new("audit.citations.mirror", EXIT_VIOLATION).with_data(json!({
-            "error": "缺少正本 baseline/citations/citations.json，先运行 build",
-        }));
+        // ADR-0149 §5：非零 envelope 必须写 errors，`data.error` 不得唯一。
+        return Envelope::new("audit.citations.mirror", EXIT_VIOLATION)
+            .with_data(json!({
+                "error": "缺少正本 baseline/citations/citations.json，先运行 build",
+            }))
+            .with_errors(vec![Diagnostic::error(
+                "citations-ledger",
+                "缺少正本 baseline/citations/citations.json，先运行 build",
+            )]);
     }
     match mirror_ledger(root) {
         Ok((sha, count)) => Envelope::new("audit.citations.mirror", EXIT_OK).with_data(json!({
@@ -1216,12 +1222,21 @@ pub fn run_check(root: &Path) -> Envelope {
             } else {
                 format!("共 {} 项", out.problems.len())
             };
-            Envelope::new("audit.citations.check", code).with_data(json!({
+            let diags: Vec<Diagnostic> = out
+                .problems
+                .iter()
+                .map(|p| Diagnostic::error("citations-ledger", p.clone()))
+                .collect();
+            let mut env = Envelope::new("audit.citations.check", code).with_data(json!({
                 "ok": ok,
                 "count": count,
                 "problems": out.problems,
                 "message": message,
-            }))
+            }));
+            if !ok {
+                env = env.with_errors(diags);
+            }
+            env
         }
         Err(e) => Envelope::new("audit.citations.check", EXIT_DATA_ERROR)
             .with_errors(vec![Diagnostic::error("citations-ledger", e)]),
@@ -1839,6 +1854,7 @@ mod tests {
         let env = run_check(&root);
         assert_eq!(env.exit_code, EXIT_VIOLATION);
         assert_eq!(env.data["problems"], json!(["缺 060 镜像"]));
+        assert!(!env.errors.is_empty(), "ADR-0149 §5：非零 check 须写 errors");
 
         // 缺正本正反例
         let empty = tmp("check-empty");
@@ -1848,12 +1864,14 @@ mod tests {
             env.data["error"],
             "缺少正本 baseline/citations/citations.json，先运行 build"
         );
+        assert!(!env.errors.is_empty(), "ADR-0149 §5：data.error 不得唯一");
         let env = run_check(&empty);
         assert_eq!(env.exit_code, EXIT_VIOLATION);
         assert_eq!(
             env.data["problems"],
             json!(["缺少正本 baseline/citations/citations.json", "缺 060 镜像"])
         );
+        assert!(!env.errors.is_empty(), "ADR-0149 §5：非零 errors 非空");
         let _ = fs::remove_dir_all(&root);
         let _ = fs::remove_dir_all(&empty);
     }

@@ -49,6 +49,7 @@ fn jobs() -> Vec<Job> {
             crate::yuanwen::patches::check(root, None, None, true, true, false)
         }),
         ("pairs", |root| crate::checks::pairs::run(root, true, true, &[])),
+        ("style", |root| crate::checks::style::run_all(root)),
         ("ledger", |root| crate::checks::taskfile::run(root, true)),
         ("catalog-net", |root| crate::checks::catalog_network::run(root, true)),
         ("standards", |root| crate::checks::standards::run(root)),
@@ -121,6 +122,11 @@ pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
             "pairs",
             "中文体例归一（pairs，不含 style）",
             "state/sep check pairs --gate --all",
+        ),
+        (
+            "style",
+            "译文体例（curly-quotes／空格／斜体／HTML；zh 词条集合）",
+            "state/sep check style --all",
         ),
         ("ledger", "账实一致性", "state/sep check taskfile --strict"),
         (
@@ -301,6 +307,7 @@ mod tests {
         };
         assert_eq!(find("term-concepts")["run"], "state/sep check term-concepts --strict");
         assert_eq!(find("pairs")["run"], "state/sep check pairs --gate --all");
+        assert_eq!(find("style")["run"], "state/sep check style --all");
         assert_eq!(
             find("term-anchor")["run"],
             "state/sep check term-anchor --threshold 2.0"

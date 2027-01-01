@@ -1,7 +1,8 @@
 name: 周净构复验（无缓存）
 
 # ADR-0111 §6／ADR-0146 §7／R5.3：每周一次不恢复任何缓存、使用全新 CARGO_TARGET_DIR 的净构复验，
-# 防止"CI 缓存假绿"；连续 4 周通过才可宣称缓存治理稳定。手动可随时触发。
+# 防止“CI 缓存假绿”；连续 4 周通过才可宣称缓存治理稳定（`sep check netbuild` 机器判定，SEP-004／ADR-0161）。
+# 手动可随时触发。本工作流不得引入 actions/cache（净构对照意义所在）。
 on:
   schedule:
     - cron: '17 3 * * 1'
@@ -9,6 +10,8 @@ on:
 
 permissions:
   contents: read
+  # 连续 4 周机检需读取本工作流历史 run 记录（GitHub REST API /actions/workflows/.../runs）。
+  actions: read
 
 jobs:
   netbuild:
@@ -26,6 +29,17 @@ jobs:
       - name: 安装 Rust stable（无缓存）
         run: rustup toolchain install stable --profile minimal --component rustfmt,clippy
 
+      - name: 断言宿主目标三元组与可复现路径参数（SEP-054／R2.5／R2.3）
+        shell: bash
+        run: |
+          host=$(rustc -vV | sed -n 's/^host: //p')
+          if [ "$host" != "x86_64-unknown-linux-gnu" ]; then
+            echo "::error::rustc host ($host) 非预期 x86_64-unknown-linux-gnu"
+            exit 1
+          fi
+          cargo_home="${CARGO_HOME:-$HOME/.cargo}"
+          echo "RUSTFLAGS=--remap-path-prefix=$GITHUB_WORKSPACE=/sep-src --remap-path-prefix=$cargo_home=/cargo-home" >> "$GITHUB_ENV"
+
       - name: 格式检查
         run: cargo fmt --all -- --check
 
@@ -39,7 +53,7 @@ jobs:
 
       - name: 记录第一次净构字节
         shell: bash
-        run: sha256sum target-netbuild/release/sep > "$RUNNER_TEMP/first.sha256" && cat "$RUNNER_TEMP/first.sha256"
+        run: sha256sum "$CARGO_TARGET_DIR/release/sep" > "$RUNNER_TEMP/first.sha256" && cat "$RUNNER_TEMP/first.sha256"
 
       - name: 测试（全量）
         working-directory: sep-core
@@ -58,7 +72,7 @@ jobs:
       - name: 安装 cargo-deny
         uses: taiki-e/install-action@f3a5dec8ce3745cc672898b7480dc5425573cb87  # v2.91.8
         with:
-          tool: cargo-deny@0.22.2
+          tool: cargo-deny@0.22.3
           checksum: true
           fallback: none
 
@@ -69,16 +83,33 @@ jobs:
       - name: 第二次净构并复算可复现口径（同 rustc 版本内字节一致）
         shell: bash
         run: |
-          rm -rf target-netbuild
+          rm -rf "$CARGO_TARGET_DIR"
           cd sep-core
           cargo build --release --locked
-          sha256sum target-netbuild/release/sep > "$RUNNER_TEMP/second.sha256"
+          sha256sum "$CARGO_TARGET_DIR/release/sep" > "$RUNNER_TEMP/second.sha256"
           cat "$RUNNER_TEMP/second.sha256"
           if ! cmp -s "$RUNNER_TEMP/first.sha256" "$RUNNER_TEMP/second.sha256"; then
             echo "::warning::两次净构 SHA-256 不一致（跨次构建可能有未固定输入；R2.3 为'宜'，记录待查）"
+            echo "两次净构 SHA-256 不一致（warning）" >> "$GITHUB_STEP_SUMMARY"
           else
-            echo "两次净构 SHA-256 一致" >> "$GITHUB_STEP_SUMMARY"
+            echo "两次净构 SHA-256 一致（字节可复现）" >> "$GITHUB_STEP_SUMMARY"
           fi
+
+      - name: 连续 4 周净构稳定性机检（R5.3／SEP-004）
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          bin="$CARGO_TARGET_DIR/release/sep"
+          test -x "$bin"
+          set +e
+          "$bin" check netbuild --weeks 4 --json > "$RUNNER_TEMP/netbuild-stability.json"
+          rc=$?
+          set -e
+          jq -r '.data | "### 连续 4 周净构稳定性机检（R5.3）", "- status: `\(.status)`", "- consecutive_green_weeks: \(.consecutive_green_weeks)／\(.weeks_required)", "- stable_4w: \(.stable_4w)", "- latest_run: \(.latest_html_url)"' "$RUNNER_TEMP/netbuild-stability.json" >> "$GITHUB_STEP_SUMMARY"
+          cat "$RUNNER_TEMP/netbuild-stability.json"
+          echo ""
+          exit "$rc"
 
       - name: 净构报告入 step summary
         if: always()

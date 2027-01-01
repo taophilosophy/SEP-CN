@@ -142,7 +142,14 @@ fn tracked_dirs(tracked: &HashSet<String>) -> HashSet<String> {
     dirs
 }
 
-fn handle_dir(root: &Path, path: &Path, tracked: &HashSet<String>, dirs: &HashSet<String>, out: &mut Vec<Target>) {
+fn handle_dir(
+    root: &Path,
+    path: &Path,
+    tracked: &HashSet<String>,
+    dirs: &HashSet<String>,
+    out: &mut Vec<Target>,
+    scan_errors: &mut Vec<String>,
+) {
     let name = path.file_name().unwrap_or_default().to_string_lossy().to_string();
     let rel = posix(path.strip_prefix(root).unwrap_or(path));
     if skip_dirs().contains(&name.as_str()) || never_delete().contains(&name.as_str()) {
@@ -154,7 +161,7 @@ fn handle_dir(root: &Path, path: &Path, tracked: &HashSet<String>, dirs: &HashSe
         }
         return;
     }
-    scan_children(root, path, tracked, dirs, out);
+    scan_children(root, path, tracked, dirs, out, scan_errors);
 }
 
 fn handle_file(root: &Path, path: &Path, tracked: &HashSet<String>, out: &mut Vec<Target>) {
@@ -171,17 +178,40 @@ fn handle_file(root: &Path, path: &Path, tracked: &HashSet<String>, out: &mut Ve
     }
 }
 
-fn scan_children(root: &Path, dir: &Path, tracked: &HashSet<String>, dirs: &HashSet<String>, out: &mut Vec<Target>) {
-    let Ok(entries) = fs::read_dir(dir) else {
-        return;
+/// 089 SEP-051／R6.3：目录与元数据 IO 错误显式进 `scan_errors`，不再 `let Ok(...) else`／`flatten()` 静默跳过。
+fn scan_children(
+    root: &Path,
+    dir: &Path,
+    tracked: &HashSet<String>,
+    dirs: &HashSet<String>,
+    out: &mut Vec<Target>,
+    scan_errors: &mut Vec<String>,
+) {
+    let entries = match fs::read_dir(dir) {
+        Ok(e) => e,
+        Err(e) => {
+            scan_errors.push(format!("读取目录失败 {}：{e}", dir.display()));
+            return;
+        }
     };
     let mut subdirs: Vec<PathBuf> = Vec::new();
     let mut files: Vec<PathBuf> = Vec::new();
-    for entry in entries.flatten() {
+    for entry in entries {
+        let entry = match entry {
+            Ok(e) => e,
+            Err(e) => {
+                scan_errors.push(format!("读取目录项失败 {}：{e}", dir.display()));
+                continue;
+            }
+        };
         let path = entry.path();
         // 必须先以 symlink_metadata 判链接/reparse，绝不用会跟随链接的 path.is_dir()。
-        let Ok(meta) = fs::symlink_metadata(&path) else {
-            continue;
+        let meta = match fs::symlink_metadata(&path) {
+            Ok(m) => m,
+            Err(e) => {
+                scan_errors.push(format!("读取元数据失败 {}：{e}", path.display()));
+                continue;
+            }
         };
         if is_link_or_reparse(&meta) {
             continue;
@@ -195,7 +225,7 @@ fn scan_children(root: &Path, dir: &Path, tracked: &HashSet<String>, dirs: &Hash
     subdirs.sort();
     files.sort();
     for path in subdirs {
-        handle_dir(root, &path, tracked, dirs, out);
+        handle_dir(root, &path, tracked, dirs, out, scan_errors);
     }
     for path in files {
         handle_file(root, &path, tracked, out);
@@ -400,24 +430,50 @@ fn age_days(newest: Option<SystemTime>) -> u32 {
     }
 }
 
-fn expired_files(root: &Path, path: &Path, retention: u32, tracked: &HashSet<String>) -> Vec<PathBuf> {
+/// 扫描过期文件，同时返回 IO 错误明细（089 SEP-051：read_dir／目录项／symlink_metadata／modified 失败不再静默）。
+fn expired_files(root: &Path, path: &Path, retention: u32, tracked: &HashSet<String>) -> (Vec<PathBuf>, Vec<String>) {
     let cut_secs = retention as u64 * 86_400;
     let now = SystemTime::now();
     let mut out = Vec::new();
+    let mut errors: Vec<String> = Vec::new();
     let mut stack = vec![path.to_path_buf()];
     while let Some(dir) = stack.pop() {
-        let Ok(entries) = fs::read_dir(&dir) else { continue };
-        for entry in entries.flatten() {
+        let entries = match fs::read_dir(&dir) {
+            Ok(e) => e,
+            Err(e) => {
+                errors.push(format!("扫描过期目录失败 {}：{e}", dir.display()));
+                continue;
+            }
+        };
+        for entry in entries {
+            let entry = match entry {
+                Ok(e) => e,
+                Err(e) => {
+                    errors.push(format!("读取过期目录项失败 {}：{e}", dir.display()));
+                    continue;
+                }
+            };
             let p = entry.path();
-            let Ok(meta) = fs::symlink_metadata(&p) else { continue };
+            let meta = match fs::symlink_metadata(&p) {
+                Ok(m) => m,
+                Err(e) => {
+                    errors.push(format!("读取过期候选元数据失败 {}：{e}", p.display()));
+                    continue;
+                }
+            };
             if is_link_or_reparse(&meta) {
                 continue;
             }
             if meta.is_dir() {
                 stack.push(p);
-            } else if meta.is_file()
-                && let Ok(modified) = meta.modified()
-            {
+            } else if meta.is_file() {
+                let modified = match meta.modified() {
+                    Ok(t) => t,
+                    Err(e) => {
+                        errors.push(format!("读取修改时间失败 {}：{e}", p.display()));
+                        continue;
+                    }
+                };
                 let rel = posix(p.strip_prefix(root).unwrap_or(&p));
                 if tracked.contains(&rel) || is_protected_rel(&rel) {
                     continue;
@@ -430,7 +486,16 @@ fn expired_files(root: &Path, path: &Path, retention: u32, tracked: &HashSet<Str
         }
     }
     out.sort();
-    out
+    (out, errors)
+}
+
+/// 回收空目录：仅豁免 `DirectoryNotEmpty`（并发新写入的文件须保留）；其余 IO 错误一律写入 `failures`（SEP-051）。
+fn remove_empty_dir(dir: &Path, failures: &mut Vec<String>) {
+    match fs::remove_dir(dir) {
+        Ok(()) => {}
+        Err(e) if e.kind() == std::io::ErrorKind::DirectoryNotEmpty => {}
+        Err(e) => failures.push(format!("回收空目录失败 {}：{e}", dir.display())),
+    }
 }
 
 /// 删除过期文件并回收空目录：逐项容错，返回（实际成功删除数，失败明细，成功相对路径）。
@@ -441,9 +506,9 @@ fn prune_expired(
     tracked: &HashSet<String>,
 ) -> (usize, Vec<String>, Vec<String>) {
     let base = root.join(rel);
-    let files = expired_files(root, &base, retention, tracked);
+    let (files, exp_errors) = expired_files(root, &base, retention, tracked);
     let mut removed_paths = Vec::new();
-    let mut failures = Vec::new();
+    let mut failures = exp_errors;
     let mut dirs: HashSet<PathBuf> = HashSet::new();
     for f in &files {
         match fs::remove_file(f) {
@@ -465,14 +530,15 @@ fn prune_expired(
     let mut ordered: Vec<PathBuf> = dirs.into_iter().collect();
     ordered.sort_by_key(|p| std::cmp::Reverse(p.components().count()));
     for dir in ordered {
-        let _ = fs::remove_dir(&dir);
+        remove_empty_dir(&dir, &mut failures);
     }
     let count = removed_paths.len();
     (count, failures, removed_paths)
 }
 
 /// 枚举根层白名单之外的嵌套 `.mimosa` 工具缓存目录（不跟随链接与 junction）。
-fn nested_mimosa_dirs(root: &Path) -> Vec<String> {
+/// 返回（目录相对路径，扫描 IO 错误明细）；IO 错误不再静默跳过（SEP-051）。
+fn nested_mimosa_dirs(root: &Path) -> (Vec<String>, Vec<String>) {
     let skip = [
         "target",
         "node_modules",
@@ -484,13 +550,31 @@ fn nested_mimosa_dirs(root: &Path) -> Vec<String> {
         "translations",
     ];
     let mut out = Vec::new();
+    let mut errors: Vec<String> = Vec::new();
     let mut stack = vec![root.to_path_buf()];
     while let Some(dir) = stack.pop() {
-        let Ok(entries) = fs::read_dir(&dir) else { continue };
-        for entry in entries.flatten() {
-            let path = entry.path();
-            let Ok(meta) = fs::symlink_metadata(&path) else {
+        let entries = match fs::read_dir(&dir) {
+            Ok(e) => e,
+            Err(e) => {
+                errors.push(format!("扫描嵌套缓存目录失败 {}：{e}", dir.display()));
                 continue;
+            }
+        };
+        for entry in entries {
+            let entry = match entry {
+                Ok(e) => e,
+                Err(e) => {
+                    errors.push(format!("读取嵌套目录项失败 {}：{e}", dir.display()));
+                    continue;
+                }
+            };
+            let path = entry.path();
+            let meta = match fs::symlink_metadata(&path) {
+                Ok(m) => m,
+                Err(e) => {
+                    errors.push(format!("读取嵌套目录元数据失败 {}：{e}", path.display()));
+                    continue;
+                }
             };
             if !meta.is_dir() || is_link_or_reparse(&meta) {
                 continue;
@@ -512,7 +596,7 @@ fn nested_mimosa_dirs(root: &Path) -> Vec<String> {
         }
     }
     out.sort();
-    out
+    (out, errors)
 }
 
 /// 保留原公开签名包装（测试与外部旧调用方兼容）；CLI 走 `run_cache_checked`。
@@ -571,24 +655,42 @@ pub(crate) fn run_cache_checked(
     }
     let site_build = clean_policy::require_class("site-build");
     let tool_cache = clean_policy::require_class("tool-cache");
-    if let Ok(entries) = fs::read_dir(root.join(".vitepress")) {
-        for entry in entries.flatten() {
-            let name = entry.file_name().to_string_lossy().to_string();
-            let meta = fs::symlink_metadata(entry.path());
-            if name.starts_with("dist-")
-                && let Ok(m) = meta
-                && m.is_dir()
-                && !is_link_or_reparse(&m)
-            {
-                candidates.push(candidate_from_class(
-                    site_build,
-                    &format!(".vitepress/{name}"),
-                    include_site,
-                ));
+    let mut pre_scan_errs: Vec<String> = Vec::new();
+    match fs::read_dir(root.join(".vitepress")) {
+        Ok(entries) => {
+            for entry in entries {
+                let entry = match entry {
+                    Ok(e) => e,
+                    Err(e) => {
+                        pre_scan_errs.push(format!(".vitepress 目录项读取失败：{e}"));
+                        continue;
+                    }
+                };
+                let name = entry.file_name().to_string_lossy().to_string();
+                if !name.starts_with("dist-") {
+                    continue;
+                }
+                match fs::symlink_metadata(entry.path()) {
+                    Ok(m) if m.is_dir() && !is_link_or_reparse(&m) => {
+                        candidates.push(candidate_from_class(
+                            site_build,
+                            &format!(".vitepress/{name}"),
+                            include_site,
+                        ));
+                    }
+                    Ok(_) => {}
+                    Err(e) => {
+                        pre_scan_errs.push(format!(".vitepress/{name} 元数据读取失败：{e}"));
+                    }
+                }
             }
         }
+        Err(e) if e.kind() == std::io::ErrorKind::NotFound => {}
+        Err(e) => pre_scan_errs.push(format!(".vitepress 目录读取失败：{e}")),
     }
-    for rel in nested_mimosa_dirs(root) {
+    let (mimosa_dirs, mimosa_errs) = nested_mimosa_dirs(root);
+    pre_scan_errs.extend(mimosa_errs);
+    for rel in mimosa_dirs {
         candidates.push(candidate_from_class(tool_cache, &rel, include_mimosa));
     }
     candidates.sort_by(|a, b| a.rel.cmp(&b.rel));
@@ -598,11 +700,18 @@ pub(crate) fn run_cache_checked(
     let tracked = match tracked_set(root) {
         Ok(t) => t,
         Err(err) => {
-            return Envelope::new("clean.cache", 3).with_errors(vec![Diagnostic::error("E_GIT", err)]);
+            return Envelope::new("clean.cache", crate::EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_GIT", err)]);
         }
     };
-    let root_canon = fs::canonicalize(root).unwrap_or_else(|_| root.to_path_buf());
-    let scanned: Vec<Option<CacheTarget>> = candidates
+    let root_canon = match fs::canonicalize(root) {
+        Ok(c) => c,
+        Err(e) => {
+            pre_scan_errs.push(format!("根目录 canonicalize 失败：{e}"));
+            root.to_path_buf()
+        }
+    };
+    let scanned: Vec<(Option<CacheTarget>, Vec<String>)> = candidates
         .par_iter()
         .map(|cand| {
             let rel = &cand.rel;
@@ -611,8 +720,15 @@ pub(crate) fn run_cache_checked(
             let budget = cand.budget;
             let retention = cand.retention;
             let path = root.join(rel);
-            let Ok(meta) = fs::symlink_metadata(&path) else {
-                return None;
+            let mut local_errs: Vec<String> = Vec::new();
+            let meta = match fs::symlink_metadata(&path) {
+                Ok(m) => m,
+                Err(e) => {
+                    if e.kind() != std::io::ErrorKind::NotFound {
+                        local_errs.push(format!("读取缓存目标元数据失败 {rel}：{e}"));
+                    }
+                    return (None, local_errs);
+                }
             };
             let excluded = |reason: &'static str| {
                 Some(CacheTarget {
@@ -635,23 +751,29 @@ pub(crate) fn run_cache_checked(
                 })
             };
             if is_link_or_reparse(&meta) {
-                return excluded("symlink_or_reparse");
+                return (excluded("symlink_or_reparse"), local_errs);
             }
             if !meta.is_dir() {
-                return None;
+                return (None, local_errs);
             }
-            let canon = fs::canonicalize(&path).unwrap_or_else(|_| path.clone());
+            let canon = match fs::canonicalize(&path) {
+                Ok(c) => c,
+                Err(e) => {
+                    local_errs.push(format!("缓存目标 canonicalize 失败 {rel}：{e}"));
+                    return (excluded("canonicalize-failed"), local_errs);
+                }
+            };
             if !canon.starts_with(&root_canon) {
-                return excluded("outside-root");
+                return (excluded("outside-root"), local_errs);
             }
             if under(rel.as_str(), &never_delete()) || is_protected_rel(rel) {
-                return excluded("protected");
+                return (excluded("protected"), local_errs);
             }
 
             let class_mode = cand.mode;
             let per_file = class_mode == "per-file";
             let is_rust_target = class_mode == "rust-target" && path.file_name().is_some_and(|n| n == "target");
-            let (files, bytes, newest, scan_errors) = dir_usage(&path);
+            let (files, bytes, newest, mut scan_errors) = dir_usage(&path);
             let mut eligible_files = 0usize;
             let mut eligible_bytes = 0u64;
             let mut cleanup_subdirs: Vec<String> = Vec::new();
@@ -660,13 +782,20 @@ pub(crate) fn run_cache_checked(
                 // 清理 debug／incremental／llvm-cov-target；release 始终保留。
                 for sub in ["debug", "incremental", "llvm-cov-target"] {
                     let sub_path = path.join(sub);
-                    let Ok(sm) = fs::symlink_metadata(&sub_path) else {
-                        continue;
+                    let sm = match fs::symlink_metadata(&sub_path) {
+                        Ok(m) => m,
+                        Err(e) => {
+                            if e.kind() != std::io::ErrorKind::NotFound {
+                                local_errs.push(format!("读取子目录元数据失败 {rel}/{sub}：{e}"));
+                            }
+                            continue;
+                        }
                     };
                     if is_link_or_reparse(&sm) || !sm.is_dir() {
                         continue;
                     }
-                    let (sf, sb, s_newest, _) = dir_usage(&sub_path);
+                    let (sf, sb, s_newest, sub_errs) = dir_usage(&sub_path);
+                    scan_errors += sub_errs;
                     // --force 仅对 rust-build 的 debug／incremental 子目录生效：无视保留期立即清理，
                     // 仍绝不触碰 release／（R6.1：release 可执行二进制始终保留）。
                     if force || age_days(s_newest) >= retention {
@@ -676,13 +805,17 @@ pub(crate) fn run_cache_checked(
                     }
                 }
             } else if per_file {
-                let expired = expired_files(root, &path, retention, &tracked);
+                let (expired, exp_errs) = expired_files(root, &path, retention, &tracked);
                 eligible_files = expired.len();
-                eligible_bytes = expired
-                    .iter()
-                    .filter_map(|p| fs::symlink_metadata(p).ok())
-                    .map(|m| m.len())
-                    .sum();
+                for p in &expired {
+                    match fs::symlink_metadata(p) {
+                        Ok(m) => eligible_bytes += m.len(),
+                        Err(e) => {
+                            local_errs.push(format!("读取过期候选大小失败 {}：{e}", p.display()));
+                        }
+                    }
+                }
+                local_errs.extend(exp_errs);
             }
 
             let age = age_days(newest);
@@ -710,27 +843,38 @@ pub(crate) fn run_cache_checked(
                 (false, "retention")
             };
 
-            Some(CacheTarget {
-                path: rel.clone(),
-                kind,
-                files,
-                bytes,
-                budget_bytes: budget,
-                budget,
-                over_budget,
-                age_days: age,
-                retention_days: retention,
-                retention,
-                eligible,
-                reason,
-                eligible_files,
-                eligible_bytes,
-                cleanup_subdirs,
-                scan_errors,
-            })
+            let total_scan_errors = scan_errors + local_errs.len();
+            (
+                Some(CacheTarget {
+                    path: rel.clone(),
+                    kind,
+                    files,
+                    bytes,
+                    budget_bytes: budget,
+                    budget,
+                    over_budget,
+                    age_days: age,
+                    retention_days: retention,
+                    retention,
+                    eligible,
+                    reason,
+                    eligible_files,
+                    eligible_bytes,
+                    cleanup_subdirs,
+                    scan_errors: total_scan_errors,
+                }),
+                local_errs,
+            )
         })
         .collect();
-    let mut targets: Vec<CacheTarget> = scanned.into_iter().flatten().collect();
+    let mut targets: Vec<CacheTarget> = Vec::with_capacity(scanned.len());
+    let mut scan_detail: Vec<String> = pre_scan_errs;
+    for (item, errs) in scanned {
+        if let Some(t) = item {
+            targets.push(t);
+        }
+        scan_detail.extend(errs);
+    }
     targets.sort_by(|a, b| a.path.cmp(&b.path));
     let total_bytes: u64 = targets.iter().map(|t| t.bytes).sum();
     let budget_bytes: u64 = targets.iter().map(|t| t.budget_bytes).sum();
@@ -751,6 +895,19 @@ pub(crate) fn run_cache_checked(
             let msg = format!("扫描存在 {} 处 IO 错误，{} 体积可能被低估", t.scan_errors, t.path);
             diag_warnings.push(Diagnostic::warn("W_CACHE_SCAN_ERRORS", msg.clone()));
             warnings.push(msg);
+        }
+    }
+    if !scan_detail.is_empty() {
+        scan_detail.sort();
+        scan_detail.dedup();
+        let total_details = scan_detail.len();
+        let summary = format!("扫描 IO 错误明细共 {total_details} 条（逐条列前 20 条）：");
+        diag_warnings.push(Diagnostic::warn("W_CACHE_SCAN_ERRORS", summary.clone()));
+        warnings.push(summary);
+        for msg in scan_detail.iter().take(20) {
+            let full = format!("扫描 IO 错误：{msg}");
+            diag_warnings.push(Diagnostic::warn("W_CACHE_SCAN_ERRORS", full.clone()));
+            warnings.push(full);
         }
     }
     // 仓外缓存（只报告，不删除）：按策略表测量大小并给出超预算状态。
@@ -856,49 +1013,73 @@ pub(crate) fn run_cache_checked(
     envelope
 }
 
-fn collect(root: &Path, tracked: &HashSet<String>) -> Vec<Target> {
+/// 非缓存清理收集：返回（目标清单，扫描 IO 错误明细）。IO 错误不静默返回空集（SEP-051／R6.3）。
+fn collect(root: &Path, tracked: &HashSet<String>) -> (Vec<Target>, Vec<String>) {
     let known_dirs = tracked_dirs(tracked);
+    let mut root_errs: Vec<String> = Vec::new();
     let mut children: Vec<PathBuf> = match fs::read_dir(root) {
-        Ok(entries) => entries.flatten().map(|e| e.path()).collect(),
-        Err(_) => Vec::new(),
+        Ok(entries) => {
+            let mut v = Vec::new();
+            for e in entries {
+                match e {
+                    Ok(entry) => v.push(entry.path()),
+                    Err(err) => root_errs.push(format!("读取根目录项失败 {}：{err}", root.display())),
+                }
+            }
+            v
+        }
+        Err(err) => {
+            root_errs.push(format!("读取清理根目录失败 {}：{err}", root.display()));
+            Vec::new()
+        }
     };
     children.sort();
-    let per_branch: Vec<Vec<Target>> = children
+    let per_branch: Vec<(Vec<Target>, Vec<String>)> = children
         .par_iter()
         .map(|path| {
             let mut out = Vec::new();
-            let Ok(meta) = fs::symlink_metadata(path) else {
-                return out;
+            let mut errs = Vec::new();
+            let meta = match fs::symlink_metadata(path) {
+                Ok(m) => m,
+                Err(err) => {
+                    errs.push(format!("读取顶层项元数据失败 {}：{err}", path.display()));
+                    return (out, errs);
+                }
             };
             if is_link_or_reparse(&meta) {
-                return out;
+                return (out, errs);
             }
             if meta.is_dir() {
-                handle_dir(root, path, tracked, &known_dirs, &mut out);
+                handle_dir(root, path, tracked, &known_dirs, &mut out, &mut errs);
             } else if meta.is_file() {
                 handle_file(root, path, tracked, &mut out);
             }
-            out
+            (out, errs)
         })
         .collect();
-    let mut targets: Vec<Target> = per_branch.into_iter().flatten().collect();
+    let mut targets: Vec<Target> = Vec::new();
+    let mut scan_errors = root_errs;
+    for (t, errs) in per_branch {
+        targets.extend(t);
+        scan_errors.extend(errs);
+    }
     targets.sort_by(|a, b| a.path.cmp(&b.path));
-    targets
+    (targets, scan_errors)
 }
 
 pub fn run(root: &Path, _check: bool, strict: bool, go: bool) -> Envelope {
     let tracked = match tracked_set(root) {
         Ok(t) => t,
         Err(err) => {
-            return Envelope::new("clean", 3).with_errors(vec![Diagnostic::error("E_GIT", err)]);
+            return Envelope::new("clean", crate::EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_GIT", err)]);
         }
     };
-    let targets = collect(root, &tracked);
-    let mut issues = if strict {
-        protected_issues(root, &targets)
-    } else {
-        Vec::new()
-    };
+    let (targets, scan_errors) = collect(root, &tracked);
+    let has_io_error = !scan_errors.is_empty();
+    let mut issues: Vec<String> = scan_errors;
+    if strict {
+        issues.extend(protected_issues(root, &targets));
+    }
     let mut deleted = Vec::new();
     let mut failures = Vec::new();
     if go {
@@ -923,10 +1104,17 @@ pub fn run(root: &Path, _check: bool, strict: bool, go: bool) -> Envelope {
         issues: issues.clone(),
         ok,
     };
-    let exit = if ok { EXIT_OK } else { EXIT_VIOLATION };
+    let exit = if has_io_error {
+        crate::EXIT_DATA_ERROR
+    } else if ok {
+        EXIT_OK
+    } else {
+        EXIT_VIOLATION
+    };
     let mut envelope = Envelope::new("clean", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if !ok {
-        envelope = envelope.with_errors(vec![Diagnostic::error("E_CLEAN", format!("{} 项问题", issues.len()))]);
+        let code = if has_io_error { "E_READ" } else { "E_CLEAN" };
+        envelope = envelope.with_errors(vec![Diagnostic::error(code, format!("{} 项问题", issues.len()))]);
     }
     envelope
 }
@@ -934,6 +1122,52 @@ pub fn run(root: &Path, _check: bool, strict: bool, go: bool) -> Envelope {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn sep051_scan_and_expired_io_errors_are_not_silent() {
+        // 用普通文件冒充目录传给内部函数，跨平台确定性触发 NotADirectory 读取错误（无需改权限位）。
+        let root = std::env::temp_dir().join(format!(
+            "sep-clean-io-{}-{}",
+            std::process::id(),
+            SystemTime::now()
+                .duration_since(SystemTime::UNIX_EPOCH)
+                .map(|d| d.as_nanos())
+                .unwrap_or(0)
+        ));
+        fs::create_dir_all(&root).unwrap();
+        let file_path = root.join("plain-file");
+        fs::write(&file_path, b"x").unwrap();
+        let tracked = HashSet::new();
+
+        let (expired, exp_errs) = expired_files(&root, &file_path, 30, &tracked);
+        assert!(expired.is_empty());
+        assert!(!exp_errs.is_empty(), "expired_files 的 read_dir 失败必须显式上报");
+        assert!(exp_errs[0].contains("plain-file"));
+
+        let mut out = Vec::new();
+        let mut scan_errs = Vec::new();
+        scan_children(&root, &file_path, &tracked, &HashSet::new(), &mut out, &mut scan_errs);
+        assert!(out.is_empty());
+        assert!(!scan_errs.is_empty(), "scan_children 的 read_dir 失败必须显式上报");
+
+        // remove_empty_dir：非空目录豁免；非目录（普通文件）等非非空错误必须报告。
+        let sub = root.join("nonempty");
+        fs::create_dir_all(&sub).unwrap();
+        fs::write(sub.join("kept.log"), b"keep").unwrap();
+        let mut rm_failures = Vec::new();
+        remove_empty_dir(&sub, &mut rm_failures);
+        assert!(rm_failures.is_empty(), "目录非空豁免不得报错：{rm_failures:?}");
+        assert!(sub.join("kept.log").exists(), "非空目录内的文件必须保留");
+        remove_empty_dir(&file_path, &mut rm_failures);
+        assert!(!rm_failures.is_empty(), "remove_dir 非非空错误必须进 failures");
+
+        // prune_expired 对不存在基础路径返回的 read_dir 错误（NotFound）进入 failures。
+        let (count, prune_failures, _) = prune_expired(&root, "missing-dir", 30, &tracked);
+        assert_eq!(count, 0);
+        assert!(!prune_failures.is_empty(), "prune_expired 扫描失败必须进 failures");
+
+        fs::remove_dir_all(&root).unwrap();
+    }
 
     #[test]
     fn junk_paths_are_recognised() {
@@ -1012,7 +1246,8 @@ mod tests {
         fs::write(root.join(".mimosa/cache.log"), "").expect("写 .mimosa 文件失败");
         fs::create_dir_all(root.join("specs/demo/.mimosa")).expect("建嵌套 .mimosa 目录失败");
         fs::write(root.join("specs/demo/.mimosa/junk.tmp"), "").expect("写嵌套 .mimosa 文件失败");
-        let targets = collect(&root, &fixture_tracked());
+        let (targets, scan_errs) = collect(&root, &fixture_tracked());
+        assert!(scan_errs.is_empty(), "扫描不得有 IO 错误：{scan_errs:?}");
         assert!(
             !targets.iter().any(|t| t.path.contains(".mimosa")),
             "工具缓存不得进入垃圾扫描：{targets:?}"
@@ -1052,7 +1287,8 @@ mod tests {
     #[test]
     fn collect_prunes_junk_dirs_and_keeps_tracked() {
         let root = clean_fixture("collect");
-        let targets = collect(&root, &fixture_tracked());
+        let (targets, scan_errs) = collect(&root, &fixture_tracked());
+        assert!(scan_errs.is_empty(), "扫描不得有 IO 错误：{scan_errs:?}");
         let rels: HashSet<&str> = targets.iter().map(|t| t.path.as_str()).collect();
         assert!(rels.contains("state/a.tmp"));
         assert!(rels.contains("tools/__pycache__"));
@@ -1067,7 +1303,8 @@ mod tests {
     #[test]
     fn delete_removes_only_targets() {
         let root = clean_fixture("delete");
-        let targets = collect(&root, &fixture_tracked());
+        let (targets, scan_errs) = collect(&root, &fixture_tracked());
+        assert!(scan_errs.is_empty(), "扫描不得有 IO 错误：{scan_errs:?}");
         let mut failures = Vec::new();
         for target in &targets {
             if is_protected_rel(&target.path) {
@@ -1130,7 +1367,8 @@ mod tests {
             return;
         }
         git_init(&root);
-        let targets = collect(&root, &tracked_set(&root).unwrap_or_default());
+        let (targets, scan_errs) = collect(&root, &tracked_set(&root).unwrap_or_default());
+        assert!(scan_errs.is_empty(), "扫描不得有 IO 错误：{scan_errs:?}");
         assert!(
             !targets.iter().any(|t| t.path.contains("outside")),
             "不得穿透 junction 收集外部文件"

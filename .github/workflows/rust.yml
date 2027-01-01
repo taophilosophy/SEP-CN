@@ -58,6 +58,17 @@ jobs:
           Expand-Archive -LiteralPath $zip -DestinationPath $env:RUNNER_TEMP -Force
           Add-Content -Path $env:GITHUB_PATH -Value (Join-Path $env:RUNNER_TEMP "llvm-mingw-$ver-ucrt-x86_64\bin")
 
+      - name: 断言宿主目标三元组（禁 MSVC／错误 target 漂移；SEP-054／R2.5）
+        shell: bash
+        run: |
+          host=$(rustc -vV | sed -n 's/^host: //p')
+          if [ "${{ runner.os }}" = "Windows" ]; then want="x86_64-pc-windows-gnullvm"; else want="x86_64-unknown-linux-gnu"; fi
+          echo "rustc host=$host expected=$want"
+          if [ "$host" != "$want" ]; then
+            echo "::error::rustc host ($host) 与预期 ($want) 不符，拒绝在错误工具链上构建"
+            exit 1
+          fi
+
       - name: 读取 Rust 版本与缓存指纹
         id: rustver
         shell: bash
@@ -172,7 +183,7 @@ jobs:
       - name: 安装 cargo-deny
         uses: taiki-e/install-action@f3a5dec8ce3745cc672898b7480dc5425573cb87  # v2.91.8
         with:
-          tool: cargo-deny@0.22.2
+          tool: cargo-deny@0.22.3
           checksum: true
           fallback: none
 
@@ -199,8 +210,8 @@ jobs:
           toolchain: stable
           components: llvm-tools-preview
 
-      # Q8 A：第三方辅助工具钉版（同 cargo-deny@0.22.2）；0.9.4 为 080 基线实测版本。
-      # 升级须单独提交并回归 80% 行覆盖硬门；钉版理由／替代见 DEPENDENCIES.md。
+      # Q8 A：第三方辅助工具钉版（同 cargo-deny@0.22.3）；0.9.4 为 080 基线实测版本。
+      # 升级须单独提交并回归 80% 行覆盖硬门；钉版理由／替代见 sep-core/DEPENDENCIES.md。
       - name: 安装 cargo-llvm-cov
         uses: taiki-e/install-action@f3a5dec8ce3745cc672898b7480dc5425573cb87  # v2.91.8
         with:

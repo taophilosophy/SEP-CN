@@ -110,12 +110,15 @@
 ## check style（Rust `sep check style`；Python 对件 2026-12-15 A3.1 删除） — 体例检查
 
 ```text
-用法: sep check style <路径>...
+用法: sep check style <路径>... | sep check style --all
 输出: {"files": N, "issues": [{path, line, rule, detail}]}
 规则: curly-quotes（弯引号成对/方向/禁直引号直角引号日式半角引号，词内撇号豁免）、
       bold-spacing（**两侧空格，段首块首与中文标点例外）、cjk-spacing（中西文间空格）、
       no-html（HTML 标签残留）、no-text-fence（text 语言标注）、no-asciiart（xref:/link: 残留）。
-行为: 只读检查；围栏代码块与行内代码豁免；退出码 1 = 有 issue。
+行为: 只读检查；围栏代码块与行内代码豁免；退出码 1 = 有 issue，2 = 显式路径缺失或用法冲突，3 = IO/空集数据错误。
+      --all（ADR-0161／089 SEP-012）：扫描 zh/<单字符字母或数字>/** 词条集合（与 pairs --all 同收集器，
+      排除生成物与非词条目录），已接入 sep check --all 与 CI 门禁矩阵（门键 style；pairs 门仍只跑 pairs）；
+      --all 与显式路径互斥，与 --connector-scan 不组合（connector-scan 保持告警预检不进 CI）。
 ```
 
 ## audit baseline（Rust `sep audit baseline`；Python 对件 2026-12-15 A3.1 删除） — 基线审计

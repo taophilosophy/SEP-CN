@@ -465,9 +465,17 @@ pub fn score_file(root: &Path, findings_rel: &str) -> Envelope {
                 .with_errors(vec![crate::Diagnostic::error("E_SCORE", e)]);
         }
     };
+    let err_count = errors.len();
     result["errors"] = json!(errors);
-    let code = if errors.is_empty() { EXIT_OK } else { EXIT_VIOLATION };
-    Envelope::new("check.v2", code).with_data(result)
+    let code = if err_count == 0 { EXIT_OK } else { EXIT_VIOLATION };
+    let mut env = Envelope::new("check.v2", code).with_data(result);
+    if code != EXIT_OK {
+        env = env.with_errors(vec![crate::Diagnostic::error(
+            "E_V2_SCORE",
+            format!("评分卡校验存在 {err_count} 项错误"),
+        )]);
+    }
+    env
 }
 
 fn check_archive(root: &Path, schema: &Value, manifest: &Value) -> Vec<String> {
@@ -525,13 +533,19 @@ fn check_archive(root: &Path, schema: &Value, manifest: &Value) -> Vec<String> {
             } else if !SHA_RE.is_match(&str_of(item, "sha256")) {
                 errors.push(format!("{typ} sha256 非 64 位十六进制"));
             } else {
-                let bytes = std::fs::read(root.join(&path)).unwrap_or_default();
-                let actual = Sha256::digest(&bytes)
-                    .iter()
-                    .map(|b| format!("{b:02x}"))
-                    .collect::<String>();
-                if actual != str_of(item, "sha256") {
-                    errors.push(format!("{typ} sha256 与文件不符"));
+                // 089 SEP-004：读快照失败必须显式报错，不得 unwrap_or_default 当空字节
+                // （否则不可读文件在 sha256 恰为空串摘要时会假绿）。
+                match std::fs::read(root.join(&path)) {
+                    Ok(bytes) => {
+                        let actual = Sha256::digest(&bytes)
+                            .iter()
+                            .map(|b| format!("{b:02x}"))
+                            .collect::<String>();
+                        if actual != str_of(item, "sha256") {
+                            errors.push(format!("{typ} sha256 与文件不符"));
+                        }
+                    }
+                    Err(e) => errors.push(format!("{typ} 读取文件失败（IO 错误，拒绝按空字节处理）: {path}：{e}")),
                 }
             }
             if !DATE_RE.is_match(&str_of(item, "date")) {
@@ -931,7 +945,15 @@ pub fn run(root: &Path) -> Envelope {
     }
     out.insert("ok".into(), json!(total == 0));
     let code = if total == 0 { EXIT_OK } else { EXIT_VIOLATION };
-    Envelope::new("check.v2", code).with_data(Value::Object(out))
+    let mut env = Envelope::new("check.v2", code).with_data(Value::Object(out));
+    if code != EXIT_OK {
+        // ADR-0149 §5：非零 envelope 不得只把错误放在 data 子对象里。
+        env = env.with_errors(vec![crate::Diagnostic::error(
+            "E_V2",
+            format!("{total} 项 v2 校验未通过"),
+        )]);
+    }
+    env
 }
 
 #[cfg(test)]
@@ -1352,6 +1374,17 @@ mod tests {
         let mut m = manifest.clone();
         m["items"][0]["path"] = json!("nope.md");
         assert!(check_archive(&root, &schema, &m).iter().any(|e| e.contains("不存在")));
+        // SEP-004：路径存在但 fs::read 失败（目录）时，即使 sha256 恰为空字节摘要也不得判绿。
+        std::fs::create_dir_all(root.join("adir")).unwrap();
+        let mut m = manifest.clone();
+        m["items"][0]["path"] = json!("adir");
+        m["items"][0]["sha256"] = json!("e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855");
+        assert!(
+            check_archive(&root, &schema, &m)
+                .iter()
+                .any(|e| e.contains("读取文件失败")),
+            "目录不可读必须显式报 IO 错误"
+        );
         let mut m = manifest.clone();
         m["items"][0]["date"] = json!("2026/12/27");
         assert!(check_archive(&root, &schema, &m).iter().any(|e| e.contains("date 非")));

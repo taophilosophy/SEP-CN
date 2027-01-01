@@ -622,7 +622,7 @@ pub fn run(root: &Path, all: bool, slugs: &[String]) -> Envelope {
         Vec::new()
     };
     if targets.is_empty() {
-        return Envelope::new("check.en-integrity", 2)
+        return Envelope::new("check.en-integrity", crate::EXIT_INPUT_MISSING)
             .with_errors(vec![Diagnostic::error("E_INPUT", "用法: <slug>... | --all")]);
     }
     let inbound = inbound_map(&html_root, &targets);

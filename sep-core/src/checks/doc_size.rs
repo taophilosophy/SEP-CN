@@ -230,13 +230,14 @@ pub fn run(root: &Path) -> Envelope {
 
 pub fn run_with_paths(root: &Path, paths: &[String]) -> Envelope {
     if !root.is_dir() {
-        return Envelope::new("check.doc-size", 2).with_errors(vec![Diagnostic::error("E_INPUT", "根目录不存在")]);
+        return Envelope::new("check.doc-size", crate::EXIT_INPUT_MISSING)
+            .with_errors(vec![Diagnostic::error("E_INPUT", "根目录不存在")]);
     }
     let rows = if paths.is_empty() {
         match scan(root) {
             Ok(rows) => rows,
             Err(rel) => {
-                return Envelope::new("check.doc-size", 3)
+                return Envelope::new("check.doc-size", crate::EXIT_DATA_ERROR)
                     .with_errors(vec![Diagnostic::error("E_READ", format!("读取失败：{rel}"))]);
             }
         }
@@ -244,11 +245,11 @@ pub fn run_with_paths(root: &Path, paths: &[String]) -> Envelope {
         match scan_explicit(root, paths) {
             Ok(rows) => rows,
             Err(ExplicitScanError::Missing(missing)) => {
-                return Envelope::new("check.doc-size", 2)
+                return Envelope::new("check.doc-size", crate::EXIT_INPUT_MISSING)
                     .with_errors(vec![Diagnostic::error("E_INPUT", format!("文件不存在：{missing}"))]);
             }
             Err(ExplicitScanError::Read(rel)) => {
-                return Envelope::new("check.doc-size", 3)
+                return Envelope::new("check.doc-size", crate::EXIT_DATA_ERROR)
                     .with_errors(vec![Diagnostic::error("E_READ", format!("读取失败：{rel}"))]);
             }
         }

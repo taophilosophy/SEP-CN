@@ -951,7 +951,7 @@ fn check_file(
 
 /// `--all`：在 `zh/<单字符字母或数字>/` 各目录下递归收集 `.md`（任意深度），
 /// 读取或目录项错误显式上报，不静默跳过。
-fn collect_all(root: &Path) -> Result<Vec<String>, String> {
+pub(crate) fn collect_all(root: &Path) -> Result<Vec<String>, String> {
     fn walk(dir: &Path, rel: &str, out: &mut Vec<String>) -> Result<(), String> {
         let entries = fs::read_dir(dir).map_err(|e| format!("读取目录失败 {}：{e}", dir.display()))?;
         for e in entries {

@@ -38,6 +38,8 @@ debug = 0
 
 [profile.release]
 # R4.4／D06：发布件 ≤10 MiB；以体积优先（z）＋fat LTO 压缩发布件。
+# SEP-054／ADR-0161：release 剥离全部工作区与依赖嵌入路径（Cargo 稳定 trim-paths，覆盖跨绝对路径可复现）。
+trim-paths = "all"
 opt-level = "z"
 lto = "fat"
 codegen-units = 1

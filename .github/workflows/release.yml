@@ -48,9 +48,11 @@ jobs:
           - os: ubuntu-26.04
             bin: sep
             artifact: sep-linux
+            target: x86_64-unknown-linux-gnu
           - os: windows-latest
             bin: sep.exe
             artifact: sep-windows
+            target: x86_64-pc-windows-gnullvm
     runs-on: ${{ matrix.os }}
     timeout-minutes: 30
     permissions:
@@ -103,9 +105,24 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-cargo-registry-${{ steps.rustver.outputs.version }}-
 
+      - name: 断言宿主目标三元组（禁 MSVC 漂移；SEP-054／R2.5）
+        shell: bash
+        run: |
+          host=$(rustc -vV | sed -n 's/^host: //p')
+          if [ "$host" != "${{ matrix.target }}" ]; then
+            echo "::error::rustc host ($host) 与预期 (${{ matrix.target }}) 不符，拒绝构建发布产物"
+            exit 1
+          fi
+
       - name: 构建（release）
         working-directory: sep-core
-        run: cargo build --release --locked
+        env:
+          SOURCE_DATE_EPOCH: "1767225600"
+        run: |
+          if [ "${{ runner.os }}" != "Windows" ]; then
+            export RUSTFLAGS="--remap-path-prefix=$GITHUB_WORKSPACE=/sep-src --remap-path-prefix=${CARGO_HOME:-$HOME/.cargo}=/cargo-home"
+          fi
+          cargo build --release --locked
 
       - name: 写构建信息（rustc／cargo／host／target／二进制哈希）
         shell: bash

@@ -361,7 +361,8 @@ pub fn run(root: &Path) -> Envelope {
     let data = match compute(root) {
         Ok(v) => v,
         Err(err) => {
-            return Envelope::new("check.toc-titles", 2).with_errors(vec![crate::Diagnostic::error("E_INPUT", err)]);
+            return Envelope::new("check.toc-titles", crate::EXIT_INPUT_MISSING)
+                .with_errors(vec![crate::Diagnostic::error("E_INPUT", err)]);
         }
     };
     let ok = zero_keys()

@@ -9,10 +9,36 @@ use std::path::Path;
 const MAX_LIST: usize = 40;
 const PAGE_BAD: [&str; 2] = ["gap", "stale"];
 
-fn load(path: &Path) -> Option<Value> {
-    std::fs::read_to_string(path)
-        .ok()
-        .and_then(|s| serde_json::from_str(&s).ok())
+fn load(path: &Path) -> Result<Value, String> {
+    let text = std::fs::read_to_string(path).map_err(|e| {
+        if e.kind() == std::io::ErrorKind::NotFound {
+            format!("缺输入：{}", path.display())
+        } else {
+            format!("读取输入失败 {}：{e}", path.display())
+        }
+    })?;
+    serde_json::from_str(&text).map_err(|e| format!("输入 JSON 非法 {}：{e}", path.display()))
+}
+
+/// ADR-0149 退出码映射：缺输入（文件不存在）→ `EXIT_INPUT_MISSING`（2）；
+/// 数据损坏（JSON 非法）／读写失败／环境错误 → `EXIT_DATA_ERROR`（3）。
+pub fn error_exit_code(msg: &str) -> i32 {
+    if msg.starts_with("缺输入") {
+        crate::EXIT_INPUT_MISSING
+    } else {
+        crate::EXIT_DATA_ERROR
+    }
+}
+
+/// 与 [`error_exit_code`] 配套的诊断码：`E_INPUT`（2）／`E_PARSE`（JSON 损坏）／`E_IO`（读写失败）。
+pub fn error_diag_code(msg: &str) -> &'static str {
+    if msg.starts_with("缺输入") {
+        "E_INPUT"
+    } else if msg.contains("JSON 非法") {
+        "E_PARSE"
+    } else {
+        "E_IO"
+    }
 }
 
 fn scan_map(doc: &Value) -> HashMap<String, Option<bool>> {
@@ -111,8 +137,8 @@ pub fn run(
     md_out: Option<&str>,
     quiet: bool,
 ) -> Result<Value, String> {
-    let fresh_doc = load(Path::new(fresh)).ok_or_else(|| format!("缺输入：{fresh}"))?;
-    let base_doc = load(Path::new(baseline)).ok_or_else(|| format!("缺输入：{baseline}"))?;
+    let fresh_doc = load(Path::new(fresh))?;
+    let base_doc = load(Path::new(baseline))?;
     let fresh_map = scan_map(&fresh_doc);
     let base_map = scan_map(&base_doc);
 
@@ -135,29 +161,20 @@ pub fn run(
 
     let mut div_failures: Vec<Value> = Vec::new();
     if let Some(p) = divergence {
-        if !Path::new(p).exists() {
-            return Err(format!("缺输入：{p}"));
-        }
-        match load(Path::new(p)) {
-            Some(d) => match d.get("failures").and_then(|x| x.as_array()) {
-                Some(arr) => div_failures = arr.clone(),
-                None => div_failures.push(json!({"reason": "divergence 输出缺 failures 数组（拒绝当无漂移）"})),
-            },
-            None => div_failures.push(json!({"reason": "divergence 输出无法解析"})),
+        let d = load(Path::new(p))?;
+        match d.get("failures").and_then(|x| x.as_array()) {
+            Some(arr) => div_failures = arr.clone(),
+            None => div_failures.push(json!({"reason": "divergence 输出缺 failures 数组（拒绝当无漂移）"})),
         }
     }
     let i2_failed = !matches!(fidelity.trim(), "" | "0");
 
     let page_fresh = match page {
-        Some(p) => Some(page_map(
-            &load(Path::new(p)).ok_or_else(|| format!("缺输入或 JSON 非法：{p}"))?,
-        )),
+        Some(p) => Some(page_map(&load(Path::new(p))?)),
         None => None,
     };
     let page_base = match page_baseline {
-        Some(p) => Some(page_map(
-            &load(Path::new(p)).ok_or_else(|| format!("缺输入或 JSON 非法：{p}"))?,
-        )),
+        Some(p) => Some(page_map(&load(Path::new(p))?)),
         None => None,
     };
     let mut page_regressed: Vec<String> = Vec::new();
@@ -521,6 +538,45 @@ mod tests {
         let root = unique("missing");
         let err = run("nope.json", "nope2.json", None, "0", None, None, None, None, true).expect_err("missing");
         assert!(err.contains("缺输入"), "{err}");
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn missing_vs_corrupt_exit_codes_distinguished() {
+        let root = unique("exit-kind");
+        write(&root, "base.json", &json!({"entries": []}).to_string());
+        write(&root, "bad.json", "{not-json");
+        let base = root.join("base.json");
+        let missing = root.join("missing.json");
+        let bad = root.join("bad.json");
+        let err_missing = run(
+            missing.to_str().unwrap(),
+            base.to_str().unwrap(),
+            None,
+            "0",
+            None,
+            None,
+            None,
+            None,
+            true,
+        )
+        .expect_err("missing");
+        assert_eq!(error_exit_code(&err_missing), crate::EXIT_INPUT_MISSING);
+        assert_eq!(error_diag_code(&err_missing), "E_INPUT");
+        let err_bad = run(
+            bad.to_str().unwrap(),
+            base.to_str().unwrap(),
+            None,
+            "0",
+            None,
+            None,
+            None,
+            None,
+            true,
+        )
+        .expect_err("bad json");
+        assert_eq!(error_exit_code(&err_bad), crate::EXIT_DATA_ERROR);
+        assert_eq!(error_diag_code(&err_bad), "E_PARSE");
         std::fs::remove_dir_all(&root).ok();
     }
 

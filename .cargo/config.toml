@@ -1,5 +1,9 @@
 [build]
 target-dir = "sep-core/target"
+# SEP-054／ADR-0161：刻意不在跨平台共享配置里写死 [build] target——
+# 若在共享 config 固定 gnullvm，Linux CI 会交叉编译 Windows 目标且产物落入 target/<triple>/ 子目录；
+# 改为由各 CI 腿显式断言 `rustc -vV` host 三元组（Windows=x86_64-pc-windows-gnullvm、Linux=x86_64-unknown-linux-gnu），
+# Windows 本机默认 host 已由 R2.5 要求为 gnullvm，并用编译期测试拒绝 msvc target_env。
 
 # LLVM 原生 Windows 工具链（ADR-0134）：x86_64-pc-windows-gnullvm +
 # llvm-mingw（clang 驱动 + lld）。不使用 MSVC 工具链，也不引入 GNU 工具
@@ -14,3 +18,6 @@ rustflags = ["-C", "link-arg=-Wl,/Brepro"]
 CC_x86_64_pc_windows_gnullvm = "x86_64-w64-mingw32-clang"
 CXX_x86_64_pc_windows_gnullvm = "x86_64-w64-mingw32-clang++"
 AR_x86_64_pc_windows_gnullvm = "x86_64-w64-mingw32-ar"
+# SEP-054／R2.3：SOURCE_DATE_EPOCH 默认固定（2026-01-01T00:00:00Z），调用方环境可覆盖（force=false）。
+# Cargo [env] 会传递给 rustc 与 build script 子进程（含 aws-lc-sys 等 C 构建），不再仅限 netbuild-weekly.yml。
+SOURCE_DATE_EPOCH = { value = "1767225600", force = false }

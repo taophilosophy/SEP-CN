@@ -3,7 +3,7 @@
 //! 逐行移植 `tools/check_style.py`。17 处 lookaround 按 T080 处置表保留原式，
 //! 由 `fancy-regex` 执行；逐文件 rayon 并行、按输入序收集，issue 顺序与 Python 一致。
 
-use crate::{Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use fancy_regex::Regex;
 use rayon::prelude::*;
 use serde::Serialize;
@@ -660,7 +660,7 @@ fn collect_md(path: &Path, out: &mut Vec<PathBuf>) -> Result<(), String> {
 
 pub fn run(root: &Path, paths: &[String], connector: bool) -> Envelope {
     if paths.is_empty() {
-        return Envelope::new("check.style", 2)
+        return Envelope::new("check.style", crate::EXIT_INPUT_MISSING)
             .with_errors(vec![Diagnostic::error("E_INPUT", "用法: sep check style <路径>...")]);
     }
     let mut files: Vec<String> = Vec::new();
@@ -701,6 +701,27 @@ pub fn run(root: &Path, paths: &[String], connector: bool) -> Envelope {
         errors.extend(collect_errors.into_iter().map(|e| Diagnostic::error("E_READ", e)));
         return Envelope::new("check.style", EXIT_INPUT_MISSING).with_errors(errors);
     }
+    check_paths(root, files, connector)
+}
+
+/// `--all`（门禁模式，089 SEP-012／ADR-0161）：作用域与 `pairs --all` 同为
+/// `zh/<单字符字母或数字>/**` 词条集合（复用 `pairs::collect_all` 的 IO fail-closed 收集），
+/// 自动排除生成物（PROGRESS／术语表）与说明／日志非词条目录。空集拒绝假绿。
+pub fn run_all(root: &Path) -> Envelope {
+    let files = match crate::checks::pairs::collect_all(root) {
+        Ok(f) => f,
+        Err(e) => {
+            return Envelope::new("check.style", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_READ", e)]);
+        }
+    };
+    if files.is_empty() {
+        return Envelope::new("check.style", EXIT_DATA_ERROR)
+            .with_errors(vec![Diagnostic::error("E_DATA_EMPTY", "zh 词条集合为空，拒绝空集判绿")]);
+    }
+    check_paths(root, files, false)
+}
+
+fn check_paths(root: &Path, files: Vec<String>, connector: bool) -> Envelope {
     let results: Vec<CheckFileResult> = files.par_iter().map(|f| check_file(f, root, connector)).collect();
     let mut issues = Vec::new();
     let mut warnings = Vec::new();
@@ -715,7 +736,8 @@ pub fn run(root: &Path, paths: &[String], connector: bool) -> Envelope {
         }
     }
     if !read_errors.is_empty() {
-        return Envelope::new("check.style", EXIT_INPUT_MISSING).with_errors(
+        // ADR-0149：E_READ（IO 读取失败）属数据／环境错误，归 EXIT_DATA_ERROR(3) 而非输入缺失 2。
+        return Envelope::new("check.style", EXIT_DATA_ERROR).with_errors(
             read_errors
                 .into_iter()
                 .map(|e| Diagnostic::error("E_READ", e))
@@ -911,6 +933,43 @@ mod tests {
             "{:?}",
             env.errors
         );
+    }
+
+    #[test]
+    fn run_all_scans_letter_dirs_only_and_flags_style_issues() {
+        let root = std::env::temp_dir().join(format!("sep-style-all-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("zh/a")).unwrap();
+        std::fs::create_dir_all(root.join("zh/guan-yu")).unwrap();
+        std::fs::write(root.join("zh/SUMMARY.md"), "中文“未配对\n").unwrap();
+        std::fs::write(root.join("zh/PROGRESS.md"), "生成物“未配对\n").unwrap();
+        std::fs::write(root.join("zh/guan-yu/about.md"), "说明页“未配对\n").unwrap();
+        std::fs::write(root.join("zh/a/clean.md"), "# 干净词条\n\n正文使用 SEP 术语。\n").unwrap();
+
+        let clean = run_all(&root);
+        assert_eq!(
+            clean.exit_code, EXIT_OK,
+            "非词条目录与生成物不应纳入 style --all：{:?}",
+            clean.errors
+        );
+        assert_eq!(clean.data["files"], 1);
+
+        std::fs::write(root.join("zh/a/bad.md"), "正文有未闭合“引号\n").unwrap();
+        let bad = run_all(&root);
+        assert_eq!(bad.exit_code, EXIT_VIOLATION, "{bad:?}");
+        assert_eq!(bad.data["files"], 2);
+        assert!(bad.errors.iter().any(|e| e.code == "E_STYLE"));
+
+        // 空词条集合拒绝空集假绿（数据错误 3）
+        let empty = std::env::temp_dir().join(format!("sep-style-empty-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&empty);
+        std::fs::create_dir_all(&empty).unwrap();
+        let none = run_all(&empty);
+        assert_eq!(none.exit_code, EXIT_DATA_ERROR);
+        assert!(!none.errors.is_empty());
+
+        let _ = std::fs::remove_dir_all(&root);
+        let _ = std::fs::remove_dir_all(&empty);
     }
 
     /// B-49：显式存在的空目录仍是合法空集合，按既有契约退出 0。

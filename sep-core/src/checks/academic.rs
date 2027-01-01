@@ -958,7 +958,7 @@ pub fn run(root: &Path, docs: Option<&[String]>, strict: bool) -> Envelope {
                 root.join(path)
             };
             if !fp.is_file() {
-                return Envelope::new("check.academic", 2)
+                return Envelope::new("check.academic", crate::EXIT_INPUT_MISSING)
                     .with_errors(vec![Diagnostic::error("E_INPUT", format!("用法错误：文档不存在 {p}"))]);
             }
             paths.push(fp);

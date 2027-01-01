@@ -5,7 +5,7 @@
 use clap::Subcommand;
 use std::path::Path;
 
-use super::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope, wrong_domain};
+use super::{Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope, wrong_domain};
 use crate::Command;
 
 #[derive(Debug, Subcommand)]
@@ -85,6 +85,9 @@ pub enum CheckCommand {
     Style {
         #[arg(long)]
         connector_scan: bool,
+        /// 门禁模式：扫描全部词条目录 `zh/<单字符>` 集合（089 SEP-012／ADR-0161）
+        #[arg(long, conflicts_with = "paths")]
+        all: bool,
         paths: Vec<String>,
     },
     Academic {
@@ -301,6 +304,21 @@ pub enum CheckCommand {
     Golden,
     /// 本地可选 TBX parity（073-B3 T048；不在 --list-gates／CI 矩阵）
     TermbaseParity,
+    /// 周净构连续绿周机检（089 SEP-004／R5.3；独立子命令，不进 --list-gates）
+    Netbuild {
+        /// 要求连续绿周数（默认 4）
+        #[arg(long, default_value_t = 4)]
+        weeks: u32,
+        /// 认证模式：累积期（<4 周）也返回非零；默认报告模式累积期只告警
+        #[arg(long)]
+        strict: bool,
+        /// 离线运行记录 JSON（GitHub API 响应或数组），供本地复算与测试
+        #[arg(long)]
+        runs_file: Option<String>,
+        /// 仓库 owner/repo（默认 taophilosophy/SEP-CN）
+        #[arg(long)]
+        repo: Option<String>,
+    },
 }
 
 #[derive(Debug, Subcommand)]
@@ -506,8 +524,16 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                     } => {
                         crate::checks::fidelity::run(root, slug.as_deref(), letter.as_deref(), limit, deep, gate, dump)
                     }
-                    CheckCommand::Style { connector_scan, paths } => {
-                        crate::checks::style::run(root, &paths, connector_scan)
+                    CheckCommand::Style {
+                        all,
+                        connector_scan,
+                        paths,
+                    } => {
+                        if all {
+                            crate::checks::style::run_all(root)
+                        } else {
+                            crate::checks::style::run(root, &paths, connector_scan)
+                        }
                     }
                     CheckCommand::Academic { docs, strict } => {
                         crate::checks::academic::run(root, docs.as_deref(), strict)
@@ -669,8 +695,13 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                                 Envelope::new("check.roundtrip-drift", EXIT_OK).with_data(v)
                             }
                         }
-                        Err(e) => Envelope::new("check.roundtrip-drift", EXIT_DATA_ERROR)
-                            .with_errors(vec![Diagnostic::error("E_INPUT", e)]),
+                        Err(e) => {
+                            // ADR-0149／089 SEP-037：缺输入归 2（E_INPUT），与 summary 一致；
+                            // JSON 损坏／读写失败归 3（E_PARSE／E_IO）。
+                            let code = crate::checks::roundtrip_drift::error_exit_code(&e);
+                            let diag = crate::checks::roundtrip_drift::error_diag_code(&e);
+                            Envelope::new("check.roundtrip-drift", code).with_errors(vec![Diagnostic::error(diag, e)])
+                        }
                     },
                     CheckCommand::CatalogNetwork { gate } => crate::checks::catalog_network::run(root, gate),
                     CheckCommand::PythonZero => crate::checks::python_zero::run(root),
@@ -679,6 +710,18 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                     CheckCommand::Golden => crate::golden::gate(root),
                     CheckCommand::Xref => crate::xref::run(root),
                     CheckCommand::TermbaseParity => crate::termbase::local_parity(root),
+                    CheckCommand::Netbuild {
+                        weeks,
+                        strict,
+                        runs_file,
+                        repo,
+                    } => {
+                        let rf = runs_file.as_deref().map(|s| {
+                            let p = Path::new(s);
+                            if p.is_absolute() { p.to_path_buf() } else { root.join(p) }
+                        });
+                        crate::checks::netbuild::run(weeks, strict, rf.as_deref(), repo.as_deref(), None)
+                    }
                 },
             }
         }

@@ -22,7 +22,6 @@ path = [
   "CONTRIBUTING.md",
   "Cargo.lock",
   "Cargo.toml",
-  "DEPENDENCIES.md",
   "GOVERNANCE.md",
   "LICENSE",
   "NOTICE",

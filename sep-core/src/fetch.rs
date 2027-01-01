@@ -322,7 +322,7 @@ pub fn catalog_drift(
         }
     }
     if targets.is_empty() {
-        return Envelope::new("fetch.drift", 2)
+        return Envelope::new("fetch.drift", crate::EXIT_INPUT_MISSING)
             .with_errors(vec![Diagnostic::error("E_INPUT", "需 --fetched <路径> 或 --latest")]);
     }
     let snap = &targets[0];
@@ -332,12 +332,12 @@ pub fn catalog_drift(
         root.join(snap)
     };
     let Some(text) = read_file(&p) else {
-        return Envelope::new("fetch.drift", 2)
+        return Envelope::new("fetch.drift", crate::EXIT_INPUT_MISSING)
             .with_errors(vec![Diagnostic::error("E_INPUT", format!("快照不存在：{snap}"))]);
     };
     let upstream = parser::parse_catalog_full(&text);
     let Some(baseline) = load_json(&root.join("baseline").join("catalog.json")) else {
-        return Envelope::new("fetch.drift", 2)
+        return Envelope::new("fetch.drift", crate::EXIT_INPUT_MISSING)
             .with_errors(vec![Diagnostic::error("E_INPUT", "baseline/catalog.json 不可读")]);
     };
     let summary = read_file(&root.join("zh").join("SUMMARY.md"))
@@ -543,11 +543,12 @@ pub fn fetch_catalog_live(root: &Path, snapshot_only: bool) -> Envelope {
     ) {
         Ok(x) => x,
         Err(e) => {
-            return Envelope::new("fetch.catalog", 1).with_errors(vec![Diagnostic::error("E_FETCH", e.to_string())]);
+            return Envelope::new("fetch.catalog", crate::EXIT_VIOLATION)
+                .with_errors(vec![Diagnostic::error("E_FETCH", e.to_string())]);
         }
     };
     if status != 200 {
-        return Envelope::new("fetch.catalog", 1).with_errors(vec![Diagnostic::error(
+        return Envelope::new("fetch.catalog", crate::EXIT_VIOLATION).with_errors(vec![Diagnostic::error(
             "E_FETCH",
             format!("contents.html HTTP {status}"),
         )]);
@@ -811,7 +812,7 @@ where
         slugs.to_vec()
     } else if all {
         let Some(base) = load_json(&root.join("baseline").join("entries.json")) else {
-            return Envelope::new("fetch.audit", 2)
+            return Envelope::new("fetch.audit", crate::EXIT_INPUT_MISSING)
                 .with_errors(vec![Diagnostic::error("E_INPUT", "baseline/entries.json 不可读")]);
         };
         base.get("entries")
@@ -824,7 +825,7 @@ where
         Vec::new()
     };
     if targets.is_empty() {
-        return Envelope::new("fetch.audit", 2)
+        return Envelope::new("fetch.audit", crate::EXIT_INPUT_MISSING)
             .with_errors(vec![Diagnostic::error("E_INPUT", "用法: <slug>... | --all [--no-fix]")]);
     }
     let mut results: Vec<Value> = Vec::new();
@@ -881,7 +882,7 @@ pub fn parse_entry_file(root: &Path, path: &str) -> Envelope {
         root.join(path)
     };
     let Some(text) = read_file(&p) else {
-        return Envelope::new("fetch.entry.parse", 2)
+        return Envelope::new("fetch.entry.parse", crate::EXIT_INPUT_MISSING)
             .with_errors(vec![Diagnostic::error("E_INPUT", format!("文件不存在：{path}"))]);
     };
     Envelope::new("fetch.entry.parse", EXIT_OK).with_data(parser::parse_entry(&text))
@@ -894,7 +895,7 @@ pub fn parse_catalog_file(root: &Path, path: &str) -> Envelope {
         root.join(path)
     };
     let Some(text) = read_file(&p) else {
-        return Envelope::new("fetch.catalog.parse", 2)
+        return Envelope::new("fetch.catalog.parse", crate::EXIT_INPUT_MISSING)
             .with_errors(vec![Diagnostic::error("E_INPUT", format!("文件不存在：{path}"))]);
     };
     Envelope::new("fetch.catalog.parse", EXIT_OK).with_data(parser::parse_catalog_full(&text))
@@ -985,7 +986,8 @@ pub fn fetch_all(
 ) -> Envelope {
     let cfg = config.unwrap_or("B");
     if cfg != "A" && cfg != "B" {
-        return Envelope::new("fetch", 2).with_errors(vec![Diagnostic::error("E_INPUT", "--config 只能是 A 或 B")]);
+        return Envelope::new("fetch", crate::EXIT_INPUT_MISSING)
+            .with_errors(vec![Diagnostic::error("E_INPUT", "--config 只能是 A 或 B")]);
     }
     if !dry_run {
         return all::run(root, only, config, limit, resume, no_convert);
@@ -993,7 +995,8 @@ pub fn fetch_all(
     let (slugs, skipped) = match select_slugs(root, only, limit, resume) {
         Ok(x) => x,
         Err(e) => {
-            return Envelope::new("fetch", 2).with_errors(vec![Diagnostic::error("E_INPUT", e)]);
+            return Envelope::new("fetch", crate::EXIT_INPUT_MISSING)
+                .with_errors(vec![Diagnostic::error("E_INPUT", e)]);
         }
     };
     Envelope::new("fetch", EXIT_OK).with_data(json!({
