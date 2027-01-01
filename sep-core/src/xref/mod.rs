@@ -113,11 +113,37 @@ pub(crate) use part_5::*;
 pub(crate) use part_6::*;
 pub(crate) use part_7::*;
 
+/// 严格解析 JSONL 文本：空行跳过，任一坏行或非对象行即报错（带行号）。
+pub(crate) fn parse_jsonl_label(label: &str, text: &str) -> Result<Vec<Value>, String> {
+    let mut out = Vec::new();
+    for (i, line) in text.lines().enumerate() {
+        if line.trim().is_empty() {
+            continue;
+        }
+        let v: Value = serde_json::from_str(line).map_err(|e| format!("{label}:{} 非法 JSON：{e}", i + 1))?;
+        if !v.is_object() {
+            return Err(format!("{label}:{} 非 JSON 对象行", i + 1));
+        }
+        out.push(v);
+    }
+    Ok(out)
+}
+
+/// 严格读取 JSONL 文件：`allow_missing=true` 时缺失文件返回 `Ok(None)`，
+/// 其它 IO 失败与坏行均返回 `Err`，不得静默丢行。
+pub(crate) fn read_jsonl_strict(path: &Path, allow_missing: bool) -> Result<Option<Vec<Value>>, String> {
+    match std::fs::read_to_string(path) {
+        Ok(text) => parse_jsonl_label(&path.display().to_string(), &text).map(Some),
+        Err(e) if allow_missing && e.kind() == std::io::ErrorKind::NotFound => Ok(None),
+        Err(e) => Err(format!("读 {} 失败：{e}", path.display())),
+    }
+}
+
 /// 单条直调入口（保留旧签名，仅供同文件测试）：按需加载一次语料。
 #[cfg(test)]
 fn score_item(root: &Path, it: &Value, sources: &[Value], ratio_bands: &Value) -> Value {
-    let corpus = ScoreCorpus::load(root);
-    score_item_with_corpus(root, it, sources, ratio_bands, &corpus)
+    let corpus = ScoreCorpus::load(root).expect("load score corpus");
+    score_item_with_corpus(root, it, sources, ratio_bands, &corpus).expect("score item")
 }
 
 #[cfg(test)]
@@ -732,6 +758,12 @@ mod tests {
         let body = "<!-- sep-xref: {\"schema\":\"sep-cn-xref-text/1\",\"id\":\"pt-demo__consciousness\"} -->\n\n\
                     references academic tools other internet resources related entries acknowledgments\n";
         std::fs::write(root.join("translations/pt/consciousness--pt-demo.md"), body).unwrap();
+        std::fs::create_dir_all(root.join("en/c")).unwrap();
+        std::fs::write(
+            root.join("en/c/consciousness.md"),
+            "# Consciousness\n\n## 1. Introduction\n\nSome text.\n",
+        )
+        .unwrap();
         let item_line = std::fs::read_to_string(root.join(CATALOG_REL)).unwrap();
         let mut item: Value = serde_json::from_str(item_line.trim()).unwrap();
         item["norm_sha256"] = json!(norm_hash(body));
@@ -896,6 +928,22 @@ mod tests {
         let summary = env.data["summary"].as_array().expect("summary");
         assert_eq!(summary.len(), 1);
         assert_eq!(summary[0]["zh_heads"], 2, "{:?}", summary[0]);
+        // 写盘路径须把 zh_heading 落进 align 行，且不再误报 no-zh-headings。
+        let env2 = align_items(&root, &[id.to_string()], false);
+        assert_eq!(env2.exit_code, EXIT_OK, "{:?} data={}", env2.errors, env2.data);
+        let align = std::fs::read_to_string(root.join("baseline/xref/align/align.jsonl")).unwrap();
+        let headings: Vec<String> = align
+            .lines()
+            .filter_map(|l| serde_json::from_str::<Value>(l).ok())
+            .map(|r| r["zh_heading"].as_str().unwrap_or("").to_string())
+            .collect();
+        assert!(headings.iter().any(|h| h.contains("导言")), "{headings:?}");
+        assert!(headings.iter().any(|h| h.contains("立场")), "{headings:?}");
+        let quality = std::fs::read_to_string(root.join("baseline/xref/align/quality.jsonl")).unwrap_or_default();
+        assert!(
+            !quality.contains("no-zh-headings"),
+            "对齐重建后不得再报 no-zh-headings：{quality}"
+        );
         let _ = std::fs::remove_dir_all(&root);
     }
 
@@ -1019,7 +1067,7 @@ mod tests {
             PARA_INDEX_NONZH_REL,
             &[json!({"item_id": "a"}), json!({"item_id": "b"})],
         );
-        let corpus = ScoreCorpus::load(&root);
+        let corpus = ScoreCorpus::load(&root).expect("load score corpus");
         assert_eq!(ScoreCorpus::rows(&corpus.align, "a").len(), 2);
         assert_eq!(ScoreCorpus::rows(&corpus.align, "b").len(), 1);
         assert!(ScoreCorpus::rows(&corpus.align, "c").is_empty());
@@ -1033,6 +1081,52 @@ mod tests {
             ScoreCorpus::rows(&corpus.align, "a")
                 .iter()
                 .all(|r| r["item_id"] == "a")
+        );
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn k3_bad_jsonl_lines_are_rejected_not_dropped() {
+        let root = temp_root("badj");
+        std::fs::create_dir_all(root.join("baseline/xref/align")).unwrap();
+        std::fs::write(root.join(ALIGN_REL), "{\"item_id\":\"a\"}\nnot-json\n").unwrap();
+        let env = align_items(&root, &["pt-demo__consciousness".to_string()], true);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        let env = quality_recompute(&root, &["pt-demo__consciousness".to_string()], true);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        std::fs::write(root.join(SRC_MANIFEST_REL), "{bad manifest line\n").unwrap();
+        let err = load_src_manifest(&root).expect_err("坏 manifest 行须报错");
+        assert!(err.contains("非法 JSON"), "{err}");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn k3_quality_recompute_reports_unreadable_zh_text() {
+        let root = temp_root("badzh");
+        std::fs::create_dir_all(root.join("baseline/xref/align")).unwrap();
+        std::fs::write(
+            root.join(ALIGN_REL),
+            format!(
+                "{}\n",
+                serde_json::to_string(&json!({
+                    "item_id": "pt-demo__consciousness",
+                    "p_id": "p1",
+                    "mapping": "heading",
+                    "zh_heading": "1. 导言"
+                }))
+                .unwrap()
+            ),
+        )
+        .unwrap();
+        // temp_root 只建了翻译正文，没有 en 底本：读失败须显式入 failed，不得静默当空白。
+        let env = quality_recompute(&root, &["pt-demo__consciousness".to_string()], true);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "{:?}", env.errors);
+        let failed = env.data["failed"].as_array().expect("failed");
+        assert!(
+            failed
+                .iter()
+                .any(|f| f["error"].as_str().is_some_and(|e| e.contains("读 en 底本失败"))),
+            "{failed:?}"
         );
         let _ = std::fs::remove_dir_all(&root);
     }

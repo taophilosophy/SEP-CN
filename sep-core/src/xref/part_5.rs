@@ -61,17 +61,9 @@ pub(crate) fn score_tier(total: f64) -> &'static str {
     }
 }
 
-/// 读 jsonl 为 `Value` 流；文件缺省即空（缺文件由调用方按维度判 gap）。
-pub(crate) fn read_jsonl(path: &Path) -> Vec<Value> {
-    std::fs::read_to_string(path)
-        .ok()
-        .map(|t| {
-            t.lines()
-                .filter(|l| !l.trim().is_empty())
-                .filter_map(|l| serde_json::from_str::<Value>(l).ok())
-                .collect()
-        })
-        .unwrap_or_default()
+/// 读 jsonl 为 `Value` 流；缺失文件即空（由调用方按维度判 gap），坏行显式报错。
+pub(crate) fn read_jsonl(path: &Path) -> Result<Vec<Value>, String> {
+    Ok(read_jsonl_strict(path, true)?.unwrap_or_default())
 }
 
 /// 按 `item_id` 分组的四张评分输入表（`score_items` 循环外一次加载，避免逐条全量重读）。
@@ -83,23 +75,23 @@ pub(crate) struct ScoreCorpus {
     pub(crate) para: HashMap<String, Vec<Value>>,
 }
 
-pub(crate) fn group_by_item_id(path: &Path) -> HashMap<String, Vec<Value>> {
+pub(crate) fn group_by_item_id(path: &Path) -> Result<HashMap<String, Vec<Value>>, String> {
     let mut out: HashMap<String, Vec<Value>> = HashMap::new();
-    for row in read_jsonl(path) {
+    for row in read_jsonl(path)? {
         let id = text_of(&row, "item_id").to_string();
         out.entry(id).or_default().push(row);
     }
-    out
+    Ok(out)
 }
 
 impl ScoreCorpus {
-    pub(crate) fn load(root: &Path) -> Self {
-        Self {
-            align: group_by_item_id(&root.join(ALIGN_REL)),
-            lex: group_by_item_id(&root.join(LEX_TBX_REL)),
-            quality: group_by_item_id(&root.join(QUALITY_REL)),
-            para: group_by_item_id(&root.join(PARA_INDEX_NONZH_REL)),
-        }
+    pub(crate) fn load(root: &Path) -> Result<Self, String> {
+        Ok(Self {
+            align: group_by_item_id(&root.join(ALIGN_REL))?,
+            lex: group_by_item_id(&root.join(LEX_TBX_REL))?,
+            quality: group_by_item_id(&root.join(QUALITY_REL))?,
+            para: group_by_item_id(&root.join(PARA_INDEX_NONZH_REL))?,
+        })
     }
 
     pub(crate) fn rows<'a>(map: &'a HashMap<String, Vec<Value>>, id: &str) -> &'a [Value] {

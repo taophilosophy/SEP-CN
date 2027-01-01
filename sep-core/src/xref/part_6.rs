@@ -208,7 +208,7 @@ pub(crate) fn score_item_with_corpus(
     sources: &[Value],
     ratio_bands: &Value,
     corpus: &ScoreCorpus,
-) -> Value {
+) -> Result<Value, String> {
     let id = text_of(it, "id").to_string();
     let slug = text_of(it, "slug").to_string();
     let lang = text_of(it, "lang").to_string();
@@ -218,13 +218,21 @@ pub(crate) fn score_item_with_corpus(
     let quality_rows = ScoreCorpus::rows(&corpus.quality, &id);
     let para_rows = ScoreCorpus::rows(&corpus.para, &id);
 
-    let src_rows: Vec<Value> = edition_dir_of(text_of(it, "sep_edition"))
-        .map(|d| root.join(format!("{SRC_PREFIX}{d}/{slug}.jsonl").replace('/', std::path::MAIN_SEPARATOR_STR)))
-        .map(|p| read_jsonl(&p))
-        .unwrap_or_default();
+    let src_rows: Vec<Value> = match edition_dir_of(text_of(it, "sep_edition")) {
+        Some(d) => {
+            let p = root.join(format!("{SRC_PREFIX}{d}/{slug}.jsonl").replace('/', std::path::MAIN_SEPARATOR_STR));
+            read_jsonl(&p)?
+        }
+        None => Vec::new(),
+    };
 
     let archive_rel = text_of(it, "archive_path");
-    let archive_text = std::fs::read_to_string(root.join(archive_rel.replace('/', std::path::MAIN_SEPARATOR_STR))).ok();
+    let archive_path = root.join(archive_rel.replace('/', std::path::MAIN_SEPARATOR_STR));
+    let archive_text = match std::fs::read_to_string(&archive_path) {
+        Ok(t) => Some(t),
+        Err(e) if e.kind() == std::io::ErrorKind::NotFound => None,
+        Err(e) => return Err(format!("读归档正文 {} 失败：{e}", archive_path.display())),
+    };
 
     let dims = [
         dim_source_reliability(it, sources),
@@ -272,7 +280,7 @@ pub(crate) fn score_item_with_corpus(
         })
         .collect();
 
-    json!({
+    Ok(json!({
         "schema": SCORE_SCHEMA,
         "item_id": id,
         "slug": slug,
@@ -284,7 +292,7 @@ pub(crate) fn score_item_with_corpus(
         "tier": score_tier(normalized),
         "dims": dims.iter().map(DimScore::to_json).collect::<Vec<_>>(),
         "unscored": unscored,
-    })
+    }))
 }
 
 /// `sep xref score`：逐条算七维分并写 jsonl（§17）。
@@ -305,7 +313,15 @@ pub(crate) fn score_items(root: &Path, items: &[String], out_rel: &str, dry_run:
 
     let mut rows: Vec<Value> = Vec::new();
     let mut failed: Vec<Value> = Vec::new();
-    let corpus = ScoreCorpus::load(root);
+    let corpus = match ScoreCorpus::load(root) {
+        Ok(c) => c,
+        Err(e) => {
+            return Envelope::new("xref.score", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_XREF_IO",
+                format!("读评分输入 jsonl 失败：{e}"),
+            )]);
+        }
+    };
     for item_id in items {
         if !ds.items.iter().any(|v| text_of(v, "id") == item_id) {
             failed.push(json!({"item": item_id, "error": "catalog 无此 id"}));
@@ -316,7 +332,10 @@ pub(crate) fn score_items(root: &Path, items: &[String], out_rel: &str, dry_run:
             .iter()
             .find(|v| text_of(v, "id") == item_id)
             .expect("已校验存在");
-        rows.push(score_item_with_corpus(root, it, &ds.sources, &ratio_bands, &corpus));
+        match score_item_with_corpus(root, it, &ds.sources, &ratio_bands, &corpus) {
+            Ok(row) => rows.push(row),
+            Err(e) => failed.push(json!({"item": item_id, "error": e})),
+        }
     }
 
     if !dry_run && !rows.is_empty() {

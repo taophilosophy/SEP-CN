@@ -1,6 +1,13 @@
 //! `xref.rs` 子模块 part_4（ADR-0147 拆分；行为不变）。
 use super::*;
 
+/// 从节标题提取前导节号（`1. Introduction`／`2.1 Being As Such`）。
+fn leading_section_no(heading: &str) -> Option<String> {
+    static RE: std::sync::OnceLock<regex::Regex> = std::sync::OnceLock::new();
+    let re = RE.get_or_init(|| regex::Regex::new(r"^\s*(\d+(?:\.\d+)*)(?:\.\s*|\s+)\S").unwrap());
+    re.captures(heading).map(|c| c[1].to_string())
+}
+
 pub(crate) fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envelope {
     let ds = audit_dataset(root);
     if !ds.violations.is_empty() {
@@ -12,15 +19,16 @@ pub(crate) fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envel
         return Envelope::new("xref.align", EXIT_DATA_ERROR).with_errors(errs);
     }
     let align_path = root.join("baseline/xref/align/align.jsonl");
-    let existing: Vec<Value> = std::fs::read_to_string(&align_path)
-        .ok()
-        .map(|t| {
-            t.lines()
-                .filter(|l| !l.trim().is_empty())
-                .filter_map(|l| serde_json::from_str::<Value>(l).ok())
-                .collect()
-        })
-        .unwrap_or_default();
+    let existing: Vec<Value> = match read_jsonl_strict(&align_path, true) {
+        Ok(Some(v)) => v,
+        Ok(None) => Vec::new(),
+        Err(e) => {
+            return Envelope::new("xref.align", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_XREF_IO",
+                format!("读 align.jsonl 失败：{e}"),
+            )]);
+        }
+    };
 
     let mut new_rows: Vec<Value> = Vec::new();
     let mut new_quality: Vec<Value> = Vec::new();
@@ -48,11 +56,13 @@ pub(crate) fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envel
             failed.push(json!({"item": item_id, "error": format!("缺 {src_rel}（先 src-fetch）")}));
             continue;
         };
-        let src_rows: Vec<Value> = src_text
-            .lines()
-            .filter(|l| !l.trim().is_empty())
-            .filter_map(|l| serde_json::from_str::<Value>(l).ok())
-            .collect();
+        let src_rows: Vec<Value> = match parse_jsonl_label(&src_rel, &src_text) {
+            Ok(v) => v,
+            Err(e) => {
+                failed.push(json!({"item": item_id, "error": e}));
+                continue;
+            }
+        };
         let body: Vec<&Value> = src_rows.iter().filter(|r| text_of(r, "role") == "body").collect();
         if body.is_empty() {
             failed.push(json!({"item": item_id, "error": format!("{src_rel} 无 body 段")}));
@@ -137,6 +147,10 @@ pub(crate) fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envel
                 None => {}
             }
         }
+        let zh_head_by_no: HashMap<String, String> = zh_heads
+            .iter()
+            .filter_map(|(_, l)| zh_section_heading(l).map(|(sec, _)| (sec, l.trim().to_string())))
+            .collect();
 
         // 节配对：按英文块序号与中文标题序号单调推进；无标题即整篇一块。
         let mut rows: Vec<Value> = Vec::new();
@@ -165,6 +179,7 @@ pub(crate) fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envel
         let en_blocks = blocks.len();
         let zh_count = zh_paras.len();
         let mut zh_cursor = 0usize;
+        let mut block_zh_paras: Vec<usize> = Vec::with_capacity(en_blocks);
         for (bi, (heading, en_rows)) in blocks.iter().enumerate() {
             // 本节在中文侧应占的段数：按剩余比例分配（最后一块吃掉剩余）。
             let take = if en_blocks == 1 {
@@ -177,6 +192,10 @@ pub(crate) fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envel
             let take = take.min(zh_count - zh_cursor);
             let zh_slice = &zh_paras[zh_cursor..zh_cursor + take];
             zh_cursor += take;
+            block_zh_paras.push(zh_slice.len());
+            let zh_heading = leading_section_no(heading)
+                .and_then(|n| zh_head_by_no.get(&n).cloned())
+                .unwrap_or_default();
             if zh_slice.is_empty() {
                 for (si, _, chars) in en_rows {
                     rows.push(json!({
@@ -186,6 +205,7 @@ pub(crate) fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envel
                         "src_path": src_rel, "src_role": "body",
                         "src_order": body[*si]["order"],
                         "src_heading": heading,
+                        "zh_heading": zh_heading,
                         "src_chars": chars,
                         "zh_path": zh_rel, "zh_first": -1, "zh_span": 0, "zh_chars": 0,
                         "len_ratio": 0.0, "mapping": "unaligned",
@@ -233,6 +253,7 @@ pub(crate) fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envel
                     "src_path": src_rel, "src_role": "body",
                     "src_order": body[*si]["order"],
                     "src_heading": heading,
+                    "zh_heading": zh_heading,
                     "src_chars": chars,
                     "zh_path": zh_rel, "zh_first": zf, "zh_span": zs, "zh_chars": zchars,
                     "len_ratio": (ratio * 1000.0).round() / 1000.0,
@@ -291,10 +312,7 @@ pub(crate) fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envel
             if heading.is_empty() {
                 continue;
             }
-            let zh_n = rows
-                .iter()
-                .filter(|r| text_of(r, "p_id").starts_with(&format!("{slug}#s{bi:02}")))
-                .count();
+            let zh_para_n = block_zh_paras.get(bi).copied().unwrap_or(0);
             let zh_c = rows
                 .iter()
                 .filter(|r| text_of(r, "p_id").starts_with(&format!("{slug}#s{bi:02}")))
@@ -306,11 +324,11 @@ pub(crate) fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envel
                     "p_id": format!("{slug}#s{bi:02}"), "severity": "🟡", "type": "section-unmatched",
                     "evidence": heading, "suggestion": "英文节在中文无对应：核是否合节、略译或漏译", "status": "open",
                 }));
-            } else if en_rows.len() >= 3 && zh_n * 2 < en_rows.len() {
+            } else if en_rows.len() >= 3 && zh_para_n * 2 < en_rows.len() {
                 q.push(json!({
                     "schema": "sep-cn-xref-quality/1", "item_id": item_id,
                     "p_id": format!("{slug}#s{bi:02}"), "severity": "🟡", "type": "paragraph-count",
-                    "evidence": format!("en={} zh={}", en_rows.len(), zh_n),
+                    "evidence": format!("en={} zh={}", en_rows.len(), zh_para_n),
                     "suggestion": "中文段数显著少，核合并是否漏句", "status": "open",
                 }));
             }
@@ -346,15 +364,16 @@ pub(crate) fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envel
     // 即使本次重算问题数为 0，只要该 item 已替换（`replaced`），仍须写回以清旧行。
     if !dry_run && !replaced.is_empty() {
         let qpath = root.join("baseline/xref/align/quality.jsonl");
-        let qexisting: Vec<Value> = std::fs::read_to_string(&qpath)
-            .ok()
-            .map(|t| {
-                t.lines()
-                    .filter(|l| !l.trim().is_empty())
-                    .filter_map(|l| serde_json::from_str::<Value>(l).ok())
-                    .collect()
-            })
-            .unwrap_or_default();
+        let qexisting: Vec<Value> = match read_jsonl_strict(&qpath, true) {
+            Ok(Some(v)) => v,
+            Ok(None) => Vec::new(),
+            Err(e) => {
+                return Envelope::new("xref.align", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                    "E_XREF_IO",
+                    format!("读 quality.jsonl 失败：{e}"),
+                )]);
+            }
+        };
         let mut allq: Vec<Value> = qexisting
             .into_iter()
             .filter(|r| !replaced.contains(&text_of(r, "item_id").to_string()))

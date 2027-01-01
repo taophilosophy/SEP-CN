@@ -420,15 +420,9 @@ pub(crate) fn blocks_to_paras(slug: &str, edition: &str, entry: &Value) -> (Vec<
 }
 
 /// 读回既有 manifest，剔除同 id 的旧记录（重抓时覆盖）。
-pub(crate) fn load_src_manifest(root: &Path) -> Vec<Value> {
-    let path = root.join(SRC_MANIFEST_REL);
-    let Ok(text) = std::fs::read_to_string(&path) else {
-        return Vec::new();
-    };
-    text.lines()
-        .filter(|l| !l.trim().is_empty())
-        .filter_map(|l| serde_json::from_str::<Value>(l).ok())
-        .collect()
+/// 坏行不得静默丢弃（否则写回时永久消失），一律返回错误。
+pub(crate) fn load_src_manifest(root: &Path) -> Result<Vec<Value>, String> {
+    Ok(read_jsonl_strict(&root.join(SRC_MANIFEST_REL), true)?.unwrap_or_default())
 }
 
 /// `sep xref src-fetch`：按指定归档版次抓取并标准化（幂等；raw HTML 不落盘）。
@@ -462,7 +456,15 @@ pub(crate) fn src_fetch(root: &Path, slugs: &[String], edition_raw: &str, dry_ru
     let mut written: Vec<Value> = Vec::new();
     let mut skipped: Vec<String> = Vec::new();
     let mut failed: Vec<Value> = Vec::new();
-    let mut manifest = load_src_manifest(root);
+    let mut manifest = match load_src_manifest(root) {
+        Ok(m) => m,
+        Err(e) => {
+            return Envelope::new("xref.src-fetch", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_XREF_IO", format!("读 manifest 失败：{e}"))]);
+        }
+    };
+    // manifest 写失败时回滚本轮新写／覆盖的分片（恢复原内容或删除）。
+    let mut written_backups: Vec<(PathBuf, Option<Vec<u8>>)> = Vec::new();
 
     for (slug, result) in fetched {
         let url = archive_url(&slug, &edition);
@@ -490,6 +492,7 @@ pub(crate) fn src_fetch(root: &Path, slugs: &[String], edition_raw: &str, dry_ru
         let (paras, chars) = blocks_to_paras(&slug, &edition, &entry);
         if paras.is_empty() {
             failed.push(json!({"slug": slug, "url": url, "error": "页面无可用正文块"}));
+            manifest.retain(|m| !(text_of(m, "id") == format!("src:{slug}") && text_of(m, "edition") == edition));
             manifest.push(json!({
                 "id": format!("src:{slug}"),
                 "slug": slug,
@@ -548,10 +551,19 @@ pub(crate) fn src_fetch(root: &Path, slugs: &[String], edition_raw: &str, dry_ru
                 failed.push(json!({"slug": slug, "error": format!("路径越界（须在仓库根内）：{rel}")}));
                 continue;
             }
+            let old = match std::fs::read(&target) {
+                Ok(b) => Some(b),
+                Err(e) if e.kind() == std::io::ErrorKind::NotFound => None,
+                Err(e) => {
+                    failed.push(json!({"slug": slug, "error": format!("读旧 {rel} 失败：{e}")}));
+                    continue;
+                }
+            };
             if let Err(e) = crate::atomic_file::write_atomic_str(&target, &text) {
                 failed.push(json!({"slug": slug, "error": format!("写 {rel} 失败：{e}")}));
                 continue;
             }
+            written_backups.push((target.clone(), old));
         }
         let body_paras = paras.iter().filter(|p| text_of(p, "role") == "body").count();
         let rec = json!({
@@ -582,8 +594,22 @@ pub(crate) fn src_fetch(root: &Path, slugs: &[String], edition_raw: &str, dry_ru
             .collect();
         let path = root.join(SRC_MANIFEST_REL);
         if let Err(e) = crate::atomic_file::write_atomic_str(&path, &body) {
+            let mut rollback_errs: Vec<String> = Vec::new();
+            for (target, old) in written_backups.iter().rev() {
+                let res = match old {
+                    Some(bytes) => crate::atomic_file::write_atomic(target, bytes),
+                    None => std::fs::remove_file(target),
+                };
+                if let Err(re) = res {
+                    rollback_errs.push(format!("{}：{re}", target.display()));
+                }
+            }
+            let mut msg = format!("写 manifest 失败：{e}");
+            if !rollback_errs.is_empty() {
+                msg.push_str(&format!("；回滚分片失败：{}", rollback_errs.join("；")));
+            }
             return Envelope::new("xref.src-fetch", EXIT_DATA_ERROR)
-                .with_errors(vec![Diagnostic::error("E_XREF_IO", format!("写 manifest 失败：{e}"))]);
+                .with_errors(vec![Diagnostic::error("E_XREF_IO", msg)]);
         }
     }
 

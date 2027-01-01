@@ -155,15 +155,16 @@ pub(crate) fn quality_recompute(root: &Path, items: &[String], dry_run: bool) ->
         return Envelope::new("xref.align", EXIT_DATA_ERROR).with_errors(errs);
     }
     let align_path = root.join("baseline/xref/align/align.jsonl");
-    let align_rows: Vec<Value> = std::fs::read_to_string(&align_path)
-        .ok()
-        .map(|t| {
-            t.lines()
-                .filter(|l| !l.trim().is_empty())
-                .filter_map(|l| serde_json::from_str::<Value>(l).ok())
-                .collect()
-        })
-        .unwrap_or_default();
+    let align_rows: Vec<Value> = match read_jsonl_strict(&align_path, false) {
+        Ok(Some(v)) => v,
+        Ok(None) => Vec::new(),
+        Err(e) => {
+            return Envelope::new("xref.align", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_XREF_IO",
+                format!("读 align.jsonl 失败：{e}"),
+            )]);
+        }
+    };
 
     let mut new_quality: Vec<Value> = Vec::new();
     let mut replaced: Vec<String> = Vec::new();
@@ -226,8 +227,20 @@ pub(crate) fn quality_recompute(root: &Path, items: &[String], dry_run: bool) ->
         let en_md = text_of(it, "archive_path");
         let slug_letter = slug.chars().next().map(|c| c.to_string()).unwrap_or_default();
         let en_path = root.join(format!("en/{slug_letter}/{slug}.md"));
-        let en_text = std::fs::read_to_string(&en_path).unwrap_or_default();
-        let zh_text = std::fs::read_to_string(join_rel(root, en_md)).unwrap_or_default();
+        let en_text = match std::fs::read_to_string(&en_path) {
+            Ok(t) => t,
+            Err(e) => {
+                failed.push(json!({"item": item_id, "error": format!("读 en 底本失败 {}：{e}", en_path.display())}));
+                continue;
+            }
+        };
+        let zh_text = match std::fs::read_to_string(join_rel(root, en_md)) {
+            Ok(t) => t,
+            Err(e) => {
+                failed.push(json!({"item": item_id, "error": format!("读中文正文 {en_md} 失败：{e}")}));
+                continue;
+            }
+        };
         // 英文节标题：`## N. Title` 形式（跳过 References／Academic Tools 等非正文节）。
         let en_secs = collect_en_sections(&en_text);
         // 中文节标题：形如 `N. 标题` 或 `N 标题`，长度 ≤42 且不以句号结尾。
@@ -307,15 +320,16 @@ pub(crate) fn quality_recompute(root: &Path, items: &[String], dry_run: bool) ->
     // 否则旧 quality 中该 item 的过时问题行会残留，两表脱钩。
     if !dry_run && !replaced.is_empty() {
         let qpath = root.join("baseline/xref/align/quality.jsonl");
-        let qexisting: Vec<Value> = std::fs::read_to_string(&qpath)
-            .ok()
-            .map(|t| {
-                t.lines()
-                    .filter(|l| !l.trim().is_empty())
-                    .filter_map(|l| serde_json::from_str::<Value>(l).ok())
-                    .collect()
-            })
-            .unwrap_or_default();
+        let qexisting: Vec<Value> = match read_jsonl_strict(&qpath, true) {
+            Ok(Some(v)) => v,
+            Ok(None) => Vec::new(),
+            Err(e) => {
+                return Envelope::new("xref.align", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                    "E_XREF_IO",
+                    format!("读 quality.jsonl 失败：{e}"),
+                )]);
+            }
+        };
         let mut allq: Vec<Value> = qexisting
             .into_iter()
             .filter(|r| !replaced.contains(&text_of(r, "item_id").to_string()))
