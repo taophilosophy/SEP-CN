@@ -816,6 +816,25 @@ mod tests {
     }
 
     #[test]
+    fn k3_edition_traceability_invalid_edition_and_no_source_absent() {
+        let root = temp_root("edition-trace");
+        let bad = dim_edition_traceability(&json!({"slug": "x", "sep_edition": "garbage"}), &root);
+        assert_eq!(bad.score, 0.0, "{}", bad.basis);
+        assert!(!bad.computable, "非法版次且无 src 应整维不可算：{}", bad.basis);
+        let valid = dim_edition_traceability(&json!({"slug": "x", "sep_edition": "Fall 2017"}), &root);
+        assert_eq!(valid.score, 5.0, "{}", valid.basis);
+        assert!(valid.computable, "版次可核但缺 src 仍可算（5/10）");
+        std::fs::create_dir_all(root.join("baseline/xref/src/Fall_2017")).unwrap();
+        std::fs::write(root.join("baseline/xref/src/Fall_2017/x.jsonl"), "{}\n").unwrap();
+        let full = dim_edition_traceability(&json!({"slug": "x", "sep_edition": "Fall 2017"}), &root);
+        assert_eq!(full.score, 10.0, "{}", full.basis);
+        assert!(full.computable);
+        let unknown = dim_edition_traceability(&json!({"slug": "x", "sep_edition": "edition_unknown"}), &root);
+        assert!(!unknown.computable);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
     fn k3_align_and_quality_share_zh_section_heading_rule() {
         // 共用判据：点号后无空格／有空格／无点号三种写法。
         assert_eq!(

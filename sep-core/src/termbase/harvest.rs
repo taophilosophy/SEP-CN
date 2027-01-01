@@ -11,6 +11,7 @@ use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, Envelope};
 use fancy_regex::Regex as FancyRegex;
 use regex::Regex;
 use serde_json::{Map, Value, json};
+use sha2::{Digest, Sha256};
 use std::collections::{BTreeMap, BTreeSet, HashMap, HashSet};
 use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
@@ -256,6 +257,8 @@ struct Extraction {
     counts: BTreeMap<String, u64>,
     forms: BTreeMap<String, String>,
     types: BTreeMap<String, String>,
+    source_sha256: String,
+    corpus: String,
 }
 
 fn fail(msg: impl Into<String>) -> Envelope {
@@ -285,7 +288,11 @@ pub fn run(root: &Path, args: &HarvestArgs) -> Envelope {
         .map(|p| root.join(p))
         .unwrap_or_else(|| root.join(POOL_REL));
 
-    let registered = load_registered_keys(root);
+    let registered = match load_registered_keys(root) {
+        Ok(keys) => keys,
+        Err(e) => return fail(e),
+    };
+    let corpus_id = corpus_id(root, &corpus);
     let mut pool = if pool_path.exists() {
         let text = match std::fs::read_to_string(&pool_path) {
             Ok(t) => t,
@@ -308,7 +315,10 @@ pub fn run(root: &Path, args: &HarvestArgs) -> Envelope {
         .cloned()
         .unwrap_or_default();
 
-    let docs = collect_docs(&corpus, args.letter.as_deref(), &args.docs);
+    let docs = match collect_docs(&corpus, args.letter.as_deref(), &args.docs) {
+        Ok(docs) => docs,
+        Err(e) => return fail(e),
+    };
     if docs.is_empty() {
         return fail("未找到可抽取的 en/*.md".to_string());
     }
@@ -327,42 +337,36 @@ pub fn run(root: &Path, args: &HarvestArgs) -> Envelope {
     for (rel, path) in &docs {
         let cache_name = format!("{}.json", rel.trim_end_matches(".md").replace('/', "."));
         let cache_path = cache_dir.join(&cache_name);
-        let extraction = if !args.refresh && cache_path.exists() {
-            match load_cache(&cache_path) {
-                Ok(ex) => ex,
-                Err(cache_err) => {
-                    let ex = match extract_slug(path) {
-                        Ok(v) => v,
-                        Err(e) => {
-                            return fail(format!(
-                                "缓存不可用（{cache_err}），重抽取 {} 失败: {e}",
-                                path.display()
-                            ));
-                        }
-                    };
-                    if let Err(e) = write_cache(&cache_path, &ex) {
-                        return fail(format!(
-                            "缓存不可用（{cache_err}），重写 {} 失败: {e}",
-                            cache_path.display()
-                        ));
-                    }
-                    written_cache += 1;
-                    repaired_cache += 1;
-                    ex
-                }
-            }
+        let source_sha = match file_sha256(path) {
+            Ok(s) => s,
+            Err(e) => return fail(format!("读取 {} 失败: {e}", path.display())),
+        };
+        let cached = if !args.refresh && cache_path.exists() {
+            Some(load_cache(&cache_path))
         } else {
-            let ex = match extract_slug(path) {
-                Ok(v) => v,
-                Err(e) => {
-                    return fail(format!("读取 {} 失败: {e}", path.display()));
+            None
+        };
+        let extraction = match cached {
+            Some(Ok(ex)) if ex.source_sha256 == source_sha && ex.corpus == corpus_id => ex,
+            other => {
+                let was_corrupt = matches!(other, Some(Err(_)));
+                let mut ex = match extract_slug(path) {
+                    Ok(v) => v,
+                    Err(e) => {
+                        return fail(format!("读取 {} 失败: {e}", path.display()));
+                    }
+                };
+                ex.source_sha256 = source_sha;
+                ex.corpus = corpus_id.clone();
+                if let Err(e) = write_cache(&cache_path, &ex) {
+                    return fail(format!("写缓存 {} 失败: {e}", cache_path.display()));
                 }
-            };
-            if let Err(e) = write_cache(&cache_path, &ex) {
-                return fail(format!("写缓存 {} 失败: {e}", cache_path.display()));
+                written_cache += 1;
+                if was_corrupt {
+                    repaired_cache += 1;
+                }
+                ex
             }
-            written_cache += 1;
-            ex
         };
         let stem = rel.trim_end_matches(".md").replace('/', ".");
         if rel
@@ -428,7 +432,7 @@ pub fn run(root: &Path, args: &HarvestArgs) -> Envelope {
         }
         let entry = &mut updated[idx];
         if let Some(obj) = entry.as_object_mut() {
-            let freq_now = if args.letter.is_some() {
+            let freq_now = if args.letter.is_some() || !args.docs.is_empty() {
                 obj.get("freq").and_then(Value::as_u64).unwrap_or(0).max(*freq)
             } else {
                 *freq
@@ -506,8 +510,10 @@ pub fn run(root: &Path, args: &HarvestArgs) -> Envelope {
     }))
 }
 
-fn collect_docs(corpus: &Path, letter: Option<&str>, docs: &[String]) -> Vec<(String, PathBuf)> {
+fn collect_docs(corpus: &Path, letter: Option<&str>, docs: &[String]) -> Result<Vec<(String, PathBuf)>, String> {
     if !docs.is_empty() {
+        let corpus_canon =
+            std::fs::canonicalize(corpus).map_err(|e| format!("解析语料目录 {} 失败: {e}", corpus.display()))?;
         let mut out = Vec::new();
         for d in docs {
             let p = PathBuf::from(d);
@@ -516,22 +522,39 @@ fn collect_docs(corpus: &Path, letter: Option<&str>, docs: &[String]) -> Vec<(St
             } else {
                 corpus.join(d.trim_start_matches("en/"))
             };
-            if p.is_file() {
-                let rel = p
-                    .strip_prefix(corpus)
-                    .unwrap_or(&p)
-                    .to_string_lossy()
-                    .replace('\\', "/");
-                out.push((rel, p));
+            if !p.is_file() {
+                continue;
             }
+            let canon = std::fs::canonicalize(&p).map_err(|e| format!("解析 --docs 路径 {} 失败: {e}", p.display()))?;
+            let rel = canon
+                .strip_prefix(&corpus_canon)
+                .map_err(|_| format!("--docs 路径越出语料目录：{d}"))?
+                .to_string_lossy()
+                .replace('\\', "/");
+            out.push((rel, canon));
         }
         out.sort();
-        return out;
+        return Ok(out);
     }
     let mut out = Vec::new();
     walk(corpus, corpus, letter, &mut out);
     out.sort();
-    out
+    Ok(out)
+}
+
+fn corpus_id(root: &Path, corpus: &Path) -> String {
+    corpus
+        .strip_prefix(root)
+        .unwrap_or(corpus)
+        .to_string_lossy()
+        .replace('\\', "/")
+}
+
+fn file_sha256(path: &Path) -> Result<String, String> {
+    let bytes = std::fs::read(path).map_err(|e| format!("{}: {e}", path.display()))?;
+    let mut h = Sha256::new();
+    h.update(&bytes);
+    Ok(crate::hex_lower(h.finalize()))
 }
 
 fn walk(root: &Path, dir: &Path, letter: Option<&str>, out: &mut Vec<(String, PathBuf)>) {
@@ -568,7 +591,11 @@ fn load_cache(path: &Path) -> Result<Extraction, String> {
     if !v.is_object() {
         return Err(format!("解析缓存 {} 失败: 顶层须为 JSON 对象", path.display()));
     }
-    let mut ex = Extraction::default();
+    let mut ex = Extraction {
+        source_sha256: v.get("source_sha256").and_then(Value::as_str).unwrap_or("").to_string(),
+        corpus: v.get("corpus").and_then(Value::as_str).unwrap_or("").to_string(),
+        ..Extraction::default()
+    };
     if let Some(m) = v.get("counts").and_then(Value::as_object) {
         for (k, n) in m {
             if let Some(n) = n.as_u64() {
@@ -598,6 +625,8 @@ fn write_cache(path: &Path, ex: &Extraction) -> std::io::Result<()> {
         "counts": ex.counts,
         "forms": ex.forms,
         "types": ex.types,
+        "source_sha256": ex.source_sha256,
+        "corpus": ex.corpus,
     });
     let text = serde_json::to_string(&v).map_err(std::io::Error::other)?;
     if let Some(parent) = path.parent() {
@@ -611,10 +640,17 @@ fn write_json_atomic(path: &Path, v: &Value) -> std::io::Result<()> {
     crate::atomic_file::write_atomic_str(path, &format!("{text}\n"))
 }
 
-fn load_registered_keys(root: &Path) -> HashSet<String> {
+fn load_registered_keys(root: &Path) -> Result<HashSet<String>, String> {
     let mut keys = HashSet::new();
     for rel in ["zh/shu-yu-biao.md", "zh/ren-ming-biao.md"] {
-        let rows = crate::checks::terms::registry_rows(&root.join(rel));
+        let path = root.join(rel);
+        if !path.exists() {
+            continue;
+        }
+        let (rows, _warns) = crate::checks::terms::parse_registry(&path)?;
+        if rows.is_empty() {
+            return Err(format!("解析登记册 {} 失败：无有效登记行", path.display()));
+        }
         for row in rows {
             keys.insert(norm_key_quote(&row.term));
             for part in SLASH_RE.split(&row.term) {
@@ -639,7 +675,7 @@ fn load_registered_keys(root: &Path) -> HashSet<String> {
             }
         }
     }
-    keys
+    Ok(keys)
 }
 
 fn clean_phrase(text: &str) -> String {
@@ -1159,7 +1195,7 @@ and Zorpia Theoretica revised it twice over.
             serde_json::json!({"candidates": [{"en": "veil of ignorance / ignorance veil"}]}).to_string(),
         )
         .unwrap();
-        let keys = load_registered_keys(&tmp);
+        let keys = load_registered_keys(&tmp).unwrap();
         // 术语表整键与斜线部件都算已登记。
         assert!(keys.contains(&norm_key_quote("supervenience")));
         assert!(keys.contains(&norm_key_quote("natural kind / kind")));
@@ -1171,7 +1207,7 @@ and Zorpia Theoretica revised it twice over.
         assert!(keys.contains(&norm_key_quote("ignorance veil")));
         // 两表与池都缺失时为空集。
         let bare = harvest_tmp("keys-empty");
-        assert!(load_registered_keys(&bare).is_empty());
+        assert!(load_registered_keys(&bare).unwrap().is_empty());
         std::fs::remove_dir_all(&tmp).ok();
         std::fs::remove_dir_all(&bare).ok();
     }
@@ -1186,7 +1222,7 @@ and Zorpia Theoretica revised it twice over.
         std::fs::write(corpus.join("a/notes.txt"), "not md").unwrap();
         std::fs::create_dir_all(corpus.join("assets")).unwrap();
         std::fs::write(corpus.join("assets/img.md"), "![x](y)").unwrap();
-        let all = collect_docs(&corpus, None, &[]);
+        let all = collect_docs(&corpus, None, &[]).unwrap();
         assert_eq!(all.len(), 3, "{all:?}");
         assert!(all.iter().all(|(rel, _)| rel.ends_with(".md")));
         assert!(
@@ -1194,17 +1230,30 @@ and Zorpia Theoretica revised it twice over.
                 .any(|(rel, _)| rel == "SUMMARY.md" || rel.starts_with("assets/"))
         );
         // 字母过滤大小写不敏感。
-        assert_eq!(collect_docs(&corpus, Some("A"), &[]).len(), 2);
-        assert_eq!(collect_docs(&corpus, Some("b"), &[]).len(), 1);
+        assert_eq!(collect_docs(&corpus, Some("A"), &[]).unwrap().len(), 2);
+        assert_eq!(collect_docs(&corpus, Some("b"), &[]).unwrap().len(), 1);
         // 显式 docs 列表：相对路径相对语料目录，缺失文件忽略。
-        let explicit = collect_docs(&corpus, None, &["a/doc-one.md".to_string(), "missing.md".to_string()]);
+        let explicit = collect_docs(&corpus, None, &["a/doc-one.md".to_string(), "missing.md".to_string()]).unwrap();
         assert_eq!(explicit.len(), 1);
         assert_eq!(explicit[0].0, "a/doc-one.md");
         // 绝对路径同样按语料目录取相对名。
         let abs = tmp.join("corpus/b/doc-b.md").to_string_lossy().into_owned();
-        let abs_docs = collect_docs(&corpus, None, &[abs]);
+        let abs_docs = collect_docs(&corpus, None, &[abs]).unwrap();
         assert_eq!(abs_docs.len(), 1);
         assert_eq!(abs_docs[0].0, "b/doc-b.md");
+        // 语料目录外路径必须拒绝。
+        let outside = tmp.join("outside.md");
+        std::fs::write(&outside, "outside").unwrap();
+        let err = collect_docs(&corpus, None, &[outside.to_string_lossy().into_owned()]).unwrap_err();
+        assert!(err.contains("越出语料目录"), "{err}");
+        std::fs::remove_dir_all(&tmp).ok();
+    }
+
+    #[test]
+    fn corrupt_registry_is_error_not_empty_keys() {
+        let tmp = harvest_tmp("bad-registry");
+        std::fs::create_dir_all(tmp.join("zh/shu-yu-biao.md")).unwrap();
+        assert!(load_registered_keys(&tmp).is_err());
         std::fs::remove_dir_all(&tmp).ok();
     }
 
@@ -1225,6 +1274,63 @@ and Zorpia Theoretica revised it twice over.
         args.refresh = true;
         let env3 = run(&repo, &args);
         assert_eq!(env3.data["cache_written"], 1);
+        std::fs::remove_dir_all(&tmp).ok();
+    }
+
+    #[test]
+    fn cache_invalidates_when_source_changes() {
+        let tmp = harvest_tmp("stale-cache");
+        let repo = harvest_repo();
+        let mut args = harvest_args(&tmp, Some("a"));
+        args.docs = vec!["a/doc-one.md".to_string()];
+        let env = run(&repo, &args);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["cache_written"], 1);
+        let src = tmp.join("corpus/a/doc-one.md");
+        let mut text = std::fs::read_to_string(&src).unwrap();
+        text.push_str("\nQuuxological realism appears again.\n");
+        std::fs::write(&src, text).unwrap();
+        let env2 = run(&repo, &args);
+        assert_eq!(env2.exit_code, EXIT_OK, "{:?}", env2.errors);
+        assert_eq!(env2.data["cache_written"], 1, "{:?}", env2.data);
+        let cache: Value =
+            serde_json::from_str(&std::fs::read_to_string(tmp.join("cache/a.doc-one.json")).unwrap()).unwrap();
+        assert!(
+            cache["source_sha256"].as_str().is_some_and(|s| s.len() == 64),
+            "{cache}"
+        );
+        assert_eq!(cache["corpus"], json!(corpus_id(&repo, &tmp.join("corpus"))));
+        std::fs::remove_dir_all(&tmp).ok();
+    }
+
+    #[test]
+    fn docs_subset_keeps_existing_frequency_max() {
+        let tmp = harvest_tmp("docs-max-freq");
+        let repo = harvest_repo();
+        std::fs::write(
+            tmp.join("pool.json"),
+            json!({"candidates": [
+                {"en": "Quuxological realism", "freq": 999, "type": "italic", "status": "new"}
+            ]})
+            .to_string(),
+        )
+        .unwrap();
+        let mut args = harvest_args(&tmp, Some("a"));
+        args.docs = vec!["a/doc-one.md".to_string()];
+        let env = run(&repo, &args);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let pool = read_pool(&tmp);
+        let hit = pool["candidates"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .find(|c| {
+                c["en"]
+                    .as_str()
+                    .is_some_and(|s| s.eq_ignore_ascii_case("Quuxological realism"))
+            })
+            .unwrap();
+        assert_eq!(hit["freq"], 999, "{pool}");
         std::fs::remove_dir_all(&tmp).ok();
     }
 

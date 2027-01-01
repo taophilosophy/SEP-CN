@@ -215,9 +215,24 @@ fn audit_dir(
     }
     let mut res: BTreeMap<String, Value> = BTreeMap::new();
     res.insert("slug".to_string(), json!(slug));
-    let listing: Vec<PathBuf> = fs::read_dir(&d)
-        .map(|r| r.flatten().map(|e| e.path()).collect())
-        .unwrap_or_default();
+    let rd = match fs::read_dir(&d) {
+        Ok(rd) => rd,
+        Err(e) => {
+            return (json!({"slug": slug, "error": format!("html/{slug} 读取失败：{e}")}), 1);
+        }
+    };
+    let mut listing: Vec<PathBuf> = Vec::new();
+    for entry in rd {
+        match entry {
+            Ok(e) => listing.push(e.path()),
+            Err(e) => {
+                return (
+                    json!({"slug": slug, "error": format!("html/{slug} 目录项读取失败：{e}")}),
+                    1,
+                );
+            }
+        }
+    }
     let mut subdirs: Vec<String> = listing
         .iter()
         .filter(|p| p.is_dir())
@@ -262,6 +277,7 @@ fn audit_dir(
     let mut truncated: Vec<String> = Vec::new();
     let mut no_charset: Vec<String> = Vec::new();
     let mut not_sep: Vec<String> = Vec::new();
+    let mut unreadable_pages: Vec<String> = Vec::new();
     let mut patch_mismatch: Vec<Value> = Vec::new();
 
     let bump = |list: &mut Vec<(String, usize)>, key: &str| {
@@ -275,6 +291,7 @@ fn audit_dir(
     for pf in &pages {
         let pf = *pf;
         let Some(txt) = read_newline_normalized(&d.join(pf)) else {
+            unreadable_pages.push(pf.clone());
             continue;
         };
         let (txt, mm) = patch_pool::apply(pool, slug, pf, &txt);
@@ -349,6 +366,10 @@ fn audit_dir(
         }
     }
 
+    if !unreadable_pages.is_empty() {
+        res.insert("unreadable_pages".to_string(), json!(unreadable_pages));
+        hard += 1;
+    }
     if !not_sep.is_empty() {
         res.insert("not_sep_page".to_string(), json!(not_sep));
         hard += 1;
@@ -572,10 +593,31 @@ fn load_default_absent(root: &Path) -> HashMap<String, HashSet<String>> {
 
 pub fn run(root: &Path, all: bool, slugs: &[String]) -> Envelope {
     let (reg, order) = load_baseline(root);
+    let html_root = root.join("html");
     let targets: Vec<String> = if !slugs.is_empty() {
         slugs.to_vec()
     } else if all {
-        order
+        let mut targets = order;
+        let mut extra: Vec<String> = Vec::new();
+        if let Ok(rd) = fs::read_dir(&html_root) {
+            for e in rd.flatten() {
+                let p = e.path();
+                if !p.is_dir() {
+                    continue;
+                }
+                let name = e.file_name().to_string_lossy().to_string();
+                // 共享资源目录不是词条目录；其余未登记目录必须纳入 --all 审计。
+                if matches!(name.as_str(), "assets" | "_catalog") {
+                    continue;
+                }
+                if !targets.iter().any(|s| s == &name) {
+                    extra.push(name);
+                }
+            }
+        }
+        extra.sort();
+        targets.extend(extra);
+        targets
     } else {
         Vec::new()
     };
@@ -583,7 +625,6 @@ pub fn run(root: &Path, all: bool, slugs: &[String]) -> Envelope {
         return Envelope::new("check.en-integrity", 2)
             .with_errors(vec![Diagnostic::error("E_INPUT", "用法: <slug>... | --all")]);
     }
-    let html_root = root.join("html");
     let inbound = inbound_map(&html_root, &targets);
     let default_absent = load_default_absent(root);
     let pool = patch_pool::load(root);
@@ -1015,6 +1056,42 @@ mod tests {
         );
         assert!(res.get("missing_assets").is_none());
         assert_eq!(res["default_absent"], json!(["fig1.png"]));
+    }
+
+    #[test]
+    fn unreadable_page_is_hard_error() {
+        let t = base_fixture("unreadable");
+        fs::write(t.0.join("html/alpha/bad.html"), [0xff, 0xfe, 0x00]).unwrap();
+        let (res, hard) = audit(
+            &t.0,
+            "alpha",
+            &["index.html", "fig1.png", "eqn2.gif", "notes.html", "bad.html"],
+            &[],
+            &[],
+        );
+        assert!(hard >= 1, "{res}");
+        assert_eq!(res["unreadable_pages"], json!(["bad.html"]));
+    }
+
+    #[test]
+    fn all_audits_unregistered_html_directory() {
+        let t = Tmp::new("all-union");
+        let valid = "<!DOCTYPE html><html><head><meta charset=\"utf-8\" /><title>Alpha (Stanford Encyclopedia of Philosophy)</title></head><body><p>x</p></body></html>";
+        w(&t.0, "html/alpha/index.html", valid);
+        w(&t.0, "html/rogue/index.html", "<html><body>rogue</body></html>");
+        w(
+            &t.0,
+            "baseline/entries.json",
+            r#"{"entries":[{"slug":"alpha","files":[{"path":"html/alpha/index.html"}]}]}"#,
+        );
+        let env = run(&t.0, true, &[]);
+        assert_eq!(env.data["audited"], 2, "{}", env.data);
+        let problems = env.data["problems"].as_array().cloned().unwrap_or_default();
+        assert!(
+            problems.iter().any(|p| p["slug"] == "rogue"),
+            "未登记目录未入 --all 审计：{}",
+            env.data
+        );
     }
 
     #[test]

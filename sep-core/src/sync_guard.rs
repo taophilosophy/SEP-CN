@@ -214,7 +214,14 @@ pub fn pull(root: &Path) -> Envelope {
 }
 
 pub fn status(root: &Path) -> Envelope {
-    let fetch_warning = git(root, &["fetch", "origin"]).err();
+    if let Err(err) = git(root, &["fetch", "origin"]) {
+        return envelope(
+            EXIT_GIT,
+            "status",
+            format!("fetch 失败：{err}（无法更新 origin/main，拒绝判定收工）"),
+            json!({"fetch_warning": err}),
+        );
+    }
     let log = match git(root, &["log", "--oneline", "origin/main..HEAD"]) {
         Ok(v) => v,
         Err(err) => return envelope(EXIT_GIT, "status", format!("log 失败：{err}"), json!({})),
@@ -228,23 +235,16 @@ pub fn status(root: &Path) -> Envelope {
             items.len()
         )
     };
-    let mut env = envelope(
+    envelope(
         EXIT_OK,
         "status",
         message,
         json!({
             "count": items.len(),
             "items": items,
-            "fetch_warning": fetch_warning,
+            "fetch_warning": serde_json::Value::Null,
         }),
-    );
-    if let Some(w) = fetch_warning {
-        env = env.with_warnings(vec![Diagnostic::warn(
-            "W_SYNC_FETCH",
-            format!("fetch 不可达（{w}），按本地 origin/main 引用计。"),
-        )]);
-    }
-    env
+    )
 }
 
 #[cfg(test)]
@@ -289,6 +289,22 @@ mod tests {
 
     fn post(items: &[(&str, &str)]) -> Vec<(String, String)> {
         items.iter().map(|(s, t)| (s.to_string(), t.to_string())).collect()
+    }
+
+    #[test]
+    fn status_fetch_failure_is_nonzero() {
+        let dir = std::env::temp_dir().join(format!("sep-sync-guard-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let env = status(&dir);
+        assert_eq!(env.exit_code, EXIT_GIT, "{env:?}");
+        assert!(
+            env.errors
+                .iter()
+                .any(|e| e.code == "E_SYNC" && e.message.contains("fetch 失败")),
+            "{env:?}"
+        );
+        let _ = std::fs::remove_dir_all(&dir);
     }
 
     #[test]

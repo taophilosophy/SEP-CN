@@ -201,8 +201,11 @@ impl BaselineState {
             ));
         }
         self.ensure_loaded()?;
+        let _lock = lock_entries(root)?;
+        // 持有跨进程文件锁后重新载入，避免用旧内存账本覆盖并发写入（090 A19）。
+        let fresh = BaselineState::try_load(root)?;
         let new_main = main_sha_of(rec.get("files"));
-        let mut entries = self.entries();
+        let mut entries = fresh.entries();
         let mut old_main = None;
         if let Some(prev) = entries
             .iter()
@@ -227,7 +230,7 @@ impl BaselineState {
         entries.retain(|e| e.get("slug").and_then(|s| s.as_str()) != Some(slug.as_str()));
         entries.push(rec.clone());
         entries.sort_by_key(|e| e.get("slug").and_then(|s| s.as_str()).unwrap_or("").to_string());
-        let mut new_doc = self.doc.clone();
+        let mut new_doc = fresh.doc.clone();
         new_doc["entries"] = json!(entries);
         new_doc["updated_at"] = json!(crate::checks::en_source::utc_now_iso());
         let path = root.join("baseline").join("entries.json");
@@ -243,6 +246,22 @@ impl BaselineState {
         self.doc = new_doc;
         Ok(())
     }
+}
+
+fn lock_entries(root: &Path) -> Result<fs::File, String> {
+    let dir = root.join("baseline");
+    fs::create_dir_all(&dir).map_err(|e| format!("建 baseline 目录失败 {}: {e}", dir.display()))?;
+    let path = dir.join("entries.json.lock");
+    let f = fs::OpenOptions::new()
+        .read(true)
+        .write(true)
+        .create(true)
+        .truncate(false)
+        .open(&path)
+        .map_err(|e| format!("打开账本锁失败 {}: {e}", path.display()))?;
+    f.lock()
+        .map_err(|e| format!("账本文件锁失败 {}: {e}", path.display()))?;
+    Ok(f)
 }
 
 fn main_sha_of(files: Option<&Value>) -> Option<String> {
@@ -1469,6 +1488,34 @@ mod tests {
         assert!(err.contains("journal lock"), "{err}");
         assert_eq!(fs::read(&entries).unwrap(), before, "baseline 必须回滚到原字节");
         assert!(state.main_sha("alpha").is_none(), "内存账本不得前移");
+    }
+
+    /// 090 A19：upsert 在锁内重载账本，旧内存状态不得覆盖并发写入的其他词条。
+    #[test]
+    fn upsert_reloads_under_lock_before_merge() {
+        let tmp = TempRoot::new("upsert-reload");
+        write_fixture(&tmp.0);
+        let mut state = BaselineState::try_load(&tmp.0).unwrap();
+        write_text(
+            &tmp.0.join("baseline/entries.json"),
+            r#"{"entries":[{"slug":"beta","files":[{"path":"html/beta/index.html","sha256":"b","kind":"main"}]}]}"#,
+        );
+        let rec = json!({
+            "slug": "alpha",
+            "files": [{"path": "html/alpha/index.html", "sha256": "a", "kind": "main"}]
+        });
+        state.upsert(&tmp.0, rec).unwrap();
+        let doc: Value =
+            serde_json::from_str(&fs::read_to_string(tmp.0.join("baseline/entries.json")).unwrap()).unwrap();
+        let slugs: Vec<&str> = doc["entries"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .filter_map(|e| e["slug"].as_str())
+            .collect();
+        assert_eq!(slugs, vec!["alpha", "beta"], "{doc}");
+        assert_eq!(state.main_sha("alpha").as_deref(), Some("a"));
+        assert_eq!(state.main_sha("beta").as_deref(), Some("b"));
     }
 
     /// D-12：账本写入失败时内存状态不得前移，且原路径不得被破坏。

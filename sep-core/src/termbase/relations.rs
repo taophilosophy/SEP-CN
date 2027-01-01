@@ -6,7 +6,8 @@
 
 use crate::termbase::coverage::nonstub_docs;
 use crate::termbase::fold::norm_key;
-use crate::{EXIT_OK, Envelope};
+use crate::termbase::tbx::Kind;
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_OK, Envelope};
 use regex::Regex;
 use serde_json::{Value, json};
 use std::collections::HashSet;
@@ -99,15 +100,41 @@ fn parse_table(text: &str, label: &'static str) -> Vec<TableEntry> {
     out
 }
 
-fn load_tables(root: &Path) -> Vec<TableEntry> {
+fn load_tables(root: &Path) -> Result<Vec<TableEntry>, String> {
     let mut out = Vec::new();
-    for (rel, label) in [("zh/shu-yu-biao.md", "术语"), ("zh/ren-ming-biao.md", "人名")] {
-        let Ok(text) = std::fs::read_to_string(root.join(rel)) else {
+    for (kind, tbx_rel, md_rel, label) in [
+        (Kind::Terms, "baseline/termbase/terms.tbx", "zh/shu-yu-biao.md", "术语"),
+        (
+            Kind::Persons,
+            "baseline/termbase/persons.tbx",
+            "zh/ren-ming-biao.md",
+            "人名",
+        ),
+    ] {
+        let tbx_path = root.join(tbx_rel);
+        if tbx_path.exists() {
+            let parsed = crate::termbase::tbx::parse(&tbx_path).map_err(|e| format!("解析 {tbx_rel} 失败：{e}"))?;
+            if parsed.kind != kind {
+                return Err(format!("{tbx_rel} profile 不符（期望 {}）", kind.file_name()));
+            }
+            for (idx, rec) in parsed.records.iter().enumerate() {
+                out.push(TableEntry {
+                    table: label,
+                    line: idx + 1,
+                    term: rec.key.clone(),
+                    trans: rec.target.clone(),
+                    forms: main_forms(&rec.target),
+                });
+            }
+            continue;
+        }
+        // 兼容仅有 MD 视图的旧夹具/外部树；仓库默认源为 TBX。
+        let Ok(text) = std::fs::read_to_string(root.join(md_rel)) else {
             continue;
         };
         out.extend(parse_table(&text, label));
     }
-    out
+    Ok(out)
 }
 
 /// 全量词条清单（含存根与点号次级页），不做 `>10 非空行` 过滤。
@@ -182,7 +209,13 @@ pub fn run(root: &Path, docs: &[String], out: Option<&str>, all: bool, tsv: bool
     } else {
         docs.to_vec()
     };
-    let tables = load_tables(root);
+    let tables = match load_tables(root) {
+        Ok(t) => t,
+        Err(e) => {
+            return Envelope::new("termbase.relations", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_DATA_ERROR", e)]);
+        }
+    };
     let today = crate::task::now_iso()[..10].to_string();
     let mut rep = vec![format!(
         "=== 术语关系审计 {today} | 词条 {} | 登记行 {} ===",

@@ -662,9 +662,16 @@ fn check_tasks(
         }
         n += 1;
         let rel = norm_rel(&fp, root);
-        if rec.get("kind").and_then(|v| v.as_str()) == Some("glossary-maintenance")
-            || crate::task::zh_doc(&rec).is_none()
-        {
+        let kind = rec.get("kind").and_then(|v| v.as_str()).unwrap_or_default();
+        if kind == "glossary-maintenance" {
+            continue;
+        }
+        if crate::task::zh_doc(&rec).is_none() {
+            if kind != "daily-check" {
+                hard.push(format!(
+                    "[zh-docs-missing] {rel} 任务缺 zh_docs（拒绝跳过 I1/I2 与版本钉；非文档 kind 须显式登记）"
+                ));
+            }
             continue;
         }
         let mut missing: Vec<&str> = Vec::new();
@@ -1194,6 +1201,20 @@ mod tests {
         );
         assert!(warns.contains("[^note-7]"), "{warns}");
         assert!(!hard.contains("[orphan-def] argument/eta-notes.md"), "{hard}");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn task_missing_zh_docs_is_hard_error() {
+        let root = fixture("task-no-zh");
+        fs::write(
+            root.join("tasks/t/missing.json"),
+            r#"{"slug":"missing","kind":"retranslate","state":"drafted","steps":[]}"#,
+        )
+        .unwrap();
+        let env = run(&root, None, false);
+        let hard = strings(&env, "hard").join("\n");
+        assert!(hard.contains("[zh-docs-missing] tasks/t/missing.json"), "{hard}");
         let _ = fs::remove_dir_all(&root);
     }
 

@@ -279,11 +279,14 @@ fn mirror_assets(root: &Path) -> Mirror {
         );
         match (a, b) {
             (Ok(x), Ok(y)) if x != y => m.mismatch.push((r.clone(), format!("大小 {x}≠{y}"))),
-            _ => {
-                if sha256(full) != sha256(&html_full) {
-                    m.mismatch.push((r.clone(), "sha256 不一致".into()));
-                }
-            }
+            _ => match (sha256(full), sha256(&html_full)) {
+                (Some(x), Some(y)) if x == y => {}
+                (Some(_), Some(_)) => m.mismatch.push((r.clone(), "sha256 不一致".into())),
+                (x, y) => m.mismatch.push((
+                    r.clone(),
+                    format!("sha256 读取失败（en={}, html={}）", x.is_some(), y.is_some()),
+                )),
+            },
         }
     }
     let mut html_list = Vec::new();

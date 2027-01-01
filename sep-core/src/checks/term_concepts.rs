@@ -1,7 +1,7 @@
 //! 术语概念层校验（自 `tools/check_term_concepts.py` 迁移，ADR-0084 D5=B）。
 //!
-//! 指称层 `zh/shu-yu-biao.md` 中裁定日期 ≥ since 的键，必须在
-//! `baseline/term-concepts.md` 有定义与学科域都非空的概念行。
+//! 指称层默认读 `baseline/termbase/terms.tbx`（保留 `--registry` 兼容 MD 视图）；
+//! 裁定日期 ≥ since 的键，必须在 `baseline/term-concepts.md` 有定义与学科域都非空的概念行。
 
 use crate::{EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
@@ -11,6 +11,7 @@ use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
 
 const REG: &str = "zh/shu-yu-biao.md";
+const REG_TBX: &str = "baseline/termbase/terms.tbx";
 const CON: &str = "baseline/term-concepts.md";
 
 static DATE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\d{4}-\d{2}-\d{2}$").unwrap());
@@ -59,6 +60,29 @@ fn rows(path: &Path) -> Result<Vec<BTreeMap<String, String>>, String> {
     Ok(out)
 }
 
+fn rows_from_tbx(path: &Path) -> Result<Vec<BTreeMap<String, String>>, String> {
+    let parsed = crate::termbase::tbx::parse(path)?;
+    if parsed.kind != crate::termbase::tbx::Kind::Terms {
+        return Err(format!("{}：期望术语 TBX（profile sep-cn/term）", path.display()));
+    }
+    Ok(parsed
+        .records
+        .into_iter()
+        .map(|r| {
+            let mut row = BTreeMap::new();
+            row.insert("键".to_string(), r.key);
+            row.insert("裁定日期".to_string(), r.date);
+            row
+        })
+        .collect())
+}
+
+fn is_tbx_path(path: &Path) -> bool {
+    path.extension()
+        .and_then(|e| e.to_str())
+        .is_some_and(|e| e.eq_ignore_ascii_case("tbx"))
+}
+
 fn check(
     reg_rows: &[BTreeMap<String, String>],
     con_rows: &[BTreeMap<String, String>],
@@ -103,7 +127,13 @@ fn resolve(root: &Path, rel: &str) -> PathBuf {
 }
 
 pub fn run(root: &Path, registry: Option<&str>, concepts: Option<&str>, since: &str, strict: bool) -> Envelope {
-    let reg = resolve(root, registry.unwrap_or(REG));
+    let reg = match registry {
+        Some(rel) => resolve(root, rel),
+        None => {
+            let tbx = resolve(root, REG_TBX);
+            if tbx.exists() { tbx } else { resolve(root, REG) }
+        }
+    };
     let con = resolve(root, concepts.unwrap_or(CON));
     for p in [&reg, &con] {
         if !p.exists() {
@@ -112,7 +142,11 @@ pub fn run(root: &Path, registry: Option<&str>, concepts: Option<&str>, since: &
             ]);
         }
     }
-    let reg_rows = match rows(&reg) {
+    let reg_rows = match if is_tbx_path(&reg) {
+        rows_from_tbx(&reg)
+    } else {
+        rows(&reg)
+    } {
         Ok(v) => v,
         Err(err) => return err_env(err),
     };
@@ -251,6 +285,36 @@ mod tests {
         assert_eq!(strict.exit_code, EXIT_VIOLATION);
         let missing = run(&root, Some("no/such.md"), None, "2026-06-01", true);
         assert_eq!(missing.exit_code, EXIT_INPUT_MISSING);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn default_registry_prefers_tbx_over_md_view() {
+        let root = unique("tbx-default");
+        write(
+            &root,
+            "zh/shu-yu-biao.md",
+            "| 键 | 裁定日期 |\n| --- | --- |\n| 旧视图键 | 2026-12-01 |\n",
+        );
+        write(
+            &root,
+            "baseline/term-concepts.md",
+            "| 键 | 定义 | 学科域 |\n| --- | --- | --- |\n",
+        );
+        let mut rec = crate::termbase::tbx::Record::base(crate::termbase::tbx::Kind::Terms, "此在", "Dasein", "此在");
+        rec.date = "2026-12-01".into();
+        rec.source_ref = "ADR".into();
+        let recs = vec![rec];
+        let counts = crate::termbase::tbx::counts(&recs);
+        write(
+            &root,
+            "baseline/termbase/terms.tbx",
+            &crate::termbase::tbx::serialize(crate::termbase::tbx::Kind::Terms, &recs, &counts),
+        );
+        let env = run(&root, None, None, "2026-06-01", false);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["missing_count"], 1);
+        assert_eq!(env.data["missing"][0][0], "此在");
         fs::remove_dir_all(&root).expect("cleanup");
     }
 

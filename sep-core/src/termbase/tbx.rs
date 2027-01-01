@@ -63,8 +63,8 @@ impl Kind {
 
     pub fn source_desc(self) -> &'static str {
         match self {
-            Kind::Terms => "SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）",
-            Kind::Persons => "SEP-CN 人名表（zh/ren-ming-biao.md）",
+            Kind::Terms => "SEP-CN 术语表（baseline/termbase/terms.tbx）",
+            Kind::Persons => "SEP-CN 人名表（baseline/termbase/persons.tbx）",
             Kind::Quotations => "SEP-CN 引文层（baseline/citations/citations.json Q-T 候选）",
         }
     }

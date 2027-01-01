@@ -19,7 +19,7 @@
 
 ```xml
 <tbxHeader>
-  <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
+  <fileDesc><sourceDesc><p>SEP-CN 术语表（baseline/termbase/terms.tbx）</p></sourceDesc></fileDesc>
   <encodingDesc><p>entries=N; keys_unique=N; owner_missing=N; basis_missing=N; und_lang=N</p></encodingDesc>
   <descrip type="profile">sep-cn/term</descrip>
   <descrip type="profileVersion">1</descrip>
@@ -27,7 +27,7 @@
 </tbxHeader>
 ```
 
-- `sourceDesc` 文本：术语表固定为 `SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）`；人名表固定为 `SEP-CN 人名表（zh/ren-ming-biao.md）`。
+- `sourceDesc` 文本：术语表固定为 `SEP-CN 术语表（baseline/termbase/terms.tbx）`；人名表固定为 `SEP-CN 人名表（baseline/termbase/persons.tbx）`（2026-12-31 复核 SEP-028：事实源语句统一指向 TBX 本体，渲染 MD 视图不再作为源描述）。
 - `encodingDesc/p` 为单行计数摘要；五项均以十进制整数写入，`; ` 分隔，末项无分号。
 - `profile`：术语 `sep-cn/term`，人名 `sep-cn/person`；`profileVersion`／`sortProfile` 与本节版本一致。
 

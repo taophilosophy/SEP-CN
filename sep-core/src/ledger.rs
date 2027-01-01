@@ -10,7 +10,6 @@ use serde::{Deserialize, Serialize};
 use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
 use std::fs;
-use std::io::Write;
 use std::path::{Path, PathBuf};
 
 const KINDS: [&str; 8] = ["heading", "body", "quote", "bib", "formula", "code", "oit", "note"];
@@ -81,8 +80,12 @@ pub enum LedgerCommand {
     },
     /// 账本 ↔ 正文一致与 review text_sha256
     Verify { slug: String },
-    /// 旧 YAML 账本一次性迁移（保留原文件）
-    Migrate { slug: String },
+    /// 旧 YAML 账本一次性迁移（保留原文件；已存在 JSONL 须 --force）
+    Migrate {
+        slug: String,
+        #[arg(long)]
+        force: bool,
+    },
 }
 
 fn sha256_hex(bytes: &[u8]) -> String {
@@ -189,43 +192,7 @@ fn en_path(root: &Path, slug: &str) -> Result<PathBuf, String> {
 }
 
 fn write_atomic(path: &Path, text: &str) -> Result<(), String> {
-    let dir = path
-        .parent()
-        .ok_or_else(|| format!("路径无父目录: {}", path.display()))?;
-    fs::create_dir_all(dir).map_err(|e| format!("建目录失败 {}: {e}", dir.display()))?;
-    let name = path
-        .file_name()
-        .map(|x| x.to_string_lossy().to_string())
-        .unwrap_or_default();
-    let tmp = dir.join(format!(".{name}.{}.tmp", std::process::id()));
-    let written = (|| -> Result<(), String> {
-        let mut f = fs::File::create(&tmp).map_err(|e| format!("建临时文件失败 {}: {e}", tmp.display()))?;
-        f.write_all(text.as_bytes())
-            .map_err(|e| format!("写临时文件失败 {}: {e}", tmp.display()))?;
-        f.sync_all().map_err(|e| format!("fsync 失败 {}: {e}", tmp.display()))?;
-        Ok(())
-    })();
-    if let Err(e) = written {
-        let _ = fs::remove_file(&tmp);
-        return Err(e);
-    }
-    let back = fs::read(&tmp).map_err(|e| {
-        let _ = fs::remove_file(&tmp);
-        format!("读回临时文件失败 {}: {e}", tmp.display())
-    })?;
-    if back != text.as_bytes() {
-        let _ = fs::remove_file(&tmp);
-        return Err("写入自校验失败：临时文件内容不符".into());
-    }
-    if let Err(e) = fs::rename(&tmp, path) {
-        let _ = fs::remove_file(&tmp);
-        return Err(format!("原子替换失败 {}: {e}", path.display()));
-    }
-    let back = fs::read(path).map_err(|e| format!("替换后读回失败 {}: {e}", path.display()))?;
-    if back != text.as_bytes() {
-        return Err("替换后自校验失败：文件内容不符".into());
-    }
-    Ok(())
+    crate::atomic_file::write_atomic(path, text.as_bytes()).map_err(|e| format!("写 {} 失败: {e}", path.display()))
 }
 
 fn load(root: &Path, slug: &str) -> Result<Vec<Segment>, String> {
@@ -417,6 +384,71 @@ struct YamlSeg {
     source: String,
 }
 
+fn yaml_scalar(val: &str) -> String {
+    let v = val.trim();
+    if v.len() >= 2 && v.starts_with('"') && v.ends_with('"') {
+        v[1..v.len() - 1].replace("\\\"", "\"").replace("\\n", "\n")
+    } else if v.len() >= 2 && v.starts_with('\'') && v.ends_with('\'') {
+        v[1..v.len() - 1].replace("''", "'")
+    } else {
+        v.to_string()
+    }
+}
+
+fn parse_block_scalar(lines: &[&str], i: usize, indent: usize, folded: bool) -> (String, usize) {
+    let mut body = String::new();
+    let mut j = i + 1;
+    let mut min_indent = usize::MAX;
+    while j < lines.len() {
+        let l = lines[j];
+        if l.trim().is_empty() {
+            body.push('\n');
+            j += 1;
+            continue;
+        }
+        let ind = l.len() - l.trim_start().len();
+        if ind <= indent {
+            break;
+        }
+        min_indent = min_indent.min(ind);
+        body.push_str(l);
+        body.push('\n');
+        j += 1;
+    }
+    let cut = if min_indent == usize::MAX {
+        indent + 2
+    } else {
+        min_indent
+    };
+    let cleaned = body
+        .lines()
+        .map(|l| if l.len() >= cut { &l[cut..] } else { l.trim_start() })
+        .collect::<Vec<_>>()
+        .join("\n");
+    let cleaned = if folded { cleaned.replace('\n', " ") } else { cleaned };
+    (cleaned, j)
+}
+
+fn parse_yaml_param_model(text: &str) -> String {
+    let mut in_params = false;
+    for line in text.lines() {
+        let trimmed = line.trim_start();
+        if !line.starts_with(' ') && !trimmed.is_empty() {
+            in_params = trimmed == "params:";
+            continue;
+        }
+        if in_params {
+            let indent = line.len() - trimmed.len();
+            if indent <= 2
+                && let Some(rest) = trimmed.strip_prefix("model:")
+            {
+                return yaml_scalar(rest);
+            }
+        }
+    }
+    String::new()
+}
+
 fn parse_simple_yaml(text: &str) -> Vec<YamlSeg> {
     let mut segs = Vec::new();
     let lines: Vec<&str> = text.lines().collect();
@@ -429,69 +461,100 @@ fn parse_simple_yaml(text: &str) -> Vec<YamlSeg> {
             let mut source = String::new();
             let mut step1 = String::new();
             let mut step2 = String::new();
+            let mut model = String::new();
+            let mut prompt_sha256 = String::new();
+            let mut terms_sha256 = String::new();
+            let mut review: Option<Review> = None;
             i += 1;
             while i < lines.len() && !lines[i].trim_start().starts_with("- id:") {
                 let cur = lines[i];
                 let trimmed = cur.trim_start();
                 let indent = cur.len() - trimmed.len();
-                let key = ["kind:", "source:", "step1:", "step2:"]
-                    .iter()
-                    .copied()
-                    .find(|k| trimmed.starts_with(*k));
-                if let Some(k) = key {
-                    let val = trimmed[k.len()..].trim();
-                    if val == "|-" || val == "|" || val == ">" || val.is_empty() {
-                        let mut body = String::new();
-                        let mut j = i + 1;
-                        let mut min_indent = usize::MAX;
-                        while j < lines.len() {
-                            let l = lines[j];
-                            if l.trim().is_empty() {
-                                body.push('\n');
-                                j += 1;
-                                continue;
-                            }
-                            let ind = l.len() - l.trim_start().len();
-                            if ind <= indent {
-                                break;
-                            }
-                            min_indent = min_indent.min(ind);
-                            body.push_str(l);
-                            body.push('\n');
+                let key = [
+                    "kind:",
+                    "source:",
+                    "step1:",
+                    "step2:",
+                    "model:",
+                    "prompt_sha256:",
+                    "terms_sha256:",
+                    "review:",
+                ]
+                .iter()
+                .copied()
+                .find(|k| trimmed.starts_with(*k));
+                let Some(k) = key else {
+                    i += 1;
+                    continue;
+                };
+                let val = trimmed[k.len()..].trim();
+                if k == "review:" {
+                    let mut verdict = String::new();
+                    let mut reviewer = String::new();
+                    let mut evidence = String::new();
+                    let mut text_sha256 = String::new();
+                    let mut j = i + 1;
+                    while j < lines.len() {
+                        let l = lines[j];
+                        let lt = l.trim_start();
+                        if lt.is_empty() {
                             j += 1;
+                            continue;
                         }
-                        let cut = if min_indent == usize::MAX {
-                            indent + 2
-                        } else {
-                            min_indent
-                        };
-                        let cleaned = body
-                            .lines()
-                            .map(|l| if l.len() >= cut { &l[cut..] } else { l.trim_start() })
-                            .collect::<Vec<_>>()
-                            .join("\n");
-                        let cleaned = if val == ">" {
-                            cleaned.replace('\n', " ")
-                        } else {
-                            cleaned
-                        };
-                        match k {
-                            "kind:" => kind = val.to_string(),
-                            "source:" => source = cleaned,
-                            "step1:" => step1 = cleaned,
-                            "step2:" => step2 = cleaned,
-                            _ => {}
+                        let ind = l.len() - lt.len();
+                        if ind <= indent {
+                            break;
                         }
-                        i = j;
-                        continue;
+                        if let Some((rk, rv)) = lt.split_once(':') {
+                            let rv = yaml_scalar(rv);
+                            match rk.trim() {
+                                "verdict" => verdict = rv,
+                                "reviewer" => reviewer = rv,
+                                "evidence" => evidence = rv,
+                                "text_sha256" => text_sha256 = rv,
+                                _ => {}
+                            }
+                        }
+                        j += 1;
                     }
+                    if !verdict.is_empty() || !reviewer.is_empty() || !evidence.is_empty() || !text_sha256.is_empty() {
+                        review = Some(Review {
+                            verdict,
+                            reviewer,
+                            evidence,
+                            text_sha256,
+                        });
+                    }
+                    i = j;
+                    continue;
+                }
+                let block =
+                    matches!(val, "|-" | "|" | ">") || (val.is_empty() && matches!(k, "source:" | "step1:" | "step2:"));
+                if block {
+                    let (cleaned, j) = parse_block_scalar(&lines, i, indent, val == ">");
                     match k {
-                        "kind:" => kind = val.trim_matches('"').to_string(),
-                        "source:" => source = val.trim_matches('"').to_string(),
-                        "step1:" => step1 = val.trim_matches('"').to_string(),
-                        "step2:" => step2 = val.trim_matches('"').to_string(),
+                        "kind:" => kind = val.to_string(),
+                        "source:" => source = cleaned,
+                        "step1:" => step1 = cleaned,
+                        "step2:" => step2 = cleaned,
+                        "model:" => model = cleaned,
+                        "prompt_sha256:" => prompt_sha256 = cleaned,
+                        "terms_sha256:" => terms_sha256 = cleaned,
                         _ => {}
                     }
+                    i = j;
+                    continue;
+                }
+                let scalar = yaml_scalar(val);
+                match k {
+                    "kind:" => kind = scalar,
+                    "source:" => source = scalar,
+                    "step1:" => step1 = scalar,
+                    "step2:" => step2 = scalar,
+                    "model:" => model = scalar,
+                    "prompt_sha256:" => prompt_sha256 = scalar,
+                    "terms_sha256:" => terms_sha256 = scalar,
+                    _ => {}
                 }
                 i += 1;
             }
@@ -507,10 +570,10 @@ fn parse_simple_yaml(text: &str) -> Vec<YamlSeg> {
                 },
                 step1,
                 step2,
-                review: None,
-                prompt_sha256: String::new(),
-                model: String::new(),
-                terms_sha256: String::new(),
+                review,
+                prompt_sha256,
+                model,
+                terms_sha256,
             };
             segs.push(YamlSeg { seg, source });
         } else {
@@ -715,7 +778,20 @@ fn run_command(root: &Path, command: LedgerCommand) -> Envelope {
                 Envelope::new("ledger.verify", exit).with_data(json!({"sha256": hash, "problems": probs}))
             }
         },
-        LedgerCommand::Migrate { slug } => {
+        LedgerCommand::Migrate { slug, force } => {
+            let path = match ledger_path(root, &slug) {
+                Ok(p) => p,
+                Err(e) => {
+                    return Envelope::new("ledger.migrate", EXIT_DATA_ERROR)
+                        .with_errors(vec![Diagnostic::error("E_LEDGER_PATH", e)]);
+                }
+            };
+            if path.exists() && !force {
+                return Envelope::new("ledger.migrate", EXIT_VIOLATION).with_errors(vec![Diagnostic::error(
+                    "E_LEDGER_EXISTS",
+                    format!("JSONL 账本已存在：{}（需 --force 覆盖）", path.display()),
+                )]);
+            }
             let yaml = match ledger_path(root, &slug) {
                 Ok(p) => p.with_extension("yaml"),
                 Err(e) => {
@@ -732,6 +808,7 @@ fn run_command(root: &Path, command: LedgerCommand) -> Envelope {
                     )]);
                 }
             };
+            let source_sha256 = sha256_hex(text.as_bytes());
             let en_file = match en_path(root, &slug) {
                 Ok(p) => p,
                 Err(e) => {
@@ -739,9 +816,21 @@ fn run_command(root: &Path, command: LedgerCommand) -> Envelope {
                         .with_errors(vec![Diagnostic::error("E_LEDGER_PATH", e)]);
                 }
             };
-            let en_text = fs::read_to_string(en_file).unwrap_or_default();
+            let en_text = match fs::read_to_string(&en_file) {
+                Ok(t) => t,
+                Err(e) => {
+                    return Envelope::new("ledger.migrate", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                        "E_LEDGER_EN",
+                        format!("源文不可读 {}：{e}", en_file.display()),
+                    )]);
+                }
+            };
+            let top_model = parse_yaml_param_model(&text);
             let mut yamlsegs = parse_simple_yaml(&text);
             for ys in &mut yamlsegs {
+                if ys.seg.model.is_empty() && !top_model.is_empty() {
+                    ys.seg.model = top_model.clone();
+                }
                 ys.seg.source_en.path = format!("en/{first}/{slug}.md", first = slug.chars().next().unwrap_or('a'));
                 let needle = ys.source.clone();
                 if let Some(pos) = en_text.find(&needle) {
@@ -756,13 +845,6 @@ fn run_command(root: &Path, command: LedgerCommand) -> Envelope {
                 }
             }
             let segs: Vec<Segment> = yamlsegs.into_iter().map(|ys| ys.seg).collect();
-            let path = match ledger_path(root, &slug) {
-                Ok(p) => p,
-                Err(e) => {
-                    return Envelope::new("ledger.migrate", EXIT_DATA_ERROR)
-                        .with_errors(vec![Diagnostic::error("E_LEDGER_PATH", e)]);
-                }
-            };
             let mut out = String::new();
             for seg in &segs {
                 match serde_json::to_string(seg) {
@@ -777,9 +859,11 @@ fn run_command(root: &Path, command: LedgerCommand) -> Envelope {
                 }
             }
             match write_atomic(&path, &out) {
-                Ok(()) => {
-                    Envelope::new("ledger.migrate", EXIT_OK).with_data(json!({"path": path, "segments": segs.len()}))
-                }
+                Ok(()) => Envelope::new("ledger.migrate", EXIT_OK).with_data(json!({
+                    "path": path,
+                    "segments": segs.len(),
+                    "source_sha256": source_sha256,
+                })),
                 Err(e) => Envelope::new("ledger.migrate", EXIT_DATA_ERROR)
                     .with_errors(vec![Diagnostic::error("E_LEDGER_WRITE", e)]),
             }
@@ -1103,6 +1187,59 @@ mod tests {
             .filter(|e| e.file_name().to_string_lossy().ends_with(".tmp"))
             .collect();
         assert!(leftovers.is_empty(), "{leftovers:?}");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn migrate_preserves_fields_records_sha_and_requires_force() {
+        let root = tmp("migrate");
+        write_en(&root, "t", "Alpha source.\n");
+        let yaml = "version: 1\nslug: t\nparams:\n  model: \"TopModel\"\nsegments:\n  - id: 1\n    kind: body\n    source: |-\n      Alpha source.\n    step1: |-\n      中文一\n    step2: |-\n      中文二\n    model: \"SegModel\"\n    prompt_sha256: \"aa\"\n    terms_sha256: \"bb\"\n    review:\n      verdict: fixed\n      reviewer: tester\n      evidence: checked\n      text_sha256: \"cc\"\n";
+        let yaml_path = root.join("tasks/t/t.ledger.yaml");
+        fs::write(&yaml_path, yaml).unwrap();
+        assert_eq!(parse_yaml_param_model(yaml), "TopModel");
+        let env = run_command(
+            &root,
+            LedgerCommand::Migrate {
+                slug: "t".into(),
+                force: false,
+            },
+        );
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["source_sha256"], json!(sha256_hex(yaml.as_bytes())));
+        let segs = load(&root, "t").unwrap();
+        assert_eq!(segs.len(), 1);
+        let s = &segs[0];
+        assert_eq!(s.model, "SegModel");
+        assert_eq!(s.prompt_sha256, "aa");
+        assert_eq!(s.terms_sha256, "bb");
+        let r = s.review.as_ref().expect("review 保留");
+        assert_eq!(r.verdict, "fixed");
+        assert_eq!(r.reviewer, "tester");
+        assert_eq!(r.evidence, "checked");
+        assert_eq!(r.text_sha256, "cc");
+        assert_eq!(s.source_en.sha256, sha256_hex(b"Alpha source."));
+        let out_path = ledger_path(&root, "t").unwrap();
+        let before = fs::read(&out_path).unwrap();
+        fs::write(&out_path, "sentinel\n").unwrap();
+        let env2 = run_command(
+            &root,
+            LedgerCommand::Migrate {
+                slug: "t".into(),
+                force: false,
+            },
+        );
+        assert_eq!(env2.exit_code, EXIT_VIOLATION, "{env2:?}");
+        assert_eq!(fs::read_to_string(&out_path).unwrap(), "sentinel\n");
+        let env3 = run_command(
+            &root,
+            LedgerCommand::Migrate {
+                slug: "t".into(),
+                force: true,
+            },
+        );
+        assert_eq!(env3.exit_code, EXIT_OK, "{:?}", env3.errors);
+        assert_eq!(fs::read(&out_path).unwrap(), before);
         let _ = fs::remove_dir_all(&root);
     }
 }

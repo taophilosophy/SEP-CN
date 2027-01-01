@@ -119,6 +119,26 @@ fn journal_passed(root: &Path, slug: &str) -> Option<Vec<String>> {
     Some(done)
 }
 
+fn task_doc(task: &serde_json::Value) -> Option<String> {
+    let doc = crate::task::zh_doc(task).or_else(|| {
+        if task.get("kind").and_then(|v| v.as_str()) == Some("glossary-maintenance") {
+            task.get("zh_doc")
+                .and_then(|v| v.as_str())
+                .map(str::trim)
+                .filter(|s| !s.is_empty())
+                .map(str::to_string)
+        } else {
+            None
+        }
+    })?;
+    let doc = doc.trim().to_string();
+    (!doc.is_empty()).then_some(doc)
+}
+
+fn non_doc_kind(kind: &str) -> bool {
+    matches!(kind, "daily-check")
+}
+
 pub fn run(root: &Path, strict: bool) -> Envelope {
     let tasks_dir = root.join("tasks");
     if !tasks_dir.is_dir() {
@@ -138,11 +158,24 @@ pub fn run(root: &Path, strict: bool) -> Envelope {
             let mut violations = Vec::new();
             let slug = task["slug"].as_str().unwrap_or_default().to_string();
             let state = task["state"].as_str().unwrap_or_default().to_string();
-            let zh_doc = crate::task::zh_doc(task).unwrap_or_default().trim().to_string();
-            if zh_doc.is_empty() {
-                return violations;
-            }
             let kind = task.get("kind").and_then(|v| v.as_str()).unwrap_or_default();
+            let zh_doc = match task_doc(task) {
+                Some(doc) => doc,
+                None => {
+                    if !non_doc_kind(kind) {
+                        violations.push(Violation {
+                            slug,
+                            rule: "zh-docs-missing",
+                            state,
+                            file: String::new(),
+                            cjk: None,
+                            journal: None,
+                            detail: Some("任务缺 zh_docs（拒绝跳过 I1/I2 与版本钉；非文档 kind 须显式登记）".into()),
+                        });
+                    }
+                    return violations;
+                }
+            };
             let fp = if Path::new(&zh_doc).is_absolute() {
                 PathBuf::from(&zh_doc)
             } else {
@@ -344,6 +377,58 @@ mod tests {
         let root = temp("maintenance");
         mk(&root, "b-maint", "done", 0, &[], "glossary-maintenance", false);
         assert_eq!(rules(&root), vec!["maintenance-doc-missing".to_string()]);
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn missing_zh_docs_is_violation_unless_non_doc_kind() {
+        let root = temp("no-zh-docs");
+        let write_task = |slug: &str, kind: &str, extra: serde_json::Value| {
+            let mut task = json!({
+                "slug": slug,
+                "state": "drafted",
+                "kind": kind,
+                "steps": [],
+            });
+            if let (Some(dst), Some(src)) = (task.as_object_mut(), extra.as_object()) {
+                for (k, v) in src {
+                    dst.insert(k.clone(), v.clone());
+                }
+            }
+            let p = root.join("tasks").join(&slug[..1]).join(format!("{slug}.json"));
+            fs::create_dir_all(p.parent().unwrap()).unwrap();
+            fs::write(p, task.to_string()).unwrap();
+        };
+        write_task("a-bad", "retranslate", json!({}));
+        write_task("b-routine", "daily-check", json!({}));
+        let rules = rules(&root);
+        assert!(rules.contains(&"zh-docs-missing".to_string()), "{rules:?}");
+        let env = run(&root, true);
+        let v = env.data["violations"]
+            .as_array()
+            .into_iter()
+            .flatten()
+            .find(|v| v["rule"] == "zh-docs-missing")
+            .unwrap();
+        assert_eq!(v["slug"], "a-bad");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn glossary_maintenance_accepts_legacy_zh_doc_field() {
+        let root = temp("legacy-maint");
+        fs::create_dir_all(root.join("zh")).unwrap();
+        fs::write(root.join("zh/shu-yu-biao.md"), "# 术语表\n").unwrap();
+        let task = json!({
+            "slug": "ci-hui-biao",
+            "state": "done",
+            "kind": "glossary-maintenance",
+            "zh_doc": "zh/shu-yu-biao.md",
+            "steps": [],
+        });
+        fs::create_dir_all(root.join("tasks/c")).unwrap();
+        fs::write(root.join("tasks/c/ci-hui-biao.json"), task.to_string()).unwrap();
+        assert!(rules(&root).is_empty(), "{:?}", rules(&root));
         let _ = fs::remove_dir_all(&root);
     }
 

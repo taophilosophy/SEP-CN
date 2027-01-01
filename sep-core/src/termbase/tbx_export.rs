@@ -402,11 +402,44 @@ const DESCRIP: [(&str, &str); 17] = [
 ];
 
 fn render(items: &[Rec]) -> String {
+    let mut keys_unique: HashSet<&str> = HashSet::new();
+    for rec in items {
+        keys_unique.insert(rec.key.as_str());
+    }
+    let owner_missing = items.iter().filter(|r| r.owner.trim().is_empty()).count();
+    let basis_missing = items.iter().filter(|r| r.source_ref.trim().is_empty()).count();
+    let und_lang = items
+        .iter()
+        .filter(|r| {
+            let lang = if r.source_lang.trim().is_empty() {
+                source_lang(&r.source, &r.first)
+            } else {
+                r.source_lang.trim()
+            };
+            lang == "und"
+        })
+        .count();
     let mut out: Vec<String> = vec![
         "<?xml version=\"1.0\" encoding=\"UTF-8\"?>".to_string(),
         format!("<tbx xmlns=\"{NS}\" style=\"dct\" type=\"TBX-Core\" xml:lang=\"en\">"),
         "  <tbxHeader>".to_string(),
         "    <fileDesc><sourceDesc><p>SEP-CN 术语表（shu-yu-biao.md＋ren-ming-biao.md＋term-concepts.md）</p></sourceDesc></fileDesc>".to_string(),
+        format!(
+            "    <encodingDesc><p>entries={}; keys_unique={}; owner_missing={}; basis_missing={}; und_lang={}</p></encodingDesc>",
+            items.len(),
+            keys_unique.len(),
+            owner_missing,
+            basis_missing,
+            und_lang
+        ),
+        format!(
+            "    <descrip type=\"profile\">{}</descrip>",
+            crate::termbase::tbx::PROFILE_TERM
+        ),
+        format!(
+            "    <descrip type=\"profileVersion\">{}</descrip>",
+            crate::termbase::tbx::PROFILE_VERSION
+        ),
         "  </tbxHeader>".to_string(),
         "  <text>".to_string(),
         "    <body>".to_string(),
@@ -419,6 +452,12 @@ fn render(items: &[Rec]) -> String {
             rec.id.clone()
         };
         out.push(format!("      <conceptEntry id={}>", quote_attr(&id)));
+        if !rec.key.is_empty() {
+            out.push(format!(
+                "        <descrip type=\"key\">{}</descrip>",
+                xml_escape(&rec.key)
+            ));
+        }
         for (typ, key) in DESCRIP {
             let val = if key == "order" {
                 rec.order.to_string()
@@ -439,13 +478,15 @@ fn render(items: &[Rec]) -> String {
                 rec.source_lang.trim().to_string()
             };
             out.push(format!(
-                "        <langSec xml:lang=\"{lang}\"><termSec><term>{}</term></termSec></langSec>",
+                "        <langSec xml:lang={}><termSec><term>{}</term></termSec></langSec>",
+                quote_attr(&lang),
                 xml_escape(&rec.source)
             ));
         }
         if !rec.target.is_empty() {
             out.push(format!(
-                "        <langSec xml:lang=\"zh-Hans\"><termSec><term>{}</term></termSec></langSec>",
+                "        <langSec xml:lang={}><termSec><term>{}</term></termSec></langSec>",
+                quote_attr("zh-Hans"),
                 xml_escape(&rec.target)
             ));
         }
@@ -610,7 +651,7 @@ fn write_sample(
 ) -> Result<Vec<Rec>, String> {
     let items = migrate_items(reg, con, name, n);
     let mut errors: Vec<String> = Vec::new();
-    if let Err(e) = std::fs::write(out_tbx, render(&items)) {
+    if let Err(e) = crate::atomic_file::write_atomic_str(out_tbx, &render(&items)) {
         errors.push(format!("写 {} 失败：{e}", out_tbx.display()));
     }
     match std::fs::create_dir_all(views_dir) {
@@ -621,7 +662,7 @@ fn write_sample(
                     "# TBX 迁移样本视图：{view}\n\n> 由 `baseline/termbase-sample.tbx` 生成，仅供往返验收；不替代正式两表。\n\n"
                 );
                 let out = views_dir.join(fn_name);
-                if let Err(e) = std::fs::write(&out, format!("{title}{body}")) {
+                if let Err(e) = crate::atomic_file::write_atomic_str(&out, &format!("{title}{body}")) {
                     errors.push(format!("写 {} 失败：{e}", out.display()));
                 }
             }
@@ -757,7 +798,7 @@ pub fn run(
     let text = render(&items);
     if let Some(out) = out {
         let out_path = root.join(out);
-        if let Err(e) = std::fs::write(&out_path, &text) {
+        if let Err(e) = crate::atomic_file::write_atomic_str(&out_path, &text) {
             return Envelope::new("termbase.tbx", EXIT_DATA_ERROR)
                 .with_errors(vec![Diagnostic::error("E_DATA_ERROR", e.to_string())]);
         }
@@ -809,6 +850,10 @@ mod tests {
         let p = dir.join("t.tbx");
         std::fs::write(&p, &text).unwrap();
         let items = parse_tbx(&p).unwrap();
+        let main = crate::termbase::tbx::parse(&p).expect("主 TBX 解析器应接受兼容导出");
+        assert_eq!(main.records.len(), 1);
+        assert_eq!(main.records[0].key, "Key");
+        assert_eq!(main.records[0].source_ref, "");
         let _ = std::fs::remove_dir_all(&dir);
         assert_eq!(items.len(), 1);
         assert_eq!(items[0].source, "Dasein");
@@ -1090,8 +1135,9 @@ mod tests {
 
     #[test]
     fn sample_write_failures_return_e_write() {
-        // 样本 TBX 的父目录不存在 → 写 out_tbx 失败必须显式报 E_WRITE，不得静默 EXIT_OK
+        // 目标路径被目录占位 → 原子写替换失败必须显式报 E_WRITE，不得静默 EXIT_OK
         let root = tbx_root("sample-write-fail");
+        std::fs::create_dir_all(root.join("blocked/sample.tbx")).unwrap();
         let env = run(
             &root,
             None,
@@ -1099,7 +1145,7 @@ mod tests {
             None,
             None,
             None,
-            Some("missing-dir/sample.tbx"),
+            Some("blocked/sample.tbx"),
             Some("views"),
             1,
         );

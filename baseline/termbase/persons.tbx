@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
-    <fileDesc><sourceDesc><p>SEP-CN 人名表（zh/ren-ming-biao.md）</p></sourceDesc></fileDesc>
+    <fileDesc><sourceDesc><p>SEP-CN 人名表（baseline/termbase/persons.tbx）</p></sourceDesc></fileDesc>
     <encodingDesc><p>entries=4960; keys_unique=4960; owner_missing=0; basis_missing=0; und_lang=551</p></encodingDesc>
     <descrip type="profile">sep-cn/person</descrip>
     <descrip type="profileVersion">1</descrip>

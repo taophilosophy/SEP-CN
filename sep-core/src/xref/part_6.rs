@@ -144,19 +144,29 @@ pub(crate) fn dim_edition_traceability(it: &Value, root: &Path) -> DimScore {
     let mut missing: Vec<String> = Vec::new();
 
     let edition = text_of(it, "sep_edition");
-    if edition.is_empty() || edition == "edition_unknown" {
+    let dir = edition_dir_of(edition);
+    let edition_known = dir.is_some() && !edition.is_empty() && edition != "edition_unknown";
+    let mut has_source = false;
+    if edition_known {
+        score += 5.0;
+        has_source = true;
+        parts.push(format!("版次 `{edition}` 明确（5）"));
+    } else if edition.is_empty() || edition == "edition_unknown" {
         parts.push(format!("sep_edition={edition:?}（0/5）"));
         missing.push("sep_edition 未定（edition_unknown），版次不可核".into());
     } else {
-        score += 5.0;
-        parts.push(format!("版次 `{edition}` 明确（5）"));
+        parts.push(format!("版次 `{edition}` 不可解析（0/5）"));
+        missing.push(format!(
+            "sep_edition `{edition}` 非合法 SEP 季年版次（如 Fall 2017），版次不可核"
+        ));
     }
 
     let slug = text_of(it, "slug");
-    let src_rel = edition_dir_of(edition).map(|d| format!("{SRC_PREFIX}{d}/{slug}.jsonl"));
+    let src_rel = dir.map(|d| format!("{SRC_PREFIX}{d}/{slug}.jsonl"));
     match src_rel {
         Some(rel) if root.join(rel.replace('/', std::path::MAIN_SEPARATOR_STR)).exists() => {
             score += 5.0;
+            has_source = true;
             parts.push(format!("`{rel}` 在盘（5）"));
         }
         Some(rel) => {
@@ -169,14 +179,23 @@ pub(crate) fn dim_edition_traceability(it: &Value, root: &Path) -> DimScore {
         }
     }
 
+    let basis = format!(
+        "来源：catalog sep_edition ＋ src/manifest 落盘文件；{}",
+        parts.join("；")
+    );
+    if !has_source {
+        return DimScore::absent(
+            "edition_traceability",
+            weight,
+            basis,
+            "版次无效且 src 底本不可核，整维无数据源",
+        );
+    }
     DimScore {
         name: "edition_traceability",
         score: score.min(weight),
         weight,
-        basis: format!(
-            "来源：catalog sep_edition ＋ src/manifest 落盘文件；{}",
-            parts.join("；")
-        ),
+        basis,
         missing,
         computable: true,
     }

@@ -162,10 +162,16 @@ fn check_l4(root: &Path, layout: &Value) -> (Vec<Value>, Vec<Value>) {
         hard.push(json!(["specs/", "目录不可读"]));
         return (hard, warn);
     };
-    let mut names: Vec<String> = rd
-        .filter_map(|e| e.ok())
-        .filter_map(|e| e.file_name().into_string().ok())
-        .collect();
+    let mut names: Vec<String> = Vec::new();
+    for entry in rd {
+        match entry {
+            Ok(entry) => match entry.file_name().into_string() {
+                Ok(name) => names.push(name),
+                Err(raw) => hard.push(json!(["specs/", format!("条目名非 UTF-8：{}", raw.to_string_lossy())])),
+            },
+            Err(e) => hard.push(json!(["specs/", format!("目录项不可读：{e}")])),
+        }
+    }
     names.sort();
     for name in names {
         let full = base.join(&name);
@@ -181,12 +187,19 @@ fn check_l4(root: &Path, layout: &Value) -> (Vec<Value>, Vec<Value>) {
             Ok(rd) => {
                 let mut dirs = BTreeSet::new();
                 let mut files = BTreeSet::new();
-                for e in rd.filter_map(|e| e.ok()) {
-                    let n = e.file_name().to_string_lossy().to_string();
-                    if e.path().is_dir() {
-                        dirs.insert(n);
-                    } else {
-                        files.insert(n);
+                for entry in rd {
+                    match entry {
+                        Ok(e) => {
+                            let n = e.file_name().to_string_lossy().to_string();
+                            if e.path().is_dir() {
+                                dirs.insert(n);
+                            } else {
+                                files.insert(n);
+                            }
+                        }
+                        Err(err) => {
+                            hard.push(json!([rel, format!("目录项不可读：{err}")]));
+                        }
                     }
                 }
                 (dirs, files)
