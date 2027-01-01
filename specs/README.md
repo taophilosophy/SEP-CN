@@ -95,7 +95,7 @@
 | [088-methodology-deeuropeanization-landing](088-methodology-deeuropeanization-landing/spec.md) | 088 — 去欧化汉语与方法论落地工程（SEP-CN＋魔法书） | — | — | — | — |
 | [089-comprehensive-audit-and-remediation](089-comprehensive-audit-and-remediation/spec.md) | 089 全量审计与整改：五对象、Zola 生态与 Rust 工程治理 | 已完成（2026-12-30；22 册审计分册与实施记录落盘，SEP-CN／Thorndike／zola-sep／壳仓整改已推送并回归，主题 `v3.2.0` 发布、`v3` 快进；证据见 `results/audit-2026-12-30/10-implementation-log.md`） | — | ✓ | — |
 | [090-comprehensive-audit-and-engineering](090-comprehensive-audit-and-engineering/spec.md) | 090 SEP-CN 全量审计与 Rust 工程治理（二） | — | — | ✓ | — |
-| [091-mulu-full-audit](091-mulu-full-audit/spec.md) | specs/091 — mu-lu-s 全量评估（分类／题名／作者人名，联网逐条） | — | ✓ | ✓ | 单文件 |
+| [091-mulu-full-audit](091-mulu-full-audit/spec.md) | specs/091 — mu-lu-s 全量评估（分类／题名／作者人名，联网逐条） | — | — | ✓ | 单文件 |
 | [092-rule-registry-density](092-rule-registry-density/spec.md) | specs/092 — 规则登记册接入与密度只读检查（试金石） | — | — | ✓ | — |
 | [093-threshold-calibration](093-threshold-calibration/spec.md) | specs/093 — 语料基线阈值校准研究（破折号密度／M-42／AI 味词表） | — | — | ✓ | — |
 | [094-rule-registry-prose](094-rule-registry-prose/spec.md) | specs/094 — 规则登记册下沉宿主检查器（批次 1 prose 语言族） | — | — | ✓ | — |
