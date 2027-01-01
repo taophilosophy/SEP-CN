@@ -81,11 +81,24 @@
 * SEP-CN 复核口径：`specs/015-style-register-review/spec.md` §判定口径 5、7 与第 38 行“先做 dash-scan 密度 ≥6/千字的高密度段（共 51 条）”；`results/dash-handoff.md` 高密度段 50 条均判 abused；`specs/064` 抽测成稿约 1.2–2.3/千字。
 * SEP-CN 全局密度统计：`rules/04-translation-workflow.md` 记破折号数、量词“一个”频次、AI 高频词共现；量词“一个”节制仿破折号限制（`rules/02-style.md`）。
 * 开源对照：zh-punct（<https://github.com/uppercrusteve/zh-punct>）、wanght0921/zh-anti-slop（<https://github.com/wanght0921/zh-anti-slop>）、SkeinLLC/anti-slop（<https://github.com/SkeinLLC/anti-slop>）、mad01/humanizer（<https://github.com/mad01/humanizer>）、jiji262/wechat-publisher（<https://github.com/jiji262/wechat-publisher>）、benbalter/vale-styles（<https://github.com/benbalter/vale-styles>）、DW-Studio/sloplint（<https://github.com/DW-Studio/sloplint>）、bonniegeng-max/ai-slop-check（<https://github.com/bonniegeng-max/ai-slop-check>）。
-* 采用原则：密度只输出 info；阈值必须写 `basis`，未校准不设数；规则数据与检查代码分离；一条规则一个稳定 ID。
+* 采用原则：仅 `punct.dash.density` 与 `style.yige` 按用户 2027-01-01 裁定设独立硬上限（6.0/千 units，正文 units ≥ 500，超线 error），独立于 AI 味检测；其余密度只输出 info；阈值必须写 `basis`，未校准不设数；规则数据与检查代码分离；一条规则一个稳定 ID。
 
 ## 7. 密度基线抽测（SEP-CN 主词条，2027-01-01）
 
 * 样本：`zh/<letter>/<slug>.md` 主词条中正文（dash_scan 口径）汉字＋中文标点数 ≥ 500 的 20 篇；口径同 `dash_scan.py`（排除围栏、引块、References 照录区）。
 * 破折号（`——` 加孤立 `—`）每千字：中位 2.43、P90 5.03、P95 5.80、最大 6.87、均值 2.58；≥6/千字 1 篇（`zh/qian-yan/ri-zhi-yu-bian-ji-gui-hua-1.md`）。
 * 量词“一个”每千字：中位 2.02、P90 6.50、P95 9.95、最大 12.95、均值 2.80；≥4 有 3 篇、≥5 有 3 篇、≥6 有 3 篇（未设阈值，只作 M-42 基线）。
-* 结论：6/千字复核线落在当前定稿 P95 之上，唯一边界样本只生成候选；M-42 阈值未定，建议按此分布与 LCMC 原创语料再校准。AI 味词表仍缺原创汉语词频基线，保持未校准。
+* 结论：6/千字复核线落在当前定稿 P95 之上，唯一边界样本只生成候选。
+* LCMC 校准（SEP-CN `specs/093-threshold-calibration`，2027-01-01）：LCMC 字符版 J 类 80 篇 vs SEP-CN 11 篇完整译文。破折号 LCMC J 最大 3.77（dash_scan）／4.20（units），SEP 最大 5.74／6.35；`一个` LCMC J P95 6.56 units（6.14 scan），SEP P90 5.95 units（6.13 scan）。
+* 用户 2027-01-01 裁定：破折号与“一个”均按 **6.0/千 units、正文 units ≥ 500、超线判 error** 设独立硬门；不升级 AI 味词表检测，AI 味检测另立后续。
+* AI 味词表仍缺原创汉语词频基线，保持未校准（info 线索）；开源去 AI 味技能调研见 §8。
+
+## 8. 去 AI 味开源技能调研（2027-01-01）
+
+* 样本来源（GitHub，检索日 2027-01-01）：
+  * `larashero3-dotcom/lieflat-less-ai-tone`（11788 星，两轮语料 1,169 篇／约 520 万汉字／50 万次语义判断）：配对复测显示“不是 A 而是 B”、用词过少重复（MTLD）、结构切碎、句长过匀、前置定语过长、结论提示冒号、衔接过度顺滑、密集并列、比喻贴切度为核心信号。
+  * 同一研究：**黑名单词（赋能／闭环／抓手等）δ+0.10 无差异，首先／其次／总之连接词 δ+0.02 失效**，序数词小标题、“这意味着”、空转引列表、概括替代经配对复测被否决；破折号是分模型指纹（GPT −0.54 vs Opus +0.95，人类中位约 0.83/千字，AI 2.02/千字），仅作密度排序不判错。
+  * `LifelongLazyLearner/qu-ai-wei`（MIT，1266 星）：简体中文改稿 skill，pattern-catalog 标注证据等级（中文实证／研究启发／编辑实践），强调先保义再按语体与密度判断，目录明确“不用于翻译”，其结构/标点/保义原则可借鉴但不得直接套作译文润色。
+  * `Raymondhou0917/speak-human-tw`（MIT，1324 星）：繁体中文 38 种 AI 痕迹；破折号建议“每 300–500 字最多 1 次、同段不连续两次”（约 2–3.3/千字，属网络写作经验，非学术阈值），并附误杀边界。
+  * `hylarucoder/ai-flavor-remover`（1222 星）：纯 prompt 型泛化润色，无词表或统计证据，仅作反例参照。
+* 对技能的影响：①AI 味检测改为独立后续任务，采用“结构指标＋语义判读＋校准词表”分层，不把词表命中当判错；②词表去噪：首先／其次／最后／此外／另一方面／总之六条（AI-033–038）在 LCMC 原创学术汉语中同样高频，不应作为 AI 特异信号；③破折号与“一个”硬门与 AI 味检测解耦，按用户既有值与 2027-01-01 裁定执行；④禁止机械制造句长参差、机械替换标点。

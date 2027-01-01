@@ -30,6 +30,9 @@ fn jobs() -> Vec<Job> {
         ("stages", |root| crate::checks::stages::run(root)),
         ("mulu", |root| crate::checks::mulu::run(root)),
         ("docsize", |root| crate::checks::doc_size::run(root)),
+        ("density", |root| {
+            crate::checks::density::run(root, &[], true, None, 500)
+        }),
         ("junk", |root| crate::checks::junk::run(root)),
         ("clean", |root| crate::checks::clean::run(root, true, true, false)),
         ("images", |root| crate::checks::images::run(root, true, None)),
@@ -86,6 +89,11 @@ pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
         ("stages", "判据登记表一致性", "state/sep check stages"),
         ("mulu", "分类目录对应性", "state/sep check mulu"),
         ("docsize", "单体文件大小", "state/sep check doc-size"),
+        (
+            "density",
+            "密度独立硬上限（破折号／一个）",
+            "state/sep check density --all",
+        ),
         ("junk", "垃圾与产物入库", "state/sep check junk"),
         ("clean", "缓存与临时物", "state/sep clean --check --strict"),
         ("images", "图片引用完整性", "state/sep check images --gate"),

@@ -125,15 +125,15 @@ pub enum CheckCommand {
         #[arg(long)]
         strict: bool,
     },
-    /// 规则登记册密度只读检查（info-only，不入门禁矩阵；spec 092）
+    /// 规则登记册密度独立硬门（破折号／“一个”各 6/千 units；spec 096）
     Density {
-        /// 扫描 zh/ 下全部 Markdown
+        /// 扫描 zh/ 下全部词条 Markdown（排除生成物与非词条目录）
         #[arg(long)]
         all: bool,
         /// 规则登记册路径（默认 rules/reference/translation-methodology/assets/rules/rule-registry.json）
         #[arg(long)]
         registry: Option<String>,
-        /// 候选判定的最少汉字＋标点数（过滤极短子文档；默认 500）
+        /// 判定的最少 N 单位数（汉字＋西文词＋数字串；沿用参数名；默认 500）
         #[arg(long, default_value_t = 500)]
         min_han: usize,
         #[arg(num_args = 0..)]

@@ -1,23 +1,26 @@
-//! 规则登记册密度只读检查（spec 092；info-only，不入门禁矩阵）。
+//! 规则登记册密度硬门（spec 096；独立于 AI 味检测）。
 //!
 //! 读取 `rules/reference/translation-methodology/assets/rules/rule-registry.json` 中
-//! `punct.dash.density` 的默认阈值（`dash_per_1000` 默认 6.0），按 SEP-CN 既有
-//! `dash-scan` 口径（排除围栏代码、`>` 引块与 `## References（引用注释）`／`## 参考文献`
-//! 起头的照录区；`——` 与孤立 `—` 均计；分母为汉字＋中文标点）统计破折号密度，
-//! 同时统计量词“一个”密度（M-42，只测不判）。只报告候选，不改文件、不判错。
+//! `punct.dash.density`（破折号）与 `style.yige`（量词“一个”）的默认阈值（均 6.0/千 N 单位），
+//! 按 `N = 汉字数 + 西文词数 + 数字串数`（与 `check_output.py` 同口径）统计正文密度；
+//! 正文 `units ≥ min_units` 才判定，超过阈值为 error（`E_DASH_DENSITY`／`E_YIGE_DENSITY`），
+//! 退出码 1。既有存量违规以 `rules/density-baseline.json` 棘轮登记（只允许持平或下降）。
+//! 排除 5 个生成物与 `zh/qian-yan`／`zh/guan-yu`／`zh/fang-fa-lun` 非词条目录；不改文件。
 #![forbid(unsafe_code)]
 
-use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, Envelope};
+use crate::rule_registry::RuleRegistry;
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use serde::Serialize;
 use serde_json::Value;
+use std::collections::BTreeMap;
 use std::fs;
 use std::path::{Path, PathBuf};
 
-const REGISTRY_REL: &str = "rules/reference/translation-methodology/assets/rules/rule-registry.json";
-const DEFAULT_RULE: &str = "punct.dash.density";
-const DEFAULT_METRIC: &str = "dash_per_1000";
+const DASH_RULE: &str = "punct.dash.density";
+const YIGE_RULE: &str = "style.yige";
 const DEFAULT_THRESHOLD: f64 = 6.0;
-const HAN_PUNCT: &str = "，。；：？！“”‘’（）《》";
+const BASELINE_REL: &str = "rules/density-baseline.json";
+const BASELINE_SCHEMA: &str = "sep-cn-density-baseline/1";
 const EXEMPT: [&str; 5] = [
     "zh/SUMMARY.md",
     "zh/mu-lu-s.md",
@@ -25,6 +28,16 @@ const EXEMPT: [&str; 5] = [
     "zh/ren-ming-biao.md",
     "zh/PROGRESS.md",
 ];
+const EXEMPT_PREFIXES: [&str; 3] = ["zh/qian-yan/", "zh/guan-yu/", "zh/fang-fa-lun/"];
+
+#[derive(Debug, Default, Clone, Copy, PartialEq, Eq)]
+pub struct Counts {
+    pub dash2: usize,
+    pub dash1: usize,
+    pub han: usize,
+    pub units: usize,
+    pub yige: usize,
+}
 
 #[derive(Debug, Serialize)]
 pub struct Metrics {
@@ -32,18 +45,50 @@ pub struct Metrics {
     pub dash2: usize,
     pub dash1: usize,
     pub han: usize,
+    pub units: usize,
     pub per_1000: f64,
     pub yige: usize,
     pub yige_per_1000: f64,
+    pub over_dash: bool,
+    pub over_yige: bool,
     pub over_threshold: bool,
+    pub suppressed: bool,
 }
 
-/// 与 `specs/015` 的 `dash_scan.py` 同口径的计数：返回 `(—— 数, 孤立 — 数, 汉字＋中文标点数, “一个”数)`。
-pub fn measure_text(text: &str) -> (usize, usize, usize, usize) {
-    let mut dash2 = 0usize;
-    let mut dash1 = 0usize;
+#[derive(Debug, Default, Clone, Copy)]
+struct Baseline {
+    dash: Option<f64>,
+    yige: Option<f64>,
+}
+
+fn is_han(c: char) -> bool {
+    matches!(c as u32, 0x3400..=0x4DBF | 0x4E00..=0x9FFF | 0xF900..=0xFAFF)
+}
+
+fn count_units(text: &str) -> (usize, usize) {
     let mut han = 0usize;
-    let mut yige = 0usize;
+    let mut latin = 0usize;
+    let mut in_token = false;
+    for c in text.chars() {
+        if is_han(c) {
+            han += 1;
+            in_token = false;
+        } else if c.is_ascii_alphanumeric() {
+            if !in_token {
+                latin += 1;
+                in_token = true;
+            }
+        } else if !(in_token && (c == '-' || c == '\'' || c == '’')) {
+            in_token = false;
+        }
+    }
+    (han, latin)
+}
+
+/// 与 `specs/015` 的 `dash_scan.py` 同口径的计数（分母改为方法论 N 单位）：
+/// 返回 `——` 数、孤立 `—` 数、汉字数、N 单位数（汉字＋西文词＋数字串）、“一个”数。
+pub fn measure_text(text: &str) -> Counts {
+    let mut counts = Counts::default();
     let mut in_fence = false;
     for line in text.lines() {
         if line.trim_start().starts_with("```") {
@@ -59,16 +104,15 @@ pub fn measure_text(text: &str) -> (usize, usize, usize, usize) {
         if is_cut_heading(line) {
             break;
         }
-        dash2 += line.matches("——").count();
+        counts.dash2 += line.matches("——").count();
         let residue = line.replace("——", "");
-        dash1 += residue.matches('—').count();
-        han += residue
-            .chars()
-            .filter(|c| ('\u{4e00}'..='\u{9fff}').contains(c) || HAN_PUNCT.contains(*c))
-            .count();
-        yige += line.matches("一个").count();
+        counts.dash1 += residue.matches('—').count();
+        let (han, latin) = count_units(&residue);
+        counts.han += han;
+        counts.units += han + latin;
+        counts.yige += line.matches("一个").count();
     }
-    (dash2, dash1, han, yige)
+    counts
 }
 
 fn is_cut_heading(line: &str) -> bool {
@@ -78,30 +122,6 @@ fn is_cut_heading(line: &str) -> bool {
 
 fn round2(value: f64) -> f64 {
     (value * 100.0).round() / 100.0
-}
-
-/// 从规则登记册 JSON 文本读出 `punct.dash.density` 的默认阈值与规则 ID；
-/// 找不到时回退到内置默认（6.0／`punct.dash.density`），并返回是否命中登记册。
-pub fn parse_threshold(registry: &Value) -> (String, f64, bool) {
-    if let Some(rules) = registry.get("rules").and_then(|r| r.as_array()) {
-        for item in rules {
-            let metric = item.get("metric").and_then(|m| m.as_str()).unwrap_or("");
-            let id = item.get("id").and_then(|i| i.as_str()).unwrap_or("");
-            if metric != DEFAULT_METRIC && id != DEFAULT_RULE {
-                continue;
-            }
-            let Some(v) = item
-                .get("threshold")
-                .and_then(|t| t.get("default"))
-                .and_then(|d| d.as_f64())
-            else {
-                continue;
-            };
-            let rid = if id.is_empty() { DEFAULT_RULE } else { id };
-            return (rid.to_string(), v, true);
-        }
-    }
-    (DEFAULT_RULE.to_string(), DEFAULT_THRESHOLD, false)
 }
 
 fn collect_md(dir: &Path, out: &mut Vec<PathBuf>) -> Result<(), String> {
@@ -120,17 +140,21 @@ fn collect_md(dir: &Path, out: &mut Vec<PathBuf>) -> Result<(), String> {
     Ok(())
 }
 
-fn measure_file(root: &Path, path: &Path, threshold: f64, min_han: usize) -> Result<Metrics, String> {
+fn is_exempt(rel: &str) -> bool {
+    EXEMPT.contains(&rel) || EXEMPT_PREFIXES.iter().any(|prefix| rel.starts_with(prefix))
+}
+
+fn measure_file(root: &Path, path: &Path) -> Result<Metrics, String> {
     let text = fs::read_to_string(path).map_err(|e| format!("读文件失败：{}：{e}", path.display()))?;
-    let (dash2, dash1, han, yige) = measure_text(&text);
-    let total = dash2 + dash1;
-    let per_1000 = if han > 0 {
-        round2(total as f64 * 1000.0 / han as f64)
+    let counts = measure_text(&text);
+    let total_dash = counts.dash2 + counts.dash1;
+    let per_1000 = if counts.units > 0 {
+        round2(total_dash as f64 * 1000.0 / counts.units as f64)
     } else {
         0.0
     };
-    let yige_per_1000 = if han > 0 {
-        round2(yige as f64 * 1000.0 / han as f64)
+    let yige_per_1000 = if counts.units > 0 {
+        round2(counts.yige as f64 * 1000.0 / counts.units as f64)
     } else {
         0.0
     };
@@ -140,35 +164,84 @@ fn measure_file(root: &Path, path: &Path, threshold: f64, min_han: usize) -> Res
         .unwrap_or_else(|_| path.to_string_lossy().replace('\\', "/"));
     Ok(Metrics {
         path: rel,
-        dash2,
-        dash1,
-        han,
+        dash2: counts.dash2,
+        dash1: counts.dash1,
+        han: counts.han,
+        units: counts.units,
         per_1000,
-        yige,
+        yige: counts.yige,
         yige_per_1000,
-        over_threshold: han >= min_han && per_1000 >= threshold,
+        over_dash: false,
+        over_yige: false,
+        over_threshold: false,
+        suppressed: false,
     })
 }
 
-/// `sep check density [--all] [--registry <路径>] [路径...]`：只读、info-only，退出码 0（输入缺失除外）。
-pub fn run(root: &Path, paths: &[String], all: bool, registry: Option<&str>, min_han: usize) -> Envelope {
+fn load_baseline(root: &Path) -> Result<BTreeMap<String, Baseline>, String> {
+    let path = root.join(BASELINE_REL);
+    if !path.is_file() {
+        return Ok(BTreeMap::new());
+    }
+    let text = fs::read_to_string(&path).map_err(|e| format!("无法读取密度基线 {}：{e}", path.display()))?;
+    let value: Value = serde_json::from_str(&text).map_err(|e| format!("密度基线 JSON 解析失败：{e}"))?;
+    if value.get("schema").and_then(Value::as_str) != Some(BASELINE_SCHEMA) {
+        return Err(format!("密度基线 schema 须为 {BASELINE_SCHEMA}"));
+    }
+    let mut out = BTreeMap::new();
+    if let Some(entries) = value.get("entries").and_then(Value::as_array) {
+        for item in entries {
+            let Some(rel) = item.get("path").and_then(Value::as_str) else {
+                return Err("密度基线条目缺 path".to_string());
+            };
+            let baseline = Baseline {
+                dash: item.get("dash_per_1000").and_then(Value::as_f64),
+                yige: item.get("yige_per_1000").and_then(Value::as_f64),
+            };
+            out.insert(rel.to_string(), baseline);
+        }
+    }
+    Ok(out)
+}
+
+fn threshold_or_default(registry: &RuleRegistry, id: &str) -> f64 {
+    registry
+        .threshold_default(id)
+        .filter(|value| value.is_finite() && *value > 0.0)
+        .unwrap_or(DEFAULT_THRESHOLD)
+}
+
+/// `sep check density [--all] [--registry <路径>] [--min-han N] [路径...]`：
+/// 独立硬门，超线退出码 1；只读，不改文件。
+pub fn run(root: &Path, paths: &[String], all: bool, registry: Option<&str>, min_units: usize) -> Envelope {
     if paths.is_empty() && !all {
         return Envelope::new("check.density", EXIT_INPUT_MISSING)
             .with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
     }
     let registry_path = match registry {
-        Some(rel) => root.join(rel),
-        None => root.join(REGISTRY_REL),
+        Some(raw) if Path::new(raw).is_absolute() => PathBuf::from(raw),
+        Some(raw) => root.join(raw),
+        None => root.join(crate::rule_registry::REGISTRY_REL),
     };
-    let (rule_id, threshold, from_registry) = match fs::read_to_string(&registry_path)
-        .map_err(|e| format!("无法读取规则登记册 {}：{e}", registry_path.display()))
-        .and_then(|text| serde_json::from_str::<Value>(&text).map_err(|e| format!("规则登记册 JSON 解析失败：{e}")))
-    {
-        Ok(value) => parse_threshold(&value),
+    let registry = match RuleRegistry::load_path(&registry_path) {
+        Ok(registry) => registry,
         Err(message) => {
             return Envelope::new("check.density", EXIT_DATA_ERROR)
                 .with_errors(vec![Diagnostic::error("E_REGISTRY", message)])
-                .with_data(serde_json::json!({"mode": "info-only", "registry": registry_path.display().to_string()}));
+                .with_data(serde_json::json!({
+                    "mode": "hard-gate",
+                    "registry": registry_path.display().to_string(),
+                }));
+        }
+    };
+    let dash_threshold = threshold_or_default(&registry, DASH_RULE);
+    let yige_threshold = threshold_or_default(&registry, YIGE_RULE);
+    let registry_found = registry.find(DASH_RULE).is_some() && registry.find(YIGE_RULE).is_some();
+    let baseline = match load_baseline(root) {
+        Ok(baseline) => baseline,
+        Err(message) => {
+            return Envelope::new("check.density", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_BASELINE_DATA", message)]);
         }
     };
     let mut targets: Vec<PathBuf> = Vec::new();
@@ -184,7 +257,7 @@ pub fn run(root: &Path, paths: &[String], all: bool, registry: Option<&str>, min
                 .strip_prefix(root)
                 .map(|r| r.to_string_lossy().replace('\\', "/"))
                 .unwrap_or_default();
-            !EXEMPT.contains(&rel.as_str())
+            !is_exempt(rel.as_str())
         });
     } else {
         for raw in paths {
@@ -203,36 +276,132 @@ pub fn run(root: &Path, paths: &[String], all: bool, registry: Option<&str>, min
     let mut files: Vec<Metrics> = Vec::new();
     let mut read_errors: Vec<String> = Vec::new();
     for target in &targets {
-        match measure_file(root, target, threshold, min_han) {
-            Ok(metrics) => files.push(metrics),
+        match measure_file(root, target) {
+            Ok(mut metrics) => {
+                metrics.over_dash = metrics.units >= min_units && metrics.per_1000 > dash_threshold;
+                metrics.over_yige = metrics.units >= min_units && metrics.yige_per_1000 > yige_threshold;
+                metrics.over_threshold = metrics.over_dash || metrics.over_yige;
+                files.push(metrics);
+            }
             Err(message) => read_errors.push(message),
         }
     }
-    let candidates: Vec<&Metrics> = files.iter().filter(|m| m.over_threshold).collect();
-    let code = if !missing.is_empty() || !read_errors.is_empty() {
-        EXIT_INPUT_MISSING
-    } else {
-        EXIT_OK
-    };
     let mut errors: Vec<Diagnostic> = missing
         .iter()
         .map(|p| Diagnostic::error("E_INPUT_MISSING", format!("找不到文件：{p}")))
         .collect();
     errors.extend(read_errors.into_iter().map(|m| Diagnostic::error("E_INPUT_MISSING", m)));
+    let input_failed = !errors.is_empty();
+    let mut violations: Vec<Value> = Vec::new();
+    let mut suppressed: Vec<Value> = Vec::new();
+    for metrics in &mut files {
+        if !metrics.over_threshold {
+            continue;
+        }
+        let entry = baseline.get(&metrics.path);
+        let dash_suppressed = metrics.over_dash
+            && entry
+                .and_then(|b| b.dash)
+                .is_some_and(|ceiling| metrics.per_1000 <= ceiling);
+        let yige_suppressed = metrics.over_yige
+            && entry
+                .and_then(|b| b.yige)
+                .is_some_and(|ceiling| metrics.yige_per_1000 <= ceiling);
+        metrics.suppressed = metrics.over_threshold
+            && (!metrics.over_dash || dash_suppressed)
+            && (!metrics.over_yige || yige_suppressed);
+        if metrics.over_dash {
+            if dash_suppressed {
+                suppressed.push(serde_json::json!({
+                    "path": metrics.path,
+                    "metric": "dash_per_1000",
+                    "value": metrics.per_1000,
+                    "baseline": entry.and_then(|b| b.dash),
+                    "rule": DASH_RULE,
+                }));
+            } else {
+                violations.push(serde_json::json!({
+                    "path": metrics.path,
+                    "metric": "dash_per_1000",
+                    "value": metrics.per_1000,
+                    "threshold": dash_threshold,
+                    "rule": DASH_RULE,
+                }));
+                errors.push(Diagnostic::error(
+                    "E_DASH_DENSITY",
+                    format!(
+                        "{} 破折号密度 {:.2}/千 units 超过硬上限 {:.2}（规则 {DASH_RULE}）",
+                        metrics.path, metrics.per_1000, dash_threshold
+                    ),
+                ));
+            }
+        }
+        if metrics.over_yige {
+            if yige_suppressed {
+                suppressed.push(serde_json::json!({
+                    "path": metrics.path,
+                    "metric": "yige_per_1000",
+                    "value": metrics.yige_per_1000,
+                    "baseline": entry.and_then(|b| b.yige),
+                    "rule": YIGE_RULE,
+                }));
+            } else {
+                violations.push(serde_json::json!({
+                    "path": metrics.path,
+                    "metric": "yige_per_1000",
+                    "value": metrics.yige_per_1000,
+                    "threshold": yige_threshold,
+                    "rule": YIGE_RULE,
+                }));
+                errors.push(Diagnostic::error(
+                    "E_YIGE_DENSITY",
+                    format!(
+                        "{} 量词“一个”密度 {:.2}/千 units 超过硬上限 {:.2}（规则 {YIGE_RULE}）",
+                        metrics.path, metrics.yige_per_1000, yige_threshold
+                    ),
+                ));
+            }
+        }
+    }
+    let code = if input_failed {
+        EXIT_INPUT_MISSING
+    } else if !violations.is_empty() {
+        EXIT_VIOLATION
+    } else {
+        EXIT_OK
+    };
+    let candidates: Vec<Value> = files
+        .iter()
+        .filter(|m| m.over_threshold)
+        .map(|m| {
+            serde_json::json!({
+                "path": m.path,
+                "per_1000": m.per_1000,
+                "yige_per_1000": m.yige_per_1000,
+                "suppressed": m.suppressed,
+            })
+        })
+        .collect();
     Envelope::new("check.density", code)
         .with_errors(errors)
         .with_data(serde_json::json!({
-            "mode": "info-only",
-            "registry": registry_path.strip_prefix(root).map(|p| p.to_string_lossy().replace('\\', "/")).unwrap_or_else(|_| registry_path.display().to_string()),
-            "registry_found": from_registry,
-            "rule": rule_id,
-            "metric": DEFAULT_METRIC,
-            "threshold": threshold,
-            "min_han": min_han,
-            "counting": "dash_scan parity: (—— 与孤立 —)/（汉字＋中文标点）*1000；排除围栏代码、引块与 References 照录区",
+            "mode": "hard-gate",
+            "registry": registry.path.strip_prefix(root).map(|p| p.to_string_lossy().replace('\\', "/")).unwrap_or_else(|_| registry.path.display().to_string()),
+            "registry_found": registry_found,
+            "rule": DASH_RULE,
+            "metric": "dash_per_1000",
+            "threshold": dash_threshold,
+            "yige_rule": YIGE_RULE,
+            "yige_metric": "yige_per_1000",
+            "yige_threshold": yige_threshold,
+            "min_units": min_units,
+            "counting": "N = 汉字数 + 西文词数 + 数字串数；破折号计 —— 与孤立 —；排除围栏代码、引块与 References 照录区；排除 qian-yan／guan-yu／fang-fa-lun 与 5 个生成物",
+            "baseline": BASELINE_REL,
             "files_scanned": files.len(),
             "files": files,
-            "candidates": candidates.iter().map(|m| serde_json::json!({"path": m.path, "per_1000": m.per_1000, "rule": rule_id})).collect::<Vec<_>>(),
+            "candidates": candidates,
+            "violations": violations,
+            "baseline_suppressed": suppressed,
         }))
 }
 
@@ -243,38 +412,105 @@ mod tests {
     #[test]
     fn measure_excludes_fence_quote_and_references() {
         let text = "# 标题\n\n这是——插入——又一个例子，一个也好。\n\n> 引文——不算，一个也不算。\n\n```text\n代码——不算，一个也不算。\n```\n\n## 参考文献\n\n文献——不算一个。\n";
-        let (dash2, dash1, han, yige) = measure_text(text);
-        assert_eq!(dash2, 2);
-        assert_eq!(dash1, 0);
-        assert_eq!(yige, 2);
-        assert!(han > 0);
+        let counts = measure_text(text);
+        assert_eq!(counts.dash2, 2);
+        assert_eq!(counts.dash1, 0);
+        assert_eq!(counts.yige, 2);
+        assert!(counts.han > 0);
+        assert!(counts.units >= counts.han);
     }
 
     #[test]
     fn measure_counts_single_em_dash_as_dash1() {
-        let (dash2, dash1, _han, _yige) = measure_text("北京—上海。\n还有——一个。\n");
-        assert_eq!(dash2, 1);
-        assert_eq!(dash1, 1);
+        let counts = measure_text("北京—上海。\n还有——一个。\n");
+        assert_eq!(counts.dash2, 1);
+        assert_eq!(counts.dash1, 1);
     }
 
     #[test]
-    fn threshold_prefers_registry_value() {
-        let v: Value = serde_json::from_str(
-            r#"{"rules":[{"id":"punct.dash.density","metric":"dash_per_1000","threshold":{"default":6.0}}]}"#,
+    fn units_counts_han_and_latin_tokens() {
+        let counts = measure_text("中文 English words 123，中文。\n");
+        assert_eq!(counts.han, 4);
+        assert_eq!(counts.units, 4 + 3);
+    }
+
+    fn fixture(tag: &str, body: &str, registry_json: &str, baseline_json: Option<&str>) -> PathBuf {
+        let root = std::env::temp_dir().join(format!("sep-density-{}-{tag}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(root.join("zh/a")).expect("建临时目录失败");
+        fs::create_dir_all(root.join("rules/reference/translation-methodology/assets/rules")).expect("建规则目录失败");
+        fs::write(root.join("zh/a/sample.md"), body).expect("写样本失败");
+        fs::write(root.join(crate::rule_registry::REGISTRY_REL), registry_json).expect("写登记册失败");
+        if let Some(text) = baseline_json {
+            fs::write(root.join(BASELINE_REL), text).expect("写基线失败");
+        }
+        root
+    }
+
+    const REGISTRY: &str = r#"{"rules":[
+        {"id":"punct.dash.density","family":"punct","title":"dash","mode":"density","level":"error","codes":["E_DASH_DENSITY"],"metric":"dash_per_1000","threshold":{"default":6.0,"unit":"per_1000_N","min_units":500,"basis":"test"}},
+        {"id":"style.yige","family":"language","title":"yige","mode":"density","level":"error","codes":["E_YIGE_DENSITY"],"metric":"yige_per_1000","threshold":{"default":6.0,"unit":"per_1000_N","min_units":500,"basis":"test"}}
+    ]}"#;
+
+    #[test]
+    fn hard_gate_fails_over_both_limits() {
+        let body = format!("# 标题\n\n{}", "这是一个例子——测试。".repeat(120));
+        let root = fixture("over", &body, REGISTRY, None);
+        let env = run(&root, &["zh/a/sample.md".to_string()], false, None, 500);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "{:?}", env.errors);
+        let codes: Vec<String> = env.errors.iter().map(|e| e.code.clone()).collect();
+        assert!(codes.iter().any(|c| c == "E_DASH_DENSITY"), "{codes:?}");
+        assert!(codes.iter().any(|c| c == "E_YIGE_DENSITY"), "{codes:?}");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn below_min_units_and_within_limit_passes() {
+        let root = fixture("short", "# 标题\n\n这是一——个例子。\n", REGISTRY, None);
+        let env = run(&root, &["zh/a/sample.md".to_string()], false, None, 500);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+
+        let body = format!("# 标题\n\n{}", "这是普通中文段落内容没有任何密度问题。".repeat(30));
+        let root2 = fixture("ok", &body, REGISTRY, None);
+        let env = run(&root2, &["zh/a/sample.md".to_string()], false, None, 500);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let _ = fs::remove_dir_all(&root);
+        let _ = fs::remove_dir_all(&root2);
+    }
+
+    #[test]
+    fn baseline_ratchet_suppresses_legacy_value_only() {
+        let body = format!("# 标题\n\n{}", "这是一个例子——测试。".repeat(120));
+        let root = fixture(
+            "baseline",
+            &body,
+            REGISTRY,
+            Some(
+                r#"{"schema":"sep-cn-density-baseline/1","entries":[{"path":"zh/a/sample.md","dash_per_1000":9999.0,"yige_per_1000":9999.0}]}"#,
+            ),
+        );
+        let env = run(&root, &["zh/a/sample.md".to_string()], false, None, 500);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert!(
+            env.data["baseline_suppressed"]
+                .as_array()
+                .is_some_and(|a| !a.is_empty())
+        );
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn all_excludes_non_entry_dirs() {
+        let root = fixture("all", "# 标题\n\n正文。\n", REGISTRY, None);
+        fs::create_dir_all(root.join("zh/qian-yan")).expect("建日志目录失败");
+        fs::write(
+            root.join("zh/qian-yan/log.md"),
+            format!("# 日志\n\n{}", "这是一个例子——测试。".repeat(120)),
         )
-        .expect("json");
-        let (rule, threshold, found) = parse_threshold(&v);
-        assert_eq!(rule, "punct.dash.density");
-        assert_eq!(threshold, 6.0);
-        assert!(found);
-    }
-
-    #[test]
-    fn threshold_falls_back_when_missing() {
-        let v: Value = serde_json::from_str("{}").expect("json");
-        let (rule, threshold, found) = parse_threshold(&v);
-        assert_eq!(rule, DEFAULT_RULE);
-        assert_eq!(threshold, DEFAULT_THRESHOLD);
-        assert!(!found);
+        .expect("写日志失败");
+        let env = run(&root, &[], true, None, 1);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["files_scanned"], serde_json::json!(1));
+        let _ = fs::remove_dir_all(&root);
     }
 }

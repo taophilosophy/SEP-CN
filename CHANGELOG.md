@@ -6,6 +6,8 @@
 
 ### Added
 
+- 2027-01-01 方法论 v3.3.0 参考副本同步（ADR-0159）：参考副本升至 v3.3.0（`punct.dash.density`／`style.yige` 独立硬门 6.0/千 N 单位、`E_DASH_DENSITY`／`E_YIGE_DENSITY`、`min_units=500`；AI 味检测解耦；证据登记册 §8 记四份去 AI 味开源技能调研）；`references/`／`assets/` 与源仓逐字节一致，不含 `scripts/`／`tests/`。
+- 2027-01-01 宿主密度独立硬门与门禁接入（ADR-0160／specs/096）：`sep check density` 读破折号与“一个”双阈值，按 N 单位（汉字＋西文词＋数字串）判定，超线报 `E_DASH_DENSITY`／`E_YIGE_DENSITY` 退出 1；`--all` 排除生成物与 `zh/qian-yan`／`zh/guan-yu`／`zh/fang-fa-lun`；`rules/density-baseline.json` 登记两项既有存量（`axiom-choice` yige 11.53、`japanese-aesthetics` dash 6.21）作棘轮；`density` 接入 `sep check --all`／`--list-gates` 与 CI 矩阵；`rules/02` 增两项独立硬上限（语义修复不变）；AI 味检测仍 info 线索、后续另立。
 - 2027-01-01 方法论 v3.2.1 参考副本补遗同步与密度候选语义复核（ADR-0157）：参考副本升至 v3.2.1（scripts 引用纯文本后 references／assets 与源仓逐字节一致；密度基线、脚本 README 补代码）；`sep check density --all` 唯一边界候选 `zh/qian-yan/ri-zhi-yu-bian-ji-gui-hua-1.md`（6.87/千字）经复核为工作记录列表分隔符，判 false-positive，不修改正文；密度检查保持 info-only。
 - 2027-01-01 方法论 v3.2.0 参考副本同步（ADR-0155）：新增规则登记册 `assets/rules/rule-registry.json` 与派生 `references/09-appendix/07-rule-registry.md`；破折号族归一为 `punct.dash.form`／`function`／`density`／`repair`，SEP-CN `specs/015` 的 6/千字收为 `punct.dash.density` 的默认 info 级复核线（不判错）；新增 M-42 量词“一个”密度与 `yige_per_1000` 指标；不改宿主规则与门禁（Q5 不变）。
 - 2027-01-01 方法论 v3.1.0 参考副本同步（ADR-0154）：`rules/reference/translation-methodology/` 升级为 v3.1.0（检查器扩展与退出码／JSON 对齐、账本 v3、LLM 评判与 QE 规范、证据登记册、标准条款照录、提示词与词表；移除 AI 披露与登记条款）；不含 `scripts/`／`tests/`，文档 Python 调用改为指向源仓。

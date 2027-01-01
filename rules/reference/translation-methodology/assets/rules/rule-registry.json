@@ -1,6 +1,6 @@
 {
  "schema": "rule-registry/v1",
- "version": "3.2.1",
+ "version": "3.3.0",
  "updated": "2027-01-01",
  "authority": "本文件是规则编号、级别、阈值与实现映射的单一事实源；派生表见 references/09-appendix/07-rule-registry.md，由 validate_skill.py 校验一致。",
  "mode_values": [
@@ -164,22 +164,25 @@
   {
    "id": "punct.dash.density",
    "family": "punct",
-   "title": "破折号密度（每千 N 单位）",
+   "title": "破折号密度（每千 N 单位；独立硬上限）",
    "mode": "density",
-   "level": "info",
-   "codes": [],
+   "level": "error",
+   "codes": [
+    "E_DASH_DENSITY"
+   ],
    "metric": "dash_per_1000",
    "lexicon": [],
    "threshold": {
     "default": 6.0,
     "unit": "per_1000_N",
-    "basis": "SEP-CN specs/015“per_1k ≥ 6/千字”高密度复核口径（非行业阈值）；SEP-CN 成稿抽测约 1.2–2.3/千字；可用 --thresholds 或 --baseline 校准"
+    "min_units": 500,
+    "basis": "用户 2027-01-01 裁定：按既有 6/千字（SEP-CN specs/015 per_1k ≥ 6/千字复核口径）设独立硬上限；正文 units ≥ 500 才判定；超线判 error，不并入 AI 味检测"
    },
    "axis": "D-11",
    "error_dim": "Style",
-   "source": "GB/T 15834-2011 4.10；references/06-quality/02-metrics-and-thresholds.md M-34；SEP-CN specs/015、specs/064",
+   "source": "GB/T 15834-2011 4.10；references/06-quality/02-metrics-and-thresholds.md M-34；SEP-CN specs/015、specs/064；SEP-CN specs/093–094、specs/096",
    "chapter": "references/06-quality/02-metrics-and-thresholds.md",
-   "notes": "只提示、不判错、不改文件；默认 info 级复核线 6/千字，项目可覆盖"
+   "notes": "独立于 AI 味检测的硬限制：超过 6/千 units 判 E_DASH_DENSITY；语义修复仍须回源整句重译，禁机械替换"
   },
   {
    "id": "punct.dash.repair",
@@ -960,18 +963,25 @@
   {
    "id": "style.yige",
    "family": "language",
-   "title": "量词“一个”密度（每千 N 单位）",
+   "title": "量词“一个”密度（每千 N 单位；独立硬上限）",
    "mode": "density",
-   "level": "info",
-   "codes": [],
+   "level": "error",
+   "codes": [
+    "E_YIGE_DENSITY"
+   ],
    "metric": "yige_per_1000",
    "lexicon": [],
-   "threshold": null,
+   "threshold": {
+    "default": 6.0,
+    "unit": "per_1000_N",
+    "min_units": 500,
+    "basis": "用户 2027-01-01 裁定：6.0/千 units 为独立硬上限（与破折号同值）；LCMC J P95 6.56 units、SEP 译文 P90 5.95 units（SEP-CN specs/093）；正文 units ≥ 500 才判定；超线判 error，不并入 AI 味检测"
+   },
    "axis": "D-7",
    "error_dim": "Style",
-   "source": "references/04-standards/01-grammar-and-syntax.md §7.1；references/04-standards/07-deeuropeanization-axis.md D-7；SEP-CN rules/02（仿破折号限制）；references/06-quality/02-metrics-and-thresholds.md M-42",
+   "source": "references/04-standards/01-grammar-and-syntax.md §7.1；references/04-standards/07-deeuropeanization-axis.md D-7；SEP-CN rules/02（仿破折号限制）；references/06-quality/02-metrics-and-thresholds.md M-42；SEP-CN specs/093–094、specs/096",
    "chapter": "references/06-quality/02-metrics-and-thresholds.md",
-   "notes": "只测不判；SEP-CN 将“一个”频次纳入全局密度统计；阈值须用项目基线校准"
+   "notes": "独立于 AI 味检测的硬限制：超过 6/千 units 判 E_YIGE_DENSITY；泛指填充“一个”须语义改写，真实数量、同一性与习语保留"
   },
   {
    "id": "style.ai-flavor.lexicon",
@@ -991,7 +1001,7 @@
    "error_dim": "Style",
    "source": "references/06-quality/02-metrics-and-thresholds.md M-35；assets/lexicon/ai-flavor-zh.tsv（未校准）",
    "chapter": "references/06-quality/02-metrics-and-thresholds.md",
-   "notes": "只作复核线索，不判错、不自动改写"
+   "notes": "当前仅 info 复核线索，不判错；独立 AI 味检测（结构＋词表双轨）后续另立规格，不并入破折号／“一个”硬门"
   },
   {
    "id": "style.ai-flavor.density",

@@ -99,5 +99,6 @@
 | [092-rule-registry-density](092-rule-registry-density/spec.md) | specs/092 — 规则登记册接入与密度只读检查（试金石） | — | — | ✓ | — |
 | [093-threshold-calibration](093-threshold-calibration/spec.md) | specs/093 — 语料基线阈值校准研究（破折号密度／M-42／AI 味词表） | — | — | ✓ | — |
 | [094-rule-registry-prose](094-rule-registry-prose/spec.md) | specs/094 — 规则登记册下沉宿主检查器（批次 1 prose 语言族） | — | — | ✓ | — |
+| [096-density-hard-gate](096-density-hard-gate/spec.md) | specs/096 — 密度独立硬门（破折号／量词“一个”）与门禁接入 | — | — | ✓ | — |
 
-共 91 个规格目录。
+共 92 个规格目录。

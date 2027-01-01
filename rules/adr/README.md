@@ -192,3 +192,5 @@
 | [0156](0156-规则登记册接入与密度只读检查.md) | 规则登记册接入与密度只读检查（spec 092：`sep check density` info-only 子命令，不入门禁矩阵；试金石 action／habermas／imprecise-probabilities 1.97／1.42／2.26 与边界样本 6.87 仅候选；`--all` 2436 件 1 候选；通过） | accepted |
 | [0157](0157-方法论v3.2.1参考副本补遗同步与密度候选语义复核.md) | 方法论 v3.2.1 参考副本补遗同步与密度候选语义复核（参考副本 references／assets 与源仓逐字节一致；`zh/qian-yan/ri-zhi-yu-bian-ji-gui-hua-1.md` 6.87/千字判 false-positive 非译文正文滥用；密度检查保持 info-only） | accepted |
 | [0158](0158-规则登记册下沉宿主检查器批次1prose.md) | 规则登记册下沉宿主检查器批次 1（prose 语言族）：共享只读加载器 `rule_registry.rs`；`sep check prose` 读取 `lang.sentence-length` 阈值（回退 70），8/11 规则 ID 跨表输出 `registry_rule`，3 条留空不假对应；试金石三样本计数 9／138／7 不变；style／punct 留批次 2／3 | accepted |
+| [0159](0159-方法论v3.3.0参考副本同步.md) | 方法论 v3.3.0 参考副本同步：`punct.dash.density`／`style.yige` 独立硬门 6.0/千 N 单位、`min_units=500`、`E_DASH_DENSITY`／`E_YIGE_DENSITY`；AI 味检测解耦；证据登记册 §8 记四份去 AI 味开源技能调研；references／assets 与源仓逐字节一致 | accepted |
+| [0160](0160-宿主密度独立硬门与门禁接入.md) | 宿主密度独立硬门与门禁接入：`sep check density` 双阈值 + N 单位口径 + 硬门错误码；`--all` 排除非词条目录；`rules/density-baseline.json` 存量棘轮（axiom-choice 11.53、japanese-aesthetics 6.21）；`density` 接入 `--all`／`--list-gates`／CI 矩阵；`rules/02` 增独立硬上限，AI 味检测后续另立 | accepted |
