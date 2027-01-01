@@ -82,3 +82,14 @@
 - 术语表（terms.tbx）：Animalism 主形改「动物主义（亦作“动物论”；心灵哲学）」＋源注，`render` 重渲。
 - 门禁：`sep check --all` 35/35 通过（含 golden、collision-parity）。
 - 注：工作树另有他会话并行改动（`sep-core/`、`.github/`、`rules/`、`specs/001`、`zh/d/digital-art.md` 等），本提交仅 stage 本会话相关路径。
+
+## 2027-01-02 第 5–6 波裁定写回（第四批）
+
+- 第 5–6 波非 KEEP 候选已逐条呈报、用户逐条裁定（台账 `state/095/rulings.tsv` 批 5，22 行）；本批写回：
+  - 题名 14 件：reasons-internal-external（行动的理由：内在与外在）、concept-religion（宗教概念）、religious-pluralism（宗教多样性（多元论））、god-necessary-being（上帝与其他必然存在者）、moral-character-empirical（道德品格的经验进路）、morality-biology（道德与进化生物学）、personal-autonomy（个人自主性）、autonomy-moral（伦理学和政治哲学中的自主性）、legal-reas-interpret（法律推理中的解释与融贯）、feminism-argumentation（女性主义对论辩的观点）、feminism-autonomy（女性主义对自主性的观点）、sex-sexuality（性与性存在）、feminist-sex-markets（女性主义对性市场的观点）、lesniewski（斯坦尼斯瓦夫·莱斯涅夫斯基）。
+  - 分类 5 件：god-ultimates 移「宗教哲学总论 > 宗教哲学总论 > 比较与现象学」；colonialism 移「全球正义与移民」H3 直属；law-ideology 移「法与相邻学科」H3 直属；feminism-femhist 移「女性主义专题 > 精神分析与历史」；reism 移「西方哲学史 > 现代哲学」H2 直属。
+  - 节名 3 件：怀疑论式有神论→怀疑论有神论；政治义务与合法性→政治义务与正当性；合法性与公共证成→正当性与公共证成。
+  - 术语表（terms.tbx）：empirical approaches 主形「经验主义研究」→「经验进路」＋源注补证，`sep termbase render --kind terms` 重渲 `zh/shu-yu-biao.md`。
+  - SUMMARY 条目与别名行同步（含 3 处别名参照文本）；词条 H1 14 件经 `sep check summary --sync-headers`（residual 0）；`sep catalog build-mulu` 重建 `baseline/mulu-map.json`（rows 1877／links 1877）。
+- 二进制：原 `state/sep.exe`（2027-01-02 00:18 构建）落后于 7961a1cb（style／punct 登记册下沉，golden 期望含 `registry_rule` 字段），`check golden` 报 2 例失败（check_style、punct_audit）；按 HEAD 重建 `sep-core` release 并复制 `state/sep.exe` 后复跑通过。
+- 门禁：`sep check --all` 35/35 通过（含 golden、collision-parity）。

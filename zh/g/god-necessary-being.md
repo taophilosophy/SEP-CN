@@ -1,1 +1,1 @@
-# 上帝和其他必然存在 God and Other Necessary Beings (Matthew Davidson)
+# 上帝与其他必然存在者 God and Other Necessary Beings (Matthew Davidson)

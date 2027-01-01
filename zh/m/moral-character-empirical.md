@@ -1,1 +1,1 @@
-# 道德品格的经验主义研究 Empirical Approaches to Moral Character (Christian B. Miller)
+# 道德品格的经验进路 Empirical Approaches to Moral Character (Christian B. Miller)

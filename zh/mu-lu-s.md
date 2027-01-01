@@ -1001,6 +1001,7 @@ outline: [1, 6]
 
 * [古斯塔夫·特奥多尔·费希纳 Gustav Theodor Fechner (Frederick C. Beiser)](f/fechner.md)
 * [威廉·冯特 Wilhelm Maximilian Wundt (Alan Kim)](w/wilhelm-wundt.md)
+* [事物论 Reism (Jan Woleński)](r/reism.md)
 
 ### 非理性主义与生存哲学
 
@@ -3127,7 +3128,7 @@ outline: [1, 6]
 ##### 理由的结构
 
 * [行动的理由：行动者中立与行动者相关 Reasons for Action: Agent-Neutral vs. Agent-Relative (Michael Ridge)](r/reasons-agent.md)
-* [行动的理由：内在或外在 Reasons for Action: Internal vs. External (Stephen Finlay、Mark Schroeder)](r/reasons-internal-external.md)
+* [行动的理由：内在与外在 Reasons for Action: Internal vs. External (Stephen Finlay、Mark Schroeder)](r/reasons-internal-external.md)
 * [行动的理由：辩护、动机、解释 Reasons for Action: Justification, Motivation, Explanation (Maria Alvarez、Jonathan Way)](r/reasons-just-vs-expl.md)
 
 ##### 权衡理由
@@ -3143,12 +3144,13 @@ outline: [1, 6]
 ##### 宗教哲学与宗教概念
 
 * [宗教哲学 Philosophy of Religion (Charles Taliaferro)](p/philosophy-religion.md)
-* [宗教的定义 The Concept of Religion (Kevin Schilbrack)](c/concept-religion.md)
+* [宗教概念 The Concept of Religion (Kevin Schilbrack)](c/concept-religion.md)
 
 ##### 比较与现象学
 
 * [比较宗教哲学 Comparative Philosophy of Religion (Mikel Burley)](r/religion-comparative.md)
 * [宗教现象学 Phenomenology of Religion (Mark Wynn)](p/phenomenology-religion.md)
+* [上帝与其他终极存在 God and Other Ultimates (Jeanine Diller)](g/god-ultimates.md)
 
 #### 有神论与无神论
 
@@ -3178,7 +3180,7 @@ outline: [1, 6]
 * [宗教语言 Religious Language (Michael Scott)](r/religious-language.md)
 * [理性与宗教承诺 Reason and Religious Commitment (J. L. Schellenberg)](r/religious-commitment-reason.md)
 
-##### 怀疑论式有神论
+##### 怀疑论有神论
 
 * [怀疑论有神论 Skeptical Theism (Timothy Perrine)](s/skeptical-theism.md)
 
@@ -3191,7 +3193,7 @@ outline: [1, 6]
 
 ##### 多样性与来世
 
-* [宗教多样性 Religious Diversity (Pluralism) (David Basinger)](r/religious-pluralism.md)
+* [宗教多样性（多元论） Religious Diversity (Pluralism) (David Basinger)](r/religious-pluralism.md)
 * [死后生命 Afterlife (William Hasker、Charles Taliaferro)](a/afterlife.md)
 
 ### 上帝存在的论证
@@ -3230,8 +3232,7 @@ outline: [1, 6]
 
 ##### 必然存在与终极存在
 
-* [上帝和其他必然存在 God and Other Necessary Beings (Matthew Davidson)](g/god-necessary-being.md)
-* [上帝与其他终极存在 God and Other Ultimates (Jeanine Diller)](g/god-ultimates.md)
+* [上帝与其他必然存在者 God and Other Necessary Beings (Matthew Davidson)](g/god-necessary-being.md)
 
 ##### 一神论
 
@@ -3335,7 +3336,7 @@ outline: [1, 6]
 
 #### 经验研究与智慧
 
-* [道德品格的经验主义研究 Empirical Approaches to Moral Character (Christian B. Miller)](m/moral-character-empirical.md)
+* [道德品格的经验进路 Empirical Approaches to Moral Character (Christian B. Miller)](m/moral-character-empirical.md)
 * [当代分析哲学中的智慧 Wisdom in Contemporary Analytic Philosophy (Shane Ryan、Sharon Ryan)](w/wisdom-analytic.md)
 
 ### 契约论与利己主义
@@ -3446,7 +3447,7 @@ outline: [1, 6]
 #### 道德地位与生物学
 
 * [道德地位的基础 The Grounds of Moral Status (Agnieszka Jaworska、Julie Tannenbaum)](g/grounds-moral-status.md)
-* [道德与演化生物学 Morality and Evolutionary Biology (William FitzPatrick)](m/morality-biology.md)
+* [道德与进化生物学 Morality and Evolutionary Biology (William FitzPatrick)](m/morality-biology.md)
 
 #### 现实与可能主义
 
@@ -3661,10 +3662,10 @@ outline: [1, 6]
 
 ##### 自主、家长主义与强制
 
-* [个人自主权 Personal Autonomy (Sarah Buss、Andrea Westlund)](p/personal-autonomy.md)
+* [个人自主性 Personal Autonomy (Sarah Buss、Andrea Westlund)](p/personal-autonomy.md)
 * [家长主义 Paternalism (Gerald Dworkin)](p/paternalism.md)
 * [强制 Coercion (Scott Anderson)](c/coercion.md)
-* [伦理学和政治哲学中的自主权 Autonomy in Moral and Political Philosophy (John Christman)](a/autonomy-moral.md)
+* [伦理学和政治哲学中的自主性 Autonomy in Moral and Political Philosophy (John Christman)](a/autonomy-moral.md)
 
 ##### 宽容、隐私与尊严
 
@@ -3788,7 +3789,7 @@ outline: [1, 6]
 * [宪政主义 Constitutionalism (Wil Waluchow、Dimitrios Kyritsis)](c/constitutionalism.md)
 * [财产和所有权 Property and Ownership (Jeremy Waldron、James Penner)](p/property.md)
 
-### 政治义务与合法性
+### 政治义务与正当性
 
 #### 权威与义务
 
@@ -3797,7 +3798,7 @@ outline: [1, 6]
 * [权威 Authority (Tom Christiano、Stefan Sciaraffa)](a/authority.md)
 * [政治义务 Political Obligation (Richard Dagger、David Lefkowitz)](p/political-obligation.md)
 
-##### 合法性与公共证成
+##### 正当性与公共证成
 
 * [政治正当性 Political Legitimacy (Fabienne Peter)](l/legitimacy.md)
 * [公共证成 Public Justification (Kevin Vallier)](j/justification-public.md)
@@ -3833,6 +3834,8 @@ outline: [1, 6]
 
 ### 全球正义与移民
 
+* [殖民主义 Colonialism (Margaret Kohn、Kavita Reddy)](c/colonialism.md)
+
 #### 全球正义理论
 
 ##### 全球正义与世界主义
@@ -3863,7 +3866,6 @@ outline: [1, 6]
 
 * [种族 Race (Michael James、Adam Burgos)](r/race.md)
 * [批判种族哲学 Critical Philosophy of Race (Linda Alcoff)](c/critical-phil-race.md)
-* [殖民主义 Colonialism (Margaret Kohn、Kavita Reddy)](c/colonialism.md)
 
 #### 补偿与政策
 
@@ -3957,7 +3959,7 @@ outline: [1, 6]
 #### 法律推理与解释
 
 * [法律解释 Legal Interpretation (Mark Greenberg)](l/legal-interpretation.md)
-* [法律推理中的解释与连贯 Interpretation and Coherence in Legal Reasoning (Julie Dickson)](l/legal-reas-interpret.md)
+* [法律推理中的解释与融贯 Interpretation and Coherence in Legal Reasoning (Julie Dickson)](l/legal-reas-interpret.md)
 * [法律推理中的先例与类推 Precedent and Analogy in Legal Reasoning (Grant Lamond)](l/legal-reas-prec.md)
 
 #### 证据与概率
@@ -3967,10 +3969,11 @@ outline: [1, 6]
 
 ### 法与相邻学科
 
+* [法律与意识形态 Law and Ideology (Christine Sypnowich)](l/law-ideology.md)
+
 #### 法律与语言
 
 * [法律与语言 Law and Language (Timothy Endicott)](l/law-language.md)
-* [法律与意识形态 Law and Ideology (Christine Sypnowich)](l/law-ideology.md)
 
 #### 法经济学与实验法理学
 
@@ -4168,7 +4171,6 @@ outline: [1, 6]
 
 * [女性主义形而上学 Feminist Metaphysics (Katharine Jenkins、Matthew Cull、Sally Haslanger、Ásta)](f/feminism-metaphysics.md)
 * [女性主义语言哲学 Feminist Philosophy of Language (Jennifer Saul、Esa Diaz-Leon、Samia Hesni)](f/feminism-language.md)
-* [女性主义哲学史 Feminist History of Philosophy (Charlotte Witt、Lisa Shapiro、Christina Van Dyke、Lydia L. Moland、Marcia Robinson)](f/feminism-femhist.md)
 
 #### 女性主义专题
 
@@ -4179,7 +4181,7 @@ outline: [1, 6]
 
 ##### 论证、残疾与全球化
 
-* [女性主义对论证的观点 Feminist Perspectives on Argumentation (Catherine E. Hundleby)](f/feminism-argumentation.md)
+* [女性主义对论辩的观点 Feminist Perspectives on Argumentation (Catherine E. Hundleby)](f/feminism-argumentation.md)
 * [女性主义对残疾的观点 Feminist Perspectives on Disability (Anita Silvers)](f/feminism-disability.md)
 * [女性主义对全球化的观点 Feminist Perspectives on Globalization (Serena Parekh、Shelley Wilcox)](f/feminism-globalization.md)
 
@@ -4193,6 +4195,7 @@ outline: [1, 6]
 
 * [精神分析女性主义 Psychoanalytic Feminism (Claudia Leeb、Emily Zakin)](f/feminism-psychoanalysis.md)
 * [女性主义历史：马里·让·安托万·尼古拉·德·卡里塔，孔多塞侯爵 The History of Feminism: Marie-Jean-Antoine-Nicolas de Caritat, Marquis de Condorcet (Joan Landes)](h/histfem-condorcet.md)
+* [女性主义哲学史 Feminist History of Philosophy (Charlotte Witt、Lisa Shapiro、Christina Van Dyke、Lydia L. Moland、Marcia Robinson)](f/feminism-femhist.md)
 
 ### 性别与酷儿哲学
 
@@ -4206,7 +4209,7 @@ outline: [1, 6]
 
 ##### 自主、阶级与物化
 
-* [女性主义对自主权的观点 Feminist Perspectives on Autonomy (Natalie Stoljar)](f/feminism-autonomy.md)
+* [女性主义对自主性的观点 Feminist Perspectives on Autonomy (Natalie Stoljar)](f/feminism-autonomy.md)
 * [女性主义对阶级和工作的观点 Feminist Perspectives on Class and Work (Ann Ferguson、Rosemary Hennessy、Mechthild Nagel)](f/feminism-class.md)
 * [女性主义视角下的对象化 Feminist Perspectives on Objectification (Evangelia (Lina) Papadaki)](f/feminism-objectification.md)
 
@@ -4224,13 +4227,13 @@ outline: [1, 6]
 
 #### 性与色情
 
-* [性与性特质 Sex and Sexuality (Raja Halwani)](s/sex-sexuality.md)
+* [性与性存在 Sex and Sexuality (Raja Halwani)](s/sex-sexuality.md)
 * [色情与审查 Pornography and Censorship (Caroline West)](p/pornography-censorship.md)
 
 #### 女性主义视角
 
 * [女性主义对强奸的观点 Feminist Perspectives on Rape (Rebecca Whisnant)](f/feminism-rape.md)
-* [女性主义对性产业的观点 Feminist Perspectives on Sex Markets (Lori Watson)](f/feminist-sex-markets.md)
+* [女性主义对性市场的观点 Feminist Perspectives on Sex Markets (Lori Watson)](f/feminist-sex-markets.md)
 
 # 科学、逻辑与数学
 
@@ -4249,7 +4252,7 @@ outline: [1, 6]
   * [丘奇类型论 Church’s Type Theory (Christoph Benzmüller、Peter Andrews)](t/type-theory-church.md)
 * [伯恩哈德·波尔查诺 Bernard Bolzano (Edgar Morscher)](b/bolzano.md)
   * [波尔查诺的逻辑学 Bolzano’s Logic (Paul Rusnock、Jan Šebestik)](b/bolzano-logic.md)
-* [斯坦尼斯瓦夫·莱什涅夫斯基 Stanisław Leśniewski (Peter Simons)](l/lesniewski.md)
+* [斯坦尼斯瓦夫·莱斯涅夫斯基 Stanisław Leśniewski (Peter Simons)](l/lesniewski.md)
 * [海因里希·肖尔兹 Heinrich Scholz (Volker Peckhaus)](s/scholz.md)
 
 ##### 模态与道义逻辑
@@ -4276,7 +4279,6 @@ outline: [1, 6]
 * [直觉主义逻辑的发展 The Development of Intuitionistic Logic (Mark van Atten)](i/intuitionistic-logic-development.md)
 * [一阶逻辑的出现 The Emergence of First-Order Logic (William Ewald)](l/logic-firstorder-emergence.md)
 
-* [事物论 Reism (Jan Woleński)](r/reism.md)
 
 ##### 心理主义与条件句
 

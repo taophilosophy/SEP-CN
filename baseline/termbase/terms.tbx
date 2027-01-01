@@ -38644,7 +38644,7 @@
       </conceptEntry>
       <conceptEntry id="t-dac41c112159085f">
         <descrip type="key">empirical approaches</descrip>
-        <descrip type="source">学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）</descrip>
+        <descrip type="source">学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）；2027-01-02 095 复评：对应 SEP 题名 Empirical Approaches to …，学界译作“经验进路”（1083／1097 题名已用），主形改“经验进路”（用户批准）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-26</descrip>
         <descrip type="owner">术语员</descrip>
@@ -38652,7 +38652,7 @@
         <descrip type="section">E</descrip>
         <descrip type="order">2438</descrip>
         <descrip type="firstOccurrence">语料回收（词汇表并网）</descrip>
-        <langSec xml:lang="zh-Hans"><termSec><term>经验主义研究</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>经验进路</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-6845b57de139c36f">
         <descrip type="key">empirical consciousness</descrip>

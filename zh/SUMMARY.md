@@ -253,8 +253,8 @@
   * \*法律——见法律义务和法律权威 legal — see legal obligation and authority
 * \*自主权 autonomy
   * \*知情同意——见知情同意 Informed Consent — see informed consent
-  * [伦理学和政治哲学中的自主权 Autonomy in Moral and Political Philosophy (John Christman)](a/autonomy-moral.md)
-  * [个人自主权 Personal Autonomy (Sarah Buss、Andrea Westlund)](p/personal-autonomy.md)
+  * [伦理学和政治哲学中的自主性 Autonomy in Moral and Political Philosophy (John Christman)](a/autonomy-moral.md)
+  * [个人自主性 Personal Autonomy (Sarah Buss、Andrea Westlund)](p/personal-autonomy.md)
 * \*阿威罗伊——见伊本·鲁世德（阿威罗伊） Averroes — see Ibn Rushd \[Averroes\]
   * \*自然哲学——见伊本·鲁世德的自然哲学 natural philosophy — see Ibn Rushd’s Natural Philosophy
 * \*所罗门·伊本·盖比鲁勒——见所罗门·伊本·盖比鲁勒（阿维斯布隆） Avicebron — see Solomon Ibn Gabirol \[Avicebron\]
@@ -418,7 +418,7 @@
 * \*易经：中国哲学——见中国哲学：中国哲学中的变化（《易经》） Chinese Philosophy of Change (Yijing) — see Chinese Philosophy: philosophy of change
 * [混沌 Chaos (Robert Bishop)](c/chaos.md)
 * [道德品格 Moral Character (Marcia Homiak)](m/moral-character.md)
-  * [道德品格的经验主义研究 Empirical Approaches to Moral Character (Christian B. Miller)](m/moral-character-empirical.md)
+  * [道德品格的经验进路 Empirical Approaches to Moral Character (Christian B. Miller)](m/moral-character-empirical.md)
 * [夏特莱侯爵夫人 Émilie du Châtelet (Karen Detlefsen)](e/emilie-du-chatelet.md)
 * [沃尔特·查顿 Walter Chatton (Rondo Keele、Jenny Pelletier)](w/walter-chatton.md)
 * [化学哲学 Philosophy of Chemistry (Michael Weisberg、Paul Needham、Robin Hendry)](c/chemistry.md)
@@ -724,7 +724,7 @@
   * [分配正义与经验道德心理学 Distributive Justice and Empirical Moral Psychology (Christian B. Miller)](j/justice-moral-psych.md)
   * \*国际——见正义：国际分配正义 international — see International Distributive Justice
 * \*多样性 diversity
-  * \*宗教——见宗教多样性 religious — see Religious Diversity (Pluralism)
+  * \*宗教——见宗教多样性（多元论） religious — see Religious Diversity (Pluralism)
 * \*神 divine
   * \*命令论——见神学意志主义 command theory — see Theological Voluntarism
   * \*预知与自由意志——见自由意志：预知与自由意志 Foreknowledge and Free Will — see free will: divine foreknowledge and
@@ -791,7 +791,7 @@
 * [恩培多克勒 Empedocles (K. Scarlett Kingsley、Richard Parry)](e/empedocles.md)
 * \*经验主义研究 empirical approaches
   * \*利他主义——见利他主义：利他主义的经验进路 altruism — see Empirical Approaches to Altruism
-  * \*道德——见道德品格：道德品格的经验主义研究 character, moral — see Empirical Approaches to Moral Character
+  * \*道德——见道德品格：道德品格的经验进路 character, moral — see Empirical Approaches to Moral Character
   * \*道德责任——见道德责任的实证进路 moral responsibility — see Empirical Approaches to Moral Responsibility
   * \*规范认知心理学——见规范认知的心理学 psychology of normative cognition — see The Psychology of Normative Cognition
 * \*经验主义——见理性主义与经验主义 empiricism — see rationalism vs. empiricism
@@ -900,7 +900,7 @@
   * [文化演化 Cultural Evolution (Tim Lewens、Andrew Buskell)](e/evolution-cultural.md)
   * [达尔文：从《物种起源》到《人类的由来》 Darwin: From the Origin of Species to the Descent of Man (Phillip Sloan)](o/origin-descent.md)
 * \*宗教的演化论进路——见宗教的演化论进路 evolutionary approaches to religion — see religion: evolutionary approaches
-* \*演化伦理学——见道德：道德与演化生物学 evolutionary ethics — see Morality and Evolutionary Biology
+* \*演化伦理学——见道德：道德与进化生物学 evolutionary ethics — see Morality and Evolutionary Biology
 * \*演化博奕论——见博弈论：演化博奕论 evolutionary game theory — see game theory: evolutionary
 * \*进化心理学——见心理学：进化心理学 evolutionary psychology — see psychology: evolutionary
 * [存在 Existence (Michael Nelson)](e/existence.md)
@@ -967,8 +967,8 @@
   * [女性主义政治哲学 Feminist Political Philosophy (Noëlle McAfee、Katie B. Howard)](f/feminism-political.md)
   * [女性主义社会认识论 Feminist Social Epistemology (Heidi Grasswick)](f/feminist-social-epistemology.md)
 * \*女性主义哲学主题 feminist philosophy, topics
-  * [女性主义对论证的观点 Feminist Perspectives on Argumentation (Catherine E. Hundleby)](f/feminism-argumentation.md)
-  * [女性主义对自主权的观点 Feminist Perspectives on Autonomy (Natalie Stoljar)](f/feminism-autonomy.md)
+  * [女性主义对论辩的观点 Feminist Perspectives on Argumentation (Catherine E. Hundleby)](f/feminism-argumentation.md)
+  * [女性主义对自主性的观点 Feminist Perspectives on Autonomy (Natalie Stoljar)](f/feminism-autonomy.md)
   * [女性主义对阶级和工作的观点 Feminist Perspectives on Class and Work (Ann Ferguson、Rosemary Hennessy、Mechthild Nagel)](f/feminism-class.md)
   * [女性主义对残疾的观点 Feminist Perspectives on Disability (Anita Silvers)](f/feminism-disability.md)
   * [女性主义对全球化的观点 Feminist Perspectives on Globalization (Serena Parekh、Shelley Wilcox)](f/feminism-globalization.md)
@@ -978,7 +978,7 @@
   * [女性主义对生育和家庭的观点 Feminist Perspectives on Reproduction and the Family (Debra Satz)](f/feminism-family.md)
   * [女性主义对科学的观点 Feminist Perspectives on Science (Sharon Crasnow)](f/feminist-science.md)
   * [女性主义对性与性别的观点 Feminist Perspectives on Sex and Gender (Mari Mikkola)](f/feminism-gender.md)
-  * [女性主义对性产业的观点 Feminist Perspectives on Sex Markets (Lori Watson)](f/feminist-sex-markets.md)
+  * [女性主义对性市场的观点 Feminist Perspectives on Sex Markets (Lori Watson)](f/feminist-sex-markets.md)
   * [女性主义对身体的观点 Feminist Perspectives on the Body (Kathleen Lennon、Clara Fischer)](f/feminist-body.md)
   * [女性主义对自我的观点 Feminist Perspectives on the Self (Ellie Anderson、Cynthia Willett、Diana Meyers)](f/feminism-self.md)
   * [女性主义对跨性别议题的观点 Feminist Perspectives on Trans Issues (Talia Bettcher)](f/feminism-trans.md)
@@ -1467,7 +1467,7 @@
 * [法律概率主义 Legal Probabilism (Rafal Urbaniak、Marcello Di Bello)](l/legal-probabilism.md)
 * \*法律惩罚——见法律惩罚 legal punishment — see punishment, legal
 * \*法律推理 legal reasoning
-  * [法律推理中的解释与连贯 Interpretation and Coherence in Legal Reasoning (Julie Dickson)](l/legal-reas-interpret.md)
+  * [法律推理中的解释与融贯 Interpretation and Coherence in Legal Reasoning (Julie Dickson)](l/legal-reas-interpret.md)
   * [法律推理中的先例与类推 Precedent and Analogy in Legal Reasoning (Grant Lamond)](l/legal-reas-prec.md)
 * [法定权利 Legal Rights (Ori Herstein)](l/legal-rights.md)
 * [政治正当性 Political Legitimacy (Fabienne Peter)](l/legitimacy.md)
@@ -1483,7 +1483,7 @@
   * [莱布尼茨的物理学哲学 Leibniz’s Philosophy of Physics (Jeffrey K. McDonough)](l/leibniz-physics.md)
 * [耶沙亚胡·莱博维茨 Yeshayahu Leibowitz (Daniel Rynhold)](l/leibowitz-yeshayahu.md)
 * \*莱昂·埃布里奥——见犹大·莱昂·阿布拉瓦内尔 Leone Ebreo — see Judah Abrabanel
-* [斯坦尼斯瓦夫·莱什涅夫斯基 Stanisław Leśniewski (Peter Simons)](l/lesniewski.md)
+* [斯坦尼斯瓦夫·莱斯涅夫斯基 Stanisław Leśniewski (Peter Simons)](l/lesniewski.md)
 * [留基伯 Leucippus (Sylvia Berryman)](l/leucippus.md)
 * [生物学中的组织层级 Levels of Organization in Biology (Markus I. Eronen、Daniel Stephen Brooks)](l/levels-org-biology.md)
 * [埃马纽埃尔·列维纳斯 Emmanuel Levinas (Bettina Bergo)](l/levinas.md)
@@ -1802,7 +1802,7 @@
 * \*道德普遍主义——见道德普遍主义：道德特殊主义与道德通则主义 moral generalism — see Moral Particularism and Moral Generalism
 * [伦理直觉主义 Intuitionism in Ethics (Matthew S. Bedke)](i/intuitionism-ethics.md)
 * \*道德 morality
-  * [道德与演化生物学 Morality and Evolutionary Biology (William FitzPatrick)](m/morality-biology.md)
+  * [道德与进化生物学 Morality and Evolutionary Biology (William FitzPatrick)](m/morality-biology.md)
 * [道德的定义 The Definition of Morality (Joshua Gert、Bernard Gert)](m/morality-definition.md)
 * [道德学习 Moral Learning (Tamar Kushnir、Shaun Nichols)](m/moral-learning.md)
 * \*道德运气——见运气：道德运气 moral luck — see luck: moral
@@ -1874,8 +1874,8 @@
   * [纯粹法理论 The Pure Theory of Law (Andrei Marmor)](l/lawphil-theory.md)
 * \*新正理派——见早期现代印度的分析哲学 Navya-Nyāya — see Analytic Philosophy in Early Modern India
 * [充分必要条件 Necessary and Sufficient Conditions (Andrew Brennan)](n/necessary-sufficient.md)
-* [上帝和其他必然存在 God and Other Necessary Beings (Matthew Davidson)](g/god-necessary-being.md)
-  * \*上帝——见上帝和其他必然存在 God and Other Necessary Beings — see God: and other necessary beings
+* [上帝与其他必然存在者 God and Other Necessary Beings (Matthew Davidson)](g/god-necessary-being.md)
+  * \*上帝——见上帝与其他必然存在者 God and Other Necessary Beings — see God: and other necessary beings
 * [道德与政治哲学中的需要 Needs in Moral and Political Philosophy (Gillian Brock、David Miller)](n/needs.md)
 * [否定 Negation (Laurence R. Horn、Heinrich Wansing)](n/negation.md)
 * [黑人精神 Négritude (Souleymane Bachir Diagne)](n/negritude.md)
@@ -2065,7 +2065,7 @@
 * [快乐 Pleasure (Leonard D. Katz)](p/pleasure.md)
 * [普罗提诺 Plotinus (Paul Kalligas)](p/plotinus.md)
 * \*多元主义 pluralism
-  * \*宗教——见宗教多样性 religious — see Religious Diversity (Pluralism)
+  * \*宗教——见宗教多样性（多元论） religious — see Religious Diversity (Pluralism)
 * \*形式的多样性——见最著名的一对 plurality of forms — see binarium famosissimum
 * [复数量化 Plural Quantification (Øystein Linnebo)](p/plural-quant.md)
 * [普鲁塔克 Plutarch (George Karamanolis)](p/plutarch.md)
@@ -2257,7 +2257,7 @@
   * [道德推理 Moral Reasoning (Henry S. Richardson)](r/reasoning-moral.md)
 * \*行动的理由 reasons for action
   * [行动的理由：行动者中立与行动者相关 Reasons for Action: Agent-Neutral vs. Agent-Relative (Michael Ridge)](r/reasons-agent.md)
-  * [行动的理由：内在或外在 Reasons for Action: Internal vs. External (Stephen Finlay、Mark Schroeder)](r/reasons-internal-external.md)
+  * [行动的理由：内在与外在 Reasons for Action: Internal vs. External (Stephen Finlay、Mark Schroeder)](r/reasons-internal-external.md)
   * [行动的理由：辩护、动机、解释 Reasons for Action: Justification, Motivation, Explanation (Maria Alvarez、Jonathan Way)](r/reasons-just-vs-expl.md)
 * [承认 Recognition (Mattias Iser)](r/recognition.md)
 * [和解 Reconciliation (Linda Radzik、Colleen Murphy)](r/reconciliation.md)
@@ -2285,7 +2285,7 @@
 * [可靠主义认识论 Reliabilist Epistemology (Alvin Goldman、Bob Beddor)](r/reliabilism.md)
 * \*宗教 religion
   * [比较宗教哲学 Comparative Philosophy of Religion (Mikel Burley)](r/religion-comparative.md)
-  * [宗教的定义 The Concept of Religion (Kevin Schilbrack)](c/concept-religion.md)
+  * [宗教概念 The Concept of Religion (Kevin Schilbrack)](c/concept-religion.md)
   * [宗教认识论 The Epistemology of Religion (Peter Forrest)](r/religion-epistemology.md)
   * [宗教的演化论进路 Evolutionary Approaches to Religion (Jason Marsh)](r/religion-evolutionary.md)
   * \*女性主义哲学——见女性主义哲学介入：女性主义宗教哲学 Feminist Philosophy of Religion — see feminist philosophy, interventions: philosophy of religion
@@ -2296,7 +2296,7 @@
   * [宗教与政治理论 Religion and Political Theory (Chris Eberle、Terence Cuneo)](r/religion-politics.md)
   * [宗教与科学 Religion and Science (Helen De Cruz)](r/religion-science.md)
 * [理性与宗教承诺 Reason and Religious Commitment (J. L. Schellenberg)](r/religious-commitment-reason.md)
-* [宗教多样性 Religious Diversity (Pluralism) (David Basinger)](r/religious-pluralism.md)
+* [宗教多样性（多元论） Religious Diversity (Pluralism) (David Basinger)](r/religious-pluralism.md)
 * [宗教经验 Religious Experience (Mark Webb)](r/religious-experience.md)
 * [宗教语言 Religious Language (Michael Scott)](r/religious-language.md)
 * [黑人赔偿 Black Reparations (Bernard Boxill、J. Angelo Corlett)](b/black-reparations.md)
@@ -2449,7 +2449,7 @@
   * [大基数与决定性 Large Cardinals and Determinacy (Peter Koellner)](l/large-cardinals-determinacy.md)
   * [非良基集合论 Non-wellfounded Set Theory (Lawrence S. Moss)](n/nonwellfounded-set-theory.md)
   * [策梅洛的公理化集合论 Zermelo’s Axiomatization of Set Theory (Michael Hallett)](z/zermelo-set-theory.md)
-* [性与性特质 Sex and Sexuality (Raja Halwani)](s/sex-sexuality.md)
+* [性与性存在 Sex and Sexuality (Raja Halwani)](s/sex-sexuality.md)
 * [塞克斯都·恩披里柯 Sextus Empiricus (Benjamin Morison)](s/sextus-empiricus.md)
 * [沙夫茨伯里伯爵（第三代沙夫茨伯里伯爵安东尼·阿什利-柯柏） Lord Shaftesbury \[Anthony Ashley Cooper, 3rd Earl of Shaftesbury\] (Michael B. Gill)](s/shaftesbury.md)
 * [约翰·夏普 Johannes Sharpe (Alessandro Conti)](s/sharpe.md)
