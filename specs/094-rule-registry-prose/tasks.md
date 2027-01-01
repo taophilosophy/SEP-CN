@@ -7,3 +7,4 @@
 - [x] T-05 试金石三件（`action`／`habermas`／`imprecise-probabilities`）＋阈值 10 夹具；写 `results/touchstone.md`。
 - [x] T-06 `rules/05/tools.md` 追加 `sep check prose` 批次 1 说明；`specs index`／`doc-shape`／`doc-size`／`python-zero`。
 - [x] T-07 提交推送并核对三仓 clean 0/0。
+- [x] T-08 重录 `tools/golden/cases/check_prose/expected.json`（新增 `registry_rule`／`registry` 字段），`sep golden --all` 49/49 通过。

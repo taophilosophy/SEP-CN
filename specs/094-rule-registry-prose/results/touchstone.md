@@ -30,3 +30,9 @@
 * 代码：`sep-core/src/rule_registry.rs`（新增）、`sep-core/src/lib.rs`（`mod rule_registry`）、`sep-core/src/checks/prose.rs`。
 * 测试：`cargo test --locked -p sep-core --lib prose`（18 项通过，含 `checks::prose::tests` 12 项）；`cargo test --locked -p sep-core --lib rule_registry`（2 项通过）。
 * 质量门：`cargo fmt --all -- --check`、`cargo clippy -p sep-core --all-targets --locked -- -D warnings -D unsafe_code`、`sep specs index --check`、`sep check doc-shape`、`sep check doc-size`、`sep check python-zero`。
+
+## 4 黄金回放（check_prose）
+
+* 因输出新增 `registry_rule` 与 `registry` 字段（有意的 JSON 扩展），重录 `tools/golden/cases/check_prose/expected.json`；同一行动文本的 9 条 issue 的 `path`／`line`／`rule`／`detail` 与旧期望逐字段一致，仅增 `registry_rule`（9 条）与顶层 `registry` 元数据。
+* `sep golden --all`：53 例／49 active 全通过、0 失败（`check_prose` 单独回放亦通过）。
+

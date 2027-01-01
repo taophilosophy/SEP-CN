@@ -12,7 +12,7 @@
 | 意图复述 | 用户 2027-01-01“全部复核后批准”：按建议 3 把规则登记册的阈值与规则 ID 下沉到 SEP-CN 宿主检查器，单独开规格、按规则族逐批迁移，并经 ≥3 样本试金石后不改门禁。 |
 | 目标 | ① 新增共享只读登记册加载器 `sep-core/src/rule_registry.rs`（默认路径 `rules/reference/translation-methodology/assets/rules/rule-registry.json`）；② `sep check prose` 从登记册读取 `lang.sentence-length.threshold.default`（缺失回退 70，`data.registry` 标明 `found`／`path`／`long_sentence_threshold`）；③ 建立 11 条 prose 规则到登记册 ID 的跨表，已确认的 8 条在 issue JSON 输出 `registry_rule`，无直接对应者留空；④ 试金石 ≥3 件证明既有告警计数与退出码不变；⑤ 单测覆盖加载错误、阈值覆盖与未映射规则。 |
 | 非目标 | 本批不改 `style`／`punct`（排批次 2／3）；不改 `sep audit grammar` 既有 `check_file` 默认阈值；不改任何阈值数值、警告级别、退出码与门禁矩阵；不改规则登记册、参考副本与 `rules/02-style.md` 语义判定。 |
-| 验收判据 | ① `cargo test --locked -p sep-core --lib prose`（18 项，含 `checks::prose::tests` 12 项）与 `cargo test --locked -p sep-core --lib rule_registry`（2 项）通过；② `cargo fmt --all -- --check`、`cargo clippy -p sep-core --all-targets --locked -- -D warnings -D unsafe_code` 通过；③ `sep check prose --json zh/a/action.md zh/h/habermas.md zh/i/imprecise-probabilities.md` 退出码 0、告警数 9／138／7 与改动前一致，`registry.found=true`、`long_sentence_threshold=70`；④ 临时登记册阈值 10 的夹具能改变长句判定并带 `registry_rule=lang.sentence-length`；⑤ `sep specs index --check`、`sep check doc-shape`、`sep check doc-size`、`sep check python-zero` 通过。 |
+| 验收判据 | ① `cargo test --locked -p sep-core --lib prose`（18 项，含 `checks::prose::tests` 12 项）与 `cargo test --locked -p sep-core --lib rule_registry`（2 项）通过；② `cargo fmt --all -- --check`、`cargo clippy -p sep-core --all-targets --locked -- -D warnings -D unsafe_code` 通过；③ `sep check prose --json zh/a/action.md zh/h/habermas.md zh/i/imprecise-probabilities.md` 退出码 0、告警数 9／138／7 与改动前一致，`registry.found=true`、`long_sentence_threshold=70`；④ 临时登记册阈值 10 的夹具能改变长句判定并带 `registry_rule=lang.sentence-length`；⑤ `sep specs index --check`、`sep check doc-shape`、`sep check doc-size`、`sep check python-zero` 通过；⑥ `tools/golden/cases/check_prose/expected.json` 重录并 `sep golden --all` 49/49 通过。 |
 | 作废条件 | 任何既有 prose 告警计数或退出码变化；误把未映射规则写入 `registry_rule`；登记册缺失时引发 prose 恒红或静默改阈值（应回退 70 且 `found=false`）；未经新 ADR 就把本批接入硬门。 |
 | 约束与代价 | 登记册缺失/损坏时 `check prose` 回退内置 70（`registry.found=false`），保持离线可跑；`plural-men`／`exists-there`／`chenggong-de` 暂无直接登记册对应，留待上游补规则或后续批次，不强行映射；阈值单源仍在登记册，后续调值无需改 Rust 代码。 |
 | 适用规范基线 | `translation-methodology v3.2.1` `rule-registry.json`（`lang.sentence-length` 70、`lang.de-chain`、`lang.passive`、`lang.weak-verb`、`deeuro.d-*`）；ADR-0155／0156；GB/T 15834-2011；`rules/02-style.md`。 |
@@ -60,6 +60,7 @@
 
 * 三件主样本计数与退出码完全不变；全部 issue 均映射到登记册 ID（无未映射规则命中）。结论：**批次 1 试金石通过**。
 * 反向对照：临时登记册阈值 10 时 20 字句由不报转为报 `long-sentence`，`registry_rule=lang.sentence-length`；无登记册时回退 70 且 `found=false`；`plural-men` 不写 `registry_rule`。
+* **黄金回放**：输出新增 `registry_rule` 与 `registry` 属有意的 JSON 扩展；重录 `tools/golden/cases/check_prose/expected.json`（同批 9 条 issue 的 `rule`／`detail` 不变，仅增字段与 `registry` 元数据），`sep golden --all` 53 例／49 active 全通过、0 失败。
 
 ## 4 任务与结果
 
