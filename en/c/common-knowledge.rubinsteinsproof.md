@@ -29,3 +29,21 @@ $$ E(u_1 (A) \mid T_1 = t) = 0 $$
 since Lizzi knows that $\omega_2$ is the case. So Lizzi’s unique best action is $A$. Similarly, one can show that $A$ is Joanna’s best reply if $T_2 = t$. So by induction, $(A,A)$ is the unique Nash equilibrium of the game for every $t \ge 0$.
 
 Return to Coordination and Common $p$-Belief
+
+## Notes（原文脚注，引自主文）
+
+[^note-rubinsteinsproof-1]: If this does not look immediately obvious, consider that either
+
+    $E = [T_2 = t] =$ my (Lizzi’s) $t$ᵗʰ confirmation was lost,
+
+    or
+
+    $F = [T_2 = t] =$ my $t$ᵗʰ confirmation was received and Joanna’s $t$ᵗʰ confirmation was lost
+
+    must occur, and that $\mu_1 (T_1 = t \mid E) = \mu_1 (T_1 = t \mid F) = 1$ because Lizzi can see her own computer screen, so we can apply Bayes’ Theorem as follows:
+
+    $$\begin{align}
+    \mu_1 (E \mid T_1 = t) &= \frac{\mu_1 (T_1 = t \mid E) \mu_1 (E)}{\mu_1 (T_1 = t \mid E) \mu_1 (E) + \mu_1 (T_1 = t \mid F) \mu_1 (F)} \\
+    &= \frac{\mu_1 (E)}{\mu_1 (E) + \mu_1 (F)} \\
+    &= \frac{\varepsilon}{\varepsilon + (1-\varepsilon)\varepsilon}
+    \end{align}$$
