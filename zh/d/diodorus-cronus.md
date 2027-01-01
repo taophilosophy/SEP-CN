@@ -1,1 +1,1 @@
-# 卡里亚雅苏斯的狄奥多罗斯 Diodorus Cronus (Matthew Duncombe)
+# 狄奥多罗斯·克罗诺斯 Diodorus Cronus (Matthew Duncombe)

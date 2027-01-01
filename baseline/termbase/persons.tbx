@@ -19732,7 +19732,7 @@
         <descrip type="key">Diodorus Cronus</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">词汇表既有裁定：Cronus 承自其师 Apollonius Cronus 之绰号，勿以出生地替代；题名与正文人名并用并存；凭证 2026-11-07；籍属/生卒联网查证：Wikidata Q715478（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）；生卒查证：原文 en/diodorus-cronus 首句：“Diodorus Cronus (died circa 284 BCE)”（2026-11-22 查，凭证 marks-2026-11-22.tsv）</descrip>
+        <descrip type="source">词汇表既有裁定：Cronus 承自其师 Apollonius Cronus 之绰号，勿以出生地替代；题名与正文人名并用并存；凭证 2026-11-07；2027-01-01 复评：SUMMARY 题名改从主形“狄奥多罗斯·克罗诺斯”（095，用户批准）；籍属/生卒联网查证：Wikidata Q715478（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）；生卒查证：原文 en/diodorus-cronus 首句：“Diodorus Cronus (died circa 284 BCE)”（2026-11-22 查，凭证 marks-2026-11-22.tsv）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-22</descrip>
         <descrip type="owner">术语员</descrip>
@@ -19744,7 +19744,7 @@
         <descrip type="nationality">古希腊（伊阿索斯）</descrip>
         <descrip type="life">–前284</descrip>
         <langSec xml:lang="en"><termSec><term>Diodorus Cronus</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>狄奥多罗斯·克罗诺斯（正文简作“狄奥多罗斯”；SUMMARY 题名作“卡里亚雅苏斯的狄奥多罗斯”）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>狄奥多罗斯·克罗诺斯（正文简作“狄奥多罗斯”）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-282ccab83c71d0b0">
         <descrip type="key">Diogenes Laertius</descrip>
@@ -52858,7 +52858,7 @@
         <descrip type="key">Montesquieu, Charles-Louis de Secondat, Baron de</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界千年通行译名（SUMMARY 定名沿用）；凭证 2026-11-07；籍属/生卒联网查证：GND 规范标目 gnd 118583670（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）</descrip>
+        <descrip type="source">学界千年通行译名（SUMMARY 定名沿用）；凭证 2026-11-07；2027-01-01 订正 Secondat 译音“塞贡达”→“塞孔达”（095 复评，用户批准；商务印书馆许明龙译本作者介绍作“塞孔达”）；籍属/生卒联网查证：GND 规范标目 gnd 118583670（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -52869,7 +52869,7 @@
         <descrip type="nationality">法国</descrip>
         <descrip type="life">1689–1755</descrip>
         <langSec xml:lang="en"><termSec><term>Montesquieu, Charles-Louis de Secondat, Baron de</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>夏尔·路易·德·塞贡达·拉布雷德与孟德斯鸠男爵（正文简称“孟德斯鸠”）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>夏尔·路易·德·塞孔达·拉布雷德与孟德斯鸠男爵（正文简称“孟德斯鸠”）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-600dcb4b6a118b66">
         <descrip type="key">Montezuma</descrip>

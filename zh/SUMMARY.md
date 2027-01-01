@@ -155,7 +155,7 @@
   * \*怀疑论——见怀疑论 skepticism — see skepticism
 * [先天证成与先天知识 A Priori Justification and Knowledge (Bruce Russell)](a/apriori.md)
 * [托马斯·阿奎那 Thomas Aquinas (Robert Pasnau)](a/aquinas.md)
-  * [托马斯·阿奎那的伦理学、政治哲学和法哲学 Aquinas’ Moral, Political, and Legal Philosophy (John Finnis)](a/aquinas-moral-political.md)
+  * [阿奎那的道德、政治与法律哲学 Aquinas’ Moral, Political, and Legal Philosophy (John Finnis)](a/aquinas-moral-political.md)
 * \*阿拉伯和伊斯兰哲学相关 Arabic and Islamic Philosophy, disciplines in
   * [阿拉伯和伊斯兰形而上学 Arabic and Islamic Metaphysics (Amos Bertolacci)](a/arabic-islamic-metaphysics.md)
   * [阿拉伯和伊斯兰自然哲学与自然科学 Arabic and Islamic Natural Philosophy and Natural Science (Jon McGinnis)](a/arabic-islamic-natural.md)
@@ -208,7 +208,7 @@
   * [亚里士多德论因果性 Aristotle on Causality (Andrea Falcon)](a/aristotle-causality.md)
   * [亚里士多德论数学 Aristotle and Mathematics (Henry Mendell)](a/aristotle-mathematics.md)
   * [亚里士多德的自然哲学 Aristotle’s Natural Philosophy (Istvan Bodnar)](a/aristotle-natphil.md)
-  * [亚里士多德的矛盾律 Aristotle on Non-contradiction (Paula Gottlieb)](a/aristotle-noncontradiction.md)
+  * [亚里士多德论不矛盾律 Aristotle on Non-contradiction (Paula Gottlieb)](a/aristotle-noncontradiction.md)
   * [亚里士多德全集的文本传承 The Textual Transmission of the Aristotelian Corpus (Justin Winzenrieth)](a/aristotle-text.md)
 * [安托万·阿尔诺 Antoine Arnauld (Elmar Kremer)](a/arnauld.md)
 * \*弗朗索瓦-马里·阿鲁埃——见伏尔泰 Arouet, François-Marie — see Voltaire
@@ -701,7 +701,7 @@
 * [数字艺术哲学 The Philosophy of Digital Art (Katherine Thomson-Jones、Shelby Moser)](d/digital-art.md)
 * [尊严 Dignity (Remy Debes)](d/dignity.md)
 * [威廉·狄尔泰 Wilhelm Dilthey (Rudolf Makkreel)](d/dilthey.md)
-* [卡里亚雅苏斯的狄奥多罗斯 Diodorus Cronus (Matthew Duncombe)](d/diodorus-cronus.md)
+* [狄奥多罗斯·克罗诺斯 Diodorus Cronus (Matthew Duncombe)](d/diodorus-cronus.md)
 * \*第欧根尼·拉尔修——见古代哲学学述 Diogenes Laertius — see doxography of ancient philosophy
 * \*亚略巴古的狄奥尼修斯——见伪狄奥尼修斯 Dionysius the Areopagite — see Pseudo-Dionysius the Areopagite
 * [肮脏的手问题 The Problem of Dirty Hands (C.A.J. Coady)](d/dirty-hands.md)
@@ -1050,7 +1050,7 @@
 
 * [汉斯-格奥尔格·伽达默尔 Hans-Georg Gadamer (Jeff Malpas、Niall Keane)](g/gadamer.md)
   * [伽达默尔的美学 Gadamer’s Aesthetics (Nicholas Davey、Cynthia Nielsen)](g/gadamer-aesthetics.md)
-* [克劳迪亚斯·盖伦 Galen (P. N. Singer)](g/galen.md)
+* [盖伦 Galen (P. N. Singer)](g/galen.md)
 * [伽利略·伽利莱 Galileo Galilei (David Marshall Miller)](g/galileo.md)
 * \*游戏 games
   * [博弈、完全抽象与完全性 Games, Full Abstraction and Full Completeness (Felice Cardone)](g/games-abstraction.md)
@@ -1696,7 +1696,7 @@
   * \*心理表征——见心理表征：中世纪哲学中的心理表征 mental representation — see Mental Representation in Medieval Philosophy
   * \*模态——见模态：中世纪的模态理论 modality — see Medieval Theories of Modality
   * \*义务——见中世纪的义务论辩理论 obligationes — see Medieval Theories of Obligationes
-  * \*实践理性——见中世纪的实践理性 practical reason — see Medieval Theories of Practical Reason
+  * \*实践理性——见中世纪的实践理性理论 practical reason — see Medieval Theories of Practical Reason
   * \*词项属性——见词项：中世纪词项属性理论 properties of terms — see Medieval Theories: Properties of Terms
   * \*关系——见关系：中世纪关系理论 relations — see Medieval Theories of Relations
   * \*单称词项——见单称词项：中世纪的单称词项理论 singular terms — see Medieval Theories of Singular Terms
@@ -1784,7 +1784,7 @@
   * [罗素一元论 Russellian Monism (Torin Alter、Derk Pereboom)](r/russellian-monism.md)
 * [一神论 Monotheism (William Wainwright)](m/monotheism.md)
 * [米歇尔·德·蒙田 Michel de Montaigne (Marc Foglia、Emiliano Ferrari)](m/montaigne.md)
-* [夏尔·路易·德·塞贡达，拉布雷德与孟德斯鸠男爵 Baron de Montesquieu, Charles-Louis de Secondat (Hilary Bok)](m/montesquieu.md)
+* [孟德斯鸠男爵（夏尔·路易·德·塞孔达） Baron de Montesquieu, Charles-Louis de Secondat (Hilary Bok)](m/montesquieu.md)
 * [玛丽亚·蒙台梭利 Maria Montessori (Patrick Frierson)](m/montessori-maria.md)
 * [乔治·爱德华·摩尔 George Edward Moore (Tom Baldwin)](m/moore.md)
   * [摩尔的伦理学 Moore’s Moral Philosophy (Thomas Hurka)](m/moore-moral.md)
@@ -2094,7 +2094,7 @@
 * [弗朗索瓦·普兰·德·拉巴尔 François Poulain de la Barre (Martina Reuter)](f/francois-barre.md)
 * \*刺激贫乏论——见天赋性：天赋性与语言 poverty of the stimulus argument — see Innateness and Language
 * [实践理性 Practical Reason (R. Jay Wallace、Benjamin Kiesewetter)](p/practical-reason.md)
-  * [中世纪的实践理性 Medieval Theories of Practical Reason (Anthony Celano)](p/practical-reason-med.md)
+  * [中世纪的实践理性理论 Medieval Theories of Practical Reason (Anthony Celano)](p/practical-reason-med.md)
   * [实践理性与行动结构 Practical Reason and the Structure of Actions (Elijah Millgram、Margaret Bowman)](p/practical-reason-action.md)
 * [实用主义论证与上帝信仰 Pragmatic Arguments and Belief in God (Jeff Jordan)](p/pragmatic-belief-god.md)
 * [语用学 Pragmatics (Kepa Korta、John Perry)](p/pragmatics.md)

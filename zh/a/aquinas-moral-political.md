@@ -1,1 +1,1 @@
-# 托马斯·阿奎那的伦理学、政治哲学和法哲学 Aquinas’ Moral, Political, and Legal Philosophy (John Finnis)
+# 阿奎那的道德、政治与法律哲学 Aquinas’ Moral, Political, and Legal Philosophy (John Finnis)

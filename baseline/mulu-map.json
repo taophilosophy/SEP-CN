@@ -291,7 +291,7 @@
     {
       "kind": "link",
       "path": "a/aristotle-noncontradiction.md",
-      "text": "亚里士多德的矛盾律 Aristotle on Non-contradiction (Paula Gottlieb)",
+      "text": "亚里士多德论不矛盾律 Aristotle on Non-contradiction (Paula Gottlieb)",
       "indent": 2,
       "order": 41
     },
@@ -396,7 +396,7 @@
     {
       "kind": "link",
       "path": "d/diodorus-cronus.md",
-      "text": "卡里亚雅苏斯的狄奥多罗斯 Diodorus Cronus (Matthew Duncombe)",
+      "text": "狄奥多罗斯·克罗诺斯 Diodorus Cronus (Matthew Duncombe)",
       "indent": 2,
       "order": 56
     },
@@ -522,7 +522,7 @@
     {
       "kind": "link",
       "path": "g/galen.md",
-      "text": "克劳迪亚斯·盖伦 Galen (P. N. Singer)",
+      "text": "盖伦 Galen (P. N. Singer)",
       "indent": 0,
       "order": 74
     },
@@ -816,7 +816,7 @@
     {
       "kind": "link",
       "path": "a/aquinas-moral-political.md",
-      "text": "托马斯·阿奎那的伦理学、政治哲学和法哲学 Aquinas’ Moral, Political, and Legal Philosophy (John Finnis)",
+      "text": "阿奎那的道德、政治与法律哲学 Aquinas’ Moral, Political, and Legal Philosophy (John Finnis)",
       "indent": 2,
       "order": 116
     },
@@ -1292,7 +1292,7 @@
     {
       "kind": "link",
       "path": "p/practical-reason-med.md",
-      "text": "中世纪的实践理性 Medieval Theories of Practical Reason (Anthony Celano)",
+      "text": "中世纪的实践理性理论 Medieval Theories of Practical Reason (Anthony Celano)",
       "indent": 0,
       "order": 184
     },
@@ -2321,7 +2321,7 @@
     {
       "kind": "link",
       "path": "m/montesquieu.md",
-      "text": "夏尔·路易·德·塞贡达，拉布雷德与孟德斯鸠男爵 Baron de Montesquieu, Charles-Louis de Secondat (Hilary Bok)",
+      "text": "孟德斯鸠男爵（夏尔·路易·德·塞孔达） Baron de Montesquieu, Charles-Louis de Secondat (Hilary Bok)",
       "indent": 0,
       "order": 331
     },
@@ -14329,7 +14329,7 @@
       ],
       [
         159,
-        "##### 莱茵兰神秘主义"
+        "#### 科隆学派"
       ],
       [
         159,
@@ -14368,15 +14368,15 @@
         ""
       ],
       [
-        163,
+        162,
         ""
       ],
       [
-        163,
+        162,
         "#### 拜占庭新柏拉图主义"
       ],
       [
-        163,
+        162,
         ""
       ],
       [

@@ -100,7 +100,7 @@ outline: [1, 6]
   * [亚里士多德的《范畴篇》 Aristotle’s Categories (Paul Studtmann)](a/aristotle-categories.md)
   * [亚里士多德的逻辑学 Aristotle’s Logic (Robin Smith)](a/aristotle-logic.md)
   * [亚里士多德的形而上学 Aristotle’s Metaphysics (S. Marc Cohen、C. D. C. Reeve)](a/aristotle-metaphysics.md)
-  * [亚里士多德的矛盾律 Aristotle on Non-contradiction (Paula Gottlieb)](a/aristotle-noncontradiction.md)
+  * [亚里士多德论不矛盾律 Aristotle on Non-contradiction (Paula Gottlieb)](a/aristotle-noncontradiction.md)
   * [亚里士多德论因果性 Aristotle on Causality (Andrea Falcon)](a/aristotle-causality.md)
   * [亚里士多德的自然哲学 Aristotle’s Natural Philosophy (Istvan Bodnar)](a/aristotle-natphil.md)
   * [亚里士多德论数学 Aristotle and Mathematics (Henry Mendell)](a/aristotle-mathematics.md)
@@ -123,7 +123,7 @@ outline: [1, 6]
 ##### 辩证学派
 
 * [辩证学派 Dialectical School (Susanne Bobzien、Matthew Duncombe)](d/dialectical-school.md)
-  * [卡里亚雅苏斯的狄奥多罗斯 Diodorus Cronus (Matthew Duncombe)](d/diodorus-cronus.md)
+  * [狄奥多罗斯·克罗诺斯 Diodorus Cronus (Matthew Duncombe)](d/diodorus-cronus.md)
 
 ##### 昔勒尼学派
 
@@ -188,7 +188,7 @@ outline: [1, 6]
 
 ##### 医学与哲学
 
-* [克劳迪亚斯·盖伦 Galen (P. N. Singer)](g/galen.md)
+* [盖伦 Galen (P. N. Singer)](g/galen.md)
 
 #### 新柏拉图主义
 
@@ -333,7 +333,7 @@ outline: [1, 6]
 ##### 托马斯·阿奎那
 
 * [托马斯·阿奎那 Thomas Aquinas (Robert Pasnau)](a/aquinas.md)
-  * [托马斯·阿奎那的伦理学、政治哲学和法哲学 Aquinas’ Moral, Political, and Legal Philosophy (John Finnis)](a/aquinas-moral-political.md)
+  * [阿奎那的道德、政治与法律哲学 Aquinas’ Moral, Political, and Legal Philosophy (John Finnis)](a/aquinas-moral-political.md)
 
 ##### 托马斯学派
 
@@ -453,7 +453,7 @@ outline: [1, 6]
 
 * [艾克哈特大师 Meister Eckhart (Amber L. Griffioen)](m/meister-eckhart.md)
 
-##### 莱茵兰神秘主义
+#### 科隆学派
 
 * [弗赖贝格的迪特里希 Dietrich of Freiberg (Sylvain Roudaut、Véronique Decaix、Markus Führer)](d/dietrich-freiberg.md)
 
@@ -466,10 +466,10 @@ outline: [1, 6]
 #### 拜占庭亚里士多德主义
 
 * [约翰·菲洛波努斯 John Philoponus (Christian Wildberg、Tommaso De Robertis)](p/philoponus.md)
-* [约翰·伊塔洛斯 John Italos (András Kraft)](j/john-italos.md)
 
 #### 拜占庭新柏拉图主义
 
+* [约翰·伊塔洛斯 John Italos (András Kraft)](j/john-italos.md)
 * [乔安·佩特里齐 Joane Petrizi (Tengiz Iremadze)](j/joane-petrizi.md)
 
 ### 中世纪哲学专题
@@ -524,7 +524,7 @@ outline: [1, 6]
 
 * [中世纪的良心理论 Medieval Theories of Conscience (Peter Eardley)](c/conscience-medieval.md)
 * [中世纪情感理论 Medieval Theories of the Emotions (Simo Knuuttila)](m/medieval-emotions.md)
-* [中世纪的实践理性 Medieval Theories of Practical Reason (Anthony Celano)](p/practical-reason-med.md)
+* [中世纪的实践理性理论 Medieval Theories of Practical Reason (Anthony Celano)](p/practical-reason-med.md)
 
 ##### 认识、表征与光照
 
@@ -855,7 +855,7 @@ outline: [1, 6]
 
 ##### 政治与社会理论
 
-* [夏尔·路易·德·塞贡达，拉布雷德与孟德斯鸠男爵 Baron de Montesquieu, Charles-Louis de Secondat (Hilary Bok)](m/montesquieu.md)
+* [孟德斯鸠男爵（夏尔·路易·德·塞孔达） Baron de Montesquieu, Charles-Louis de Secondat (Hilary Bok)](m/montesquieu.md)
 * [让-雅克·卢梭 Jean Jacques Rousseau (Christopher Bertram)](r/rousseau.md)
 
 ##### 感性主义与知识论
