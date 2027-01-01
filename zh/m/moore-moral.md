@@ -1,1 +1,1 @@
-# 摩尔的伦理学 Moore’s Moral Philosophy (Thomas Hurka)
+# 摩尔的道德哲学 Moore’s Moral Philosophy (Thomas Hurka)

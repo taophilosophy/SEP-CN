@@ -1,1 +1,1 @@
-# 道家/道教 Daoism (Chad Hansen)
+# 道家 Daoism (Chad Hansen)

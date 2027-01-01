@@ -585,7 +585,7 @@ outline: [1, 6]
 ##### 库萨与帕特里齐
 
 * [库萨的尼古拉 Cusanus, Nicolaus \[Nicolas of Cusa\] (Clyde Lee Miller、Francesco Bossoletti)](c/cusanus.md)
-* [弗朗切斯科·帕特里齐 Francesco Patrizi (Fred Purnell)](p/patrizi.md)
+* [克尔索的弗朗切斯科·帕特里齐 Francesco Patrizi (Fred Purnell)](p/patrizi.md)
 
 ##### 拜占庭流亡者
 
@@ -657,7 +657,7 @@ outline: [1, 6]
   * [笛卡尔的方法 Descartes’ Method (Tarek R. Dika)](d/descartes-method.md)
   * [笛卡尔的模态形而上学 Descartes’ Modal Metaphysics (David Cunning)](d/descartes-modal.md)
   * [笛卡尔的本体论论证 Descartes’ Ontological Argument (Lawrence Nolan)](d/descartes-ontological.md)
-  * [笛卡尔的观念论 Descartes’ Theory of Ideas (Kurt Smith)](d/descartes-ideas.md)
+  * [笛卡尔的观念理论 Descartes’ Theory of Ideas (Kurt Smith)](d/descartes-ideas.md)
   * [笛卡尔的认识论 Descartes’ Epistemology (Lex Newman)](d/descartes-epistemology.md)
   * [笛卡尔的数学 Descartes’ Mathematics (Mary Domski)](d/descartes-mathematics.md)
   * [笛卡尔的物理学 Descartes’ Physics (Edward Slowik)](d/descartes-physics.md)
@@ -687,12 +687,12 @@ outline: [1, 6]
 ##### 帕斯卡
 
 * [布莱兹·帕斯卡 Blaise Pascal (Desmond Clarke、William Wood)](p/pascal.md)
-  * [帕斯卡的赌注 Pascal’s Wager (Alan Hájek)](p/pascal-wager.md)
+  * [帕斯卡赌注 Pascal’s Wager (Alan Hájek)](p/pascal-wager.md)
 
 ##### 马勒伯朗士与偶因论
 
 * [尼古拉·马勒伯朗士 Nicolas Malebranche (Tad Schmaltz)](m/malebranche.md)
-  * [马勒伯朗士的观念论与在上帝中看见 Malebranche’s Theory of Ideas and Vision in God (Lawrence Nolan)](m/malebranche-ideas.md)
+  * [马勒伯朗士的观念理论与在上帝中看见 Malebranche’s Theory of Ideas and Vision in God (Lawrence Nolan)](m/malebranche-ideas.md)
 * [偶因论 Occasionalism (Sukjae Lee)](o/occasionalism.md)
 
 ##### 女性哲学与接受史
@@ -703,7 +703,7 @@ outline: [1, 6]
 
 ##### 17 世纪专题
 
-* [早期现代哲学中的第一性质和第二性质 Primary and Secondary Qualities in Early Modern Philosophy (Martha Bolton)](q/qualities-prim-sec.md)
+* [近代早期哲学中的第一性质和第二性质 Primary and Secondary Qualities in Early Modern Philosophy (Martha Bolton)](q/qualities-prim-sec.md)
 * [17 世纪的意识理论 Seventeenth-Century Theories of Consciousness (Larry M. Jorgensen)](c/consciousness-17th.md)
 * [17 世纪和 18 世纪的情感理论 17th and 18th Century Theories of Emotions (Amy M. Schmitter)](e/emotions-17th18th.md)
 * [约翰·诺里斯 John Norris (June Yang)](j/john-norris.md)
@@ -738,12 +738,12 @@ outline: [1, 6]
 ##### 莱布尼茨
 
 * [戈特弗里德·威廉·莱布尼茨 Gottfried Wilhelm Leibniz (Brandon C. Look)](l/leibniz.md)
-  * [莱布尼茨的通俗哲学 Leibniz’s Exoteric Philosophy (John Whipple)](l/leibniz-exoteric.md)
+  * [莱布尼茨的显白哲学 Leibniz’s Exoteric Philosophy (John Whipple)](l/leibniz-exoteric.md)
   * [莱布尼茨的模态形而上学 Leibniz’s Modal Metaphysics (Brandon C. Look)](l/leibniz-modal.md)
   * [莱布尼茨论因果关系 Leibniz on Causation (Marc Bobro、Tobias Flattery)](l/leibniz-causation.md)
   * [充足理由律 Principle of Sufficient Reason (Yitzhak Y. Melamed、Martin Lin)](s/sufficient-reason.md)
   * [莱布尼茨的心灵哲学 Leibniz’s Philosophy of Mind (Mark Kulstad、Laurence Carlin)](l/leibniz-mind.md)
-  * [莱布尼茨的物理哲学 Leibniz’s Philosophy of Physics (Jeffrey K. McDonough)](l/leibniz-physics.md)
+  * [莱布尼茨的物理学哲学 Leibniz’s Philosophy of Physics (Jeffrey K. McDonough)](l/leibniz-physics.md)
   * [莱布尼茨的伦理学 Leibniz’s Ethics (Andrew Youpa、Saja Parvizian)](l/leibniz-ethics.md)
   * [莱布尼茨论恶的问题 Leibniz on the Problem of Evil (Thomas Feeney)](l/leibniz-evil.md)
   * [莱布尼茨对 19 世纪逻辑学的影响 Leibniz’s Influence on 19th Century Logic (Volker Peckhaus)](l/leibniz-logic-influence.md)
@@ -985,7 +985,7 @@ outline: [1, 6]
 * [约翰·戈特弗里德·冯·赫尔德 Johann Gottfried von Herder (Michael Forster)](h/herder.md)
 * [弗里德里希·施莱格尔 Friedrich Schlegel (Allen Speight)](s/schlegel.md)
   * [奥古斯特·威廉·冯·施莱格尔 August Wilhelm von Schlegel (Katia D. Hay)](s/schlegel-aw.md)
-* [格奥尔格·弗里德里希·菲利普·冯·哈登贝格（诺瓦利斯） Georg Friedrich Philipp von Hardenberg \[Novalis\] (Kristin Gjesdal)](n/novalis.md)
+* [格奥尔格·菲利普·弗里德里希·冯·哈登贝格（诺瓦利斯） Georg Friedrich Philipp von Hardenberg \[Novalis\] (Kristin Gjesdal)](n/novalis.md)
 * [弗里德里希·席勒 Friedrich Schiller (Lydia L. Moland)](s/schiller.md)
 
 #### 施莱尔马赫与诠释学
@@ -1079,7 +1079,7 @@ outline: [1, 6]
 #### 密尔父子与哈丽雅特
 
 * [约翰·斯图尔特·密尔 John Stuart Mill (Christopher Macleod)](m/mill.md)
-  * [密尔的伦理学和政治哲学 Mill’s Moral and Political Philosophy (David Brink)](m/mill-moral-political.md)
+  * [密尔的道德与政治哲学 Mill’s Moral and Political Philosophy (David Brink)](m/mill-moral-political.md)
 * [詹姆斯·密尔 James Mill (Terence Ball、Antis Loizides)](j/james-mill.md)
 * [哈丽雅特·泰勒·密尔 Harriet Taylor Mill (Dale E. Miller)](h/harriet-mill.md)
 
@@ -1143,7 +1143,7 @@ outline: [1, 6]
 ##### 赖兴巴赫
 
 * [汉斯·赖欣巴哈 Hans Reichenbach (Clark Glymour、Frederick Eberhardt)](r/reichenbach.md)
-  * [汉斯·赖欣巴哈的共同原因原理 Reichenbach’s Common Cause Principle (Christopher Hitchcock、Miklós Rédei)](p/physics-Rpcc.md)
+  * [汉斯·赖欣巴哈的共因原理 Reichenbach’s Common Cause Principle (Christopher Hitchcock、Miklós Rédei)](p/physics-Rpcc.md)
 
 
 ### 新康德主义
@@ -1174,7 +1174,7 @@ outline: [1, 6]
 #### 英国观念论
 
 * [弗朗西斯·赫伯特·布拉德雷 Francis Herbert Bradley (Stewart Candlish、Pierfrancesco Basile)](b/bradley.md)
-  * [布拉德雷的伦理学 Bradley’s Moral Philosophy (Dina Babushkina、David Crossley)](b/bradley-moral.md)
+  * [布拉德雷的道德哲学 Bradley’s Moral Philosophy (Dina Babushkina、David Crossley)](b/bradley-moral.md)
   * [布拉德雷倒退 Bradley’s Regress (Katarina Perovic)](b/bradley-regress.md)
 * [伯纳德·鲍桑葵 Bernard Bosanquet (William Sweet)](b/bosanquet.md)
 * [托马斯·希尔·格林 Thomas Hill Green (David Brink)](g/green.md)
@@ -1252,14 +1252,14 @@ outline: [1, 6]
   * [逻辑构造 Logical Constructions (Bernard Linsky)](l/logical-construction.md)
   * [《数学原理》 Principia Mathematica (Bernard Linsky、Andrew David Irvine)](p/principia-mathematica.md)
   * [《数学原理》中的符号 The Notation in Principia Mathematica (Bernard Linsky)](p/pm-notation.md)
-  * [罗素的伦理学 Russell’s Moral Philosophy (Charles Pigden)](r/russell-moral.md)
+  * [罗素的道德哲学 Russell’s Moral Philosophy (Charles Pigden)](r/russell-moral.md)
   * [罗素悖论 Russell’s Paradox (Harry Deutsch、Oliver Marshall、Andrew David Irvine)](r/russell-paradox.md)
   * [摹状词 Descriptions (Peter Ludlow)](d/descriptions.md)
 
 ##### 摩尔
 
 * [乔治·爱德华·摩尔 George Edward Moore (Tom Baldwin)](m/moore.md)
-  * [摩尔的伦理学 Moore’s Moral Philosophy (Thomas Hurka)](m/moore-moral.md)
+  * [摩尔的道德哲学 Moore’s Moral Philosophy (Thomas Hurka)](m/moore-moral.md)
 
 ##### 维特根斯坦
 
@@ -1430,7 +1430,7 @@ outline: [1, 6]
 
 ##### 列维纳斯
 
-* [伊曼纽尔·列维纳斯 Emmanuel Levinas (Bettina Bergo)](l/levinas.md)
+* [埃马纽埃尔·列维纳斯 Emmanuel Levinas (Bettina Bergo)](l/levinas.md)
 
 ### 存在主义
 
@@ -1755,11 +1755,11 @@ outline: [1, 6]
 * [藏传认识论与语言哲学 Tibetan Epistemology and Philosophy of Language (Pascale Hugon)](e/epistemology-language-tibetan.md)
 * [西藏的“二谛”理论 The Theory of Two Truths in Tibet (Sonam Thakchoe)](t/twotruths-tibet.md)
 
-### 道教
+### 道家与道教
 
 #### 道家哲学
 
-* [道家/道教 Daoism (Chad Hansen)](d/daoism.md)
+* [道家 Daoism (Chad Hansen)](d/daoism.md)
 
 #### 道教宗教
 
@@ -2099,7 +2099,7 @@ outline: [1, 6]
 
 #### 18—19 世纪先驱
 
-* [奥托巴·库加诺 Ottobah Cugoano (Antonia LoLordo)](c/cugoano.md)
+* [奥托巴赫·库戈亚诺 Ottobah Cugoano (Antonia LoLordo)](c/cugoano.md)
 * [亚历山大·克鲁梅尔 Alexander Crummell (Stephen Thompson)](a/alexander-crummell.md)
 * [弗雷德里克·道格拉斯 Frederick Douglass (Ronald Sundstrom)](f/frederick-douglass.md)
   * [双重意识 Double Consciousness (John P. Pittman)](d/double-consciousness.md)
@@ -2109,10 +2109,10 @@ outline: [1, 6]
 * [阿兰·勒罗伊·洛克 Alain LeRoy Locke (Jacoby Adeshei Carter、Corey Barnes)](a/alain-locke.md)
 * [安娜·朱莉娅·库珀 Anna Julia Cooper (Kathryn Sophia Belle)](a/anna-julia-cooper.md)
 
-#### 杜波依斯与黑人性
+#### 杜波依斯与黑人精神
 
 * [威廉·爱德华·伯格哈特·杜波依斯 W.E.B. Du Bois (Robert Gooding-Williams)](d/dubois.md)
-* [黑人性 Négritude (Souleymane Bachir Diagne)](n/negritude.md)
+* [黑人精神 Négritude (Souleymane Bachir Diagne)](n/negritude.md)
 
 #### 法农
 

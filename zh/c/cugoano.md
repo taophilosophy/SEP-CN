@@ -1,1 +1,1 @@
-# 奥托巴·库加诺 Ottobah Cugoano (Antonia LoLordo)
+# 奥托巴赫·库戈亚诺 Ottobah Cugoano (Antonia LoLordo)

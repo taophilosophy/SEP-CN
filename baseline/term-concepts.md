@@ -1969,6 +1969,7 @@
 | time perception | 对事件先后、时距与持续长短的知觉。 | 形而上学与认识论.心灵哲学 | 上位：temporal experience；关联：specious present；关联：temporal illusions | I-c b6 裁定（2026-12-29）；首见 consciousness-temporal:567 | 2026-12-29 |
 | temporal spread | 内容在时间上铺展开来、其各部分被一同把握而非依次单独给予的分布形态。 | 形而上学与认识论.心灵哲学 | 关联：temporal experience；关联：retentional model；关联：extended contents；关联：temporally extended | I-c b6 裁定（2026-12-29）；首见 consciousness-temporal:57 | 2026-12-29 |
 | weak links | 连接相识而非密友、能较快跨越不同群体的社会关系纽带。 | 科学、逻辑与数学.社会科学哲学 | 关联：common knowledge；关联：collective action | I-c b6 裁定（2026-12-29）；首见 common-knowledge:660 | 2026-12-29 |
+| Négritude | 20 世纪法语非洲裔作家与思想家倡导的黑人自我肯定运动及其文化价值主张 | 哲学传统.非洲与非裔哲学 | 关联：Blackness | 095 复评新增（用户批准）；聂珍钊《黑人精神（Negritude）：非洲文学的伦理》（《华中科技大学学报（社会科学版）》）；首见 negritude | 2027-01-01 |
 | aesthetic qualities | 使对象成为审美对象的性质，如美与崇高 | 价值理论.美学 |  | D1 | condillac |
 | abstract ideas | 洛克用以说明普遍概念来源的心灵操作产物：个别观念经分离特殊成分后留下的普遍代表 | 西方哲学史.近代哲学 | 关联：idea | D2 | chinese-translate-interpret |
 | Bell theorem | 证明定域隐变量理论与量子力学预言不可同时成立的定理 | 科学、逻辑与数学.物理科学哲学 |  | D1 | chance-randomness |

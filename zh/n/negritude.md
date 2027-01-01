@@ -1,1 +1,1 @@
-# 黑人性 Négritude (Souleymane Bachir Diagne)
+# 黑人精神 Négritude (Souleymane Bachir Diagne)

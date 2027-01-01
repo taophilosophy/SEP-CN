@@ -339,7 +339,7 @@
 * [有限理性 Bounded Rationality (Gregory Wheeler)](b/bounded-rationality.md)
 * [罗伯特·波义耳 Robert Boyle (Peter Anstey、Jan-Erik Jones)](b/boyle.md)
 * [弗朗西斯·赫伯特·布拉德雷 Francis Herbert Bradley (Stewart Candlish、Pierfrancesco Basile)](b/bradley.md)
-  * [布拉德雷的伦理学 Bradley’s Moral Philosophy (Dina Babushkina、David Crossley)](b/bradley-moral.md)
+  * [布拉德雷的道德哲学 Bradley’s Moral Philosophy (Dina Babushkina、David Crossley)](b/bradley-moral.md)
   * [布拉德雷倒退 Bradley’s Regress (Katarina Perovic)](b/bradley-regress.md)
 * \*脑死亡——见死亡：死亡的定义 brain death — see The Definition of Death
 * \*缸中之脑——见怀疑论：怀疑论和内容外在主义 brains in a vat — see Content Externalism and Skepticism
@@ -437,7 +437,7 @@
   * \*与西方哲学相比——见比较哲学：中西哲学 Compared to Western Philosophy — see comparative philosophy: Chinese and Western
   * \*孔子——见孔子 Confucius — see Confucius
   * \*戴震——见戴震 Dai Zhen — see Dai Zhen
-  * \*道家/道教——见道家/道教 Daoism (Taoism) — see Daoism
+  * \*道家/道教——见道家 Daoism (Taoism) — see Daoism
   * [早期中国哲学中的情 The Emotions in Early Chinese Philosophy (Bongrae Seok)](e/emotions-chinese.md)
   * [中国哲学中的认识论 Epistemology in Chinese Philosophy (Jana Rošker)](c/chinese-epistemology.md)
   * [中国哲学中的伦理学 Chinese Ethics (David Wong)](e/ethics-chinese.md)
@@ -499,7 +499,7 @@
 * [安东尼·柯林斯 Anthony Collins (William Uzgalis)](c/collins.md)
 * [殖民主义 Colonialism (Margaret Kohn、Kavita Reddy)](c/colonialism.md)
 * [颜色 Color (Barry Maund)](c/color.md)
-* \*共同原因原理——见汉斯·赖欣巴哈的共同原因原理 common cause principle — see Reichenbach’s Common Cause Principle
+* \*共同原因原理——见汉斯·赖欣巴哈的共因原理 common cause principle — see Reichenbach’s Common Cause Principle
 * [共同善 The Common Good (Waheed Hussain、Margaret Kohn)](c/common-good.md)
 * [语用学中的共同基础 Common Ground in Pragmatics (Bart Geurts)](c/common-ground-pragmatics.md)
 * [共同知识 Common Knowledge (Peter Vanderschraaf、Giacomo Sillari)](c/common-knowledge.md)
@@ -605,7 +605,7 @@
 * [贝内代托·克罗齐 Benedetto Croce (Richard Bellamy、Gary Kemp)](c/croce.md)
 * [亚历山大·克鲁梅尔 Alexander Crummell (Stephen Thompson)](a/alexander-crummell.md)
 * [拉尔夫·库德沃斯 Ralph Cudworth (Sarah Hutton)](c/cudworth.md)
-* [奥托巴·库加诺 Ottobah Cugoano (Antonia LoLordo)](c/cugoano.md)
+* [奥托巴赫·库戈亚诺 Ottobah Cugoano (Antonia LoLordo)](c/cugoano.md)
 * \*文化演化——见进化：文化演化 cultural evolution — see evolution: cultural
 * [文化遗产伦理 The Ethics of Cultural Heritage (Erich Hatala Matthes)](e/ethics-cultural-heritage.md)
 * [文化 Culture (Patti Tamara Lenard)](c/culture.md)
@@ -620,7 +620,7 @@
 * [伯多禄·达弥盎 Peter Damian (Toivo J. Holopainen)](p/peter-damian.md)
 * [舞蹈哲学 The Philosophy of Dance (Renee Conroy、Aili Bresnahan)](d/dance.md)
 * [但丁·阿利吉耶里 Dante Alighieri (Jason Aleksander、Winthrop Wetherbee)](d/dante.md)
-* [道家/道教 Daoism (Chad Hansen)](d/daoism.md)
+* [道家 Daoism (Chad Hansen)](d/daoism.md)
   * [道教 Religious Daoism (Fabrizio Pregadio)](d/daoism-religion.md)
 * \*查尔斯·达尔文 Darwin, Charles
   * \*从《物种起源》到《人类的由来》——见进化：达尔文：从《物种起源》到《人类的由来》 from the Origin of Species to the Descent of Man — see Darwin: From the Origin of Species to the Descent of Man
@@ -674,7 +674,7 @@
   * [笛卡尔的本体论论证 Descartes’ Ontological Argument (Lawrence Nolan)](d/descartes-ontological.md)
   * [笛卡尔的物理学 Descartes’ Physics (Edward Slowik)](d/descartes-physics.md)
   * \*情感理论——见情感：17 世纪和 18 世纪的情感理论 theory of emotion — see 17th and 18th Century Theories of Emotions
-  * [笛卡尔的观念论 Descartes’ Theory of Ideas (Kurt Smith)](d/descartes-ideas.md)
+  * [笛卡尔的观念理论 Descartes’ Theory of Ideas (Kurt Smith)](d/descartes-ideas.md)
 * [摹状词 Descriptions (Peter Ludlow)](d/descriptions.md)
 * [应得 Desert (Fred Feldman、Brad Skow)](d/desert.md)
 * [罗伯特·戴加贝 Robert Desgabets (Patricia Easton)](d/desgabets.md)
@@ -1474,19 +1474,19 @@
 * [安托万·勒·格兰德 Antoine Le Grand (Patricia Easton)](l/legrand.md)
 * [戈特弗里德·威廉·莱布尼茨 Gottfried Wilhelm Leibniz (Brandon C. Look)](l/leibniz.md)
   * [莱布尼茨的伦理学 Leibniz’s Ethics (Andrew Youpa、Saja Parvizian)](l/leibniz-ethics.md)
-  * [莱布尼茨的通俗哲学 Leibniz’s Exoteric Philosophy (John Whipple)](l/leibniz-exoteric.md)
+  * [莱布尼茨的显白哲学 Leibniz’s Exoteric Philosophy (John Whipple)](l/leibniz-exoteric.md)
   * [莱布尼茨对 19 世纪逻辑学的影响 Leibniz’s Influence on 19th Century Logic (Volker Peckhaus)](l/leibniz-logic-influence.md)
   * [莱布尼茨的模态形而上学 Leibniz’s Modal Metaphysics (Brandon C. Look)](l/leibniz-modal.md)
   * [莱布尼茨论因果关系 Leibniz on Causation (Marc Bobro、Tobias Flattery)](l/leibniz-causation.md)
   * [莱布尼茨论恶的问题 Leibniz on the Problem of Evil (Thomas Feeney)](l/leibniz-evil.md)
   * [莱布尼茨的心灵哲学 Leibniz’s Philosophy of Mind (Mark Kulstad、Laurence Carlin)](l/leibniz-mind.md)
-  * [莱布尼茨的物理哲学 Leibniz’s Philosophy of Physics (Jeffrey K. McDonough)](l/leibniz-physics.md)
+  * [莱布尼茨的物理学哲学 Leibniz’s Philosophy of Physics (Jeffrey K. McDonough)](l/leibniz-physics.md)
 * [耶沙亚胡·莱博维茨 Yeshayahu Leibowitz (Daniel Rynhold)](l/leibowitz-yeshayahu.md)
 * \*莱昂·埃布里奥——见犹大·莱昂·阿布拉瓦内尔 Leone Ebreo — see Judah Abrabanel
 * [斯坦尼斯瓦夫·莱什涅夫斯基 Stanisław Leśniewski (Peter Simons)](l/lesniewski.md)
 * [留基伯 Leucippus (Sylvia Berryman)](l/leucippus.md)
 * [生物学中的组织层级 Levels of Organization in Biology (Markus I. Eronen、Daniel Stephen Brooks)](l/levels-org-biology.md)
-* [伊曼纽尔·列维纳斯 Emmanuel Levinas (Bettina Bergo)](l/levinas.md)
+* [埃马纽埃尔·列维纳斯 Emmanuel Levinas (Bettina Bergo)](l/levinas.md)
 * [克拉伦斯·欧文·刘易斯 Clarence Irving Lewis (Bruce Hunter)](l/lewis-ci.md)
 * [大卫·刘易斯 David Lewis (Brian Weatherson)](d/david-lewis.md)
   * [大卫·刘易斯的形而上学 David Lewis’s Metaphysics (Ned Hall、Brian Rabern、Wolfgang Schwarz)](l/lewis-metaphysics.md)
@@ -1618,7 +1618,7 @@
   * [伊斯兰思想对迈蒙尼德的影响 The Influence of Islamic Thought on Maimonides (Sarah Pessin)](m/maimonides-islamic.md)
 * [尼古拉·马勒伯朗士 Nicolas Malebranche (Tad Schmaltz)](m/malebranche.md)
   * \*情感理论——见情绪：17 和 18 世纪的情感理论 theory of emotion — see 17th and 18th Century Theories of Emotions
-  * [马勒伯朗士的观念论与在上帝中看见 Malebranche’s Theory of Ideas and Vision in God (Lawrence Nolan)](m/malebranche-ideas.md)
+  * [马勒伯朗士的观念理论与在上帝中看见 Malebranche’s Theory of Ideas and Vision in God (Lawrence Nolan)](m/malebranche-ideas.md)
 * [恩斯特·马利 Ernst Mally (Alexander Hieke、Gerhard Zecha、Hamid Taieb)](m/mally.md)
   * [恩斯特·马利的道义逻辑 Mally’s Deontic Logic (Gert-Jan Lokhorst、Stefania Centrone、Pierluigi Minari)](m/mally-deontic.md)
 * [伯纳德·曼德维尔 Bernard Mandeville (Mikko Tolonen、Robin Douglass)](m/mandeville.md)
@@ -1743,7 +1743,7 @@
 * [哈丽雅特·泰勒·密尔 Harriet Taylor Mill (Dale E. Miller)](h/harriet-mill.md)
 * [詹姆斯·密尔 James Mill (Terence Ball、Antis Loizides)](j/james-mill.md)
 * [约翰·斯图尔特·密尔 John Stuart Mill (Christopher Macleod)](m/mill.md)
-  * [密尔的伦理学和政治哲学 Mill’s Moral and Political Philosophy (David Brink)](m/mill-moral-political.md)
+  * [密尔的道德与政治哲学 Mill’s Moral and Political Philosophy (David Brink)](m/mill-moral-political.md)
 * \*心灵 mind
   * [心灵计算理论 The Computational Theory of Mind (Michael Rescorla)](c/computational-mind.md)
   * \*中国哲学——见中国哲学：中国哲学中的心 Mind (Heart-Mind) in Chinese Philosophy — see Chinese Philosophy: mind (heart-mind)
@@ -1787,7 +1787,7 @@
 * [孟德斯鸠男爵（夏尔·路易·德·塞孔达） Baron de Montesquieu, Charles-Louis de Secondat (Hilary Bok)](m/montesquieu.md)
 * [玛丽亚·蒙台梭利 Maria Montessori (Patrick Frierson)](m/montessori-maria.md)
 * [乔治·爱德华·摩尔 George Edward Moore (Tom Baldwin)](m/moore.md)
-  * [摩尔的伦理学 Moore’s Moral Philosophy (Thomas Hurka)](m/moore-moral.md)
+  * [摩尔的道德哲学 Moore’s Moral Philosophy (Thomas Hurka)](m/moore-moral.md)
 * [道德/习俗区分 The Moral/Conventional Distinction (Edouard Machery、Stephen Stich)](m/moral-conventional.md)
 * [道德反实在论 Moral Anti-Realism (Richard Joyce)](m/moral-anti-realism.md)
 * \*道德品质——见道德品格 moral character — see character, moral
@@ -1878,7 +1878,7 @@
   * \*上帝——见上帝和其他必然存在 God and Other Necessary Beings — see God: and other necessary beings
 * [道德与政治哲学中的需要 Needs in Moral and Political Philosophy (Gillian Brock、David Miller)](n/needs.md)
 * [否定 Negation (Laurence R. Horn、Heinrich Wansing)](n/negation.md)
-* [黑人性 Négritude (Souleymane Bachir Diagne)](n/negritude.md)
+* [黑人精神 Négritude (Souleymane Bachir Diagne)](n/negritude.md)
 * [玄学 Neo-Daoism (Alan Chan)](n/neo-daoism.md)
 * [新康德主义 Neo-Kantianism (Jeremy Heis)](n/neo-kantianism.md)
 * [新自由主义 Neoliberalism (Kevin Vallier)](n/neoliberalism.md)
@@ -1917,7 +1917,7 @@
 * \*合作规范——见社会规范 norms of cooperation — see social norms
 * [约翰·诺里斯 John Norris (June Yang)](j/john-norris.md)
 * [虚无 Nothingness (Roy Sorensen)](n/nothingness.md)
-* [格奥尔格·弗里德里希·菲利普·冯·哈登贝格（诺瓦利斯） Georg Friedrich Philipp von Hardenberg \[Novalis\] (Kristin Gjesdal)](n/novalis.md)
+* [格奥尔格·菲利普·弗里德里希·冯·哈登贝格（诺瓦利斯） Georg Friedrich Philipp von Hardenberg \[Novalis\] (Kristin Gjesdal)](n/novalis.md)
 * \*罗伯特·诺齐克 Nozick, Robert
   * [罗伯特·诺齐克的政治哲学 Robert Nozick’s Political Philosophy (Eric Mack)](n/nozick-political.md)
 * [阿帕梅亚的努梅尼乌斯 Numenius (George Karamanolis)](n/numenius.md)
@@ -1983,10 +1983,10 @@
 * [巴门尼德 Parmenides (John Palmer)](p/parmenides.md)
 * \*部分/整体——见分体论 part/whole — see mereology
 * [布莱兹·帕斯卡 Blaise Pascal (Desmond Clarke、William Wood)](p/pascal.md)
-* [帕斯卡的赌注 Pascal’s Wager (Alan Hájek)](p/pascal-wager.md)
+* [帕斯卡赌注 Pascal’s Wager (Alan Hájek)](p/pascal-wager.md)
 * [家长主义 Paternalism (Gerald Dworkin)](p/paternalism.md)
 * [爱国主义 Patriotism (Igor Primoratz)](p/patriotism.md)
-* [弗朗切斯科·帕特里齐 Francesco Patrizi (Fred Purnell)](p/patrizi.md)
+* [克尔索的弗朗切斯科·帕特里齐 Francesco Patrizi (Fred Purnell)](p/patrizi.md)
 * [威尼斯的保罗 Paul of Venice (Alessandro Conti)](p/paul-venice.md)
 * [本杰明·皮尔斯 Benjamin Peirce (Ivor Grattan-Guinness、Alison Walsh)](p/peirce-benjamin.md)
 * [查尔斯·桑德斯·皮尔士 Charles Sanders Peirce (Robert Burch)](p/peirce.md)
@@ -2115,7 +2115,7 @@
 * [亨利·哈伯利·普莱斯 Henry Habberley Price (Arthur Schipper、Paul Snowdon)](p/price.md)
 * [理查德·普莱斯 Richard Price (David McNaughton)](r/richard-price.md)
 * [哈罗德·阿瑟·普里查德 Harold Arthur Prichard (Jonathan Dancy)](p/prichard.md)
-* [早期现代哲学中的第一性质和第二性质 Primary and Secondary Qualities in Early Modern Philosophy (Martha Bolton)](q/qualities-prim-sec.md)
+* [近代早期哲学中的第一性质和第二性质 Primary and Secondary Qualities in Early Modern Philosophy (Martha Bolton)](q/qualities-prim-sec.md)
 * [《数学原理》 Principia Mathematica (Bernard Linsky、Andrew David Irvine)](p/principia-mathematica.md)
   * [《数学原理》中的符号 The Notation in Principia Mathematica (Bernard Linsky)](p/pm-notation.md)
 * [充足理由律 Principle of Sufficient Reason (Yitzhak Y. Melamed、Martin Lin)](s/sufficient-reason.md)
@@ -2271,7 +2271,7 @@
 * [亨利·雷吉乌斯 Henricus Regius (Desmond Clarke、Erik-Jan Bos)](h/henricus-regius.md)
 * [奥古斯特·威廉·雷贝格 August Wilhelm Rehberg (Frederick C. Beiser)](a/august-rehberg.md)
 * [汉斯·赖欣巴哈 Hans Reichenbach (Clark Glymour、Frederick Eberhardt)](r/reichenbach.md)
-  * [汉斯·赖欣巴哈的共同原因原理 Reichenbach’s Common Cause Principle (Christopher Hitchcock、Miklós Rédei)](p/physics-Rpcc.md)
+  * [汉斯·赖欣巴哈的共因原理 Reichenbach’s Common Cause Principle (Christopher Hitchcock、Miklós Rédei)](p/physics-Rpcc.md)
 * [托马斯·里德 Thomas Reid (Ryan Nichols、Gideon Yaffe)](r/reid.md)
   * [里德的伦理学 Reid’s Ethics (Terence Cuneo)](r/reid-ethics.md)
   * [里德论记忆与人格同一性 Reid on Memory and Personal Identity (Rebecca Copenhaver)](r/reid-memory-identity.md)
@@ -2344,7 +2344,7 @@
 * [法治 The Rule of Law (Kristen Rundle、Jeremy Waldron)](r/rule-of-law.md)
 * [伯特兰·罗素 Bertrand Russell (Andrew David Irvine)](r/russell.md)
   * \*逻辑原子主义——见逻辑原子主义：罗素的逻辑原子主义 logical atomism — see Russell’s Logical Atomism
-  * [罗素的伦理学 Russell’s Moral Philosophy (Charles Pigden)](r/russell-moral.md)
+  * [罗素的道德哲学 Russell’s Moral Philosophy (Charles Pigden)](r/russell-moral.md)
 * [罗素悖论 Russell’s Paradox (Harry Deutsch、Oliver Marshall、Andrew David Irvine)](r/russell-paradox.md)
 * [吉尔伯特·赖尔 Gilbert Ryle (Julia Tanney)](r/ryle.md)
 
@@ -2411,7 +2411,7 @@
 * \*搜索引擎伦理——见伦理学：搜索引擎伦理 search engines and ethics — see ethics: search engines and
 * \*雷蒙·塞邦——见米歇尔·德·蒙田 Sebond, Raymond — see Michel de Montaigne
 * [分离 Secession (Allen Buchanan、Elizabeth Levinson)](s/secession.md)
-* \*早期现代哲学中的第一性质和第二性质——见早期现代哲学中的第一性质和第二性质 secondary qualities, in early modern philosophy — see primary and secondary qualities in early modern philosophy
+* \*早期现代哲学中的第一性质和第二性质——见近代早期哲学中的第一性质和第二性质 secondary qualities, in early modern philosophy — see primary and secondary qualities in early modern philosophy
 * \*自我 self
   * \*女性主义对自我的观点——见女性主义哲学主题：女性主义对自我的观点 feminist perspectives on the — see Feminist Perspectives on the Self
   * \*认识——见自我认识 knowledge — see self-knowledge
@@ -2575,7 +2575,7 @@
 
 ## T
 
-* \*道家/道教——见道家/道教 Taoism — see Daoism
+* \*道家/道教——见道家 Taoism — see Daoism
 * [阿尔弗雷德·塔尔斯基 Alfred Tarski (Mario Gómez-Torrente)](t/tarski.md)
   * [塔尔斯基的真之定义 Tarski’s Truth Definitions (Wilfrid Hodges)](t/tarski-truth.md)
 * [尼古拉斯·塔雷路斯 Nicolaus Taurellus (Andreas Blank)](t/taurellus.md)

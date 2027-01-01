@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（baseline/termbase/terms.tbx）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=11339; keys_unique=11339; owner_missing=0; basis_missing=0; und_lang=39</p></encodingDesc>
+    <encodingDesc><p>entries=11340; keys_unique=11340; owner_missing=0; basis_missing=0; und_lang=40</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -88060,6 +88060,21 @@
         <descrip type="firstOccurrence">causation-medieval</descrip>
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>自然运动</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-97c00fce719b078e">
+        <descrip type="key">Négritude</descrip>
+        <descrip type="subjectField">哲学传统.非洲与非裔哲学</descrip>
+        <descrip type="definition">20 世纪法语非洲裔作家与思想家倡导的黑人自我肯定运动及其文化价值主张</descrip>
+        <descrip type="source">学界主用“黑人精神”：聂珍钊《黑人精神（Negritude）：非洲文学的伦理》（《华中科技大学学报（社会科学版）》）；上海社科院国际问题研究所（2023-07-04）作“黑人精神”；另有“黑人性”异形（《文教资料》）；与术语表 Blackness＝黑人性 分列避撞形；095 复评（用户批准）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2027-01-01</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">N</descrip>
+        <descrip type="order">11430</descrip>
+        <descrip type="firstOccurrence">negritude</descrip>
+        <langSec xml:lang="und"><termSec><term>Négritude</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>黑人精神</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-f9a42efce38899ca">
         <descrip type="key">obex gratiae</descrip>

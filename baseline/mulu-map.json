@@ -1460,7 +1460,7 @@
     {
       "kind": "link",
       "path": "p/patrizi.md",
-      "text": "弗朗切斯科·帕特里齐 Francesco Patrizi (Fred Purnell)",
+      "text": "克尔索的弗朗切斯科·帕特里齐 Francesco Patrizi (Fred Purnell)",
       "indent": 0,
       "order": 208
     },
@@ -1663,7 +1663,7 @@
     {
       "kind": "link",
       "path": "d/descartes-ideas.md",
-      "text": "笛卡尔的观念论 Descartes’ Theory of Ideas (Kurt Smith)",
+      "text": "笛卡尔的观念理论 Descartes’ Theory of Ideas (Kurt Smith)",
       "indent": 2,
       "order": 237
     },
@@ -1775,7 +1775,7 @@
     {
       "kind": "link",
       "path": "p/pascal-wager.md",
-      "text": "帕斯卡的赌注 Pascal’s Wager (Alan Hájek)",
+      "text": "帕斯卡赌注 Pascal’s Wager (Alan Hájek)",
       "indent": 2,
       "order": 253
     },
@@ -1789,7 +1789,7 @@
     {
       "kind": "link",
       "path": "m/malebranche-ideas.md",
-      "text": "马勒伯朗士的观念论与在上帝中看见 Malebranche’s Theory of Ideas and Vision in God (Lawrence Nolan)",
+      "text": "马勒伯朗士的观念理论与在上帝中看见 Malebranche’s Theory of Ideas and Vision in God (Lawrence Nolan)",
       "indent": 2,
       "order": 255
     },
@@ -1824,7 +1824,7 @@
     {
       "kind": "link",
       "path": "q/qualities-prim-sec.md",
-      "text": "早期现代哲学中的第一性质和第二性质 Primary and Secondary Qualities in Early Modern Philosophy (Martha Bolton)",
+      "text": "近代早期哲学中的第一性质和第二性质 Primary and Secondary Qualities in Early Modern Philosophy (Martha Bolton)",
       "indent": 0,
       "order": 260
     },
@@ -1936,7 +1936,7 @@
     {
       "kind": "link",
       "path": "l/leibniz-exoteric.md",
-      "text": "莱布尼茨的通俗哲学 Leibniz’s Exoteric Philosophy (John Whipple)",
+      "text": "莱布尼茨的显白哲学 Leibniz’s Exoteric Philosophy (John Whipple)",
       "indent": 2,
       "order": 276
     },
@@ -1971,7 +1971,7 @@
     {
       "kind": "link",
       "path": "l/leibniz-physics.md",
-      "text": "莱布尼茨的物理哲学 Leibniz’s Philosophy of Physics (Jeffrey K. McDonough)",
+      "text": "莱布尼茨的物理学哲学 Leibniz’s Philosophy of Physics (Jeffrey K. McDonough)",
       "indent": 2,
       "order": 281
     },
@@ -2727,7 +2727,7 @@
     {
       "kind": "link",
       "path": "n/novalis.md",
-      "text": "格奥尔格·弗里德里希·菲利普·冯·哈登贝格（诺瓦利斯） Georg Friedrich Philipp von Hardenberg \\[Novalis\\] (Kristin Gjesdal)",
+      "text": "格奥尔格·菲利普·弗里德里希·冯·哈登贝格（诺瓦利斯） Georg Friedrich Philipp von Hardenberg \\[Novalis\\] (Kristin Gjesdal)",
       "indent": 0,
       "order": 389
     },
@@ -2923,7 +2923,7 @@
     {
       "kind": "link",
       "path": "m/mill-moral-political.md",
-      "text": "密尔的伦理学和政治哲学 Mill’s Moral and Political Philosophy (David Brink)",
+      "text": "密尔的道德与政治哲学 Mill’s Moral and Political Philosophy (David Brink)",
       "indent": 2,
       "order": 417
     },
@@ -3056,7 +3056,7 @@
     {
       "kind": "link",
       "path": "p/physics-Rpcc.md",
-      "text": "汉斯·赖欣巴哈的共同原因原理 Reichenbach’s Common Cause Principle (Christopher Hitchcock、Miklós Rédei)",
+      "text": "汉斯·赖欣巴哈的共因原理 Reichenbach’s Common Cause Principle (Christopher Hitchcock、Miklós Rédei)",
       "indent": 2,
       "order": 436
     },
@@ -3133,7 +3133,7 @@
     {
       "kind": "link",
       "path": "b/bradley-moral.md",
-      "text": "布拉德雷的伦理学 Bradley’s Moral Philosophy (Dina Babushkina、David Crossley)",
+      "text": "布拉德雷的道德哲学 Bradley’s Moral Philosophy (Dina Babushkina、David Crossley)",
       "indent": 2,
       "order": 447
     },
@@ -3448,7 +3448,7 @@
     {
       "kind": "link",
       "path": "r/russell-moral.md",
-      "text": "罗素的伦理学 Russell’s Moral Philosophy (Charles Pigden)",
+      "text": "罗素的道德哲学 Russell’s Moral Philosophy (Charles Pigden)",
       "indent": 2,
       "order": 492
     },
@@ -3476,7 +3476,7 @@
     {
       "kind": "link",
       "path": "m/moore-moral.md",
-      "text": "摩尔的伦理学 Moore’s Moral Philosophy (Thomas Hurka)",
+      "text": "摩尔的道德哲学 Moore’s Moral Philosophy (Thomas Hurka)",
       "indent": 2,
       "order": 496
     },
@@ -3882,7 +3882,7 @@
     {
       "kind": "link",
       "path": "l/levinas.md",
-      "text": "伊曼纽尔·列维纳斯 Emmanuel Levinas (Bettina Bergo)",
+      "text": "埃马纽埃尔·列维纳斯 Emmanuel Levinas (Bettina Bergo)",
       "indent": 0,
       "order": 554
     },
@@ -4554,7 +4554,7 @@
     {
       "kind": "link",
       "path": "d/daoism.md",
-      "text": "道家/道教 Daoism (Chad Hansen)",
+      "text": "道家 Daoism (Chad Hansen)",
       "indent": 0,
       "order": 650
     },
@@ -5282,7 +5282,7 @@
     {
       "kind": "link",
       "path": "c/cugoano.md",
-      "text": "奥托巴·库加诺 Ottobah Cugoano (Antonia LoLordo)",
+      "text": "奥托巴赫·库戈亚诺 Ottobah Cugoano (Antonia LoLordo)",
       "indent": 0,
       "order": 754
     },
@@ -5331,7 +5331,7 @@
     {
       "kind": "link",
       "path": "n/negritude.md",
-      "text": "黑人性 Négritude (Souleymane Bachir Diagne)",
+      "text": "黑人精神 Négritude (Souleymane Bachir Diagne)",
       "indent": 0,
       "order": 761
     },
@@ -17573,7 +17573,7 @@
       ],
       [
         650,
-        "### 道教"
+        "### 道家与道教"
       ],
       [
         650,
@@ -18549,7 +18549,7 @@
       ],
       [
         760,
-        "#### 杜波依斯与黑人性"
+        "#### 杜波依斯与黑人精神"
       ],
       [
         760,

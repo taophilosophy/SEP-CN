@@ -51,3 +51,11 @@
 - 产出：`results/candidates-batch2.tsv`（20 条：CHANGE 11、HOLD 9；含主代理建议与连带同步项）。
 - 主代理建议汇总：改 15 条（209／256／261／277／282／390／418／437／448／493／497／555／651／755／762），维持 3 条（210／269／521），维持题名＋改人名表 1 条（211），HOLD 改 1 条（254）。关联发现：660 descartes-ideas 与 256 同构（Theory of Ideas→观念论），建议同改，待用户裁定是否纳入。
 - 状态：待用户逐条裁定；未写库；未派发子代理。
+
+## 2027-01-01 22:5x 逐条裁定与第二批写回（用户批准）
+
+- 用户指令「逐条问我」；20 条候选逐条提问并获裁定：改题 16 条（209／254／256／261／277／282／390／418／437／448／493／497／555／651／755／762）、维持 3 条（210／269／521）、维持题名＋改人名表 1 条（211）；连带事项 5 项均获准：① 660 同改「笛卡尔的观念理论」；② H3「道教」改名「道家与道教」；③ 节名改「杜波依斯与黑人精神」；④ terms.tbx 新增 Négritude＝黑人精神；⑤ persons.tbx 增补 Cugoano, Ottobah。
+- 写回：`zh/mu-lu-s.md`（题名 17＋节名 2）、`zh/SUMMARY.md`（条目 17＋别名行 4：440／502／2414／2578）、词条 H1 17 件（`sep check summary --sync-headers`）、`baseline/mulu-map.json`（`sep catalog build-mulu`：rows 1877／links 1877）；`baseline/termbase/persons.tbx`（Pomponazzi 主形改「彼得罗·彭波那齐」＋源注；新增 Cugoano, Ottobah）、`baseline/termbase/terms.tbx`（新增 Négritude＝黑人精神，subjectField 哲学传统.非洲与非裔哲学，definition 已填）、`baseline/term-concepts.md`（Négritude 概念行）；`zh/ren-ming-biao.md`／`zh/shu-yu-biao.md` 由 `sep termbase render` 重渲。
+- 过程纠错：Pomponazzi `--field source` 误改英文原词（TBX 里 basis 是 `source_ref`），已改回 `source`＝「Pomponazzi, Pietro」并改 `source_ref`；source 注中的「」触发 `check quotes`（10 处），改为“”后清零；Négritude 缺概念行触发 `check term-concepts`，补 `baseline/term-concepts.md` 行后 `--strict` 0 缺。
+- 门禁：`sep check --all` 34/34 通过（含 golden）。变动清单：`results/changes-batch2.tsv`（22 行）；候选台账 `results/candidates-batch2.tsv` 已填 user_ruling。
+- 注：工作树中 `sep-core/src/**.rs` 另有他会话未提交改动，本提交未 stage、未触碰。

@@ -1,0 +1,23 @@
+seq	slug	dim	verdict	old	new	basis	evidence	user_ruling
+209	patrizi	title	CHANGE	弗朗切斯科·帕特里齐	克尔索的弗朗切斯科·帕特里齐	SEP 首段 of Cherso 与锡耶纳同名者区分；人名表主形	题名自释+本地摘要+联网查证	批准
+660	descartes-ideas	title	CHANGE	笛卡尔的观念论	笛卡尔的观念理论	SEP H1「Descartes’ Theory of Ideas」；术语表 Theory＝理论、idea＝观念；与 256 同构（连带①）	题名自释+联网查证	批准
+254	pascal-wager	title	CHANGE	帕斯卡的赌注	帕斯卡赌注	术语表登记异形「帕斯卡赌注」与人名表主形「帕斯卡」	题名自释+PP映射	批准
+256	malebranche-ideas	title	CHANGE	马勒伯朗士的观念论与在上帝中看见	马勒伯朗士的观念理论与在上帝中看见	SEP §1 representational theory of ideas；术语表 Theory＝理论、idea＝观念	题名自释+本地摘要+PP映射+联网查证	批准
+261	qualities-prim-sec	title	CHANGE	早期现代哲学中的第一性质和第二性质	近代早期哲学中的第一性质和第二性质	术语表 early modern＝近代早期、early modern philosophy＝近代早期哲学	题名自释+PP映射+联网查证	批准
+277	leibniz-exoteric	title	CHANGE	莱布尼茨的通俗哲学	莱布尼茨的显白哲学	术语表 exoteric＝显白的	题名自释+本地摘要+PP映射+联网查证	批准
+282	leibniz-physics	title	CHANGE	莱布尼茨的物理哲学	莱布尼茨的物理学哲学	术语表 philosophy of physics＝物理学哲学	题名自释+联网查证	批准
+390	novalis	title	CHANGE	格奥尔格·弗里德里希·菲利普·冯·哈登贝格（诺瓦利斯）	格奥尔格·菲利普·弗里德里希·冯·哈登贝格（诺瓦利斯）	SEP 正文首段与通行本名次序（Georg Philipp Friedrich）	题名自释+本地摘要+联网查证	批准
+418	mill-moral-political	title	CHANGE	密尔的伦理学和政治哲学	密尔的道德与政治哲学	术语表 moral philosophy＝道德哲学；同构 768／878／1008	题名自释+PP映射+联网查证	批准
+437	physics-Rpcc	title	CHANGE	汉斯·赖欣巴哈的共同原因原理	汉斯·赖欣巴哈的共因原理	术语表 common cause principle＝共因原理（审定形）	题名自释+联网查证	批准
+448	bradley-moral	title	CHANGE	布拉德雷的伦理学	布拉德雷的道德哲学	术语表 moral philosophy＝道德哲学；同构 5 条	题名自释+联网查证	批准
+493	russell-moral	title	CHANGE	罗素的伦理学	罗素的道德哲学	术语表 moral philosophy＝道德哲学；同构 5 条	题名自释+联网查证	批准
+497	moore-moral	title	CHANGE	摩尔的伦理学	摩尔的道德哲学	术语表 moral philosophy＝道德哲学；同构 5 条	题名自释+联网查证	批准
+555	levinas	title	CHANGE	伊曼纽尔·列维纳斯	埃马纽埃尔·列维纳斯	人名表主形；本库法语 Emmanuel 译例；江苏教育 2006 译本	题名自释+联网查证	批准
+651	daoism	title	CHANGE	道家/道教	道家	术语表 Daoism＝道家（宗教义作“道教”）；SEP 首段 Religious Daoism 另条	题名自释+本地摘要+PP映射+联网查证	批准
+651	daoism	cls	MOVE	中国哲学 > 道教	中国哲学 > 道家与道教	H3「道教」辖「道家哲学」名实不符；改名「道家与道教」（连带②）	本地摘要+PP映射	批准
+755	cugoano	title	CHANGE	奥托巴·库加诺	奥托巴赫·库戈亚诺	中国社科院《近代非洲思想经纬》第三章第三节	题名自释+联网查证	批准
+762	negritude	title	CHANGE	黑人性	黑人精神	避与术语表 Blackness＝黑人性 撞形；聂珍钊《黑人精神（Negritude）：非洲文学的伦理》	题名自释+本地摘要+PP映射+联网查证	批准
+762	negritude	cls	RENAME	杜波依斯与黑人性	杜波依斯与黑人精神	节名与改后题名一致（连带③）	题名自释	批准
+211	pomponazzi	persons	CHANGE	皮耶特罗·彭波那齐	彼得罗·彭波那齐	本库 Pietro 译例一致作「彼得罗」（Bembo／Catena／Omodeo）	联网查证	批准
+755	cugoano	persons	ADD		Cugoano, Ottobah＝奥托巴赫·库戈亚诺	中国社科院《近代非洲思想经纬》；SEP /entries/cugoano/（连带⑤）	联网查证	批准
+762	negritude	terms	ADD		Négritude＝黑人精神（＋term-concepts 概念行）	聂珍钊《黑人精神（Negritude）：非洲文学的伦理》；与 Blackness 分列（连带④）	联网查证	批准
