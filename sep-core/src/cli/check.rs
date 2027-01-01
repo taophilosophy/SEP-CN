@@ -125,6 +125,20 @@ pub enum CheckCommand {
         #[arg(long)]
         strict: bool,
     },
+    /// 规则登记册密度只读检查（info-only，不入门禁矩阵；spec 092）
+    Density {
+        /// 扫描 zh/ 下全部 Markdown
+        #[arg(long)]
+        all: bool,
+        /// 规则登记册路径（默认 rules/reference/translation-methodology/assets/rules/rule-registry.json）
+        #[arg(long)]
+        registry: Option<String>,
+        /// 候选判定的最少汉字＋标点数（过滤极短子文档；默认 500）
+        #[arg(long, default_value_t = 500)]
+        min_han: usize,
+        #[arg(num_args = 0..)]
+        paths: Vec<String>,
+    },
     /// 表格与图片预检（告警级；`--gate` 只升硬客观项；T068 自 check_tables_images.py 迁移）
     TablesImages {
         /// 扫 en 镜像（只查列数与图片解析）
@@ -509,6 +523,12 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                     CheckCommand::CollisionParity => crate::checks::collision_parity::run(root),
                     CheckCommand::RustLive => crate::checks::rust_live::run(root),
                     CheckCommand::Prose { paths, strict } => crate::checks::prose::run(root, &paths, strict),
+                    CheckCommand::Density {
+                        paths,
+                        all,
+                        registry,
+                        min_han,
+                    } => crate::checks::density::run(root, &paths, all, registry.as_deref(), min_han),
                     CheckCommand::TablesImages { yuanwen, corpus, gate } => {
                         crate::checks::tables_images::run(root, yuanwen, corpus.as_deref(), gate)
                     }

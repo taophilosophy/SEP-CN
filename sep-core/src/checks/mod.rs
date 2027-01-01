@@ -10,6 +10,7 @@ pub mod citations_ledger;
 pub mod cite;
 pub mod clean;
 pub mod collision_parity;
+pub mod density;
 pub mod divergence;
 pub mod doc_shape;
 pub mod doc_size;

@@ -1,0 +1,22 @@
+{
+  "spec": "specs/092-rule-registry-density",
+  "date": "2027-01-01",
+  "tool": "sep check density",
+  "registry": "rules/reference/translation-methodology/assets/rules/rule-registry.json",
+  "registry_found": true,
+  "rule": "punct.dash.density",
+  "metric": "dash_per_1000",
+  "threshold": 6.0,
+  "mode": "info-only",
+  "min_han": 500,
+  "exit_code": 0,
+  "samples": [
+    {"path": "zh/a/action.md", "role": "main-1", "dash2": 54, "dash1": 9, "han": 32007, "per_1000": 1.97, "yige": 103, "yige_per_1000": 3.22, "over_threshold": false},
+    {"path": "zh/h/habermas.md", "role": "main-2", "dash2": 47, "dash1": 11, "han": 40912, "per_1000": 1.42, "yige": 71, "yige_per_1000": 1.74, "over_threshold": false},
+    {"path": "zh/i/imprecise-probabilities.md", "role": "main-3", "dash2": 40, "dash1": 3, "han": 19001, "per_1000": 2.26, "yige": 72, "yige_per_1000": 3.79, "over_threshold": false},
+    {"path": "zh/qian-yan/ri-zhi-yu-bian-ji-gui-hua-1.md", "role": "boundary", "dash2": 31, "dash1": 3, "han": 4951, "per_1000": 6.87, "yige": 2, "yige_per_1000": 0.4, "over_threshold": true}
+  ],
+  "all_scan": {"files_scanned": 2436, "excluded_generated": 5, "candidates": 1, "exit_code": 0},
+  "parity": "四件数字与 Python dash_scan 口径独立复算一致；无硬门、无写盘",
+  "conclusion": "pass"
+}
