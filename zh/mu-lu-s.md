@@ -4437,7 +4437,7 @@ outline: [1, 6]
 
 ##### 条件、模糊与道义
 
-* [条件逻辑 The Logic of Conditionals (Paul Egré、Hans Rott)](l/logic-conditionals.md)
+* [条件句逻辑 The Logic of Conditionals (Paul Egré、Hans Rott)](l/logic-conditionals.md)
 * [模糊性 Vagueness (Roy Sorensen)](v/vagueness.md)
 * [道义逻辑 Deontic Logic (Paul McNamara、Frederik Van De Putte)](l/logic-deontic.md)
 

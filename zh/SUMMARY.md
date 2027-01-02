@@ -1528,7 +1528,7 @@
   * [经典逻辑 Classical Logic (Stewart Shapiro、Teresa Kouri Kissel)](l/logic-classical.md)
   * [组合子逻辑 Combinatory Logic (Katalin Bimbó)](l/logic-combinatory.md)
   * [合并逻辑 Combining Logics (Walter Carnielli、Marcelo Esteban Coniglio)](l/logic-combining.md)
-  * [条件逻辑 The Logic of Conditionals (Paul Egré、Hans Rott)](l/logic-conditionals.md)
+  * [条件句逻辑 The Logic of Conditionals (Paul Egré、Hans Rott)](l/logic-conditionals.md)
   * [连接逻辑 Connexive Logic (Heinrich Wansing)](l/logic-connexive.md)
   * [道义逻辑 Deontic Logic (Paul McNamara、Frederik Van De Putte)](l/logic-deontic.md)
   * [依赖逻辑 Dependence Logic (Pietro Galliani)](l/logic-dependence.md)

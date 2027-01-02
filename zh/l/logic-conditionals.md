@@ -1,1 +1,1 @@
-# 条件逻辑 The Logic of Conditionals (Paul Egré、Hans Rott)
+# 条件句逻辑 The Logic of Conditionals (Paul Egré、Hans Rott)
