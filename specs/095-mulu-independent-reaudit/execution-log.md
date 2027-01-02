@@ -132,3 +132,10 @@
 - sq20-87（20 条）机检通过，**四项裁定全 KEEP**，无写回项；其 basis 记录 1731 model-organisms 的 pp_major／pp_minor 自相矛盾（pp_minor 误记 Philosophy of Cognitive Science），按 SEP 正文明定属生物哲学，未据错映射判 MOVE。
 - 人名切片 n20-05（20 位）经 `verify_names.py` 通过（no_web_rows 空）；3 项裁定写回 `persons.tbx`：Gyekye「夸梅·吉耶凯」→「夸梅·吉凯」；Smith, Plínio Junqueira「荣凯拉」→「容凯拉」；Moltmann, Friederike 由保留英文原名改「弗里德里克·莫尔特曼」（与 Jürgen Moltmann 分列，撞形门 345 组、undeclared 0）。`sep termbase render --kind persons` 重渲。
 - 门禁：`sep check --all` 35/35（含 golden、collision-parity）。
+
+## 2027-01-02 第 9 波（sq20-87..88 与 n20-05 收尾）
+
+- sq20-88（20 条）机检：首检报 79 项 E_SLICE（KEEP 维度的建议列填占位「—」），主代理按契约清理后复验通过（rows=20、bad_rows=0）。非 KEEP 1 项：1750 innate-acquired 改「先天特征与获得性特征的区别」（「先天性」与术语表 apriority＝先天性撞形；「后天获得性」语义重复；《遗传学名词》第二版作「获得性性状」）。已写回 mu-lu-s／SUMMARY，H1 synced 1、residual 0，`sep catalog build-mulu` 重建，门禁 35/35。
+- sq20-88 机检附注：1760 deductivism-mathematics 队列 pp_major 记为 Philosophy of Physical Science，与实际（数学哲学）不符，按条目主题判 KEEP 并记录疑点；animal-communication「动物交流」与行为学「动物通讯」并存，按哲学域口径维持。
+- n20-05 三项人名已写入 persons.tbx 并重渲（见上节）。
+- 累计机检切片：sq20-01..31、33..36、38..88（共 84 片），余 sq20-89、90、91、92..94 待回收；人名 n20-01..05 已过。
