@@ -156,3 +156,11 @@
 - 裁定写回：1827 ethics-ai 改「人工智能与机器人伦理」（上海交大社《人工智能伦理引论》杜严勇 2023、《机器人伦理学2.0》著录；并列连词「和」→「与」）；1823 information-biological 移「生物哲学 > 细胞、分子与微生物 > 细胞与分子生物学」（PP Siblings 全为生物哲学类，consc.net 分类表列于 Philosophy of Biology 下）。
 - 过程纠错：迁移后原「计算与信息哲学 > 计算史与专题 > 生物信息」节变空，触发 `check mulu` 空节硬错（1 项，第 5126 行）；已删该空节标题并重跑，`hard_errors 0`、`empty_sections 0`。
 - 门禁：`sep check --all` 35/35（含 golden、collision-parity）。
+
+## 2027-01-02 第 12 波（sq20-93、sq20-94 与 n20-07）
+
+- 机检：`sq20-93`（20 行）、`sq20-94`（**17 行**，末片队列实为 17 条，子代理按实际行数产出）均通过，bad_rows=0。至此 **词条切片 sq20-01..94 全部机检通过**（1877 条全覆盖）。
+- sq20-93 唯一非 KEEP：1854 disability 判 HOLD，用户裁定移「价值理论 > 应用伦理学 > 残疾与歧视 > 残疾理论与正义」（原置「医学哲学 > 正义与残疾 > 残疾与福祉」；PP 记 Philosophy of Biology 属跨类噪声）。已写回并重建，`check mulu` hard 0、empty 0。
+- sq20-94：17 条四维全 KEEP，无写回项；记录两处上游漂移：1876 johann-herbart 上游 archinfo 三人署名（Kim、Landerer、Huemer）而本地 en 仅 Kim（待 `sep compare`）；1876 cls 的 pp_minor＝Logic and Philosophy of Logic 属跨列噪声。
+- n20-07：`verify_names.py` 通过（KEEP 18／CHANGE 1／HOLD 1）；写回 persons.tbx 三项——Goff, Philip 改「菲利普·高夫」（上海文艺社 2024《伽利略的错误》署「菲利普·高夫」）；Wansing, Heinrich 用户裁定取「海因里希·万辛」（人大社 2023《逻辑全能问题研究》作“万星”，《科学技术哲学研究》作“万辛”，《重庆理工大学学报》作“万森”）；Visser, Albert life 由 1913–1982（误取荷兰作家 Ab Visser）更正为 1950–（Utrecht 大学 Catalogus professorum）。
+- 门禁：`sep check --all` 35/35。

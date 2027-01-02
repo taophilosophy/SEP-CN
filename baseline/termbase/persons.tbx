@@ -28373,7 +28373,7 @@
         <descrip type="key">Goff, Philip</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行汉译（《伽利略的错误》中译本作者）；凭证 2026-11-10；籍属/生卒联网查证：GND 规范标目 gnd 1019117478（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）</descrip>
+        <descrip type="source">学界通行汉译（《伽利略的错误》中译本作者）；凭证 2026-11-10；籍属/生卒联网查证：GND 规范标目 gnd 1019117478（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）；2027-01-02 095 复评（用户批准）：上海文艺出版社（艺文志·前沿）2024《伽利略的错误》（傅星源译，ISBN 978-7-5321-9029-4）责任者署“（英）菲利普·高夫（Philip Goff）”，多馆 OPAC 与《自然辩证法通讯》2025 刊文“高夫方案”同，现译“戈夫”改从“高夫”</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -28384,7 +28384,7 @@
         <descrip type="nationality">英国</descrip>
         <descrip type="life">1978–</descrip>
         <langSec xml:lang="en"><termSec><term>Goff, Philip</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>菲利普·戈夫</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>菲利普·高夫</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-6dcf77fac0bf666d">
         <descrip type="key">Goffin, Kris</descrip>
@@ -77691,7 +77691,7 @@
         <descrip type="key">Visser, Albert</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">体例：保留英文原名按名姓原序；生卒 1913–1982 系荷兰作家 Ab Visser（Huygens BWN），非逻辑学家 Albert Visser（1950–，Utrecht）；GND 172434866 疑错配，需重核；评估改定 2027-01-01：specs/091 mu-lu-s 全量评估（names-changes.tsv）</descrip>
+        <descrip type="source">体例：保留英文原名按名姓原序；生卒 1913–1982 系荷兰作家 Ab Visser（Huygens BWN），非逻辑学家 Albert Visser（1950–，Utrecht）；GND 172434866 疑错配，需重核；评估改定 2027-01-01：specs/091 mu-lu-s 全量评估（names-changes.tsv）；2027-01-02 095 复评（用户批准）：Utrecht 大学 Catalogus professorum 载 Prof. dr. A. Visser 生于 1950-12-19，life 更正为 1950–</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -77700,7 +77700,7 @@
         <descrip type="order">4582</descrip>
         <descrip type="firstOccurrence">dynamic-semantics</descrip>
         <descrip type="nationality">荷兰</descrip>
-        <descrip type="life">1913–1982</descrip>
+        <descrip type="life">1950–</descrip>
         <langSec xml:lang="en"><termSec><term>Visser, Albert</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>Albert Visser（无通行汉名，保留英文原名）</term></termSec></langSec>
       </conceptEntry>
@@ -78620,7 +78620,7 @@
         <descrip type="key">Wansing, Heinrich</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">无通行汉名，保留英文原名；凭证 2026-11-09；籍属/生卒联网查证：GND 规范标目 gnd 143522647（2026-11-21 查，凭证 verify-2026-11-20-people.tsv）</descrip>
+        <descrip type="source">无通行汉名原记保留英文原名；凭证 2026-11-09；籍属/生卒联网查证：GND 规范标目 gnd 143522647（2026-11-21 查）；2027-01-02 095 复评（用户裁定）：中文三形并存（人大社 2023 陈晓华《逻辑全能问题研究》作“万星”，《科学技术哲学研究》作“万辛”，《重庆理工大学学报》作“万森”），用户裁定取“万辛”，作“海因里希·万辛”</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -78631,7 +78631,7 @@
         <descrip type="nationality">德国</descrip>
         <descrip type="life">1963–</descrip>
         <langSec xml:lang="en"><termSec><term>Wansing, Heinrich</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Heinrich Wansing（无通行汉名，保留英文原名）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>海因里希·万辛</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-1f73a93b072fe31d">
         <descrip type="key">Warburg, Aby</descrip>

@@ -3725,6 +3725,7 @@ outline: [1, 6]
 * [认知障碍与道德地位 Cognitive Disability and Moral Status (David Wasserman、Adrienne Asch、Jeffrey Blustein、Daniel Putnam)](c/cognitive-disability.md)
 * [批判残障理论 Critical Disability Theory (Melinda C. Hall)](d/disability-critical.md)
 * [残疾与正义 Disability and Justice (Jessica Begon、Daniel Putnam、David Wasserman、Jeffrey Blustein、Adrienne Asch)](d/disability-justice.md)
+* [残疾的定义与模型 Disability: Definitions and Models (David Wasserman、Sean Aas)](d/disability.md)
 
 ##### 歧视与可行能力
 
@@ -5205,7 +5206,6 @@ outline: [1, 6]
 #### 残疾与福祉
 
 * [残疾与福祉 Disability and Well-Being (Stephen M. Campbell、Joseph A. Stramondo、David Wasserman)](d/disability-well-being.md)
-* [残疾的定义与模型 Disability: Definitions and Models (David Wasserman、Sean Aas)](d/disability.md)
 
 #### 健康隐私
 
