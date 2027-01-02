@@ -23233,7 +23233,7 @@
         <descrip type="key">Faden, Ruth</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">ADR-0022：无通行汉名者保留英文（知情同意史与生命伦理学）；籍属/生卒联网查证：GND 规范标目 gnd 1201389275（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）</descrip>
+        <descrip type="source">原记现代学者保留英文；凭证 2026-11；2027-01-02 095 复评（用户批准）：Carnegie Council 中文页作“露丝·法登（Ruth Faden）”，《科学与社会》2023 知情同意文作“法登和比彻姆”，改从</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -23244,7 +23244,7 @@
         <descrip type="nationality">美国</descrip>
         <descrip type="life">fl. 1995</descrip>
         <langSec xml:lang="en"><termSec><term>Faden, Ruth</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Ruth Faden（现代学者，保留英文）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>露丝·法登</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-687bcefc3304d9a0">
         <descrip type="key">Fagerstrom, T.</descrip>
@@ -31867,7 +31867,7 @@
         <descrip type="key">Hawkins, Jennifer</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">ADR-0022：无通行汉名者保留英文（本词条致谢列名之评论者）；生卒据 GND 1394128541（2026-11-26 查；en/informed-consent/index.html:1853 引 Hawkins 2008）</descrip>
+        <descrip type="source">原记现代学者保留英文；凭证 2026-11；2027-01-02 095 复评（用户批准）：中国社科院大学哲学院论文推送（王旭凤《古怪欲望与欲望的评价性》）与社科文献中心同文均作“詹妮弗·霍金斯（Jennifer Hawkins）”，改从；与 Jennifer Saul“珍妮弗·索尔”首字各自尊重来源（用户裁定）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-26</descrip>
         <descrip type="owner">术语员</descrip>
@@ -31878,7 +31878,7 @@
         <descrip type="nationality">美国</descrip>
         <descrip type="life">1980–</descrip>
         <langSec xml:lang="en"><termSec><term>Hawkins, Jennifer</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Jennifer Hawkins（现代学者，保留英文）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>詹妮弗·霍金斯</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-3aadb275da3961fc">
         <descrip type="key">Hawthorne, John</descrip>
@@ -45913,7 +45913,7 @@
         <descrip type="key">List, Christian</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">现代学者无通行汉名，保留英文（ADR-0022）；籍属/生卒联网查证：GND 规范标目 gnd 171888448（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）</descrip>
+        <descrip type="source">原记现代学者保留英文；凭证 2026-11；2027-01-02 095 复评（用户裁定）：陈晓平《何谓社会选择的合理性？》（爱思想）作“利斯特（Christian List）”并指为判断聚合理论代表，改从；异形“李斯特”备查</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -45924,7 +45924,7 @@
         <descrip type="nationality">德国</descrip>
         <descrip type="life">1973–</descrip>
         <langSec xml:lang="en"><termSec><term>List, Christian</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Christian List（现代学者，保留英文）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>克里斯蒂安·利斯特</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-4747ea76a6620aed">
         <descrip type="key">List, John</descrip>
@@ -49112,7 +49112,7 @@
         <descrip type="key">Mark Colyvan</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行译名；籍属/生卒联网查证：Wikidata Q29625150（2026-11-24 查，凭证 people-wikidata-2026-11-24-b15.tsv）；数学不可或缺性论证与环境伦理学</descrip>
+        <descrip type="source">原记无通行汉名保留英文原名；凭证 2026-11；2027-01-02 095 复评（用户批准）：《逻辑学研究》2020《不可或缺性论证与整体论》译 M. Colyvan 为“柯立文”，系中文学术期刊署名，改从</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-24</descrip>
         <descrip type="owner">术语员</descrip>
@@ -49122,7 +49122,7 @@
         <descrip type="firstOccurrence">语料回收（全目录）</descrip>
         <descrip type="nationality">澳大利亚</descrip>
         <langSec xml:lang="en"><termSec><term>Mark Colyvan</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Mark Colyvan（无通行汉名，保留英文原名）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>马克·柯立文</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-55877a749be35546">
         <descrip type="key">Mark Johnston</descrip>
@@ -57898,7 +57898,7 @@
         <descrip type="key">Paseau, Alexander</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">ADR-0022：本词条作者，保留英文；凭证 2026-11-08；籍属/生卒联网查证：GND 规范标目 gnd 1127559281（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）</descrip>
+        <descrip type="source">原记现代学者保留英文；凭证 2026-11；2027-01-02 095 复评（用户批准）：《逻辑学研究》2026(1)《驳斥逻辑多元论》译 A. Paseau 为“帕索”，系中文学术期刊署名，“无通行汉名”判据不成立，改从</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -57909,7 +57909,7 @@
         <descrip type="nationality">英国</descrip>
         <descrip type="life">1974–</descrip>
         <langSec xml:lang="en"><termSec><term>Paseau, Alexander</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Alexander Paseau（现代学者，保留英文）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>亚历山大·帕索</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-0bc8fc7674cd27db">
         <descrip type="key">Pashukanis, Evgeny</descrip>
@@ -58407,7 +58407,7 @@
         <descrip type="key">Pease, Adam</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">ADR-0022：本词条作者，无通行汉名；凭证 2026-11-11</descrip>
+        <descrip type="source">原记现代学者保留英文；凭证 2026-11；2027-01-02 095 复评（用户批准）：《SUMO——顶级本体的介绍与启示》与湖南大学硕士论文《中文常识本体的半自动构建与应用》（徐思远，2011）均署“皮斯（Pease Adam）”，改从；异形“裵斯”备查</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-11</descrip>
         <descrip type="owner">术语员</descrip>
@@ -58417,7 +58417,7 @@
         <descrip type="firstOccurrence">ontology-is</descrip>
         <descrip type="nationality">美国</descrip>
         <langSec xml:lang="en"><termSec><term>Pease, Adam</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Adam Pease（现代学者，保留英文）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>亚当·皮斯</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-4fd10215af1bf0fd">
         <descrip type="key">Pecquet, Jean</descrip>
@@ -61159,7 +61159,7 @@
         <descrip type="key">Pratt, Vaughan</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">无通行汉名，保留英文原名（动态逻辑创始人；与经济学家 John W. Pratt 分列）；凭证 2026-11-10；籍属/生卒联网查证：Wikidata Q7917308（2026-11-21 查，凭证 verify-2026-11-20-people.tsv）</descrip>
+        <descrip type="source">原记无通行汉名保留英文原名；凭证 2026-11；2027-01-02 095 复评（用户批准）：中文计算科学与逻辑文献通作“沃恩·普拉特（Vaughan Pratt）”（动态逻辑引介、KMP 算法史、P=NP 科普），改从</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -61170,7 +61170,7 @@
         <descrip type="nationality">澳大利亚／美国</descrip>
         <descrip type="life">1944–</descrip>
         <langSec xml:lang="en"><termSec><term>Pratt, Vaughan</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Vaughan Pratt（无通行汉名，保留英文原名）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>沃恩·普拉特</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-747d31994c854ad4">
         <descrip type="key">Prawitz, Dag</descrip>
@@ -62215,7 +62215,7 @@
         <descrip type="key">Raatikainen, Panu</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">无通行汉名，保留英文原名；凭证 2026-11-09；籍属/生卒联网查证：Wikidata Q11886633（2026-11-21 查，凭证 verify-2026-11-20-people.tsv）</descrip>
+        <descrip type="source">原记无通行汉名保留英文原名；凭证 2026-11；2027-01-02 095 复评（用户批准）：澎湃／新浪财经译自 Quanta 的《哥德尔不完备性定理究竟意味着什么？》署“帕努·拉蒂凯宁（Panu Raatikainen），坦佩雷大学哲学家”，改从</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -62226,7 +62226,7 @@
         <descrip type="nationality">芬兰</descrip>
         <descrip type="life">1964–</descrip>
         <langSec xml:lang="en"><termSec><term>Raatikainen, Panu</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Raatikainen（无通行汉名，保留英文原名）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>帕努·拉蒂凯宁</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-c563c74103e3aea5">
         <descrip type="key">Rabelais</descrip>
@@ -80324,7 +80324,7 @@
         <descrip type="key">Wilkinson, Stephen</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">ADR-0022：无通行汉名者保留英文（词条作者；正文 “S. Wilkinson” 同）；籍属/生卒联网查证：GND 规范标目 gnd 173667996（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）</descrip>
+        <descrip type="source">原记无通行汉名保留英文原名；凭证 2026-11；2027-01-02 095 复评（用户批准）：上海社科院《基因组编辑的多元治理》作“兰卡斯特大学生命伦理学教授斯蒂芬·威尔金森”，职衔与其 Lancaster 讲席相符，改从；与 Martin Wilkinson（保留英文原名）分行不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -80335,7 +80335,7 @@
         <descrip type="nationality">英国</descrip>
         <descrip type="life">1965–</descrip>
         <langSec xml:lang="en"><termSec><term>Wilkinson, Stephen</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Wilkinson（无通行汉名，保留英文原名）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>斯蒂芬·威尔金森</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-7e533b233e4424cd">
         <descrip type="key">Wilkinson, T.M.</descrip>
