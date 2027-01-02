@@ -11462,358 +11462,358 @@
     },
     {
       "kind": "link",
+      "path": "p/physics-structuralism.md",
+      "text": "物理学中的结构主义 Structuralism in Physics (Heinz-Juergen Schmidt)",
+      "indent": 0,
+      "order": 1637
+    },
+    {
+      "kind": "link",
       "path": "l/laws-of-nature.md",
       "text": "自然律 Laws of Nature (John W. Carroll)",
       "indent": 0,
-      "order": 1637
+      "order": 1638
     },
     {
       "kind": "link",
       "path": "s/simulations-science.md",
       "text": "科学中的计算机仿真 Computer Simulations in Science (Eric Winsberg、Ramon Alvarado)",
       "indent": 0,
-      "order": 1638
+      "order": 1639
     },
     {
       "kind": "link",
       "path": "a/agent-modeling-philscience.md",
       "text": "科学哲学中基于主体的建模 Agent-Based Modeling in the Philosophy of Science (Dunja Šešelja)",
       "indent": 0,
-      "order": 1639
+      "order": 1640
     },
     {
       "kind": "link",
       "path": "p/physics-experiment.md",
       "text": "物理学中的实验 Experiment in Physics (Allan Franklin、Slobodan Perovic)",
       "indent": 0,
-      "order": 1640
+      "order": 1641
     },
     {
       "kind": "link",
       "path": "m/measurement-science.md",
       "text": "科学中的测量 Measurement in Science (Eran Tal)",
       "indent": 0,
-      "order": 1641
+      "order": 1642
     },
     {
       "kind": "link",
       "path": "s/scientific-progress.md",
       "text": "科学进步 Scientific Progress (Ilkka Niiniluoto)",
       "indent": 0,
-      "order": 1642
+      "order": 1643
     },
     {
       "kind": "link",
       "path": "s/scientific-revolutions.md",
       "text": "科学革命 Scientific Revolutions (Thomas Nickles)",
       "indent": 0,
-      "order": 1643
+      "order": 1644
     },
     {
       "kind": "link",
       "path": "r/rationality-historicist.md",
       "text": "科学合理性的历史主义理论 Historicist Theories of Scientific Rationality (Thomas Nickles)",
       "indent": 0,
-      "order": 1644
+      "order": 1645
     },
     {
       "kind": "link",
       "path": "t/truthlikeness.md",
       "text": "似真性 Truthlikeness (Graham Oddie、Gustavo Cevolani)",
       "indent": 0,
-      "order": 1645
+      "order": 1646
     },
     {
       "kind": "link",
       "path": "i/incommensurability.md",
       "text": "科学理论的不可通约性 The Incommensurability of Scientific Theories (Eric Oberheim、Paul Hoyningen-Huene)",
       "indent": 0,
-      "order": 1646
+      "order": 1647
     },
     {
       "kind": "link",
       "path": "s/scientific-unity.md",
       "text": "统一科学 The Unity of Science (Jordi Cat)",
       "indent": 0,
-      "order": 1647
+      "order": 1648
     },
     {
       "kind": "link",
       "path": "s/scientific-reduction.md",
       "text": "科学还原 Scientific Reduction (Raphael van Riel、Robert Van Gulick)",
       "indent": 0,
-      "order": 1648
+      "order": 1649
     },
     {
       "kind": "link",
       "path": "s/scientific-objectivity.md",
       "text": "科学客观性 Scientific Objectivity (Julian Reiss、Jan Sprenger)",
       "indent": 0,
-      "order": 1649
+      "order": 1650
     },
     {
       "kind": "link",
       "path": "s/scientific-reproducibility.md",
       "text": "科学结果的可重复性 Reproducibility of Scientific Results (Fiona Fidler、John Wilcox)",
       "indent": 0,
-      "order": 1650
+      "order": 1651
     },
     {
       "kind": "link",
       "path": "s/scientific-knowledge-social.md",
       "text": "科学知识的社会维度 The Social Dimensions of Scientific Knowledge (Helen Longino)",
       "indent": 0,
-      "order": 1651
+      "order": 1652
     },
     {
       "kind": "link",
       "path": "s/science-big-data.md",
       "text": "科学研究与大数据 Scientific Research and Big Data (Sabina Leonelli)",
       "indent": 0,
-      "order": 1652
+      "order": 1653
     },
     {
       "kind": "link",
       "path": "q/qm.md",
       "text": "量子力学 Quantum Mechanics (Jenann Ismael)",
       "indent": 0,
-      "order": 1653
+      "order": 1654
     },
     {
       "kind": "link",
       "path": "q/qt-issues.md",
       "text": "量子理论的哲学问题 Philosophical Issues in Quantum Theory (Wayne Myrvold)",
       "indent": 0,
-      "order": 1654
+      "order": 1655
     },
     {
       "kind": "link",
       "path": "q/qt-uncertainty.md",
       "text": "不确定性原理 The Uncertainty Principle (Jan Hilgevoord、Jos Uffink)",
       "indent": 0,
-      "order": 1655
+      "order": 1656
     },
     {
       "kind": "link",
       "path": "q/qt-nvd.md",
       "text": "量子理论与数学严谨性 Quantum Theory and Mathematical Rigor (Fred Kronz、Tracy Lupher)",
       "indent": 0,
-      "order": 1656
+      "order": 1657
     },
     {
       "kind": "link",
       "path": "q/qt-epr.md",
       "text": "量子理论中的爱因斯坦-波多尔斯基-罗森论证 The Einstein-Podolsky-Rosen Argument in Quantum Theory (Arthur Fine)",
       "indent": 0,
-      "order": 1657
+      "order": 1658
     },
     {
       "kind": "link",
       "path": "b/bell-theorem.md",
       "text": "贝尔定理 Bell’s Theorem (Wayne Myrvold、Marco Genovese、Abner Shimony)",
       "indent": 0,
-      "order": 1658
+      "order": 1659
     },
     {
       "kind": "link",
       "path": "k/kochen-specker.md",
       "text": "科亨-施佩克尔定理（KS 定理） The Kochen-Specker Theorem (Carsten Held)",
       "indent": 0,
-      "order": 1659
+      "order": 1660
     },
     {
       "kind": "link",
       "path": "q/qm-copenhagen.md",
       "text": "量子力学的哥本哈根诠释 Copenhagen Interpretation of Quantum Mechanics (Jan Faye)",
       "indent": 0,
-      "order": 1660
+      "order": 1661
     },
     {
       "kind": "link",
       "path": "q/qm-collapse.md",
       "text": "坍缩理论 Collapse Theories (Giancarlo Ghirardi、Angelo Bassi)",
       "indent": 0,
-      "order": 1661
+      "order": 1662
     },
     {
       "kind": "link",
       "path": "q/qm-manyworlds.md",
       "text": "量子力学的多世界诠释 Many-Worlds Interpretation of Quantum Mechanics (Lev Vaidman)",
       "indent": 0,
-      "order": 1662
+      "order": 1663
     },
     {
       "kind": "link",
       "path": "q/qm-everett.md",
       "text": "埃弗雷特量子力学 Everettian Quantum Mechanics (Jeffrey Barrett)",
       "indent": 0,
-      "order": 1663
+      "order": 1664
     },
     {
       "kind": "link",
       "path": "q/qm-bohm.md",
       "text": "玻姆力学 Bohmian Mechanics (Sheldon Goldstein)",
       "indent": 0,
-      "order": 1664
+      "order": 1665
     },
     {
       "kind": "link",
       "path": "q/qm-modal.md",
       "text": "量子力学的模态解释 Modal Interpretations of Quantum Mechanics (Olimpia Lombardi、Dennis Dieks)",
       "indent": 0,
-      "order": 1665
+      "order": 1666
     },
     {
       "kind": "link",
       "path": "q/qm-relational.md",
       "text": "关系性量子力学 Relational Quantum Mechanics (Carlo Rovelli)",
       "indent": 0,
-      "order": 1666
+      "order": 1667
     },
     {
       "kind": "link",
       "path": "q/qm-consistent-histories.md",
       "text": "量子力学中的一致性历史方法 The Consistent Histories Approach to Quantum Mechanics (Robert B. Griffiths)",
       "indent": 0,
-      "order": 1667
+      "order": 1668
     },
     {
       "kind": "link",
       "path": "q/qm-decoherence.md",
       "text": "量子力学中退相干的作用 The Role of Decoherence in Quantum Mechanics (Guido Bacciagaluppi)",
       "indent": 0,
-      "order": 1668
+      "order": 1669
     },
     {
       "kind": "link",
       "path": "q/quantum-bayesian.md",
       "text": "量子贝叶斯模型和实用主义的量子理论观点 Quantum-Bayesian and Pragmatist Views of Quantum Theory (Richard Healey)",
       "indent": 0,
-      "order": 1669
+      "order": 1670
     },
     {
       "kind": "link",
       "path": "q/qm-retrocausality.md",
       "text": "量子力学中的逆因果关系 Retrocausality in Quantum Mechanics (Simon Friederich、Peter W. Evans)",
       "indent": 0,
-      "order": 1670
+      "order": 1671
     },
     {
       "kind": "link",
       "path": "q/qt-entangle.md",
       "text": "量子纠缠与信息 Quantum Entanglement and Information (Jeffrey Bub)",
       "indent": 0,
-      "order": 1671
+      "order": 1672
     },
     {
       "kind": "link",
       "path": "q/qt-quantcomp.md",
       "text": "量子计算 Quantum Computing (Michael Cuffaro、Amit Hagar)",
       "indent": 0,
-      "order": 1672
+      "order": 1673
     },
     {
       "kind": "link",
       "path": "q/qt-quantlog.md",
       "text": "量子逻辑和概率论 Quantum Logic and Probability Theory (Alexander Wilce)",
       "indent": 0,
-      "order": 1673
+      "order": 1674
     },
     {
       "kind": "link",
       "path": "q/quantum-field-theory.md",
       "text": "量子场论 Quantum Field Theory (Meinard Kuhlmann)",
       "indent": 0,
-      "order": 1674
+      "order": 1675
     },
     {
       "kind": "link",
       "path": "q/quantum-gravity.md",
       "text": "量子引力 Quantum Gravity (Steven Weinstein、Dean Rickles)",
       "indent": 0,
-      "order": 1675
+      "order": 1676
     },
     {
       "kind": "link",
       "path": "q/qt-consciousness.md",
       "text": "对意识的量子研究方法 Quantum Approaches to Consciousness (Harald Atmanspacher)",
       "indent": 0,
-      "order": 1676
+      "order": 1677
     },
     {
       "kind": "link",
       "path": "s/statphys-Boltzmann.md",
       "text": "玻尔兹曼在统计物理学方面的研究 Boltzmann’s Work in Statistical Physics (Jos Uffink)",
       "indent": 0,
-      "order": 1677
+      "order": 1678
     },
     {
       "kind": "link",
       "path": "s/statphys-statmech.md",
       "text": "统计力学哲学 Philosophy of Statistical Mechanics (Roman Frigg、Charlotte Werndl)",
       "indent": 0,
-      "order": 1678
+      "order": 1679
     },
     {
       "kind": "link",
       "path": "e/ergodic-hierarchy.md",
       "text": "遍历层级 The Ergodic Hierarchy (Roman Frigg、Joseph Berkovitz、Fred Kronz)",
       "indent": 0,
-      "order": 1679
+      "order": 1680
     },
     {
       "kind": "link",
       "path": "i/information-entropy.md",
       "text": "信息加工与热力学熵 Information Processing and Thermodynamic Entropy (Owen Maroney)",
       "indent": 0,
-      "order": 1680
+      "order": 1681
     },
     {
       "kind": "link",
       "path": "c/chaos.md",
       "text": "混沌 Chaos (Robert Bishop)",
       "indent": 0,
-      "order": 1681
+      "order": 1682
     },
     {
       "kind": "link",
       "path": "g/genrel-early.md",
       "text": "广义相对论的早期哲学解释 Early Philosophical Interpretations of General Relativity (Thomas A. Ryckman)",
       "indent": 0,
-      "order": 1682
+      "order": 1683
     },
     {
       "kind": "link",
       "path": "e/equivME.md",
       "text": "质能等价性 The Equivalence of Mass and Energy (Francisco Fernflores)",
       "indent": 0,
-      "order": 1683
+      "order": 1684
     },
     {
       "kind": "link",
       "path": "s/spacetime-convensimul.md",
       "text": "同时性的约定性 Conventionality of Simultaneity (Allen Janis)",
       "indent": 0,
-      "order": 1684
+      "order": 1685
     },
     {
       "kind": "link",
       "path": "g/gauge-theories.md",
       "text": "物理学中的规范理论 Gauge Theories in Physics (John Dougherty)",
       "indent": 0,
-      "order": 1685
+      "order": 1686
     },
     {
       "kind": "link",
       "path": "p/physics-interrelate.md",
       "text": "物理学中的理论间关系 Intertheory Relations in Physics (Patricia Palacios)",
-      "indent": 0,
-      "order": 1686
-    },
-    {
-      "kind": "link",
-      "path": "p/physics-structuralism.md",
-      "text": "物理学中的结构主义 Structuralism in Physics (Heinz-Juergen Schmidt)",
       "indent": 0,
       "order": 1687
     },
@@ -25188,291 +25188,291 @@
         ""
       ],
       [
-        1637,
+        1638,
         ""
       ],
       [
-        1637,
+        1638,
         "#### 定律与模拟"
       ],
       [
-        1637,
+        1638,
         ""
       ],
       [
-        1640,
+        1641,
         ""
       ],
       [
-        1640,
+        1641,
         "### 科学实验与测量"
       ],
       [
-        1640,
+        1641,
         ""
       ],
       [
-        1640,
+        1641,
         "#### 实验"
       ],
       [
-        1640,
-        ""
-      ],
-      [
         1641,
         ""
       ],
       [
-        1641,
+        1642,
+        ""
+      ],
+      [
+        1642,
         "#### 测量"
       ],
       [
-        1641,
-        ""
-      ],
-      [
         1642,
         ""
       ],
       [
-        1642,
+        1643,
+        ""
+      ],
+      [
+        1643,
         "### 科学进步与革命"
       ],
       [
-        1642,
+        1643,
         ""
       ],
       [
-        1642,
+        1643,
         "#### 进步与革命"
       ],
       [
-        1642,
+        1643,
         ""
       ],
       [
-        1646,
+        1647,
         ""
       ],
       [
-        1646,
+        1647,
         "#### 不可通约与统一"
       ],
       [
-        1646,
+        1647,
         ""
       ],
       [
-        1649,
+        1650,
         ""
       ],
       [
-        1649,
+        1650,
         "### 科学的社会维度"
       ],
       [
-        1649,
+        1650,
         ""
       ],
       [
-        1649,
+        1650,
         "#### 客观性与可重复性"
       ],
       [
-        1649,
+        1650,
         ""
       ],
       [
-        1651,
+        1652,
         ""
       ],
       [
-        1651,
+        1652,
         "#### 知识的社会维度"
       ],
       [
-        1651,
+        1652,
         ""
       ],
       [
-        1653,
+        1654,
         ""
       ],
       [
-        1653,
+        1654,
         "## 物理科学哲学"
       ],
       [
-        1653,
+        1654,
         ""
       ],
       [
-        1653,
+        1654,
         "### 量子力学与诠释"
       ],
       [
-        1653,
+        1654,
         ""
       ],
       [
-        1653,
+        1654,
         "#### 量子力学基础"
       ],
       [
-        1653,
+        1654,
         ""
       ],
       [
-        1660,
+        1661,
         ""
       ],
       [
-        1660,
+        1661,
         "#### 量子力学诠释"
       ],
       [
-        1660,
+        1661,
         ""
       ],
       [
-        1671,
+        1672,
         ""
       ],
       [
-        1671,
+        1672,
         "#### 量子信息与计算"
       ],
       [
-        1671,
+        1672,
         ""
       ],
       [
-        1674,
+        1675,
         ""
       ],
       [
-        1674,
+        1675,
         "#### 量子场论与引力"
       ],
       [
-        1674,
+        1675,
         ""
       ],
       [
-        1676,
+        1677,
         ""
       ],
       [
-        1676,
+        1677,
         "#### 量子与意识"
       ],
       [
-        1676,
-        ""
-      ],
-      [
         1677,
         ""
       ],
       [
-        1677,
+        1678,
+        ""
+      ],
+      [
+        1678,
         "### 统计物理与热力学"
       ],
       [
-        1677,
+        1678,
         ""
       ],
       [
-        1677,
+        1678,
         "#### 统计力学基础"
       ],
       [
-        1677,
+        1678,
         ""
       ],
       [
-        1677,
+        1678,
         "##### 统计力学"
       ],
       [
-        1677,
+        1678,
         ""
       ],
       [
-        1679,
+        1680,
         ""
       ],
       [
-        1679,
+        1680,
         "##### 遍历理论"
       ],
       [
-        1679,
-        ""
-      ],
-      [
         1680,
         ""
       ],
       [
-        1680,
+        1681,
+        ""
+      ],
+      [
+        1681,
         "#### 熵与混沌"
       ],
       [
-        1680,
+        1681,
         ""
       ],
       [
-        1682,
+        1683,
         ""
       ],
       [
-        1682,
+        1683,
         "### 时空与引力"
       ],
       [
-        1682,
+        1683,
         ""
       ],
       [
-        1682,
+        1683,
         "#### 时空结构与约定"
       ],
       [
-        1682,
+        1683,
         ""
       ],
       [
-        1682,
+        1683,
         "##### 广义相对论与质能"
       ],
       [
-        1682,
+        1683,
         ""
       ],
       [
-        1684,
+        1685,
         ""
       ],
       [
-        1684,
+        1685,
         "##### 约定与规范理论"
       ],
       [
-        1684,
+        1685,
         ""
       ],
       [
-        1686,
+        1687,
         ""
       ],
       [
-        1686,
+        1687,
         "#### 跨理论关系与对称性"
       ],
       [
-        1686,
+        1687,
         ""
       ],
       [
@@ -25545,7 +25545,7 @@
       ],
       [
         1699,
-        "#### 气候科学"
+        "### 气候科学"
       ],
       [
         1699,

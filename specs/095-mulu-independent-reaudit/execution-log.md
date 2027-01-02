@@ -105,3 +105,23 @@
 
 - 本轮补齐 `sq20-67..71`、`sq20-80`、`sq20-33` 机检：`sep catalog mulu-audit verify` 全部 rows=20、bad_rows=0（sq20-33 原缺 manifest，已核验通过）。
 - 已机检片数累计 76 片（sq20-01..76 除 32 见下，含 32、77..80 部分）；实际通过清单：01–31、33–36、38–76、80（共 75 片通过；sq20-32 已通过，sq20-77..79、81..94 待续）。
+
+## 2027-01-02 第 7 波第二批裁定（sq20-77..83）
+
+- 逐条呈报与裁定（台账 `state/095/rulings.tsv` 批 7 续行）：1522 logic-dynamic 移「非经典逻辑 > 模态与时态 > 模态与时态逻辑」（删空节「动态逻辑」）；1536 logic-justification 改「证成逻辑」并连改节名「确证、可证性与对话」→「证成、可证性与对话」；1554 situations-semantics 维持现位置；1572 continuum-hypothesis 改「连续统假设」（旧题名转别名）；1603 wesley-salmon 人名表改「韦斯利·萨尔蒙」；1619 prediction-accommodation 改「预测与容纳」（别名行同步）；1625 causal-explanation-science 改「科学解释的因果进路」（别名行同步）；1623 experimental-philosophy 维持现位置；1635 scientific-reduction 移「科学进步与革命 > 不可通约与统一」；1660 kochen-specker 括注「KS 定理」保留并写入术语表主形（用户裁定「把括注加入术语表」）；1570 nonwellfounded-set-theory 作者维持 Moss；1640 作者栏维持三栏（用户裁定「sep 页面是啥就是啥」），并补登人名表条「Alvarado, Ramon」（与人名表既有 Alvarado, José Tomás 为异人）。
+- 写回：`zh/mu-lu-s.md`／`zh/SUMMARY.md`（题名 5、迁移 2、节名 1、别名 3）；H1 5 件经 `sep check summary --sync-headers`（residual 0）；`sep catalog build-mulu`（rows 1877／links 1877）；`baseline/termbase/persons.tbx` 改 Wesley Salmon 主形并新增 Alvarado, Ramon（entries 4962→4963）；`baseline/termbase/terms.tbx` 改 Kochen-Specker theorem 主形为「科亨-施佩克尔定理（KS 定理）」；`sep termbase render` 重渲两 MD。
+- 门禁：`sep check --all` 35/35 通过（两次复跑均绿）。
+
+### 1646 rationality-historicist 作者署名差异归因（用户问「为何没有刷新」）
+
+- 实测：本地 `html/rationality-historicist/index.html` 139726 字节、sha256 `8706ea9266b94b5ce9e6f3858700fdbe805dfbeed109dab90c816dcb1f1d7655`；当场抓取线上 `https://plato.stanford.edu/entries/rationality-historicist/` 同为 139726 字节，页内 `article-copyright` 块仍为「Copyright © 2017 by Thomas Nickles」，`citation_author`／`DC.creator` 亦仅 Nickles。→ 本地钉与线上页**逐字节相同**，抓取未落后，`baseline/entries.json`（fetched_at 2026-11-25T03:31:08Z，authors=[Nickles, Thomas]，archive_edition Winter 2025）与之一致。
+- 三人署名（Nickles、Sturm、Feest）仅出现于 SEP 元数据层：archinfo 引文行与 BibTeX `author` 字段，并标注 `[new author(s)]`；正文本页署名与版权行未改。与 1132 pragmatic-belief-god 同型（该条 archinfo 引文含 Elizabeth Jackson，页面署名与 BibTeX 仅 Jordan），属上游元数据自相矛盾，非本地抓取缺陷。
+- 处置：auth 维持 KEEP，不写回；待 SEP 修正页面署名后由 `sep fetch catalog`／`sep compare` 检出并按 ADR-0151 分级处理。归档页 `archives/win2025/entries/rationality-historicist/` 正文末尾同样只署 Nickles（acknowledgments 提及 Matheson、Dallmann 为前版作者）。
+
+## 2027-01-02 第 7 波第三批（sq20-83..86 回收与 sq20-85 裁定写回）
+
+- 机检：`sq20-83`、`sq20-85`、`sq20-86` 经 `sep catalog mulu-audit verify` 通过（rows=20、bad_rows=0）。`sq20-85` 初检报 80 项 E_SLICE（KEEP 维度的建议列填了“—”占位），主代理按契约清理占位（非 MOVE/CHANGE 的新值列必须留空）后复验通过；该片本身裁定无错。
+- 逐条裁定（台账批 8）：1688 physics-structuralism 移「一般科学哲学 > 科学理论与模型 > 理论与模型」（PP 二级类＝General Philosophy of Science，模型论进路，与《科学理论的结构》同类）；1700 climate-science 由「专题与人物 > 气候科学」H4 上提为 H3「物理科学哲学 > 气候科学」（队列 PP 列 Value Theory／Normative Ethics 明显错位，按 en_title 与摘要判类）。
+- 写回：`zh/mu-lu-s.md` 迁移 2 条并新建 H3「气候科学」节；`sep catalog build-mulu` 重建（rows 1877／links 1877）；`sep check --all` 35/35。
+- sq20-83 两项观察处置：1660 kochen-specker 括注经用户裁定改为「把括注加入术语表」（terms.tbx 主形＝科亨-施佩克尔定理（KS 定理），已提交）；1646 rationality-historicist 作者维持 KEEP，归因见上节。
+- sq20-86 全 20 条 KEEP（cls／title／en／auth 四项全维持），未产生写回项。

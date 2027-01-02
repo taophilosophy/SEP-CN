@@ -4646,6 +4646,7 @@ outline: [1, 6]
 * [科学模型 Models in Science (Roman Frigg、Stephan Hartmann)](m/models-science.md)
 * [科学理论的结构 The Structure of Scientific Theories (Rasmus Grønfeldt Winther)](s/structure-scientific-theories.md)
 * [科学表征 Scientific Representation (Roman Frigg、James Nguyen)](s/scientific-representation.md)
+* [物理学中的结构主义 Structuralism in Physics (Heinz-Juergen Schmidt)](p/physics-structuralism.md)
 
 #### 定律与模拟
 
@@ -4768,7 +4769,6 @@ outline: [1, 6]
 #### 跨理论关系与对称性
 
 * [物理学中的理论间关系 Intertheory Relations in Physics (Patricia Palacios)](p/physics-interrelate.md)
-* [物理学中的结构主义 Structuralism in Physics (Heinz-Juergen Schmidt)](p/physics-structuralism.md)
 * [对称性与对称性破缺 Symmetry and Symmetry Breaking (Katherine Brading、Elena Castellani、Nicholas Teh)](s/symmetry-breaking.md)
 
 ### 宇宙学
@@ -4797,7 +4797,7 @@ outline: [1, 6]
 * [空穴论证 The Hole Argument (John D. Norton、Oliver Pooley、James Read)](s/spacetime-holearg.md)
 * [爱因斯坦的科学哲学 Einstein’s Philosophy of Science (Don A. Howard、Marco Giovanelli)](e/einstein-philscience.md)
 
-#### 气候科学
+### 气候科学
 
 * [气候科学 Climate Science (Wendy Parker)](c/climate-science.md)
 
