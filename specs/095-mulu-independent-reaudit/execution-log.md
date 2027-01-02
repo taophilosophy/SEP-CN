@@ -164,3 +164,12 @@
 - sq20-94：17 条四维全 KEEP，无写回项；记录两处上游漂移：1876 johann-herbart 上游 archinfo 三人署名（Kim、Landerer、Huemer）而本地 en 仅 Kim（待 `sep compare`）；1876 cls 的 pp_minor＝Logic and Philosophy of Logic 属跨列噪声。
 - n20-07：`verify_names.py` 通过（KEEP 18／CHANGE 1／HOLD 1）；写回 persons.tbx 三项——Goff, Philip 改「菲利普·高夫」（上海文艺社 2024《伽利略的错误》署「菲利普·高夫」）；Wansing, Heinrich 用户裁定取「海因里希·万辛」（人大社 2023《逻辑全能问题研究》作“万星”，《科学技术哲学研究》作“万辛”，《重庆理工大学学报》作“万森”）；Visser, Albert life 由 1913–1982（误取荷兰作家 Ab Visser）更正为 1950–（Utrecht 大学 Catalogus professorum）。
 - 门禁：`sep check --all` 35/35。
+
+## 2027-01-02 第 13–18 波：人名切片 n20-08..16 收尾与音译统一
+
+- 机检：`n20-08..16` 全部经 `state/095/verify_names.py` 通过（no_web_rows 空、key 闭合、KEEP/HOLD 行 new_translation 留空）。**人名 16 片（315 位）全部完成**。
+- 写回 persons.tbx：n20-08（纳内、R. 杰伊·华莱士、泰伊）；n20-10（范·罗伊恩、卢坡尔、彼得·琼斯、布洛克，另 Daniel Bell 身份更正为「贝淡宁／加拿大／1964–」——原记社会学家 Daniel Bell 1919–2011 属异人）；n20-09（大卫·亨特、J. L. 雪兰伯格）；n20-12（斯穆茨、珍妮弗·索尔、朱丽叶·肯尼迪、科普兰）；n20-11（迪特里希、肖伊尔曼、莱斯利·格林、萨特韦尔、凯·斯皮克曼、阿瑟·李普斯坦）；n20-15（帕索、拉蒂凯宁、柯立文、普拉特）；n20-16（皮斯、詹妮弗·霍金斯、法登、斯蒂芬·威尔金森、利斯特）；n20-13（沃伦斯基、夏皮罗、阿洛尼、帕森斯、约翰·L. 贝尔、加森、莱斯托、巴尔塔格、马雷斯、韦纳宁、魏达格、林内博）；n20-14（莫特盖特、塞基伯格、M. Randall Holmes 补全名、莫斯、寇易、朗基诺）。
+- 维持/存疑：Thagard「保罗·萨加德」、Carlson「艾伦·卡尔森」维持（用户裁定）；Jennifer Saul「珍妮弗」与 Jennifer Hawkins「詹妮弗」首字各自尊重来源（用户裁定）。
+- 音译统一（用户裁定）：church-turing「邱奇」→「丘奇」，同步术语表 `Church-Turing thesis` 主形、SUMMARY 条目与别名行、词条 H1；`Church's thesis` 主形本已作「丘奇论题」。
+- 字段更正（用户批准）：Joyce, James（决策论学者）life 由 1882–1941（文学家数据）改为「—」。
+- 门禁：`sep check --all` 35/35（含 golden、collision-parity）。

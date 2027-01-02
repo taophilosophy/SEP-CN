@@ -39504,7 +39504,7 @@
         <descrip type="key">Joyce, James</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">现代学者保留英文（ADR-0022；决策论与贝叶斯认识论，本词条作者）；籍属/生卒联网查证：GND 规范标目 gnd 118558501（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）；籍属/生卒联网查证：SEP 原文 en/decision-theory:1876（2026-11-21 查，凭证 verify-2026-11-20-people.tsv）</descrip>
+        <descrip type="source">现代学者保留英文（ADR-0022；决策论与贝叶斯认识论，本词条作者）；籍属/生卒联网查证：GND 规范标目 gnd 118558501（2026-11-20 查）；2027-01-02 095 复评（用户批准）：原 life 1882–1941 系文学家詹姆斯·乔伊斯数据，与本人（密歇根大学 C. H. Langford 讲席现代学者）无关，置“—”</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -39513,7 +39513,7 @@
         <descrip type="order">2329</descrip>
         <descrip type="firstOccurrence">bayes-theorem</descrip>
         <descrip type="nationality">美国</descrip>
-        <descrip type="life">1882–1941</descrip>
+        <descrip type="life">—</descrip>
         <langSec xml:lang="en"><termSec><term>Joyce, James</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>James Joyce（现代学者，保留英文）</term></termSec></langSec>
       </conceptEntry>

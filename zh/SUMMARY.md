@@ -470,8 +470,8 @@
 * \*社会选择——见社会选择理论 choice, social — see social choice theory
 * [哲学与基督教神学 Philosophy and Christian Theology (William Wood)](c/christiantheology-philosophy.md)
 * [阿隆佐·丘奇 Alonzo Church (Harry Deutsch、Oliver Marshall)](c/church.md)
-* [邱奇-图灵论题 The Church-Turing Thesis (B. Jack Copeland)](c/church-turing.md)
-* \*邱奇论题——见邱奇-图灵论题 Church’s Thesis — see The Church-Turing Thesis
+* [丘奇-图灵论题 The Church-Turing Thesis (B. Jack Copeland)](c/church-turing.md)
+* \*丘奇论题——见丘奇-图灵论题 Church’s Thesis — see The Church-Turing Thesis
 * [西塞罗 Cicero (Raphael Woolf)](c/cicero.md)
 * [公民身份 Citizenship (Dominique Leydet)](c/citizenship.md)
 * [公民教育 Civic Education (Jack Crittenden、Peter Levine)](c/civic-education.md)

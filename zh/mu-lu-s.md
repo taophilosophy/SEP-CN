@@ -5057,7 +5057,7 @@ outline: [1, 6]
 
 * [可计算性与复杂度 Computability and Complexity (Neil Immerman)](c/computability.md)
 * [计算复杂性理论 Computational Complexity Theory (Walter Dean)](c/computational-complexity.md)
-* [邱奇-图灵论题 The Church-Turing Thesis (B. Jack Copeland)](c/church-turing.md)
+* [丘奇-图灵论题 The Church-Turing Thesis (B. Jack Copeland)](c/church-turing.md)
 * [图灵机 Turing Machines (Liesbeth De Mol)](t/turing-machine.md)
 
 #### 计算模型与哲学

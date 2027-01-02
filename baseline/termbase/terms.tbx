@@ -16823,7 +16823,7 @@
       </conceptEntry>
       <conceptEntry id="t-789d18fee482bb97">
         <descrip type="key">Church-Turing thesis</descrip>
-        <descrip type="source">SUMMARY 定名沿用（日志 2024-05-20 同名）；2026-11-15 日志增补</descrip>
+        <descrip type="source">SUMMARY 定名沿用（日志 2024-05-20 同名）；2026-11-15 日志增补；2027-01-02 095 复评（用户裁定）：与人名表“阿隆佐·丘奇”、SUMMARY 472／2671 行“丘奇”统一，主形由“邱奇-图灵论题”改“丘奇-图灵论题”</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-15</descrip>
         <descrip type="owner">术语员</descrip>
@@ -16831,7 +16831,7 @@
         <descrip type="section">C</descrip>
         <descrip type="order">1195</descrip>
         <descrip type="firstOccurrence">SUMMARY 题名（c/church-turing）</descrip>
-        <langSec xml:lang="zh-Hans"><termSec><term>邱奇-图灵论题</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>丘奇-图灵论题</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-f65dc838cf6117af">
         <descrip type="key">chymistry</descrip>
