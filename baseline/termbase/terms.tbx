@@ -67858,7 +67858,7 @@
       </conceptEntry>
       <conceptEntry id="t-bf7a2511149f9915">
         <descrip type="key">Kochen-Specker theorem</descrip>
-        <descrip type="source">沿词条 k/kochen-specker 定名（H1 同形）；凭证 2026-11-12</descrip>
+        <descrip type="source">沿词条 k/kochen-specker 定名（H1 同形）；凭证 2026-11-12；2027-01-02 095 复评（用户裁定）：题名与词条 H1 均作“科亨-施佩克尔定理（KS 定理）”，括注 KS 定理属主形一部分，主形同步补括注</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-12</descrip>
         <descrip type="owner">术语员</descrip>
@@ -67866,7 +67866,7 @@
         <descrip type="section">K</descrip>
         <descrip type="order">4332</descrip>
         <descrip type="firstOccurrence">quantum-bayesian</descrip>
-        <langSec xml:lang="zh-Hans"><termSec><term>科亨-施佩克尔定理</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>科亨-施佩克尔定理（KS 定理）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-d434c65ce453c16f">
         <descrip type="key">Kodō</descrip>

@@ -5396,7 +5396,7 @@
 | knowledge-that | — | 知识-那 | knowledge-value | 知识论通行（与 knowledge-how 对举的直译体例；命题知识之特称）；凭证 2026-11-08 | 2026-11-08 |
 | koan | 公案 | 公案 | 语料回收（宗教与科学哲学族扫描 2026-11-25） | 学界惯例；禅宗研究通行（语料 6 次；原文列填汉字）；凭证 2026-11-25 | 2026-11-25 |
 | Kochen-Specker | — | 科亨-施佩克尔 | 语料回收（词汇表并网） | 学界通行（Kochen–Specker 定理语境，双人名连用）；词汇表并网（ADR-0036） | 2026-11-13 |
-| Kochen-Specker theorem | — | 科亨-施佩克尔定理 | quantum-bayesian | 沿词条 k/kochen-specker 定名（H1 同形）；凭证 2026-11-12 | 2026-11-12 |
+| Kochen-Specker theorem | — | 科亨-施佩克尔定理（KS 定理） | quantum-bayesian | 沿词条 k/kochen-specker 定名（H1 同形）；凭证 2026-11-12；2027-01-02 095 复评（用户裁定）：题名与词条 H1 均作“科亨-施佩克尔定理（KS 定理）”，括注 KS 定理属主形一部分，主形同步补括注 | 2026-11-12 |
 | Kodō | 古道 | 古道 | kokugaku-school | 国学核心概念（Ancient Way）；学界通行 | 2026-11-28 |
 | Kodō taii | 古道大意 | 《古道大意》 | kokugaku-school | 平田笃胤著作；书名汉字 | 2026-11-28 |
 | koinai ennoiai (common notions) | κοιναὶ ἔννοιαι | 共同观念（首现括注原文） | olympiodorus | 新柏拉图主义认识论术语（亦作常识）；Tarrant 英译 common notions；凭证 2026-11-08；删亦作“常识”（与他行主译撞形，2026-11-21 撞形处置） | 2026-11-21 |
