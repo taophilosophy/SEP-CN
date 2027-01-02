@@ -173,3 +173,10 @@
 - 音译统一（用户裁定）：church-turing「邱奇」→「丘奇」，同步术语表 `Church-Turing thesis` 主形、SUMMARY 条目与别名行、词条 H1；`Church's thesis` 主形本已作「丘奇论题」。
 - 字段更正（用户批准）：Joyce, James（决策论学者）life 由 1882–1941（文学家数据）改为「—」。
 - 门禁：`sep check --all` 35/35（含 golden、collision-parity）。
+
+## 2027-01-02 095 收官
+
+- 覆盖：词条 94 片（1877 条）、人名 16 片（315 位）全部机检通过；并账 `results/ledger.tsv`（1877 行、seq 1..1877 无缺号、无重复）、`results/names-ledger.tsv`（315 位闭合）、`results/diff-vs-091.tsv`（344 行差异）、`results/report.md`。
+- 裁定分布：cls KEEP 1854／MOVE 15／HOLD 8；title KEEP 1800／CHANGE 53／HOLD 24；en KEEP 1877；auth KEEP 1877；人名 KEEP 242／CHANGE 58／HOLD 15。
+- 写回：本会话共 18 批提交（第 1–18 批），门禁恒 35/35；18 批含题名约 45 件、迁移／新节约 15 件、节名 6 件、人名约 60 项、术语 4 项。
+- 未决／留痕：HOLD 项按用户裁定或维持现状，全部登记 `state/095/rulings.tsv`；上游元数据漂移（1646 rationality-historicist 三人署名、1876 johann-herbart）留待 `sep fetch catalog`／`sep compare` 分级处置。

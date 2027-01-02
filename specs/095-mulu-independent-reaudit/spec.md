@@ -1,7 +1,7 @@
 # specs/095 — mu-lu-s 第二轮独立全量复评（分类／题名／作者人名，联网逐条）
 
 - 编号：`specs/095-mulu-independent-reaudit`；立项日期：2027-01-01
-- 状态：进行中
+- 状态：已完成（2027-01-02；台账 1877 行、人名 315 位、94＋16 片全机检通过、门禁 35/35）
 - 承办：主代理单干（ADR-0034）；本轮未申请子代理授权（ADR-0153：批准不继承）
 - 上位：宪法、`rules/08-intent-first.md`、`rules/01-repository-structure.md`、`rules/03-terminology.md`、ADR-0012、ADR-0022、ADR-0039、ADR-0078
 
@@ -98,3 +98,5 @@ SEP 本身无公开分类体系（字母序目录＋Related Entries）。主锚�
 - 其余：30 片新增候选 17 条待逐条呈报；31–94 切片与人名切片待继续。
 - 2027-01-01 22:25 续轮（用户重发同一指令，三问裁定）：①**先只处理候选**（暂不续切片）；②本轮**批准子代理按 095 口径**（当轮有效，未派发）；③**先呈报待裁 20 条**。主代理复核后产出 `results/candidates-batch2.tsv`（20 条：改 15／维持 3／维持＋人名表 1／HOLD 改 1），并记 `sq20-33` BOM 修复；关联发现 660 descartes-ideas 同构待裁。待用户裁定后写回。
 - 2027-01-01 22:5x 第二批逐条裁定与写回（用户指令「逐条问我」）：20 条逐条提问并裁定——改 16（209／254／256／261／277／282／390／418／437／448／493／497／555／651／755／762）、维持 3（210／269／521）、维持题名＋改人名表 1（211）；连带 5 项均准（660 同改「笛卡尔的观念理论」、H3「道教」→「道家与道教」、节名「杜波依斯与黑人精神」、新增术语 Négritude＝黑人精神、增补人名表 Cugoano）。已写回 mu-lu-s／SUMMARY／H1／mulu-map／persons.tbx／terms.tbx／term-concepts.md，`sep check --all` 34/34；见 `results/changes-batch2.tsv`（22 行）。剩余 56 片与人名切片待续（需当轮授权）。
+
+- 2027-01-02 收官：94 片词条（1877 条）与 16 片人名（315 位）全部机检通过，并账产出 `results/ledger.tsv`（1877 行、seq 无缺号）、`results/names-ledger.tsv`（315 位）、`results/diff-vs-091.tsv`（与 091 差异 344 行：cls 50、title 290、auth 4、en 0）、`results/report.md`。裁定分布：cls KEEP 1854／MOVE 15／HOLD 8；title KEEP 1800／CHANGE 53／HOLD 24；en 与 auth 全 KEEP；人名 KEEP 242／CHANGE 58／HOLD 15。写回共 18 批提交，门禁 `sep check --all` 35/35。
