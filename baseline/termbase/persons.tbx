@@ -4559,7 +4559,7 @@
         <descrip type="key">Arthur Ripstein</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行音译；籍属/生卒联网查证：Wikidata Q93239038（2026-11-24 查，凭证 people-wikidata-2026-11-24-b13.tsv）；法哲学与康德政治哲学（《强力与自由》）</descrip>
+        <descrip type="source">音译；凭证 2026-11；2027-01-02 095 复评（用户裁定）：知识产权出版社 2016《强力与自由》（毛安翼译）署“[加]李普斯坦”，多家馆藏 MARC 同形，用户裁定取该形；《交大法学》2023(4) 王昱博文作“里普斯坦”、另有“瑞普斯坦”列备查</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-24</descrip>
         <descrip type="owner">术语员</descrip>
@@ -4570,7 +4570,7 @@
         <descrip type="nationality">加拿大</descrip>
         <descrip type="life">1958–</descrip>
         <langSec xml:lang="en"><termSec><term>Arthur Ripstein</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>阿瑟·里普斯坦</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>阿瑟·李普斯坦</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-16c342091123387a">
         <descrip type="key">Arthur Schopenhauer</descrip>
@@ -10572,7 +10572,7 @@
         <descrip type="key">Brock, Gillian</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">音译（全球正义与卫生人力资源）；凭证 2026-11-12</descrip>
+        <descrip type="source">重庆出版社 2014《全球正义：世界主义的视角》（王珀、丁祎译，ISBN 9787229075880）署“（新西兰）吉莉安·布洛克”，译后记与多馆 OPAC 一致；2027-01-02 095 复评（用户批准），现译“布罗克”改“布洛克”</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-12</descrip>
         <descrip type="owner">术语员</descrip>
@@ -10581,7 +10581,7 @@
         <descrip type="order">623</descrip>
         <descrip type="firstOccurrence">immigration</descrip>
         <langSec xml:lang="en"><termSec><term>Brock, Gillian</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>吉莉安·布罗克</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>吉莉安·布洛克</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-92831cbc5bccdd74">
         <descrip type="key">Brod, Max</descrip>
@@ -16314,7 +16314,7 @@
         <descrip type="key">Copeland, B. Jack</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">无通行汉名，保留英文原名（本词条作者，图灵研究学者）；凭证 2026-11-10</descrip>
+        <descrip type="source">中信出版集团 2022《图灵传：智能时代的拓荒者》（王勇、黄红华译，ISBN 978-7-5217-4572-6）署“（英）B. 杰克·科普兰著”，多馆 OPAC 一致；2027-01-02 095 复评（用户批准）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-09</descrip>
         <descrip type="owner">术语员</descrip>
@@ -16325,7 +16325,7 @@
         <descrip type="nationality">新西兰／英国</descrip>
         <descrip type="life">1950–</descrip>
         <langSec xml:lang="en"><termSec><term>Copeland, B. Jack</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>B. Jack Copeland（无通行汉名，保留英文原名）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>B. 杰克·科普兰</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-050b6e2ba2e714f3">
         <descrip type="key">Copernicus, Nicolaus</descrip>
@@ -17017,7 +17017,7 @@
         <descrip type="key">Crispin Sartwell</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行音译；籍属/生卒联网查证：Wikidata Q5186051（2026-11-24 查，凭证 people-wikidata-2026-11-24-b18.tsv）；美学与政治哲学（《Six Names of Beauty》）</descrip>
+        <descrip type="source">原记无通行汉名保留英文原名；凭证 2026-11；2027-01-02 095 复评（用户批准）：南京大学出版社 2017《美的六种命名》（郑从容译，ISBN 978-7-305-17855-9）署“（美）克里斯平·萨特韦尔（Crispin Sartwell）著”，改从</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-24</descrip>
         <descrip type="owner">术语员</descrip>
@@ -17028,7 +17028,7 @@
         <descrip type="nationality">美国</descrip>
         <descrip type="life">1958–</descrip>
         <langSec xml:lang="en"><termSec><term>Crispin Sartwell</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Crispin Sartwell（无通行汉名，保留英文原名）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>克里斯平·萨特韦尔</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-b5b2982cc3b6700c">
         <descrip type="key">Critias</descrip>
@@ -17808,7 +17808,7 @@
         <descrip type="key">Daniel Bell</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行汉译（社会学家，《意识形态的终结》作者）；审定库无相关命中（termonline-all 凭证 2026-11-13）；籍属/生卒联网查证：Wikidata Q316330（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）</descrip>
+        <descrip type="source">SEP communitarianism 作者为 Daniel A. Bell；复旦社科高研院页与山东大学政管学院页作“贝淡宁（Daniel A. Bell）”，自署汉名（三联 2001《社群主义及其批评者》）；儒家网作者简介“一九六四年出生于加拿大蒙特利尔”；2027-01-02 095 复评（用户批准）；原 nationality=美国／life=1919–2011 系社会学家 Daniel Bell，属异人，已更正</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -17816,10 +17816,10 @@
         <descrip type="section">D</descrip>
         <descrip type="order">1048</descrip>
         <descrip type="firstOccurrence">law-ideology</descrip>
-        <descrip type="nationality">美国</descrip>
-        <descrip type="life">1919–2011</descrip>
+        <descrip type="nationality">加拿大</descrip>
+        <descrip type="life">1964–</descrip>
         <langSec xml:lang="en"><termSec><term>Daniel Bell</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>丹尼尔·贝尔</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>贝淡宁</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-efbbe87eae5337f3">
         <descrip type="key">Daniel Sennert</descrip>
@@ -19630,7 +19630,7 @@
         <descrip type="key">Dietrich, Franz</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">现代学者无通行汉名，保留英文（ADR-0022）</descrip>
+        <descrip type="source">原记现代学者保留英文；凭证 2026-11；2027-01-02 095 复评（用户批准）：中文论文《判断聚合的可接受性问题分析》以“利斯特（Christian List）、迪特里希（Franz Dietrich）”并列署名，德语人名通译“迪特里希”，改从</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-02</descrip>
         <descrip type="owner">术语员</descrip>
@@ -19639,7 +19639,7 @@
         <descrip type="order">1156</descrip>
         <descrip type="firstOccurrence">jury-theorems</descrip>
         <langSec xml:lang="en"><termSec><term>Dietrich, Franz</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Franz Dietrich（现代学者，保留英文）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>弗朗茨·迪特里希</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-7cb410aa563de21c">
         <descrip type="key">Digby, Kenelm</descrip>
@@ -35285,7 +35285,7 @@
         <descrip type="key">Hunt, David</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界惯例音译（ divine foreknowledge 研究者）；正文首次出现括注原文；凭证 2026-11-09</descrip>
+        <descrip type="source">中国人民大学出版社“人文与社会译丛”《自由意志、能动性与生命的意义》中译与 Spiegel《宗教哲学》中译讲义均作“大卫·亨特”；现译把体例注塞进术语字段且缺本名；2027-01-02 095 复评（用户批准）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-09</descrip>
         <descrip type="owner">术语员</descrip>
@@ -35295,7 +35295,7 @@
         <descrip type="firstOccurrence">omniscience</descrip>
         <descrip type="nationality">美国</descrip>
         <langSec xml:lang="en"><termSec><term>Hunt, David</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>亨特（David Hunt，保留英文原名于首次括注）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>大卫·亨特</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-aafd11a9d90d6fe7">
         <descrip type="key">Hunter, Michael J.</descrip>
@@ -37798,7 +37798,7 @@
         <descrip type="key">Jennifer Saul</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行音译；籍属/生卒联网查证：Wikidata Q17011286（2026-11-24 查，凭证 people-wikidata-2026-11-24-b9.tsv）；语言哲学与女性主义哲学（含隐含义与欺骗）</descrip>
+        <descrip type="source">浙江人民出版社 2025《女思想家》（廖玉笛译，ISBN 978-7-213-11882-1）第 10 章“内隐偏见”署名“珍妮弗·索尔”；2027-01-02 095 复评（用户批准）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-24</descrip>
         <descrip type="owner">术语员</descrip>
@@ -37809,7 +37809,7 @@
         <descrip type="nationality">英国</descrip>
         <descrip type="life">1968–</descrip>
         <langSec xml:lang="en"><termSec><term>Jennifer Saul</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Jennifer Saul（无通行汉名，保留英文原名）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>珍妮弗·索尔</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-087846b9cd2b87fa">
         <descrip type="key">Jennifer Tsien</descrip>
@@ -39251,7 +39251,7 @@
         <descrip type="key">Jones, Peter</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界惯例音译（本词条引用文献作者；正文以姓行文）；凭证 2026-11-08</descrip>
+        <descrip type="source">刘叶深《权利内容路径下的集体权利概念及其类型》作“彼得·琼斯”（纽卡斯尔 Peter Jones）；现译仅存姓氏，与本表现代学者全名体例不合；2027-01-02 095 复评（用户批准）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-08</descrip>
         <descrip type="owner">术语员</descrip>
@@ -39260,7 +39260,7 @@
         <descrip type="order">2314</descrip>
         <descrip type="firstOccurrence">hume-aesthetics</descrip>
         <langSec xml:lang="en"><termSec><term>Jones, Peter</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>琼斯</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>彼得·琼斯</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-279109132b4d85a4">
         <descrip type="key">Jordan of Saxony</descrip>
@@ -40924,7 +40924,7 @@
         <descrip type="key">Kennedy, Juliette</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">无通行汉名，保留英文原名；凭证 2026-11-09；籍属/生卒联网查证：GND 规范标目 gnd 1023532948（2026-11-14 查，凭证 verify-2026-11-14-gnd-n.tsv）</descrip>
+        <descrip type="source">译自 Quanta 的中文长文《哥德尔不完备性定理究竟意味着什么？》（澎湃／新浪财经）署“朱丽叶·肯尼迪（Juliette Kennedy）”；2027-01-02 095 复评（用户批准）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-14</descrip>
         <descrip type="owner">术语员</descrip>
@@ -40935,7 +40935,7 @@
         <descrip type="nationality">美国</descrip>
         <descrip type="life">1955–</descrip>
         <langSec xml:lang="en"><termSec><term>Kennedy, Juliette</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Kennedy（无通行汉名，保留英文原名）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>朱丽叶·肯尼迪</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-4c3cdce4058104a3">
         <descrip type="key">Kenny, Anthony</descrip>
@@ -44922,7 +44922,7 @@
         <descrip type="key">Leslie Green</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行音译；籍属/生卒联网查证：Wikidata Q129722（2026-11-24 查，凭证 people-wikidata-2026-11-24-b9.tsv）；法哲学（法律实证主义）；Wikidata Q129722 生年记 1918 有误，从英文维基百科 1956</descrip>
+        <descrip type="source">原记无通行汉名保留英文原名；凭证 2026-11；2027-01-02 095 复评（用户批准）：法律出版社 2018《法律的概念（第三版）》收其新撰绪论，署“莱斯利·格林 郑斯璐 译 屠凯 校”，属正式出版译本署名，改从</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-24</descrip>
         <descrip type="owner">术语员</descrip>
@@ -44933,7 +44933,7 @@
         <descrip type="nationality">英国（苏格兰）／加拿大</descrip>
         <descrip type="life">1956–</descrip>
         <langSec xml:lang="en"><termSec><term>Leslie Green</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Leslie Green（无通行汉名，保留英文原名）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>莱斯利·格林</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-18bd364fef2cdf88">
         <descrip type="key">Leslie Pincus</descrip>
@@ -47149,7 +47149,7 @@
         <descrip type="key">Luper, Steven</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行音译（本词条作者）；凭证 2026-11-08；籍属/生卒联网查证：GND 规范标目 gnd 139815147（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）</descrip>
+        <descrip type="source">中国人民大学出版社 2014《伦理学是什么》（陈燕译，ISBN 978-7-300-17946-9）与 2008《伦理学导论》均署“史蒂文·卢坡尔（Steven Luper）”；2027-01-02 095 复评（用户批准），现译“卢珀”改“卢坡尔”</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -47160,7 +47160,7 @@
         <descrip type="nationality">美国</descrip>
         <descrip type="life">1956–</descrip>
         <langSec xml:lang="en"><termSec><term>Luper, Steven</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>史蒂文·卢珀</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>史蒂文·卢坡尔</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-36e738607df087bf">
         <descrip type="key">Luppicini, Rocci</descrip>
@@ -54339,7 +54339,7 @@
         <descrip type="key">Nanay, Bence</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">音译；籍属复核 2027-01-01：生于布达佩斯、匈牙利籍，安特卫普大学教授（本人主页／ORCID）；specs/091 复核（HOLD 裁定）</descrip>
+        <descrip type="source">译林出版社 2023《美学》（牛津通识读本，史正永译，ISBN 978-7-5447-9799-3）署“（匈）本斯·纳内著”，台版日出 2022《美學》（蔡宜真译）署“本斯．納內”，两版正式译本一致；2027-01-02 095 复评（用户批准），现译“纳奈”改“纳内”</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -54350,7 +54350,7 @@
         <descrip type="nationality">匈牙利／比利时</descrip>
         <descrip type="life">1974–</descrip>
         <langSec xml:lang="en"><termSec><term>Nanay, Bence</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>本斯·纳奈</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>本斯·纳内</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-029036b1dab98adf">
         <descrip type="key">Nanyue Huairang</descrip>
@@ -67154,7 +67154,7 @@
         <descrip type="key">Schellenberg, J. L.</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行音译（宗教怀疑论、终极主义的信仰）；凭证 2026-11-10</descrip>
+        <descrip type="source">原记学界通行音译；凭证 2026-11；2027-01-02 095 复评（用户裁定）：台大出版中心 2023《神的隐匿与人的理性》（陈乐知译）著录作“雪兰伯格”，改从该形（推荐语另有“雪伦堡”异形备查）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -67165,7 +67165,7 @@
         <descrip type="nationality">加拿大／哲学家</descrip>
         <descrip type="life">1959–</descrip>
         <langSec xml:lang="en"><termSec><term>Schellenberg, J. L.</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>J. L. 舍伦贝格</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>J. L. 雪兰伯格</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-0cf12e28c159d3af">
         <descrip type="key">Schelling, Caroline</descrip>
@@ -67257,7 +67257,7 @@
         <descrip type="key">Scheuerman, William</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">音译（哈贝马斯研究）；籍属/生卒联网查证：GND 规范标目 gnd 170255182（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）</descrip>
+        <descrip type="source">音译；凭证 2026-11；2027-01-02 095 复评（用户批准）：中译本《妥协：政治与哲学的历史》致谢作“威廉·肖伊尔曼（William Scheuerman）”，澎湃／腾讯译文同；原译“朔伊尔曼”仅见同姓异人 Jürgen Scheuermann 报道，改从</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -67268,7 +67268,7 @@
         <descrip type="nationality">美国</descrip>
         <descrip type="life">1965–</descrip>
         <langSec xml:lang="en"><termSec><term>Scheuerman, William</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>威廉·朔伊尔曼</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>威廉·肖伊尔曼</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-5cc45b54a9e748ee">
         <descrip type="key">Scheutz, Edvard</descrip>
@@ -70242,7 +70242,7 @@
         <descrip type="key">Smuts, Aaron</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">ADR-0022：无通行汉名者保留英文（词条作者）；凭证 2026-11-09；籍属/生卒联网查证：Wikidata Q97285935（2026-11-21 查，凭证 verify-2026-11-20-people.tsv）</descrip>
+        <descrip type="source">《华中学术》第 38 辑（2022）《当代西方伦理批评与反伦理批评关于喜剧与道德关系的论争》正文两处作“阿隆·斯穆茨”；2027-01-02 095 复评（用户批准）</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -70253,7 +70253,7 @@
         <descrip type="nationality">美国</descrip>
         <descrip type="life">1975–2022</descrip>
         <langSec xml:lang="en"><termSec><term>Smuts, Aaron</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Aaron Smuts（现代学者，保留英文）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>阿隆·斯穆茨</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-0f3a4d4a46026261">
         <descrip type="key">Snell, Willebrord</descrip>
@@ -70933,7 +70933,7 @@
         <descrip type="key">Spiekermann, Kai</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">现代学者无通行汉名，保留英文（ADR-0022）；籍属复核 2027-01-01：原籍德国，伦敦政治经济学院教授（本人 CV／主页）；specs/091 复核（HOLD 裁定）</descrip>
+        <descrip type="source">原记现代学者保留英文；凭证 2026-11；2027-01-02 095 复评（用户裁定）：王家峰、王明《当代西方的认知民主理论研究》（JYYWP2025011，2025-01-14）作“斯皮克曼”，用户裁定取该形；德语通译“施皮克曼”列异形备查</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -70944,7 +70944,7 @@
         <descrip type="nationality">德国／英国</descrip>
         <descrip type="life">fl. 2018</descrip>
         <langSec xml:lang="en"><termSec><term>Spiekermann, Kai</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Kai Spiekermann（现代学者，保留英文）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>凯·斯皮克曼</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-ffcea4ed8f933359">
         <descrip type="key">Spigelius, Adrianus</descrip>
@@ -75985,7 +75985,7 @@
         <descrip type="key">Tye, Michael / Michael Tye</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行音译（“迈克尔·泰”）；籍属复核 2027-01-01：英国哲学家（1950 年生），现职美国德州大学奥斯汀分校；specs/091 复核（HOLD 裁定）</descrip>
+        <descrip type="source">中科院大学 PDF 与《意识的十个问题》引介作“迈克尔·泰伊”；2027-01-02 095 复评（用户批准），现译“迈克尔·泰”改“迈克尔·泰伊”</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-22</descrip>
         <descrip type="owner">术语员</descrip>
@@ -75997,7 +75997,7 @@
         <descrip type="nationality">英国</descrip>
         <descrip type="life">1950–</descrip>
         <langSec xml:lang="en"><termSec><term>Tye, Michael / Michael Tye</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>迈克尔·泰</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>迈克尔·泰伊</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-e1d3bbfe03d32c6a">
         <descrip type="key">Tuomela, Raimo</descrip>
@@ -76993,7 +76993,7 @@
         <descrip type="key">van Roojen, Mark / Mark van Roojen</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行音译；籍属/生卒联网查证：Wikidata Q107121659（2026-11-22 查，凭证 people-wikidata-2026-11-22-b4.tsv）</descrip>
+        <descrip type="source">上海人民出版社 2022《元伦理学：当代研究导论》（张鑫毅译，ISBN 978-7-208-17767-3）署“（美）马克·范·罗伊恩（Mark van Roojen）”，多馆 OPAC 一致；2027-01-02 095 复评（用户批准），现译“范·罗延”改“范·罗伊恩”</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-22</descrip>
         <descrip type="owner">术语员</descrip>
@@ -77005,7 +77005,7 @@
         <descrip type="nationality">美国／元伦理学</descrip>
         <descrip type="life">1958–</descrip>
         <langSec xml:lang="en"><termSec><term>van Roojen, Mark / Mark van Roojen</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>马克·范·罗延</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>马克·范·罗伊恩</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-27a39aca6a19af0a">
         <descrip type="key">van Schooten, Frans</descrip>
@@ -78280,7 +78280,7 @@
         <descrip type="key">Wallace, R. Jay</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行音译（R. Jay Wallace）；凭证 2026-11-07；籍属/生卒联网查证：GND 规范标目 gnd 140555463（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）</descrip>
+        <descrip type="source">陈真《斯坎伦的非自利契约论述评》注引“R•杰伊•华莱士（R. Jay Wallace）”，《西南大学学报》2018 论文作“R.杰伊·华莱士”；2027-01-02 095 复评（用户批准），名部不再保留英文</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -78291,7 +78291,7 @@
         <descrip type="nationality">美国</descrip>
         <descrip type="life">fl. 1979</descrip>
         <langSec xml:lang="en"><termSec><term>Wallace, R. Jay</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>R. Jay 华莱士</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>R. 杰伊·华莱士</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-c6d41c7b6c5ac35a">
         <descrip type="key">Wallace, William</descrip>
