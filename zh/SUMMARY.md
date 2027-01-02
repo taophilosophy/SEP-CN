@@ -463,7 +463,7 @@
   * \*荀子——见荀子 Xunzi — see Xunzi
   * \*庄子——见庄子 Zhuang Zi — see Zhuangzi
   * \*朱熹——见朱熹 Zhu Xi — see Zhu Xi
-* [中文房间论证 The Chinese Room Argument (David Cole)](c/chinese-room.md)
+* [中文屋论证 The Chinese Room Argument (David Cole)](c/chinese-room.md)
 * [罗德里克·齐硕姆 Roderick Chisholm (Richard Feldman、Fred Feldman)](c/chisholm.md)
 * [选择公理 The Axiom of Choice (John L. Bell)](a/axiom-choice.md)
 * [动态选择 Dynamic Choice (Chrisoula Andreou)](d/dynamic-choice.md)
@@ -1648,9 +1648,9 @@
 * \*数学的 mathematical
   * [数学解释 Mathematical Explanation (Paolo Mancosu、Francesca Poggiolesi、Christopher Pincock)](m/mathematics-explanation.md)
   * \*风格——见风格：数学风格 style — see Mathematical Style
-* [数学实践的哲学 The Philosophy of Mathematical Practice (Silvia De Toffoli、Paolo Mancosu)](m/mathematical-practice.md)
+* [数学实践哲学 The Philosophy of Mathematical Practice (Silvia De Toffoli、Paolo Mancosu)](m/mathematical-practice.md)
 * \*数学 mathematics
-  * [构造数学 Constructive Mathematics (Douglas Bridges、Erik Palmgren、Hajime Ishihara)](m/mathematics-constructive.md)
+  * [构造性数学 Constructive Mathematics (Douglas Bridges、Erik Palmgren、Hajime Ishihara)](m/mathematics-constructive.md)
   * [不一致数学 Inconsistent Mathematics (Chris Mortensen)](m/mathematics-inconsistent.md)
   * [数学中的非演绎方法 Non-Deductive Methods in Mathematics (Alan Baker)](m/mathematics-nondeductive.md)
 * \*数学基础 mathematics, foundations of

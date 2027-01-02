@@ -4973,7 +4973,7 @@ outline: [1, 6]
 
 #### 构造与不一致数学
 
-* [构造数学 Constructive Mathematics (Douglas Bridges、Erik Palmgren、Hajime Ishihara)](m/mathematics-constructive.md)
+* [构造性数学 Constructive Mathematics (Douglas Bridges、Erik Palmgren、Hajime Ishihara)](m/mathematics-constructive.md)
 * [不一致数学 Inconsistent Mathematics (Chris Mortensen)](m/mathematics-inconsistent.md)
 
 #### 不完备性与希尔伯特纲领
@@ -5000,18 +5000,18 @@ outline: [1, 6]
 * [机遇与随机性 Chance versus Randomness (Antony Eagle)](c/chance-randomness.md)
 * [对概率的解释 Interpretations of Probability (Alan Hájek)](p/probability-interpret.md)
 * [非精确概率 Imprecise Probabilities (Seamus Bradley)](i/imprecise-probabilities.md)
+* [荷兰赌论证 Dutch Book Arguments (Susan Vineberg)](d/dutch-book.md)
 
 #### 统计与悖论
 
 * [统计学哲学 Philosophy of Statistics (Jan-Willem Romeijn)](s/statistics.md)
-* [荷兰赌论证 Dutch Book Arguments (Susan Vineberg)](d/dutch-book.md)
 * [辛普森悖论 Simpson’s Paradox (Jan Sprenger、Naftali Weinberger)](p/paradox-simpson.md)
 
 ### 数学实践与解释
 
 #### 实践与解释
 
-* [数学实践的哲学 The Philosophy of Mathematical Practice (Silvia De Toffoli、Paolo Mancosu)](m/mathematical-practice.md)
+* [数学实践哲学 The Philosophy of Mathematical Practice (Silvia De Toffoli、Paolo Mancosu)](m/mathematical-practice.md)
 * [数学解释 Mathematical Explanation (Paolo Mancosu、Francesca Poggiolesi、Christopher Pincock)](m/mathematics-explanation.md)
 
 #### 风格、非演绎与视觉思维
@@ -5056,6 +5056,7 @@ outline: [1, 6]
 * [可计算性与复杂度 Computability and Complexity (Neil Immerman)](c/computability.md)
 * [计算复杂性理论 Computational Complexity Theory (Walter Dean)](c/computational-complexity.md)
 * [邱奇-图灵论题 The Church-Turing Thesis (B. Jack Copeland)](c/church-turing.md)
+* [图灵机 Turing Machines (Liesbeth De Mol)](t/turing-machine.md)
 
 #### 计算模型与哲学
 
@@ -5076,7 +5077,7 @@ outline: [1, 6]
 
 ##### 中文房间
 
-* [中文房间论证 The Chinese Room Argument (David Cole)](c/chinese-room.md)
+* [中文屋论证 The Chinese Room Argument (David Cole)](c/chinese-room.md)
 
 #### 学习、联结与推理
 
@@ -5115,7 +5116,6 @@ outline: [1, 6]
 * [现代计算机发展史 The Modern History of Computing (B. Jack Copeland)](c/computing-history.md)
 * [阿兰·图灵 Alan Turing (Andrew Hodges)](t/turing.md)
   * [图灵测试 The Turing Test (Graham Oppy、David Dowe)](t/turing-test.md)
-  * [图灵机 Turing Machines (Liesbeth De Mol)](t/turing-machine.md)
 
 #### 计算语言学与自动推理
 

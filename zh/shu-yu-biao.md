@@ -2826,7 +2826,7 @@
 | duratio rerum successiva | duratio rerum successiva | 事物的相继持存 | nicole-oresme | 奥雷斯姆时间定义术语；凭证 2026-11-08 | 2026-11-08 |
 | duration | — | 绵延 | 语料回收（specs/050 候选池） | 条目语境研判（柏格森 duration 固定译法；阿毗达磨“持续时间”义随文）；审定名词库（termonline-all·咽喉-头颈外科·咽喉–头颈症状与检查，2026-11-18 JWT 直连凭证，审定作“音长”） | 2026-11-19 |
 | Dutch book | — | 荷兰赌 | reasoning-analogy | 学界通行（贝叶斯决策论）；2026-11-15 补亦作（审定形；贝叶斯决策论文献“荷兰赌/大弃赌”两形并行）；删亦作“大弃赌论证”（与他行主译撞形，2026-11-21 撞形处置） | 2026-11-21 |
-| Dutch Book Arguments | — | 大弃赌论证（亦作“大弃赌论证（亦作“荷兰赌（论证）”“荷兰赌论证”）”） | 语料回收（specs/050 候选池） | 审定作“大弃赌论证”（Dutch book arguments，自然辩证法名词 03.221；2026-11-26 界面精确匹配复核）；旧键“Dutch book (argument)”并入（2026-11-21 撞形处置；旧键首现：首现（abduction）） | 2026-11-26 |
+| Dutch Book Arguments | — | 大弃赌论证（亦作“荷兰赌（论证）”“荷兰赌论证”） | 语料回收（specs/050 候选池） | 审定作“大弃赌论证”（Dutch book arguments，自然辩证法名词 03.221；2026-11-26 界面精确匹配复核）；旧键“Dutch book (argument)”并入（2026-11-21 撞形处置；旧键首现：首现（abduction）） | 2026-11-26 |
 | dveṣa | द्वेष | 瞋（亦作“憎”） | early-modern-india | 佛典古译通行（aversion；亦作“憎”）；凭证 2026-11-10 | 2026-11-10 |
 | dwarfism | — | 侏儒症 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·兽医学·动物生理学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | dyaṇuka | द्यणुक | 二微 | early-modern-india | 学界惯例；胜论原子论通行（二极微之合；与 tryaṇuka 三微对举）；凭证 2026-11-10 | 2026-11-10 |

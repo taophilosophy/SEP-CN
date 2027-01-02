@@ -139,3 +139,13 @@
 - sq20-88 机检附注：1760 deductivism-mathematics 队列 pp_major 记为 Philosophy of Physical Science，与实际（数学哲学）不符，按条目主题判 KEEP 并记录疑点；animal-communication「动物交流」与行为学「动物通讯」并存，按哲学域口径维持。
 - n20-05 三项人名已写入 persons.tbx 并重渲（见上节）。
 - 累计机检切片：sq20-01..31、33..36、38..88（共 84 片），余 sq20-89、90、91、92..94 待回收；人名 n20-01..05 已过。
+
+## 2027-01-02 第 10 波（sq20-89、90、91 与 n20-06）
+
+- 机检：`sq20-89`、`sq20-90`、`sq20-91` 均通过（rows=20、bad_rows=0），契约占位零处（子代理已按新约束执行）。
+- sq20-89 裁定写回：1764 mathematics-constructive 改「构造性数学」；1778 dutch-book **仅改分类**（用户裁定），移「数学哲学 > 概率与统计 > 概率解释」，题名维持「荷兰赌论证」；1780 mathematical-practice 改「数学实践哲学」；1765 mathematics-inconsistent 三轮检索（中文、微信渠道、英文）均无权威定译，用户裁定末轮「用英语在微信搜索引擎」，仍只得上游英文名 Inconsistent Mathematics 与豆瓣原书条目，最终维持「不一致数学」并记存疑。
+- sq20-90：20 条中仅 1797 church-turing 判 title HOLD——术语表作「邱奇-图灵论题」而人名表作「阿隆佐·丘奇」，库内 SUMMARY 472／473 行亦「丘奇」「邱奇」并存；未单方改音译，留后续统一处置（本轮未写回）。
+- sq20-91 裁定写回：1805 chinese-room 改「中文屋论证」（术语表主形）；1820 turing-machine 由「计算史与人物 > 阿兰·图灵」子条目移「计算理论 > 可计算性与复杂度」。
+- n20-06：`verify_names.py` 通过（KEEP 14／CHANGE 5／HOLD 1）；5 项 CHANGE 写回 persons.tbx（Smith → 尼古拉斯·史密斯；Fumerton → 理查德·富莫尔顿；Pritchard → 邓肯·普理查德；Douven → 伊戈尔·杜文；Vanderschraaf → 彼得·范德施拉夫）；Korcz 维持「基思·艾伦·科尔奇」（波兰语 cz→奇，用户裁定）。
+- 术语表缺陷修正：`Dutch Book Arguments` 主形嵌套引号错乱（「大弃赌论证（亦作“大弃赌论证（亦作“荷兰赌（论证）”“荷兰赌论证”）”）」）修为「大弃赌论证（亦作“荷兰赌（论证）”“荷兰赌论证”）」，`shu-yu-biao.md` 同源行同步。
+- 门禁：`sep check --all` 35/35。

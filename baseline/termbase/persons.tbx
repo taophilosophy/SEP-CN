@@ -20415,7 +20415,7 @@
         <descrip type="key">Douven, Igor</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">ADR-0012 体例：现代学者保留英文；凭证 2026-11-09；籍属/生卒联网查证：GND 规范标目 gnd 1215793081（2026-11-14 查，凭证 verify-2026-11-14-gnd-g.tsv）</descrip>
+        <descrip type="source">原记现代学者保留英文；凭证 2026-11-10；2027-01-02 095 复评（用户批准）：《国际汉学》注引 SEP 条目作“尹戈尔·杜文（Igor Douven）”，中文学界另见“杜文（I. Douven）”，改从“伊戈尔·杜文”</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-14</descrip>
         <descrip type="owner">术语员</descrip>
@@ -20426,7 +20426,7 @@
         <descrip type="nationality">荷兰</descrip>
         <descrip type="life">1963–</descrip>
         <langSec xml:lang="en"><termSec><term>Douven, Igor</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Igor Douven（现代学者，保留英文）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>伊戈尔·杜文</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-26f482a41dbcf7be">
         <descrip type="key">Downing, Peter</descrip>
@@ -26049,7 +26049,7 @@
         <descrip type="key">Fumerton, Richard</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行音译（《元认识论与怀疑论》）；凭证 2026-11-08；籍属/生卒联网查证：GND 规范标目 gnd 138605610（2026-11-14 查，凭证 verify-2026-11-14-gnd-i.tsv）</descrip>
+        <descrip type="source">音译；凭证 2026-11-11；2027-01-02 095 复评（用户批准）：张小星《确定性与梯度——富莫尔顿亲历理论的困境》（《哲学研究》2022 年第 1 期 116–124）、《哲学动态》引文均作“富莫尔顿”，现译“富默顿”改从</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-14</descrip>
         <descrip type="owner">术语员</descrip>
@@ -26060,7 +26060,7 @@
         <descrip type="nationality">美国</descrip>
         <descrip type="life">1949–</descrip>
         <langSec xml:lang="en"><termSec><term>Fumerton, Richard</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>理查德·富默顿</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>理查德·富莫尔顿</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-ab846f4c13bce96f">
         <descrip type="key">Fuqiu Bo</descrip>
@@ -61399,7 +61399,7 @@
         <descrip type="key">Pritchard, Duncan</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行音译（安全条件、知识论）；凭证 2026-11-08；籍属/生卒联网查证：GND 规范标目 gnd 14329654X（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）</descrip>
+        <descrip type="source">音译；凭证 2026-11-11；2027-01-02 095 复评（用户批准）：《自然辩证法通讯》2016 年第 5 期“普理查德的知识论”专栏署名“邓肯·普理查德（Duncan Pritchard）”，现译“普里查德”改从</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -61410,7 +61410,7 @@
         <descrip type="nationality">英国</descrip>
         <descrip type="life">1974–</descrip>
         <langSec xml:lang="en"><termSec><term>Pritchard, Duncan</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>邓肯·普里查德</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>邓肯·普理查德</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-2cbd85bde10d4122">
         <descrip type="key">Proast, Jonas</descrip>
@@ -61822,7 +61822,7 @@
         <descrip type="key">Peter Vanderschraaf</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">无通行汉名，保留英文原名（ADR-0022）；原译“彼得·范德施拉夫”为暂拟汉译无凭证；复核改定 2027-01-01：specs/091 复核（HOLD 裁定）</descrip>
+        <descrip type="source">原记现代学者保留英文；凭证 2026-11-10；2027-01-02 095 复评（用户批准）：译林出版社 2025《多元社会中的正义》（范震亚译）前言作“彼得·范德施拉夫（Peter Vanderschraaf）”，推翻“暂无凭证”旧记，改从</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-29</descrip>
         <descrip type="owner">术语员</descrip>
@@ -61833,7 +61833,7 @@
         <descrip type="nationality">美国</descrip>
         <descrip type="life">fl. 1990年代–2020年代</descrip>
         <langSec xml:lang="en"><termSec><term>Peter Vanderschraaf</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Peter Vanderschraaf（现代学者，保留英文）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>彼得·范德施拉夫</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-75b84df83faeeae0">
         <descrip type="key">Philipp von Platz</descrip>
@@ -70174,7 +70174,7 @@
         <descrip type="key">Smith, Nicholas J.J.</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">无通行汉名，保留英文原名；凭证 2026-11-09；籍属/生卒联网查证：GND 规范标目 gnd 1028354428（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）</descrip>
+        <descrip type="source">无通行汉名原记保留英文原名；凭证 2026-11-10；2027-01-02 095 复评（用户批准）：汤志恒《什么是时间旅行？》（《清华西方哲学研究》2023 冬季卷，2024-03）作“尼古拉斯·史密斯（Smith, 1997）”，改从该汉名</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -70185,7 +70185,7 @@
         <descrip type="nationality">澳大利亚</descrip>
         <descrip type="life">1972–</descrip>
         <langSec xml:lang="en"><termSec><term>Smith, Nicholas J.J.</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Nicholas J.J. Smith（无通行汉名，保留英文原名）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>尼古拉斯·史密斯</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-90dcb8473f63365e">
         <descrip type="key">Smith, Plínio Junqueira</descrip>
