@@ -1294,7 +1294,7 @@
 * [罗曼·英伽登 Roman Ingarden (Amie Thomasson)](i/ingarden.md)
 * \*内在性——见实体 inherence — see substance
 * [遗传系统 Inheritance Systems (Ehud Lamm)](i/inheritance-systems.md)
-* [先天性特征与后天获得性特征的区别 The Distinction Between Innate and Acquired Characteristics (Paul Griffiths、Stefan Linquist)](i/innate-acquired.md)
+* [先天特征与获得性特征的区别 The Distinction Between Innate and Acquired Characteristics (Paul Griffiths、Stefan Linquist)](i/innate-acquired.md)
 * \*天赋性 innateness
   * [天赋性与当代认知理论 Innateness and Contemporary Theories of Cognition (Mark Cain)](i/innateness-cognition.md)
   * [围绕天赋性的历史争议 The Historical Controversies Surrounding Innateness (Jerry Samet)](i/innateness-history.md)

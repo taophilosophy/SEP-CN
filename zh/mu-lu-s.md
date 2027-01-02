@@ -4932,7 +4932,7 @@ outline: [1, 6]
 
 #### 先天后天与进化认识论
 
-* [先天性特征与后天获得性特征的区别 The Distinction Between Innate and Acquired Characteristics (Paul Griffiths、Stefan Linquist)](i/innate-acquired.md)
+* [先天特征与获得性特征的区别 The Distinction Between Innate and Acquired Characteristics (Paul Griffiths、Stefan Linquist)](i/innate-acquired.md)
 * [进化认识论 Evolutionary Epistemology (Michael Bradie、William Harms)](e/epistemology-evolutionary.md)
 
 #### 群体遗传学
