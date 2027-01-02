@@ -79570,7 +79570,7 @@
         <descrip type="key">Wesley Salmon</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界惯例（科学哲学通行汉译）；籍属/生卒联网查证：Wikidata Q327630（2026-11-21 查，凭证 verify-2026-11-20-people.tsv）</descrip>
+        <descrip type="source">学界惯例（科学哲学通行汉译）；籍属/生卒联网查证：Wikidata Q327630（2026-11-21 查，凭证 verify-2026-11-20-people.tsv）；2027-01-02 095 复评（用户批准）：中文期刊与译著通行“萨尔蒙”（维普《因果机制与定律说明》、朱志方《科玄论战与中国科学哲学的兴起》均作“萨尔蒙（W. Salmon）”），同表 Nathan Salmon 已作“内森·萨尔蒙”，主形由“萨蒙”改“萨尔蒙”</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -79581,7 +79581,7 @@
         <descrip type="nationality">美国</descrip>
         <descrip type="life">1925–2001</descrip>
         <langSec xml:lang="en"><termSec><term>Wesley Salmon</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>萨蒙（Wesley Salmon）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>韦斯利·萨尔蒙</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-77b66aa2bfb3979e">
         <descrip type="key">Westerståhl, Dag</descrip>

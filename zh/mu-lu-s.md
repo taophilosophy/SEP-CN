@@ -4322,10 +4322,6 @@ outline: [1, 6]
 * [代数命题逻辑 Algebraic Propositional Logic (Ramon Jansana)](l/logic-algebraic-propositional.md)
 * [无穷逻辑 Infinitary Logic (John L. Bell)](l/logic-infinitary.md)
 
-##### 动态逻辑
-
-* [命题动态逻辑 Propositional Dynamic Logic (Nicolas Troquard、Philippe Balbiani)](l/logic-dynamic.md)
-
 ### 非经典逻辑
 
 #### 模态与时态
@@ -4335,6 +4331,7 @@ outline: [1, 6]
 * [模态逻辑 Modal Logic (James Garson)](l/logic-modal.md)
 * [时态逻辑 Temporal Logic (Valentin Goranko、Antje Rumberg)](l/logic-temporal.md)
 * [混合逻辑 Hybrid Logic (Torben Braüner)](l/logic-hybrid.md)
+* [命题动态逻辑 Propositional Dynamic Logic (Nicolas Troquard、Philippe Balbiani)](l/logic-dynamic.md)
 
 ##### 分支时间与未来偶然
 
@@ -4365,9 +4362,9 @@ outline: [1, 6]
 * [动态认知逻辑 Dynamic Epistemic Logic (Alexandru Baltag、Bryan Renne)](d/dynamic-epistemic.md)
 * [认知逻辑 Epistemic Logic (Rasmus Rendsvig、John Symons、Yanjing Wang)](l/logic-epistemic.md)
 
-##### 确证、可证性与对话
+##### 证成、可证性与对话
 
-* [确证逻辑 Justification Logic (Sergei Artemov、Melvin Fitting、Thomas Studer)](l/logic-justification.md)
+* [证成逻辑 Justification Logic (Sergei Artemov、Melvin Fitting、Thomas Studer)](l/logic-justification.md)
 * [可证性逻辑 Provability Logic (Rineke (L.C.) Verbrugge)](l/logic-provability.md)
 * [对话逻辑 Dialogical Logic (Nicolas Clerbout、Zoe McConaughey)](l/logic-dialogical.md)
 
@@ -4461,7 +4458,7 @@ outline: [1, 6]
 
 ##### 连续统与大基数
 
-* [集合论：连续统假设 The Continuum Hypothesis (Peter Koellner)](c/continuum-hypothesis.md)
+* [连续统假设 The Continuum Hypothesis (Peter Koellner)](c/continuum-hypothesis.md)
 * [独立性与大基数 Independence and Large Cardinals (Peter Koellner)](i/independence-large-cardinals.md)
 * [大基数与决定性 Large Cardinals and Determinacy (Peter Koellner)](l/large-cardinals-determinacy.md)
 
@@ -4553,7 +4550,7 @@ outline: [1, 6]
 
 ### 科学哲学史与学派
 
-* [韦斯利·萨蒙 Wesley Salmon (Maria Carla Galavotti)](w/wesley-salmon.md)
+* [韦斯利·萨尔蒙 Wesley Salmon (Maria Carla Galavotti)](w/wesley-salmon.md)
 
 #### 批判理性主义
 
@@ -4602,7 +4599,7 @@ outline: [1, 6]
 
 ##### 预测与简单性
 
-* [预测与顺应 Prediction versus Accommodation (Eric Christian Barnes)](p/prediction-accommodation.md)
+* [预测与容纳 Prediction versus Accommodation (Eric Christian Barnes)](p/prediction-accommodation.md)
 * [简单性 Simplicity (Alan Baker)](s/simplicity.md)
 
 #### 划界与多元
@@ -4616,7 +4613,7 @@ outline: [1, 6]
 #### 解释理论
 
 * [20 世纪的科学解释理论 20th Century Theories of Scientific Explanation (James Woodward、Lauren Ross)](s/scientific-explanation-20th.md)
-* [科学解释的因果方法 Causal Approaches to Scientific Explanation (Lauren Ross、James Woodward)](c/causal-explanation-science.md)
+* [科学解释的因果进路 Causal Approaches to Scientific Explanation (Lauren Ross、James Woodward)](c/causal-explanation-science.md)
 
 
 #### 机制与定律
@@ -4641,7 +4638,6 @@ outline: [1, 6]
 
 * [科学中的理论术语 Theoretical Terms in Science (Holger Andreas)](t/theoretical-terms-science.md)
 * [科学中的理论与观察 Theory and Observation in Science (Nora Mills Boyd、James Bogen)](s/science-theory-observation.md)
-* [科学还原 Scientific Reduction (Raphael van Riel、Robert Van Gulick)](s/scientific-reduction.md)
 
 ### 科学理论与模型
 
@@ -4680,6 +4676,7 @@ outline: [1, 6]
 
 * [科学理论的不可通约性 The Incommensurability of Scientific Theories (Eric Oberheim、Paul Hoyningen-Huene)](i/incommensurability.md)
 * [统一科学 The Unity of Science (Jordi Cat)](s/scientific-unity.md)
+* [科学还原 Scientific Reduction (Raphael van Riel、Robert Van Gulick)](s/scientific-reduction.md)
 
 ### 科学的社会维度
 

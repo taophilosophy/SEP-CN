@@ -10650,29 +10650,29 @@
     },
     {
       "kind": "link",
-      "path": "l/logic-dynamic.md",
-      "text": "命题动态逻辑 Propositional Dynamic Logic (Nicolas Troquard、Philippe Balbiani)",
-      "indent": 0,
-      "order": 1521
-    },
-    {
-      "kind": "link",
       "path": "l/logic-modal.md",
       "text": "模态逻辑 Modal Logic (James Garson)",
       "indent": 0,
-      "order": 1522
+      "order": 1521
     },
     {
       "kind": "link",
       "path": "l/logic-temporal.md",
       "text": "时态逻辑 Temporal Logic (Valentin Goranko、Antje Rumberg)",
       "indent": 0,
-      "order": 1523
+      "order": 1522
     },
     {
       "kind": "link",
       "path": "l/logic-hybrid.md",
       "text": "混合逻辑 Hybrid Logic (Torben Braüner)",
+      "indent": 0,
+      "order": 1523
+    },
+    {
+      "kind": "link",
+      "path": "l/logic-dynamic.md",
+      "text": "命题动态逻辑 Propositional Dynamic Logic (Nicolas Troquard、Philippe Balbiani)",
       "indent": 0,
       "order": 1524
     },
@@ -10749,7 +10749,7 @@
     {
       "kind": "link",
       "path": "l/logic-justification.md",
-      "text": "确证逻辑 Justification Logic (Sergei Artemov、Melvin Fitting、Thomas Studer)",
+      "text": "证成逻辑 Justification Logic (Sergei Artemov、Melvin Fitting、Thomas Studer)",
       "indent": 0,
       "order": 1535
     },
@@ -11001,7 +11001,7 @@
     {
       "kind": "link",
       "path": "c/continuum-hypothesis.md",
-      "text": "集合论：连续统假设 The Continuum Hypothesis (Peter Koellner)",
+      "text": "连续统假设 The Continuum Hypothesis (Peter Koellner)",
       "indent": 0,
       "order": 1571
     },
@@ -11218,7 +11218,7 @@
     {
       "kind": "link",
       "path": "w/wesley-salmon.md",
-      "text": "韦斯利·萨蒙 Wesley Salmon (Maria Carla Galavotti)",
+      "text": "韦斯利·萨尔蒙 Wesley Salmon (Maria Carla Galavotti)",
       "indent": 0,
       "order": 1602
     },
@@ -11330,7 +11330,7 @@
     {
       "kind": "link",
       "path": "p/prediction-accommodation.md",
-      "text": "预测与顺应 Prediction versus Accommodation (Eric Christian Barnes)",
+      "text": "预测与容纳 Prediction versus Accommodation (Eric Christian Barnes)",
       "indent": 0,
       "order": 1618
     },
@@ -11372,7 +11372,7 @@
     {
       "kind": "link",
       "path": "c/causal-explanation-science.md",
-      "text": "科学解释的因果方法 Causal Approaches to Scientific Explanation (Lauren Ross、James Woodward)",
+      "text": "科学解释的因果进路 Causal Approaches to Scientific Explanation (Lauren Ross、James Woodward)",
       "indent": 0,
       "order": 1624
     },
@@ -11441,106 +11441,106 @@
     },
     {
       "kind": "link",
-      "path": "s/scientific-reduction.md",
-      "text": "科学还原 Scientific Reduction (Raphael van Riel、Robert Van Gulick)",
-      "indent": 0,
-      "order": 1634
-    },
-    {
-      "kind": "link",
       "path": "m/models-science.md",
       "text": "科学模型 Models in Science (Roman Frigg、Stephan Hartmann)",
       "indent": 0,
-      "order": 1635
+      "order": 1634
     },
     {
       "kind": "link",
       "path": "s/structure-scientific-theories.md",
       "text": "科学理论的结构 The Structure of Scientific Theories (Rasmus Grønfeldt Winther)",
       "indent": 0,
-      "order": 1636
+      "order": 1635
     },
     {
       "kind": "link",
       "path": "s/scientific-representation.md",
       "text": "科学表征 Scientific Representation (Roman Frigg、James Nguyen)",
       "indent": 0,
-      "order": 1637
+      "order": 1636
     },
     {
       "kind": "link",
       "path": "l/laws-of-nature.md",
       "text": "自然律 Laws of Nature (John W. Carroll)",
       "indent": 0,
-      "order": 1638
+      "order": 1637
     },
     {
       "kind": "link",
       "path": "s/simulations-science.md",
       "text": "科学中的计算机仿真 Computer Simulations in Science (Eric Winsberg、Ramon Alvarado)",
       "indent": 0,
-      "order": 1639
+      "order": 1638
     },
     {
       "kind": "link",
       "path": "a/agent-modeling-philscience.md",
       "text": "科学哲学中基于主体的建模 Agent-Based Modeling in the Philosophy of Science (Dunja Šešelja)",
       "indent": 0,
-      "order": 1640
+      "order": 1639
     },
     {
       "kind": "link",
       "path": "p/physics-experiment.md",
       "text": "物理学中的实验 Experiment in Physics (Allan Franklin、Slobodan Perovic)",
       "indent": 0,
-      "order": 1641
+      "order": 1640
     },
     {
       "kind": "link",
       "path": "m/measurement-science.md",
       "text": "科学中的测量 Measurement in Science (Eran Tal)",
       "indent": 0,
-      "order": 1642
+      "order": 1641
     },
     {
       "kind": "link",
       "path": "s/scientific-progress.md",
       "text": "科学进步 Scientific Progress (Ilkka Niiniluoto)",
       "indent": 0,
-      "order": 1643
+      "order": 1642
     },
     {
       "kind": "link",
       "path": "s/scientific-revolutions.md",
       "text": "科学革命 Scientific Revolutions (Thomas Nickles)",
       "indent": 0,
-      "order": 1644
+      "order": 1643
     },
     {
       "kind": "link",
       "path": "r/rationality-historicist.md",
       "text": "科学合理性的历史主义理论 Historicist Theories of Scientific Rationality (Thomas Nickles)",
       "indent": 0,
-      "order": 1645
+      "order": 1644
     },
     {
       "kind": "link",
       "path": "t/truthlikeness.md",
       "text": "似真性 Truthlikeness (Graham Oddie、Gustavo Cevolani)",
       "indent": 0,
-      "order": 1646
+      "order": 1645
     },
     {
       "kind": "link",
       "path": "i/incommensurability.md",
       "text": "科学理论的不可通约性 The Incommensurability of Scientific Theories (Eric Oberheim、Paul Hoyningen-Huene)",
       "indent": 0,
-      "order": 1647
+      "order": 1646
     },
     {
       "kind": "link",
       "path": "s/scientific-unity.md",
       "text": "统一科学 The Unity of Science (Jordi Cat)",
+      "indent": 0,
+      "order": 1647
+    },
+    {
+      "kind": "link",
+      "path": "s/scientific-reduction.md",
+      "text": "科学还原 Scientific Reduction (Raphael van Riel、Robert Van Gulick)",
       "indent": 0,
       "order": 1648
     },
@@ -24357,38 +24357,26 @@
       ],
       [
         1521,
-        "##### 动态逻辑"
+        "### 非经典逻辑"
       ],
       [
         1521,
         ""
       ],
       [
-        1522,
-        ""
-      ],
-      [
-        1522,
-        "### 非经典逻辑"
-      ],
-      [
-        1522,
-        ""
-      ],
-      [
-        1522,
+        1521,
         "#### 模态与时态"
       ],
       [
-        1522,
+        1521,
         ""
       ],
       [
-        1522,
+        1521,
         "##### 模态与时态逻辑"
       ],
       [
-        1522,
+        1521,
         ""
       ],
       [
@@ -24473,7 +24461,7 @@
       ],
       [
         1535,
-        "##### 确证、可证性与对话"
+        "##### 证成、可证性与对话"
       ],
       [
         1535,
@@ -25180,54 +25168,66 @@
         ""
       ],
       [
-        1635,
+        1634,
         ""
       ],
       [
-        1635,
+        1634,
         "### 科学理论与模型"
       ],
       [
-        1635,
+        1634,
         ""
       ],
       [
-        1635,
+        1634,
         "#### 理论与模型"
       ],
       [
-        1635,
+        1634,
         ""
       ],
       [
-        1638,
+        1637,
         ""
       ],
       [
-        1638,
+        1637,
         "#### 定律与模拟"
       ],
       [
-        1638,
+        1637,
         ""
       ],
       [
-        1641,
+        1640,
         ""
       ],
       [
-        1641,
+        1640,
         "### 科学实验与测量"
       ],
       [
-        1641,
+        1640,
         ""
       ],
       [
-        1641,
+        1640,
         "#### 实验"
       ],
       [
+        1640,
+        ""
+      ],
+      [
+        1641,
+        ""
+      ],
+      [
+        1641,
+        "#### 测量"
+      ],
+      [
         1641,
         ""
       ],
@@ -25237,42 +25237,30 @@
       ],
       [
         1642,
-        "#### 测量"
+        "### 科学进步与革命"
       ],
       [
         1642,
         ""
       ],
       [
-        1643,
-        ""
-      ],
-      [
-        1643,
-        "### 科学进步与革命"
-      ],
-      [
-        1643,
-        ""
-      ],
-      [
-        1643,
+        1642,
         "#### 进步与革命"
       ],
       [
-        1643,
+        1642,
         ""
       ],
       [
-        1647,
+        1646,
         ""
       ],
       [
-        1647,
+        1646,
         "#### 不可通约与统一"
       ],
       [
-        1647,
+        1646,
         ""
       ],
       [

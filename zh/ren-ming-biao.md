@@ -4842,7 +4842,7 @@
 | Wertheimer, Max | — | 马克斯·韦特海默 | 德裔美国 | 1880–1943 | ehrenfels | 学界通行汉译（格式塔心理学创始人之一；与 Wertheimer, Roger 异人）；凭证 2026-11-13 | 2026-11-13 |
 | Wertheimer, Roger | — | Roger Wertheimer（现代学者，保留英文） | 美国 | 1942– | necessary-sufficient | ADR-0012 体例：现代学者保留英文；凭证 2026-11-09；籍属/生卒联网查证：Wikidata Q111686709（2026-11-20 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-20 |
 | Wes Morriston | — | Wes Morriston（无通行汉名，保留英文原名） | — | — | 语料回收（全目录） | 学界通行译名；籍属/生卒联网查证：Wikidata Q16513471（2026-11-24 查，凭证 people-wikidata-2026-11-24-b15.tsv）；宗教哲学（邪恶问题与有神论论证）；Wikidata 无 P27 与生年 | 2026-11-24 |
-| Wesley Salmon | — | 萨蒙（Wesley Salmon） | 美国 | 1925–2001 | spacetime-convensimul | 学界惯例（科学哲学通行汉译）；籍属/生卒联网查证：Wikidata Q327630（2026-11-21 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-21 |
+| Wesley Salmon | — | 韦斯利·萨尔蒙 | 美国 | 1925–2001 | spacetime-convensimul | 学界惯例（科学哲学通行汉译）；籍属/生卒联网查证：Wikidata Q327630（2026-11-21 查，凭证 verify-2026-11-20-people.tsv）；2027-01-02 095 复评（用户批准）：中文期刊与译著通行“萨尔蒙”（维普《因果机制与定律说明》、朱志方《科玄论战与中国科学哲学的兴起》均作“萨尔蒙（W. Salmon）”），同表 Nathan Salmon 已作“内森·萨尔蒙”，主形由“萨蒙”改“萨尔蒙” | 2026-11-21 |
 | Westerståhl, Dag | — | Westerståhl（无通行汉名，保留英文原名） | 瑞典 | 1946– | logical-consequence | 无通行汉名，保留英文原名；凭证 2026-11-09；籍属/生卒联网查证：GND 规范标目 gnd 131805355（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv） | 2026-11-20 |
 | Westfall, Richard S. | — | 理查德·韦斯特福尔 | 美国 | 1924–1996 | zabarella | 学界通行音译（科学史家，《牛顿传》作者，伽利略计划编者）；凭证 2026-11-09 | 2026-11-09 |
 | Westin, Alan | — | 阿兰·威斯汀 | 美国 | 1929–2013 | it-moral-values | 学界通行音译（隐私即控制说）；凭证 2026-11-10 | 2026-11-10 |

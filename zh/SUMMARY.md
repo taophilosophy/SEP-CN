@@ -571,7 +571,7 @@
   * [政治哲学中的建构主义 Constructivism in Political Philosophy (Andrew Williams)](c/constructivism-political.md)
 * [认知语境主义 Epistemic Contextualism (Patrick Rysiew)](c/contextualism-epistemology.md)
 * [连续性与无穷小 Continuity and Infinitesimals (John L. Bell)](c/continuity.md)
-* \*连续统假设——见集合论：连续统假设 continuum hypothesis — see The Continuum Hypothesis
+* \*集合论：连续统假设——见连续统假设 continuum hypothesis — see The Continuum Hypothesis
 * [自利契约论 Contractarianism (Ann Cudd、Seena Eftekhari)](c/contractarianism.md)
 * [合同法哲学 Philosophy of Contract Law (Daniel Markovits、Emad Atiq)](c/contract-law.md)
 * [非自利契约论 Contractualism (Elizabeth Ashford、Tim Mulgan)](c/contractualism.md)
@@ -919,7 +919,7 @@
   * \*数学——见数学相关：数学解释 mathematical — see Mathematical Explanation
   * \*形而上学——见形而上学说明 metaphysics — see metaphysical explanation
   * \*20 世纪的科学解释理论——见20 世纪的科学解释理论 scientific, 20th century theories — see 20th Century Theories of Scientific Explanation
-  * \*科学解释的因果方法——见科学解释的因果方法 scientific, causal — see Causal Approaches to Scientific Explanation
+  * \*科学解释的因果方法——见科学解释的因果进路 scientific, causal — see Causal Approaches to Scientific Explanation
 * [剥削 Exploitation (Matt Zwolinski、Benjamin Ferguson、Alan Wertheimer)](e/exploitation.md)
 * \*外在主义 externalism
   * [外在主义与自我认识 Externalism and Self-Knowledge (T. Parent)](s/self-knowledge-externalism.md)
@@ -1549,7 +1549,7 @@
   * [逻辑与信息 Logic and Information (Maricarmen Martinez、Sebastian Sequoiah-Grayson)](l/logic-information.md)
   * [内涵逻辑 Intensional Logic (Melvin Fitting)](l/logic-intensional.md)
   * [直觉主义逻辑 Intuitionistic Logic (Joan Moschovakis)](l/logic-intuitionistic.md)
-  * [确证逻辑 Justification Logic (Sergei Artemov、Melvin Fitting、Thomas Studer)](l/logic-justification.md)
+  * [证成逻辑 Justification Logic (Sergei Artemov、Melvin Fitting、Thomas Studer)](l/logic-justification.md)
   * [线性逻辑 Linear Logic (Roberto Di Cosmo、Dale Miller)](l/logic-linear.md)
   * \*基于逻辑的人工智能——见人工智能：基于逻辑的人工智能 logic-based artificial intelligence — see artificial intelligence: logic-based
   * [多类逻辑 Many-Sorted Logic (María Manzano、Víctor Aranda)](l/logic-many-sorted.md)
@@ -2103,8 +2103,8 @@
 * \*祷告 prayer
   * [祈求式祷告 Petitionary Prayer (Scott A. Davison)](p/petitionary-prayer.md)
 * \*低阶谓词演算——见逻辑学：经典逻辑 predicate calculus — see Classical Logic
-* [预测与顺应 Prediction versus Accommodation (Eric Christian Barnes)](p/prediction-accommodation.md)
-* \*预测主义——见预测与顺应 predictivism — see prediction versus accommodation
+* [预测与容纳 Prediction versus Accommodation (Eric Christian Barnes)](p/prediction-accommodation.md)
+* \*预测主义——见预测与容纳 predictivism — see prediction versus accommodation
 * [偏好 Preferences (Sven Ove Hansson、Till Grüne-Yanoff)](p/preferences.md)
   * \*逻辑——见偏好逻辑 logic — see Preference Logic
 * [怀孕、分娩和医学 Pregnancy, Birth, and Medicine (Quill R Kukla、Teresa Baron、Katherine Wayne)](e/ethics-pregnancy.md)
@@ -2355,7 +2355,7 @@
 * [寂天 Śāntideva (Charles Goodman)](s/shantideva.md)
 * [萨迦·班智达·贡噶坚赞 Sakya Paṇḍita \[sa skya paṇ ḍi ta\] (Jonathan C. Gold)](s/sakya-pandita.md)
 * [人体器官买卖 The Sale of Human Organs (Stephen Wilkinson)](o/organs-sale.md)
-* [韦斯利·萨蒙 Wesley Salmon (Maria Carla Galavotti)](w/wesley-salmon.md)
+* [韦斯利·萨尔蒙 Wesley Salmon (Maria Carla Galavotti)](w/wesley-salmon.md)
 * [弗朗西斯科·桑切斯 Francisco Sanches (Rolando Pérez)](f/francisco-sanches.md)
 * [商羯罗 Śaṅkara (Neil Dalal)](s/shankara.md)
 * [乔治·桑塔亚那 George Santayana (Herman Saatkamp、Martin Coleman)](s/santayana.md)
@@ -2384,7 +2384,7 @@
   * [统一科学 The Unity of Science (Jordi Cat)](s/scientific-unity.md)
 * [科学发现 Scientific Discovery (Jutta Schickore)](s/scientific-discovery.md)
   * [20 世纪的科学解释理论 20th Century Theories of Scientific Explanation (James Woodward、Lauren Ross)](s/scientific-explanation-20th.md)
-  * [科学解释的因果方法 Causal Approaches to Scientific Explanation (Lauren Ross、James Woodward)](c/causal-explanation-science.md)
+  * [科学解释的因果进路 Causal Approaches to Scientific Explanation (Lauren Ross、James Woodward)](c/causal-explanation-science.md)
 * \*科学知识 scientific knowledge
   * [科学知识的社会维度 The Social Dimensions of Scientific Knowledge (Helen Longino)](s/scientific-knowledge-social.md)
 * [科学方法 Scientific Method (Brian Hepburn、Hanne Andersen)](s/scientific-method.md)
@@ -2443,7 +2443,7 @@
 * [集合论 Set Theory (Joan Bagaria)](s/set-theory.md)
   * [替代性公理集合论 Alternative Axiomatic Set Theories (M. Randall Holmes)](s/settheory-alternative.md)
   * [集合论：构造性与直觉主义的 ZF 理论 Set Theory: Constructive and Intuitionistic ZF (Laura Crosilla)](s/set-theory-constructive.md)
-  * [集合论：连续统假设 The Continuum Hypothesis (Peter Koellner)](c/continuum-hypothesis.md)
+  * [连续统假设 The Continuum Hypothesis (Peter Koellner)](c/continuum-hypothesis.md)
   * [集合论的早期发展 The Early Development of Set Theory (José Ferreirós)](s/settheory-early.md)
   * [独立性与大基数 Independence and Large Cardinals (Peter Koellner)](i/independence-large-cardinals.md)
   * [大基数与决定性 Large Cardinals and Determinacy (Peter Koellner)](l/large-cardinals-determinacy.md)

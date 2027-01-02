@@ -1,1 +1,1 @@
-# 确证逻辑 Justification Logic (Sergei Artemov、Melvin Fitting、Thomas Studer)
+# 证成逻辑 Justification Logic (Sergei Artemov、Melvin Fitting、Thomas Studer)
