@@ -12176,589 +12176,589 @@
     },
     {
       "kind": "link",
+      "path": "i/information-biological.md",
+      "text": "生物信息 Biological Information (Marc Artiga)",
+      "indent": 0,
+      "order": 1739
+    },
+    {
+      "kind": "link",
       "path": "m/microbiology.md",
       "text": "微生物学哲学 Philosophy of Microbiology (Maureen A. O’Malley、Emily C. Parke)",
       "indent": 0,
-      "order": 1739
+      "order": 1740
     },
     {
       "kind": "link",
       "path": "s/systems-synthetic-biology.md",
       "text": "系统生物学与合成生物学哲学 Philosophy of Systems and Synthetic Biology (Sara Green)",
       "indent": 0,
-      "order": 1740
+      "order": 1741
     },
     {
       "kind": "link",
       "path": "c/cognition-animal.md",
       "text": "动物认知 Animal Cognition (Kristin Andrews、Susana Monsó)",
       "indent": 0,
-      "order": 1741
+      "order": 1742
     },
     {
       "kind": "link",
       "path": "a/animal-social-cognition.md",
       "text": "动物社会认知 Animal Social Cognition (Cameron Buckner)",
       "indent": 0,
-      "order": 1742
+      "order": 1743
     },
     {
       "kind": "link",
       "path": "a/animal-communication.md",
       "text": "动物交流 Animal Communication (Richard Moore、Giulia Palazzolo)",
       "indent": 0,
-      "order": 1743
+      "order": 1744
     },
     {
       "kind": "link",
       "path": "a/animal-normativity.md",
       "text": "动物规范性 Animal Normativity (Simon Fitzpatrick)",
       "indent": 0,
-      "order": 1744
+      "order": 1745
     },
     {
       "kind": "link",
       "path": "a/animal-thought.md",
       "text": "动物思维 Animal Thought (Laura Danón)",
       "indent": 0,
-      "order": 1745
+      "order": 1746
     },
     {
       "kind": "link",
       "path": "b/biology-experiment.md",
       "text": "生物学中的实验 Experiment in Biology (Marcel Weber)",
       "indent": 0,
-      "order": 1746
+      "order": 1747
     },
     {
       "kind": "link",
       "path": "r/reduction-biology.md",
       "text": "生物学中的还原论 Reductionism in Biology (Ingo Brigandt、Alan Love)",
       "indent": 0,
-      "order": 1747
+      "order": 1748
     },
     {
       "kind": "link",
       "path": "t/teleology-biology.md",
       "text": "生物学中的目的论观念 Teleological Notions in Biology (Colin Allen、Jacob Neal)",
       "indent": 0,
-      "order": 1748
+      "order": 1749
     },
     {
       "kind": "link",
       "path": "i/innate-acquired.md",
       "text": "先天特征与获得性特征的区别 The Distinction Between Innate and Acquired Characteristics (Paul Griffiths、Stefan Linquist)",
       "indent": 0,
-      "order": 1749
+      "order": 1750
     },
     {
       "kind": "link",
       "path": "e/epistemology-evolutionary.md",
       "text": "进化认识论 Evolutionary Epistemology (Michael Bradie、William Harms)",
       "indent": 0,
-      "order": 1750
+      "order": 1751
     },
     {
       "kind": "link",
       "path": "p/population-genetics.md",
       "text": "群体遗传学 Population Genetics (Samir Okasha)",
       "indent": 0,
-      "order": 1751
+      "order": 1752
     },
     {
       "kind": "link",
       "path": "p/philosophy-mathematics.md",
       "text": "数学哲学 Philosophy of Mathematics (Leon Horsten)",
       "indent": 0,
-      "order": 1752
+      "order": 1753
     },
     {
       "kind": "link",
       "path": "p/platonism-mathematics.md",
       "text": "数学哲学中的柏拉图主义 Platonism in the Philosophy of Mathematics (Øystein Linnebo)",
       "indent": 0,
-      "order": 1753
+      "order": 1754
     },
     {
       "kind": "link",
       "path": "f/fictionalism-mathematics.md",
       "text": "数学哲学中的虚构主义 Fictionalism in the Philosophy of Mathematics (Mark Balaguer)",
       "indent": 0,
-      "order": 1754
+      "order": 1755
     },
     {
       "kind": "link",
       "path": "n/nominalism-mathematics.md",
       "text": "数学哲学中的唯名论 Nominalism in the Philosophy of Mathematics (Otávio Bueno)",
       "indent": 0,
-      "order": 1755
+      "order": 1756
     },
     {
       "kind": "link",
       "path": "f/formalism-mathematics.md",
       "text": "数学哲学中的形式主义 Formalism in the Philosophy of Mathematics (Alan Weir)",
       "indent": 0,
-      "order": 1756
+      "order": 1757
     },
     {
       "kind": "link",
       "path": "i/intuitionism.md",
       "text": "数学哲学中的直觉主义 Intuitionism in the Philosophy of Mathematics (Rosalie Iemhoff)",
       "indent": 0,
-      "order": 1757
+      "order": 1758
     },
     {
       "kind": "link",
       "path": "s/structuralism-mathematics.md",
       "text": "数学哲学中的结构主义 Structuralism in the Philosophy of Mathematics (Erich Reck、Georg Schiemer)",
       "indent": 0,
-      "order": 1758
+      "order": 1759
     },
     {
       "kind": "link",
       "path": "d/deductivism-mathematics.md",
       "text": "数学哲学中的演绎主义 Deductivism in the Philosophy of Mathematics (Alexander Paseau、Fabian Pregel)",
       "indent": 0,
-      "order": 1759
+      "order": 1760
     },
     {
       "kind": "link",
       "path": "n/naturalism-mathematics.md",
       "text": "数学哲学中的自然主义 Naturalism in the Philosophy of Mathematics (Alexander Paseau、Marianna Antonutti Marfori)",
       "indent": 0,
-      "order": 1760
+      "order": 1761
     },
     {
       "kind": "link",
       "path": "i/infinity.md",
       "text": "无穷 Infinity (Kenny Easwaran、Alan Hájek、Paolo Mancosu、Graham Oppy)",
       "indent": 0,
-      "order": 1761
+      "order": 1762
     },
     {
       "kind": "link",
       "path": "c/continuity.md",
       "text": "连续性与无穷小 Continuity and Infinitesimals (John L. Bell)",
       "indent": 0,
-      "order": 1762
+      "order": 1763
     },
     {
       "kind": "link",
       "path": "m/mathematics-constructive.md",
       "text": "构造性数学 Constructive Mathematics (Douglas Bridges、Erik Palmgren、Hajime Ishihara)",
       "indent": 0,
-      "order": 1763
+      "order": 1764
     },
     {
       "kind": "link",
       "path": "m/mathematics-inconsistent.md",
       "text": "不一致数学 Inconsistent Mathematics (Chris Mortensen)",
       "indent": 0,
-      "order": 1764
+      "order": 1765
     },
     {
       "kind": "link",
       "path": "g/goedel-incompleteness.md",
       "text": "哥德尔不完备定理 Gödel’s Incompleteness Theorems (Panu Raatikainen)",
       "indent": 0,
-      "order": 1765
+      "order": 1766
     },
     {
       "kind": "link",
       "path": "h/hilbert-program.md",
       "text": "希尔伯特纲领 Hilbert’s Program (Richard Zach)",
       "indent": 0,
-      "order": 1766
+      "order": 1767
     },
     {
       "kind": "link",
       "path": "d/dedekind-foundations.md",
       "text": "理查德·戴德金对数学基础的贡献 Dedekind’s Contributions to the Foundations of Mathematics (Erich Reck)",
       "indent": 0,
-      "order": 1767
+      "order": 1768
     },
     {
       "kind": "link",
       "path": "p/propositional-function.md",
       "text": "命题函项 Propositional Function (Edwin Mares)",
       "indent": 0,
-      "order": 1768
+      "order": 1769
     },
     {
       "kind": "link",
       "path": "a/axiom-choice.md",
       "text": "选择公理 The Axiom of Choice (John L. Bell)",
       "indent": 0,
-      "order": 1769
+      "order": 1770
     },
     {
       "kind": "link",
       "path": "e/epistemology-geometry.md",
       "text": "几何学的认识论 Epistemology of Geometry (Jeremy Gray、José Ferreirós)",
       "indent": 0,
-      "order": 1770
+      "order": 1771
     },
     {
       "kind": "link",
       "path": "g/geometry-19th.md",
       "text": "19 世纪几何学 Nineteenth Century Geometry (Roberto Torretti)",
       "indent": 0,
-      "order": 1771
+      "order": 1772
     },
     {
       "kind": "link",
       "path": "g/geometry-finitism.md",
       "text": "几何学中的有穷主义 Finitism in Geometry (Jean Paul Van Bendegem)",
       "indent": 0,
-      "order": 1772
+      "order": 1773
     },
     {
       "kind": "link",
       "path": "c/chance-randomness.md",
       "text": "机遇与随机性 Chance versus Randomness (Antony Eagle)",
       "indent": 0,
-      "order": 1773
+      "order": 1774
     },
     {
       "kind": "link",
       "path": "p/probability-interpret.md",
       "text": "对概率的解释 Interpretations of Probability (Alan Hájek)",
       "indent": 0,
-      "order": 1774
+      "order": 1775
     },
     {
       "kind": "link",
       "path": "i/imprecise-probabilities.md",
       "text": "非精确概率 Imprecise Probabilities (Seamus Bradley)",
       "indent": 0,
-      "order": 1775
+      "order": 1776
     },
     {
       "kind": "link",
       "path": "d/dutch-book.md",
       "text": "荷兰赌论证 Dutch Book Arguments (Susan Vineberg)",
       "indent": 0,
-      "order": 1776
+      "order": 1777
     },
     {
       "kind": "link",
       "path": "s/statistics.md",
       "text": "统计学哲学 Philosophy of Statistics (Jan-Willem Romeijn)",
       "indent": 0,
-      "order": 1777
+      "order": 1778
     },
     {
       "kind": "link",
       "path": "p/paradox-simpson.md",
       "text": "辛普森悖论 Simpson’s Paradox (Jan Sprenger、Naftali Weinberger)",
       "indent": 0,
-      "order": 1778
+      "order": 1779
     },
     {
       "kind": "link",
       "path": "m/mathematical-practice.md",
       "text": "数学实践哲学 The Philosophy of Mathematical Practice (Silvia De Toffoli、Paolo Mancosu)",
       "indent": 0,
-      "order": 1779
+      "order": 1780
     },
     {
       "kind": "link",
       "path": "m/mathematics-explanation.md",
       "text": "数学解释 Mathematical Explanation (Paolo Mancosu、Francesca Poggiolesi、Christopher Pincock)",
       "indent": 0,
-      "order": 1780
+      "order": 1781
     },
     {
       "kind": "link",
       "path": "m/mathematical-style.md",
       "text": "数学风格 Mathematical Style (Paolo Mancosu)",
       "indent": 0,
-      "order": 1781
+      "order": 1782
     },
     {
       "kind": "link",
       "path": "m/mathematics-nondeductive.md",
       "text": "数学中的非演绎方法 Non-Deductive Methods in Mathematics (Alan Baker)",
       "indent": 0,
-      "order": 1782
+      "order": 1783
     },
     {
       "kind": "link",
       "path": "e/epistemology-visual-thinking.md",
       "text": "数学中的视觉思维认识论 The Epistemology of Visual Thinking in Mathematics (Marcus Giaquinto)",
       "indent": 0,
-      "order": 1783
+      "order": 1784
     },
     {
       "kind": "link",
       "path": "w/weyl.md",
       "text": "赫尔曼·外尔 Hermann Weyl (John L. Bell、Herbert Korté)",
       "indent": 0,
-      "order": 1784
+      "order": 1785
     },
     {
       "kind": "link",
       "path": "m/mathphil-indis.md",
       "text": "数学哲学中的不可或缺性论证 Indispensability Arguments in the Philosophy of Mathematics (Mark Colyvan)",
       "indent": 0,
-      "order": 1785
+      "order": 1786
     },
     {
       "kind": "link",
       "path": "a/algebra.md",
       "text": "代数 Algebra (Vaughan Pratt)",
       "indent": 0,
-      "order": 1786
+      "order": 1787
     },
     {
       "kind": "link",
       "path": "n/neuroscience.md",
       "text": "神经科学哲学 The Philosophy of Neuroscience (John Bickle、Peter Mandik、Anthony Landreth)",
       "indent": 0,
-      "order": 1787
+      "order": 1788
     },
     {
       "kind": "link",
       "path": "c/consciousness-neuroscience.md",
       "text": "意识的神经科学 The Neuroscience of Consciousness (Wayne Wu、Jorge Morales)",
       "indent": 0,
-      "order": 1788
+      "order": 1789
     },
     {
       "kind": "link",
       "path": "c/consciousness-animal.md",
       "text": "动物意识 Animal Consciousness (Michael Trestman、Jonathan Birch、Colin Allen)",
       "indent": 0,
-      "order": 1789
+      "order": 1790
     },
     {
       "kind": "link",
       "path": "p/psychiatry.md",
       "text": "精神病学哲学 Philosophy of Psychiatry (Dominic Murphy)",
       "indent": 0,
-      "order": 1790
+      "order": 1791
     },
     {
       "kind": "link",
       "path": "p/psychotherapy.md",
       "text": "心理治疗的哲学 Philosophy of Psychotherapy (Megan Delehanty、Anya Plutynski)",
       "indent": 0,
-      "order": 1791
+      "order": 1792
     },
     {
       "kind": "link",
       "path": "c/comparative-cognition.md",
       "text": "比较认知中的方法 Methods in Comparative Cognition (Marta Halina)",
       "indent": 0,
-      "order": 1792
+      "order": 1793
     },
     {
       "kind": "link",
       "path": "h/hermann-helmholtz.md",
       "text": "赫尔曼·冯·亥姆霍兹 Hermann von Helmholtz (Lydia Patton)",
       "indent": 0,
-      "order": 1793
+      "order": 1794
     },
     {
       "kind": "link",
       "path": "c/computability.md",
       "text": "可计算性与复杂度 Computability and Complexity (Neil Immerman)",
       "indent": 0,
-      "order": 1794
+      "order": 1795
     },
     {
       "kind": "link",
       "path": "c/computational-complexity.md",
       "text": "计算复杂性理论 Computational Complexity Theory (Walter Dean)",
       "indent": 0,
-      "order": 1795
+      "order": 1796
     },
     {
       "kind": "link",
       "path": "c/church-turing.md",
       "text": "邱奇-图灵论题 The Church-Turing Thesis (B. Jack Copeland)",
       "indent": 0,
-      "order": 1796
+      "order": 1797
     },
     {
       "kind": "link",
       "path": "t/turing-machine.md",
       "text": "图灵机 Turing Machines (Liesbeth De Mol)",
       "indent": 0,
-      "order": 1797
+      "order": 1798
     },
     {
       "kind": "link",
       "path": "c/cellular-automata.md",
       "text": "元胞自动机 Cellular Automata (Francesco Berto、Jacopo Tagliabue)",
       "indent": 0,
-      "order": 1798
+      "order": 1799
     },
     {
       "kind": "link",
       "path": "c/computational-philosophy.md",
       "text": "计算哲学 Computational Philosophy (Patrick Grim、Daniel Singer)",
       "indent": 0,
-      "order": 1799
+      "order": 1800
     },
     {
       "kind": "link",
       "path": "c/computer-science.md",
       "text": "计算机科学哲学 The Philosophy of Computer Science (Nicola Angius、Giuseppe Primiero、Raymond Turner)",
       "indent": 0,
-      "order": 1800
+      "order": 1801
     },
     {
       "kind": "link",
       "path": "c/computation-physicalsystems.md",
       "text": "物理系统中的计算 Computation in Physical Systems (Gualtiero Piccinini)",
       "indent": 0,
-      "order": 1801
+      "order": 1802
     },
     {
       "kind": "link",
       "path": "a/artificial-intelligence.md",
       "text": "人工智能 Artificial Intelligence (Selmer Bringsjord、Naveen Sundar Govindarajulu)",
       "indent": 0,
-      "order": 1802
+      "order": 1803
     },
     {
       "kind": "link",
       "path": "e/epistemology-ai.md",
       "text": "人工智能认识论 Epistemology of Artificial Intelligence (Claus Beisbart)",
       "indent": 0,
-      "order": 1803
+      "order": 1804
     },
     {
       "kind": "link",
       "path": "l/logic-ai.md",
       "text": "基于逻辑的人工智能 Logic-Based Artificial Intelligence (Richmond Thomason)",
       "indent": 0,
-      "order": 1804
+      "order": 1805
     },
     {
       "kind": "link",
       "path": "c/chinese-room.md",
       "text": "中文屋论证 The Chinese Room Argument (David Cole)",
       "indent": 0,
-      "order": 1805
+      "order": 1806
     },
     {
       "kind": "link",
       "path": "l/learning-formal.md",
       "text": "形式学习理论 Formal Learning Theory (Oliver Schulte)",
       "indent": 0,
-      "order": 1806
+      "order": 1807
     },
     {
       "kind": "link",
       "path": "c/connectionism.md",
       "text": "联结主义 Connectionism (Cameron Buckner、James Garson)",
       "indent": 0,
-      "order": 1807
+      "order": 1808
     },
     {
       "kind": "link",
       "path": "f/frame-problem.md",
       "text": "框架问题 The Frame Problem (Murray Shanahan)",
       "indent": 0,
-      "order": 1808
+      "order": 1809
     },
     {
       "kind": "link",
       "path": "r/reasoning-defeasible.md",
       "text": "可废止推理 Defeasible Reasoning (Robert Koons)",
       "indent": 0,
-      "order": 1809
+      "order": 1810
     },
     {
       "kind": "link",
       "path": "c/computational-mind.md",
       "text": "心灵计算理论 The Computational Theory of Mind (Michael Rescorla)",
       "indent": 0,
-      "order": 1810
+      "order": 1811
     },
     {
       "kind": "link",
       "path": "i/information.md",
       "text": "信息 Information (Pieter Adriaans)",
       "indent": 0,
-      "order": 1811
+      "order": 1812
     },
     {
       "kind": "link",
       "path": "i/information-semantic.md",
       "text": "信息的语义概念 Semantic Conceptions of Information (Sebastian Sequoiah-Grayson、Luciano Floridi)",
       "indent": 0,
-      "order": 1812
+      "order": 1813
     },
     {
       "kind": "link",
       "path": "o/ontology-is.md",
       "text": "本体论与信息系统 Ontology and Information Systems (Adam Pease)",
       "indent": 0,
-      "order": 1813
+      "order": 1814
     },
     {
       "kind": "link",
       "path": "l/logic-information.md",
       "text": "逻辑与信息 Logic and Information (Maricarmen Martinez、Sebastian Sequoiah-Grayson)",
       "indent": 0,
-      "order": 1814
+      "order": 1815
     },
     {
       "kind": "link",
       "path": "l/logic-belief-revision.md",
       "text": "信念修正的逻辑 Logic of Belief Revision (Sven Ove Hansson)",
       "indent": 0,
-      "order": 1815
+      "order": 1816
     },
     {
       "kind": "link",
       "path": "f/formal-belief.md",
       "text": "信念的形式化表示 Formal Representations of Belief (Konstantin Genin、Franz Huber)",
       "indent": 0,
-      "order": 1816
+      "order": 1817
     },
     {
       "kind": "link",
       "path": "c/computing-history.md",
       "text": "现代计算机发展史 The Modern History of Computing (B. Jack Copeland)",
       "indent": 0,
-      "order": 1817
+      "order": 1818
     },
     {
       "kind": "link",
       "path": "t/turing.md",
       "text": "阿兰·图灵 Alan Turing (Andrew Hodges)",
       "indent": 0,
-      "order": 1818
+      "order": 1819
     },
     {
       "kind": "link",
       "path": "t/turing-test.md",
       "text": "图灵测试 The Turing Test (Graham Oppy、David Dowe)",
       "indent": 2,
-      "order": 1819
+      "order": 1820
     },
     {
       "kind": "link",
       "path": "c/computational-linguistics.md",
       "text": "计算语言学 Computational Linguistics (Lenhart Schubert)",
       "indent": 0,
-      "order": 1820
+      "order": 1821
     },
     {
       "kind": "link",
       "path": "r/reasoning-automated.md",
       "text": "自动推理 Automated Reasoning (Frederic Portoraro)",
-      "indent": 0,
-      "order": 1821
-    },
-    {
-      "kind": "link",
-      "path": "i/information-biological.md",
-      "text": "生物信息 Biological Information (Marc Artiga)",
       "indent": 0,
       "order": 1822
     },
@@ -12786,7 +12786,7 @@
     {
       "kind": "link",
       "path": "e/ethics-ai.md",
-      "text": "人工智能和机器人伦理 Ethics of Artificial Intelligence and Robotics (Vincent C. Müller)",
+      "text": "人工智能与机器人伦理 Ethics of Artificial Intelligence and Robotics (Vincent C. Müller)",
       "indent": 0,
       "order": 1826
     },
@@ -25808,555 +25808,543 @@
         ""
       ],
       [
-        1739,
+        1740,
         ""
       ],
       [
-        1739,
+        1740,
         "#### 微生物与系统生物学"
       ],
       [
-        1739,
+        1740,
         ""
       ],
       [
-        1741,
+        1742,
         ""
       ],
       [
-        1741,
+        1742,
         "### 动物认知"
       ],
       [
-        1741,
+        1742,
         ""
       ],
       [
-        1741,
+        1742,
         "#### 动物认知与社会认知"
       ],
       [
-        1741,
+        1742,
         ""
       ],
       [
-        1743,
+        1744,
         ""
       ],
       [
-        1743,
+        1744,
         "#### 交流、规范与思维"
       ],
       [
-        1743,
+        1744,
         ""
       ],
       [
-        1746,
+        1747,
         ""
       ],
       [
-        1746,
+        1747,
         "### 专题"
       ],
       [
-        1746,
+        1747,
         ""
       ],
       [
-        1746,
+        1747,
         "#### 实验、还原与目的论"
       ],
       [
-        1746,
+        1747,
         ""
       ],
       [
-        1749,
+        1750,
         ""
       ],
       [
-        1749,
+        1750,
         "#### 先天后天与进化认识论"
       ],
       [
-        1749,
+        1750,
         ""
       ],
       [
-        1751,
+        1752,
         ""
       ],
       [
-        1751,
+        1752,
         "#### 群体遗传学"
       ],
       [
-        1751,
-        ""
-      ],
-      [
         1752,
         ""
       ],
       [
-        1752,
+        1753,
+        ""
+      ],
+      [
+        1753,
         "## 数学哲学"
       ],
       [
-        1752,
+        1753,
         ""
       ],
       [
-        1752,
+        1753,
         "### 总论与流派"
       ],
       [
-        1752,
+        1753,
         ""
       ],
       [
-        1752,
+        1753,
         "#### 总论与实在论"
       ],
       [
-        1752,
+        1753,
         ""
       ],
       [
-        1754,
+        1755,
         ""
       ],
       [
-        1754,
+        1755,
         "#### 反实在论与虚构主义"
       ],
       [
-        1754,
+        1755,
         ""
       ],
       [
-        1757,
+        1758,
         ""
       ],
       [
-        1757,
+        1758,
         "#### 直觉主义与结构主义"
       ],
       [
-        1757,
+        1758,
         ""
       ],
       [
-        1759,
+        1760,
         ""
       ],
       [
-        1759,
+        1760,
         "#### 演绎主义与自然主义"
       ],
       [
-        1759,
+        1760,
         ""
       ],
       [
-        1761,
+        1762,
         ""
       ],
       [
-        1761,
+        1762,
         "### 基础与无穷"
       ],
       [
-        1761,
+        1762,
         ""
       ],
       [
-        1761,
+        1762,
         "#### 无穷与连续"
       ],
       [
-        1761,
+        1762,
         ""
       ],
       [
-        1763,
+        1764,
         ""
       ],
       [
-        1763,
+        1764,
         "#### 构造与不一致数学"
       ],
       [
-        1763,
+        1764,
         ""
       ],
       [
-        1765,
+        1766,
         ""
       ],
       [
-        1765,
+        1766,
         "#### 不完备性与希尔伯特纲领"
       ],
       [
-        1765,
+        1766,
         ""
       ],
       [
-        1767,
+        1768,
         ""
       ],
       [
-        1767,
+        1768,
         "#### 戴德金、命题函项与选择公理"
       ],
       [
-        1767,
+        1768,
         ""
       ],
       [
-        1770,
+        1771,
         ""
       ],
       [
-        1770,
+        1771,
         "### 几何"
       ],
       [
-        1770,
+        1771,
         ""
       ],
       [
-        1773,
+        1774,
         ""
       ],
       [
-        1773,
+        1774,
         "### 概率与统计"
       ],
       [
-        1773,
+        1774,
         ""
       ],
       [
-        1773,
+        1774,
         "#### 概率解释"
       ],
       [
-        1773,
+        1774,
         ""
       ],
       [
-        1777,
+        1778,
         ""
       ],
       [
-        1777,
+        1778,
         "#### 统计与悖论"
       ],
       [
-        1777,
+        1778,
         ""
       ],
       [
-        1779,
+        1780,
         ""
       ],
       [
-        1779,
+        1780,
         "### 数学实践与解释"
       ],
       [
-        1779,
+        1780,
         ""
       ],
       [
-        1779,
+        1780,
         "#### 实践与解释"
       ],
       [
-        1779,
+        1780,
         ""
       ],
       [
-        1781,
+        1782,
         ""
       ],
       [
-        1781,
+        1782,
         "#### 风格、非演绎与视觉思维"
       ],
       [
-        1781,
+        1782,
         ""
       ],
       [
-        1784,
+        1785,
         ""
       ],
       [
-        1784,
+        1785,
         "### 人物"
       ],
       [
-        1784,
-        ""
-      ],
-      [
         1785,
         ""
       ],
       [
-        1785,
+        1786,
+        ""
+      ],
+      [
+        1786,
         "### 应用与交叉"
       ],
       [
-        1785,
+        1786,
         ""
       ],
       [
-        1787,
+        1788,
         ""
       ],
       [
-        1787,
+        1788,
         "## 认知科学哲学"
       ],
       [
-        1787,
+        1788,
         ""
       ],
       [
-        1787,
+        1788,
         "### 神经科学与意识"
       ],
       [
-        1787,
+        1788,
         ""
       ],
       [
-        1790,
+        1791,
         ""
       ],
       [
-        1790,
+        1791,
         "### 心理学与精神病学"
       ],
       [
-        1790,
+        1791,
         ""
       ],
       [
-        1793,
+        1794,
         ""
       ],
       [
-        1793,
+        1794,
         "### 人物"
       ],
       [
-        1793,
-        ""
-      ],
-      [
         1794,
         ""
       ],
       [
-        1794,
+        1795,
+        ""
+      ],
+      [
+        1795,
         "## 计算与信息哲学"
       ],
       [
-        1794,
+        1795,
         ""
       ],
       [
-        1794,
+        1795,
         "### 计算理论"
       ],
       [
-        1794,
+        1795,
         ""
       ],
       [
-        1794,
+        1795,
         "#### 可计算性与复杂度"
       ],
       [
-        1794,
+        1795,
         ""
       ],
       [
-        1798,
+        1799,
         ""
       ],
       [
-        1798,
+        1799,
         "#### 计算模型与哲学"
       ],
       [
-        1798,
+        1799,
         ""
       ],
       [
-        1802,
+        1803,
         ""
       ],
       [
-        1802,
+        1803,
         "### 人工智能与认知"
       ],
       [
-        1802,
+        1803,
         ""
       ],
       [
-        1802,
+        1803,
         "#### 人工智能与论证"
       ],
       [
-        1802,
+        1803,
         ""
       ],
       [
-        1802,
+        1803,
         "##### 人工智能基础"
       ],
       [
-        1802,
+        1803,
         ""
       ],
       [
-        1805,
+        1806,
         ""
       ],
       [
-        1805,
+        1806,
         "##### 中文房间"
       ],
       [
-        1805,
-        ""
-      ],
-      [
         1806,
         ""
       ],
       [
-        1806,
+        1807,
+        ""
+      ],
+      [
+        1807,
         "#### 学习、联结与推理"
       ],
       [
-        1806,
+        1807,
         ""
       ],
       [
-        1806,
+        1807,
         "##### 学习与联结"
       ],
       [
-        1806,
+        1807,
         ""
       ],
       [
-        1808,
+        1809,
         ""
       ],
       [
-        1808,
+        1809,
         "##### 框架与可辩驳推理"
       ],
       [
-        1808,
+        1809,
         ""
       ],
       [
-        1810,
+        1811,
         ""
       ],
       [
-        1810,
+        1811,
         "#### 心灵计算"
       ],
       [
-        1810,
-        ""
-      ],
-      [
         1811,
         ""
       ],
       [
-        1811,
+        1812,
+        ""
+      ],
+      [
+        1812,
         "### 信息与逻辑"
       ],
       [
-        1811,
+        1812,
         ""
       ],
       [
-        1811,
+        1812,
         "#### 信息概念"
       ],
       [
-        1811,
+        1812,
         ""
       ],
       [
-        1814,
+        1815,
         ""
       ],
       [
-        1814,
+        1815,
         "#### 逻辑与信念"
       ],
       [
-        1814,
+        1815,
         ""
       ],
       [
-        1817,
+        1818,
         ""
       ],
       [
-        1817,
+        1818,
         "### 计算史与专题"
       ],
       [
-        1817,
+        1818,
         ""
       ],
       [
-        1817,
+        1818,
         "#### 计算史与人物"
       ],
       [
-        1817,
+        1818,
         ""
       ],
       [
-        1820,
+        1821,
         ""
       ],
       [
-        1820,
+        1821,
         "#### 计算语言学与自动推理"
       ],
       [
-        1820,
-        ""
-      ],
-      [
-        1822,
-        ""
-      ],
-      [
-        1822,
-        "#### 生物信息"
-      ],
-      [
-        1822,
+        1821,
         ""
       ],
       [

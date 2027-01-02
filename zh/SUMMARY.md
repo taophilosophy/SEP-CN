@@ -228,7 +228,7 @@
   * \*联结主义——见联结主义 connectionism — see connectionism
   * \*可辩驳推理——见推理：可废止推理 defeasible reasoning — see reasoning: defeasible
   * [人工智能认识论 Epistemology of Artificial Intelligence (Claus Beisbart)](e/epistemology-ai.md)
-  * [人工智能和机器人伦理 Ethics of Artificial Intelligence and Robotics (Vincent C. Müller)](e/ethics-ai.md)
+  * [人工智能与机器人伦理 Ethics of Artificial Intelligence and Robotics (Vincent C. Müller)](e/ethics-ai.md)
   * \*框架问题——见框架问题 frame problem — see The Frame Problem
   * [基于逻辑的人工智能 Logic-Based Artificial Intelligence (Richmond Thomason)](l/logic-ai.md)
   * \*图灵测试——见图灵测试 Turing test — see The Turing Test

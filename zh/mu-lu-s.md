@@ -4903,6 +4903,7 @@ outline: [1, 6]
 
 * [细胞生物学哲学 Philosophy of Cell Biology (William Bechtel、Andrew Bollhagen)](c/cell-biology.md)
 * [分子生物学 Molecular Biology (Tudor Baetu、Monika Piotrowska、James Tabery)](m/molecular-biology.md)
+* [生物信息 Biological Information (Marc Artiga)](i/information-biological.md)
 
 #### 微生物与系统生物学
 
@@ -5122,10 +5123,6 @@ outline: [1, 6]
 * [计算语言学 Computational Linguistics (Lenhart Schubert)](c/computational-linguistics.md)
 * [自动推理 Automated Reasoning (Frederic Portoraro)](r/reasoning-automated.md)
 
-#### 生物信息
-
-* [生物信息 Biological Information (Marc Artiga)](i/information-biological.md)
-
 ### 技术哲学
 
 #### 技术哲学总论
@@ -5136,7 +5133,7 @@ outline: [1, 6]
 
 #### 人工智能伦理
 
-* [人工智能和机器人伦理 Ethics of Artificial Intelligence and Robotics (Vincent C. Müller)](e/ethics-ai.md)
+* [人工智能与机器人伦理 Ethics of Artificial Intelligence and Robotics (Vincent C. Müller)](e/ethics-ai.md)
 * [算法公平 Algorithmic Fairness (Deborah Hellman)](a/algorithmic-fairness.md)
 * [计算机与道德责任 Computing and Moral Responsibility (Merel Noorman)](c/computing-responsibility.md)
 

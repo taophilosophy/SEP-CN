@@ -149,3 +149,10 @@
 - n20-06：`verify_names.py` 通过（KEEP 14／CHANGE 5／HOLD 1）；5 项 CHANGE 写回 persons.tbx（Smith → 尼古拉斯·史密斯；Fumerton → 理查德·富莫尔顿；Pritchard → 邓肯·普理查德；Douven → 伊戈尔·杜文；Vanderschraaf → 彼得·范德施拉夫）；Korcz 维持「基思·艾伦·科尔奇」（波兰语 cz→奇，用户裁定）。
 - 术语表缺陷修正：`Dutch Book Arguments` 主形嵌套引号错乱（「大弃赌论证（亦作“大弃赌论证（亦作“荷兰赌（论证）”“荷兰赌论证”）”）」）修为「大弃赌论证（亦作“荷兰赌（论证）”“荷兰赌论证”）」，`shu-yu-biao.md` 同源行同步。
 - 门禁：`sep check --all` 35/35。
+
+## 2027-01-02 第 11 波（sq20-92 回收与写回）
+
+- 机检：`sq20-92` 通过（rows=20、bad_rows=0，子代理已按新契约零占位）。
+- 裁定写回：1827 ethics-ai 改「人工智能与机器人伦理」（上海交大社《人工智能伦理引论》杜严勇 2023、《机器人伦理学2.0》著录；并列连词「和」→「与」）；1823 information-biological 移「生物哲学 > 细胞、分子与微生物 > 细胞与分子生物学」（PP Siblings 全为生物哲学类，consc.net 分类表列于 Philosophy of Biology 下）。
+- 过程纠错：迁移后原「计算与信息哲学 > 计算史与专题 > 生物信息」节变空，触发 `check mulu` 空节硬错（1 项，第 5126 行）；已删该空节标题并重跑，`hard_errors 0`、`empty_sections 0`。
+- 门禁：`sep check --all` 35/35（含 golden、collision-parity）。
