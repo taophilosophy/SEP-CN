@@ -125,3 +125,10 @@
 - 写回：`zh/mu-lu-s.md` 迁移 2 条并新建 H3「气候科学」节；`sep catalog build-mulu` 重建（rows 1877／links 1877）；`sep check --all` 35/35。
 - sq20-83 两项观察处置：1660 kochen-specker 括注经用户裁定改为「把括注加入术语表」（terms.tbx 主形＝科亨-施佩克尔定理（KS 定理），已提交）；1646 rationality-historicist 作者维持 KEEP，归因见上节。
 - sq20-86 全 20 条 KEEP（cls／title／en／auth 四项全维持），未产生写回项。
+
+## 2027-01-02 第 8 批判定写回（sq20-84、sq20-87、人名 n20-05）
+
+- sq20-84（20 条）机检通过；非 KEEP 3 项经裁定写回：1664 qm-everett 改「埃弗雷特式量子力学」（术语表 Everettian 形容词形）；1670 quantum-bayesian 改「量子贝叶斯式与实用主义的量子理论观点」（补齐 Views、并列形容词共修、和→与）；1674 qt-quantlog 移「量子力学与诠释 > 量子力学基础」（原置「量子信息与计算」主题不合）。H1 2 件经 `sep check summary --sync-headers`（synced 2、residual 0）；`sep catalog build-mulu`（rows 1877／links 1877）。
+- sq20-87（20 条）机检通过，**四项裁定全 KEEP**，无写回项；其 basis 记录 1731 model-organisms 的 pp_major／pp_minor 自相矛盾（pp_minor 误记 Philosophy of Cognitive Science），按 SEP 正文明定属生物哲学，未据错映射判 MOVE。
+- 人名切片 n20-05（20 位）经 `verify_names.py` 通过（no_web_rows 空）；3 项裁定写回 `persons.tbx`：Gyekye「夸梅·吉耶凯」→「夸梅·吉凯」；Smith, Plínio Junqueira「荣凯拉」→「容凯拉」；Moltmann, Friederike 由保留英文原名改「弗里德里克·莫尔特曼」（与 Jürgen Moltmann 分列，撞形门 345 组、undeclared 0）。`sep termbase render --kind persons` 重渲。
+- 门禁：`sep check --all` 35/35（含 golden、collision-parity）。

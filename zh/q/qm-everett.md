@@ -1,1 +1,1 @@
-# 埃弗雷特量子力学 Everettian Quantum Mechanics (Jeffrey Barrett)
+# 埃弗雷特式量子力学 Everettian Quantum Mechanics (Jeffrey Barrett)

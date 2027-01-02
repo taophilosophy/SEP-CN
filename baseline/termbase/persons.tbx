@@ -30340,7 +30340,7 @@
         <descrip type="key">Gyekye, Kwame</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行音译（本词条作者）；凭证 2026-11-09；籍属/生卒联网查证：GND 规范标目 gnd 1194847978（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）</descrip>
+        <descrip type="source">学界通行音译（本词条作者）；凭证 2026-11-09；籍属/生卒联网查证：GND 规范标目 gnd 1194847978（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）；2027-01-02 095 复评（用户批准）：中国社科院西亚非洲所《中非共建现代文明：思想基础、时代意义与实践路径》（iwaas.cass.cn、ejournaliwep 两处 PDF）两次作“夸梅·吉凯（Kwame Gyekye）”，现译“吉耶凯”系按 Gy-eky-e 误切，改从“吉凯”</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -30351,7 +30351,7 @@
         <descrip type="nationality">加纳</descrip>
         <descrip type="life">1939–2019</descrip>
         <langSec xml:lang="en"><termSec><term>Gyekye, Kwame</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>夸梅·吉耶凯</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>夸梅·吉凯</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-47116bae1d0ccb19">
         <descrip type="key">Gyeltsapjé</descrip>
@@ -52741,7 +52741,7 @@
         <descrip type="key">Moltmann, Friederike</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">无通行汉名，保留英文原名；凭证 2026-11-10；籍属/生卒联网查证：Wikidata Q42253399（2026-11-23 查，凭证 backfill-auto-2026-11-23.tsv）；描述称德国语言学家与哲学家，P27 记法国籍</descrip>
+        <descrip type="source">原记无通行汉名保留英文原名；凭证 2026-11-10；籍属/生卒联网查证：Wikidata Q42253399（2026-11-23 查，凭证 backfill-auto-2026-11-23.tsv）；2027-01-02 095 复评（用户批准）：中国社科院世界宗教研究所学术新闻（2026-04-14）作“弗里德里克·莫尔特曼（Friederike Moltmann）”，改从该汉名；与同表 Moltmann, Jürgen“于尔根·莫尔特曼”为两人，撞形判别见 D3 判例</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-09</descrip>
         <descrip type="owner">术语员</descrip>
@@ -52751,7 +52751,7 @@
         <descrip type="firstOccurrence">logic-massexpress</descrip>
         <descrip type="nationality">德国／法国</descrip>
         <langSec xml:lang="en"><termSec><term>Moltmann, Friederike</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>Friederike Moltmann（无通行汉名，保留英文原名）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>弗里德里克·莫尔特曼</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-77ee9782b702abdd">
         <descrip type="key">Moltmann, Jürgen</descrip>
@@ -70191,7 +70191,7 @@
         <descrip type="key">Smith, Plínio Junqueira</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">音译（葡萄牙语译名惯例）；凭证 2026-11-11</descrip>
+        <descrip type="source">音译（葡萄牙语译名惯例）；凭证 2026-11-11；2027-01-02 095 复评（用户批准）：Junqueira 中文资料统一作“容凯拉”（葡萄牙语 jun→容，合 GB/T 17693.7 葡语译音导则；弗拉维奥·容凯拉等），Plínio 通译“普利尼奥”，现“荣凯拉”改“容凯拉”</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-11</descrip>
         <descrip type="owner">术语员</descrip>
@@ -70202,7 +70202,7 @@
         <descrip type="nationality">巴西</descrip>
         <descrip type="life">1964–</descrip>
         <langSec xml:lang="und"><termSec><term>Smith, Plínio Junqueira</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>普利尼奥·荣凯拉·史密斯</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>普利尼奥·容凯拉·史密斯</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-1af19a07a0e87129">
         <descrip type="key">Smith, Wilfred Cantwell</descrip>

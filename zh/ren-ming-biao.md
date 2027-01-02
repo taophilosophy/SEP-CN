@@ -1839,7 +1839,7 @@
 | Guyer, Paul | — | 保罗·盖耶 | 美国 | 1948– | hume-aesthetics | 学界惯例音译（本词条引用文献作者）；凭证 2026-11-08；籍属/生卒联网查证：GND 规范标目 gnd 131740792（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv） | 2026-11-20 |
 | Guyon, Madame | — | 盖恩夫人 | 法国／文学 | 1648–1717 | lady-masham | 学界通行汉译（寂静主义倡导者）；籍属/生卒联网查证：GND 规范标目 gnd 11854389X（2026-11-14 查，凭证 verify-2026-11-14-gnd-j.tsv） | 2026-11-14 |
 | Guzman, Juan Carlos | — | Juan Carlos Guzman（无通行汉名，保留英文原名） | — | — | logic-linear | 无通行汉名，保留英文原名；凭证 2026-11-10 | 2026-11-09 |
-| Gyekye, Kwame | — | 夸梅·吉耶凯 | 加纳 | 1939–2019 | african-ethics | 学界通行音译（本词条作者）；凭证 2026-11-09；籍属/生卒联网查证：GND 规范标目 gnd 1194847978（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv） | 2026-11-20 |
+| Gyekye, Kwame | — | 夸梅·吉凯 | 加纳 | 1939–2019 | african-ethics | 学界通行音译（本词条作者）；凭证 2026-11-09；籍属/生卒联网查证：GND 规范标目 gnd 1194847978（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）；2027-01-02 095 复评（用户批准）：中国社科院西亚非洲所《中非共建现代文明：思想基础、时代意义与实践路径》（iwaas.cass.cn、ejournaliwep 两处 PDF）两次作“夸梅·吉凯（Kwame Gyekye）”，现译“吉耶凯”系按 Gy-eky-e 误切，改从“吉凯” | 2026-11-20 |
 | Gyeltsapjé | — | 贾曹杰·达玛仁钦 | 西藏（后藏） | 1364–1432 | epistemology-language-tibetan | 佛学界通行（rGyal tshab rje）。生卒/籍属查证 2026-11-22：Treasury of Lives 与 Encyclopedia of Buddhism 作 1364–1432，生于卫藏（Tsang），宗喀巴弟子、首任甘丹赤巴 | 2026-11-22 |
 | Gautama(正理) | गौतम | 乔答摩（正理） | 古印度／正理派 | 约 2 世纪 | jaina-philosophy | 梵音自拟（《逻辑经》作者；与悉达多·乔达摩、因陀罗菩提·乔答摩分立） | 2026-12-05 |
 | Grant Lamond | — | 格兰特·拉蒙德 | 英国 | — | coercion | 暂拟汉译，生卒未详；牛津法哲学家 | 2026-12-29 |
@@ -3197,7 +3197,7 @@
 | Molesworth, William | William | 威廉·莫尔斯沃思 | 英国 | 19 世纪 | hobbes-moral | 音译（霍布斯著作集编者，Sir William Molesworth）；凭证 2026-11-09 | 2026-11-09 |
 | Molière | Moliere | 莫里哀 | 法国 | 1622–1673 | cordemoy | 学界千年通行汉译（剧作家，本名波克兰）；凭证 2026-11-09 | 2026-11-09 |
 | Molina, Luis de / Luis de Molina | — | 路易斯·德·莫利纳 | 西班牙 | 1535–1600 | leibniz-evil；omniscience | 学界通行译名（莫利纳主义/中间知识）；凭证 2026-11-09；2026-11-13 重复行合并（旧键 `Luis de Molina`） | 2026-11-13 |
-| Moltmann, Friederike | — | Friederike Moltmann（无通行汉名，保留英文原名） | 德国／法国 | — | logic-massexpress | 无通行汉名，保留英文原名；凭证 2026-11-10；籍属/生卒联网查证：Wikidata Q42253399（2026-11-23 查，凭证 backfill-auto-2026-11-23.tsv）；描述称德国语言学家与哲学家，P27 记法国籍 | 2026-11-09 |
+| Moltmann, Friederike | — | 弗里德里克·莫尔特曼 | 德国／法国 | — | logic-massexpress | 原记无通行汉名保留英文原名；凭证 2026-11-10；籍属/生卒联网查证：Wikidata Q42253399（2026-11-23 查，凭证 backfill-auto-2026-11-23.tsv）；2027-01-02 095 复评（用户批准）：中国社科院世界宗教研究所学术新闻（2026-04-14）作“弗里德里克·莫尔特曼（Friederike Moltmann）”，改从该汉名；与同表 Moltmann, Jürgen“于尔根·莫尔特曼”为两人，撞形判别见 D3 判例 | 2026-11-09 |
 | Moltmann, Jürgen | Jürgen Moltmann | 于尔根·莫尔特曼 | 德国 | 1926–2024 | bloch | 学界通行汉译（《希望神学》作者）；凭证 2026-11-07；籍属/生卒联网查证：Wikidata Q60278（2026-11-21 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-21 |
 | Molyneux, William | — | 威廉·莫利纽克斯 | 英国 | 1656–1698 | SUMMARY 定名（m/molyneux-problem.md） | 学界惯例（SUMMARY 定名沿用；爱尔兰自然哲学家，学界通行汉译）；凭证 2026-11-06；籍属/生卒联网查证：GND 规范标目 gnd 11933982X（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv） | 2026-11-20 |
 | Monique Wittig | — | 莫妮克·威蒂格 | 法国／美国 | 1935–2003 | 语料回收（全目录） | 学界通行译名；籍属/生卒联网查证：Wikidata Q263201（2026-11-24 查，凭证 people-wikidata-2026-11-24-b17.tsv）；异性恋规范批判（《直人思维》） | 2026-11-24 |
@@ -4263,7 +4263,7 @@
 | Smith, Kiki | — | 琪琪·史密斯 | 美国 | 1954– | erotic-art | 学界惯例音译（美国艺术家）；籍属/生卒联网查证：Wikidata Q447300（2026-11-21 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-21 |
 | Smith, Martin Ferguson | — | 马丁·弗格森·史密斯 | 英国 | 1940– | epicurus | 音译（俄诺安达铭文校勘本编者；与亚当·斯密异人）；籍属/生卒联网查证：GND 规范标目 gnd 1158327900（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv） | 2026-11-20 |
 | Smith, Nicholas J.J. | — | Nicholas J.J. Smith（无通行汉名，保留英文原名） | 澳大利亚 | 1972– | logic-fuzzy | 无通行汉名，保留英文原名；凭证 2026-11-09；籍属/生卒联网查证：GND 规范标目 gnd 1028354428（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv） | 2026-11-20 |
-| Smith, Plínio Junqueira | — | 普利尼奥·荣凯拉·史密斯 | 巴西 | 1964– | epistemology-latin-america | 音译（葡萄牙语译名惯例）；凭证 2026-11-11 | 2026-11-11 |
+| Smith, Plínio Junqueira | — | 普利尼奥·容凯拉·史密斯 | 巴西 | 1964– | epistemology-latin-america | 音译（葡萄牙语译名惯例）；凭证 2026-11-11；2027-01-02 095 复评（用户批准）：Junqueira 中文资料统一作“容凯拉”（葡萄牙语 jun→容，合 GB/T 17693.7 葡语译音导则；弗拉维奥·容凯拉等），Plínio 通译“普利尼奥”，现“荣凯拉”改“容凯拉” | 2026-11-11 |
 | Smith, Wilfred Cantwell | — | 威尔弗雷德·坎特韦尔·史密斯 | 加拿大 | 1916–2000 | faith | 学界通行汉译（《信仰与信念》作者）；凭证 2026-11-11 | 2026-11-11 |
 | Smithson, Robert | — | 罗伯特·史密森 | 美国 | 1938–1973 | environmental-aesthetics | 学界通行（大地艺术）；籍属/生卒联网查证：GND 规范标目 gnd 118797743（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv） | 2026-11-20 |
 | Smuts, Aaron | — | Aaron Smuts（现代学者，保留英文） | 美国 | 1975–2022 | paradox-suspense | ADR-0022：无通行汉名者保留英文（词条作者）；凭证 2026-11-09；籍属/生卒联网查证：Wikidata Q97285935（2026-11-21 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-21 |

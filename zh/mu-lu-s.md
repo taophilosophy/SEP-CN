@@ -4704,26 +4704,26 @@ outline: [1, 6]
 * [量子理论中的爱因斯坦-波多尔斯基-罗森论证 The Einstein-Podolsky-Rosen Argument in Quantum Theory (Arthur Fine)](q/qt-epr.md)
 * [贝尔定理 Bell’s Theorem (Wayne Myrvold、Marco Genovese、Abner Shimony)](b/bell-theorem.md)
 * [科亨-施佩克尔定理（KS 定理） The Kochen-Specker Theorem (Carsten Held)](k/kochen-specker.md)
+* [量子逻辑和概率论 Quantum Logic and Probability Theory (Alexander Wilce)](q/qt-quantlog.md)
 
 #### 量子力学诠释
 
 * [量子力学的哥本哈根诠释 Copenhagen Interpretation of Quantum Mechanics (Jan Faye)](q/qm-copenhagen.md)
 * [坍缩理论 Collapse Theories (Giancarlo Ghirardi、Angelo Bassi)](q/qm-collapse.md)
 * [量子力学的多世界诠释 Many-Worlds Interpretation of Quantum Mechanics (Lev Vaidman)](q/qm-manyworlds.md)
-* [埃弗雷特量子力学 Everettian Quantum Mechanics (Jeffrey Barrett)](q/qm-everett.md)
+* [埃弗雷特式量子力学 Everettian Quantum Mechanics (Jeffrey Barrett)](q/qm-everett.md)
 * [玻姆力学 Bohmian Mechanics (Sheldon Goldstein)](q/qm-bohm.md)
 * [量子力学的模态解释 Modal Interpretations of Quantum Mechanics (Olimpia Lombardi、Dennis Dieks)](q/qm-modal.md)
 * [关系性量子力学 Relational Quantum Mechanics (Carlo Rovelli)](q/qm-relational.md)
 * [量子力学中的一致性历史方法 The Consistent Histories Approach to Quantum Mechanics (Robert B. Griffiths)](q/qm-consistent-histories.md)
 * [量子力学中退相干的作用 The Role of Decoherence in Quantum Mechanics (Guido Bacciagaluppi)](q/qm-decoherence.md)
-* [量子贝叶斯模型和实用主义的量子理论观点 Quantum-Bayesian and Pragmatist Views of Quantum Theory (Richard Healey)](q/quantum-bayesian.md)
+* [量子贝叶斯式与实用主义的量子理论观点 Quantum-Bayesian and Pragmatist Views of Quantum Theory (Richard Healey)](q/quantum-bayesian.md)
 * [量子力学中的逆因果关系 Retrocausality in Quantum Mechanics (Simon Friederich、Peter W. Evans)](q/qm-retrocausality.md)
 
 #### 量子信息与计算
 
 * [量子纠缠与信息 Quantum Entanglement and Information (Jeffrey Bub)](q/qt-entangle.md)
 * [量子计算 Quantum Computing (Michael Cuffaro、Amit Hagar)](q/qt-quantcomp.md)
-* [量子逻辑和概率论 Quantum Logic and Probability Theory (Alexander Wilce)](q/qt-quantlog.md)
 
 #### 量子场论与引力
 

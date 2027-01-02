@@ -2190,7 +2190,7 @@
   * [坍缩理论 Collapse Theories (Giancarlo Ghirardi、Angelo Bassi)](q/qm-collapse.md)
   * [量子力学中的一致性历史方法 The Consistent Histories Approach to Quantum Mechanics (Robert B. Griffiths)](q/qm-consistent-histories.md)
   * [量子力学的哥本哈根诠释 Copenhagen Interpretation of Quantum Mechanics (Jan Faye)](q/qm-copenhagen.md)
-  * [埃弗雷特量子力学 Everettian Quantum Mechanics (Jeffrey Barrett)](q/qm-everett.md)
+  * [埃弗雷特式量子力学 Everettian Quantum Mechanics (Jeffrey Barrett)](q/qm-everett.md)
   * [科亨-施佩克尔定理（KS 定理） The Kochen-Specker Theorem (Carsten Held)](k/kochen-specker.md)
   * [量子力学的多世界诠释 Many-Worlds Interpretation of Quantum Mechanics (Lev Vaidman)](q/qm-manyworlds.md)
   * [量子力学的模态解释 Modal Interpretations of Quantum Mechanics (Olimpia Lombardi、Dennis Dieks)](q/qm-modal.md)
@@ -2198,7 +2198,7 @@
   * [量子力学中的逆因果关系 Retrocausality in Quantum Mechanics (Simon Friederich、Peter W. Evans)](q/qm-retrocausality.md)
   * [量子力学中退相干的作用 The Role of Decoherence in Quantum Mechanics (Guido Bacciagaluppi)](q/qm-decoherence.md)
 * \*量子理论 quantum theory
-  * [量子贝叶斯模型和实用主义的量子理论观点 Quantum-Bayesian and Pragmatist Views of Quantum Theory (Richard Healey)](q/quantum-bayesian.md)
+  * [量子贝叶斯式与实用主义的量子理论观点 Quantum-Bayesian and Pragmatist Views of Quantum Theory (Richard Healey)](q/quantum-bayesian.md)
   * [对意识的量子研究方法 Quantum Approaches to Consciousness (Harald Atmanspacher)](q/qt-consciousness.md)
   * [量子理论中的爱因斯坦-波多尔斯基-罗森论证 The Einstein-Podolsky-Rosen Argument in Quantum Theory (Arthur Fine)](q/qt-epr.md)
   * [量子理论中的同一性和个体性 Identity and Individuality in Quantum Theory (Steven French、Tomasz Bigaj)](q/qt-idind.md)

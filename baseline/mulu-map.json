@@ -11630,99 +11630,99 @@
     },
     {
       "kind": "link",
+      "path": "q/qt-quantlog.md",
+      "text": "量子逻辑和概率论 Quantum Logic and Probability Theory (Alexander Wilce)",
+      "indent": 0,
+      "order": 1661
+    },
+    {
+      "kind": "link",
       "path": "q/qm-copenhagen.md",
       "text": "量子力学的哥本哈根诠释 Copenhagen Interpretation of Quantum Mechanics (Jan Faye)",
       "indent": 0,
-      "order": 1661
+      "order": 1662
     },
     {
       "kind": "link",
       "path": "q/qm-collapse.md",
       "text": "坍缩理论 Collapse Theories (Giancarlo Ghirardi、Angelo Bassi)",
       "indent": 0,
-      "order": 1662
+      "order": 1663
     },
     {
       "kind": "link",
       "path": "q/qm-manyworlds.md",
       "text": "量子力学的多世界诠释 Many-Worlds Interpretation of Quantum Mechanics (Lev Vaidman)",
       "indent": 0,
-      "order": 1663
+      "order": 1664
     },
     {
       "kind": "link",
       "path": "q/qm-everett.md",
-      "text": "埃弗雷特量子力学 Everettian Quantum Mechanics (Jeffrey Barrett)",
+      "text": "埃弗雷特式量子力学 Everettian Quantum Mechanics (Jeffrey Barrett)",
       "indent": 0,
-      "order": 1664
+      "order": 1665
     },
     {
       "kind": "link",
       "path": "q/qm-bohm.md",
       "text": "玻姆力学 Bohmian Mechanics (Sheldon Goldstein)",
       "indent": 0,
-      "order": 1665
+      "order": 1666
     },
     {
       "kind": "link",
       "path": "q/qm-modal.md",
       "text": "量子力学的模态解释 Modal Interpretations of Quantum Mechanics (Olimpia Lombardi、Dennis Dieks)",
       "indent": 0,
-      "order": 1666
+      "order": 1667
     },
     {
       "kind": "link",
       "path": "q/qm-relational.md",
       "text": "关系性量子力学 Relational Quantum Mechanics (Carlo Rovelli)",
       "indent": 0,
-      "order": 1667
+      "order": 1668
     },
     {
       "kind": "link",
       "path": "q/qm-consistent-histories.md",
       "text": "量子力学中的一致性历史方法 The Consistent Histories Approach to Quantum Mechanics (Robert B. Griffiths)",
       "indent": 0,
-      "order": 1668
+      "order": 1669
     },
     {
       "kind": "link",
       "path": "q/qm-decoherence.md",
       "text": "量子力学中退相干的作用 The Role of Decoherence in Quantum Mechanics (Guido Bacciagaluppi)",
       "indent": 0,
-      "order": 1669
+      "order": 1670
     },
     {
       "kind": "link",
       "path": "q/quantum-bayesian.md",
-      "text": "量子贝叶斯模型和实用主义的量子理论观点 Quantum-Bayesian and Pragmatist Views of Quantum Theory (Richard Healey)",
+      "text": "量子贝叶斯式与实用主义的量子理论观点 Quantum-Bayesian and Pragmatist Views of Quantum Theory (Richard Healey)",
       "indent": 0,
-      "order": 1670
+      "order": 1671
     },
     {
       "kind": "link",
       "path": "q/qm-retrocausality.md",
       "text": "量子力学中的逆因果关系 Retrocausality in Quantum Mechanics (Simon Friederich、Peter W. Evans)",
       "indent": 0,
-      "order": 1671
+      "order": 1672
     },
     {
       "kind": "link",
       "path": "q/qt-entangle.md",
       "text": "量子纠缠与信息 Quantum Entanglement and Information (Jeffrey Bub)",
       "indent": 0,
-      "order": 1672
+      "order": 1673
     },
     {
       "kind": "link",
       "path": "q/qt-quantcomp.md",
       "text": "量子计算 Quantum Computing (Michael Cuffaro、Amit Hagar)",
-      "indent": 0,
-      "order": 1673
-    },
-    {
-      "kind": "link",
-      "path": "q/qt-quantlog.md",
-      "text": "量子逻辑和概率论 Quantum Logic and Probability Theory (Alexander Wilce)",
       "indent": 0,
       "order": 1674
     },
@@ -25324,27 +25324,27 @@
         ""
       ],
       [
-        1661,
+        1662,
         ""
       ],
       [
-        1661,
+        1662,
         "#### 量子力学诠释"
       ],
       [
-        1661,
+        1662,
         ""
       ],
       [
-        1672,
+        1673,
         ""
       ],
       [
-        1672,
+        1673,
         "#### 量子信息与计算"
       ],
       [
-        1672,
+        1673,
         ""
       ],
       [
