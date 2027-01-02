@@ -93,3 +93,15 @@
   - SUMMARY 条目与别名行同步（含 3 处别名参照文本）；词条 H1 14 件经 `sep check summary --sync-headers`（residual 0）；`sep catalog build-mulu` 重建 `baseline/mulu-map.json`（rows 1877／links 1877）。
 - 二进制：原 `state/sep.exe`（2027-01-02 00:18 构建）落后于 7961a1cb（style／punct 登记册下沉，golden 期望含 `registry_rule` 字段），`check golden` 报 2 例失败（check_style、punct_audit）；按 HEAD 重建 `sep-core` release 并复制 `state/sep.exe` 后复跑通过。
 - 门禁：`sep check --all` 35/35 通过（含 golden、collision-parity）。
+
+## 2027-01-02 第 7 波（sq20-77..94 续派）首批裁定与写回（第五批）
+
+- 作者栏冲突裁定（1132 pragmatic-belief-god）：按用户裁定「维持 Jeff Jordan」——以词条页署名、`html/` 钉内 `citation_author`／`DC.creator` 元数据与 archinfo BibTeX 为准；archinfo 引文句含 Elizabeth Jackson 判为 SEP 自身元数据不一致，不写回。
+- 题名 1 件：1562 logic-conditionals「条件逻辑」→「条件句逻辑」（依据：李小五《条件句逻辑》人民出版社 2003；术语表 conditional＝条件句）；1569 settheory-alternative 判 HOLD，用户裁定维持「替代性公理集合论」。
+- 写回：`zh/mu-lu-s.md`、`zh/SUMMARY.md` 各 1 行；词条 H1 经 `sep check summary --sync-headers`（resolved 1、residual 0）；`sep catalog build-mulu` 重建（rows 1877／links 1877）；`sep check mulu` hard_errors 0、`sep check summary` hard 0。
+- 台账：`state/095/rulings.tsv` 增批 5（1132 auth KEEP）与批 7（1562／1569）。
+
+### 机检补录（2027-01-02）
+
+- 本轮补齐 `sq20-67..71`、`sq20-80`、`sq20-33` 机检：`sep catalog mulu-audit verify` 全部 rows=20、bad_rows=0（sq20-33 原缺 manifest，已核验通过）。
+- 已机检片数累计 76 片（sq20-01..76 除 32 见下，含 32、77..80 部分）；实际通过清单：01–31、33–36、38–76、80（共 75 片通过；sq20-32 已通过，sq20-77..79、81..94 待续）。
