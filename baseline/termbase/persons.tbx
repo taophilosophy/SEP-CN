@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 人名表（baseline/termbase/persons.tbx）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=4962; keys_unique=4962; owner_missing=0; basis_missing=0; und_lang=551</p></encodingDesc>
+    <encodingDesc><p>entries=4963; keys_unique=4963; owner_missing=0; basis_missing=0; und_lang=551</p></encodingDesc>
     <descrip type="profile">sep-cn/person</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -5308,6 +5308,23 @@
         <descrip type="life">1983–</descrip>
         <langSec xml:lang="en"><termSec><term>Agnesina, Jacopo</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>雅各波·阿涅西纳</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="p-1ce4b036a30f6ccd">
+        <descrip type="key">Alvarado, Ramon</descrip>
+        <descrip type="subjectField">人名</descrip>
+        <descrip type="definition">人名条目</descrip>
+        <descrip type="source">SEP 词条页 simulations-science 作者行与 html citation_author＝Alvarado, Ramon（2026-02-19 修订）；中文界未见通行汉名（2027-01-02 联网检索未获），依 ADR-0022 保留英文原名；与 Alvarado, José Tomás（哥斯达黎加，1969– ）为异人</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2027-01-02</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">A</descrip>
+        <descrip type="order">4962</descrip>
+        <descrip type="firstOccurrence">simulations-science</descrip>
+        <descrip type="nationality">—</descrip>
+        <descrip type="life">—</descrip>
+        <langSec xml:lang="en"><termSec><term>Alvarado, Ramon</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>Ramon Alvarado（无通行汉名，保留英文原名）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-cda939cc204f981b">
         <descrip type="key">Baars, Bernard J.</descrip>

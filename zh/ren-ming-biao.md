@@ -324,6 +324,7 @@
 | ʿAyn al-Quḍāt | — | 艾因·古达特（哈马丹的艾因·古达特；亦作“艾因·库扎特”） | 波斯／伊斯兰神秘主义 | 1098–1131 | al-qudat；语料回收（arabic-islamic-mysticism） | 学界惯例（SUMMARY 定名沿用；波斯苏菲哲学家）；2026-11-08 重复行合并：正形从 SUMMARY 题名“艾因·古达特”，旧行“艾因·库扎特”并此；籍属/生卒联网查证：Wikidata Q4115024（2026-11-20 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-20 |
 | Alexander Crum Brown | — | 亚历山大·克鲁姆·布朗 | 英国 | 1838–1932 | chemistry | 原文 en/c/chemistry.md:208 明载生卒 | 2026-12-29 |
 | Agnesina, Jacopo | — | 雅各波·阿涅西纳 | 意大利 | 1983– | I-c-b5 | 音译（早期近代哲学史，安东尼·柯林斯研究）；IdRef 157247244（1983 生、意大利）＋个人 CV 核；首见 collins | 2026-12-29 |
+| Alvarado, Ramon | — | Ramon Alvarado（无通行汉名，保留英文原名） | — | — | simulations-science | SEP 词条页 simulations-science 作者行与 html citation_author＝Alvarado, Ramon（2026-02-19 修订）；中文界未见通行汉名（2027-01-02 联网检索未获），依 ADR-0022 保留英文原名；与 Alvarado, José Tomás（哥斯达黎加，1969– ）为异人 | 2027-01-02 |
 
 ## B
 
