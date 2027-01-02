@@ -12,7 +12,7 @@
       "equal": true,
       "sha_rebuilt": "81a754ef577300cf3e8d1cc7b4c039b58b0ae61b92c6166e56144985a95edb9c",
       "sha_snapshot": "81a754ef577300cf3e8d1cc7b4c039b58b0ae61b92c6166e56144985a95edb9c",
-      "snapshot": "20261230T222040Z-contents.html",
+      "snapshot": "20270102T095700Z-contents.html",
       "residual_used": 194,
       "tag": "latest",
       "ok": true
@@ -50,8 +50,8 @@
    {
     "gate": "G5",
     "ok": true,
-    "snapshot": "20261230T222040Z-contents.html",
-    "baseline_fetched_at": "2026-12-30 22:20:40 UTC",
+    "snapshot": "20270102T095700Z-contents.html",
+    "baseline_fetched_at": "2027-01-02 09:57:00 UTC",
     "main_old": 1877,
     "main_new": 1877,
     "account": 1877,

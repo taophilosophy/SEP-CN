@@ -180,3 +180,12 @@
 - 裁定分布：cls KEEP 1854／MOVE 15／HOLD 8；title KEEP 1800／CHANGE 53／HOLD 24；en KEEP 1877；auth KEEP 1877；人名 KEEP 242／CHANGE 58／HOLD 15。
 - 写回：本会话共 18 批提交（第 1–18 批），门禁恒 35/35；18 批含题名约 45 件、迁移／新节约 15 件、节名 6 件、人名约 60 项、术语 4 项。
 - 未决／留痕：HOLD 项按用户裁定或维持现状，全部登记 `state/095/rulings.tsv`；上游元数据漂移（1646 rationality-historicist 三人署名、1876 johann-herbart）留待 `sep fetch catalog`／`sep compare` 分级处置。
+
+## 2027-01-02 上游同步（sep fetch catalog／sep compare）实跑
+
+- `sep fetch catalog`：抓取官方目录页，快照 `html/_catalog/20270102T095700Z-contents.html`（307803 字节，与 20261230T222040Z 快照**逐字节相同**）；entries 1877、aliases 653；`new_vs_baseline` 四项（added／removed／renamed／alias_changed）全空。
+- `sep fetch drift --latest`：catalog 六项（added／removed／renamed／authors_changed／alias_added／alias_removed）全空；local 四项（upstream_missing_in_summary／summary_only_upstream／upstream_missing_in_mulu／mulu_only_upstream）全空；`changed=false`。
+- `sep compare rationality-historicist johann-herbart`：两条均 `changed=false`（英文源与原始网页钉 sha256 一致）。证实 095 记录的「上游 archinfo／BibTeX 元数据署名漂移」不影响正文与本地钉，无 T6 全量置空触发条件（ADR-0151 分级结果为 T0／无变更）。
+- 基线落地：`sep catalog snapshot --write`（`official-snapshot.json` fetched_at → 2027-01-02 09:57:00 UTC）；`sep catalog rebuild --build`（skeleton fixed_rows 952、residual 194、exact 2523）；`sep catalog summary-report`（add 0／remove 0／mapped 1877，verdict 刷新）。
+- 黄金重录（ADR-0135）：`catalog_drift` 与 `check_catalog` 期望中的快照名 20261230T222040Z → 20270102T095700Z（1＋2 处），`check_catalog` G5 `baseline_fetched_at` 同步（1 处）；`sep check golden` 49/49（含 47 active）。
+- 门禁：`sep check --all` 35/35（含 golden、collision-parity）。
